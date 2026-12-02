@@ -1,0 +1,271 @@
+{
+  "id": "san-juan-maria-vianney",
+  "slug": "san-juan-maria-vianney",
+  "name": "San Juan María Vianney",
+  "title": "Presbítero",
+  "subtitle": "Cura de Ars y patrono de los párrocos",
+  "category": "Santos",
+  "image": "assets/images/santos/san_juan_maria_vianey.webp",
+  "description": "Sacerdote francés conocido como el Cura de Ars. Su ministerio estuvo centrado en la oración, la predicación, la reconciliación y el acompañamiento de las personas.",
+  "novena": {
+    "days": 9
+  },
+  "status": "published",
+  "feast": {
+    "day": 4,
+    "month": 8,
+    "text": "4 de agosto",
+    "movable": false,
+    "liturgicalRank": "Memoria"
+  },
+  "history": {
+    "short": "Juan María Vianney nació en Dardilly, Francia, en 1786. Creció durante los años de la Revolución francesa y encontró obstáculos para sus estudios y su formación sacerdotal. Fue ordenado sacerdote en 1815 y enviado a Ars, donde su oración, predicación y dedicación al sacramento de la reconciliación transformaron la vida de la comunidad. Murió en 1859.",
+    "extended": "Juan María Vianney nació en Dardilly, Francia, en 1786. Creció durante los años de la Revolución francesa y encontró obstáculos para sus estudios y su formación sacerdotal. Fue ordenado sacerdote en 1815 y enviado a Ars, donde su oración, predicación y dedicación al sacramento de la reconciliación transformaron la vida de la comunidad. Murió en 1859. Sacerdote francés conocido como el Cura de Ars. Su ministerio estuvo centrado en la oración, la predicación, la reconciliación y el acompañamiento de las personas."
+  },
+  "openingPrayer": "En el nombre del Padre, del Hijo y del Espíritu Santo. Amén. San Juan María Vianney, acompáñame durante estos nueve días. Ayúdame a aprender de tu testimonio, a descubrir qué puede transformar Dios en mi vida y a poner mis dones al servicio de los demás. Presenta ante el Señor la intención que llevo en mi corazón. Amén.",
+  "closingPrayer": "San Juan María Vianney, gracias por acompañarme durante esta novena. Intercede por quienes buscan a Dios, por quienes necesitan fortaleza y por quienes viven dificultades. Ayúdame a traducir la oración en decisiones concretas de amor, verdad y servicio. Amén.",
+  "intentions": [
+    "Por quienes buscan a Dios y desean crecer en la fe.",
+    "Por quienes atraviesan cambios, dudas o procesos de conversión.",
+    "Por las familias y las personas que necesitan reconciliación.",
+    "Por estudiantes, docentes y quienes trabajan por la verdad.",
+    "Por sacerdotes, religiosos y laicos comprometidos con el Evangelio.",
+    "Por enfermos, pobres y personas que necesitan apoyo.",
+    "Por quienes viven soledad, incertidumbre o sufrimiento.",
+    "Por quienes sirven a la Iglesia y a sus comunidades.",
+    "Por la intención particular con la que realizo esta novena."
+  ],
+  "sources": [
+    {
+      "title": "San Juan María Vianney, el Cura de Ars, patrono de los párrocos",
+      "organization": "Vatican News",
+      "url": "https://www.vaticannews.va/en/saints/08/04/st--john--m--vianney-the-cur-of-ars--patron-of--parish-priests.html",
+      "type": "official"
+    }
+  ],
+  "days": [
+    {
+      "day": 1,
+      "theme": "Una vocación entre dificultades",
+      "title": "Una vocación entre dificultades",
+      "life": {
+        "title": "Conozcamos su vida",
+        "text": "Juan María Vianney nació en Dardilly, Francia, en 1786. Creció durante los años de la Revolución francesa y encontró obstáculos para sus estudios y su formación sacerdotal. Fue ordenado sacerdote en 1815 y enviado a Ars, donde su oración, predicación y dedicación al sacramento de la reconciliación transformaron la vida de la comunidad. Murió en 1859."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La búsqueda sincera puede convertirse en el comienzo de un camino nuevo cuando dejamos espacio a Dios."
+      },
+      "virtue": "Perseverancia",
+      "reflection": "¿Qué pregunta o inquietud necesito presentar hoy a Dios?",
+      "intention": {
+        "title": "Intención del día",
+        "text": "Por quienes buscan a Dios y desean comprender el sentido de su vida."
+      },
+      "prayer": {
+        "title": "Oración del día",
+        "text": "San Juan María Vianney, acompaña a quienes buscan el sentido de su vida y desean acercarse a Dios. Ayúdales a caminar con sinceridad y esperanza. Amén."
+      },
+      "action": "Dedica unos minutos a escribir una pregunta que llevas en el corazón y preséntala a Dios."
+    },
+    {
+      "day": 2,
+      "theme": "Perseverar en el llamado",
+      "title": "Perseverar en el llamado",
+      "life": {
+        "title": "Conozcamos su vida",
+        "text": "Juan María Vianney nació en Dardilly, Francia, en 1786. Creció durante los años de la Revolución francesa y encontró obstáculos para sus estudios y su formación sacerdotal. Fue ordenado sacerdote en 1815 y enviado a Ars, donde su oración, predicación y dedicación al sacramento de la reconciliación transformaron la vida de la comunidad. Murió en 1859."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La conversión no borra nuestra historia: la transforma y nos invita a vivir de otra manera."
+      },
+      "virtue": "Humildad",
+      "reflection": "¿Qué cambio concreto me está invitando a realizar el Evangelio?",
+      "intention": {
+        "title": "Intención del día",
+        "text": "Por quienes atraviesan procesos de conversión y necesitan fortaleza."
+      },
+      "prayer": {
+        "title": "Oración del día",
+        "text": "San Juan María Vianney, intercede por quienes necesitan cambiar de rumbo. Enséñanos a reconocer nuestros errores y a responder con generosidad. Amén."
+      },
+      "action": "Reconoce una decisión que necesitas cambiar y da hoy un primer paso posible."
+    },
+    {
+      "day": 3,
+      "theme": "Hacer de la oración el fundamento",
+      "title": "Hacer de la oración el fundamento",
+      "life": {
+        "title": "Conozcamos su vida",
+        "text": "Juan María Vianney nació en Dardilly, Francia, en 1786. Creció durante los años de la Revolución francesa y encontró obstáculos para sus estudios y su formación sacerdotal. Fue ordenado sacerdote en 1815 y enviado a Ars, donde su oración, predicación y dedicación al sacramento de la reconciliación transformaron la vida de la comunidad. Murió en 1859."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La Palabra de Dios ilumina nuestras decisiones y nos enseña a reconocer lo esencial."
+      },
+      "virtue": "Oración",
+      "reflection": "¿Qué lugar ocupa la Palabra de Dios en mis decisiones?",
+      "intention": {
+        "title": "Intención del día",
+        "text": "Por estudiantes, docentes y personas que buscan la verdad."
+      },
+      "prayer": {
+        "title": "Oración del día",
+        "text": "San Juan María Vianney, despierta en nosotros el amor por la Palabra y el deseo de buscar la verdad con humildad. Amén."
+      },
+      "action": "Lee un pasaje del Evangelio y anota una frase que ilumine tu jornada."
+    },
+    {
+      "day": 4,
+      "theme": "Acoger la misericordia",
+      "title": "Acoger la misericordia",
+      "life": {
+        "title": "Conozcamos su vida",
+        "text": "Juan María Vianney nació en Dardilly, Francia, en 1786. Creció durante los años de la Revolución francesa y encontró obstáculos para sus estudios y su formación sacerdotal. Fue ordenado sacerdote en 1815 y enviado a Ars, donde su oración, predicación y dedicación al sacramento de la reconciliación transformaron la vida de la comunidad. Murió en 1859."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "Los dones y conocimientos adquieren sentido cuando se ponen al servicio de los demás."
+      },
+      "virtue": "Misericordia",
+      "reflection": "¿Qué talento puedo poner hoy al servicio de alguien?",
+      "intention": {
+        "title": "Intención del día",
+        "text": "Por quienes ponen sus capacidades al servicio de los demás."
+      },
+      "prayer": {
+        "title": "Oración del día",
+        "text": "San Juan María Vianney, ayúdanos a poner nuestras capacidades y conocimientos al servicio del bien común. Amén."
+      },
+      "action": "Realiza una acción de servicio sin esperar reconocimiento."
+    },
+    {
+      "day": 5,
+      "theme": "Acompañar el sufrimiento",
+      "title": "Acompañar el sufrimiento",
+      "life": {
+        "title": "Conozcamos su vida",
+        "text": "Juan María Vianney nació en Dardilly, Francia, en 1786. Creció durante los años de la Revolución francesa y encontró obstáculos para sus estudios y su formación sacerdotal. Fue ordenado sacerdote en 1815 y enviado a Ars, donde su oración, predicación y dedicación al sacramento de la reconciliación transformaron la vida de la comunidad. Murió en 1859."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La humildad nos permite reconocer límites, aprender y pedir ayuda."
+      },
+      "virtue": "Paciencia",
+      "reflection": "¿Qué hábito debo ordenar para vivir con mayor libertad?",
+      "intention": {
+        "title": "Intención del día",
+        "text": "Por quienes necesitan ordenar su vida y encontrar paz interior."
+      },
+      "prayer": {
+        "title": "Oración del día",
+        "text": "San Juan María Vianney, enséñanos a vivir con sencillez, prudencia y libertad interior. Amén."
+      },
+      "action": "Reserva un momento concreto para la oración y cúmplelo."
+    },
+    {
+      "day": 6,
+      "theme": "Servir sin buscar reconocimiento",
+      "title": "Servir sin buscar reconocimiento",
+      "life": {
+        "title": "Conozcamos su vida",
+        "text": "Juan María Vianney nació en Dardilly, Francia, en 1786. Creció durante los años de la Revolución francesa y encontró obstáculos para sus estudios y su formación sacerdotal. Fue ordenado sacerdote en 1815 y enviado a Ars, donde su oración, predicación y dedicación al sacramento de la reconciliación transformaron la vida de la comunidad. Murió en 1859."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La oración sostiene nuestras decisiones y nos ayuda a vivir con mayor libertad interior."
+      },
+      "virtue": "Servicio",
+      "reflection": "¿En qué situación necesito actuar con humildad?",
+      "intention": {
+        "title": "Intención del día",
+        "text": "Por quienes viven dificultades y necesitan humildad para pedir ayuda."
+      },
+      "prayer": {
+        "title": "Oración del día",
+        "text": "San Juan María Vianney, acompaña a quienes atraviesan dificultades y necesitan fortaleza para perseverar. Amén."
+      },
+      "action": "Reconoce un error y, si es posible, busca repararlo con humildad."
+    },
+    {
+      "day": 7,
+      "theme": "Anunciar el Evangelio",
+      "title": "Anunciar el Evangelio",
+      "life": {
+        "title": "Conozcamos su vida",
+        "text": "Juan María Vianney nació en Dardilly, Francia, en 1786. Creció durante los años de la Revolución francesa y encontró obstáculos para sus estudios y su formación sacerdotal. Fue ordenado sacerdote en 1815 y enviado a Ars, donde su oración, predicación y dedicación al sacramento de la reconciliación transformaron la vida de la comunidad. Murió en 1859."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La fe se hace concreta en el acompañamiento, el servicio y la misericordia."
+      },
+      "virtue": "Sencillez",
+      "reflection": "¿A quién puedo acompañar con misericordia y respeto?",
+      "intention": {
+        "title": "Intención del día",
+        "text": "Por enfermos, pobres y personas que necesitan acompañamiento."
+      },
+      "prayer": {
+        "title": "Oración del día",
+        "text": "San Juan María Vianney, intercede por enfermos, pobres y personas que necesitan compañía y misericordia. Amén."
+      },
+      "action": "Acompaña a alguien que necesite ser escuchado o ayudado."
+    },
+    {
+      "day": 8,
+      "theme": "Ser fiel en lo cotidiano",
+      "title": "Ser fiel en lo cotidiano",
+      "life": {
+        "title": "Conozcamos su vida",
+        "text": "Juan María Vianney nació en Dardilly, Francia, en 1786. Creció durante los años de la Revolución francesa y encontró obstáculos para sus estudios y su formación sacerdotal. Fue ordenado sacerdote en 1815 y enviado a Ars, donde su oración, predicación y dedicación al sacramento de la reconciliación transformaron la vida de la comunidad. Murió en 1859."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La perseverancia se construye con pequeños actos de fidelidad cotidiana."
+      },
+      "virtue": "Entrega",
+      "reflection": "¿En qué aspecto de mi vida necesito perseverar?",
+      "intention": {
+        "title": "Intención del día",
+        "text": "Por quienes perseveran en una vocación o servicio difícil."
+      },
+      "prayer": {
+        "title": "Oración del día",
+        "text": "San Juan María Vianney, ayúdanos a permanecer fieles en las pequeñas decisiones y responsabilidades cotidianas. Amén."
+      },
+      "action": "Retoma una responsabilidad buena que hayas dejado de lado."
+    },
+    {
+      "day": 9,
+      "theme": "Orar por los sacerdotes",
+      "title": "Orar por los sacerdotes",
+      "life": {
+        "title": "Conozcamos su vida",
+        "text": "Juan María Vianney nació en Dardilly, Francia, en 1786. Creció durante los años de la Revolución francesa y encontró obstáculos para sus estudios y su formación sacerdotal. Fue ordenado sacerdote en 1815 y enviado a Ars, donde su oración, predicación y dedicación al sacramento de la reconciliación transformaron la vida de la comunidad. Murió en 1859."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La santidad no consiste en no haber tenido dificultades, sino en dejar que Dios transforme la vida."
+      },
+      "virtue": "Fidelidad",
+      "reflection": "¿Qué paso concreto puedo dar para vivir mi fe con mayor fidelidad?",
+      "intention": {
+        "title": "Intención del día",
+        "text": "Por la intención particular con la que realizo esta novena."
+      },
+      "prayer": {
+        "title": "Oración del día",
+        "text": "San Juan María Vianney, acompáñanos en la intención que presentamos a Dios y enséñanos a traducir la oración en obras de amor. Amén."
+      },
+      "action": "Formula un compromiso concreto para continuar creciendo en la fe."
+    }
+  ],
+  "metadata": {
+    "version": "1.0",
+    "language": "es",
+    "author": "Amigos del Cielo",
+    "license": "CC BY-NC-SA 4.0",
+    "updated": "2026-12-02"
+  }
+}
