@@ -201,40 +201,37 @@ function obtenerContenidoPrincipalInicio(catalogo = [], progreso = {}) {
 }
 
 function obtenerProgresoPrincipal(catalogo = [], progreso = {}) {
-    if (!progreso || typeof progreso !== "object") {
+    if (!Array.isArray(catalogo) || !progreso || typeof progreso !== "object") {
         return null;
     }
 
-    const ids = Object.keys(progreso);
+    const candidatos = catalogo
+        .map(novena => ({
+            novena,
+            estado: obtenerEstadoProgresoNovena(novena?.id),
+            fecha: new Date(progreso[novena?.id]?.fecha || 0).getTime()
+        }))
+        .filter(item => item.novena?.id && item.estado.iniciada)
+        .sort((a, b) => {
+            if (a.estado.completada !== b.estado.completada) {
+                return a.estado.completada ? 1 : -1;
+            }
+            return b.fecha - a.fecha;
+        });
 
-    if (ids.length === 0) {
-        return null;
-    }
+    const preferida = candidatos.find(
+        item => item.novena.id === state.ultimaNovenaId
+    );
+    const seleccionada = preferida && !preferida.estado.completada
+        ? preferida
+        : candidatos[0];
 
-    const idPreferido = state.ultimaNovenaId;
-
-    const id =
-        idPreferido && progreso[idPreferido]
-            ? idPreferido
-            : ids.sort((a, b) => {
-                const fechaA =
-                    new Date(progreso[a]?.fecha || 0).getTime();
-
-                const fechaB =
-                    new Date(progreso[b]?.fecha || 0).getTime();
-
-                return fechaB - fechaA;
-            })[0];
-
-    const novena = buscarNovenaPorId(catalogo, id);
-
-    if (!novena) {
-        return null;
-    }
+    if (!seleccionada) return null;
 
     return {
-        novena,
-        progreso: progreso[id]
+        novena: seleccionada.novena,
+        progreso: progreso[seleccionada.novena.id],
+        estado: seleccionada.estado
     };
 }
 
