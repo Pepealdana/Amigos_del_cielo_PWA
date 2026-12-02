@@ -283,13 +283,17 @@ function renderInicio(catalogo = [], progreso = {}) {
             progreso
         );
 
-    const novenasEnCurso = typeof obtenerNovenasEnCurso === "function"
-        ? obtenerNovenasEnCurso(catalogo)
+    const novenasConProgreso = typeof obtenerNovenasConProgreso === "function"
+        ? obtenerNovenasConProgreso(catalogo)
             .map(novena => ({
                 novena,
-                progreso: progreso?.[novena.id] || {}
+                progreso: progreso?.[novena.id] || {},
+                estado: obtenerEstadoProgresoNovena(novena.id)
             }))
             .sort((a, b) => {
+                if (a.estado.completada !== b.estado.completada) {
+                    return a.estado.completada ? 1 : -1;
+                }
                 const fechaA = new Date(a.progreso?.fecha || 0).getTime();
                 const fechaB = new Date(b.progreso?.fecha || 0).getTime();
                 return fechaB - fechaA;
@@ -507,34 +511,28 @@ function renderInicio(catalogo = [], progreso = {}) {
             <section class="continue-section">
 
                 <p class="section-kicker">
-                    ${novenasEnCurso.length > 0
+                    ${novenasConProgreso.length > 0
                         ? "Continuar"
                         : (mostrarPerfilSanto ? "Conocer" : (continuidad ? "Continuar" : "Comenzar"))}
                 </p>
 
                 <div class="continue-list">
 
-                    ${novenasEnCurso.length > 0
-                        ? novenasEnCurso.map(({ novena, progreso: progresoNovena }) => {
-                            const diaNovena =
-                                progresoNovena?.dia || obtenerDiaContinuacion(novena.id) || 1;
-
-                            const totalNovena =
-                                Number(progresoNovena?.totalDias) ||
-                                APP_CONFIG.diasNovena;
-
-                            const diasNovena =
-                                Array.isArray(progresoNovena?.diasVisitados)
-                                    ? progresoNovena.diasVisitados.length
-                                    : Array.isArray(progresoNovena?.completados)
-                                        ? progresoNovena.completados.length
-                                        : obtenerDiasRezado(novena.id).length;
-
-                            const porcentajeNovena =
-                                Math.min(
-                                    100,
-                                    Math.round((diasNovena / totalNovena) * 100)
-                                );
+                    ${novenasConProgreso.length > 0
+                        ? novenasConProgreso.map(({ novena, estado }) => {
+                            const diaNovena = estado.siguienteDia;
+                            const totalNovena = estado.totalDias;
+                            const porcentajeNovena = estado.porcentaje;
+                            const completadaNovena = estado.completada;
+                            const textoEstado = completadaNovena
+                                ? "Novena completada"
+                                : `Siguiente: día ${diaNovena} de ${totalNovena}`;
+                            const accion = completadaNovena
+                                ? "restart-novena"
+                                : "continue-novena";
+                            const textoAccion = completadaNovena
+                                ? "Volver a rezar"
+                                : "Continuar";
 
                             const imagen =
                                 novena.image
@@ -555,45 +553,27 @@ function renderInicio(catalogo = [], progreso = {}) {
 
                             return `
                                 <article class="continue-card">
-
                                     ${imagen}
-
                                     <div class="continue-content">
-
-                                        <h3>
-                                            ${escaparHTML(novena.name)}
-                                        </h3>
-
-                                        <p>
-                                            Día ${diaNovena} de ${totalNovena}
-                                        </p>
-
-                                        <div
-                                            class="progress-track"
-                                            aria-label="${porcentajeNovena}% completado">
-
-                                            <div
-                                                class="progress-fill"
-                                                style="width:${porcentajeNovena}%">
+                                        <h3>${escaparHTML(novena.name)}</h3>
+                                        <p>${textoEstado}</p>
+                                        <div class="progress-track"
+                                             aria-label="${porcentajeNovena}% completado">
+                                            <div class="progress-fill"
+                                                 style="width:${porcentajeNovena}%">
                                             </div>
-
                                         </div>
-
                                     </div>
-
                                     <button
                                         class="btn btn-primary continue-action"
                                         type="button"
-                                        data-action="continue-novena"
+                                        data-action="${accion}"
                                         data-id="${escaparHTML(novena.id)}">
-
-                                        Continuar
-
+                                        ${textoAccion}
                                     </button>
-
                                 </article>
                             `;
-                        }).join("")
+                        })
                         : `
                             <article class="continue-card">
 
