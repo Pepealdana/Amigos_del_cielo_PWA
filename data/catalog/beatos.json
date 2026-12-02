@@ -1,5 +1,5 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "category": "beatos",
   "description": "Beatos incorporados al catálogo de Amigos del Cielo, con especial atención a figuras de América Latina y testimonios cristianos contemporáneos.",
   "items": [
@@ -430,6 +430,59 @@
           "gloria"
         ]
       }
+    },
+    {
+      "id": "beato-fulton-j-sheen",
+      "name": "Beato Fulton J. Sheen",
+      "status": "published",
+      "category": "beatos",
+      "sourceFile": "data/beato-fulton-j-sheen.json",
+      "priority": "nueva incorporación",
+      "territorial": {
+        "origin": [
+          "US"
+        ],
+        "historicalLinks": [
+          "US"
+        ],
+        "specialDevotion": []
+      },
+      "groups": [
+        "sacerdotes",
+        "educadores"
+      ],
+      "feast": {
+        "day": 9,
+        "month": 12,
+        "text": "9 de diciembre",
+        "movable": false
+      },
+      "image": "assets/images/santos/beato_fulton_sheen.webp",
+      "prayerStructure": {
+        "type": "standard-novena",
+        "dailyPrayerFields": [
+          "prayer"
+        ],
+        "closingPrayers": [
+          "padre-nuestro",
+          "ave-maria",
+          "gloria"
+        ]
+      },
+      "tags": [
+        "arzobispo",
+        "predicador",
+        "radio",
+        "televisión",
+        "evangelización"
+      ],
+      "searchTerms": [
+        "Fulton Sheen",
+        "Arzobispo Fulton J. Sheen",
+        "Fulton John Sheen",
+        "beato fulton",
+        "predicación televisiva"
+      ]
     }
   ]
 }
