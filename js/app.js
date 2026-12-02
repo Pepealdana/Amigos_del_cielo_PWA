@@ -2522,11 +2522,20 @@ document.addEventListener(
                 .then(registro => {
 
                     /*
-                     * La comprobación explícita update() en cada apertura
-                     * añadía trabajo de red al arranque. El navegador ya
-                     * comprueba y actualiza el Service Worker según su
-                     * ciclo de vida normal.
+                     * Comprueba la versión publicada al abrir la app.
+                     * updateViaCache: none evita que la caché HTTP oculte
+                     * cambios en el script del Service Worker.
                      */
+                    if (navigator.onLine) {
+                        registro.update().catch(error =>
+                            console.warn(
+                                "No fue posible comprobar una actualización del Service Worker:",
+                                error
+                            )
+                        );
+                    }
+
+
                     if (registro.waiting) {
                         registro.waiting.postMessage({
                             type: "SKIP_WAITING"
