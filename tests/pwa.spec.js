@@ -82,8 +82,8 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         ];
 
         for (const name of names) {
-            await page.getByRole("searchbox").first().fill(name);
-            await expect(page.getByText(name, { exact: true }).first()).toBeVisible();
+            await page.locator("#home-search").fill(name);
+            await expect(page.locator("#home-search-results")).toContainText(name);
         }
     });
 
