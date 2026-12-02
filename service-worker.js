@@ -9,7 +9,7 @@ self.addEventListener("message", event => {
    SERVICE WORKER
 ========================================== */
 
-const CACHE_NAME = "amigos-del-cielo-v343";
+const CACHE_NAME = "amigos-del-cielo-v344";
 
 const APP_SHELL = [
     "./",
@@ -188,7 +188,7 @@ const APP_SHELL = [
     "./js/render/home/participa.js",
     "./js/render/home/acerca.js",
     "./js/router.js",
-    "./js/app.js?v=336",
+    "./js/app.js?v=337",
     "./assets/branding/isotipo-amigos-del-cielo.webp?v=285",
     "./assets/images/santos/beata_clara_fey.webp",
     "./assets/images/santos/beata_chiara_luce_badano.webp",
@@ -302,6 +302,18 @@ const APP_SHELL = [
     "./assets/images/santos/senor_de_los_milagros_peru.webp",
     "./assets/images/santos/virgen_del_perpetuo_socorro.webp",
     "./assets/images/santos/virgen_de_la_dulce_espera.webp",
+    "./data/san-alfonso-maria-de-ligorio.json",
+    "./data/san-jeronimo.json",
+    "./data/san-john-henry-newman.json",
+    "./data/san-juan-maria-vianney.json",
+    "./data/san-nicolas-de-tolentino.json",
+    "./data/beato-fulton-j-sheen.json",
+    "./assets/images/santos/san_alfonso_maria_de_ligorio.webp",
+    "./assets/images/santos/san_jeronimo.webp",
+    "./assets/images/santos/san_john_henry_newman.webp",
+    "./assets/images/santos/san_juan_maria_vianey.webp",
+    "./assets/images/santos/san_nicolas_de_tolentino.webp",
+    "./assets/images/santos/beato_fulton_sheen.webp",
 ];
 
 self.addEventListener("install", event => {
