@@ -573,7 +573,7 @@ function renderInicio(catalogo = [], progreso = {}) {
                                     </button>
                                 </article>
                             `;
-                        })
+                        }).join("")
                         : `
                             <article class="continue-card">
 
