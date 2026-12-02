@@ -1,5 +1,5 @@
 {
-  "version": "3.2",
+  "version": "3.3",
   "category": "santos",
   "description": "Catálogo maestro de santos y beatos. Las categorías se asignan de forma acumulativa y se revisan para evitar omisiones entre fundadores, doctores, padres de la Iglesia, mártires, apóstoles, santos jóvenes, familia franciscana y santos latinoamericanos.",
   "items": [
@@ -2711,6 +2711,367 @@
           "gloria"
         ]
       }
+    },
+    {
+      "id": "san-alfonso-maria-de-ligorio",
+      "name": "San Alfonso María de Ligorio",
+      "status": "published",
+      "category": "santos",
+      "sourceFile": "data/san-alfonso-maria-de-ligorio.json",
+      "priority": "nueva incorporación",
+      "territorial": {
+        "origin": [
+          "IT"
+        ],
+        "historicalLinks": [
+          "IT"
+        ],
+        "specialDevotion": []
+      },
+      "groups": [
+        "fundadores",
+        "doctores"
+      ],
+      "feast": {
+        "day": 1,
+        "month": 8,
+        "text": "1 de agosto",
+        "movable": false,
+        "liturgicalRank": "Memoria"
+      },
+      "image": "assets/images/santos/san_alfonso_maria_de_ligorio.webp",
+      "prayerStructure": {
+        "type": "standard-novena",
+        "dailyPrayerFields": [
+          "prayer"
+        ],
+        "closingPrayers": [
+          "padre-nuestro",
+          "ave-maria",
+          "gloria"
+        ]
+      },
+      "tags": [
+        "fundadores",
+        "doctores",
+        "novena",
+        "oracion"
+      ],
+      "searchTerms": [
+        "San Alfonso María de Ligorio",
+        "Alfonso de Ligorio",
+        "Doctor de la Iglesia",
+        "Redentoristas"
+      ],
+      "virtues": [
+        "Discernimiento",
+        "Caridad",
+        "Generosidad",
+        "Misericordia",
+        "Oración",
+        "Prudencia",
+        "Acompañamiento",
+        "Confianza",
+        "Entrega"
+      ],
+      "search": [
+        "discernimiento",
+        "caridad",
+        "generosidad",
+        "misericordia",
+        "oracion",
+        "prudencia",
+        "confianza",
+        "entrega"
+      ]
+    },
+    {
+      "id": "san-jeronimo",
+      "name": "San Jerónimo",
+      "status": "published",
+      "category": "santos",
+      "sourceFile": "data/san-jeronimo.json",
+      "priority": "nueva incorporación",
+      "territorial": {
+        "origin": [],
+        "historicalLinks": [],
+        "specialDevotion": []
+      },
+      "groups": [
+        "padres-iglesia",
+        "doctores"
+      ],
+      "feast": {
+        "day": 30,
+        "month": 9,
+        "text": "30 de septiembre",
+        "movable": false,
+        "liturgicalRank": "Memoria"
+      },
+      "image": "assets/images/santos/san_jeronimo.webp",
+      "prayerStructure": {
+        "type": "standard-novena",
+        "dailyPrayerFields": [
+          "prayer"
+        ],
+        "closingPrayers": [
+          "padre-nuestro",
+          "ave-maria",
+          "gloria"
+        ]
+      },
+      "tags": [
+        "padres-iglesia",
+        "doctores",
+        "biblia",
+        "novena"
+      ],
+      "searchTerms": [
+        "San Jerónimo",
+        "Jerónimo de Estridón",
+        "Vulgata",
+        "Biblia",
+        "Doctor de la Iglesia"
+      ],
+      "virtues": [
+        "Búsqueda de la verdad",
+        "Conversión",
+        "Amor a la Escritura",
+        "Disciplina",
+        "Humildad",
+        "Oración",
+        "Servicio",
+        "Perseverancia",
+        "Fidelidad"
+      ],
+      "search": [
+        "verdad",
+        "conversion",
+        "escritura",
+        "biblia",
+        "disciplina",
+        "humildad",
+        "oracion",
+        "servicio",
+        "perseverancia"
+      ]
+    },
+    {
+      "id": "san-john-henry-newman",
+      "name": "San John Henry Newman",
+      "status": "published",
+      "category": "santos",
+      "sourceFile": "data/san-john-henry-newman.json",
+      "priority": "nueva incorporación",
+      "territorial": {
+        "origin": [
+          "GB"
+        ],
+        "historicalLinks": [
+          "GB"
+        ],
+        "specialDevotion": []
+      },
+      "groups": [
+        "doctores",
+        "educadores"
+      ],
+      "feast": {
+        "day": 9,
+        "month": 10,
+        "text": "9 de octubre",
+        "movable": false,
+        "liturgicalRank": "Memoria facultativa"
+      },
+      "image": "assets/images/santos/san_john_henry_newman.webp",
+      "prayerStructure": {
+        "type": "standard-novena",
+        "dailyPrayerFields": [
+          "prayer"
+        ],
+        "closingPrayers": [
+          "padre-nuestro",
+          "ave-maria",
+          "gloria"
+        ]
+      },
+      "tags": [
+        "doctores",
+        "educadores",
+        "conversión",
+        "novena"
+      ],
+      "searchTerms": [
+        "San John Henry Newman",
+        "John Henry Newman",
+        "Newman",
+        "Oratorio",
+        "Doctor de la Iglesia",
+        "conversión"
+      ],
+      "virtues": [
+        "Honestidad intelectual",
+        "Discernimiento",
+        "Fidelidad",
+        "Humildad",
+        "Esperanza",
+        "Oración",
+        "Valentía",
+        "Comunión",
+        "Perseverancia"
+      ],
+      "search": [
+        "verdad",
+        "conciencia",
+        "conversion",
+        "fe",
+        "razon",
+        "esperanza",
+        "oracion",
+        "fidelidad"
+      ]
+    },
+    {
+      "id": "san-juan-maria-vianney",
+      "name": "San Juan María Vianney",
+      "status": "published",
+      "category": "santos",
+      "sourceFile": "data/san-juan-maria-vianney.json",
+      "priority": "nueva incorporación",
+      "territorial": {
+        "origin": [
+          "FR"
+        ],
+        "historicalLinks": [
+          "FR"
+        ],
+        "specialDevotion": []
+      },
+      "groups": [
+        "sacerdotes"
+      ],
+      "feast": {
+        "day": 4,
+        "month": 8,
+        "text": "4 de agosto",
+        "movable": false,
+        "liturgicalRank": "Memoria"
+      },
+      "image": "assets/images/santos/san_juan_maria_vianey.webp",
+      "prayerStructure": {
+        "type": "standard-novena",
+        "dailyPrayerFields": [
+          "prayer"
+        ],
+        "closingPrayers": [
+          "padre-nuestro",
+          "ave-maria",
+          "gloria"
+        ]
+      },
+      "tags": [
+        "sacerdotes",
+        "cura de ars",
+        "novena"
+      ],
+      "searchTerms": [
+        "San Juan María Vianney",
+        "Juan María Vianney",
+        "Cura de Ars",
+        "patrono de los párrocos"
+      ],
+      "virtues": [
+        "Perseverancia",
+        "Humildad",
+        "Oración",
+        "Misericordia",
+        "Paciencia",
+        "Servicio",
+        "Sencillez",
+        "Entrega",
+        "Fidelidad"
+      ],
+      "search": [
+        "vocacion",
+        "oracion",
+        "misericordia",
+        "paciencia",
+        "servicio",
+        "sencillez",
+        "sacerdotes"
+      ]
+    },
+    {
+      "id": "san-nicolas-de-tolentino",
+      "name": "San Nicolás de Tolentino",
+      "status": "published",
+      "category": "santos",
+      "sourceFile": "data/san-nicolas-de-tolentino.json",
+      "priority": "nueva incorporación",
+      "territorial": {
+        "origin": [
+          "IT"
+        ],
+        "historicalLinks": [
+          "IT"
+        ],
+        "specialDevotion": []
+      },
+      "groups": [
+        "sacerdotes",
+        "religiosos"
+      ],
+      "feast": {
+        "day": 10,
+        "month": 9,
+        "text": "10 de septiembre",
+        "movable": false,
+        "liturgicalRank": "Memoria"
+      },
+      "image": "assets/images/santos/san_nicolas_de_tolentino.webp",
+      "prayerStructure": {
+        "type": "standard-novena",
+        "dailyPrayerFields": [
+          "prayer"
+        ],
+        "closingPrayers": [
+          "padre-nuestro",
+          "ave-maria",
+          "gloria"
+        ]
+      },
+      "tags": [
+        "sacerdotes",
+        "religiosos",
+        "agustinos",
+        "novena"
+      ],
+      "searchTerms": [
+        "San Nicolás de Tolentino",
+        "Nicolás de Tolentino",
+        "Orden de San Agustín",
+        "Agustinos"
+      ],
+      "virtues": [
+        "Oración",
+        "Caridad",
+        "Compasión",
+        "Misericordia",
+        "Hospitalidad",
+        "Fidelidad",
+        "Servicio",
+        "Solidaridad",
+        "Esperanza"
+      ],
+      "search": [
+        "oracion",
+        "caridad",
+        "compasion",
+        "misericordia",
+        "hospitalidad",
+        "fidelidad",
+        "servicio"
+      ]
     }
   ]
 }
