@@ -69,6 +69,24 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         ).toBeVisible();
     });
 
+    test("encuentra los seis nuevos contenidos en los catálogos publicados", async ({ page }) => {
+        await page.goto("/");
+
+        const names = [
+            "San Alfonso María de Ligorio",
+            "San Jerónimo",
+            "San John Henry Newman",
+            "San Juan María Vianney",
+            "San Nicolás de Tolentino",
+            "Beato Fulton J. Sheen"
+        ];
+
+        for (const name of names) {
+            await page.getByRole("searchbox").first().fill(name);
+            await expect(page.getByText(name, { exact: true }).first()).toBeVisible();
+        }
+    });
+
     test("funciona sin conexión después de preparar el App Shell", async ({
         page,
         context
