@@ -104,7 +104,7 @@ function renderCamino(
                                     : `<span class="camino-friend-placeholder" aria-hidden="true">✦</span>`}
                             </span>
                             <span class="camino-friend-name">${escaparHTML(item.name)}</span>
-                            <span class="camino-friend-meta">${progreso && obtenerEstadoProgresoNovena(item.id).iniciada && !obtenerEstadoProgresoNovena(item.id).completada ? "En curso" : `${historial.length} ${historial.length === 1 ? "novena" : "novenas"`}</span>
+                            <span class="camino-friend-meta">${progreso && obtenerEstadoProgresoNovena(item.id).iniciada && !obtenerEstadoProgresoNovena(item.id).completada ? "En curso" : `${historial.length} ${historial.length === 1 ? "novena" : "novenas"}`}</span>
                         </button>
                     `).join("")}
                 </div>
