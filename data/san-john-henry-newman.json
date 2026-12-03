@@ -1,0 +1,271 @@
+{
+  "id": "san-john-henry-newman",
+  "slug": "san-john-henry-newman",
+  "name": "San John Henry Newman",
+  "title": "Presbítero y Doctor de la Iglesia",
+  "subtitle": "Converso y fundador del Oratorio de San Felipe Neri en Inglaterra",
+  "category": "Santos",
+  "image": "assets/images/santos/san_john_henry_newman.webp",
+  "description": "Teólogo, sacerdote y cardenal inglés. Su camino intelectual y espiritual lo llevó del anglicanismo a la Iglesia católica. Fue proclamado Doctor de la Iglesia y su memoria fue inscrita en el Calendario Romano General.",
+  "novena": {
+    "days": 9
+  },
+  "status": "published",
+  "feast": {
+    "day": 9,
+    "month": 10,
+    "text": "9 de octubre",
+    "movable": false,
+    "liturgicalRank": "Memoria facultativa"
+  },
+  "history": {
+    "short": "John Henry Newman nació en Londres en 1801. Fue sacerdote anglicano y una figura destacada del Movimiento de Oxford. Tras años de estudio, oración y discernimiento, fue recibido en la Iglesia católica en 1845. Se ordenó sacerdote católico, fundó el Oratorio de San Felipe Neri en Inglaterra y fue creado cardenal. León XIV lo proclamó Doctor de la Iglesia en 2025. Murió en 1890.",
+    "extended": "John Henry Newman nació en Londres en 1801. Fue sacerdote anglicano y una figura destacada del Movimiento de Oxford. Tras años de estudio, oración y discernimiento, fue recibido en la Iglesia católica en 1845. Se ordenó sacerdote católico, fundó el Oratorio de San Felipe Neri en Inglaterra y fue creado cardenal. León XIV lo proclamó Doctor de la Iglesia en 2025. Murió en 1890. Teólogo, sacerdote y cardenal inglés. Su camino intelectual y espiritual lo llevó del anglicanismo a la Iglesia católica. Fue proclamado Doctor de la Iglesia y su memoria fue inscrita en el Calendario Romano General."
+  },
+  "openingPrayer": "En el nombre del Padre, del Hijo y del Espíritu Santo. Amén. San John Henry Newman, acompáñame durante estos nueve días. Ayúdame a aprender de tu testimonio, a descubrir qué puede transformar Dios en mi vida y a poner mis dones al servicio de los demás. Presenta ante el Señor la intención que llevo en mi corazón. Amén.",
+  "closingPrayer": "San John Henry Newman, gracias por acompañarme durante esta novena. Intercede por quienes buscan a Dios, por quienes necesitan fortaleza y por quienes viven dificultades. Ayúdame a traducir la oración en decisiones concretas de amor, verdad y servicio. Amén.",
+  "intentions": [
+    "Por quienes buscan a Dios y desean crecer en la fe.",
+    "Por quienes atraviesan cambios, dudas o procesos de conversión.",
+    "Por las familias y las personas que necesitan reconciliación.",
+    "Por estudiantes, docentes y quienes trabajan por la verdad.",
+    "Por sacerdotes, religiosos y laicos comprometidos con el Evangelio.",
+    "Por enfermos, pobres y personas que necesitan apoyo.",
+    "Por quienes viven soledad, incertidumbre o sufrimiento.",
+    "Por quienes sirven a la Iglesia y a sus comunidades.",
+    "Por la intención particular con la que realizo esta novena."
+  ],
+  "sources": [
+    {
+      "title": "San John Henry Newman, Doctor de la Iglesia e inscrito en el Calendario Romano General",
+      "organization": "Santa Sede",
+      "url": "https://www.vatican.va/content/romancuria/en/dicasteri/dicastero-culto-divino-e-disciplina-sacramenti/documenti/20260203-commento-decreto-iscrizione-newman.html",
+      "type": "official"
+    }
+  ],
+  "days": [
+    {
+      "day": 1,
+      "theme": "Buscar la verdad con sinceridad",
+      "title": "Buscar la verdad con sinceridad",
+      "life": {
+        "title": "Conozcamos su vida",
+        "text": "John Henry Newman nació en Londres en 1801. Fue sacerdote anglicano y una figura destacada del Movimiento de Oxford. Tras años de estudio, oración y discernimiento, fue recibido en la Iglesia católica en 1845. Se ordenó sacerdote católico, fundó el Oratorio de San Felipe Neri en Inglaterra y fue creado cardenal. León XIV lo proclamó Doctor de la Iglesia en 2025. Murió en 1890."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La búsqueda sincera puede convertirse en el comienzo de un camino nuevo cuando dejamos espacio a Dios."
+      },
+      "virtue": "Honestidad intelectual",
+      "reflection": "¿Qué pregunta o inquietud necesito presentar hoy a Dios?",
+      "intention": {
+        "title": "Intención del día",
+        "text": "Por quienes buscan a Dios y desean comprender el sentido de su vida."
+      },
+      "prayer": {
+        "title": "Oración del día",
+        "text": "San John Henry Newman, acompaña a quienes buscan el sentido de su vida y desean acercarse a Dios. Ayúdales a caminar con sinceridad y esperanza. Amén."
+      },
+      "action": "Dedica unos minutos a escribir una pregunta que llevas en el corazón y preséntala a Dios."
+    },
+    {
+      "day": 2,
+      "theme": "Escuchar la conciencia",
+      "title": "Escuchar la conciencia",
+      "life": {
+        "title": "Conozcamos su vida",
+        "text": "John Henry Newman nació en Londres en 1801. Fue sacerdote anglicano y una figura destacada del Movimiento de Oxford. Tras años de estudio, oración y discernimiento, fue recibido en la Iglesia católica en 1845. Se ordenó sacerdote católico, fundó el Oratorio de San Felipe Neri en Inglaterra y fue creado cardenal. León XIV lo proclamó Doctor de la Iglesia en 2025. Murió en 1890."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La conversión no borra nuestra historia: la transforma y nos invita a vivir de otra manera."
+      },
+      "virtue": "Discernimiento",
+      "reflection": "¿Qué cambio concreto me está invitando a realizar el Evangelio?",
+      "intention": {
+        "title": "Intención del día",
+        "text": "Por quienes atraviesan procesos de conversión y necesitan fortaleza."
+      },
+      "prayer": {
+        "title": "Oración del día",
+        "text": "San John Henry Newman, intercede por quienes necesitan cambiar de rumbo. Enséñanos a reconocer nuestros errores y a responder con generosidad. Amén."
+      },
+      "action": "Reconoce una decisión que necesitas cambiar y da hoy un primer paso posible."
+    },
+    {
+      "day": 3,
+      "theme": "Dar pasos de conversión",
+      "title": "Dar pasos de conversión",
+      "life": {
+        "title": "Conozcamos su vida",
+        "text": "John Henry Newman nació en Londres en 1801. Fue sacerdote anglicano y una figura destacada del Movimiento de Oxford. Tras años de estudio, oración y discernimiento, fue recibido en la Iglesia católica en 1845. Se ordenó sacerdote católico, fundó el Oratorio de San Felipe Neri en Inglaterra y fue creado cardenal. León XIV lo proclamó Doctor de la Iglesia en 2025. Murió en 1890."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La Palabra de Dios ilumina nuestras decisiones y nos enseña a reconocer lo esencial."
+      },
+      "virtue": "Fidelidad",
+      "reflection": "¿Qué lugar ocupa la Palabra de Dios en mis decisiones?",
+      "intention": {
+        "title": "Intención del día",
+        "text": "Por estudiantes, docentes y personas que buscan la verdad."
+      },
+      "prayer": {
+        "title": "Oración del día",
+        "text": "San John Henry Newman, despierta en nosotros el amor por la Palabra y el deseo de buscar la verdad con humildad. Amén."
+      },
+      "action": "Lee un pasaje del Evangelio y anota una frase que ilumine tu jornada."
+    },
+    {
+      "day": 4,
+      "theme": "Caminar a la luz de Dios",
+      "title": "Caminar a la luz de Dios",
+      "life": {
+        "title": "Conozcamos su vida",
+        "text": "John Henry Newman nació en Londres en 1801. Fue sacerdote anglicano y una figura destacada del Movimiento de Oxford. Tras años de estudio, oración y discernimiento, fue recibido en la Iglesia católica en 1845. Se ordenó sacerdote católico, fundó el Oratorio de San Felipe Neri en Inglaterra y fue creado cardenal. León XIV lo proclamó Doctor de la Iglesia en 2025. Murió en 1890."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "Los dones y conocimientos adquieren sentido cuando se ponen al servicio de los demás."
+      },
+      "virtue": "Humildad",
+      "reflection": "¿Qué talento puedo poner hoy al servicio de alguien?",
+      "intention": {
+        "title": "Intención del día",
+        "text": "Por quienes ponen sus capacidades al servicio de los demás."
+      },
+      "prayer": {
+        "title": "Oración del día",
+        "text": "San John Henry Newman, ayúdanos a poner nuestras capacidades y conocimientos al servicio del bien común. Amén."
+      },
+      "action": "Realiza una acción de servicio sin esperar reconocimiento."
+    },
+    {
+      "day": 5,
+      "theme": "Unir fe y razón",
+      "title": "Unir fe y razón",
+      "life": {
+        "title": "Conozcamos su vida",
+        "text": "John Henry Newman nació en Londres en 1801. Fue sacerdote anglicano y una figura destacada del Movimiento de Oxford. Tras años de estudio, oración y discernimiento, fue recibido en la Iglesia católica en 1845. Se ordenó sacerdote católico, fundó el Oratorio de San Felipe Neri en Inglaterra y fue creado cardenal. León XIV lo proclamó Doctor de la Iglesia en 2025. Murió en 1890."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La humildad nos permite reconocer límites, aprender y pedir ayuda."
+      },
+      "virtue": "Esperanza",
+      "reflection": "¿Qué hábito debo ordenar para vivir con mayor libertad?",
+      "intention": {
+        "title": "Intención del día",
+        "text": "Por quienes necesitan ordenar su vida y encontrar paz interior."
+      },
+      "prayer": {
+        "title": "Oración del día",
+        "text": "San John Henry Newman, enséñanos a vivir con sencillez, prudencia y libertad interior. Amén."
+      },
+      "action": "Reserva un momento concreto para la oración y cúmplelo."
+    },
+    {
+      "day": 6,
+      "theme": "Buscar la comunión",
+      "title": "Buscar la comunión",
+      "life": {
+        "title": "Conozcamos su vida",
+        "text": "John Henry Newman nació en Londres en 1801. Fue sacerdote anglicano y una figura destacada del Movimiento de Oxford. Tras años de estudio, oración y discernimiento, fue recibido en la Iglesia católica en 1845. Se ordenó sacerdote católico, fundó el Oratorio de San Felipe Neri en Inglaterra y fue creado cardenal. León XIV lo proclamó Doctor de la Iglesia en 2025. Murió en 1890."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La oración sostiene nuestras decisiones y nos ayuda a vivir con mayor libertad interior."
+      },
+      "virtue": "Oración",
+      "reflection": "¿En qué situación necesito actuar con humildad?",
+      "intention": {
+        "title": "Intención del día",
+        "text": "Por quienes viven dificultades y necesitan humildad para pedir ayuda."
+      },
+      "prayer": {
+        "title": "Oración del día",
+        "text": "San John Henry Newman, acompaña a quienes atraviesan dificultades y necesitan fortaleza para perseverar. Amén."
+      },
+      "action": "Reconoce un error y, si es posible, busca repararlo con humildad."
+    },
+    {
+      "day": 7,
+      "theme": "Discernir la vocación",
+      "title": "Discernir la vocación",
+      "life": {
+        "title": "Conozcamos su vida",
+        "text": "John Henry Newman nació en Londres en 1801. Fue sacerdote anglicano y una figura destacada del Movimiento de Oxford. Tras años de estudio, oración y discernimiento, fue recibido en la Iglesia católica en 1845. Se ordenó sacerdote católico, fundó el Oratorio de San Felipe Neri en Inglaterra y fue creado cardenal. León XIV lo proclamó Doctor de la Iglesia en 2025. Murió en 1890."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La fe se hace concreta en el acompañamiento, el servicio y la misericordia."
+      },
+      "virtue": "Valentía",
+      "reflection": "¿A quién puedo acompañar con misericordia y respeto?",
+      "intention": {
+        "title": "Intención del día",
+        "text": "Por enfermos, pobres y personas que necesitan acompañamiento."
+      },
+      "prayer": {
+        "title": "Oración del día",
+        "text": "San John Henry Newman, intercede por enfermos, pobres y personas que necesitan compañía y misericordia. Amén."
+      },
+      "action": "Acompaña a alguien que necesite ser escuchado o ayudado."
+    },
+    {
+      "day": 8,
+      "theme": "Vivir con esperanza",
+      "title": "Vivir con esperanza",
+      "life": {
+        "title": "Conozcamos su vida",
+        "text": "John Henry Newman nació en Londres en 1801. Fue sacerdote anglicano y una figura destacada del Movimiento de Oxford. Tras años de estudio, oración y discernimiento, fue recibido en la Iglesia católica en 1845. Se ordenó sacerdote católico, fundó el Oratorio de San Felipe Neri en Inglaterra y fue creado cardenal. León XIV lo proclamó Doctor de la Iglesia en 2025. Murió en 1890."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La perseverancia se construye con pequeños actos de fidelidad cotidiana."
+      },
+      "virtue": "Comunión",
+      "reflection": "¿En qué aspecto de mi vida necesito perseverar?",
+      "intention": {
+        "title": "Intención del día",
+        "text": "Por quienes perseveran en una vocación o servicio difícil."
+      },
+      "prayer": {
+        "title": "Oración del día",
+        "text": "San John Henry Newman, ayúdanos a permanecer fieles en las pequeñas decisiones y responsabilidades cotidianas. Amén."
+      },
+      "action": "Retoma una responsabilidad buena que hayas dejado de lado."
+    },
+    {
+      "day": 9,
+      "theme": "Permanecer fiel",
+      "title": "Permanecer fiel",
+      "life": {
+        "title": "Conozcamos su vida",
+        "text": "John Henry Newman nació en Londres en 1801. Fue sacerdote anglicano y una figura destacada del Movimiento de Oxford. Tras años de estudio, oración y discernimiento, fue recibido en la Iglesia católica en 1845. Se ordenó sacerdote católico, fundó el Oratorio de San Felipe Neri en Inglaterra y fue creado cardenal. León XIV lo proclamó Doctor de la Iglesia en 2025. Murió en 1890."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La santidad no consiste en no haber tenido dificultades, sino en dejar que Dios transforme la vida."
+      },
+      "virtue": "Perseverancia",
+      "reflection": "¿Qué paso concreto puedo dar para vivir mi fe con mayor fidelidad?",
+      "intention": {
+        "title": "Intención del día",
+        "text": "Por la intención particular con la que realizo esta novena."
+      },
+      "prayer": {
+        "title": "Oración del día",
+        "text": "San John Henry Newman, acompáñanos en la intención que presentamos a Dios y enséñanos a traducir la oración en obras de amor. Amén."
+      },
+      "action": "Formula un compromiso concreto para continuar creciendo en la fe."
+    }
+  ],
+  "metadata": {
+    "version": "1.0",
+    "language": "es",
+    "author": "Amigos del Cielo",
+    "license": "CC BY-NC-SA 4.0",
+    "updated": "2026-12-02"
+  }
+}

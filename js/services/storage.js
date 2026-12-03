@@ -91,6 +91,40 @@ function cargarProgreso() {
         }
 
         /*
+         * Migración V1.6: recupera si la novena fue iniciada y el día
+         * de calendario desde el que comenzó, sin eliminar datos previos.
+         */
+        const diasGuardados = Array.isArray(datos.diasVisitados)
+            ? datos.diasVisitados
+            : [];
+
+        if (datos.iniciada !== true) {
+            datos.iniciada = Boolean(
+                datos.fechaInicio ||
+                diasGuardados.length > 0 ||
+                datos.completada === true
+            );
+        }
+
+        const diaInicioActual = Number(datos.diaInicio);
+        if (
+            !Number.isInteger(diaInicioActual) ||
+            diaInicioActual < 1 ||
+            diaInicioActual > 9
+        ) {
+            const diasValidos = diasGuardados
+                .map(Number)
+                .filter(dia => Number.isInteger(dia) && dia >= 1 && dia <= 9);
+
+            const diaGuardado = Number(datos.dia);
+            datos.diaInicio = diasValidos[0] || (
+                Number.isInteger(diaGuardado) && diaGuardado >= 1 && diaGuardado <= 9
+                    ? diaGuardado
+                    : 1
+            );
+        }
+
+        /*
          * Migración V1.5:
          * los registros antiguos solo conocían el estado "completada".
          * Ese estado se convierte una sola vez en la primera entrada

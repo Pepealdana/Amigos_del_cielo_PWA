@@ -1,0 +1,282 @@
+{
+  "id": "beato-fulton-j-sheen",
+  "slug": "beato-fulton-j-sheen",
+  "name": "Beato Fulton J. Sheen",
+  "title": "Arzobispo y predicador",
+  "subtitle": "Evangelizador en la radio y la televisión",
+  "category": "Beatos",
+  "image": "assets/images/santos/beato_fulton_sheen.webp",
+  "description": "Obispo estadounidense, educador y predicador, conocido por comunicar la fe cristiana a través de la radio y la televisión.",
+  "novena": {
+    "days": 9
+  },
+  "status": "published",
+  "feast": {
+    "day": 9,
+    "month": 12,
+    "text": "9 de diciembre",
+    "movable": false
+  },
+  "history": {
+    "short": "Peter John Sheen nació en El Paso, Illinois, en 1895. Fue ordenado sacerdote en 1919, enseñó durante años, fue consagrado obispo auxiliar de Nueva York en 1951 y más tarde obispo de Rochester. Su predicación en radio y televisión alcanzó a millones de personas. Murió el 9 de diciembre de 1979 y fue beatificado el 24 de septiembre de 2026.",
+    "extended": "Peter John Sheen nació en El Paso, Illinois, el 8 de mayo de 1895. Fue ordenado sacerdote el 20 de septiembre de 1919. Desarrolló una amplia labor docente y de predicación. En 1951 fue consagrado obispo auxiliar de Nueva York y en 1966 fue nombrado obispo de Rochester. Su programa televisivo Life Is Worth Living acercó temas de fe, moral y filosofía a una audiencia extensa. Murió el 9 de diciembre de 1979. Fue beatificado el 24 de septiembre de 2026."
+  },
+  "openingPrayer": "En el nombre del Padre, del Hijo y del Espíritu Santo. Amén. Beato Fulton J. Sheen, acompáñame durante estos nueve días. Ayúdame a buscar la verdad, a comunicarla con caridad y a poner mis capacidades al servicio del Evangelio. Presenta ante Dios la intención que llevo en mi corazón. Amén.",
+  "closingPrayer": "Beato Fulton J. Sheen, gracias por acompañarme durante esta novena. Intercede por educadores, predicadores, comunicadores y por todos los que anuncian el Evangelio. Ayúdanos a comunicar con verdad, claridad y caridad. Amén.",
+  "intentions": [
+    "Por educadores y estudiantes.",
+    "Por quienes anuncian el Evangelio en medios de comunicación.",
+    "Por sacerdotes y obispos.",
+    "Por quienes buscan la verdad.",
+    "Por quienes necesitan fortalecer su fe.",
+    "Por comunicadores que trabajan por la verdad.",
+    "Por la unidad de la Iglesia.",
+    "Por quienes se preparan para servir a Dios.",
+    "Por la intención particular con la que realizo esta novena."
+  ],
+  "sources": [
+    {
+      "title": "Vatican News: anuncio de la beatificación de Fulton Sheen",
+      "organization": "Vatican News",
+      "url": "https://www.vaticannews.va/en/vatican-city/news/2026-03/fulton-sheen-to-be-beatified-in-st-louis-on-24-september.html",
+      "type": "official"
+    },
+    {
+      "title": "Archbishop Fulton J. Sheen Foundation: causa y beatificación",
+      "organization": "Archbishop Fulton J. Sheen Foundation",
+      "url": "https://www.celebratesheen.com/cause/",
+      "type": "official"
+    },
+    {
+      "title": "Archbishop Fulton J. Sheen Foundation: fecha aprobada de la memoria",
+      "organization": "Archbishop Fulton J. Sheen Foundation",
+      "url": "https://www.celebratesheen.com/faq-2",
+      "type": "official"
+    }
+  ],
+  "days": [
+    {
+      "day": 1,
+      "theme": "Una inteligencia al servicio de la verdad",
+      "title": "Una inteligencia al servicio de la verdad",
+      "life": {
+        "title": "Conozcamos su vida",
+        "text": "Peter John Sheen nació en El Paso, Illinois, en 1895. Fue ordenado sacerdote en 1919, enseñó durante años, fue consagrado obispo auxiliar de Nueva York en 1951 y más tarde obispo de Rochester. Su predicación en radio y televisión alcanzó a millones de personas. Murió el 9 de diciembre de 1979 y fue beatificado el 24 de septiembre de 2026."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La búsqueda sincera puede convertirse en el comienzo de un camino nuevo cuando dejamos espacio a Dios."
+      },
+      "virtue": "Sabiduría",
+      "reflection": "¿Qué pregunta o inquietud necesito presentar hoy a Dios?",
+      "intention": {
+        "title": "Intención del día",
+        "text": "Por quienes buscan a Dios y desean comprender el sentido de su vida."
+      },
+      "prayer": {
+        "title": "Oración del día",
+        "text": "Beato Fulton J. Sheen, ayúdanos a buscar la verdad y a poner nuestra inteligencia al servicio de Dios y del prójimo."
+      },
+      "action": "Dedica unos minutos a escribir una pregunta que llevas en el corazón y preséntala a Dios."
+    },
+    {
+      "day": 2,
+      "theme": "Descubrir la vocación",
+      "title": "Descubrir la vocación",
+      "life": {
+        "title": "Conozcamos su vida",
+        "text": "Peter John Sheen nació en El Paso, Illinois, en 1895. Fue ordenado sacerdote en 1919, enseñó durante años, fue consagrado obispo auxiliar de Nueva York en 1951 y más tarde obispo de Rochester. Su predicación en radio y televisión alcanzó a millones de personas. Murió el 9 de diciembre de 1979 y fue beatificado el 24 de septiembre de 2026."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La conversión no borra nuestra historia: la transforma y nos invita a vivir de otra manera."
+      },
+      "virtue": "Discernimiento",
+      "reflection": "¿Qué cambio concreto me está invitando a realizar el Evangelio?",
+      "intention": {
+        "title": "Intención del día",
+        "text": "Por quienes atraviesan procesos de conversión y necesitan fortaleza."
+      },
+      "prayer": {
+        "title": "Oración del día",
+        "text": "Intercede por quienes necesitan descubrir con claridad el camino al que Dios los llama."
+      },
+      "action": "Reconoce una decisión que necesitas cambiar y da hoy un primer paso posible."
+    },
+    {
+      "day": 3,
+      "theme": "Formarse para anunciar el Evangelio",
+      "title": "Formarse para anunciar el Evangelio",
+      "life": {
+        "title": "Conozcamos su vida",
+        "text": "Peter John Sheen nació en El Paso, Illinois, en 1895. Fue ordenado sacerdote en 1919, enseñó durante años, fue consagrado obispo auxiliar de Nueva York en 1951 y más tarde obispo de Rochester. Su predicación en radio y televisión alcanzó a millones de personas. Murió el 9 de diciembre de 1979 y fue beatificado el 24 de septiembre de 2026."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La Palabra de Dios ilumina nuestras decisiones y nos enseña a reconocer lo esencial."
+      },
+      "virtue": "Formación",
+      "reflection": "¿Qué lugar ocupa la Palabra de Dios en mis decisiones?",
+      "intention": {
+        "title": "Intención del día",
+        "text": "Por estudiantes, docentes y personas que buscan la verdad."
+      },
+      "prayer": {
+        "title": "Oración del día",
+        "text": "Acompaña a quienes se preparan para enseñar, predicar y servir al Evangelio."
+      },
+      "action": "Lee un pasaje del Evangelio y anota una frase que ilumine tu jornada."
+    },
+    {
+      "day": 4,
+      "theme": "La enseñanza como servicio",
+      "title": "La enseñanza como servicio",
+      "life": {
+        "title": "Conozcamos su vida",
+        "text": "Peter John Sheen nació en El Paso, Illinois, en 1895. Fue ordenado sacerdote en 1919, enseñó durante años, fue consagrado obispo auxiliar de Nueva York en 1951 y más tarde obispo de Rochester. Su predicación en radio y televisión alcanzó a millones de personas. Murió el 9 de diciembre de 1979 y fue beatificado el 24 de septiembre de 2026."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "Los dones y conocimientos adquieren sentido cuando se ponen al servicio de los demás."
+      },
+      "virtue": "Enseñanza",
+      "reflection": "¿Qué talento puedo poner hoy al servicio de alguien?",
+      "intention": {
+        "title": "Intención del día",
+        "text": "Por quienes ponen sus capacidades al servicio de los demás."
+      },
+      "prayer": {
+        "title": "Oración del día",
+        "text": "Enséñanos a compartir lo que sabemos con humildad y responsabilidad."
+      },
+      "action": "Realiza una acción de servicio sin esperar reconocimiento."
+    },
+    {
+      "day": 5,
+      "theme": "Comunicar el Evangelio en los medios",
+      "title": "Comunicar el Evangelio en los medios",
+      "life": {
+        "title": "Conozcamos su vida",
+        "text": "Peter John Sheen nació en El Paso, Illinois, en 1895. Fue ordenado sacerdote en 1919, enseñó durante años, fue consagrado obispo auxiliar de Nueva York en 1951 y más tarde obispo de Rochester. Su predicación en radio y televisión alcanzó a millones de personas. Murió el 9 de diciembre de 1979 y fue beatificado el 24 de septiembre de 2026."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La humildad nos permite reconocer límites, aprender y pedir ayuda."
+      },
+      "virtue": "Creatividad",
+      "reflection": "¿Qué hábito debo ordenar para vivir con mayor libertad?",
+      "intention": {
+        "title": "Intención del día",
+        "text": "Por quienes necesitan ordenar su vida y encontrar paz interior."
+      },
+      "prayer": {
+        "title": "Oración del día",
+        "text": "Ayúdanos a utilizar los medios de comunicación para anunciar la verdad con caridad."
+      },
+      "action": "Reserva un momento concreto para la oración y cúmplelo."
+    },
+    {
+      "day": 6,
+      "theme": "La oración y la Eucaristía",
+      "title": "La oración y la Eucaristía",
+      "life": {
+        "title": "Conozcamos su vida",
+        "text": "Peter John Sheen nació en El Paso, Illinois, en 1895. Fue ordenado sacerdote en 1919, enseñó durante años, fue consagrado obispo auxiliar de Nueva York en 1951 y más tarde obispo de Rochester. Su predicación en radio y televisión alcanzó a millones de personas. Murió el 9 de diciembre de 1979 y fue beatificado el 24 de septiembre de 2026."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La oración sostiene nuestras decisiones y nos ayuda a vivir con mayor libertad interior."
+      },
+      "virtue": "Oración",
+      "reflection": "¿En qué situación necesito actuar con humildad?",
+      "intention": {
+        "title": "Intención del día",
+        "text": "Por quienes viven dificultades y necesitan humildad para pedir ayuda."
+      },
+      "prayer": {
+        "title": "Oración del día",
+        "text": "Intercede por quienes desean crecer en la oración y en el amor a la Eucaristía."
+      },
+      "action": "Reconoce un error y, si es posible, busca repararlo con humildad."
+    },
+    {
+      "day": 7,
+      "theme": "Acompañar a la Iglesia",
+      "title": "Acompañar a la Iglesia",
+      "life": {
+        "title": "Conozcamos su vida",
+        "text": "Peter John Sheen nació en El Paso, Illinois, en 1895. Fue ordenado sacerdote en 1919, enseñó durante años, fue consagrado obispo auxiliar de Nueva York en 1951 y más tarde obispo de Rochester. Su predicación en radio y televisión alcanzó a millones de personas. Murió el 9 de diciembre de 1979 y fue beatificado el 24 de septiembre de 2026."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La fe se hace concreta en el acompañamiento, el servicio y la misericordia."
+      },
+      "virtue": "Fidelidad",
+      "reflection": "¿A quién puedo acompañar con misericordia y respeto?",
+      "intention": {
+        "title": "Intención del día",
+        "text": "Por enfermos, pobres y personas que necesitan acompañamiento."
+      },
+      "prayer": {
+        "title": "Oración del día",
+        "text": "Acompaña a quienes sirven a la Iglesia y necesitan fidelidad y fortaleza."
+      },
+      "action": "Acompaña a alguien que necesite ser escuchado o ayudado."
+    },
+    {
+      "day": 8,
+      "theme": "Comunicar con claridad y caridad",
+      "title": "Comunicar con claridad y caridad",
+      "life": {
+        "title": "Conozcamos su vida",
+        "text": "Peter John Sheen nació en El Paso, Illinois, en 1895. Fue ordenado sacerdote en 1919, enseñó durante años, fue consagrado obispo auxiliar de Nueva York en 1951 y más tarde obispo de Rochester. Su predicación en radio y televisión alcanzó a millones de personas. Murió el 9 de diciembre de 1979 y fue beatificado el 24 de septiembre de 2026."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La perseverancia se construye con pequeños actos de fidelidad cotidiana."
+      },
+      "virtue": "Comunicación",
+      "reflection": "¿En qué aspecto de mi vida necesito perseverar?",
+      "intention": {
+        "title": "Intención del día",
+        "text": "Por quienes perseveran en una vocación o servicio difícil."
+      },
+      "prayer": {
+        "title": "Oración del día",
+        "text": "Enséñanos a comunicar sin herir, con claridad, respeto y esperanza."
+      },
+      "action": "Retoma una responsabilidad buena que hayas dejado de lado."
+    },
+    {
+      "day": 9,
+      "theme": "Perseverar en la misión",
+      "title": "Perseverar en la misión",
+      "life": {
+        "title": "Conozcamos su vida",
+        "text": "Peter John Sheen nació en El Paso, Illinois, en 1895. Fue ordenado sacerdote en 1919, enseñó durante años, fue consagrado obispo auxiliar de Nueva York en 1951 y más tarde obispo de Rochester. Su predicación en radio y televisión alcanzó a millones de personas. Murió el 9 de diciembre de 1979 y fue beatificado el 24 de septiembre de 2026."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La santidad no consiste en no haber tenido dificultades, sino en dejar que Dios transforme la vida."
+      },
+      "virtue": "Perseverancia",
+      "reflection": "¿Qué paso concreto puedo dar para vivir mi fe con mayor fidelidad?",
+      "intention": {
+        "title": "Intención del día",
+        "text": "Por la intención particular con la que realizo esta novena."
+      },
+      "prayer": {
+        "title": "Oración del día",
+        "text": "Intercede por nosotros para que perseveremos en la misión que Dios nos confía."
+      },
+      "action": "Formula un compromiso concreto para continuar creciendo en la fe."
+    }
+  ],
+  "metadata": {
+    "version": "1.0",
+    "language": "es",
+    "author": "Amigos del Cielo",
+    "license": "CC BY-NC-SA 4.0",
+    "updated": "2026-12-02"
+  }
+}

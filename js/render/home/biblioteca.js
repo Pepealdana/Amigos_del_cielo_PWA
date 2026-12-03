@@ -110,18 +110,10 @@ function renderBiblioteca(catalogo = []) {
         ? calcularDiasHastaBiblioteca(proxima.estado.inicio)
         : null;
 
-    const porcentaje = novenaEnCurso?.progreso
-        ? Math.min(
-            100,
-            Math.round(
-                (
-                    Array.isArray(novenaEnCurso.progreso.diasVisitados)
-                        ? novenaEnCurso.progreso.diasVisitados.length
-                        : 0
-                ) / (Number(APP_CONFIG.diasNovena) || 9) * 100
-            )
-        )
-        : 0;
+    const estadoProgresoBiblioteca = novenaEnCurso?.estado || null;
+    const porcentaje = estadoProgresoBiblioteca?.porcentaje || 0;
+    const diaContinuacionBiblioteca =
+        estadoProgresoBiblioteca?.siguienteDia || 1;
 
     return `
         <section class="library-new page-shell">
@@ -265,7 +257,7 @@ function renderBiblioteca(catalogo = []) {
                         <div class="library-continuity-content">
                             <strong>${escaparHTML(novenaEnCurso.novena.name)}</strong>
                             <span>
-                                Día ${escaparHTML(String(novenaEnCurso.progreso?.dia || 1))}
+                                Día ${escaparHTML(String(diaContinuacionBiblioteca))}
                                 de ${escaparHTML(String(APP_CONFIG.diasNovena || 9))}
                             </span>
 

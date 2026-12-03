@@ -1,0 +1,271 @@
+{
+  "id": "san-alfonso-maria-de-ligorio",
+  "slug": "san-alfonso-maria-de-ligorio",
+  "name": "San Alfonso María de Ligorio",
+  "title": "Obispo y Doctor de la Iglesia",
+  "subtitle": "Fundador de los Redentoristas",
+  "category": "Santos",
+  "image": "assets/images/santos/san_alfonso_maria_de_ligorio.webp",
+  "description": "Sacerdote, obispo, misionero y fundador. Dedicó su vida a anunciar el Evangelio a los más abandonados y a formar las conciencias desde la misericordia.",
+  "novena": {
+    "days": 9
+  },
+  "status": "published",
+  "feast": {
+    "day": 1,
+    "month": 8,
+    "text": "1 de agosto",
+    "movable": false,
+    "liturgicalRank": "Memoria"
+  },
+  "history": {
+    "short": "Alfonso María de Ligorio nació en 1696 cerca de Nápoles. Estudió derecho y se convirtió en un abogado brillante. Una derrota judicial y su servicio entre enfermos lo llevaron a discernir otra vocación. Fue ordenado sacerdote, fundó la Congregación del Santísimo Redentor, atendió especialmente a los pobres, escribió obras de teología moral y espiritualidad y fue nombrado obispo. Murió en 1787.",
+    "extended": "Alfonso María de Ligorio nació en 1696 cerca de Nápoles. Estudió derecho y se convirtió en un abogado brillante. Una derrota judicial y su servicio entre enfermos lo llevaron a discernir otra vocación. Fue ordenado sacerdote, fundó la Congregación del Santísimo Redentor, atendió especialmente a los pobres, escribió obras de teología moral y espiritualidad y fue nombrado obispo. Murió en 1787. Sacerdote, obispo, misionero y fundador. Dedicó su vida a anunciar el Evangelio a los más abandonados y a formar las conciencias desde la misericordia."
+  },
+  "openingPrayer": "En el nombre del Padre, del Hijo y del Espíritu Santo. Amén. San Alfonso María de Ligorio, acompáñame durante estos nueve días. Ayúdame a aprender de tu testimonio, a descubrir qué puede transformar Dios en mi vida y a poner mis dones al servicio de los demás. Presenta ante el Señor la intención que llevo en mi corazón. Amén.",
+  "closingPrayer": "San Alfonso María de Ligorio, gracias por acompañarme durante esta novena. Intercede por quienes buscan a Dios, por quienes necesitan fortaleza y por quienes viven dificultades. Ayúdame a traducir la oración en decisiones concretas de amor, verdad y servicio. Amén.",
+  "intentions": [
+    "Por quienes buscan a Dios y desean crecer en la fe.",
+    "Por quienes atraviesan cambios, dudas o procesos de conversión.",
+    "Por las familias y las personas que necesitan reconciliación.",
+    "Por estudiantes, docentes y quienes trabajan por la verdad.",
+    "Por sacerdotes, religiosos y laicos comprometidos con el Evangelio.",
+    "Por enfermos, pobres y personas que necesitan apoyo.",
+    "Por quienes viven soledad, incertidumbre o sufrimiento.",
+    "Por quienes sirven a la Iglesia y a sus comunidades.",
+    "Por la intención particular con la que realizo esta novena."
+  ],
+  "sources": [
+    {
+      "title": "San Alfonso María de Ligorio, obispo y doctor de la Iglesia",
+      "organization": "Estado de la Ciudad del Vaticano",
+      "url": "https://www.vaticanstate.va/es/estado-y-gobierno/notas-generales/santo-del-dia/2373-1-de-agosto-san-alfonso-maria-de-ligorio-obispo-y-doctor-de-la-iglesia.html",
+      "type": "official"
+    }
+  ],
+  "days": [
+    {
+      "day": 1,
+      "theme": "Discernir un nuevo rumbo",
+      "title": "Discernir un nuevo rumbo",
+      "life": {
+        "title": "Conozcamos su vida",
+        "text": "Alfonso María de Ligorio nació en 1696 cerca de Nápoles. Estudió derecho y se convirtió en un abogado brillante. Una derrota judicial y su servicio entre enfermos lo llevaron a discernir otra vocación. Fue ordenado sacerdote, fundó la Congregación del Santísimo Redentor, atendió especialmente a los pobres, escribió obras de teología moral y espiritualidad y fue nombrado obispo. Murió en 1787."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La búsqueda sincera puede convertirse en el comienzo de un camino nuevo cuando dejamos espacio a Dios."
+      },
+      "virtue": "Discernimiento",
+      "reflection": "¿Qué pregunta o inquietud necesito presentar hoy a Dios?",
+      "intention": {
+        "title": "Intención del día",
+        "text": "Por quienes buscan a Dios y desean comprender el sentido de su vida."
+      },
+      "prayer": {
+        "title": "Oración del día",
+        "text": "San Alfonso María de Ligorio, acompaña a quienes buscan el sentido de su vida y desean acercarse a Dios. Ayúdales a caminar con sinceridad y esperanza. Amén."
+      },
+      "action": "Dedica unos minutos a escribir una pregunta que llevas en el corazón y preséntala a Dios."
+    },
+    {
+      "day": 2,
+      "theme": "Servir a los más necesitados",
+      "title": "Servir a los más necesitados",
+      "life": {
+        "title": "Conozcamos su vida",
+        "text": "Alfonso María de Ligorio nació en 1696 cerca de Nápoles. Estudió derecho y se convirtió en un abogado brillante. Una derrota judicial y su servicio entre enfermos lo llevaron a discernir otra vocación. Fue ordenado sacerdote, fundó la Congregación del Santísimo Redentor, atendió especialmente a los pobres, escribió obras de teología moral y espiritualidad y fue nombrado obispo. Murió en 1787."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La conversión no borra nuestra historia: la transforma y nos invita a vivir de otra manera."
+      },
+      "virtue": "Caridad",
+      "reflection": "¿Qué cambio concreto me está invitando a realizar el Evangelio?",
+      "intention": {
+        "title": "Intención del día",
+        "text": "Por quienes atraviesan procesos de conversión y necesitan fortaleza."
+      },
+      "prayer": {
+        "title": "Oración del día",
+        "text": "San Alfonso María de Ligorio, intercede por quienes necesitan cambiar de rumbo. Enséñanos a reconocer nuestros errores y a responder con generosidad. Amén."
+      },
+      "action": "Reconoce una decisión que necesitas cambiar y da hoy un primer paso posible."
+    },
+    {
+      "day": 3,
+      "theme": "Responder a una vocación",
+      "title": "Responder a una vocación",
+      "life": {
+        "title": "Conozcamos su vida",
+        "text": "Alfonso María de Ligorio nació en 1696 cerca de Nápoles. Estudió derecho y se convirtió en un abogado brillante. Una derrota judicial y su servicio entre enfermos lo llevaron a discernir otra vocación. Fue ordenado sacerdote, fundó la Congregación del Santísimo Redentor, atendió especialmente a los pobres, escribió obras de teología moral y espiritualidad y fue nombrado obispo. Murió en 1787."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La Palabra de Dios ilumina nuestras decisiones y nos enseña a reconocer lo esencial."
+      },
+      "virtue": "Generosidad",
+      "reflection": "¿Qué lugar ocupa la Palabra de Dios en mis decisiones?",
+      "intention": {
+        "title": "Intención del día",
+        "text": "Por estudiantes, docentes y personas que buscan la verdad."
+      },
+      "prayer": {
+        "title": "Oración del día",
+        "text": "San Alfonso María de Ligorio, despierta en nosotros el amor por la Palabra y el deseo de buscar la verdad con humildad. Amén."
+      },
+      "action": "Lee un pasaje del Evangelio y anota una frase que ilumine tu jornada."
+    },
+    {
+      "day": 4,
+      "theme": "Formar la conciencia",
+      "title": "Formar la conciencia",
+      "life": {
+        "title": "Conozcamos su vida",
+        "text": "Alfonso María de Ligorio nació en 1696 cerca de Nápoles. Estudió derecho y se convirtió en un abogado brillante. Una derrota judicial y su servicio entre enfermos lo llevaron a discernir otra vocación. Fue ordenado sacerdote, fundó la Congregación del Santísimo Redentor, atendió especialmente a los pobres, escribió obras de teología moral y espiritualidad y fue nombrado obispo. Murió en 1787."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "Los dones y conocimientos adquieren sentido cuando se ponen al servicio de los demás."
+      },
+      "virtue": "Misericordia",
+      "reflection": "¿Qué talento puedo poner hoy al servicio de alguien?",
+      "intention": {
+        "title": "Intención del día",
+        "text": "Por quienes ponen sus capacidades al servicio de los demás."
+      },
+      "prayer": {
+        "title": "Oración del día",
+        "text": "San Alfonso María de Ligorio, ayúdanos a poner nuestras capacidades y conocimientos al servicio del bien común. Amén."
+      },
+      "action": "Realiza una acción de servicio sin esperar reconocimiento."
+    },
+    {
+      "day": 5,
+      "theme": "Vivir la oración",
+      "title": "Vivir la oración",
+      "life": {
+        "title": "Conozcamos su vida",
+        "text": "Alfonso María de Ligorio nació en 1696 cerca de Nápoles. Estudió derecho y se convirtió en un abogado brillante. Una derrota judicial y su servicio entre enfermos lo llevaron a discernir otra vocación. Fue ordenado sacerdote, fundó la Congregación del Santísimo Redentor, atendió especialmente a los pobres, escribió obras de teología moral y espiritualidad y fue nombrado obispo. Murió en 1787."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La humildad nos permite reconocer límites, aprender y pedir ayuda."
+      },
+      "virtue": "Oración",
+      "reflection": "¿Qué hábito debo ordenar para vivir con mayor libertad?",
+      "intention": {
+        "title": "Intención del día",
+        "text": "Por quienes necesitan ordenar su vida y encontrar paz interior."
+      },
+      "prayer": {
+        "title": "Oración del día",
+        "text": "San Alfonso María de Ligorio, enséñanos a vivir con sencillez, prudencia y libertad interior. Amén."
+      },
+      "action": "Reserva un momento concreto para la oración y cúmplelo."
+    },
+    {
+      "day": 6,
+      "theme": "Actuar con prudencia",
+      "title": "Actuar con prudencia",
+      "life": {
+        "title": "Conozcamos su vida",
+        "text": "Alfonso María de Ligorio nació en 1696 cerca de Nápoles. Estudió derecho y se convirtió en un abogado brillante. Una derrota judicial y su servicio entre enfermos lo llevaron a discernir otra vocación. Fue ordenado sacerdote, fundó la Congregación del Santísimo Redentor, atendió especialmente a los pobres, escribió obras de teología moral y espiritualidad y fue nombrado obispo. Murió en 1787."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La oración sostiene nuestras decisiones y nos ayuda a vivir con mayor libertad interior."
+      },
+      "virtue": "Prudencia",
+      "reflection": "¿En qué situación necesito actuar con humildad?",
+      "intention": {
+        "title": "Intención del día",
+        "text": "Por quienes viven dificultades y necesitan humildad para pedir ayuda."
+      },
+      "prayer": {
+        "title": "Oración del día",
+        "text": "San Alfonso María de Ligorio, acompaña a quienes atraviesan dificultades y necesitan fortaleza para perseverar. Amén."
+      },
+      "action": "Reconoce un error y, si es posible, busca repararlo con humildad."
+    },
+    {
+      "day": 7,
+      "theme": "Acompañar desde la misericordia",
+      "title": "Acompañar desde la misericordia",
+      "life": {
+        "title": "Conozcamos su vida",
+        "text": "Alfonso María de Ligorio nació en 1696 cerca de Nápoles. Estudió derecho y se convirtió en un abogado brillante. Una derrota judicial y su servicio entre enfermos lo llevaron a discernir otra vocación. Fue ordenado sacerdote, fundó la Congregación del Santísimo Redentor, atendió especialmente a los pobres, escribió obras de teología moral y espiritualidad y fue nombrado obispo. Murió en 1787."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La fe se hace concreta en el acompañamiento, el servicio y la misericordia."
+      },
+      "virtue": "Acompañamiento",
+      "reflection": "¿A quién puedo acompañar con misericordia y respeto?",
+      "intention": {
+        "title": "Intención del día",
+        "text": "Por enfermos, pobres y personas que necesitan acompañamiento."
+      },
+      "prayer": {
+        "title": "Oración del día",
+        "text": "San Alfonso María de Ligorio, intercede por enfermos, pobres y personas que necesitan compañía y misericordia. Amén."
+      },
+      "action": "Acompaña a alguien que necesite ser escuchado o ayudado."
+    },
+    {
+      "day": 8,
+      "theme": "Confiar en María",
+      "title": "Confiar en María",
+      "life": {
+        "title": "Conozcamos su vida",
+        "text": "Alfonso María de Ligorio nació en 1696 cerca de Nápoles. Estudió derecho y se convirtió en un abogado brillante. Una derrota judicial y su servicio entre enfermos lo llevaron a discernir otra vocación. Fue ordenado sacerdote, fundó la Congregación del Santísimo Redentor, atendió especialmente a los pobres, escribió obras de teología moral y espiritualidad y fue nombrado obispo. Murió en 1787."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La perseverancia se construye con pequeños actos de fidelidad cotidiana."
+      },
+      "virtue": "Confianza",
+      "reflection": "¿En qué aspecto de mi vida necesito perseverar?",
+      "intention": {
+        "title": "Intención del día",
+        "text": "Por quienes perseveran en una vocación o servicio difícil."
+      },
+      "prayer": {
+        "title": "Oración del día",
+        "text": "San Alfonso María de Ligorio, ayúdanos a permanecer fieles en las pequeñas decisiones y responsabilidades cotidianas. Amén."
+      },
+      "action": "Retoma una responsabilidad buena que hayas dejado de lado."
+    },
+    {
+      "day": 9,
+      "theme": "Poner los dones al servicio",
+      "title": "Poner los dones al servicio",
+      "life": {
+        "title": "Conozcamos su vida",
+        "text": "Alfonso María de Ligorio nació en 1696 cerca de Nápoles. Estudió derecho y se convirtió en un abogado brillante. Una derrota judicial y su servicio entre enfermos lo llevaron a discernir otra vocación. Fue ordenado sacerdote, fundó la Congregación del Santísimo Redentor, atendió especialmente a los pobres, escribió obras de teología moral y espiritualidad y fue nombrado obispo. Murió en 1787."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La santidad no consiste en no haber tenido dificultades, sino en dejar que Dios transforme la vida."
+      },
+      "virtue": "Entrega",
+      "reflection": "¿Qué paso concreto puedo dar para vivir mi fe con mayor fidelidad?",
+      "intention": {
+        "title": "Intención del día",
+        "text": "Por la intención particular con la que realizo esta novena."
+      },
+      "prayer": {
+        "title": "Oración del día",
+        "text": "San Alfonso María de Ligorio, acompáñanos en la intención que presentamos a Dios y enséñanos a traducir la oración en obras de amor. Amén."
+      },
+      "action": "Formula un compromiso concreto para continuar creciendo en la fe."
+    }
+  ],
+  "metadata": {
+    "version": "1.0",
+    "language": "es",
+    "author": "Amigos del Cielo",
+    "license": "CC BY-NC-SA 4.0",
+    "updated": "2026-12-02"
+  }
+}

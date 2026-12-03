@@ -1,15 +1,30 @@
 /* ==========================================
-   PROGRESS SERVICE — V1.5
+   PROGRESS SERVICE — V1.6
    Amigos del Cielo
 ========================================== */
 
 /*
- * Dominio de progreso de novenas.
- *
- * Regla central:
- * abrir/visitar un día NO lo marca como rezado.
- * Solo marcarDiaRezado() modifica los días rezados.
+ * Fuente única de verdad para el estado de las novenas.
+ * Abrir un día no lo marca como rezado: solo marcarDiaRezado().
  */
+
+function obtenerTotalDiasProgreso(novenaId = null) {
+    if (novenaId && state.novenaActual?.id === novenaId) {
+        const configurados = Number(state.novenaActual?.novena?.days);
+        const disponibles = Array.isArray(state.novenaActual?.days)
+            ? state.novenaActual.days.length
+            : 0;
+
+        if (Number.isInteger(configurados) && configurados > 0) {
+            return configurados;
+        }
+        if (disponibles > 0) {
+            return disponibles;
+        }
+    }
+
+    return Number(APP_CONFIG.diasNovena) || 9;
+}
 
 function obtenerDiasRezado(novenaId) {
     const progreso = state.progreso?.[novenaId];
@@ -18,6 +33,7 @@ function obtenerDiasRezado(novenaId) {
         return [];
     }
 
+    const totalDias = obtenerTotalDiasProgreso(novenaId);
     const fuente = Array.isArray(progreso.diasVisitados)
         ? progreso.diasVisitados
         : Array.isArray(progreso.completados)
@@ -27,20 +43,95 @@ function obtenerDiasRezado(novenaId) {
     return [...new Set(
         fuente
             .map(Number)
-            .filter(dia => Number.isInteger(dia) && dia >= 1)
+            .filter(dia =>
+                Number.isInteger(dia) &&
+                dia >= 1 &&
+                dia <= totalDias
+            )
     )].sort((a, b) => a - b);
 }
 
-function obtenerTotalDiasProgreso(novenaId = null) {
-    if (
-        novenaId &&
-        state.novenaActual?.id === novenaId &&
-        typeof obtenerTotalDiasNovena === "function"
-    ) {
-        return obtenerTotalDiasNovena();
-    }
+function obtenerEstadoProgresoNovena(novenaId) {
+    const registro = state.progreso?.[novenaId];
+    const totalDias = obtenerTotalDiasProgreso(novenaId);
+    const diasRezado = obtenerDiasRezado(novenaId);
+    const diasCompletos = Array.from(
+        { length: totalDias },
+        (_, indice) => indice + 1
+    );
 
-    return Number(APP_CONFIG.diasNovena) || 9;
+    const todosLosDiasRezados = diasCompletos.every(
+        dia => diasRezado.includes(dia)
+    );
+
+    const completada =
+        registro?.completada === true ||
+        todosLosDiasRezados;
+
+    const iniciada = Boolean(
+        registro?.iniciada === true ||
+        registro?.fechaInicio ||
+        diasRezado.length > 0 ||
+        completada
+    );
+
+    const diaInicioGuardado = Number(registro?.diaInicio);
+    const diaInicioInferido = diasRezado.length
+        ? diasRezado[0]
+        : Number(registro?.dia);
+
+    const diaInicio =
+        Number.isInteger(diaInicioGuardado) &&
+        diaInicioGuardado >= 1 &&
+        diaInicioGuardado <= totalDias
+            ? diaInicioGuardado
+            : (
+                Number.isInteger(diaInicioInferido) &&
+                diaInicioInferido >= 1 &&
+                diaInicioInferido <= totalDias
+                    ? diaInicioInferido
+                    : 1
+            );
+
+    /*
+     * Si la novena comenzó durante el calendario litúrgico en el día 6,
+     * la continuidad sigue 6,7,8,9,1... y no salta de inmediato al día 1.
+     */
+    const ordenDias = [
+        ...Array.from(
+            { length: totalDias - diaInicio + 1 },
+            (_, indice) => diaInicio + indice
+        ),
+        ...Array.from(
+            { length: diaInicio - 1 },
+            (_, indice) => indice + 1
+        )
+    ];
+
+    const siguienteDia = completada
+        ? totalDias
+        : (
+            iniciada
+                ? (ordenDias.find(dia => !diasRezado.includes(dia)) || diaInicio)
+                : 1
+        );
+
+    return {
+        novenaId,
+        iniciada,
+        completada,
+        totalDias,
+        diaInicio,
+        diasRezado,
+        cantidadRezada: diasRezado.length,
+        siguienteDia,
+        porcentaje: completada
+            ? 100
+            : Math.min(
+                100,
+                Math.round((diasRezado.length / totalDias) * 100)
+            )
+    };
 }
 
 function normalizarRegistroProgreso(novenaId) {
@@ -48,12 +139,14 @@ function normalizarRegistroProgreso(novenaId) {
         return null;
     }
 
-    const anterior = state.progreso[novenaId];
+    const anterior = state.progreso?.[novenaId];
 
     if (!anterior || typeof anterior !== "object") {
         return {
             dia: 0,
+            diaInicio: 1,
             diasVisitados: [],
+            iniciada: false,
             completada: false,
             fecha: null,
             fechaInicio: null,
@@ -62,9 +155,30 @@ function normalizarRegistroProgreso(novenaId) {
         };
     }
 
+    const diasVisitados = obtenerDiasRezado(novenaId);
+    const diaInicioActual = Number(anterior.diaInicio);
+    const diaGuardado = Number(anterior.dia);
+
+    const diaInicio =
+        Number.isInteger(diaInicioActual) &&
+        diaInicioActual >= 1 &&
+        diaInicioActual <= obtenerTotalDiasProgreso(novenaId)
+            ? diaInicioActual
+            : (
+                diasVisitados[0] ||
+                (
+                    Number.isInteger(diaGuardado) &&
+                    diaGuardado >= 1 &&
+                    diaGuardado <= obtenerTotalDiasProgreso(novenaId)
+                        ? diaGuardado
+                        : 1
+                )
+            );
+
     return {
         ...anterior,
-        diasVisitados: obtenerDiasRezado(novenaId),
+        diasVisitados,
+        diaInicio,
         historialCompletaciones: Array.isArray(anterior.historialCompletaciones)
             ? anterior.historialCompletaciones
             : []
@@ -80,6 +194,47 @@ function guardarRegistroProgreso(novenaId, registro) {
     state.ultimaNovenaId = novenaId;
 
     return guardarProgreso();
+}
+
+function iniciarProgresoNovena(novenaId, diaInicial = 1) {
+    if (!novenaId) {
+        return false;
+    }
+
+    const anterior = normalizarRegistroProgreso(novenaId);
+    const estadoAnterior = obtenerEstadoProgresoNovena(novenaId);
+
+    if (estadoAnterior.completada) {
+        return false;
+    }
+
+    if (estadoAnterior.iniciada) {
+        return true;
+    }
+
+    const totalDias = obtenerTotalDiasProgreso(novenaId);
+    const numeroDia = Number(diaInicial);
+
+    const diaValido =
+        Number.isInteger(numeroDia) &&
+        numeroDia >= 1 &&
+        numeroDia <= totalDias
+            ? numeroDia
+            : 1;
+
+    const ahora = new Date().toISOString();
+
+    return guardarRegistroProgreso(novenaId, {
+        ...anterior,
+        dia: diaValido,
+        diaInicio: diaValido,
+        diasVisitados: [],
+        iniciada: true,
+        completada: false,
+        fecha: ahora,
+        fechaInicio: ahora,
+        fechaFinalizacion: null
+    });
 }
 
 function marcarDiaRezado(novenaId, dia) {
@@ -106,19 +261,42 @@ function marcarDiaRezado(novenaId, dia) {
         diasVisitados.sort((a, b) => a - b);
     }
 
-    const completada = diasVisitados.length >= totalDias;
+    const completada = Array.from(
+        { length: totalDias },
+        (_, indice) => indice + 1
+    ).every(diaRequerido => diasVisitados.includes(diaRequerido));
+
+    const ordenDias = [
+        ...Array.from(
+            { length: totalDias - anterior.diaInicio + 1 },
+            (_, indice) => anterior.diaInicio + indice
+        ),
+        ...Array.from(
+            { length: anterior.diaInicio - 1 },
+            (_, indice) => indice + 1
+        )
+    ];
+
+    const siguienteDia = completada
+        ? totalDias
+        : (
+            ordenDias.find(item => !diasVisitados.includes(item)) ||
+            anterior.diaInicio
+        );
 
     const ahora = new Date().toISOString();
 
     const registro = {
         ...anterior,
-        dia: numeroDia,
+        dia: siguienteDia,
+        diaInicio: anterior.diaInicio,
         diasVisitados,
+        iniciada: true,
         completada,
         fecha: ahora,
         fechaInicio: anterior.fechaInicio || ahora,
         fechaFinalizacion: completada
-            ? (anterior.fechaFinalizacion || new Date().toISOString())
+            ? (anterior.fechaFinalizacion || ahora)
             : null
     };
 
@@ -127,6 +305,7 @@ function marcarDiaRezado(novenaId, dia) {
     return {
         ok: guardado,
         dia: numeroDia,
+        siguienteDia,
         diasVisitados,
         totalDias,
         completada
@@ -134,60 +313,43 @@ function marcarDiaRezado(novenaId, dia) {
 }
 
 function estaDiaRezado(novenaId, dia) {
-    const numeroDia = Number(dia);
-
-    return obtenerDiasRezado(novenaId).includes(numeroDia);
+    return obtenerDiasRezado(novenaId).includes(Number(dia));
 }
 
 function obtenerDiaContinuacion(novenaId) {
-    if (!novenaId) {
-        return 1;
-    }
-
-    const totalDias = obtenerTotalDiasProgreso(novenaId);
-    const diasRezado = new Set(obtenerDiasRezado(novenaId));
-
-    if (diasRezado.size >= totalDias) {
-        return totalDias;
-    }
-
-    for (let dia = 1; dia <= totalDias; dia += 1) {
-        if (!diasRezado.has(dia)) {
-            return dia;
-        }
-    }
-
-    return totalDias;
+    return obtenerEstadoProgresoNovena(novenaId).siguienteDia;
 }
 
 function obtenerProgreso(novenaId) {
-    const totalDias = obtenerTotalDiasProgreso(novenaId);
-    const diasRezado = obtenerDiasRezado(novenaId);
+    const estado = obtenerEstadoProgresoNovena(novenaId);
 
     return {
         novenaId,
-        diasRezado,
-        totalDias,
-        cantidadRezada: diasRezado.length,
-        completada: diasRezado.length >= totalDias,
-        siguienteDia: obtenerDiaContinuacion(novenaId)
+        diasRezado: estado.diasRezado,
+        totalDias: estado.totalDias,
+        cantidadRezada: estado.cantidadRezada,
+        iniciada: estado.iniciada,
+        completada: estado.completada,
+        siguienteDia: estado.siguienteDia,
+        porcentaje: estado.porcentaje
     };
 }
 
-function obtenerNovenasEnCurso(catalogo = state.catalogo) {
+function obtenerNovenasConProgreso(catalogo = state.catalogo) {
     if (!Array.isArray(catalogo)) {
         return [];
     }
 
-    return catalogo.filter(item => {
-        const progreso = state.progreso?.[item?.id];
-        return (
-            item?.id &&
-            progreso &&
-            !progreso.completada &&
-            obtenerDiasRezado(item.id).length > 0
-        );
-    });
+    return catalogo.filter(item =>
+        item?.id &&
+        obtenerEstadoProgresoNovena(item.id).iniciada
+    );
+}
+
+function obtenerNovenasEnCurso(catalogo = state.catalogo) {
+    return obtenerNovenasConProgreso(catalogo).filter(item =>
+        !obtenerEstadoProgresoNovena(item.id).completada
+    );
 }
 
 function obtenerHistorialCompletaciones(novenaId) {
@@ -197,13 +359,34 @@ function obtenerHistorialCompletaciones(novenaId) {
         return [];
     }
 
-    return Array.isArray(progreso.historialCompletaciones)
+    const historial = Array.isArray(progreso.historialCompletaciones)
         ? progreso.historialCompletaciones.filter(item =>
             item &&
             typeof item === "object" &&
             item.fechaFinalizacion
         )
         : [];
+
+    /*
+     * Repara solo la lectura de registros antiguos: si los nueve días
+     * existen pero nunca se escribió historial, se expone una entrada
+     * derivada. El almacenamiento no se modifica durante el render.
+     */
+    if (!historial.length && obtenerEstadoProgresoNovena(novenaId).completada) {
+        const fecha =
+            progreso.fechaFinalizacion ||
+            progreso.fecha ||
+            progreso.fechaInicio;
+
+        if (fecha) {
+            return [{
+                fechaInicio: progreso.fechaInicio || fecha,
+                fechaFinalizacion: fecha
+            }];
+        }
+    }
+
+    return historial;
 }
 
 function obtenerUltimaCompletacion(novenaId) {
@@ -228,7 +411,10 @@ function registrarCompletacion(novenaId, fechaFinalizacion = new Date().toISOStr
     }
 
     const anterior = normalizarRegistroProgreso(novenaId);
-    const historial = [...obtenerHistorialCompletaciones(novenaId)];
+    const historialGuardado = state.progreso?.[novenaId]?.historialCompletaciones;
+    const historial = Array.isArray(historialGuardado)
+        ? [...historialGuardado]
+        : [];
     const ultima = historial[historial.length - 1];
 
     if (ultima?.fechaFinalizacion === fechaFinalizacion) {
@@ -242,6 +428,8 @@ function registrarCompletacion(novenaId, fechaFinalizacion = new Date().toISOStr
 
     return guardarRegistroProgreso(novenaId, {
         ...anterior,
+        iniciada: true,
+        completada: true,
         historialCompletaciones: historial
     });
 }
@@ -251,7 +439,10 @@ function obtenerNovenasTerminadas(catalogo = state.catalogo) {
         return [];
     }
 
-    return catalogo.filter(item => tieneCaminoRecorrido(item?.id));
+    return catalogo.filter(item =>
+        item?.id &&
+        obtenerEstadoProgresoNovena(item.id).completada
+    );
 }
 
 function abandonarNovena(novenaId) {
@@ -268,7 +459,9 @@ function abandonarNovena(novenaId) {
     return guardarRegistroProgreso(novenaId, {
         ...anterior,
         dia: 0,
+        diaInicio: 1,
         diasVisitados: [],
+        iniciada: false,
         completada: false,
         fecha: null,
         fechaInicio: null,
@@ -286,8 +479,10 @@ function reiniciarNovena(novenaId) {
 
     return guardarRegistroProgreso(novenaId, {
         ...anterior,
-        dia: 0,
+        dia: 1,
+        diaInicio: 1,
         diasVisitados: [],
+        iniciada: true,
         completada: false,
         fecha: ahora,
         fechaInicio: ahora,
@@ -295,28 +490,23 @@ function reiniciarNovena(novenaId) {
     });
 }
 
-/*
- * Finalizar solo es válido cuando todos los días fueron marcados.
- * No permite convertir una visita al último día en una oración registrada.
- */
 function finalizarNovena(novenaId) {
-    if (!novenaId) {
-        return false;
-    }
-
-    const progreso = obtenerProgreso(novenaId);
-
-    if (!progreso.completada) {
+    if (
+        !novenaId ||
+        !obtenerEstadoProgresoNovena(novenaId).completada
+    ) {
         return false;
     }
 
     const anterior = normalizarRegistroProgreso(novenaId);
-    const fechaFinalizacion = anterior.fechaFinalizacion || new Date().toISOString();
+    const fechaFinalizacion =
+        anterior.fechaFinalizacion ||
+        new Date().toISOString();
 
     const guardado = guardarRegistroProgreso(novenaId, {
         ...anterior,
-        dia: progreso.totalDias,
-        diasVisitados: progreso.diasRezado,
+        dia: obtenerTotalDiasProgreso(novenaId),
+        iniciada: true,
         completada: true,
         fecha: fechaFinalizacion,
         fechaFinalizacion
