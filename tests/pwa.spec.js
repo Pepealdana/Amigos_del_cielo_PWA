@@ -319,6 +319,48 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         await expect(menu).toHaveAttribute("aria-hidden", "true");
     });
 
+    test("el menú móvil mantiene grupos compactos y permite desplazamiento vertical", async ({ page }) => {
+        await page.setViewportSize({ width: 390, height: 640 });
+        await page.goto("/");
+        await page.locator("#btn-menu").click();
+
+        const menu = page.locator("#side-menu");
+        await expect(menu).toHaveAttribute("aria-hidden", "false");
+
+        const metrics = await menu.evaluate(element => {
+            const style = getComputedStyle(element);
+            const groups = [...element.querySelectorAll(".menu-group")];
+            const firstButton = groups[0]?.querySelector("button");
+            return {
+                overflowY: style.overflowY,
+                height: element.clientHeight,
+                scrollHeight: element.scrollHeight,
+                groupPadding: groups[0] ? parseFloat(getComputedStyle(groups[0]).paddingTop) : null,
+                buttonHeight: firstButton?.getBoundingClientRect().height ?? null
+            };
+        });
+
+        expect(metrics.overflowY).toBe("auto");
+        expect(metrics.groupPadding).toBeLessThanOrEqual(4);
+        expect(metrics.buttonHeight).toBeLessThanOrEqual(40);
+        await menu.locator("#menu-acerca").scrollIntoViewIfNeeded();
+        await expect(menu.locator("#menu-acerca")).toBeInViewport();
+    });
+
+    test("el menú evita títulos redundantes y conserva accesos inferiores", async ({ page }) => {
+        await page.setViewportSize({ width: 390, height: 640 });
+        await page.goto("/");
+        await page.locator("#btn-menu").click();
+
+        const menu = page.locator("#side-menu");
+        await expect(menu.locator("#menu-inicio").locator("xpath=..").locator(".menu-group-title")).toBeHidden();
+        await expect(menu.locator("#menu-camino").locator("xpath=..").locator(".menu-group-title")).toHaveText("SEGUIMIENTO");
+
+        const acerca = menu.locator("#menu-acerca");
+        await acerca.scrollIntoViewIfNeeded();
+        await expect(acerca).toBeInViewport();
+    });
+
     test("el menú devuelve el foco al control que lo abrió al cerrarse con Escape", async ({ page }) => {
         // Mantener la prueba dentro del breakpoint con botón de apertura.
         await page.setViewportSize({ width: 900, height: 800 });

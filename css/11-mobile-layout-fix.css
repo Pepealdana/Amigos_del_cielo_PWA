@@ -1,0 +1,125 @@
+/* V1.9.1 — correcciones explícitas de distribución móvil.
+   Esta hoja se carga después de los estilos visuales anteriores. */
+@media (max-width: 640px) {
+    .adc-reader-toolbar .adc-reader-toolbar-main {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: stretch !important;
+        gap: .45rem !important;
+    }
+
+    .adc-reader-toolbar .adc-reader-toolbar-actions {
+        display: grid !important;
+        grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+        align-items: stretch !important;
+        width: 100% !important;
+        gap: .35rem !important;
+    }
+
+    .adc-reader-toolbar .adc-reader-toolbar-actions > button,
+    .adc-reader-toolbar .adc-reader-toolbar-actions > button:first-child {
+        grid-column: auto !important;
+        width: 100% !important;
+        min-width: 0 !important;
+        min-height: 56px !important;
+        margin: 0 !important;
+        padding: .35rem .15rem !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        white-space: normal !important;
+        overflow-wrap: anywhere !important;
+        text-align: center !important;
+        line-height: 1.15 !important;
+        font-size: clamp(.62rem, 2.55vw, .76rem) !important;
+    }
+
+    .adc-reader-toolbar .adc-reader-help {
+        margin-top: .45rem !important;
+    }
+
+    /* Menú compacto, con scroll vertical real para dispositivos bajos. */
+    .side-menu {
+        display: flex !important;
+        flex-direction: column !important;
+        height: 100dvh !important;
+        max-height: 100dvh !important;
+        overflow-x: hidden !important;
+        overflow-y: auto !important;
+        overscroll-behavior-y: contain !important;
+        -webkit-overflow-scrolling: touch !important;
+        padding: .45rem .8rem calc(.45rem + env(safe-area-inset-bottom)) !important;
+    }
+
+    .side-menu .menu-header {
+        flex: 0 0 auto !important;
+        padding: .35rem 2.7rem .55rem 0 !important;
+        margin: 0 0 .2rem !important;
+    }
+
+    .side-menu .menu-logo {
+        width: 44px !important;
+        height: 44px !important;
+        margin: 0 0 .3rem !important;
+    }
+
+    .side-menu .menu-header h2 {
+        margin: .2rem 0 .08rem !important;
+        font-size: 1.08rem !important;
+        line-height: 1.2 !important;
+    }
+
+    .side-menu .menu-header p {
+        margin: 0 !important;
+        font-size: .76rem !important;
+        line-height: 1.3 !important;
+    }
+
+    .side-menu .menu-group {
+        display: flex !important;
+        flex: 0 0 auto !important;
+        flex-direction: column !important;
+        align-items: stretch !important;
+        justify-content: flex-start !important;
+        gap: .08rem !important;
+        margin: 0 0 .18rem !important;
+        padding: .18rem 0 !important;
+    }
+
+    .side-menu .menu-group + .menu-group {
+        margin-top: 0 !important;
+    }
+
+    .side-menu .menu-group-title {
+        display: block !important;
+        margin: 0 0 .08rem .3rem !important;
+        padding: 0 !important;
+        font-size: .66rem !important;
+        line-height: 1.15 !important;
+        letter-spacing: .08em !important;
+    }
+
+    .side-menu .menu-group button {
+        flex: 0 0 auto !important;
+        min-height: 36px !important;
+        height: auto !important;
+        margin: 0 !important;
+        padding: .32rem .55rem !important;
+        font-size: .9rem !important;
+        line-height: 1.2 !important;
+    }
+
+    .side-menu > .menu-close-button {
+        position: absolute !important;
+        z-index: 5 !important;
+        top: .45rem !important;
+        right: .55rem !important;
+    }
+}
+
+/* Los grupos de un solo acceso no necesitan un título que repita el botón. */
+@media (max-width: 640px) {
+    .side-menu .menu-group:has(> button:only-of-type) > .menu-group-title {
+        display: none !important;
+    }
+}
