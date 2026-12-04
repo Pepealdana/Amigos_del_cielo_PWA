@@ -88,10 +88,23 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
     });
 
 
-    test("continúa desde el siguiente día pendiente cuando una novena empieza tarde en el calendario", async ({ page }) => {
+    test("un día abierto por enlace directo establece el inicio al marcarlo como rezado", async ({ page }) => {
         await page.goto("/?ruta=dia&novena=san-jose&dia=6");
 
+        // Abrir un día no debe iniciar la novena ni marcarlo como rezado.
+        const progresoAntes = await page.evaluate(() =>
+            JSON.parse(localStorage.getItem("adc-progress") || "{}")
+        );
+        expect(progresoAntes["san-jose"]).toBeUndefined();
+
         await page.getByRole("button", { name: "Marcar día como rezado" }).click();
+
+        const progresoDespues = await page.evaluate(() =>
+            JSON.parse(localStorage.getItem("adc-progress") || "{}")
+        );
+        expect(progresoDespues["san-jose"].iniciada).toBe(true);
+        expect(progresoDespues["san-jose"].diaInicio).toBe(6);
+        expect(progresoDespues["san-jose"].diasVisitados).toEqual([6]);
         await page.locator('[data-route="inicio"]').click();
 
         const tarjeta = page.locator(".continue-card").filter({

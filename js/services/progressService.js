@@ -253,7 +253,16 @@ function marcarDiaRezado(novenaId, dia) {
         return { ok: false, reason: "DAY_INVALID" };
     }
 
+    // El primer marcado explícito desde un deep link establece el día de inicio.
+    // Abrir el día no inicia la novena; esta acción sí lo hace.
+    const estadoPrevio = obtenerEstadoProgresoNovena(novenaId);
     const anterior = normalizarRegistroProgreso(novenaId);
+
+    if (!estadoPrevio.iniciada) {
+        anterior.dia = numeroDia;
+        anterior.diaInicio = numeroDia;
+    }
+
     const diasVisitados = [...anterior.diasVisitados];
 
     if (!diasVisitados.includes(numeroDia)) {
