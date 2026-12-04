@@ -41,13 +41,23 @@
                 ? stored.lastReading
                 : null;
             const lastDay = Number(last?.day);
+            const validLastReading = typeof last?.id === "string" && last.id.length <= 180 &&
+                Number.isInteger(lastDay) && lastDay >= 1 && lastDay <= 9;
+
+            // Persistir la limpieza evita que datos inválidos reaparezcan en futuras sesiones.
+            if (last && !validLastReading) {
+                try {
+                    localStorage.setItem(STORAGE_KEY, JSON.stringify({ ...stored, lastReading: null }));
+                } catch (error) {
+                    console.warn("No fue posible limpiar la última lectura inválida:", error);
+                }
+            }
 
             return {
                 scale: Number.isFinite(scale) ? Math.min(1.25, Math.max(0.9, scale)) : DEFAULTS.scale,
                 paragraphSpacing: stored.paragraphSpacing === true,
                 prayerMode: stored.prayerMode === true,
-                lastReading: typeof last?.id === "string" && last.id.length <= 180 &&
-                    Number.isInteger(lastDay) && lastDay >= 1 && lastDay <= 9
+                lastReading: validLastReading
                     ? {
                         id: last.id,
                         day: lastDay,
