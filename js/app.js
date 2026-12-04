@@ -362,6 +362,14 @@ function registrarEventos() {
 
     );
 
+    registrarEvento("menu-santos", () => navegar("santos"));
+    registrarEvento("menu-beatos", () => navegar("beatos"));
+    registrarEvento("menu-maria", () => navegar("maria"));
+    registrarEvento("menu-novenas", () => navegar("novenas"));
+    registrarEvento("menu-devociones", () => navegar("devociones"));
+    registrarEvento("menu-favoritas", () => navegar("favoritas"));
+    registrarEvento("menu-progreso", () => navegar("progreso"));
+
     registrarEvento(
 
         "menu-camino",
@@ -489,7 +497,14 @@ let elementoConFocoAntesDelMenu = null;
 
 function actualizarEstadoMenu(abierto) {
     const boton = document.getElementById("btn-menu");
+    const menu = document.getElementById("side-menu");
+
     boton?.setAttribute("aria-expanded", String(abierto));
+
+    if (menu) {
+        menu.setAttribute("aria-hidden", String(!abierto));
+        menu.inert = !abierto;
+    }
 }
 
 function alternarMenu() {
