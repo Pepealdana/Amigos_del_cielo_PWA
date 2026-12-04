@@ -145,8 +145,8 @@
     color: #fff;
 }
 
-#view .home.adc-reading-spaced p,
-#view .home.adc-reading-spaced li {
+body.adc-reading-spaced #view .home p,
+body.adc-reading-spaced #view .home li {
     margin-bottom: 1.25em;
     line-height: 1.85;
 }
