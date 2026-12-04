@@ -104,7 +104,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         ).toBeVisible();
     });
 
-    test("recupera como completada una novena antigua con los nueve días registrados", async ({ page }) => {
+    test("oculta del inicio las novenas completadas y conserva las activas", async ({ page }) => {
         await page.addInitScript(() => {
             localStorage.setItem("adc-progress", JSON.stringify({
                 "santa-teresita-de-lisieux": {
@@ -115,22 +115,34 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
                     fechaInicio: "2026-10-01T12:00:00.000Z",
                     fecha: "2026-10-09T12:00:00.000Z",
                     historialCompletaciones: []
+                },
+                "san-jose": {
+                    dia: 6,
+                    diaInicio: 1,
+                    diasVisitados: [1, 2, 3, 4, 5],
+                    iniciada: true,
+                    completada: false,
+                    fechaInicio: "2026-12-01T12:00:00.000Z",
+                    fecha: "2026-12-03T12:00:00.000Z",
+                    historialCompletaciones: []
                 }
             }));
         });
 
         await page.goto("/");
 
-        const tarjeta = page.locator(".continue-card").filter({
-            hasText: "Santa Teresita de Lisieux"
-        });
-
-        await expect(tarjeta).toContainText("Novena completada");
+        const lista = page.locator(".continue-list");
         await expect(
-            tarjeta.getByRole("button", { name: "Volver a rezar" })
+            lista.locator(".continue-card").filter({ hasText: "Santa Teresita de Lisieux" })
+        ).toHaveCount(0);
+
+        const activa = lista.locator(".continue-card").filter({
+            hasText: "San José"
+        });
+        await expect(activa).toContainText("Siguiente: día 6 de 9");
+        await expect(
+            activa.getByRole("button", { name: "Continuar" })
         ).toBeVisible();
-        await expect(tarjeta.locator(".progress-fill"))
-            .toHaveAttribute("style", /width:100%/);
     });
 
     test("funciona sin conexión después de preparar el App Shell", async ({

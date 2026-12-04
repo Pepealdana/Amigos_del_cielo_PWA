@@ -211,7 +211,7 @@ function obtenerProgresoPrincipal(catalogo = [], progreso = {}) {
             estado: obtenerEstadoProgresoNovena(novena?.id),
             fecha: new Date(progreso[novena?.id]?.fecha || 0).getTime()
         }))
-        .filter(item => item.novena?.id && item.estado.iniciada)
+        .filter(item => item.novena?.id && item.estado.iniciada && !item.estado.completada)
         .sort((a, b) => {
             if (a.estado.completada !== b.estado.completada) {
                 return a.estado.completada ? 1 : -1;
@@ -283,8 +283,8 @@ function renderInicio(catalogo = [], progreso = {}) {
             progreso
         );
 
-    const novenasConProgreso = typeof obtenerNovenasConProgreso === "function"
-        ? obtenerNovenasConProgreso(catalogo)
+    const novenasConProgreso = typeof obtenerNovenasEnCurso === "function"
+        ? obtenerNovenasEnCurso(catalogo)
             .map(novena => ({
                 novena,
                 progreso: progreso?.[novena.id] || {},
