@@ -24,12 +24,38 @@
     function readPreferences() {
         try {
             const stored = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+            const scale = Number(stored.scale);
+            const rawPositions = stored.positions && typeof stored.positions === "object"
+                ? stored.positions
+                : {};
+            const positions = {};
+
+            Object.entries(rawPositions).forEach(([key, value]) => {
+                const position = Number(value);
+                if (key.length <= 180 && Number.isFinite(position) && position >= 0 && position <= 10000000) {
+                    positions[key] = Math.round(position);
+                }
+            });
+
+            const last = stored.lastReading && typeof stored.lastReading === "object"
+                ? stored.lastReading
+                : null;
+            const lastDay = Number(last?.day);
+
             return {
-                ...DEFAULTS,
-                ...stored,
-                positions: stored.positions && typeof stored.positions === "object"
-                    ? stored.positions
-                    : {}
+                scale: Number.isFinite(scale) ? Math.min(1.25, Math.max(0.9, scale)) : DEFAULTS.scale,
+                paragraphSpacing: stored.paragraphSpacing === true,
+                prayerMode: stored.prayerMode === true,
+                lastReading: typeof last?.id === "string" && last.id.length <= 180 &&
+                    Number.isInteger(lastDay) && lastDay >= 1 && lastDay <= 99
+                    ? {
+                        id: last.id,
+                        day: lastDay,
+                        title: typeof last.title === "string" ? last.title.slice(0, 180) : "Tu novena",
+                        updatedAt: typeof last.updatedAt === "string" ? last.updatedAt : null
+                    }
+                    : null,
+                positions
             };
         } catch {
             return { ...DEFAULTS, positions: {} };
