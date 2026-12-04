@@ -1,0 +1,137 @@
+/* ==========================================
+   V1.9 — NAVEGACIÓN Y ORIENTACIÓN
+========================================== */
+
+/* Menú lateral accesible y desplazable en móviles pequeños. */
+.side-menu {
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: thin;
+}
+
+.side-menu[aria-hidden="true"] {
+    pointer-events: none;
+}
+
+.side-menu .menu-group button {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: .75rem;
+    min-height: 44px;
+    line-height: 1.35;
+    text-wrap: pretty;
+}
+
+.side-menu .menu-group button.is-current {
+    background: rgba(44, 93, 131, .10);
+    color: var(--color-primary);
+    font-weight: 750;
+    box-shadow: inset 3px 0 0 var(--color-accent, #caa45d);
+}
+
+.side-menu .menu-group button:focus-visible,
+#btn-menu:focus-visible,
+#btn-header-settings:focus-visible,
+.bottom-nav-item:focus-visible {
+    outline: 3px solid var(--color-secondary, #7fb2d6);
+    outline-offset: 3px;
+}
+
+.side-menu .menu-group button:focus-visible {
+    background: rgba(44, 93, 131, .12);
+}
+
+.bottom-nav {
+    padding-bottom: calc(.45rem + env(safe-area-inset-bottom));
+}
+
+.bottom-nav-item {
+    min-width: 0;
+    min-height: 58px;
+    gap: .28rem;
+    white-space: nowrap;
+}
+
+.bottom-nav-item > span:last-child {
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.header-top {
+    grid-template-columns: 44px minmax(0, 1fr) 44px;
+}
+
+.header-brand {
+    min-width: 0;
+}
+
+.header-brand-name,
+.header-brand-subtitle {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+@media (max-width: 360px) {
+    .header-top {
+        gap: .25rem;
+        padding-inline: .55rem;
+        grid-template-columns: 40px minmax(0, 1fr) 40px;
+    }
+
+    .header-brand {
+        gap: .4rem;
+    }
+
+    .header-brand .app-logo {
+        width: 34px;
+        height: 34px;
+        flex-basis: 34px;
+    }
+
+    .header-brand-name {
+        font-size: .88rem;
+    }
+
+    .header-brand-subtitle {
+        font-size: .65rem;
+    }
+
+    .bottom-nav {
+        gap: 0;
+        padding-inline: .25rem;
+    }
+
+    .bottom-nav-item {
+        padding-inline: .1rem;
+        font-size: .67rem;
+    }
+}
+
+@media (min-width: 700px) {
+    .side-menu {
+        scrollbar-gutter: stable;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .side-menu,
+    .side-menu *,
+    .bottom-nav,
+    .bottom-nav * {
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+        animation-duration: .01ms !important;
+    }
+}
+
+body.dark .side-menu .menu-group button.is-current {
+    background: rgba(127, 178, 214, .15);
+    color: #c4e2f5;
+}

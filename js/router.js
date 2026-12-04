@@ -400,39 +400,53 @@ function navegar(
    NAVEGACIÓN INFERIOR
 ========================================== */
 
+function obtenerRutaNavegacionPrincipal(ruta) {
+    if (["favoritas", "progreso"].includes(ruta)) {
+        return "camino";
+    }
+
+    if (["todos", "beatos", "maria", "novenas", "devociones"].includes(ruta)) {
+        return "biblioteca";
+    }
+
+    return ruta;
+}
+
 function actualizarNavegacionInferior(ruta) {
+    const rutaPrincipal = obtenerRutaNavegacionPrincipal(ruta);
 
-    document
-        .querySelectorAll(".bottom-nav-item")
-        .forEach(boton => {
+    document.querySelectorAll(".bottom-nav-item").forEach(boton => {
+        const activo = boton.dataset.route === rutaPrincipal;
 
-            const rutaNavegacion =
-                ruta === "favoritas" || ruta === "progreso"
-                    ? "camino"
-                    : ["todos", "beatos", "maria", "novenas", "devociones"].includes(ruta)
-                        ? "biblioteca"
-                        : ruta;
+        boton.classList.toggle("active", activo);
 
-            const activo =
-                boton.dataset.route === rutaNavegacion;
+        if (activo) {
+            boton.setAttribute("aria-current", "page");
+        } else {
+            boton.removeAttribute("aria-current");
+        }
+    });
 
-            boton.classList.toggle(
-                "active",
-                activo
-            );
+    document.querySelectorAll("[data-menu-route]").forEach(boton => {
+        const activo = boton.dataset.menuRoute === ruta;
 
-            if (activo) {
-                boton.setAttribute(
-                    "aria-current",
-                    "page"
-                );
-            } else {
-                boton.removeAttribute(
-                    "aria-current"
-                );
-            }
+        boton.classList.toggle("is-current", activo);
 
-        });
+        if (activo) {
+            boton.setAttribute("aria-current", "page");
+        } else {
+            boton.removeAttribute("aria-current");
+        }
+    });
+
+    const botonConfiguracion = document.getElementById("btn-header-settings");
+    if (botonConfiguracion) {
+        if (ruta === "configuracion") {
+            botonConfiguracion.setAttribute("aria-current", "page");
+        } else {
+            botonConfiguracion.removeAttribute("aria-current");
+        }
+    }
 }
 
 /* ==========================================

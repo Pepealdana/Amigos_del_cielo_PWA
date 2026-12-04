@@ -350,7 +350,7 @@ function registrarEventos() {
 
         "menu-inicio",
 
-        () => navegar("inicio")
+        () => navegarDesdeMenu("inicio")
 
     );
 
@@ -358,15 +358,23 @@ function registrarEventos() {
 
         "menu-biblioteca",
 
-        () => navegar("biblioteca")
+        () => navegarDesdeMenu("biblioteca")
 
     );
+
+    registrarEvento("menu-santos", () => navegarDesdeMenu("santos"));
+    registrarEvento("menu-beatos", () => navegarDesdeMenu("beatos"));
+    registrarEvento("menu-maria", () => navegarDesdeMenu("maria"));
+    registrarEvento("menu-novenas", () => navegarDesdeMenu("novenas"));
+    registrarEvento("menu-devociones", () => navegarDesdeMenu("devociones"));
+    registrarEvento("menu-favoritas", () => navegarDesdeMenu("favoritas"));
+    registrarEvento("menu-progreso", () => navegarDesdeMenu("progreso"));
 
     registrarEvento(
 
         "menu-camino",
 
-        () => navegar("camino")
+        () => navegarDesdeMenu("camino")
 
     );
 
@@ -374,7 +382,7 @@ function registrarEventos() {
 
         "menu-configuracion",
 
-        () => navegar("configuracion")
+        () => navegarDesdeMenu("configuracion")
 
     );
 
@@ -417,7 +425,7 @@ function registrarEventos() {
 
         "menu-participa",
 
-        () => navegar("participa")
+        () => navegarDesdeMenu("participa")
 
     );
 
@@ -425,7 +433,7 @@ function registrarEventos() {
 
         "menu-acerca",
 
-        () => navegar("acerca")
+        () => navegarDesdeMenu("acerca")
 
     );
 
@@ -485,11 +493,24 @@ function registrarEvento(
    MENÚ LATERAL
 ========================================== */
 
+function navegarDesdeMenu(ruta) {
+    cerrarMenu();
+    navegar(ruta);
+}
+
+
 let elementoConFocoAntesDelMenu = null;
 
 function actualizarEstadoMenu(abierto) {
     const boton = document.getElementById("btn-menu");
+    const menu = document.getElementById("side-menu");
+
     boton?.setAttribute("aria-expanded", String(abierto));
+
+    if (menu) {
+        menu.setAttribute("aria-hidden", String(!abierto));
+        menu.inert = !abierto;
+    }
 }
 
 function alternarMenu() {

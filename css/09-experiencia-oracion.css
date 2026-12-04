@@ -252,16 +252,21 @@ body.dark.adc-prayer-mode #view .home h3 {
     .adc-reader-toolbar-actions {
         width: 100%;
         display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    .adc-reader-toolbar-actions button:first-child {
-        grid-column: 1 / -1;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: .4rem;
     }
 
     .adc-reader-toolbar-actions button {
         min-width: 0;
-        padding-inline: .45rem;
+        min-height: 58px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: .45rem .25rem;
+        text-align: center;
+        line-height: 1.2;
+        font-size: clamp(.68rem, 2.8vw, .82rem);
+        overflow-wrap: anywhere;
     }
 
     .adc-recent-reading {

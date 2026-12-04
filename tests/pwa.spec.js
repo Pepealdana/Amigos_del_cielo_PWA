@@ -105,7 +105,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         expect(progresoDespues["san-jose"].iniciada).toBe(true);
         expect(progresoDespues["san-jose"].diaInicio).toBe(6);
         expect(progresoDespues["san-jose"].diasVisitados).toEqual([6]);
-        await page.locator('[data-route="inicio"]').click();
+        await page.locator(".bottom-nav [data-route=\"inicio\"]").click();
 
         const tarjeta = page.locator(".continue-card").filter({
             hasText: "San José"
@@ -299,6 +299,58 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         ).not.toContainText(
             "Error iniciando la aplicación"
         );
+    });
+
+
+    test("el menú lateral ofrece accesos directos y refleja la sección activa", async ({ page }) => {
+        // El menú es permanente a partir de 901 px; validar aquí el panel desplegable.
+        await page.setViewportSize({ width: 900, height: 800 });
+        await page.goto("/");
+        await page.locator("#btn-menu").click();
+
+        const menu = page.locator("#side-menu");
+        await expect(menu).toHaveAttribute("aria-hidden", "false");
+        await expect(menu.getByRole("button", { name: "Advocaciones marianas" })).toBeVisible();
+
+        await menu.getByRole("button", { name: "Novenas", exact: true }).click();
+        await expect(page).toHaveURL(/[?&]ruta=novenas(?:&|$)/);
+        await expect(page.locator("#menu-novenas")).toHaveAttribute("aria-current", "page");
+        await expect(page.locator(".bottom-nav [data-route=\"biblioteca\"]")).toHaveAttribute("aria-current", "page");
+        await expect(menu).toHaveAttribute("aria-hidden", "true");
+    });
+
+    test("el menú devuelve el foco al control que lo abrió al cerrarse con Escape", async ({ page }) => {
+        // Mantener la prueba dentro del breakpoint con botón de apertura.
+        await page.setViewportSize({ width: 900, height: 800 });
+        await page.goto("/");
+        const trigger = page.locator("#btn-menu");
+        await trigger.click();
+
+        const menu = page.locator("#side-menu");
+        await expect(menu).toHaveAttribute("aria-hidden", "false");
+        await page.keyboard.press("Escape");
+
+        await expect(menu).toHaveAttribute("aria-hidden", "true");
+        await expect(trigger).toHaveAttribute("aria-expanded", "false");
+        await expect(trigger).toBeFocused();
+    });
+
+    test("la navegación inferior mantiene una sola sección principal activa", async ({ page }) => {
+        await page.goto("/?ruta=beatos");
+        await expect(page.locator(".bottom-nav [data-route=\"biblioteca\"]")).toHaveAttribute("aria-current", "page");
+        await expect(page.locator(".bottom-nav [data-route=\"inicio\"]")).not.toHaveAttribute("aria-current", "page");
+        await page.goto("/?ruta=progreso");
+        await expect(page.locator(".bottom-nav [data-route=\"camino\"]")).toHaveAttribute("aria-current", "page");
+        await expect(page.locator(".bottom-nav [data-route=\"biblioteca\"]")).not.toHaveAttribute("aria-current", "page");
+    });
+
+    test("el encabezado usa solo tres controles alineados en su rejilla", async ({ page }) => {
+        await page.goto("/");
+        await expect(page.locator(".header-top > *")).toHaveCount(3);
+        const columnas = await page.locator(".header-top").evaluate(el =>
+            getComputedStyle(el).gridTemplateColumns
+        );
+        expect(columnas.split(" ").length).toBe(3);
     });
 
 });

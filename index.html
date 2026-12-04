@@ -82,6 +82,7 @@
 
     <link rel="stylesheet" href="css/08-visual-v15.css">
     <link rel="stylesheet" href="css/09-experiencia-oracion.css">
+    <link rel="stylesheet" href="css/10-navegacion-v19.css">
 </head>
 
 <body>
@@ -115,7 +116,9 @@
     <nav
         id="side-menu"
         class="side-menu"
-        aria-label="Navegación principal">
+        aria-label="Menú principal"
+        aria-hidden="true"
+        inert>
 
         <button
             id="menu-close"
@@ -142,7 +145,7 @@
 
             <p class="menu-group-title">Inicio</p>
 
-            <button id="menu-inicio" type="button">
+            <button id="menu-inicio" type="button" data-menu-route="inicio">
                 Inicio
             </button>
 
@@ -152,8 +155,23 @@
 
             <p class="menu-group-title">Explorar</p>
 
-            <button id="menu-biblioteca" type="button">
+            <button id="menu-biblioteca" type="button" data-menu-route="biblioteca">
                 Biblioteca
+            </button>
+            <button id="menu-santos" type="button" data-menu-route="santos">
+                Santos
+            </button>
+            <button id="menu-beatos" type="button" data-menu-route="beatos">
+                Beatos
+            </button>
+            <button id="menu-maria" type="button" data-menu-route="maria">
+                Advocaciones marianas
+            </button>
+            <button id="menu-novenas" type="button" data-menu-route="novenas">
+                Novenas
+            </button>
+            <button id="menu-devociones" type="button" data-menu-route="devociones">
+                Devociones
             </button>
 
         </div>
@@ -162,8 +180,14 @@
 
             <p class="menu-group-title">Mi camino</p>
 
-            <button id="menu-camino" type="button">
+            <button id="menu-camino" type="button" data-menu-route="camino">
                 Mi camino
+            </button>
+            <button id="menu-favoritas" type="button" data-menu-route="favoritas">
+                Mis favoritos
+            </button>
+            <button id="menu-progreso" type="button" data-menu-route="progreso">
+                Progreso de novenas
             </button>
 
         </div>
@@ -252,10 +276,6 @@
                     </svg>
                 </button>
 
-                <span
-                    class="header-spacer"
-                    aria-hidden="true">
-                </span>
 
             </div>
 
