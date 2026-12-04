@@ -484,7 +484,9 @@ function renderInicio(catalogo = [], progreso = {}) {
                     <ul class="calendar-agenda-list">
                         ${agendaNovenas.map(({ novena, estado, diasParaInicio }) => {
                             const mensaje = estado.estado === "en-curso"
-                                ? `En curso · Día ${estado.dia} de 9`
+                                ? (estado.dia === 1
+                                    ? "Comienza hoy"
+                                    : `En curso · Día ${estado.dia} de 9`)
                                 : diasParaInicio === 0
                                     ? "Comienza hoy"
                                     : `Comienza en ${diasParaInicio} ${diasParaInicio === 1 ? "día" : "días"}`;
