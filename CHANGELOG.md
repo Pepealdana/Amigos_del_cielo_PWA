@@ -8,7 +8,8 @@
 - Se refuerzan estados de foco, controles táctiles, contraste y adaptación móvil; se respeta la preferencia de movimiento reducido.
 - Se mantienen los datos personales en el dispositivo, sin cuentas ni sincronización remota.
 - Se construyen los controles de lectura con nodos DOM y `textContent`, evitando insertar cadenas HTML dinámicas.
-- Service Worker: v351.
+- Se validan los datos recuperados de `localStorage` y se limitan tamaño, escala y posiciones guardadas.
+- Service Worker: v352.
 
 ## [1.7.1] — Gestión del progreso de novenas
 
