@@ -76,7 +76,11 @@
     }
 
     .side-menu .menu-group {
+        display: flex !important;
         flex: 0 0 auto !important;
+        flex-direction: column !important;
+        align-items: stretch !important;
+        justify-content: flex-start !important;
         gap: .08rem !important;
         margin: 0 0 .18rem !important;
         padding: .18rem 0 !important;
@@ -87,6 +91,7 @@
     }
 
     .side-menu .menu-group-title {
+        display: block !important;
         margin: 0 0 .08rem .3rem !important;
         padding: 0 !important;
         font-size: .66rem !important;
@@ -109,5 +114,12 @@
         z-index: 5 !important;
         top: .45rem !important;
         right: .55rem !important;
+    }
+}
+
+/* Los grupos de un solo acceso no necesitan un título que repita el botón. */
+@media (max-width: 640px) {
+    .side-menu .menu-group:has(> button:only-of-type) > .menu-group-title {
+        display: none !important;
     }
 }
