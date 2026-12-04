@@ -135,6 +135,46 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         ]);
     });
 
+    test("exporta una copia desde Configuración", async ({ page }) => {
+        await page.goto("/?ruta=configuracion");
+        await expect(page.getByRole("button", { name: "Exportar copia" })).toBeVisible();
+        const descarga = page.waitForEvent("download");
+        await page.getByRole("button", { name: "Exportar copia" }).click();
+        const archivo = await descarga;
+        expect(archivo.suggestedFilename()).toMatch(/^amigos-del-cielo-respaldo-.*\.json$/);
+    });
+
+    test("permite importar y combinar una copia válida desde Configuración", async ({ page }) => {
+        await page.goto("/?ruta=configuracion");
+        const contenido = await page.evaluate(() => {
+            const copia = crearRespaldo();
+            copia.data.favorites = ["san-jose"];
+            copia.data.progress = {
+                "san-jose": {
+                    dia: 2, diaInicio: 1, diasVisitados: [1],
+                    iniciada: true, completada: false,
+                    fechaInicio: "2026-12-01T12:00:00.000Z",
+                    fecha: "2026-12-02T12:00:00.000Z",
+                    historialCompletaciones: []
+                }
+            };
+            return JSON.stringify(copia);
+        });
+        await page.locator("#backup-file").setInputFiles({
+            name: "respaldo-prueba.json",
+            mimeType: "application/json",
+            buffer: Buffer.from(contenido)
+        });
+        await expect(page.getByRole("button", { name: "Combinar datos" })).toBeVisible();
+        await page.getByRole("button", { name: "Combinar datos" }).click();
+        await expect.poll(() => page.evaluate(() =>
+            JSON.parse(localStorage.getItem("adc-favorites") || "[]")
+        )).toContain("san-jose");
+        await expect.poll(() => page.evaluate(() =>
+            JSON.parse(localStorage.getItem("adc-progress") || "{}")["san-jose"]?.diasVisitados
+        )).toEqual([1]);
+    });
+
     test("rechaza copias incompatibles sin modificar el almacenamiento", async ({ page }) => {
         await page.goto("/");
         const resultado = await page.evaluate(() => {
