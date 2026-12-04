@@ -7,7 +7,8 @@
 - Se añade configuración de modo oración y espaciado, además de una opción para restablecer las preferencias.
 - Se refuerzan estados de foco, controles táctiles, contraste y adaptación móvil; se respeta la preferencia de movimiento reducido.
 - Se mantienen los datos personales en el dispositivo, sin cuentas ni sincronización remota.
-- Service Worker: v350.
+- Se construyen los controles de lectura con nodos DOM y `textContent`, evitando insertar cadenas HTML dinámicas.
+- Service Worker: v351.
 
 ## [1.7.1] — Gestión del progreso de novenas
 
