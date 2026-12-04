@@ -1249,7 +1249,8 @@
       "image": "assets/images/santos/nuestra_senora_del_rocio.webp",
       "feast": {
         "text": "Lunes de Pentecostés",
-        "movable": true
+        "movable": true,
+        "type": "lunes-pentecostes"
       },
       "prayerStructure": {
         "type": "standard-novena",
