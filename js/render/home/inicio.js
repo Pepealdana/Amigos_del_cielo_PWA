@@ -145,16 +145,18 @@ function obtenerNovenaEnProgresoActiva(catalogo = [], progreso = {}) {
  * Solo considera contenidos de la categoría santos cuya
  * festividad corresponde al día actual.
  */
-function obtenerSantoDelDia(catalogo = []) {
+function obtenerCelebracionesDelDia(catalogo = [], fecha = obtenerFechaActual()) {
     if (!Array.isArray(catalogo)) {
-        return null;
+        return [];
     }
 
-    const santosHoy = catalogo
+    return catalogo
         .filter(item => {
-            const categoria = String(item?.category || "").toLowerCase();
-            const esSanto = categoria === "santos" || categoria === "santo";
-            return esSanto && esHoyLaFestividad(item.feast);
+            const estado = obtenerDiaProgramadoNovena(item?.feast, fecha);
+            return estado?.fin instanceof Date &&
+                estado.fin.getFullYear() === fecha.getFullYear() &&
+                estado.fin.getMonth() === fecha.getMonth() &&
+                estado.fin.getDate() === fecha.getDate();
         })
         .sort((a, b) => {
             const prioridadA = obtenerPrioridadLiturgica(a);
@@ -168,7 +170,40 @@ function obtenerSantoDelDia(catalogo = []) {
                 .localeCompare(String(b.name || ""), "es");
         });
 
-    return santosHoy[0] || null;
+    return [];
+}
+
+function obtenerSantoDelDia(catalogo = []) {
+    return obtenerCelebracionesDelDia(catalogo)[0] || null;
+}
+
+function obtenerNovenasCalendarioProximas(catalogo = [], fecha = obtenerFechaActual(), ventanaDias = 8) {
+    if (!Array.isArray(catalogo)) {
+        return [];
+    }
+
+    return catalogo
+        .map(novena => {
+            const estado = obtenerDiaProgramadoNovena(novena?.feast, fecha);
+            if (!estado) return null;
+
+            const diasParaInicio = diferenciaDiasCalendario(fecha, estado.inicio);
+            if (estado.estado !== "en-curso" &&
+                (diasParaInicio < 0 || diasParaInicio > ventanaDias)) {
+                return null;
+            }
+
+            return { novena, estado, diasParaInicio };
+        })
+        .filter(Boolean)
+        .sort((a, b) => {
+            if (a.estado.estado !== b.estado.estado) {
+                return a.estado.estado === "en-curso" ? -1 : 1;
+            }
+            return a.estado.inicio - b.estado.inicio ||
+                obtenerPrioridadLiturgica(b.novena) - obtenerPrioridadLiturgica(a.novena) ||
+                String(a.novena.name || "").localeCompare(String(b.novena.name || ""), "es");
+        });
 }
 
 function obtenerContenidoPrincipalInicio(catalogo = [], progreso = {}) {
@@ -177,7 +212,7 @@ function obtenerContenidoPrincipalInicio(catalogo = [], progreso = {}) {
     if (santoDelDia) {
         return {
             novena: santoDelDia,
-            tipo: "santo-del-dia"
+            tipo: "celebracion-del-dia"
         };
     }
 
@@ -261,8 +296,8 @@ function obtenerMensajeCalendario(novena) {
 }
 
 function obtenerTituloPrincipal(tipo) {
-    if (tipo === "santo-del-dia") {
-        return "Santo del día";
+    if (tipo === "celebracion-del-dia") {
+        return "Celebración de hoy";
     }
 
     if (tipo === "novena-en-curso") {
@@ -380,19 +415,14 @@ function renderInicio(catalogo = [], progreso = {}) {
                     </div>
             `;
 
-    const esSantoDelDia = principal.tipo === "santo-del-dia";
-    const tieneNovenaPrincipal = (catalogo || [])
-        .some(item => item?.id === santo.id && Array.isArray(item?.days) && item.days.length > 0);
-    const mostrarPerfilSanto = esSantoDelDia && !tieneNovenaPrincipal && !continuidad;
+    const esCelebracionDelDia = principal.tipo === "celebracion-del-dia";
+    const mostrarPerfilSanto = false;
 
-    const accionPrincipal = esSantoDelDia && !tieneNovenaPrincipal
-        ? "open-profile"
-        : "open-novena";
+    const accionPrincipal = "open-novena";
+    const textoBoton = esCelebracionDelDia ? "Rezar esta novena" : "Abrir novena";
 
-    const textoBoton =
-        esSantoDelDia && !tieneNovenaPrincipal
-            ? "Conocer al santo"
-            : "Abrir novena";
+    const celebracionesHoy = obtenerCelebracionesDelDia(catalogo);
+    const agendaNovenas = obtenerNovenasCalendarioProximas(catalogo);
 
     return `
 
@@ -432,6 +462,50 @@ function renderInicio(catalogo = [], progreso = {}) {
                     ${textoBoton}
                 </button>
 
+            </section>
+
+            ${celebracionesHoy.length > 1 ? `
+                <section class="calendar-agenda" aria-labelledby="today-feasts-title">
+                    <h2 id="today-feasts-title">Otras celebraciones de hoy</h2>
+                    <ul class="calendar-agenda-list">
+                        ${celebracionesHoy.slice(1).map(item => `
+                            <li>
+                                <span>${escaparHTML(item.name)}</span>
+                                <span class="calendar-agenda-category">${escaparHTML(item.category || "Celebración")}</span>
+                                <button type="button" class="btn btn-secondary" data-action="open-novena" data-id="${escaparHTML(item.id)}">Abrir</button>
+                            </li>
+                        `).join("")}
+                    </ul>
+                </section>
+            ` : ""}
+
+            <section class="calendar-agenda" aria-labelledby="upcoming-novenas-title">
+                <h2 id="upcoming-novenas-title">Novenas próximas</h2>
+                ${agendaNovenas.length ? `
+                    <ul class="calendar-agenda-list">
+                        ${agendaNovenas.map(({ novena, estado, diasParaInicio }) => {
+                            const mensaje = estado.estado === "en-curso"
+                                ? `En curso · Día ${estado.dia} de 9`
+                                : diasParaInicio === 0
+                                    ? "Comienza hoy"
+                                    : `Comienza en ${diasParaInicio} ${diasParaInicio === 1 ? "día" : "días"}`;
+                            const fechaInicio = formatearFechaLiturgica({
+                                day: estado.inicio.getDate(),
+                                month: estado.inicio.getMonth() + 1
+                            });
+                            const fechaFin = formatearFechaLiturgica(novena.feast);
+                            return `
+                                <li>
+                                    <div class="calendar-agenda-content">
+                                        <strong>${escaparHTML(novena.name)}</strong>
+                                        <span>${escaparHTML(mensaje)} · ${escaparHTML(fechaInicio)} – ${escaparHTML(fechaFin)}</span>
+                                    </div>
+                                    <button type="button" class="btn btn-secondary" data-action="open-novena" data-id="${escaparHTML(novena.id)}">${estado.estado === "en-curso" ? "Continuar" : "Comenzar"}</button>
+                                </li>
+                            `;
+                        }).join("")}
+                    </ul>
+                ` : "<p>No hay novenas que comiencen en los próximos ocho días.</p>"}
             </section>
 
             <section
