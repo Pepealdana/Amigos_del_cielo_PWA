@@ -25,7 +25,7 @@ La aplicación está diseñada para:
 
 ## Alcance actual
 
-**Versión actual: 1.7.0**
+**Versión actual: 1.7.1**
 
 La versión 1.5.0 consolida la experiencia de descubrimiento y continuidad: Mi Camino, exploración por virtudes e intenciones, descubrimiento variable del catálogo y adaptación responsive para pantallas móviles.
 

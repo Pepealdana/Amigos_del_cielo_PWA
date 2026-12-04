@@ -1,3 +1,12 @@
+## [1.7.1] — Gestión del progreso de novenas
+
+- «Mi progreso» separa novenas en curso, pausadas e historial completado.
+- Se incorpora pausa y reanudación conservando los días marcados.
+- Las novenas pausadas ya no aparecen en «Continuar» en Inicio.
+- Reiniciar una novena inicia una nueva sesión y conserva el historial previo.
+- Se añade cobertura E2E de los estados de progreso.
+- Service Worker: v349.
+
 ## [1.7.0] — Copias de seguridad locales
 
 - Se añade exportación de datos personales a JSON versionado.

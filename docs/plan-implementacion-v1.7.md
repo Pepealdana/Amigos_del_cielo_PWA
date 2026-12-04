@@ -10,9 +10,9 @@ Este documento prepara los diez frentes de mejora. No significa que las diez fun
 ## Estado de ejecución — 4 de diciembre de 2026
 
 - **Etapa 0: cerrada.** Corregida la semántica de inicio desde deep link; E2E, validación, seguridad, Lighthouse, CodeQL y Pages aprobaron en el commit `74fecbba`.
-- **V1.7 — copias de seguridad: implementadas.** Exportación JSON, validación de esquema, combinación y reemplazo; publicada en `1.7.0`, Service Worker `v348`.
-- **V1.7 — gestión de novenas: pendiente.** Separar activas/completadas y completar pausa/reanudación sin pérdida de días.
-- Las pruebas adicionales de exportación/importación están en validación E2E en el commit `3362a100`.
+- **V1.7 — copias de seguridad: implementadas y verificadas.** Exportación, validación, combinación y reemplazo con pruebas E2E. Exportación JSON, validación de esquema, combinación y reemplazo; publicada en `1.7.0`, Service Worker `v348`.
+- **V1.7 — gestión de novenas: implementada.** «Mi progreso» separa activas, pausadas e historial; pausa/reanudación conservan los días rezados. Separar activas/completadas y completar pausa/reanudación sin pérdida de días.
+- Las pruebas de exportación/importación y de pausa de novenas se ejecutaron en GitHub Actions; la validación de pausa requirió ajustar el selector de prueba al contenedor de sección.
 
 
 
