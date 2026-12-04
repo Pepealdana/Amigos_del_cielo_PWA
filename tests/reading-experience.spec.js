@@ -24,6 +24,29 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
         await expect(page.locator(".adc-reader-toolbar")).toBeVisible();
     });
 
+    test("distribuye los cuatro controles de lectura en una fila en móvil", async ({ page }) => {
+        await page.setViewportSize({ width: 390, height: 844 });
+        await page.goto("/?ruta=dia&novena=san-jose&dia=2");
+
+        const actions = page.locator(".adc-reader-toolbar-actions");
+        await expect(actions).toBeVisible();
+
+        const layout = await actions.evaluate(element => {
+            const style = getComputedStyle(element);
+            const buttons = [...element.querySelectorAll("button")];
+            const boxes = buttons.map(button => button.getBoundingClientRect());
+            return {
+                columns: style.gridTemplateColumns.split(" ").length,
+                rows: boxes.map(box => Math.round(box.top)),
+                widths: boxes.map(box => Math.round(box.width))
+            };
+        });
+
+        expect(layout.columns).toBe(4);
+        expect(new Set(layout.rows).size).toBe(1);
+        expect(layout.widths.every(width => width > 0)).toBe(true);
+    });
+
     test("permite administrar preferencias desde Configuración", async ({ page }) => {
         await page.goto("/?ruta=configuracion");
         const panel = page.locator("[data-adc-reading-settings]");
