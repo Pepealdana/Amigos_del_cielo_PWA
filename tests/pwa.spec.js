@@ -220,8 +220,14 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         await expect(page.getByRole("heading", { name: "En pausa" })).toBeVisible();
         const activa = page.locator(".continue-card").filter({ hasText: "San José" });
         await activa.getByRole("button", { name: "Pausar" }).click();
-        await expect(page.locator("#progress-pausadas")).toContainText("San José");
-        await expect(page.locator("#progress-activas")).not.toContainText("San José");
+        const grupoPausadas = page.locator(".progress-group").filter({
+            has: page.locator("#progress-pausadas")
+        });
+        const grupoActivas = page.locator(".progress-group").filter({
+            has: page.locator("#progress-activas")
+        });
+        await expect(grupoPausadas).toContainText("San José");
+        await expect(grupoActivas).not.toContainText("San José");
         const registro = await page.evaluate(() => JSON.parse(localStorage.getItem("adc-progress"))["san-jose"]);
         expect(registro.diasVisitados).toEqual([1, 2]);
         expect(registro.pausada).toBe(true);

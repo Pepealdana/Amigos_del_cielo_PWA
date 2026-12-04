@@ -526,6 +526,8 @@ function reiniciarNovena(novenaId) {
         diasVisitados: [],
         iniciada: true,
         completada: false,
+        pausada: false,
+        fechaPausa: null,
         fecha: ahora,
         fechaInicio: ahora,
         fechaFinalizacion: null
