@@ -6,7 +6,8 @@
 - Se ofrecen restauración combinada y reemplazo explícito.
 - La escritura intenta revertirse si falla el almacenamiento local.
 - No se añade backend ni sincronización remota.
-- Service Worker: v347.
+- Se incorpora `backupService.js` al App Shell para que la gestión de copias esté disponible también sin conexión.
+- Service Worker: v348.
 
 ## [1.5.0] — Descubrimiento, Mi Camino y experiencia móvil
 
