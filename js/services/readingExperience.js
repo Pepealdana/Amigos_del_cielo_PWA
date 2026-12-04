@@ -91,38 +91,92 @@
         }));
     }
 
-    function toolbarMarkup() {
-        return `
-            <section class="adc-reader-toolbar" aria-label="Herramientas de lectura">
-                <div class="adc-reader-toolbar-main">
-                    <span class="adc-reader-toolbar-label">Lectura</span>
-                    <div class="adc-reader-toolbar-actions">
-                        <button type="button" data-adc-reader="focus" aria-pressed="${preferences.prayerMode}" aria-label="${preferences.prayerMode ? "Salir del modo oración" : "Activar modo oración"}">
-                            ${preferences.prayerMode ? "Salir del modo oración" : "Modo oración"}
-                        </button>
-                        <button type="button" data-adc-reader="smaller" aria-label="Reducir tamaño del texto" title="Reducir texto">A−</button>
-                        <button type="button" data-adc-reader="larger" aria-label="Aumentar tamaño del texto" title="Aumentar texto">A+</button>
-                        <button type="button" data-adc-reader="spacing" aria-pressed="${preferences.paragraphSpacing}" aria-label="Alternar espacio entre párrafos">
-                            ${preferences.paragraphSpacing ? "Espaciado amplio" : "Espaciado normal"}
-                        </button>
-                    </div>
-                </div>
-                <p class="adc-reader-help" aria-live="polite">Tus preferencias y la posición de lectura se guardan en este dispositivo.</p>
-            </section>
-        `;
+    function createReaderButton(action, text, label, pressed) {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.dataset.adcReader = action;
+        button.textContent = text;
+        button.setAttribute("aria-label", label);
+        if (typeof pressed === "boolean") {
+            button.setAttribute("aria-pressed", String(pressed));
+        }
+        return button;
     }
 
     function addReaderToolbar(reading) {
         const home = document.querySelector("#view .home");
         if (!home || home.querySelector("[data-adc-reader-toolbar]")) return;
+
         const wrapper = document.createElement("div");
         wrapper.dataset.adcReaderToolbar = "true";
-        wrapper.innerHTML = toolbarMarkup();
+
+        const toolbar = document.createElement("section");
+        toolbar.className = "adc-reader-toolbar";
+        toolbar.setAttribute("aria-label", "Herramientas de lectura");
+
+        const main = document.createElement("div");
+        main.className = "adc-reader-toolbar-main";
+
+        const label = document.createElement("span");
+        label.className = "adc-reader-toolbar-label";
+        label.textContent = "Lectura";
+
+        const actions = document.createElement("div");
+        actions.className = "adc-reader-toolbar-actions";
+        actions.append(
+            createReaderButton(
+                "focus",
+                preferences.prayerMode ? "Salir del modo oración" : "Modo oración",
+                preferences.prayerMode ? "Salir del modo oración" : "Activar modo oración",
+                preferences.prayerMode
+            ),
+            createReaderButton("smaller", "A−", "Reducir tamaño del texto"),
+            createReaderButton("larger", "A+", "Aumentar tamaño del texto"),
+            createReaderButton(
+                "spacing",
+                preferences.paragraphSpacing ? "Espaciado amplio" : "Espaciado normal",
+                "Alternar espacio entre párrafos",
+                preferences.paragraphSpacing
+            )
+        );
+
+        main.append(label, actions);
+
+        const help = document.createElement("p");
+        help.className = "adc-reader-help";
+        help.setAttribute("aria-live", "polite");
+        help.textContent = "Tus preferencias y la posición de lectura se guardan en este dispositivo.";
+
+        toolbar.append(main, help);
+        wrapper.appendChild(toolbar);
         home.insertBefore(wrapper, home.firstChild);
+
         activeReadingKey = reading.key;
         rememberReading(reading);
         applyPreferences();
         restorePosition(reading);
+    }
+
+    function createSettingsRow(title, description, action, buttonText, pressed) {
+        const row = document.createElement("div");
+        row.className = "adc-settings-row";
+
+        const copy = document.createElement("div");
+        const heading = document.createElement("strong");
+        heading.textContent = title;
+
+        const help = document.createElement("small");
+        help.textContent = description;
+        copy.append(heading, help);
+
+        const button = document.createElement("button");
+        button.type = "button";
+        button.dataset.adcSetting = action;
+        button.textContent = buttonText;
+        button.setAttribute("aria-pressed", String(pressed));
+
+        row.append(copy, button);
+        return row;
     }
 
     function addSettingsPanel() {
@@ -135,19 +189,37 @@
         const panel = document.createElement("section");
         panel.className = "simple-panel adc-reading-settings";
         panel.dataset.adcReadingSettings = "true";
-        panel.innerHTML = `
-            <h3>Lectura y oración</h3>
-            <p>Configura una experiencia de lectura más cómoda y tranquila.</p>
-            <div class="adc-settings-row">
-                <div><strong>Modo oración</strong><small>Reduce las distracciones mientras lees una novena.</small></div>
-                <button type="button" data-adc-setting="focus" aria-pressed="${preferences.prayerMode}">${preferences.prayerMode ? "Activado" : "Desactivado"}</button>
-            </div>
-            <div class="adc-settings-row">
-                <div><strong>Espaciado de lectura</strong><small>Amplía la separación entre párrafos.</small></div>
-                <button type="button" data-adc-setting="spacing" aria-pressed="${preferences.paragraphSpacing}">${preferences.paragraphSpacing ? "Amplio" : "Normal"}</button>
-            </div>
-            <button type="button" class="adc-reading-reset" data-adc-setting="reset">Restablecer preferencias de lectura</button>
-        `;
+
+        const title = document.createElement("h3");
+        title.textContent = "Lectura y oración";
+
+        const intro = document.createElement("p");
+        intro.textContent = "Configura una experiencia de lectura más cómoda y tranquila.";
+
+        const focusRow = createSettingsRow(
+            "Modo oración",
+            "Reduce las distracciones mientras lees una novena.",
+            "focus",
+            preferences.prayerMode ? "Activado" : "Desactivado",
+            preferences.prayerMode
+        );
+
+        const spacingRow = createSettingsRow(
+            "Espaciado de lectura",
+            "Amplía la separación entre párrafos.",
+            "spacing",
+            preferences.paragraphSpacing ? "Amplio" : "Normal",
+            preferences.paragraphSpacing
+        );
+
+        const reset = document.createElement("button");
+        reset.type = "button";
+        reset.className = "adc-reading-reset";
+        reset.dataset.adcSetting = "reset";
+        reset.textContent = "Restablecer preferencias de lectura";
+
+        panel.append(title, intro, focusRow, spacingRow, reset);
+
         const textPanel = shell.querySelector(".text-size-panel");
         if (textPanel?.nextSibling) shell.insertBefore(panel, textPanel.nextSibling);
         else shell.appendChild(panel);
