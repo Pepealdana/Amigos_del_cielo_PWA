@@ -1,0 +1,408 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-04",
+  "editorialPolicy": "No atribuir citas por afinidad temática. Fragmentos solo con texto cotejado, referencia y derechos revisados. Obras protegidas se presentan como ficha y enlace.",
+  "authors": [
+    {
+      "authorId": "santa-faustina-kowalska",
+      "authorName": "Santa Faustina Kowalska",
+      "status": "work-identified-excerpt-not-loaded",
+      "intro": "El Diario es la fuente principal para estudiar la espiritualidad de la Divina Misericordia. Esta ficha enlaza una consulta autorizada y no reproduce pasajes de una traducción protegida.",
+      "works": [
+        {
+          "id": "diario",
+          "title": "Diario: La Divina Misericordia en mi alma",
+          "kindLabel": "Diario espiritual",
+          "primary": true,
+          "rightsStatus": "restricted",
+          "description": "Seis cuadernos de apuntes espirituales. Las referencias por número de párrafo permiten localizar cada pasaje en ediciones autorizadas.",
+          "reference": "Edición española: Marian Fathers of the Immaculate Conception. Confirmar número de párrafo y edición antes de citar.",
+          "url": "https://www.saint-faustina.org/diary-full-text/",
+          "linkLabel": "Consultar el Diario en el sitio de la Congregación"
+        }
+      ],
+      "dailyTexts": []
+    },
+    {
+      "authorId": "san-agustin-de-hipona",
+      "authorName": "San Agustín de Hipona",
+      "status": "excerpt-loaded",
+      "works": [
+        {
+          "id": "confesiones",
+          "title": "Confesiones",
+          "kindLabel": "Obra autobiográfica",
+          "primary": true,
+          "rightsStatus": "public-domain-original",
+          "url": "https://www.newadvent.org/fathers/110110.htm",
+          "linkLabel": "Consultar Libro X, capítulo 27"
+        }
+      ],
+      "dailyTexts": [
+        {
+          "day": 1,
+          "workId": "confesiones",
+          "excerpt": "Tarde te amé, hermosura tan antigua y tan nueva.",
+          "reference": "Confesiones, Libro X, capítulo 27, §38.",
+          "attribution": "San Agustín",
+          "note": "Fragmento breve; revisar la traducción española adoptada antes de fijarla como edición de referencia."
+        }
+      ]
+    },
+    {
+      "authorId": "san-benito-abad",
+      "authorName": "San Benito Abad",
+      "status": "work-identified",
+      "works": [
+        {
+          "id": "regla",
+          "title": "Regla de los monjes",
+          "kindLabel": "Regla monástica",
+          "primary": true,
+          "rightsStatus": "public-domain-original",
+          "url": "https://osb.org/our-roots/the-rule/texts-and-translations-of-the-rule-of-saint-benedict/",
+          "linkLabel": "Consultar textos y traducciones",
+          "reference": "Capítulo 4, §21: «No anteponer nada al amor de Cristo»."
+        }
+      ],
+      "dailyTexts": []
+    },
+    {
+      "authorId": "san-francisco-de-asis",
+      "authorName": "San Francisco de Asís",
+      "status": "work-identified",
+      "works": [
+        {
+          "id": "testamento",
+          "title": "Testamento",
+          "kindLabel": "Escrito personal",
+          "primary": true,
+          "rightsStatus": "public-domain-original",
+          "url": "https://www.franciscanos.org/esfa/escrit.html",
+          "linkLabel": "Consultar escritos franciscanos",
+          "reference": "La novena cita Testamento, §14."
+        },
+        {
+          "id": "regla-bulada",
+          "title": "Regla bulada",
+          "kindLabel": "Regla religiosa",
+          "rightsStatus": "public-domain-original"
+        },
+        {
+          "id": "cantico",
+          "title": "Cántico de las criaturas",
+          "kindLabel": "Cántico",
+          "rightsStatus": "public-domain-original"
+        }
+      ],
+      "dailyTexts": []
+    },
+    {
+      "authorId": "san-ignacio-de-loyola",
+      "authorName": "San Ignacio de Loyola",
+      "status": "work-identified",
+      "works": [
+        {
+          "id": "ejercicios",
+          "title": "Ejercicios Espirituales",
+          "kindLabel": "Obra espiritual",
+          "primary": true,
+          "rightsStatus": "public-domain-original",
+          "reference": "§233, Contemplación para alcanzar amor."
+        },
+        {
+          "id": "autobiografia",
+          "title": "Autobiografía",
+          "kindLabel": "Relato autobiográfico",
+          "rightsStatus": "public-domain-original"
+        },
+        {
+          "id": "constituciones",
+          "title": "Constituciones de la Compañía de Jesús",
+          "kindLabel": "Documento fundacional",
+          "rightsStatus": "public-domain-original"
+        }
+      ],
+      "dailyTexts": []
+    },
+    {
+      "authorId": "san-juan-bosco",
+      "authorName": "San Juan Bosco",
+      "status": "work-identified",
+      "works": [
+        {
+          "id": "memorias",
+          "title": "Memorias del Oratorio de San Francisco de Sales",
+          "kindLabel": "Memorias",
+          "primary": true,
+          "rightsStatus": "public-domain-original"
+        },
+        {
+          "id": "sistema-preventivo",
+          "title": "El sistema preventivo en la educación de la juventud",
+          "kindLabel": "Escrito pedagógico",
+          "rightsStatus": "public-domain-original"
+        },
+        {
+          "id": "carta-roma",
+          "title": "Carta de Roma (1884)",
+          "kindLabel": "Carta",
+          "rightsStatus": "public-domain-original"
+        }
+      ],
+      "dailyTexts": []
+    },
+    {
+      "authorId": "santa-catalina-de-siena",
+      "authorName": "Santa Catalina de Siena",
+      "status": "work-identified",
+      "works": [
+        {
+          "id": "dialogo",
+          "title": "El diálogo",
+          "kindLabel": "Obra espiritual",
+          "primary": true,
+          "rightsStatus": "public-domain-original"
+        },
+        {
+          "id": "cartas",
+          "title": "Cartas",
+          "kindLabel": "Epistolario",
+          "rightsStatus": "public-domain-original"
+        }
+      ],
+      "dailyTexts": []
+    },
+    {
+      "authorId": "santa-clara-de-asis",
+      "authorName": "Santa Clara de Asís",
+      "status": "work-identified",
+      "works": [
+        {
+          "id": "regla",
+          "title": "Regla de santa Clara",
+          "kindLabel": "Regla religiosa",
+          "primary": true,
+          "rightsStatus": "public-domain-original"
+        },
+        {
+          "id": "testamento",
+          "title": "Testamento",
+          "kindLabel": "Escrito personal",
+          "rightsStatus": "public-domain-original"
+        },
+        {
+          "id": "cartas",
+          "title": "Cartas a santa Inés de Praga",
+          "kindLabel": "Epistolario",
+          "rightsStatus": "public-domain-original"
+        }
+      ],
+      "dailyTexts": []
+    },
+    {
+      "authorId": "santa-laura-montoya",
+      "authorName": "Santa Laura Montoya",
+      "status": "review-required",
+      "works": [
+        {
+          "id": "autobiografia",
+          "title": "Autobiografía",
+          "kindLabel": "Obra autobiográfica",
+          "primary": true,
+          "rightsStatus": "review-required",
+          "reference": "Verificar edición, derechos, paginación y disponibilidad de fuente antes de incorporar fragmentos."
+        }
+      ],
+      "dailyTexts": []
+    },
+    {
+      "authorId": "santa-teresa-de-avila",
+      "authorName": "Santa Teresa de Ávila",
+      "status": "excerpt-loaded",
+      "works": [
+        {
+          "id": "poesia",
+          "title": "Nada te turbe",
+          "kindLabel": "Poesía / letrilla",
+          "primary": true,
+          "rightsStatus": "public-domain-original",
+          "url": "https://teresavila.com/poema/9-nada-te-turbe/",
+          "linkLabel": "Consultar el poema",
+          "reference": "Letrilla breve; la fuente consultada no atribuye con certeza la glosa extensa."
+        },
+        {
+          "id": "vida",
+          "title": "Libro de la vida",
+          "kindLabel": "Autobiografía",
+          "rightsStatus": "public-domain-original"
+        },
+        {
+          "id": "camino",
+          "title": "Camino de perfección",
+          "kindLabel": "Obra espiritual",
+          "rightsStatus": "public-domain-original"
+        },
+        {
+          "id": "moradas",
+          "title": "Las moradas o Castillo interior",
+          "kindLabel": "Obra espiritual",
+          "rightsStatus": "public-domain-original"
+        }
+      ],
+      "dailyTexts": [
+        {
+          "day": 1,
+          "workId": "poesia",
+          "excerpt": "Nada te turbe, nada te espante; todo se pasa, Dios no se muda; la paciencia todo lo alcanza. Quien a Dios tiene, nada le falta. Solo Dios basta.",
+          "reference": "Letrilla «Nada te turbe», tradicionalmente recogida entre las poesías de Santa Teresa de Jesús.",
+          "attribution": "Santa Teresa de Ávila",
+          "note": "Se reproduce la letrilla breve; no se incluye la glosa extensa."
+        }
+      ]
+    },
+    {
+      "authorId": "santa-teresita-de-lisieux",
+      "authorName": "Santa Teresita de Lisieux",
+      "status": "review-required",
+      "works": [
+        {
+          "id": "manuscritos",
+          "title": "Historia de un alma / Manuscritos autobiográficos",
+          "kindLabel": "Manuscritos autobiográficos",
+          "primary": true,
+          "rightsStatus": "review-required",
+          "reference": "Manuscrito B, 3v. Verificar traducción y derechos de edición española."
+        }
+      ],
+      "dailyTexts": []
+    },
+    {
+      "authorId": "santa-teresa-de-jesus-de-los-andes",
+      "authorName": "Santa Teresa de Jesús de Los Andes",
+      "status": "review-required",
+      "works": [
+        {
+          "id": "cartas",
+          "title": "Epistolario",
+          "kindLabel": "Cartas",
+          "primary": true,
+          "rightsStatus": "review-required",
+          "reference": "Cartas 94 (8 de mayo de 1919) y 114 (12 de julio de 1919). Verificar edición autorizada."
+        }
+      ],
+      "dailyTexts": []
+    },
+    {
+      "authorId": "san-maximiliano-maria-kolbe",
+      "authorName": "San Maximiliano María Kolbe",
+      "status": "review-required",
+      "works": [
+        {
+          "id": "escritos",
+          "title": "Escritos de san Maximiliano María Kolbe",
+          "kindLabel": "Colección de escritos",
+          "primary": true,
+          "rightsStatus": "review-required",
+          "reference": "Precisar volumen, edición y página."
+        }
+      ],
+      "dailyTexts": []
+    },
+    {
+      "authorId": "san-pio-de-pietrelcina",
+      "authorName": "San Pío de Pietrelcina",
+      "status": "review-required",
+      "works": [
+        {
+          "id": "epistolario",
+          "title": "Epistolario",
+          "kindLabel": "Cartas",
+          "primary": true,
+          "rightsStatus": "review-required",
+          "reference": "Precisar volumen, edición y página."
+        }
+      ],
+      "dailyTexts": []
+    },
+    {
+      "authorId": "san-camilo-de-lelis",
+      "authorName": "San Camilo de Lelis",
+      "status": "work-identified",
+      "works": [
+        {
+          "id": "disposiciones",
+          "title": "Disposiciones y modos que se deben seguir en los hospitales para servir a los pobres enfermos (1584)",
+          "kindLabel": "Reglamento fundacional",
+          "primary": true,
+          "rightsStatus": "public-domain-original"
+        }
+      ],
+      "dailyTexts": []
+    },
+    {
+      "authorId": "san-pedro-claver",
+      "authorName": "San Pedro Claver",
+      "status": "documentary-text",
+      "works": [
+        {
+          "id": "profesion",
+          "title": "Fórmula de la profesión religiosa",
+          "kindLabel": "Documento histórico",
+          "primary": true,
+          "rightsStatus": "historical-document",
+          "reference": "La fórmula se cita en la homilía de san Juan Pablo II en Cartagena, 6 de julio de 1986."
+        }
+      ],
+      "dailyTexts": []
+    },
+    {
+      "authorId": "santa-gemma-galgani",
+      "authorName": "Santa Gemma Galgani",
+      "status": "review-required",
+      "works": [
+        {
+          "id": "escritos",
+          "title": "Cartas y escritos espirituales",
+          "kindLabel": "Epistolario",
+          "primary": true,
+          "rightsStatus": "review-required",
+          "reference": "Localizar la edición y la página del escrito fechado el 9 de febrero de 1901."
+        }
+      ],
+      "dailyTexts": []
+    },
+    {
+      "authorId": "san-john-henry-newman",
+      "authorName": "San John Henry Newman",
+      "status": "candidate-review",
+      "works": [
+        {
+          "id": "obras",
+          "title": "Sermones, ensayos y cartas",
+          "kindLabel": "Obras y correspondencia",
+          "primary": true,
+          "rightsStatus": "review-required",
+          "reference": "Candidato para ampliar con fuentes bibliográficas específicas."
+        }
+      ],
+      "dailyTexts": []
+    },
+    {
+      "authorId": "santo-tomas-de-aquino",
+      "authorName": "Santo Tomás de Aquino",
+      "status": "candidate-review",
+      "works": [
+        {
+          "id": "suma",
+          "title": "Suma teológica",
+          "kindLabel": "Obra teológica",
+          "primary": true,
+          "rightsStatus": "public-domain-original",
+          "reference": "Candidato; la ficha actual no identifica obra propia."
+        }
+      ],
+      "dailyTexts": []
+    }
+  ]
+}

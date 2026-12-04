@@ -99,6 +99,8 @@ function renderPortadaNovena(novena) {
 
             ` : ""}
 
+            ${renderObrasDelAutor(novena)}
+
             ${Array.isArray(novena.patronages)
                 ? renderListaSeccion(
                     "Patronazgos",

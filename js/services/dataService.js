@@ -161,6 +161,11 @@ async function cargarNovena(id) {
      * Lo precargamos en paralelo para que esté disponible cuando
      * el usuario entre al primer día.
      */
+    const escritosPromise = cargarEscritos().catch(error => {
+        console.warn("Banco de escritos no disponible todavía:", error);
+        return null;
+    });
+
     const oracionesPromise = cargarOraciones().catch(error => {
         console.warn("Banco de oraciones no disponible todavía:", error);
         return null;
@@ -173,6 +178,7 @@ async function cargarNovena(id) {
     }
 
     void oracionesPromise;
+    await escritosPromise;
 
     if (!novena || typeof novena !== "object" || Array.isArray(novena)) {
         const error = new Error("Los datos de la novena no son válidos.");
@@ -197,6 +203,8 @@ async function cargarNovena(id) {
     if (!novena.image) {
         novena.image = resumen?.image || resumenV2?.image || "";
     }
+
+    novena.escritos = obtenerEscritosAutor(novena.id);
 
     state.novenaActual = novena;
 

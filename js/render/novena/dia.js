@@ -94,6 +94,8 @@ function renderDia(
                 )
                 : ""}
 
+            ${renderEscritosDelDia(novena, dia)}
+
             ${dia.learning?.text
                 ? renderOracion(
                     "¿Qué podemos aprender?",
