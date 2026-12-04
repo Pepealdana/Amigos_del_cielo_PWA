@@ -421,7 +421,7 @@
         "month": 9,
         "text": "9 de septiembre",
         "movable": false,
-        "liturgicalRank": "Memoria"
+        "liturgicalRank": "Memoria obligatoria"
       },
       "image": "assets/images/santos/san_pedro_claver.webp",
       "prayerStructure": {
@@ -1155,7 +1155,7 @@
         "month": 10,
         "text": "21 de octubre",
         "movable": false,
-        "liturgicalRank": "Fiesta en Colombia"
+        "liturgicalRank": "Memoria obligatoria"
       },
       "image": "assets/images/santos/santa_laura_montoya.webp",
       "prayerStructure": {
