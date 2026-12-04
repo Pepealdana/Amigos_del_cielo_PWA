@@ -157,6 +157,8 @@ body.adc-reading-spaced #view .home li {
 
 body.adc-prayer-mode {
     --color-background: #f6f3ec;
+    background: #f6f3ec;
+    color: #343a40;
 }
 
 body.adc-prayer-mode .header,
@@ -204,6 +206,8 @@ body.adc-prayer-mode #view .home li {
 
 body.dark.adc-prayer-mode {
     --color-background: #151b23;
+    background: #151b23;
+    color: #e7e2d8;
 }
 
 body.dark.adc-prayer-mode #view .home {
