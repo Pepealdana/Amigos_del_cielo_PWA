@@ -7,6 +7,15 @@
 
 Este documento prepara los diez frentes de mejora. No significa que las diez funciones deban publicarse juntas. Cada frente tiene alcance, archivos probables, dependencias y criterios de aceptación.
 
+## Estado de ejecución — 4 de diciembre de 2026
+
+- **Etapa 0: cerrada.** Corregida la semántica de inicio desde deep link; E2E, validación, seguridad, Lighthouse, CodeQL y Pages aprobaron en el commit `74fecbba`.
+- **V1.7 — copias de seguridad: implementadas.** Exportación JSON, validación de esquema, combinación y reemplazo; publicada en `1.7.0`, Service Worker `v348`.
+- **V1.7 — gestión de novenas: pendiente.** Separar activas/completadas y completar pausa/reanudación sin pérdida de días.
+- Las pruebas adicionales de exportación/importación están en validación E2E en el commit `3362a100`.
+
+
+
 ## 1. Gestión inteligente de novenas
 
 **Prioridad:** P0/P1 — primera implementación.
@@ -253,9 +262,9 @@ Este documento prepara los diez frentes de mejora. No significa que las diez fun
 
 | Etapa | Entrega | Dependencias |
 |---|---|---|
-| 0 | Estabilizar E2E de progreso y revisar la ruta deep link | Ninguna |
-| 1 | V1.7: gestión de novenas e historial | Etapa 0 |
-| 2 | V1.7: copias de seguridad JSON | Modelo de datos estable |
+| 0 | Estabilizar E2E de progreso y revisar la ruta deep link | **Completada** |
+| 1 | V1.7: gestión de novenas e historial | **Pendiente** |
+| 2 | V1.7: copias de seguridad JSON | **Implementada; pruebas E2E finales** |
 | 3 | V1.8: modo oración y lectura | Componentes de oración |
 | 4 | V1.8: evolución de Mi Camino | Progreso e historial estables |
 | 5 | V1.9: offline selectivo y robustez SW | App Shell medido |
