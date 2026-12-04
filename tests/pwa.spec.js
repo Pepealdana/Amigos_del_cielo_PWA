@@ -347,6 +347,20 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         await expect(menu.locator("#menu-acerca")).toBeInViewport();
     });
 
+    test("el menú evita títulos redundantes y conserva accesos inferiores", async ({ page }) => {
+        await page.setViewportSize({ width: 390, height: 640 });
+        await page.goto("/");
+        await page.locator("#btn-menu").click();
+
+        const menu = page.locator("#side-menu");
+        await expect(menu.locator("#menu-inicio").locator("xpath=..").locator(".menu-group-title")).toBeHidden();
+        await expect(menu.locator("#menu-camino").locator("xpath=..").locator(".menu-group-title")).toHaveText("SEGUIMIENTO");
+
+        const acerca = menu.locator("#menu-acerca");
+        await acerca.scrollIntoViewIfNeeded();
+        await expect(acerca).toBeInViewport();
+    });
+
     test("el menú devuelve el foco al control que lo abrió al cerrarse con Escape", async ({ page }) => {
         // Mantener la prueba dentro del breakpoint con botón de apertura.
         await page.setViewportSize({ width: 900, height: 800 });
