@@ -227,7 +227,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
             has: page.locator("#progress-activas")
         });
         await expect(grupoPausadas).toContainText("San José");
-        await expect(grupoActivas).not.toContainText("San José");
+        await expect(grupoActivas).toHaveCount(0);
         const registro = await page.evaluate(() => JSON.parse(localStorage.getItem("adc-progress"))["san-jose"]);
         expect(registro.diasVisitados).toEqual([1, 2]);
         expect(registro.pausada).toBe(true);
