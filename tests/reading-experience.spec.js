@@ -60,6 +60,7 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
 
     test("usa contraste legible en la tarjeta de continuidad con tema oscuro", async ({ page }) => {
         await page.addInitScript(() => {
+            localStorage.setItem("adc-settings", JSON.stringify({ tema: "oscuro" }));
             localStorage.setItem("adc-reading-experience", JSON.stringify({
                 scale: 1,
                 paragraphSpacing: false,
@@ -69,7 +70,7 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
             }));
         });
         await page.goto("/?ruta=camino");
-        await page.locator("body").evaluate(body => body.classList.add("dark"));
+        await expect(page.locator("body")).toHaveClass(/dark/);
 
         const button = page.locator("[data-adc-resume-reading]");
         await expect(button).toBeVisible();
@@ -78,7 +79,7 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
             background: getComputedStyle(element).backgroundColor
         }));
         expect(colors.foreground).toBe("rgb(23, 43, 61)");
-        expect(colors.background).not.toBe("rgba(0, 0, 0, 0)");
+        expect(colors.background).toBe("rgb(169, 201, 225)");
     });
 
     test("descarta días guardados fuera del rango admitido por el enrutador", async ({ page }) => {
