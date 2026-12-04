@@ -145,9 +145,12 @@
     color: #fff;
 }
 
-/* En tema oscuro, el azul claro necesita texto oscuro para cumplir WCAG AA. */
-body.dark .adc-recent-reading button {
+/* En tema oscuro se fija una combinación azul claro/azul profundo
+   para mantener contraste AA independientemente de los estilos globales. */
+body.dark .adc-recent-reading > button[data-adc-resume-reading] {
     color: #172b3d !important;
+    background: #a9c9e1 !important;
+    border-color: #a9c9e1 !important;
 }
 
 body.adc-reading-spaced #view .home p,
