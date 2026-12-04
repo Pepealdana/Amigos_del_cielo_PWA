@@ -1948,6 +1948,18 @@ function manejarClicksPWA(evento) {
             return;
         }
 
+        if (tipo === "pause-novena" && id) {
+            pausarNovena(id);
+            mostrarProgreso();
+            return;
+        }
+
+        if (tipo === "resume-novena" && id) {
+            reanudarNovena(id);
+            continuarNovena(id);
+            return;
+        }
+
         if (tipo === "next-day") {
             siguienteDia();
             return;

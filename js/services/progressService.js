@@ -125,6 +125,7 @@ function obtenerEstadoProgresoNovena(novenaId) {
         diasRezado,
         cantidadRezada: diasRezado.length,
         siguienteDia,
+        pausada: Boolean(registro?.pausada === true && !completada),
         porcentaje: completada
             ? 100
             : Math.min(
@@ -209,7 +210,7 @@ function iniciarProgresoNovena(novenaId, diaInicial = 1) {
     }
 
     if (estadoAnterior.iniciada) {
-        return true;
+        return estadoAnterior.pausada ? reanudarNovena(novenaId) : true;
     }
 
     const totalDias = obtenerTotalDiasProgreso(novenaId);
@@ -231,6 +232,8 @@ function iniciarProgresoNovena(novenaId, diaInicial = 1) {
         diasVisitados: [],
         iniciada: true,
         completada: false,
+        pausada: false,
+        fechaPausa: null,
         fecha: ahora,
         fechaInicio: ahora,
         fechaFinalizacion: null
@@ -356,9 +359,37 @@ function obtenerNovenasConProgreso(catalogo = state.catalogo) {
 }
 
 function obtenerNovenasEnCurso(catalogo = state.catalogo) {
+    return obtenerNovenasConProgreso(catalogo).filter(item => {
+        const estado = obtenerEstadoProgresoNovena(item.id);
+        return !estado.completada && !estado.pausada;
+    });
+}
+
+function obtenerNovenasPausadas(catalogo = state.catalogo) {
     return obtenerNovenasConProgreso(catalogo).filter(item =>
-        !obtenerEstadoProgresoNovena(item.id).completada
+        obtenerEstadoProgresoNovena(item.id).pausada
     );
+}
+
+function pausarNovena(novenaId) {
+    const estado = obtenerEstadoProgresoNovena(novenaId);
+    if (!estado.iniciada || estado.completada || estado.pausada) return false;
+    const anterior = normalizarRegistroProgreso(novenaId);
+    const ahora = new Date().toISOString();
+    return guardarRegistroProgreso(novenaId, {
+        ...anterior, pausada: true, fechaPausa: ahora, fecha: ahora
+    });
+}
+
+function reanudarNovena(novenaId) {
+    const estado = obtenerEstadoProgresoNovena(novenaId);
+    if (!estado.iniciada || estado.completada || !estado.pausada) return false;
+    const anterior = normalizarRegistroProgreso(novenaId);
+    const ahora = new Date().toISOString();
+    return guardarRegistroProgreso(novenaId, {
+        ...anterior, pausada: false, fechaPausa: null,
+        fechaReanudacion: ahora, fecha: ahora
+    });
 }
 
 function obtenerHistorialCompletaciones(novenaId) {
@@ -472,6 +503,8 @@ function abandonarNovena(novenaId) {
         diasVisitados: [],
         iniciada: false,
         completada: false,
+        pausada: false,
+        fechaPausa: null,
         fecha: null,
         fechaInicio: null,
         fechaFinalizacion: null

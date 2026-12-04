@@ -195,6 +195,38 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         expect(resultado.despues).toBe(resultado.antes);
     });
 
+    test("separa novenas en curso y en pausa y conserva los días al pausar", async ({ page }) => {
+        await page.addInitScript(() => {
+            localStorage.setItem("adc-progress", JSON.stringify({
+                "san-jose": {
+                    dia: 3, diaInicio: 1, diasVisitados: [1, 2],
+                    iniciada: true, completada: false, pausada: false,
+                    fechaInicio: "2026-12-01T12:00:00.000Z",
+                    fecha: "2026-12-03T12:00:00.000Z",
+                    historialCompletaciones: []
+                },
+                "santa-teresita-de-lisieux": {
+                    dia: 4, diaInicio: 1, diasVisitados: [1, 2, 3],
+                    iniciada: true, completada: false, pausada: true,
+                    fechaInicio: "2026-11-01T12:00:00.000Z",
+                    fechaPausa: "2026-11-04T12:00:00.000Z",
+                    fecha: "2026-11-04T12:00:00.000Z",
+                    historialCompletaciones: []
+                }
+            }));
+        });
+        await page.goto("/?ruta=progreso");
+        await expect(page.getByRole("heading", { name: "En curso" })).toBeVisible();
+        await expect(page.getByRole("heading", { name: "En pausa" })).toBeVisible();
+        const activa = page.locator(".continue-card").filter({ hasText: "San José" });
+        await activa.getByRole("button", { name: "Pausar" }).click();
+        await expect(page.locator("#progress-pausadas")).toContainText("San José");
+        await expect(page.locator("#progress-activas")).not.toContainText("San José");
+        const registro = await page.evaluate(() => JSON.parse(localStorage.getItem("adc-progress"))["san-jose"]);
+        expect(registro.diasVisitados).toEqual([1, 2]);
+        expect(registro.pausada).toBe(true);
+    });
+
     test("oculta del inicio las novenas completadas y conserva las activas", async ({ page }) => {
         await page.addInitScript(() => {
             localStorage.setItem("adc-progress", JSON.stringify({
