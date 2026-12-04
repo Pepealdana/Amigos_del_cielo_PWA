@@ -304,13 +304,13 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
 
     test("el menú lateral ofrece accesos directos y refleja la sección activa", async ({ page }) => {
         await page.goto("/");
-        await page.getByRole("button", { name: "Abrir menú" }).click();
+        await page.locator("#btn-menu").click();
 
         const menu = page.locator("#side-menu");
         await expect(menu).toHaveAttribute("aria-hidden", "false");
         await expect(menu.getByRole("button", { name: "Advocaciones marianas" })).toBeVisible();
 
-        await menu.getByRole("button", { name: "Novenas" }).click();
+        await menu.getByRole("button", { name: "Novenas", exact: true }).click();
         await expect(page).toHaveURL(/[?&]ruta=novenas(?:&|$)/);
         await expect(page.locator("#menu-novenas")).toHaveAttribute("aria-current", "page");
         await expect(page.locator(".bottom-nav [data-route=\"biblioteca\"]")).toHaveAttribute("aria-current", "page");
@@ -319,7 +319,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
 
     test("el menú devuelve el foco al control que lo abrió al cerrarse con Escape", async ({ page }) => {
         await page.goto("/");
-        const trigger = page.getByRole("button", { name: "Abrir menú" });
+        const trigger = page.locator("#btn-menu");
         await trigger.click();
 
         const menu = page.locator("#side-menu");
