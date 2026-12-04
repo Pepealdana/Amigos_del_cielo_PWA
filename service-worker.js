@@ -9,7 +9,7 @@ self.addEventListener("message", event => {
    SERVICE WORKER
 ========================================== */
 
-const CACHE_NAME = "amigos-del-cielo-v357";
+const CACHE_NAME = "amigos-del-cielo-v358";
 
 const APP_SHELL = [
     "./",
