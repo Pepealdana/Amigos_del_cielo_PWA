@@ -145,6 +145,11 @@
     color: #fff;
 }
 
+/* En tema oscuro, el azul claro necesita texto oscuro para cumplir WCAG AA. */
+body.dark .adc-recent-reading button {
+    color: #172b3d;
+}
+
 body.adc-reading-spaced #view .home p,
 body.adc-reading-spaced #view .home li {
     margin-bottom: 1.25em;
