@@ -1,3 +1,14 @@
+## [1.8.0] — Experiencia de oración y continuidad de lectura
+
+- Se incorpora un modo oración enfocado en la lectura, con interfaz despejada y salida accesible.
+- Se añaden controles de tamaño de lectura y espaciado entre párrafos; las preferencias se conservan localmente.
+- Se guarda la posición de lectura por novena y día para retomar exactamente donde se dejó.
+- Mi Camino incorpora un acceso a la última lectura para continuar sin buscar nuevamente la novena.
+- Se añade configuración de modo oración y espaciado, además de una opción para restablecer las preferencias.
+- Se refuerzan estados de foco, controles táctiles, contraste y adaptación móvil; se respeta la preferencia de movimiento reducido.
+- Se mantienen los datos personales en el dispositivo, sin cuentas ni sincronización remota.
+- Service Worker: v350.
+
 ## [1.7.1] — Gestión del progreso de novenas
 
 - «Mi progreso» separa novenas en curso, pausadas e historial completado.
