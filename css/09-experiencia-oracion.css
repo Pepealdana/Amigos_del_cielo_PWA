@@ -1,0 +1,281 @@
+/* ==========================================
+   V1.8 — EXPERIENCIA DE LECTURA Y ORACIÓN
+========================================== */
+
+:root {
+    --adc-reading-scale: 1;
+}
+
+.adc-reader-toolbar {
+    position: sticky;
+    top: .5rem;
+    z-index: 20;
+    width: min(100%, 900px);
+    margin: 0 auto 1.25rem;
+    padding: .85rem 1rem;
+    border: 1px solid var(--border-subtle, rgba(44,74,107,.16));
+    border-radius: 16px;
+    background: color-mix(in srgb, var(--color-surface, #fff) 94%, transparent);
+    box-shadow: 0 5px 20px rgba(24, 42, 60, .08);
+    backdrop-filter: blur(14px);
+}
+
+.adc-reader-toolbar-main,
+.adc-reader-toolbar-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: .5rem;
+}
+
+.adc-reader-toolbar-main {
+    justify-content: space-between;
+}
+
+.adc-reader-toolbar-label,
+.adc-recent-reading-kicker {
+    color: var(--color-text-light, #687789);
+    font-size: .72rem;
+    font-weight: 800;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+}
+
+.adc-reader-toolbar button,
+.adc-settings-row button,
+.adc-reading-reset,
+.adc-recent-reading button {
+    min-height: 40px;
+    padding: .55rem .8rem;
+    border: 1px solid var(--border-subtle, #d8e0e8);
+    border-radius: 10px;
+    background: var(--color-surface, #fff);
+    color: var(--color-primary, #2C4A6B);
+    font: inherit;
+    font-size: .82rem;
+    font-weight: 700;
+    cursor: pointer;
+    touch-action: manipulation;
+}
+
+.adc-reader-toolbar button[aria-pressed="true"],
+.adc-settings-row button[aria-pressed="true"] {
+    border-color: var(--color-primary, #2C4A6B);
+    background: color-mix(in srgb, var(--color-primary, #2C4A6B) 10%, var(--color-surface, #fff));
+}
+
+.adc-reader-toolbar button:focus-visible,
+.adc-settings-row button:focus-visible,
+.adc-reading-reset:focus-visible,
+.adc-recent-reading button:focus-visible {
+    outline: 3px solid color-mix(in srgb, var(--color-secondary, #7FB2D6) 65%, white);
+    outline-offset: 2px;
+}
+
+.adc-reader-help {
+    margin: .55rem 0 0;
+    color: var(--color-text-light, #687789);
+    font-size: .74rem;
+    line-height: 1.45;
+}
+
+.adc-reading-settings {
+    display: grid;
+    gap: .85rem;
+}
+
+.adc-reading-settings > p {
+    margin: -.35rem 0 0;
+    color: var(--color-text-light);
+}
+
+.adc-settings-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-top: .75rem;
+    border-top: 1px solid var(--border-subtle);
+}
+
+.adc-settings-row > div {
+    display: grid;
+    gap: .2rem;
+}
+
+.adc-settings-row small {
+    color: var(--color-text-light);
+    line-height: 1.4;
+}
+
+.adc-reading-reset {
+    justify-self: start;
+    background: transparent;
+}
+
+.adc-recent-reading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin: 0 0 1.2rem;
+    padding: 1.1rem 1.2rem;
+    border: 1px solid rgba(202, 164, 93, .42);
+    border-radius: 18px;
+    background: linear-gradient(120deg, rgba(202,164,93,.12), rgba(127,178,214,.10));
+}
+
+.adc-recent-reading h3 {
+    margin: .2rem 0;
+    color: var(--color-primary);
+    font-size: 1.12rem;
+}
+
+.adc-recent-reading p {
+    margin: .2rem 0 0;
+    color: var(--color-text-light);
+    font-size: .86rem;
+    line-height: 1.5;
+}
+
+.adc-recent-reading button {
+    flex: 0 0 auto;
+    border-color: var(--color-primary);
+    background: var(--color-primary);
+    color: #fff;
+}
+
+#view .home.adc-reading-spaced p,
+#view .home.adc-reading-spaced li {
+    margin-bottom: 1.25em;
+    line-height: 1.85;
+}
+
+#view .home > :not(.adc-reader-toolbar) {
+    font-size: calc(1em * var(--adc-reading-scale));
+}
+
+body.adc-prayer-mode {
+    --color-background: #f6f3ec;
+}
+
+body.adc-prayer-mode .header,
+body.adc-prayer-mode .bottom-nav {
+    display: none !important;
+}
+
+body.adc-prayer-mode #view {
+    padding-top: max(1rem, env(safe-area-inset-top));
+}
+
+body.adc-prayer-mode #view .home {
+    width: min(100%, 760px);
+    margin-inline: auto;
+    padding-inline: clamp(1rem, 4vw, 2.2rem);
+    color: #343a40;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.08rem;
+    line-height: 1.85;
+}
+
+body.adc-prayer-mode .adc-reader-toolbar {
+    position: sticky;
+    top: .4rem;
+    background: rgba(250, 248, 244, .96);
+    border-color: rgba(202, 164, 93, .45);
+}
+
+body.adc-prayer-mode .adc-reader-toolbar-label,
+body.adc-prayer-mode .adc-reader-help {
+    color: #526273;
+}
+
+body.adc-prayer-mode #view .home h2,
+body.adc-prayer-mode #view .home h3 {
+    color: #2C4A6B;
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.35;
+}
+
+body.adc-prayer-mode #view .home p,
+body.adc-prayer-mode #view .home li {
+    line-height: 1.9;
+}
+
+body.dark.adc-prayer-mode {
+    --color-background: #151b23;
+}
+
+body.dark.adc-prayer-mode #view .home {
+    color: #e7e2d8;
+}
+
+body.dark.adc-prayer-mode .adc-reader-toolbar {
+    background: rgba(27, 36, 47, .97);
+    border-color: rgba(202, 164, 93, .35);
+}
+
+body.dark.adc-prayer-mode .adc-reader-toolbar-label,
+body.dark.adc-prayer-mode .adc-reader-help {
+    color: #b8c4d0;
+}
+
+body.dark.adc-prayer-mode #view .home h2,
+body.dark.adc-prayer-mode #view .home h3 {
+    color: #a9c9e1;
+}
+
+@media (max-width: 640px) {
+    .adc-reader-toolbar {
+        top: .25rem;
+        padding: .7rem;
+        border-radius: 14px;
+    }
+
+    .adc-reader-toolbar-main {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .adc-reader-toolbar-actions {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .adc-reader-toolbar-actions button:first-child {
+        grid-column: 1 / -1;
+    }
+
+    .adc-reader-toolbar-actions button {
+        min-width: 0;
+        padding-inline: .45rem;
+    }
+
+    .adc-recent-reading {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .adc-recent-reading button {
+        width: 100%;
+    }
+
+    .adc-settings-row {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .adc-settings-row button {
+        width: 100%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .adc-reader-toolbar *,
+    .adc-recent-reading * {
+        scroll-behavior: auto !important;
+        transition: none !important;
+        animation: none !important;
+    }
+}
