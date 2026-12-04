@@ -159,6 +159,9 @@ function obtenerFechaFestividad(fecha, anio = obtenerFechaActual().getFullYear()
         const texto = String(fecha.text || "").toLowerCase();
         const pascua = calcularPascua(anio);
 
+        if (tipo === "lunes-pentecostes" || texto.includes("lunes de pentecost")) {
+            return sumarDias(pascua, 50);
+        }
         if (tipo === "divina-misericordia" || texto.includes("ii domingo de pascua")) {
             return sumarDias(pascua, 7);
         }
@@ -270,14 +273,7 @@ function obtenerDiaProgramadoNovena(fecha, fechaActual = obtenerFechaActual()) {
         };
     }
 
-    const diferencia =
-        Math.floor(
-            (
-                fechaSoloDia.getTime() -
-                inicio.getTime()
-            ) /
-            (1000 * 60 * 60 * 24)
-        );
+    const diferencia = diferenciaDiasCalendario(inicio, fechaSoloDia);
 
     return {
         estado: "en-curso",
@@ -285,6 +281,25 @@ function obtenerDiaProgramadoNovena(fecha, fechaActual = obtenerFechaActual()) {
         inicio,
         fin
     };
+}
+
+function diferenciaDiasCalendario(desde, hasta) {
+    if (!(desde instanceof Date) || !(hasta instanceof Date)) {
+        return null;
+    }
+
+    const utcDesde = Date.UTC(
+        desde.getFullYear(),
+        desde.getMonth(),
+        desde.getDate()
+    );
+    const utcHasta = Date.UTC(
+        hasta.getFullYear(),
+        hasta.getMonth(),
+        hasta.getDate()
+    );
+
+    return Math.round((utcHasta - utcDesde) / 86400000);
 }
 
 function obtenerEstadoNovena(fecha) {
