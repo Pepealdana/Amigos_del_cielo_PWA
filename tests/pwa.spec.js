@@ -396,3 +396,46 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
     });
 
 });
+
+
+test.describe("Calendario litúrgico y programación de novenas", () => {
+    test("calcula el Lunes de Pentecostés para Nuestra Señora del Rocío", async ({ page }) => {
+        await page.goto("/");
+        const result = await page.evaluate(() => {
+            const fecha = obtenerFechaFestividad({
+                movable: true,
+                text: "Lunes de Pentecostés"
+            }, 2026);
+            return formatearFechaISO(fecha);
+        });
+        expect(result).toBe("2026-05-25");
+    });
+
+    test("programa la novena del Rocío ocho días antes de su festividad", async ({ page }) => {
+        await page.goto("/");
+        const result = await page.evaluate(() => {
+            const feast = { movable: true, text: "Lunes de Pentecostés" };
+            const estado = obtenerDiaProgramadoNovena(feast, new Date(2026, 4, 17));
+            const diaInicio = obtenerDiaProgramadoNovena(feast, new Date(2026, 4, 17));
+            const diaNovena = obtenerDiaProgramadoNovena(feast, new Date(2026, 4, 25));
+            return {
+                inicio: formatearFechaISO(diaInicio.inicio),
+                estadoInicio: diaInicio.estado,
+                numeroDia: diaNovena.dia,
+                fin: formatearFechaISO(estado.fin)
+            };
+        });
+        expect(result).toEqual({
+            inicio: "2026-05-17",
+            estadoInicio: "en-curso",
+            numeroDia: 9,
+            fin: "2026-05-25"
+        });
+    });
+
+    test("Inicio muestra las celebraciones del día y las novenas próximas", async ({ page }) => {
+        await page.goto("/");
+        await expect(page.getByRole("heading", { name: "Novenas próximas" })).toBeVisible();
+        await expect(page.locator(".calendar-agenda-list")).toBeAttached();
+    });
+});
