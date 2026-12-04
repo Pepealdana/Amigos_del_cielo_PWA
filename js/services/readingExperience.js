@@ -18,6 +18,7 @@
     let preferences = readPreferences();
     let activeReadingKey = null;
     let restorePending = false;
+    let lastPositionSaveAt = 0;
     let observer = null;
 
     function readPreferences() {
@@ -162,16 +163,29 @@
         const card = document.createElement("section");
         card.className = "adc-recent-reading";
         card.dataset.adcRecentReading = "true";
-        const day = Number(last.day);
-        const title = String(last.title || "Tu novena").replace(/[<>]/g, "");
-        card.innerHTML = `
-            <div class="adc-recent-reading-copy">
-                <span class="adc-recent-reading-kicker">Continuidad</span>
-                <h3>Retomar la lectura</h3>
-                <p>Continúa donde estuviste: día ${day} · ${title}</p>
-            </div>
-            <button type="button" data-adc-resume-reading>Continuar lectura</button>
-        `;
+
+        const copy = document.createElement("div");
+        copy.className = "adc-recent-reading-copy";
+
+        const kicker = document.createElement("span");
+        kicker.className = "adc-recent-reading-kicker";
+        kicker.textContent = "Continuidad";
+
+        const heading = document.createElement("h3");
+        heading.textContent = "Retomar la lectura";
+
+        const description = document.createElement("p");
+        description.textContent = "Continúa donde estuviste: día " + Number(last.day) +
+            (last.title ? " · " + String(last.title) : "");
+
+        const button = document.createElement("button");
+        button.type = "button";
+        button.dataset.adcResumeReading = "true";
+        button.textContent = "Continuar lectura";
+
+        copy.append(kicker, heading, description);
+        card.append(copy, button);
+
         const header = page.querySelector(".page-header, .camino-hero");
         if (header?.nextSibling) page.insertBefore(card, header.nextSibling);
         else page.insertBefore(card, page.firstChild);
@@ -279,6 +293,9 @@
 
     window.addEventListener("scroll", () => {
         if (!activeReadingKey || restorePending) return;
+        const now = Date.now();
+        if (now - lastPositionSaveAt < 250) return;
+        lastPositionSaveAt = now;
         savePosition();
     }, { passive: true });
 
