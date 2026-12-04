@@ -105,7 +105,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         expect(progresoDespues["san-jose"].iniciada).toBe(true);
         expect(progresoDespues["san-jose"].diaInicio).toBe(6);
         expect(progresoDespues["san-jose"].diasVisitados).toEqual([6]);
-        await page.locator('[data-route="inicio"]').click();
+        await page.locator(".bottom-nav [data-route=\"inicio\"]").click();
 
         const tarjeta = page.locator(".continue-card").filter({
             hasText: "San José"
@@ -306,14 +306,14 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         await page.goto("/");
         await page.getByRole("button", { name: "Abrir menú" }).click();
 
-        const menu = page.getByRole("navigation", { name: "Menú principal" });
+        const menu = page.locator("#side-menu");
         await expect(menu).toHaveAttribute("aria-hidden", "false");
         await expect(menu.getByRole("button", { name: "Advocaciones marianas" })).toBeVisible();
 
         await menu.getByRole("button", { name: "Novenas" }).click();
         await expect(page).toHaveURL(/[?&]ruta=novenas(?:&|$)/);
         await expect(page.locator("#menu-novenas")).toHaveAttribute("aria-current", "page");
-        await expect(page.locator('[data-route="biblioteca"]')).toHaveAttribute("aria-current", "page");
+        await expect(page.locator(".bottom-nav [data-route=\"biblioteca\"]")).toHaveAttribute("aria-current", "page");
         await expect(menu).toHaveAttribute("aria-hidden", "true");
     });
 
@@ -322,7 +322,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         const trigger = page.getByRole("button", { name: "Abrir menú" });
         await trigger.click();
 
-        const menu = page.getByRole("navigation", { name: "Menú principal" });
+        const menu = page.locator("#side-menu");
         await expect(menu).toHaveAttribute("aria-hidden", "false");
         await page.keyboard.press("Escape");
 
@@ -333,11 +333,11 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
 
     test("la navegación inferior mantiene una sola sección principal activa", async ({ page }) => {
         await page.goto("/?ruta=beatos");
-        await expect(page.locator('[data-route="biblioteca"]')).toHaveAttribute("aria-current", "page");
-        await expect(page.locator('[data-route="inicio"]')).not.toHaveAttribute("aria-current", "page");
+        await expect(page.locator(".bottom-nav [data-route=\"biblioteca\"]")).toHaveAttribute("aria-current", "page");
+        await expect(page.locator(".bottom-nav [data-route=\"inicio\"]")).not.toHaveAttribute("aria-current", "page");
         await page.goto("/?ruta=progreso");
-        await expect(page.locator('[data-route="camino"]')).toHaveAttribute("aria-current", "page");
-        await expect(page.locator('[data-route="biblioteca"]')).not.toHaveAttribute("aria-current", "page");
+        await expect(page.locator(".bottom-nav [data-route=\"camino\"]")).toHaveAttribute("aria-current", "page");
+        await expect(page.locator(".bottom-nav [data-route=\"biblioteca\"]")).not.toHaveAttribute("aria-current", "page");
     });
 
     test("el encabezado usa solo tres controles alineados en su rejilla", async ({ page }) => {

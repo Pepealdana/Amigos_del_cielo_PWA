@@ -350,7 +350,7 @@ function registrarEventos() {
 
         "menu-inicio",
 
-        () => navegar("inicio")
+        () => navegarDesdeMenu("inicio")
 
     );
 
@@ -358,23 +358,23 @@ function registrarEventos() {
 
         "menu-biblioteca",
 
-        () => navegar("biblioteca")
+        () => navegarDesdeMenu("biblioteca")
 
     );
 
-    registrarEvento("menu-santos", () => navegar("santos"));
-    registrarEvento("menu-beatos", () => navegar("beatos"));
-    registrarEvento("menu-maria", () => navegar("maria"));
-    registrarEvento("menu-novenas", () => navegar("novenas"));
-    registrarEvento("menu-devociones", () => navegar("devociones"));
-    registrarEvento("menu-favoritas", () => navegar("favoritas"));
-    registrarEvento("menu-progreso", () => navegar("progreso"));
+    registrarEvento("menu-santos", () => navegarDesdeMenu("santos"));
+    registrarEvento("menu-beatos", () => navegarDesdeMenu("beatos"));
+    registrarEvento("menu-maria", () => navegarDesdeMenu("maria"));
+    registrarEvento("menu-novenas", () => navegarDesdeMenu("novenas"));
+    registrarEvento("menu-devociones", () => navegarDesdeMenu("devociones"));
+    registrarEvento("menu-favoritas", () => navegarDesdeMenu("favoritas"));
+    registrarEvento("menu-progreso", () => navegarDesdeMenu("progreso"));
 
     registrarEvento(
 
         "menu-camino",
 
-        () => navegar("camino")
+        () => navegarDesdeMenu("camino")
 
     );
 
@@ -382,7 +382,7 @@ function registrarEventos() {
 
         "menu-configuracion",
 
-        () => navegar("configuracion")
+        () => navegarDesdeMenu("configuracion")
 
     );
 
@@ -425,7 +425,7 @@ function registrarEventos() {
 
         "menu-participa",
 
-        () => navegar("participa")
+        () => navegarDesdeMenu("participa")
 
     );
 
@@ -433,7 +433,7 @@ function registrarEventos() {
 
         "menu-acerca",
 
-        () => navegar("acerca")
+        () => navegarDesdeMenu("acerca")
 
     );
 
@@ -492,6 +492,12 @@ function registrarEvento(
 /* ==========================================
    MENÚ LATERAL
 ========================================== */
+
+function navegarDesdeMenu(ruta) {
+    cerrarMenu();
+    navegar(ruta);
+}
+
 
 let elementoConFocoAntesDelMenu = null;
 
