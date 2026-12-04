@@ -32,7 +32,9 @@ La aplicación continuará desarrollándose como una **PWA multiplataforma**, pe
 
 ## Estado actual
 
-**Versión actual: 1.7.1**
+**Versión funcional registrada en APP_CONFIG: 1.8.0**
+
+La etapa V1.9 de navegación, accesibilidad y experiencia de lectura está integrada en main. El Bloque B se ejecuta conforme a docs/bloque-b-matriz.md.
 
 La versión 1.5.0 cierra una etapa centrada en descubrimiento, continuidad de oración, adaptación móvil y el primer modelo de camino personal.
 
@@ -132,3 +134,20 @@ La versión funcional y la generación de caché son conceptos distintos: la pri
 No deben utilizarse números antiguos de cache-busting salvo que exista una razón documentada.
 
 El splash nativo se mantiene sujeto a la selección de iconos que realiza el navegador a partir del manifest; no existe un campo estándar independiente para definir un icono exclusivo del splash.
+
+## Bloque B — Calendario y contenido espiritual
+
+La matriz de trabajo, auditoría estructural inicial, hallazgos y criterios de aceptación están documentados en docs/bloque-b-matriz.md.
+
+- [x] B1: inventario estructural de calendarios y celebraciones.
+- [ ] B1: verificación litúrgica con fuentes oficiales.
+- [ ] B2: normalización de fechas y reglas móviles.
+- [ ] B3: mejoras funcionales del calendario.
+- [ ] B4–B5: auditoría y enriquecimiento editorial de novenas.
+- [ ] B6: validación integral.
+
+**Regla de integración:** el desarrollo del Bloque B se realiza directamente en main. Cada cambio de recursos de la PWA debe incrementar la caché del Service Worker y revisar el App Shell para conservar disponibilidad offline.
+
+## Horizonte V2.0–V3.0
+
+El horizonte de internacionalización, calendario regional avanzado, evolución de Mi Camino, notificaciones, biblioteca espiritual, audio, sincronización y evolución arquitectónica/TWA está descrito en docs/bloque-b-matriz.md. Se abordará por versiones, con auditorías y criterios de aceptación propios.
