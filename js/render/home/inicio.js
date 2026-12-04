@@ -140,10 +140,9 @@ function obtenerNovenaEnProgresoActiva(catalogo = [], progreso = {}) {
 }
 
 /*
- * "Santo del día" es una función litúrgica independiente.
- * No se deriva de la novena activa ni de la próxima novena.
- * Solo considera contenidos de la categoría santos cuya
- * festividad corresponde al día actual.
+ * Las celebraciones del día se obtienen directamente de las
+ * fechas de cada registro publicado, sin limitarse a santos.
+ * La agenda conserva las coincidencias entre categorías.
  */
 function obtenerCelebracionesDelDia(catalogo = [], fecha = obtenerFechaActual()) {
     if (!Array.isArray(catalogo)) {
