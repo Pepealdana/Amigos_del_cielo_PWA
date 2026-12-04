@@ -231,7 +231,7 @@
         "day": 9,
         "month": 7,
         "movable": false,
-        "liturgicalRank": "Memoria"
+        "liturgicalRank": "Fiesta"
       },
       "prayerStructure": {
         "type": "standard-novena",
