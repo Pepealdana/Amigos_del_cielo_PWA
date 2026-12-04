@@ -1873,6 +1873,13 @@ function existeCatalogo() {
 
 }
 
+
+/* COPIAS DE SEGURIDAD V1.7 */
+let copiaSeguridadPendiente=null;
+function descargarCopiaSeguridad(){const blob=new Blob([JSON.stringify(crearRespaldo(),null,2)],{type:"application/json"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download=`amigos-del-cielo-respaldo-${new Date().toISOString().slice(0,10)}.json`;document.body.appendChild(a);a.click();a.remove();URL.revokeObjectURL(url);}
+async function procesarArchivoCopia(file){if(file.size>BACKUP_MAX_BYTES){mostrarModal("Copia demasiado grande","<p>El límite permitido es 5 MB.</p>");return;}try{const r=validarRespaldo(await file.text());if(!r.ok){mostrarModal("Copia no válida",`<p>${escaparHTML(r.error)}</p>`);return;}copiaSeguridadPendiente=r.respaldo;const d=r.respaldo.data,fecha=new Date(r.respaldo.createdAt).toLocaleString("es");mostrarModal("Restaurar copia de seguridad",`<p>Archivo validado correctamente.</p><ul><li>Fecha: ${escaparHTML(fecha)}</li><li>Versión: ${escaparHTML(r.respaldo.appVersion)}</li><li>Novenas: ${Object.keys(d.progress).length}</li><li>Favoritos: ${d.favorites.length}</li><li>Intenciones: ${Object.keys(d.intentions).length}</li><li>Patronos anuales: ${Object.keys(d.annualPatron).length}</li></ul><p><strong>Combinar</strong> conserva los datos actuales. <strong>Reemplazar</strong> sustituye los cinco apartados locales.</p><div class="button-group modal-action-group"><button class="btn btn-primary" type="button" data-action="backup-restore-merge">Combinar datos</button><button class="btn btn-outline" type="button" data-action="backup-restore-replace">Reemplazar datos</button></div>`,"Cancelar");}catch{copiaSeguridadPendiente=null;mostrarModal("Error al leer la copia","<p>No fue posible leer el archivo seleccionado.</p>");}}
+function restaurarCopiaPendiente(modo){if(!copiaSeguridadPendiente)return;const datos=prepararRestauracionBackup(copiaSeguridadPendiente,modo);if(!guardarRestauracionBackup(datos)){mostrarModal("No se pudo restaurar","<p>No fue posible guardar los datos. Se intentó recuperar el almacenamiento anterior.</p>");return;}copiaSeguridadPendiente=null;cerrarModal();window.location.reload();}
+
 /* ==========================================
    FIN APP
 ========================================== */
@@ -1893,6 +1900,11 @@ function manejarClicksPWA(evento) {
 
         const tipo = accion.dataset.action;
         const id = accion.dataset.id;
+
+        if (tipo === "backup-export") { descargarCopiaSeguridad(); return; }
+        if (tipo === "backup-import-open") { document.getElementById("backup-file")?.click(); return; }
+        if (tipo === "backup-restore-merge") { restaurarCopiaPendiente("combinar"); return; }
+        if (tipo === "backup-restore-replace") { restaurarCopiaPendiente("reemplazar"); return; }
 
         if (tipo === "open-novena" && id) {
             cerrarModal();
@@ -2192,6 +2204,12 @@ document.addEventListener("submit", manejarFormularioParticipa);
 document.addEventListener("submit", manejarFormularioCatalogo);
 
 function manejarCambiosPWA(evento) {
+
+    if (evento.target.id === "backup-file" && evento.target.files?.[0]) {
+        procesarArchivoCopia(evento.target.files[0]);
+        evento.target.value = "";
+        return;
+    }
 
     if (evento.target.id === "region-preferida") {
         cambiarRegion(evento.target.value);

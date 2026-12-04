@@ -172,6 +172,17 @@ function renderConfiguracion() {
 
             </section>
 
+            <section class="simple-panel backup-panel">
+                <h3>Copias de seguridad</h3>
+                <p>Guarda tu progreso, favoritos, preferencias, intenciones y amigo del cielo anual en un archivo JSON local.</p>
+                <div class="button-group">
+                    <button class="btn btn-primary" type="button" data-action="backup-export">Exportar copia</button>
+                    <button class="btn btn-outline" type="button" data-action="backup-import-open">Restaurar copia</button>
+                </div>
+                <input id="backup-file" type="file" accept="application/json,.json" hidden>
+                <p class="settings-help">El archivo queda bajo tu control. Puedes conservarlo o transferirlo a otro dispositivo.</p>
+            </section>
+
             <p class="version">
                 Versión ${APP_CONFIG.version}
             </p>
