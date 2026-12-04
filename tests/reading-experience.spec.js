@@ -57,6 +57,47 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
         await expect(page).toHaveURL(/[?&]dia=3/);
     });
 
+
+    test("usa contraste legible en la tarjeta de continuidad con tema oscuro", async ({ page }) => {
+        await page.addInitScript(() => {
+            localStorage.setItem("adc-reading-experience", JSON.stringify({
+                scale: 1,
+                paragraphSpacing: false,
+                prayerMode: false,
+                lastReading: { id: "san-jose", day: 3, title: "San José" },
+                positions: {}
+            }));
+        });
+        await page.goto("/?ruta=camino");
+        await page.locator("body").evaluate(body => body.classList.add("dark"));
+
+        const button = page.locator("[data-adc-resume-reading]");
+        await expect(button).toBeVisible();
+        const colors = await button.evaluate(element => ({
+            foreground: getComputedStyle(element).color,
+            background: getComputedStyle(element).backgroundColor
+        }));
+        expect(colors.foreground).toBe("rgb(23, 43, 61)");
+        expect(colors.background).not.toBe("rgba(0, 0, 0, 0)");
+    });
+
+    test("descarta días guardados fuera del rango admitido por el enrutador", async ({ page }) => {
+        await page.addInitScript(() => {
+            localStorage.setItem("adc-reading-experience", JSON.stringify({
+                scale: 1,
+                paragraphSpacing: false,
+                prayerMode: false,
+                lastReading: { id: "san-jose", day: 10, title: "San José" },
+                positions: {}
+            }));
+        });
+        await page.goto("/?ruta=camino");
+
+        await expect(page.locator("[data-adc-recent-reading]")).toHaveCount(0);
+        const saved = await page.evaluate(() => JSON.parse(localStorage.getItem("adc-reading-experience")));
+        expect(saved.lastReading).toBeNull();
+    });
+
     test("recuerda la posición de lectura por novena y día", async ({ page }) => {
         await page.goto("/?ruta=dia&novena=san-jose&dia=4");
         await expect(page.locator(".adc-reader-toolbar")).toBeVisible();
