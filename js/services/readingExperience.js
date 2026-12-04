@@ -50,7 +50,7 @@
         if (!body) return;
         body.style.setProperty("--adc-reading-scale", String(preferences.scale));
         body.classList.toggle("adc-reading-spaced", Boolean(preferences.paragraphSpacing));
-        body.classList.toggle("adc-prayer-mode", Boolean(preferences.prayerMode));
+        body.classList.toggle("adc-prayer-mode", Boolean(preferences.prayerMode && routeReading()));
     }
 
     function routeReading() {
@@ -117,7 +117,7 @@
         const wrapper = document.createElement("div");
         wrapper.dataset.adcReaderToolbar = "true";
         wrapper.innerHTML = toolbarMarkup();
-        home.insertBefore(wrapper.firstElementChild, home.firstChild);
+        home.insertBefore(wrapper, home.firstChild);
         activeReadingKey = reading.key;
         rememberReading(reading);
         applyPreferences();
