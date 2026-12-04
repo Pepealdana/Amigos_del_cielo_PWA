@@ -303,6 +303,8 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
 
 
     test("el menú lateral ofrece accesos directos y refleja la sección activa", async ({ page }) => {
+        // El menú es permanente a partir de 901 px; validar aquí el panel desplegable.
+        await page.setViewportSize({ width: 900, height: 800 });
         await page.goto("/");
         await page.locator("#btn-menu").click();
 
@@ -318,6 +320,8 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
     });
 
     test("el menú devuelve el foco al control que lo abrió al cerrarse con Escape", async ({ page }) => {
+        // Mantener la prueba dentro del breakpoint con botón de apertura.
+        await page.setViewportSize({ width: 900, height: 800 });
         await page.goto("/");
         const trigger = page.locator("#btn-menu");
         await trigger.click();
