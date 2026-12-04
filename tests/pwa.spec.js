@@ -437,5 +437,26 @@ test.describe("Calendario litúrgico y programación de novenas", () => {
         await page.goto("/");
         await expect(page.getByRole("heading", { name: "Novenas próximas" })).toBeVisible();
         await expect(page.locator(".calendar-agenda-list")).toBeAttached();
+
+        const programacion = await page.evaluate(() => {
+            const agenda = obtenerNovenasCalendarioProximas(
+                state.catalogo,
+                new Date(2026, 11, 4),
+                8
+            );
+            return agenda.map(item => ({
+                id: item.novena.id,
+                inicio: formatearFechaISO(item.estado.inicio),
+                estado: item.estado.estado,
+                dias: item.diasParaInicio
+            }));
+        });
+
+        expect(programacion).toContainEqual({
+            id: "virgen-de-guadalupe",
+            inicio: "2026-12-04",
+            estado: "proxima",
+            dias: 0
+        });
     });
 });
