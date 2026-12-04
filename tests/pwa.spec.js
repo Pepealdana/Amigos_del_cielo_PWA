@@ -301,4 +301,52 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         );
     });
 
+
+    test("el menú lateral ofrece accesos directos y refleja la sección activa", async ({ page }) => {
+        await page.goto("/");
+        await page.getByRole("button", { name: "Abrir menú" }).click();
+
+        const menu = page.getByRole("navigation", { name: "Menú principal" });
+        await expect(menu).toHaveAttribute("aria-hidden", "false");
+        await expect(menu.getByRole("button", { name: "Advocaciones marianas" })).toBeVisible();
+
+        await menu.getByRole("button", { name: "Novenas" }).click();
+        await expect(page).toHaveURL(/[?&]ruta=novenas(?:&|$)/);
+        await expect(page.locator("#menu-novenas")).toHaveAttribute("aria-current", "page");
+        await expect(page.locator('[data-route="biblioteca"]')).toHaveAttribute("aria-current", "page");
+        await expect(menu).toHaveAttribute("aria-hidden", "true");
+    });
+
+    test("el menú devuelve el foco al control que lo abrió al cerrarse con Escape", async ({ page }) => {
+        await page.goto("/");
+        const trigger = page.getByRole("button", { name: "Abrir menú" });
+        await trigger.click();
+
+        const menu = page.getByRole("navigation", { name: "Menú principal" });
+        await expect(menu).toHaveAttribute("aria-hidden", "false");
+        await page.keyboard.press("Escape");
+
+        await expect(menu).toHaveAttribute("aria-hidden", "true");
+        await expect(trigger).toHaveAttribute("aria-expanded", "false");
+        await expect(trigger).toBeFocused();
+    });
+
+    test("la navegación inferior mantiene una sola sección principal activa", async ({ page }) => {
+        await page.goto("/?ruta=beatos");
+        await expect(page.locator('[data-route="biblioteca"]')).toHaveAttribute("aria-current", "page");
+        await expect(page.locator('[data-route="inicio"]')).not.toHaveAttribute("aria-current", "page");
+        await page.goto("/?ruta=progreso");
+        await expect(page.locator('[data-route="camino"]')).toHaveAttribute("aria-current", "page");
+        await expect(page.locator('[data-route="biblioteca"]')).not.toHaveAttribute("aria-current", "page");
+    });
+
+    test("el encabezado usa solo tres controles alineados en su rejilla", async ({ page }) => {
+        await page.goto("/");
+        await expect(page.locator(".header-top > *")).toHaveCount(3);
+        const columnas = await page.locator(".header-top").evaluate(el =>
+            getComputedStyle(el).gridTemplateColumns
+        );
+        expect(columnas.split(" ").length).toBe(3);
+    });
+
 });
