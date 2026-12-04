@@ -13,7 +13,7 @@ const APP_CONFIG = {
     descripcion:
         "Novenas, santos y oración diaria.",
 
-    version: "1.6.1",
+    version: "1.7.0",
 
     autor: "Peter Aldana",
 

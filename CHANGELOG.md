@@ -1,3 +1,13 @@
+## [1.7.0] — Copias de seguridad locales
+
+- Se añade exportación de datos personales a JSON versionado.
+- Se valida el archivo antes de ofrecer la restauración.
+- Se incluyen progreso, favoritos, configuración, intenciones y patrono anual.
+- Se ofrecen restauración combinada y reemplazo explícito.
+- La escritura intenta revertirse si falla el almacenamiento local.
+- No se añade backend ni sincronización remota.
+- Service Worker: v347.
+
 ## [1.5.0] — Descubrimiento, Mi Camino y experiencia móvil
 
 ### Corrección posterior — navegación táctil de Santos

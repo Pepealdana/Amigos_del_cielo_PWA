@@ -19,13 +19,13 @@ La aplicación está diseñada para:
 - permitir conocer la vida, celebración, patronazgos y virtudes de santos y beatos;
 - descubrir advocaciones marianas y devociones;
 - ayudar a encontrar testimonios relacionados con una situación o una virtud que el usuario quiera cultivar;
-- conservar favoritos y progreso de manera local;
+- conservar favoritos y progreso de manera local;\n- exportar y restaurar copias de seguridad JSON desde Configuración;
 - ofrecer una experiencia instalable como aplicación en dispositivos compatibles;
 - funcionar parcialmente sin conexión gracias a su arquitectura PWA y Service Worker.
 
 ## Alcance actual
 
-**Versión actual: 1.5.0**
+**Versión actual: 1.7.0**
 
 La versión 1.5.0 consolida la experiencia de descubrimiento y continuidad: Mi Camino, exploración por virtudes e intenciones, descubrimiento variable del catálogo y adaptación responsive para pantallas móviles.
 

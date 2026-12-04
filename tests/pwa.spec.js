@@ -117,6 +117,44 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         ).toBeVisible();
     });
 
+    test("genera y valida una copia de seguridad local", async ({ page }) => {
+        await page.goto("/");
+        const resultado = await page.evaluate(() => {
+            const copia = crearRespaldo();
+            const validada = validarRespaldo(JSON.stringify(copia));
+            return {
+                ok: validada.ok,
+                schema: validada.respaldo?.backupSchema,
+                claves: Object.keys(validada.respaldo?.data || {}).sort()
+            };
+        });
+        expect(resultado.ok).toBe(true);
+        expect(resultado.schema).toBe(1);
+        expect(resultado.claves).toEqual([
+            "annualPatron", "favorites", "intentions", "progress", "settings"
+        ]);
+    });
+
+    test("rechaza copias incompatibles sin modificar el almacenamiento", async ({ page }) => {
+        await page.goto("/");
+        const resultado = await page.evaluate(() => {
+            const antes = localStorage.getItem("adc-progress");
+            const validada = validarRespaldo(JSON.stringify({
+                app: "Amigos del Cielo",
+                backupSchema: 99,
+                createdAt: new Date().toISOString(),
+                data: {}
+            }));
+            return {
+                ok: validada.ok,
+                antes,
+                despues: localStorage.getItem("adc-progress")
+            };
+        });
+        expect(resultado.ok).toBe(false);
+        expect(resultado.despues).toBe(resultado.antes);
+    });
+
     test("oculta del inicio las novenas completadas y conserva las activas", async ({ page }) => {
         await page.addInitScript(() => {
             localStorage.setItem("adc-progress", JSON.stringify({
