@@ -455,7 +455,7 @@ test.describe("Calendario litúrgico y programación de novenas", () => {
         expect(programacion).toContainEqual({
             id: "virgen-de-guadalupe",
             inicio: "2026-12-04",
-            estado: "proxima",
+            estado: "en-curso",
             dias: 0
         });
     });
