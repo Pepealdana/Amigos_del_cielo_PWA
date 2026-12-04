@@ -47,7 +47,7 @@
                 paragraphSpacing: stored.paragraphSpacing === true,
                 prayerMode: stored.prayerMode === true,
                 lastReading: typeof last?.id === "string" && last.id.length <= 180 &&
-                    Number.isInteger(lastDay) && lastDay >= 1 && lastDay <= 99
+                    Number.isInteger(lastDay) && lastDay >= 1 && lastDay <= 9
                     ? {
                         id: last.id,
                         day: lastDay,
@@ -85,7 +85,7 @@
         if (params.get("ruta") !== "dia") return null;
         const id = params.get("novena");
         const day = Number(params.get("dia") || 1);
-        if (!id || !Number.isInteger(day) || day < 1 || day > 99) return null;
+        if (!id || !Number.isInteger(day) || day < 1 || day > 9) return null;
         return { id, day, key: id + ":" + day };
     }
 
