@@ -253,7 +253,21 @@ function marcarDiaRezado(novenaId, dia) {
         return { ok: false, reason: "DAY_INVALID" };
     }
 
+    /*
+     * Si el usuario llegó mediante un enlace directo a un día y todavía
+     * no había iniciado la novena, la primera acción explícita de marcar
+     * ese día como rezado establece el punto de inicio de su recorrido.
+     *
+     * Abrir el día por sí solo no crea progreso ni lo marca como rezado.
+     */
+    const estadoPrevio = obtenerEstadoProgresoNovena(novenaId);
     const anterior = normalizarRegistroProgreso(novenaId);
+
+    if (!estadoPrevio.iniciada) {
+        anterior.dia = numeroDia;
+        anterior.diaInicio = numeroDia;
+    }
+
     const diasVisitados = [...anterior.diasVisitados];
 
     if (!diasVisitados.includes(numeroDia)) {
