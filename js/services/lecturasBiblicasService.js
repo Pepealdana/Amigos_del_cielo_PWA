@@ -70,7 +70,7 @@ function obtenerLecturaBiblica(novena, dia) {
     const theme = normalize(dia.theme);
     const search = virtue + " " + title + " " + theme;
     const specific = LECTURAS_POR_SANTO[id];
-    let selected = specific || LECTURAS_BIBLICAS.find(item =>
+    let selected = (Number(dia.day) === 1 ? specific : null) || LECTURAS_BIBLICAS.find(item =>
         item.keys.some(key => search.includes(key))
     );
     if (!selected) {
