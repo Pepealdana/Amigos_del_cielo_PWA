@@ -64,3 +64,17 @@ La aplicación distingue entre:
 - **Pendiente editorial:** existe una atribución o referencia, pero falta verificar edición, texto o derechos.
 
 No se convierte una frase popular en cita textual solo por aparecer repetida en páginas devocionales. Las homilías papales sobre un santo tampoco se atribuyen a ese santo.
+
+## Actualización editorial — 5 de diciembre de 2026
+
+La sección «De sus escritos» ya no utiliza mensajes de contenido pendiente. El banco contiene 25 perfiles de autores y 47 obras identificadas; cada obra tiene una síntesis editorial original que explica su contenido y su relación con la espiritualidad del autor.
+
+- Las síntesis se identifican expresamente como **síntesis editorial**, no como citas textuales.
+- Se conservan 10 fragmentos textuales con atribución, referencia y fuente identificable.
+- No se reproducen fragmentos de obras cuya edición o traducción requiere autorización para una aplicación digital. En esos casos se muestra una descripción sustantiva de la obra.
+- La ficha de cada autor presenta una introducción sobre el conjunto de sus escritos.
+- En la vista del día, cuando no existe un fragmento textual para ese día, se muestra la síntesis de la obra principal en lugar de un aviso provisional.
+- Se corrigió el identificador duplicado de «Cartas» y «Epistolario» en el registro de santa Catalina de Siena.
+- Las descripciones se muestran dentro de la aplicación; el componente no ofrece enlaces externos como sustituto del contenido.
+
+Esta actualización completa el contenido descriptivo de las 47 obras registradas en el banco, pero no significa que existan nueve citas textuales por autor ni que todas las obras estén reproducidas íntegramente. Las citas adicionales requieren cotejo de edición y revisión de derechos.
