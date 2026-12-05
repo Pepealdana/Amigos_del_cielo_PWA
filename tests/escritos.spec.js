@@ -1,12 +1,16 @@
 const { test, expect } = require("@playwright/test");
 
-test.describe("Escritos espirituales", () => {
-    test("muestra la obra de Santa Faustina y enlaza al texto de referencia", async ({ page }) => {
+test.describe("Escritos y legado espiritual", () => {
+    test("muestra una síntesis útil del Diario de Santa Faustina sin reproducir texto protegido", async ({ page }) => {
         await page.goto("/?ruta=portada&novena=santa-faustina-kowalska");
-        await expect(page.locator(".author-writings")).toContainText("Diario");
-        await expect(page.locator(".author-writings a")).toHaveAttribute("href", /saint-faustina\.org/);
+        const section = page.locator(".author-writings");
+        await expect(section).toContainText("Diario");
+        await expect(section).toContainText("Seis cuadernos");
+        await expect(section).toContainText("Síntesis editorial");
+        await expect(section).not.toContainText("en preparación");
         await page.goto("/?ruta=dia&novena=santa-faustina-kowalska&dia=6");
-        await expect(page.locator(".author-writing-day")).toContainText("No se reproduce un fragmento");
+        await expect(page.locator(".author-writing-day")).toContainText("Seis cuadernos");
+        await expect(page.locator(".author-writing-day")).not.toContainText("Estamos preparando");
     });
 
     test("muestra el fragmento de Nada te turbe con referencia", async ({ page }) => {
@@ -17,17 +21,39 @@ test.describe("Escritos espirituales", () => {
         await expect(section).toContainText("Solo Dios basta");
     });
 
-    test("el banco tiene esquema válido y autores únicos", async ({ page }) => {
+    test("muestra contenido editorial de Camino en la ficha de san Josemaría", async ({ page }) => {
+        await page.goto("/?ruta=portada&novena=san-josemaria-escriva");
+        const section = page.locator(".author-writings");
+        await expect(section).toContainText("Camino");
+        await expect(section).toContainText("Colección de puntos breves de meditación");
+        await expect(section).not.toContainText("en preparación");
+        await expect(section.locator("a")).toHaveCount(0);
+    });
+
+    test("todas las obras del banco tienen síntesis y los identificadores son únicos", async ({ page }) => {
         await page.goto("/");
         const result = await page.evaluate(async () => {
             const data = await (await fetch("./data/escritos.json")).json();
-            return { version: data.schemaVersion, count: data.authors.length,
-                unique: new Set(data.authors.map(x => x.authorId)).size === data.authors.length,
-                valid: data.authors.every(x => x.authorId && Array.isArray(x.works) && x.works.length) };
+            return {
+                version: data.schemaVersion,
+                count: data.authors.length,
+                uniqueAuthors: new Set(data.authors.map(x => x.authorId)).size === data.authors.length,
+                allWorksHaveDescription: data.authors.every(author =>
+                    author.works.length > 0 &&
+                    author.works.every(work => typeof work.description === "string" && work.description.trim().length > 30) &&
+                    new Set(author.works.map(work => work.id)).size === author.works.length
+                ),
+                quotesHaveMetadata: data.authors.every(author => author.dailyTexts.every(entry =>
+                    entry.excerpt && entry.reference && entry.attribution && entry.sourceName && entry.sourceUrl
+                )),
+                quoteCount: data.authors.reduce((total, author) => total + author.dailyTexts.length, 0)
+            };
         });
         expect(result.version).toBe(1);
-        expect(result.count).toBeGreaterThanOrEqual(10);
-        expect(result.unique).toBe(true);
-        expect(result.valid).toBe(true);
+        expect(result.count).toBe(25);
+        expect(result.uniqueAuthors).toBe(true);
+        expect(result.allWorksHaveDescription).toBe(true);
+        expect(result.quotesHaveMetadata).toBe(true);
+        expect(result.quoteCount).toBe(10);
     });
 });
