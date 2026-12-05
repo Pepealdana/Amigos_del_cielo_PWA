@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "updatedAt": "2026-12-04",
-  "editorialPolicy": "Mostrar dentro de la aplicación fragmentos breves cotejados, con obra, referencia y fuente editorial visible. No atribuir citas por afinidad temática. No enlazar al usuario fuera de la aplicación para leer el fragmento. Obras con derechos o traducciones no verificados permanecen sin reproducción hasta revisión.",
+  "editorialPolicy": "La app presenta citas breves solo cuando se han cotejado con una fuente identificable y se puede reproducir la traducción. En obras con traducciones o ediciones protegidas, se conserva la ficha bibliográfica sin fragmentos hasta contar con autorización o una versión de dominio público. Homilías y documentos papales se atribuyen a su autor real, no al santo homenajeado.",
   "authors": [
     {
       "authorId": "santa-faustina-kowalska",
@@ -54,7 +54,7 @@
     {
       "authorId": "san-benito-abad",
       "authorName": "San Benito Abad",
-      "status": "work-identified",
+      "status": "excerpt-loaded",
       "works": [
         {
           "id": "regla",
@@ -64,10 +64,21 @@
           "rightsStatus": "public-domain-original",
           "url": "https://osb.org/our-roots/the-rule/texts-and-translations-of-the-rule-of-saint-benedict/",
           "linkLabel": "Consultar textos y traducciones",
-          "reference": "Capítulo 4, §21: «No anteponer nada al amor de Cristo»."
+          "reference": "Capítulo 4, §21; capítulo 72, sobre el celo bueno."
         }
       ],
-      "dailyTexts": []
+      "dailyTexts": [
+        {
+          "day": 1,
+          "workId": "regla",
+          "excerpt": "No anteponer nada al amor de Cristo.",
+          "reference": "Regla de los monjes, capítulo 4, instrumento 21.",
+          "attribution": "San Benito Abad",
+          "sourceName": "Regla de san Benito · capítulo 4, §21",
+          "sourceUrl": "https://archive.osb.org/rb/text/rbejms2.html",
+          "note": "La fuente consultada presenta el texto inglés; la frase española corresponde a la traducción tradicional de este pasaje."
+        }
+      ]
     },
     {
       "authorId": "san-francisco-de-asis",
@@ -152,7 +163,7 @@
     {
       "authorId": "san-juan-bosco",
       "authorName": "San Juan Bosco",
-      "status": "work-identified",
+      "status": "excerpt-loaded",
       "works": [
         {
           "id": "memorias",
@@ -174,7 +185,26 @@
           "rightsStatus": "public-domain-original"
         }
       ],
-      "dailyTexts": []
+      "dailyTexts": [
+        {
+          "day": 1,
+          "workId": "sistema-preventivo",
+          "excerpt": "Este sistema descansa por entero en la razón, en la religión y en el amor.",
+          "reference": "El sistema preventivo en la educación de la juventud (1877), primera parte.",
+          "attribution": "San Juan Bosco",
+          "sourceName": "SDB.ORG · Escritos de Don Bosco",
+          "sourceUrl": "https://www.sdb.org/es/Don_Bosco/Scritti/Escritos/El_sistema_preventivo_en_la_educacion_de_la_juventud"
+        },
+        {
+          "day": 2,
+          "workId": "sistema-preventivo",
+          "excerpt": "Los educadores, como padres amorosos, hablan, sirven de guía en toda circunstancia, dan consejos y corrigen con amabilidad.",
+          "reference": "El sistema preventivo en la educación de la juventud (1877), primera parte.",
+          "attribution": "San Juan Bosco",
+          "sourceName": "SDB.ORG · Escritos de Don Bosco",
+          "sourceUrl": "https://www.sdb.org/es/Don_Bosco/Scritti/Escritos/El_sistema_preventivo_en_la_educacion_de_la_juventud"
+        }
+      ]
     },
     {
       "authorId": "santa-catalina-de-siena",
@@ -186,13 +216,22 @@
           "title": "El diálogo",
           "kindLabel": "Obra espiritual",
           "primary": true,
-          "rightsStatus": "public-domain-original"
+          "rightsStatus": "public-domain-original",
+          "url": "https://www.dominicos.org/quienes-somos/grandes-figuras/santa-catalina-de-siena/fuentes-para-su-conocimiento/",
+          "reference": "Obra dictada entre 1377 y 1378; estructura de 167 capítulos. La traducción moderna debe verificarse antes de reproducir fragmentos."
         },
         {
           "id": "cartas",
           "title": "Cartas",
           "kindLabel": "Epistolario",
           "rightsStatus": "public-domain-original"
+        },
+        {
+          "id": "cartas",
+          "title": "Epistolario",
+          "kindLabel": "Cartas",
+          "rightsStatus": "public-domain-original",
+          "reference": "Cartas dirigidas a autoridades eclesiales, discípulos y comunidades; identificar carta y edición en cada cita."
         }
       ],
       "dailyTexts": []
@@ -200,7 +239,7 @@
     {
       "authorId": "santa-clara-de-asis",
       "authorName": "Santa Clara de Asís",
-      "status": "work-identified",
+      "status": "excerpt-loaded",
       "works": [
         {
           "id": "regla",
@@ -222,7 +261,26 @@
           "rightsStatus": "public-domain-original"
         }
       ],
-      "dailyTexts": []
+      "dailyTexts": [
+        {
+          "day": 1,
+          "workId": "cartas",
+          "excerpt": "Sed siempre amantes de Dios y de vuestras almas y de todas vuestras hermanas.",
+          "reference": "Bendición de santa Clara, §14.",
+          "attribution": "Santa Clara de Asís",
+          "sourceName": "Directorio Franciscano · Escritos completos de Santa Clara",
+          "sourceUrl": "https://www.franciscanos.org/esscl/escritossc.html"
+        },
+        {
+          "day": 2,
+          "workId": "cartas",
+          "excerpt": "Abraza como virgen pobre a Cristo pobre.",
+          "reference": "Carta II a santa Inés de Praga, §18.",
+          "attribution": "Santa Clara de Asís",
+          "sourceName": "Directorio Franciscano · Carta II a Inés de Praga",
+          "sourceUrl": "https://www.franciscanos.org/esscl/ctacla2.html"
+        }
+      ]
     },
     {
       "authorId": "santa-laura-montoya",
@@ -417,7 +475,7 @@
     {
       "authorId": "santo-tomas-de-aquino",
       "authorName": "Santo Tomás de Aquino",
-      "status": "candidate-review",
+      "status": "work-identified",
       "works": [
         {
           "id": "suma",
@@ -425,7 +483,121 @@
           "kindLabel": "Obra teológica",
           "primary": true,
           "rightsStatus": "public-domain-original",
-          "reference": "Candidato; la ficha actual no identifica obra propia."
+          "reference": "Edición digital en castellano ofrecida por los dominicos; traducción editorial con derechos que deben respetarse.",
+          "url": "https://www.dominicos.org/estudio/recurso/suma-teologica/"
+        }
+      ],
+      "dailyTexts": []
+    },
+    {
+      "authorId": "san-juan-pablo-ii",
+      "authorName": "San Juan Pablo II",
+      "status": "excerpt-loaded",
+      "intro": "Textos del magisterio pontificio escrito por Karol Wojtyła durante su pontificado. Se distingue entre encíclicas, exhortaciones y cartas apostólicas.",
+      "works": [
+        {
+          "id": "redemptor-hominis",
+          "title": "Redemptor hominis",
+          "kindLabel": "Carta encíclica",
+          "primary": true,
+          "rightsStatus": "official-text",
+          "reference": "4 de marzo de 1979, n.º 10.",
+          "url": "https://www.vatican.va/content/john-paul-ii/es/encyclicals/documents/hf_jp-ii_enc_04031979_redemptor-hominis.html"
+        },
+        {
+          "id": "dives-in-misericordia",
+          "title": "Dives in misericordia",
+          "kindLabel": "Carta encíclica",
+          "rightsStatus": "official-text",
+          "reference": "30 de noviembre de 1980."
+        },
+        {
+          "id": "fides-et-ratio",
+          "title": "Fides et ratio",
+          "kindLabel": "Carta encíclica",
+          "rightsStatus": "official-text",
+          "reference": "14 de septiembre de 1998."
+        }
+      ],
+      "dailyTexts": [
+        {
+          "day": 1,
+          "workId": "redemptor-hominis",
+          "excerpt": "El hombre no puede vivir sin amor.",
+          "reference": "Redemptor hominis, n.º 10.",
+          "attribution": "San Juan Pablo II",
+          "sourceName": "Santa Sede · Redemptor hominis, versión española",
+          "sourceUrl": "https://www.vatican.va/content/john-paul-ii/es/encyclicals/documents/hf_jp-ii_enc_04031979_redemptor-hominis.html"
+        }
+      ]
+    },
+    {
+      "authorId": "san-oscar-romero",
+      "authorName": "San Óscar Arnulfo Romero",
+      "status": "work-identified-rights-review",
+      "intro": "Sus homilías, cartas pastorales y diario están documentados en la Colección Virtual de la Universidad Centroamericana José Simeón Cañas. Las transcripciones se mantienen fuera de la app hasta verificar derechos y condiciones de reproducción.",
+      "works": [
+        {
+          "id": "homilias",
+          "title": "Homilías",
+          "kindLabel": "Homilías pastorales",
+          "primary": true,
+          "rightsStatus": "restricted",
+          "reference": "Colección Virtual San Óscar A. Romero, UCA.",
+          "url": "https://coleccion.uca.edu.sv/s/oscar-a-romero/page/escritos"
+        },
+        {
+          "id": "cartas-pastorales",
+          "title": "Cartas pastorales y otros escritos",
+          "kindLabel": "Documentos pastorales",
+          "rightsStatus": "restricted",
+          "url": "https://coleccion.uca.edu.sv/s/oscar-a-romero/page/escritos"
+        },
+        {
+          "id": "diario",
+          "title": "Diario",
+          "kindLabel": "Diario personal",
+          "rightsStatus": "restricted",
+          "url": "https://coleccion.uca.edu.sv/s/oscar-a-romero/page/escritos"
+        }
+      ],
+      "dailyTexts": []
+    },
+    {
+      "authorId": "san-jeronimo",
+      "authorName": "San Jerónimo",
+      "status": "work-identified-rights-review",
+      "works": [
+        {
+          "id": "epistolario",
+          "title": "Epistolario",
+          "kindLabel": "Cartas",
+          "primary": true,
+          "rightsStatus": "translation-review",
+          "reference": "Obras completas, Epistolario, edición bilingüe BAC; verificar edición y derechos de traducción.",
+          "url": "https://catalogo.upsa.es/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=342427"
+        }
+      ],
+      "dailyTexts": []
+    },
+    {
+      "authorId": "san-alfonso-maria-de-ligorio",
+      "authorName": "San Alfonso María de Ligorio",
+      "status": "work-identified",
+      "works": [
+        {
+          "id": "practica-amor",
+          "title": "Práctica del amor a Jesucristo",
+          "kindLabel": "Obra espiritual",
+          "primary": true,
+          "rightsStatus": "public-domain-original",
+          "reference": "Obra ascética del siglo XVIII; cada fragmento deberá cotejarse con una edición histórica de dominio público."
+        },
+        {
+          "id": "glorias-maria",
+          "title": "Las glorias de María",
+          "kindLabel": "Obra mariana",
+          "rightsStatus": "public-domain-original"
         }
       ],
       "dailyTexts": []
