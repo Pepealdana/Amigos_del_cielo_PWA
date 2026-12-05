@@ -13,7 +13,7 @@ function renderObrasDelAutor(novena) {
                         <article class="author-work">
                             <h4>${escaparHTML(work.title)}</h4>
                             <p class="author-work-meta">${escaparHTML(work.kindLabel || "Obra")}</p>
-                            ${work.description ? `<p>${escaparHTML(work.description)}</p>` : ""}
+                            ${work.description ? `<p class="author-work-description"><strong>Síntesis editorial:</strong> ${escaparHTML(work.description)}</p>` : ""}
                             ${work.reference ? `<p class="author-work-reference">${escaparHTML(work.reference)}</p>` : ""}
                             ${excerpts.length
                                 ? excerpts.map(entry => `
@@ -25,7 +25,7 @@ function renderObrasDelAutor(novena) {
                                         ${entry.note ? `<p class="author-writing-note">${escaparHTML(entry.note)}</p>` : ""}
                                     </div>
                                 `).join("")
-                                : `<p class="author-work-pending">Fragmentos en preparación editorial. Se mostrarán aquí cuando el texto y su referencia estén verificados.</p>`}
+                                : ""}
                         </article>`;
                 }).join("")}
             </div>
@@ -44,7 +44,7 @@ function renderEscritosDelDia(novena, dia) {
             <section class="author-writing-day" aria-labelledby="author-writing-day-title">
                 <h3 id="author-writing-day-title">De sus escritos</h3>
                 <p class="author-writing-work"><strong>${escaparHTML(primary.title)}</strong></p>
-                <p class="author-work-pending">Estamos preparando fragmentos auténticos y referencias verificadas para que puedas leerlos directamente aquí.</p>
+                ${primary.description ? `<p class="author-work-description"><strong>Síntesis editorial:</strong> ${escaparHTML(primary.description)}</p>` : ""}
             </section>`;
     }
 
