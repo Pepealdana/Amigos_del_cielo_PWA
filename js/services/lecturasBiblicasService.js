@@ -64,7 +64,7 @@ const LECTURAS_POR_SANTO = {
 function obtenerLecturaBiblica(novena, dia) {
     if (!novena || !dia) return null;
     const id = String(novena.id || "");
-    const normalize = value => String(value || "").toLocaleLowerCase("es").normalize("NFD").replace(/[\\u0300-\\u036f]/g, "");
+    const normalize = value => String(value || "").toLocaleLowerCase("es").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
     const virtue = normalize(dia.virtue);
     const title = normalize(dia.title);
     const theme = normalize(dia.theme);
