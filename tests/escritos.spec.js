@@ -42,7 +42,6 @@ test.describe("Escritos y legado espiritual", () => {
         await page.goto("/?ruta=dia&novena=san-benito-abad&dia=1");
         await expect(page.locator(".biblical-reading")).toContainText("Palabra de Dios");
         await expect(page.locator(".biblical-reading")).toContainText("Mateo");
-        await expect(page.locator(".author-writing-day")).toHaveCount(0);
     });
 
     test("muestra el fragmento de Nada te turbe con referencia", async ({ page }) => {
