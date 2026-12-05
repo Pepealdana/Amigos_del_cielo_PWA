@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "updatedAt": "2026-12-05",
-  "editorialPolicy": "Las citas textuales se muestran solo cuando están cotejadas y su reproducción es compatible con los derechos de la edición. Cuando no hay autorización para reproducir una obra, la aplicación ofrece una síntesis editorial original, claramente diferenciada de una cita. Nunca se muestran avisos de contenido futuro ni frases atribuidas sin referencia.",
+  "editorialPolicy": "La novena debe priorizar fragmentos auténticos de escritos propios, con obra y localización precisa. Se distinguen escritos propios, testimonios históricos y lecturas bíblicas/litúrgicas. No se atribuyen textos ajenos ni se muestran resúmenes editoriales como lecturas. Las traducciones y ediciones se verifican por separado en materia de derechos.",
   "authors": [
     {
       "authorId": "santa-faustina-kowalska",
@@ -401,7 +401,18 @@
           "description": "Los manuscritos A, B y C forman el núcleo de Historia de un alma. El primero relata su vida y vocación; el segundo expresa su comprensión de la misión en la Iglesia y el amor; el tercero recoge pruebas, madurez espiritual y abandono confiado en Dios. Esta es una síntesis editorial, no una transcripción."
         }
       ],
-      "dailyTexts": [],
+      "dailyTexts": [
+        {
+          "day": 4,
+          "workId": "manuscritos",
+          "excerpt": "El amor de Nuestro Señor revélase lo mismo en el alma más sencilla que en la más sublime.",
+          "reference": "Historia de un alma, Manuscrito A, capítulo I.",
+          "attribution": "Santa Teresita de Lisieux",
+          "sourceName": "Historia de un alma, edición española de 1926; ejemplar catalogado con licencia CC0 1.0 por la Universitat de Lleida.",
+          "sourceUrl": "https://fonsespecials.udl.cat/handle/10459.2/45289?show=full",
+          "note": "Fragmento cotejado con el texto de la autobiografía. Se conserva la redacción de la edición española de 1926."
+        }
+      ],
       "intro": "Los escritos de Teresa del Niño Jesús incluyen tres manuscritos autobiográficos, cartas, poemas y oraciones. Su enseñanza espiritual se conoce como el camino de la infancia espiritual: confianza y entrega a la misericordia de Dios."
     },
     {
@@ -669,7 +680,18 @@
           "description": "Obra de espiritualidad mariana que reúne reflexiones, explicaciones de la Salve, ejemplos y oraciones sobre la intercesión de María. Debe distinguirse la obra original de las ediciones y añadidos posteriores."
         }
       ],
-      "dailyTexts": [],
+      "dailyTexts": [
+        {
+          "day": 1,
+          "workId": "practica-amor",
+          "excerpt": "Toda la santidad y toda la perfección consiste en amar a Jesucristo, nuestro Dios, nuestro soberano bien y nuestro Salvador.",
+          "reference": "Práctica del amor a Jesucristo, capítulo I, §1.",
+          "attribution": "San Alfonso María de Ligorio",
+          "sourceName": "Tercera edición castellana, Barcelona, A. Pons y C.ª, 1845; traducción de Joaquim Roca y Cornet.",
+          "sourceUrl": "https://verbo.vozcatolica.com/wp-content/uploads/2023/04/San-Alfonso-Practica-de-amor-a-Jesucristo.pdf",
+          "note": "Texto cotejado con una edición histórica castellana de 1845, disponible en dominio público."
+        }
+      ],
       "intro": "San Alfonso María de Ligorio escribió obras de teología moral, espiritualidad y devoción mariana, con un lenguaje pastoral orientado a la vida cristiana cotidiana."
     },
     {
@@ -736,6 +758,24 @@
       ],
       "dailyTexts": [],
       "intro": "San Alberto Hurtado escribió sobre la vida cristiana, la justicia social y la responsabilidad ante la pobreza. Su pensamiento une espiritualidad, formación y compromiso con las personas más vulnerables."
+    },
+    {
+      "authorId": "san-patricio",
+      "authorName": "San Patricio",
+      "status": "excerpt-loaded",
+      "works": [],
+      "dailyTexts": [
+        {
+          "day": 1,
+          "workId": "confessio",
+          "excerpt": "Desde que lo conocí, creció en mí el amor de Dios y el temor de Él.",
+          "reference": "Confessio, §2; traducción propia del texto latino.",
+          "attribution": "San Patricio",
+          "sourceName": "Confessio de san Patricio, texto latino editado por la Royal Irish Academy.",
+          "sourceUrl": "https://www.confessio.ie/etexts/confessio_latin",
+          "note": "Traducción propia a partir del latín; no se atribuye a una traducción castellana moderna."
+        }
+      ]
     }
   ]
 }
