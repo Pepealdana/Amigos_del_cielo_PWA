@@ -1,17 +1,11 @@
 const { test, expect } = require("@playwright/test");
 
 test.describe("Escritos y legado espiritual", () => {
-    test("muestra una síntesis útil del Diario de Santa Faustina sin reproducir texto protegido", async ({ page }) => {
+    test("no muestra una síntesis como si fuera una lectura del Diario de Santa Faustina", async ({ page }) => {
         await page.goto("/?ruta=portada&novena=santa-faustina-kowalska");
-        const section = page.locator(".author-writings");
-        await expect(section).toContainText("Diario");
-        await expect(section).toContainText("Seis cuadernos");
-        await expect(section).toContainText("Síntesis editorial");
-        await expect(section).not.toContainText("en preparación");
-        await expect(section).not.toContainText("Síntesis editorial");
+        await expect(page.locator(".author-writings")).toHaveCount(0);
         await page.goto("/?ruta=dia&novena=santa-faustina-kowalska&dia=6");
-        await expect(page.locator(".author-writing-day")).toContainText("Seis cuadernos");
-        await expect(page.locator(".author-writing-day")).not.toContainText("Estamos preparando");
+        await expect(page.locator(".author-writing-day")).toHaveCount(0);
     });
 
     test("muestra el fragmento de Nada te turbe con referencia", async ({ page }) => {
