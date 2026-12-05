@@ -203,7 +203,7 @@ La selección se realiza por la virtud, el tema y el título de cada jornada. Pa
 - Integración visual: `js/render/novena/dia.js`.
 - Estilos: `css/13-escritos-espirituales.css`.
 - Carga del servicio: `index.html`.
-- Cobertura de caché: Service Worker `amigos-del-cielo-v376`.
+- Cobertura de caché: Service Worker `amigos-del-cielo-v377`.
 - Prueba E2E añadida: recorre los catálogos publicados y verifica que cada jornada disponga de libro, pasaje y guía de meditación.
 
 La cobertura esperada es de 77 novenas y 693 jornadas. La prueba automatizada debe ejecutarse en GitHub Actions antes de declarar validada la cobertura en el navegador.
