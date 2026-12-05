@@ -601,6 +601,64 @@
         }
       ],
       "dailyTexts": []
+    },
+    {
+      "authorId": "san-josemaria-escriva",
+      "authorName": "San Josemaría Escrivá",
+      "status": "work-identified-rights-review",
+      "intro": "La biblioteca oficial reúne libros y cartas del santo. Las citas no se reproducen todavía porque las obras modernas tienen derechos editoriales.",
+      "works": [
+        {
+          "id": "camino",
+          "title": "Camino",
+          "kindLabel": "Libro de espiritualidad",
+          "primary": true,
+          "rightsStatus": "restricted",
+          "reference": "Primera edición: 1934. Consultar la biblioteca digital oficial.",
+          "url": "https://opusdei.org/es-co/article/escritos/"
+        },
+        {
+          "id": "surco",
+          "title": "Surco",
+          "kindLabel": "Libro de espiritualidad",
+          "rightsStatus": "restricted"
+        },
+        {
+          "id": "forja",
+          "title": "Forja",
+          "kindLabel": "Libro de espiritualidad",
+          "rightsStatus": "restricted"
+        },
+        {
+          "id": "es-cristo-que-pasa",
+          "title": "Es Cristo que pasa",
+          "kindLabel": "Homilías",
+          "rightsStatus": "restricted"
+        }
+      ],
+      "dailyTexts": []
+    },
+    {
+      "authorId": "san-alberto-hurtado",
+      "authorName": "San Alberto Hurtado",
+      "status": "candidate-source-review",
+      "works": [
+        {
+          "id": "humanismo-social",
+          "title": "Humanismo social",
+          "kindLabel": "Ensayo social",
+          "primary": true,
+          "rightsStatus": "review-required",
+          "reference": "Obra identificada; falta cotejar edición digital y condiciones de reproducción."
+        },
+        {
+          "id": "cartas",
+          "title": "Cartas y escritos",
+          "kindLabel": "Epistolario",
+          "rightsStatus": "review-required"
+        }
+      ],
+      "dailyTexts": []
     }
   ]
 }
