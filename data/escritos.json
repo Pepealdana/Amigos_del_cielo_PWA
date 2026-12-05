@@ -245,12 +245,12 @@
           "description": "El epistolario reúne exhortaciones dirigidas a papas, gobernantes, religiosos y discípulos. Catalina llama a la conversión, la paz, la justicia y la reforma eclesial. Las cartas se identifican por destinatario y edición para evitar atribuciones imprecisas."
         },
         {
-          "id": "cartas",
+          "id": "epistolario",
           "title": "Epistolario",
           "kindLabel": "Cartas",
           "rightsStatus": "public-domain-original",
           "reference": "Cartas dirigidas a autoridades eclesiales, discípulos y comunidades; identificar carta y edición en cada cita.",
-          "description": "El epistolario reúne exhortaciones dirigidas a papas, gobernantes, religiosos y discípulos. Catalina llama a la conversión, la paz, la justicia y la reforma eclesial. Las cartas se identifican por destinatario y edición para evitar atribuciones imprecisas."
+          "description": "Conjunto de cartas dirigidas a papas, gobernantes, religiosos y discípulos. Complementa El diálogo con intervenciones concretas sobre la paz, la reforma de la Iglesia, la responsabilidad pública y la vida espiritual."
         }
       ],
       "dailyTexts": [],
