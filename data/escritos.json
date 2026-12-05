@@ -785,6 +785,34 @@
           "note": "Traducción propia a partir del latín; no se atribuye a una traducción castellana moderna."
         }
       ]
+    },
+    {
+      "authorId": "san-francisco-javier",
+      "authorName": "San Francisco Javier",
+      "status": "excerpt-loaded",
+      "intro": "El epistolario de san Francisco Javier conserva cartas dirigidas a sus compañeros y superiores durante sus misiones en Asia. En ellas relata el trabajo evangelizador, la vida de las comunidades cristianas y las dificultades de la misión.",
+      "works": [
+        {
+          "id": "cartas",
+          "title": "Cartas de san Francisco Javier",
+          "kindLabel": "Epistolario misionero",
+          "primary": true,
+          "rightsStatus": "public-domain-original",
+          "description": "Cartas escritas desde Goa, Malaca, las Molucas y Japón entre 1542 y 1552. Relatan la misión, el acompañamiento de comunidades cristianas, la formación de catequistas y la comunicación con los compañeros de la Compañía de Jesús."
+        }
+      ],
+      "dailyTexts": [
+        {
+          "day": 1,
+          "workId": "cartas",
+          "excerpt": "Era para dar gracias a nuestro Señor el fruto que Dios hacía en imprimir en los corazones de sus criaturas cantares de su loor y alabanza.",
+          "reference": "Carta n.º 59, a sus compañeros residentes en Roma, Cochín, 20 de enero de 1548, §3.",
+          "attribution": "San Francisco Javier",
+          "sourceName": "Textos escogidos de San Francisco Javier: Cartas de viaje, transcripción de la carta n.º 59.",
+          "sourceUrl": "https://doi.org/10.2307/j.ctv893j95.10",
+          "note": "Fragmento de una carta original del siglo XVI; se conserva la grafía modernizada de la transcripción consultada."
+        }
+      ]
     }
   ]
 }
