@@ -35,3 +35,32 @@
 ## Primer cargue editorial
 
 Se incorporan dos fragmentos breves: san Agustín, *Confesiones* X, 27, §38; y la letrilla «Nada te turbe» de santa Teresa de Ávila. Para santa Faustina se muestra el *Diario* con enlace de consulta, sin reproducir pasajes de traducción protegida ni inventar un número de párrafo. El resto queda pendiente de verificación editorial y de derechos.
+
+
+## Ampliación editorial: fuentes comprobadas
+
+| Autor | Obra / fuente primaria o institucional | Tratamiento en la aplicación |
+|---|---|---|
+| San Benito Abad | Regla de los monjes, cap. 4, §21 | Fragmento breve; traducción identificada |
+| San Francisco de Asís | Testamento y escritos completos, Directorio Franciscano | Fragmentos del texto cotejado |
+| San Ignacio de Loyola | Ejercicios Espirituales, manuscritos del ARSI | Fragmento breve; mantener referencia por número |
+| San Juan Bosco | Sistema Preventivo (1877), SDB.ORG | Fragmentos cotejados con fuente salesiana |
+| Santa Clara de Asís | Bendición y cartas a Inés de Praga, Directorio Franciscano | Fragmentos cotejados |
+| Santa Catalina de Siena | El Diálogo y Epistolario; fuentes dominicanas y ediciones catalogadas | Obra identificada; traducciones modernas pendientes de derechos |
+| San Juan Pablo II | Redemptor hominis y otras encíclicas, Santa Sede | Fragmento breve con referencia oficial |
+| Santo Tomás de Aquino | Suma Teológica, edición digital dominicana | Obra identificada; traducción editorial protegida, sin reproducción |
+| San Jerónimo | Epistolario, edición bilingüe BAC | Obra identificada; traducción y derechos pendientes |
+| San Óscar Arnulfo Romero | Homilías, cartas pastorales y diario, Colección Virtual UCA | Fuentes identificadas; derechos reservados, sin reproducción |
+| San Josemaría Escrivá | Camino, Surco, Forja y otros textos, biblioteca oficial | Obras identificadas; derechos editoriales, sin reproducción |
+| San Alfonso María de Ligorio | Práctica del amor a Jesucristo; Las glorias de María | Obras identificadas; pendiente cotejo de edición de dominio público |
+| Santa Faustina Kowalska | Diario, Marian Fathers | No reproducir de forma recurrente en una app digital sin permiso escrito |
+| San Alberto Hurtado | Humanismo social y escritos | Pendiente de localizar edición y fuente digital autorizada |
+
+### Criterio para ampliar
+
+La aplicación distingue entre:
+- **Cita integrada:** texto cotejado, referencia precisa y permiso o condición de dominio público compatible.
+- **Obra identificada:** ficha bibliográfica sin transcribir la traducción protegida.
+- **Pendiente editorial:** existe una atribución o referencia, pero falta verificar edición, texto o derechos.
+
+No se convierte una frase popular en cita textual solo por aparecer repetida en páginas devocionales. Las homilías papales sobre un santo tampoco se atribuyen a ese santo.
