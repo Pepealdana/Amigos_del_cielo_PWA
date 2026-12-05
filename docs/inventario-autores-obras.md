@@ -110,3 +110,74 @@ La Ley 23 de 1982, artículo 21, establece en Colombia protección durante la vi
 ### Alcance del avance
 
 El catálogo publicado contiene 68 santos y 9 beatos. El banco de autores cubre 25 de esos registros y el catálogo total aún requiere auditoría individual. No se deben inventar escritos para figuras que no dejaron obra escrita atribuible (por ejemplo, personajes bíblicos o mártires de los que solo se conservan testimonios). En esos casos, se buscará una fuente primaria atribuible y se identificará correctamente su naturaleza; si no existe, no se presentará una frase ajena como si fuera propia.
+
+## Auditoría de las novenas publicadas — 5 de diciembre de 2026
+
+Se revisaron los 77 archivos de contenido enlazados por los catálogos publicados: 68 santos y 9 beatos. La revisión se concentró en la estructura de los nueve días, el campo de cita general, las fuentes bibliográficas y la existencia de escritos propios.
+
+### Hallazgos de contenido
+
+- Las novenas ya contienen, en general, nueve días con relato biográfico, aprendizaje, virtud, reflexión, intención, oración y acción.
+- El principal vacío editorial es la lectura primaria: numerosas novenas tienen una sola frase, una cita bíblica o una atribución transmitida por una biografía, pero no una lectura tomada de una obra del personaje.
+- En varios casos el campo «quote» contiene palabras de Jesús, versículos bíblicos, expresiones tradicionales o frases citadas por un Papa. Esas referencias no se pueden presentar como escritos propios.
+- Para personajes bíblicos y mártires antiguos sin obra personal conservada, la lectura debe identificarse como pasaje bíblico o testimonio histórico.
+- Para autores contemporáneos, la obra puede ser propia, pero la traducción o edición utilizada puede conservar derechos.
+
+### Autores con corpus escrito identificable
+
+| Autor | Obras / documentos | Criterio de lectura |
+|---|---|---|
+| San Agustín | Confesiones, La ciudad de Dios, De doctrina christiana, cartas y sermones | Textos patrísticos y traducciones históricas |
+| San Benito | Regla de los monjes | Traducción castellana histórica de 1850 cotejada |
+| San Francisco de Asís | Admoniciones, cartas, reglas, Testamento, Cántico | Escritos primarios franciscanos |
+| San Ignacio de Loyola | Ejercicios, Autobiografía, Constituciones | Ediciones históricas y numeración propia |
+| San Juan Bosco | Memorias, Sistema Preventivo y escritos pedagógicos | Fuentes salesianas; verificar atribución de documentos redactados por colaboradores |
+| Santa Catalina de Siena | Diálogo y epistolario | Traducciones históricas cotejadas |
+| Santa Clara de Asís | Bendición, cartas a Inés, Regla y Testamento | Traducción franciscana identificada |
+| San Antonio de Padua | Sermones dominicales y festivos | Colección de sermones; verificar traducción |
+| San Camilo de Lelis | Disposiciones para hospitales (1584) | Documento histórico propio |
+| San Patricio | Confessio y Epistola ad Coroticum | Texto latino primario; traducción propia cuando se use |
+| San Pedro y San Pablo | Cartas canónicas atribuidas a los apóstoles | Lectura bíblica, no obra devocional independiente |
+| Santo Tomás de Aquino | Suma Teológica y otras obras | Original latino libre; traducciones modernas sujetas a derechos |
+| San Jerónimo | Epistolario y comentarios bíblicos | Texto latino y traducciones históricas |
+| San Alfonso María de Ligorio | Práctica del amor a Jesucristo, Las glorias de María y otras obras | Ediciones históricas de dominio público |
+| Santa Teresa de Jesús | Libro de la vida, Camino de perfección, Las moradas, cartas y poesía | Ediciones históricas cotejadas |
+| Santa Teresita de Lisieux | Manuscritos A, B y C, cartas y poemas | Ejemplar español de 1926 con licencia CC0 identificado |
+| San John Henry Newman | Apologia, sermones, cartas y ensayos | Original inglés de dominio público; traducciones deben verificarse |
+| San Juan María Vianney | Catequesis, sermones y correspondencia | Transcripciones y ediciones históricas por localizar |
+| San Francisco Javier | Cartas misioneras | Cartas propias; verificar traducción y edición |
+| San Maximiliano Kolbe | Cartas, artículos y escritos de la Milicia de la Inmaculada | Originales históricos; verificar derechos de traducción |
+| San Pedro Claver | Fórmula de profesión y documentos históricos | Documento de profesión; no presentarlo como obra espiritual extensa |
+| Santa Gemma Galgani | Cartas y diario | Escritos propios; traducción y edición por verificar |
+| Santa Teresa de Jesús de los Andes | Cartas y diario | Epistolario propio; verificar edición |
+| Santa Laura Montoya | Autobiografía y escritos misioneros | Obra propia; ediciones recientes protegidas |
+| San Óscar Romero | Homilías, cartas pastorales y diario | Archivo UCA; derechos de reproducción reservados |
+| San Juan Pablo II | Encíclicas, cartas, homilías y catequesis | Documentos oficiales; no presumir dominio público |
+| San Josemaría Escrivá | Camino, Surco, Forja y homilías | Obras protegidas por derechos editoriales |
+| Santa Faustina Kowalska | Diario | Requiere permiso para reproducción periódica en aplicación |
+| San Pío de Pietrelcina | Epistolario | Traducción/edición por verificar y derechos pendientes |
+| San Alberto Hurtado | Humanismo social, cartas y escritos | Edición y derechos por verificar |
+| San José Gabriel del Rosario Brochero | Cartas, sermones y documentos pastorales | Fuentes históricas y transcripciones por cotejar |
+| San Juan de Dios | Cartas y escritos breves | Corpus reducido; verificar atribución y edición |
+| San Luis Gonzaga | Cartas y escritos espirituales | Textos históricos; verificar traducción |
+
+### Personajes sin obra personal conocida o con evidencia principalmente testimonial
+
+En estos casos no se debe fabricar un libro ni adjudicarles una frase devocional. La novena debe usar una lectura bíblica o un testimonio histórico, identificándolo con precisión.
+
+- San José, San Juan Bautista, San Martín de Porres, San Judas Tadeo (salvo la carta canónica atribuida a Judas), San Expedito, San José Gregorio Hernández, San Pier Giorgio Frassati, Santa Rita de Casia, Santa Rosa de Lima, Santa Eduviges, Santa Filomena, Santos Cosme y Damián, San Juan Diego, San José Sánchez del Río, San Pedro de San José de Betancur, Santa Mariana de Jesús, Santo Toribio de Mogrovejo, San Juan Macías, Santa Carmen Rendiles, Santa Mónica, Santa Bernardita Soubirous, San Chárbel, Santa Marta de Betania, Santa Teresa de Calcuta, San Luis Gonzaga, Santa Lucía, Santa Cecilia, Santa Bárbara, San Roque, San Pancracio, Santo Domingo Savio.
+- Para los beatos Clara Fey, Chiara Luce Badano, Michael McGivney, Padre Marianito, Ceferino Namuncurá, Ana de los Ángeles Monteagudo, Laura Vicuña, Guadalupe Ortiz y Fulton J. Sheen, la búsqueda debe priorizar cartas, diarios, escritos formativos o documentos originales conservados por sus archivos y comunidades. Cuando solo haya biografías o testimonios, se debe rotular así.
+
+La clasificación anterior es un inventario editorial de trabajo; no afirma que todos los archivos personales o fondos históricos de cada figura hayan sido agotados.
+
+### Integraciones de esta fase
+
+- San Alfonso María de Ligorio: fragmento de *Práctica del amor a Jesucristo*, cap. I, §1, cotejado con edición castellana de Barcelona de 1845.
+- Santa Teresita de Lisieux: fragmento de *Historia de un alma*, Manuscrito A, cap. I, cotejado con edición española de 1926 catalogada con licencia CC0.
+- San Patricio: fragmento de la *Confessio*, §2, traducido directamente del latín y rotulado como traducción propia.
+
+El banco cuenta ahora con 26 perfiles de autor y 14 fragmentos diarios. El catálogo completo de 77 novenas fue revisado, pero todavía no todas tienen una lectura propia integrada. No se declara terminada la carga de fragmentos para todo el catálogo.
+
+### Criterio de presentación
+
+La interfaz «De sus escritos» muestra únicamente fragmentos reales que tengan obra, localización y fuente. Si no existe un fragmento verificado para ese día, la sección no se muestra vacía ni se sustituye por una síntesis bibliográfica. En el caso de un testimonio o una lectura bíblica, se utilizará una sección y atribución diferenciadas.
