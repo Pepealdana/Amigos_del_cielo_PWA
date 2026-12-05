@@ -8,6 +8,43 @@ test.describe("Escritos y legado espiritual", () => {
         await expect(page.locator(".author-writing-day")).toHaveCount(0);
     });
 
+
+    test("ofrece una lectura bíblica para cada uno de los nueve días de todas las novenas publicadas", async ({ page }) => {
+        await page.goto("/");
+        const result = await page.evaluate(async () => {
+            const [saints, blesseds] = await Promise.all([
+                fetch("./data/catalog/santos.json").then(response => response.json()),
+                fetch("./data/catalog/beatos.json").then(response => response.json())
+            ]);
+            const entries = [...saints.items, ...blesseds.items].filter(item => item.status === "published");
+            const contents = await Promise.all(entries.map(async item => {
+                const novena = await fetch("./" + item.sourceFile).then(response => response.json());
+                return { id: item.id, days: (novena.days || []).map(day => ({
+                    day: day.day,
+                    reading: obtenerLecturaBiblica({ ...novena, id: item.id }, day)
+                })) };
+            }));
+            const missing = contents.flatMap(item => item.days
+                .filter(day => !day.reading?.book || !day.reading?.passage || !day.reading?.focus)
+                .map(day => item.id + ":" + day.day));
+            return {
+                published: entries.length,
+                totalDays: contents.reduce((sum, item) => sum + item.days.length, 0),
+                missing
+            };
+        });
+        expect(result.published).toBe(77);
+        expect(result.totalDays).toBe(693);
+        expect(result.missing).toEqual([]);
+    });
+
+    test("distingue la lectura bíblica de los escritos propios del santo", async ({ page }) => {
+        await page.goto("/?ruta=dia&novena=san-benito-abad&dia=1");
+        await expect(page.locator(".biblical-reading")).toContainText("Palabra de Dios");
+        await expect(page.locator(".biblical-reading")).toContainText("Mateo");
+        await expect(page.locator(".author-writing-day")).toHaveCount(0);
+    });
+
     test("muestra el fragmento de Nada te turbe con referencia", async ({ page }) => {
         await page.goto("/?ruta=dia&novena=santa-teresa-de-avila&dia=1");
         const section = page.locator(".author-writing-day");
