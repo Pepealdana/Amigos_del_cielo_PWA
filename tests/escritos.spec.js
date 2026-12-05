@@ -69,10 +69,10 @@ test.describe("Escritos y legado espiritual", () => {
             };
         });
         expect(result.version).toBe(1);
-        expect(result.count).toBe(25);
+        expect(result.count).toBe(26);
         expect(result.uniqueAuthors).toBe(true);
         expect(result.allWorksHaveDescription).toBe(true);
         expect(result.quotesHaveMetadata).toBe(true);
-        expect(result.quoteCount).toBe(10);
+        expect(result.quoteCount).toBe(14);
     });
 });
