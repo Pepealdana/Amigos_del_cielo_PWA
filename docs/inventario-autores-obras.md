@@ -182,3 +182,30 @@ El banco cuenta ahora con 27 perfiles de autor y 15 fragmentos diarios. El catá
 ### Criterio de presentación
 
 La interfaz «De sus escritos» muestra únicamente fragmentos reales que tengan obra, localización y fuente. Si no existe un fragmento verificado para ese día, la sección no se muestra vacía ni se sustituye por una síntesis bibliográfica. En el caso de un testimonio o una lectura bíblica, se utilizará una sección y atribución diferenciadas.
+
+## Lecturas bíblicas para las 77 novenas — 5 de diciembre de 2026
+
+Se incorporó una guía bíblica contextual para las jornadas de las 68 novenas de santos y 9 de beatos publicadas en el catálogo.
+
+### Estructura de cada jornada
+
+1. Pasaje bíblico identificado por libro, capítulo y versículos.
+2. Indicación para leer el pasaje completo en una Biblia.
+3. Síntesis editorial del sentido del pasaje, sin presentarla como cita literal.
+4. Pregunta para la meditación personal.
+5. Cuando existe un fragmento propio verificado para ese día, se muestra además en «De sus escritos», con obra, localización y fuente.
+
+La selección se realiza por la virtud, el tema y el título de cada jornada. Para algunas figuras se añade una lectura especialmente vinculada a su testimonio en el primer día; los demás días se relacionan con la virtud concreta de la jornada. La guía no reemplaza el texto bíblico ni la lectura de las obras originales.
+
+### Implementación técnica
+
+- Servicio: `js/services/lecturasBiblicasService.js`.
+- Integración visual: `js/render/novena/dia.js`.
+- Estilos: `css/13-escritos-espirituales.css`.
+- Carga del servicio: `index.html`.
+- Cobertura de caché: Service Worker `amigos-del-cielo-v376`.
+- Prueba E2E añadida: recorre los catálogos publicados y verifica que cada jornada disponga de libro, pasaje y guía de meditación.
+
+La cobertura esperada es de 77 novenas y 693 jornadas. La prueba automatizada debe ejecutarse en GitHub Actions antes de declarar validada la cobertura en el navegador.
+
+**Nota editorial:** esta integración incorpora referencias y guías de lectura, no reproduce todavía el texto íntegro de los 693 pasajes bíblicos. Se evita copiar traducciones modernas sin autorización. Para incorporar el texto completo en la aplicación habrá que seleccionar una traducción católica de dominio público o una edición con licencia de reproducción compatible y documentar esa edición.
