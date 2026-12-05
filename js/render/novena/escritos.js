@@ -13,7 +13,6 @@ function renderObrasDelAutor(novena) {
                         <article class="author-work">
                             <h4>${escaparHTML(work.title)}</h4>
                             <p class="author-work-meta">${escaparHTML(work.kindLabel || "Obra")}</p>
-                            ${work.description ? `<p class="author-work-description"><strong>Síntesis editorial:</strong> ${escaparHTML(work.description)}</p>` : ""}
                             ${work.reference ? `<p class="author-work-reference">${escaparHTML(work.reference)}</p>` : ""}
                             ${excerpts.length
                                 ? excerpts.map(entry => `
@@ -44,7 +43,6 @@ function renderEscritosDelDia(novena, dia) {
             <section class="author-writing-day" aria-labelledby="author-writing-day-title">
                 <h3 id="author-writing-day-title">De sus escritos</h3>
                 <p class="author-writing-work"><strong>${escaparHTML(primary.title)}</strong></p>
-                ${primary.description ? `<p class="author-work-description"><strong>Síntesis editorial:</strong> ${escaparHTML(primary.description)}</p>` : ""}
             </section>`;
     }
 
