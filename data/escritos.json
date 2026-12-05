@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "updatedAt": "2026-12-04",
-  "editorialPolicy": "No atribuir citas por afinidad temática. Fragmentos solo con texto cotejado, referencia y derechos revisados. Obras protegidas se presentan como ficha y enlace.",
+  "editorialPolicy": "Mostrar dentro de la aplicación fragmentos breves cotejados, con obra, referencia y fuente editorial visible. No atribuir citas por afinidad temática. No enlazar al usuario fuera de la aplicación para leer el fragmento. Obras con derechos o traducciones no verificados permanecen sin reproducción hasta revisión.",
   "authors": [
     {
       "authorId": "santa-faustina-kowalska",
@@ -45,7 +45,9 @@
           "excerpt": "Tarde te amé, hermosura tan antigua y tan nueva.",
           "reference": "Confesiones, Libro X, capítulo 27, §38.",
           "attribution": "San Agustín",
-          "note": "Fragmento breve; revisar la traducción española adoptada antes de fijarla como edición de referencia."
+          "note": "Fragmento breve; revisar la traducción española adoptada antes de fijarla como edición de referencia.",
+          "sourceName": "Confesiones, Libro X, capítulo 27, §38 · texto cotejado",
+          "sourceUrl": "https://bdigital.uvhm.edu.mx/wp-content/uploads/2020/07/san-Agustin-Confesiones.pdf"
         }
       ]
     },
@@ -70,7 +72,7 @@
     {
       "authorId": "san-francisco-de-asis",
       "authorName": "San Francisco de Asís",
-      "status": "work-identified",
+      "status": "excerpt-loaded",
       "works": [
         {
           "id": "testamento",
@@ -95,12 +97,23 @@
           "rightsStatus": "public-domain-original"
         }
       ],
-      "dailyTexts": []
+      "dailyTexts": [
+        {
+          "day": 1,
+          "workId": "testamento",
+          "excerpt": "El Señor me dio de esta manera a mí, hermano Francisco, el comenzar a hacer penitencia; porque, como estaba en pecados, me parecía extremadamente amargo ver a los leprosos. Y el Señor mismo me condujo entre ellos, y practiqué la misericordia con ellos.",
+          "reference": "Testamento, §§1–2.",
+          "attribution": "San Francisco de Asís",
+          "sourceName": "Directorio Franciscano · Escritos de San Francisco de Asís",
+          "sourceUrl": "https://www.franciscanos.org/esfa/teste.html",
+          "note": "Fragmento de un escrito autobiográfico del propio Francisco."
+        }
+      ]
     },
     {
       "authorId": "san-ignacio-de-loyola",
       "authorName": "San Ignacio de Loyola",
-      "status": "work-identified",
+      "status": "excerpt-loaded",
       "works": [
         {
           "id": "ejercicios",
@@ -123,7 +136,18 @@
           "rightsStatus": "public-domain-original"
         }
       ],
-      "dailyTexts": []
+      "dailyTexts": [
+        {
+          "day": 1,
+          "workId": "ejercicios",
+          "excerpt": "El amor se debe poner más en las obras que en las palabras.",
+          "reference": "Ejercicios Espirituales, n.º 230.",
+          "attribution": "San Ignacio de Loyola",
+          "sourceName": "Ejercicios Espirituales · texto castellano, n.º 230",
+          "sourceUrl": "https://literaturacostumbristacolombianabygermanherreraj.wordpress.com/2012/05/04/libro-de-los-ejercicios-espirituales-san-ignacio-de-loyola/",
+          "note": "Texto del preámbulo de la Contemplación para alcanzar amor."
+        }
+      ]
     },
     {
       "authorId": "san-juan-bosco",
@@ -257,7 +281,9 @@
           "excerpt": "Nada te turbe, nada te espante; todo se pasa, Dios no se muda; la paciencia todo lo alcanza. Quien a Dios tiene, nada le falta. Solo Dios basta.",
           "reference": "Letrilla «Nada te turbe», tradicionalmente recogida entre las poesías de Santa Teresa de Jesús.",
           "attribution": "Santa Teresa de Ávila",
-          "note": "Se reproduce la letrilla breve; no se incluye la glosa extensa."
+          "note": "Se reproduce la letrilla breve; no se incluye la glosa extensa.",
+          "sourceName": "Letrilla «Nada te turbe» · atribución tradicional; glosa extensa excluida",
+          "sourceUrl": "https://es.wikisource.org/wiki/Nada_te_turbe"
         }
       ]
     },
