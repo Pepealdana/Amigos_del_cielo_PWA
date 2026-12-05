@@ -74,9 +74,9 @@
           "excerpt": "No anteponer nada al amor de Cristo.",
           "reference": "Regla de los monjes, capítulo 4, instrumento 21.",
           "attribution": "San Benito Abad",
-          "sourceName": "Regla de san Benito · capítulo 4, §21",
-          "sourceUrl": "https://archive.osb.org/rb/text/rbejms2.html",
-          "note": "La fuente consultada presenta el texto inglés; la frase española corresponde a la traducción tradicional de este pasaje."
+          "sourceName": "Biblioteca de la Abadía de Santo Domingo de Silos · Regla, capítulo IV",
+          "sourceUrl": "https://www.bibliotecadesilos.es/es/contenido/index.asp?iddoc=22&pagina=5",
+          "note": "Traducción castellana de la Regla, capítulo IV, §21."
         }
       ]
     },
@@ -93,7 +93,7 @@
           "rightsStatus": "public-domain-original",
           "url": "https://www.franciscanos.org/esfa/escrit.html",
           "linkLabel": "Consultar escritos franciscanos",
-          "reference": "La novena cita Testamento, §14."
+          "reference": "Testamento, §§1–2; texto cotejado en el Directorio Franciscano."
         },
         {
           "id": "regla-bulada",
@@ -132,7 +132,7 @@
           "kindLabel": "Obra espiritual",
           "primary": true,
           "rightsStatus": "public-domain-original",
-          "reference": "§233, Contemplación para alcanzar amor."
+          "reference": "§230, Contemplación para alcanzar amor."
         },
         {
           "id": "autobiografia",
