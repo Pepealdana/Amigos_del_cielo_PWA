@@ -173,10 +173,11 @@ La clasificación anterior es un inventario editorial de trabajo; no afirma que 
 ### Integraciones de esta fase
 
 - San Alfonso María de Ligorio: fragmento de *Práctica del amor a Jesucristo*, cap. I, §1, cotejado con edición castellana de Barcelona de 1845.
+- San Francisco Javier: fragmento de la carta n.º 59 a sus compañeros residentes en Roma, Cochín, 20 de enero de 1548, cotejado con la transcripción académica de la carta.
 - Santa Teresita de Lisieux: fragmento de *Historia de un alma*, Manuscrito A, cap. I, cotejado con edición española de 1926 catalogada con licencia CC0.
 - San Patricio: fragmento de la *Confessio*, §2, traducido directamente del latín y rotulado como traducción propia.
 
-El banco cuenta ahora con 26 perfiles de autor y 14 fragmentos diarios. El catálogo completo de 77 novenas fue revisado, pero todavía no todas tienen una lectura propia integrada. No se declara terminada la carga de fragmentos para todo el catálogo.
+El banco cuenta ahora con 27 perfiles de autor y 15 fragmentos diarios. El catálogo completo de 77 novenas fue revisado, pero todavía no todas tienen una lectura propia integrada. No se declara terminada la carga de fragmentos para todo el catálogo.
 
 ### Criterio de presentación
 
