@@ -6,6 +6,8 @@
 .author-work h4{margin:0 0 .35rem;color:var(--color-text,#263238)}
 .author-work p{margin:.35rem 0;line-height:1.55}
 .author-work-meta,.author-work-reference,.author-writing-reference,.author-writing-attribution,.author-writing-note{color:var(--color-text-muted,#687782);font-size:.9rem}
-.author-work a,.author-writing-day a{display:inline-block;margin-top:.45rem;font-weight:650;color:var(--color-primary,#2C4A6B);text-underline-offset:.2em}
-.author-writing-day blockquote{margin:.75rem 0;padding:.9rem 1rem;border-left:3px solid var(--color-accent,#D9B66B);border-radius:0 12px 12px 0;background:var(--color-surface-muted,rgba(44,74,107,.05));line-height:1.7}
-.author-writing-day blockquote p{margin:0}
+.author-excerpt{margin-top:.75rem;padding-top:.65rem;border-top:1px solid var(--border-subtle,rgba(44,74,107,.12))}
+.author-excerpt blockquote,.author-writing-day blockquote{margin:.75rem 0;padding:.9rem 1rem;border-left:3px solid var(--color-accent,#D9B66B);border-radius:0 12px 12px 0;background:var(--color-surface-muted,rgba(44,74,107,.05));line-height:1.7}
+.author-excerpt blockquote p,.author-writing-day blockquote p{margin:0}
+.author-writing-source,.author-work-pending{color:var(--color-text-muted,#687782);font-size:.86rem;line-height:1.5}
+.author-writing-source{font-style:italic}
