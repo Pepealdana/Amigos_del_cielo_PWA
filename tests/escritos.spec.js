@@ -31,6 +31,15 @@ test.describe("Escritos y legado espiritual", () => {
         await expect(page.locator(".author-writing-day")).toContainText("capítulo I, §1");
     });
 
+
+    test("muestra una carta misionera auténtica de san Francisco Javier", async ({ page }) => {
+        await page.goto("/?ruta=dia&novena=san-francisco-javier&dia=1");
+        const section = page.locator(".author-writing-day");
+        await expect(section).toContainText("cantares de su loor y alabanza");
+        await expect(section).toContainText("Carta n.º 59");
+        await expect(section).toContainText("20 de enero de 1548");
+    });
+
     test("muestra la Confessio de san Patricio como traducción propia del latín", async ({ page }) => {
         await page.goto("/?ruta=dia&novena=san-patricio&dia=1");
         const section = page.locator(".author-writing-day");
@@ -63,10 +72,10 @@ test.describe("Escritos y legado espiritual", () => {
             };
         });
         expect(result.version).toBe(1);
-        expect(result.count).toBe(26);
+        expect(result.count).toBe(27);
         expect(result.uniqueAuthors).toBe(true);
         expect(result.allWorksHaveDescription).toBe(true);
         expect(result.quotesHaveMetadata).toBe(true);
-        expect(result.quoteCount).toBe(14);
+        expect(result.quoteCount).toBe(15);
     });
 });
