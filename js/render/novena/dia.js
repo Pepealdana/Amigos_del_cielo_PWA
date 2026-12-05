@@ -23,6 +23,8 @@ function renderDia(
         );
     }
 
+    const lecturaBiblica = obtenerLecturaBiblica(novena, dia);
+
     const total =
         Number(novena?.novena?.days) ||
         APP_CONFIG.diasNovena;
@@ -93,6 +95,16 @@ function renderDia(
                     dia.life.text
                 )
                 : ""}
+
+            ${lecturaBiblica ? `
+                <section class="biblical-reading" aria-labelledby="biblical-reading-title">
+                    <h3 id="biblical-reading-title">Lectura bíblica para meditar</h3>
+                    <p class="biblical-reading-reference"><strong>${escaparHTML(lecturaBiblica.reference)}</strong></p>
+                    <p class="biblical-reading-instruction">Lee el pasaje completo en tu Biblia y medita su mensaje.</p>
+                    <p>${escaparHTML(lecturaBiblica.focus)}</p>
+                    <p class="biblical-reading-question"><strong>Para reflexionar:</strong> ${escaparHTML(lecturaBiblica.question)}</p>
+                </section>
+            ` : ""}
 
             ${renderEscritosDelDia(novena, dia)}
 
