@@ -11,3 +11,26 @@
 .author-excerpt blockquote p,.author-writing-day blockquote p{margin:0}
 .author-writing-source,.author-work-pending{color:var(--color-text-muted,#687782);font-size:.86rem;line-height:1.5}
 .author-writing-source{font-style:italic}
+
+
+/* Lectura bíblica contextual de cada jornada */
+.biblical-reading {
+    margin: 1.25rem 0;
+    padding: 1rem 1.1rem;
+    border-left: 3px solid var(--color-gold, #c69b45);
+    border-radius: 0.65rem;
+    background: var(--surface-secondary, rgba(44, 74, 107, 0.06));
+}
+.biblical-reading h3 {
+    margin-top: 0;
+}
+.biblical-reading-reference {
+    margin-bottom: 0.35rem;
+}
+.biblical-reading-instruction {
+    font-size: 0.92em;
+    opacity: 0.8;
+}
+.biblical-reading-question {
+    margin-bottom: 0;
+}
