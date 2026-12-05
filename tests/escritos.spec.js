@@ -42,6 +42,29 @@ test.describe("Escritos y legado espiritual", () => {
         await expect(section).not.toContainText("Síntesis editorial");
     });
 
+
+    test("muestra lecturas auténticas de Teresa, Teresita y Alfonso", async ({ page }) => {
+        await page.goto("/?ruta=dia&novena=santa-teresita-de-lisieux&dia=4");
+        await expect(page.locator(".author-writing-day")).toContainText("El amor de Nuestro Señor");
+        await expect(page.locator(".author-writing-day")).toContainText("Manuscrito A, capítulo I");
+
+        await page.goto("/?ruta=dia&novena=san-alfonso-maria-de-ligorio&dia=1");
+        await expect(page.locator(".author-writing-day")).toContainText("Toda la santidad y toda la perfección");
+        await expect(page.locator(".author-writing-day")).toContainText("capítulo I, §1");
+    });
+
+    test("muestra la Confessio de san Patricio como traducción propia del latín", async ({ page }) => {
+        await page.goto("/?ruta=dia&novena=san-patricio&dia=1");
+        const section = page.locator(".author-writing-day");
+        await expect(section).toContainText("creció en mí el amor de Dios");
+        await expect(section).toContainText("traducción propia del texto latino");
+    });
+
+    test("no muestra una sección vacía cuando no hay escrito propio verificado para ese día", async ({ page }) => {
+        await page.goto("/?ruta=dia&novena=san-josemaria-escriva&dia=1");
+        await expect(page.locator(".author-writing-day")).toHaveCount(0);
+    });
+
     test("todas las obras del banco tienen síntesis y los identificadores son únicos", async ({ page }) => {
         await page.goto("/");
         const result = await page.evaluate(async () => {
