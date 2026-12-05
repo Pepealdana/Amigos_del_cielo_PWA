@@ -763,7 +763,16 @@
       "authorId": "san-patricio",
       "authorName": "San Patricio",
       "status": "excerpt-loaded",
-      "works": [],
+      "works": [
+        {
+          "id": "confessio",
+          "title": "Confessio y Epistola ad Coroticum",
+          "kindLabel": "Escritos autobiográficos y carta",
+          "primary": true,
+          "rightsStatus": "public-domain-original",
+          "description": "La Confessio narra la captura de Patricio, su conversión, su regreso a Irlanda y su misión evangelizadora. La Epistola ad Coroticum denuncia la violencia contra cristianos recién bautizados."
+        }
+      ],
       "dailyTexts": [
         {
           "day": 1,
