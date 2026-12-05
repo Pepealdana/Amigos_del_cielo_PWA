@@ -78,3 +78,35 @@ La sección «De sus escritos» ya no utiliza mensajes de contenido pendiente. E
 - Las descripciones se muestran dentro de la aplicación; el componente no ofrece enlaces externos como sustituto del contenido.
 
 Esta actualización completa el contenido descriptivo de las 47 obras registradas en el banco, pero no significa que existan nueve citas textuales por autor ni que todas las obras estén reproducidas íntegramente. Las citas adicionales requieren cotejo de edición y revisión de derechos.
+
+## Criterio de integración de fragmentos auténticos — 5 de diciembre de 2026
+
+La sección de lectura debe priorizar texto primario del santo o beato, no resúmenes editoriales. Las descripciones bibliográficas se conservan en los datos para documentación interna, pero ya no se muestran como si fueran lecturas espirituales en la interfaz.
+
+### Fragmento nuevo verificado e integrado
+
+- **Santa Teresa de Jesús — Las moradas**, Terceras Moradas, capítulo 1, §7. Fragmento cotejado con la transcripción del texto histórico en castellano disponible en Duke University: https://people.duke.edu/~garci/garcitextos/TERESA-AVILA/Moradas/Moradas.html
+- La fuente conserva el pasaje sobre el amor demostrado por obras y la determinación de la voluntad. La referencia se guarda con el fragmento para que el lector pueda identificar obra, morada y capítulo.
+
+### Fuentes primarias de dominio público localizadas para próximas lecturas
+
+- **Santa Teresa de Jesús:** edición de *Libro de la vida* de 1588 y catálogo de obras; Biblioteca Dixital Mestre Mateo y Wikisource. https://www.mestremateo.org/es/biblioteca/obras/libro-de-la-vida.html
+- **San Benito:** texto latino y traducción castellana impresa en Barcelona en 1850; Conservatoire du Patrimoine des Abbayes. https://www.patrimoinedesabbayes.org/es/regla-de-san-benito.html
+- **San Francisco de Asís:** índice de escritos completos con admoniciones, cartas, reglas, cántico y testamento; Directorio Franciscano. https://www.franciscanos.org/esfa/escritossf.html
+- **Santa Clara de Asís:** bendición, cuatro cartas a Inés de Praga, carta a Ermentrudis, regla y testamento; Directorio Franciscano. https://www.franciscanos.org/esscl/escritossc.html
+- **San Ignacio de Loyola:** edición castellana de *Ejercicios espirituales* de 1833 localizada; cotejar OCR contra el facsímil antes de citar. https://nicaealibrary.com/works/ignacio-ejercicios
+- **Santa Catalina de Siena:** traducción castellana de *Diálogos* de 1797 localizada; OCR sin corrección, requiere cotejo de imagen del impreso antes de integrar. https://nicaealibrary.com/works/catalina-dialogos
+- **Santa Teresita de Lisieux:** ejemplar español de *Historia de un alma* publicado en 1926, catalogado con licencia CC0 por la Universitat de Lleida. https://fonsespecials.udl.cat/handle/10459.2/45289?show=full
+
+### Obras que requieren permiso o una revisión de derechos antes de reproducirse regularmente
+
+La Ley 23 de 1982, artículo 21, establece en Colombia protección durante la vida del autor y ochenta años después de su fallecimiento. La santidad o canonización no extingue los derechos patrimoniales. Además, debe revisarse por separado la protección de la traducción y de la edición utilizada.
+
+- **Santa Faustina:** los Marian Fathers controlan las versiones española e inglesa del Diario y exigen permiso escrito para reproducir fragmentos de manera regular o continua en una aplicación. https://marian.org/house/copyright
+- **Santa Laura Montoya:** la edición de 2017 de su autobiografía está publicada por la Editorial Pontificia Universidad Javeriana; no debe copiarse de esa edición sin verificar permisos. https://www.bibliotecadigitaldebogota.gov.co/resources/3402170/
+- **San Óscar Romero:** la colección UCA identifica derechos reservados para la publicación *Monseñor Óscar A. Romero. Su pensamiento* (© Publicaciones Pastorales del Arzobispado, 2000). https://coleccion.uca.edu.sv/s/oscar-a-romero/item/12212
+- **San Josemaría Escrivá, San Juan Pablo II, San Pío de Pietrelcina y otros autores contemporáneos:** no se presumirá dominio público por el hecho de ser santos; se debe verificar fecha de fallecimiento, titularidad, traducción y condiciones de uso.
+
+### Alcance del avance
+
+El catálogo publicado contiene 68 santos y 9 beatos. El banco de autores cubre 25 de esos registros y el catálogo total aún requiere auditoría individual. No se deben inventar escritos para figuras que no dejaron obra escrita atribuible (por ejemplo, personajes bíblicos o mártires de los que solo se conservan testimonios). En esos casos, se buscará una fuente primaria atribuible y se identificará correctamente su naturaleza; si no existe, no se presentará una frase ajena como si fuera propia.
