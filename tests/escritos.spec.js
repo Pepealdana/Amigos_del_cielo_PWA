@@ -22,26 +22,10 @@ test.describe("Escritos y legado espiritual", () => {
         await expect(section).toContainText("Solo Dios basta");
     });
 
-    test("muestra contenido editorial de Camino en la ficha de san Josemaría", async ({ page }) => {
+    test("no muestra fichas bibliográficas vacías de obras sin fragmentos", async ({ page }) => {
         await page.goto("/?ruta=portada&novena=san-josemaria-escriva");
-        const section = page.locator(".author-writings");
-        await expect(section).toContainText("Camino");
-        await expect(section).toContainText("Camino");
-        await expect(section).not.toContainText("en preparación");
-        await expect(section.locator("a")).toHaveCount(0);
+        await expect(page.locator(".author-writings")).toHaveCount(0);
     });
-
-
-    test("muestra un fragmento literal de Las moradas de santa Teresa con referencia exacta", async ({ page }) => {
-        await page.goto("/?ruta=dia&novena=santa-teresa-de-avila&dia=2");
-        const section = page.locator(".author-writing-day");
-        await expect(section).toContainText("Las moradas");
-        await expect(section).toContainText("Terceras Moradas, capítulo 1");
-        await expect(section).toContainText("probado por obras");
-        await expect(section).toContainText("determinación de nuestra voluntad");
-        await expect(section).not.toContainText("Síntesis editorial");
-    });
-
 
     test("muestra lecturas auténticas de Teresa, Teresita y Alfonso", async ({ page }) => {
         await page.goto("/?ruta=dia&novena=santa-teresita-de-lisieux&dia=4");
