@@ -235,3 +235,11 @@ La vista de cada jornada deja de presentar referencias bíblicas seguidas de la 
 La primera implementación dispone de una selección temática común para cubrir la falta de fragmentos propios en la jornada. No equivale todavía a una curaduría individual de 693 lecturas: cada asociación entre tema y documento debe revisarse editorialmente y ampliarse con fuentes pertinentes, incluidos documentos de León XIV cuando se disponga de textos oficiales en español, además de homilías y escritos de otros pontífices. El banco de escritos propios también debe crecer de forma progresiva para que cada día de los santos que dejaron obras tenga un fragmento específico, no una repetición mecánica.
 
 Los fragmentos pontificios se mantienen breves y se atribuyen a sus documentos; no se reproducen obras completas ni se confunden con textos del santo o beato al que está dedicada la novena. Las traducciones y condiciones de reproducción se revisan por separado.
+
+
+### Incorporación de León XIV en el banco temático
+
+- León XIV, *Dilexi te*, §120: fragmento sobre la caridad que supera barreras y acerca a quienes están lejos. Fuente oficial: https://www.vatican.va/content/leo-xiv/es/apost_exhortations/documents/20251004-dilexi-te.html
+- León XIV, *Magnifica humanitas*, §15: fragmento sobre el progreso que nace de la apertura al otro y de la escucha. Fuente oficial: https://www.vatican.va/content/leo-xiv/es/encyclicals/documents/20260515-magnifica-humanitas.html
+
+La selección incorpora estos textos como documentos del pontífice, nunca como escritos de los santos o beatos a quienes se dedica una novena. La prueba de cobertura se amplió para recorrer el índice general de novenas publicadas, que incluye santos, beatos, advocaciones y devociones.
