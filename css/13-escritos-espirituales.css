@@ -34,3 +34,15 @@
 .biblical-reading-question {
     margin-bottom: 0;
 }
+
+
+/* Lectura espiritual integrada en cada jornada */
+.spiritual-companion{margin:1.3rem 0;padding:1.1rem 1.15rem;border:1px solid var(--border-subtle,rgba(44,74,107,.16));border-radius:18px;background:var(--color-surface,#fff)}
+.spiritual-companion-kicker{margin:0 0 .25rem;color:var(--color-text-muted,#687782);font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.spiritual-companion h3{margin:.2rem 0 .8rem;color:var(--color-primary,#2C4A6B)}
+.spiritual-companion blockquote{margin:.7rem 0;padding:.95rem 1rem;border-left:3px solid var(--color-accent,#D9B66B);border-radius:0 12px 12px 0;background:var(--color-surface-muted,rgba(44,74,107,.05));line-height:1.75}
+.spiritual-companion blockquote p{margin:0}
+.spiritual-companion-author{margin:.55rem 0 .15rem;font-weight:700}
+.spiritual-companion-source,.spiritual-companion-note{margin:.2rem 0;color:var(--color-text-muted,#687782);font-size:.86rem;line-height:1.5}
+.spiritual-companion-guide,.spiritual-companion-question{margin:.8rem 0 0;line-height:1.65}
+.spiritual-companion a{color:var(--color-primary,#2C4A6B);text-decoration:underline}
