@@ -88,10 +88,10 @@ const FUENTES_PONTIFICIAS_DIA = [
     },
     {
         keys: ["dignidad", "respeto", "justicia", "verdad", "integridad"],
-        quote: "Cada uno de nosotros es querido, cada uno es amado, cada uno es necesario.",
+        quote: "Cada ser humano es creado por amor, hecho a imagen y semejanza de Dios.",
         author: "Francisco",
         document: "Carta encíclica Laudato si'",
-        reference: "§65 (cita recogida por el documento)",
+        reference: "§65",
         url: "https://www.vatican.va/content/francesco/es/encyclicals/documents/papa-francesco_20150524_enciclica-laudato-si.html",
         guide: "La dignidad humana no depende de la utilidad, la edad, la condición social o las capacidades. Toda persona merece reconocimiento y cuidado.",
         question: "¿Estoy tratando a cada persona como alguien valioso y no como un medio?"
