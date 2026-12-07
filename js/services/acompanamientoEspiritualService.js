@@ -174,7 +174,7 @@ function renderAcompanamientoEspiritual(novena, dia) {
         : [item.document, item.reference].filter(Boolean).join(" · ");
 
     return `
-        <section class="spiritual-companion" aria-labelledby="spiritual-companion-title">
+        <section class="spiritual-companion ${item.kind === "author" ? "author-writing-day" : "papal-reading-day"}" aria-labelledby="spiritual-companion-title">
             <p class="spiritual-companion-kicker">Lectura y reflexión del día</p>
             <h3 id="spiritual-companion-title">${escaparHTML(item.heading)}</h3>
             <blockquote><p>${escaparHTML(item.quote)}</p></blockquote>
