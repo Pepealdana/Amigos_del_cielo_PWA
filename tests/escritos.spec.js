@@ -9,23 +9,25 @@ test.describe("Escritos y legado espiritual", () => {
     });
 
 
-    test("ofrece una lectura bíblica para cada uno de los nueve días de todas las novenas publicadas", async ({ page }) => {
+    test("ofrece acompañamiento espiritual integrado en los nueve días de las 77 novenas publicadas", async ({ page }) => {
         await page.goto("/");
         const result = await page.evaluate(async () => {
             const [saints, blesseds] = await Promise.all([
                 fetch("./data/catalog/santos.json").then(response => response.json()),
                 fetch("./data/catalog/beatos.json").then(response => response.json())
             ]);
+            await cargarEscritos();
             const entries = [...saints.items, ...blesseds.items].filter(item => item.status === "published");
             const contents = await Promise.all(entries.map(async item => {
                 const novena = await fetch("./" + item.sourceFile).then(response => response.json());
+                novena.escritos = obtenerEscritosAutor(novena.id);
                 return { id: item.id, days: (novena.days || []).map(day => ({
                     day: day.day,
-                    reading: obtenerLecturaBiblica({ ...novena, id: item.id }, day)
+                    reading: obtenerAcompanamientoEspiritual(novena, day)
                 })) };
             }));
             const missing = contents.flatMap(item => item.days
-                .filter(day => !day.reading?.book || !day.reading?.passage || !day.reading?.focus)
+                .filter(day => !day.reading?.quote || !day.reading?.author || !day.reading?.document || !day.reading?.reference)
                 .map(day => item.id + ":" + day.day));
             return {
                 published: entries.length,
@@ -38,10 +40,13 @@ test.describe("Escritos y legado espiritual", () => {
         expect(result.missing).toEqual([]);
     });
 
-    test("distingue la lectura bíblica de los escritos propios del santo", async ({ page }) => {
-        await page.goto("/?ruta=dia&novena=san-benito-abad&dia=1");
-        await expect(page.locator(".biblical-reading")).toContainText("Palabra de Dios");
-        await expect(page.locator(".biblical-reading")).toContainText("Mateo");
+    test("muestra una fuente pontificia integrada cuando no existe escrito propio disponible", async ({ page }) => {
+        await page.goto("/?ruta=dia&novena=santa-faustina-kowalska&dia=6");
+        const section = page.locator(".papal-reading-day");
+        await expect(section).toContainText("Para meditar");
+        await expect(section).toContainText("Benedicto XVI");
+        await expect(section).toContainText("Fuente documental");
+        await expect(section).not.toContainText("Lee el pasaje completo en tu Biblia");
     });
 
     test("muestra el fragmento de Nada te turbe con referencia", async ({ page }) => {
