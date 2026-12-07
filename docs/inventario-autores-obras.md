@@ -209,3 +209,29 @@ La selección se realiza por la virtud, el tema y el título de cada jornada. Pa
 La cobertura esperada es de 77 novenas y 693 jornadas. La prueba automatizada debe ejecutarse en GitHub Actions antes de declarar validada la cobertura en el navegador.
 
 **Nota editorial:** esta integración incorpora referencias y guías de lectura, no reproduce todavía el texto íntegro de los 693 pasajes bíblicos. Se evita copiar traducciones modernas sin autorización. Para incorporar el texto completo en la aplicación habrá que seleccionar una traducción católica de dominio público o una edición con licencia de reproducción compatible y documentar esa edición.
+
+
+## Cambio de enfoque: acompañamiento espiritual diario integrado — 7 de diciembre de 2026
+
+La vista de cada jornada deja de presentar referencias bíblicas seguidas de la instrucción «lee el pasaje completo en tu Biblia». El objetivo editorial es que la aplicación ofrezca una lectura breve, su atribución, una referencia verificable y una guía de meditación dentro de la misma pantalla.
+
+### Regla de selección
+
+1. Si el banco editorial contiene un fragmento auténtico del santo o beato para ese día, se muestra ese texto. Se identifica la obra, la referencia y la edición/fuente indicada en el registro.
+2. Si no hay un fragmento propio verificado disponible para la jornada, se muestra un fragmento breve de un documento pontificio relacionado con el tema del día. La interfaz identifica al pontífice, el tipo y título del documento, el número de párrafo y la fuente oficial de la Santa Sede.
+3. Las advocaciones marianas y devociones utilizan documentos pontificios relacionados con María, la esperanza, la oración o el misterio de la devoción, según el contenido de la jornada.
+4. La lectura se acompaña de una guía editorial y una pregunta para la oración. No se atribuye al santo una homilía papal ni se presenta una paráfrasis como cita textual.
+
+### Fuentes oficiales utilizadas en la primera selección temática
+
+- Benedicto XVI, *Deus caritas est*, §17: https://www.vatican.va/content/benedict-xvi/es/encyclicals/documents/hf_ben-xvi_enc_20051225_deus-caritas-est.html
+- Benedicto XVI, *Spe salvi*, §§33, 48 y 50: https://www.vatican.va/content/benedict-xvi/es/encyclicals/documents/hf_ben-xvi_enc_20071130_spe-salvi.html
+- Francisco, *Evangelii gaudium*, §§1 y 198: https://www.vatican.va/content/francesco/es/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- Francisco, *Christus vivit*, §2: https://www.vatican.va/content/francesco/es/apost_exhortations/documents/papa-francesco_esortazione-ap_20190325_christus-vivit.html
+- Francisco, *Laudato si'*, §§65 y 67: https://www.vatican.va/content/francesco/es/encyclicals/documents/papa-francesco_20150524_enciclica-laudato-si.html
+
+### Alcance y trabajo editorial pendiente
+
+La primera implementación dispone de una selección temática común para cubrir la falta de fragmentos propios en la jornada. No equivale todavía a una curaduría individual de 693 lecturas: cada asociación entre tema y documento debe revisarse editorialmente y ampliarse con fuentes pertinentes, incluidos documentos de León XIV cuando se disponga de textos oficiales en español, además de homilías y escritos de otros pontífices. El banco de escritos propios también debe crecer de forma progresiva para que cada día de los santos que dejaron obras tenga un fragmento específico, no una repetición mecánica.
+
+Los fragmentos pontificios se mantienen breves y se atribuyen a sus documentos; no se reproducen obras completas ni se confunden con textos del santo o beato al que está dedicada la novena. Las traducciones y condiciones de reproducción se revisan por separado.
