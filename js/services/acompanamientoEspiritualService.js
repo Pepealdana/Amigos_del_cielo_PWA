@@ -7,6 +7,26 @@
 
 const FUENTES_PONTIFICIAS_DIA = [
     {
+        keys: ["pobres", "pobreza", "caridad", "misericordia", "servicio", "necesitados"],
+        quote: "El amor cristiano supera cualquier barrera, acerca a los lejanos, reúne a los extraños.",
+        author: "León XIV",
+        document: "Exhortación apostólica Dilexi te",
+        reference: "§120",
+        url: "https://www.vatican.va/content/leo-xiv/es/apost_exhortations/documents/20251004-dilexi-te.html",
+        guide: "La caridad cristiana no se limita a quienes forman parte de nuestro círculo. Nos mueve a acercarnos a quienes están lejos, solos o excluidos.",
+        question: "¿Qué barrera puedo ayudar a superar mediante un gesto concreto de caridad?"
+    },
+    {
+        keys: ["dignidad", "paz", "fraternidad", "respeto", "unidad", "dialogo", "justicia"],
+        quote: "El verdadero progreso nace siempre de un corazón abierto al otro, de una inteligencia dispuesta a escuchar.",
+        author: "León XIV",
+        document: "Carta encíclica Magnifica humanitas",
+        reference: "§15",
+        url: "https://www.vatican.va/content/leo-xiv/es/encyclicals/documents/20260515-magnifica-humanitas.html",
+        guide: "La dignidad humana se protege cuando escuchamos, buscamos lo que une y orientamos nuestras capacidades al bien común.",
+        question: "¿A quién necesito escuchar con más atención para construir comunión y paz?"
+    },
+    {
         keys: ["amor", "caridad", "fraternidad", "amistad", "familia", "unidad"],
         quote: "El amor no es solamente un sentimiento.",
         author: "Benedicto XVI",
