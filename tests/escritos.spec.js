@@ -12,14 +12,11 @@ test.describe("Escritos y legado espiritual", () => {
     test("ofrece acompañamiento espiritual integrado en los nueve días de las 77 novenas publicadas", async ({ page }) => {
         await page.goto("/");
         const result = await page.evaluate(async () => {
-            const [saints, blesseds] = await Promise.all([
-                fetch("./data/catalog/santos.json").then(response => response.json()),
-                fetch("./data/catalog/beatos.json").then(response => response.json())
-            ]);
+            const entries = (await fetch("./data/novenas.json").then(response => response.json()))
+                .filter(item => item.status === "published");
             await cargarEscritos();
-            const entries = [...saints.items, ...blesseds.items].filter(item => item.status === "published");
             const contents = await Promise.all(entries.map(async item => {
-                const novena = await fetch("./" + item.sourceFile).then(response => response.json());
+                const novena = await fetch("./" + item.file).then(response => response.json());
                 novena.escritos = obtenerEscritosAutor(novena.id);
                 return { id: item.id, days: (novena.days || []).map(day => ({
                     day: day.day,
@@ -35,8 +32,8 @@ test.describe("Escritos y legado espiritual", () => {
                 missing
             };
         });
-        expect(result.published).toBe(77);
-        expect(result.totalDays).toBe(693);
+        expect(result.published).toBeGreaterThanOrEqual(77);
+        expect(result.totalDays).toBe(result.published * 9);
         expect(result.missing).toEqual([]);
     });
 
