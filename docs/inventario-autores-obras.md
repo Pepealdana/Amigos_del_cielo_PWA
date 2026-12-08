@@ -243,3 +243,55 @@ Los fragmentos pontificios se mantienen breves y se atribuyen a sus documentos; 
 - León XIV, *Magnifica humanitas*, §15: fragmento sobre el progreso que nace de la apertura al otro y de la escucha. Fuente oficial: https://www.vatican.va/content/leo-xiv/es/encyclicals/documents/20260515-magnifica-humanitas.html
 
 La selección incorpora estos textos como documentos del pontífice, nunca como escritos de los santos o beatos a quienes se dedica una novena. La prueba de cobertura se amplió para recorrer el índice general de novenas publicadas, que incluye santos, beatos, advocaciones y devociones.
+
+
+## Ampliación documental y control de derechos — 8 de diciembre de 2026
+
+### Regla de publicación
+
+La referencia bibliográfica identifica el origen de un fragmento, pero no sustituye la autorización cuando la obra, traducción o edición está protegida. La distribución gratuita y sin ánimo de lucro de la PWA no constituye por sí sola una licencia general para reproducir textos protegidos.
+
+En Colombia, la Ley 23 de 1982 reconoce el derecho exclusivo de autorizar actos como la reproducción y la comunicación pública (artículo 12) y establece el plazo general de protección patrimonial (artículo 21). La evaluación debe hacerse por obra y edición, considerando también tratados aplicables, titularidad, traducciones, prólogos, notas y compilaciones. Referencia normativa: https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=3431
+
+### Estados editoriales incorporados al banco
+
+El archivo `data/escritos.json` incorpora ahora un bloque `rightsPolicy` y metadatos `digitalReproductionStatus` por obra. Los estados no deben confundirse:
+
+- `public-domain-original`: el texto original puede estar en dominio público; no libera automáticamente una traducción o edición moderna.
+- `permission-required`: no reproducir de forma recurrente en la PWA sin autorización escrita.
+- `edition-review-required` / `translation-review-required`: falta identificar o revisar la edición y su traducción.
+- `source-review-required`: falta cotejar el fragmento con una fuente primaria fiable.
+
+Los fragmentos que ya existían reciben metadatos de verificación pendientes. No se certifican automáticamente por el hecho de estar publicados en el repositorio. Antes de aumentar su uso o distribución se debe completar el cotejo textual y editorial.
+
+### San Josemaría Escrivá
+
+Se mantienen identificadas las obras *Camino*, *Surco*, *Forja* y *Es Cristo que pasa*, pero no se agregan fragmentos textuales nuevos. La Fundación Studium administra los derechos de las obras de san Josemaría fuera de España, en todos los idiomas, y se indica que se requiere permiso escrito para reproducir textos. Contacto publicado: info@studium-foundation.org. Fuente de política de derechos: https://stjosemaria.org/copyrights-and-permissions/
+
+Acción pendiente: solicitar autorización para el uso de fragmentos breves, recurrentes y atribuidos dentro de una PWA gratuita, alojada en GitHub Pages, sin publicidad ni venta. La solicitud debe describir cantidad estimada de fragmentos, extensión, idiomas, plataformas y atribución.
+
+### Santa Faustina Kowalska
+
+Los Padres Marianos declaran controlar los derechos de las versiones inglesa y española del *Diario de santa Faustina*. Su política exige permiso escrito para usos digitales distintos de un uso puntual en un sitio parroquial sin fines de lucro; también exige permiso para la reproducción regular o continuada de fragmentos. Fuente oficial: https://marian.org/house/copyright
+
+Acción pendiente: solicitar permiso escrito antes de añadir fragmentos diarios del *Diario*. Hasta recibirlo, se conserva la ficha bibliográfica y se evita reproducir citas de esa edición. La atribución solicitada por el titular, si concede permiso, es: “Used with permission of the Marian Fathers of the Immaculate Conception of the B.V.M.”
+
+### Beata Clara Fey: fuentes primarias localizadas
+
+Se añadió un perfil documental específico en `data/escritos.json`. No se han inventado citas ni se han copiado frases de páginas secundarias. La búsqueda ha permitido identificar:
+
+1. *Erster Bericht über den Ursprung der Armen-Schwestern vom hl. Franziskus*. La página editorial de las Hermanas Pobres de San Francisco informa que el manuscrito original se conserva en el archivo de la casa madre y que la edición de 2011 fue editada, organizada en secciones y modernizada en ortografía y puntuación: https://schervier-orden.de/schervier-orden/publikationen/produkte/buch1.php
+2. *Ein Lebensbild in Briefen: Clara Fey im Kreis ihrer Verwandten und Bekannten. Die Gründerin (1844–1848)*, edición de J. M. Kijm (1991), registrada por el portal histórico regional: https://www.rheinische-geschichte.lvr.de/Persoenlichkeiten/clara-fey-/DE-2086/lido/57c6ad04c12383.78322441
+3. *Selected texts from the writings of Mother Clare Fey* y *Clare Fey: texts from her conferences, letters and meditations*, registrados en el catálogo de los archivos de las Sisters of the Poor Child Jesus de Durham University: https://reed.dur.ac.uk/xtf/view?docId=ark%2F32150_s2br86b357t.xml
+4. La entrada de Deutsche Biographie registra títulos como *Die Übung der Mutter Klara Fey*, *Betrachtungen* y *Kapitelermahnungen*: https://www.deutsche-biographie.de/sfz15954.html?language=de
+
+La existencia de manuscritos antiguos no significa que cualquier edición moderna o traducción sea libre. Próximo paso: solicitar a la congregación o al archivo acceso a la edición primaria, identificación de traductor/editor y condiciones de reproducción digital. Hasta obtener y cotejar el texto, el perfil queda sin `dailyTexts`.
+
+### Próxima carga editorial priorizada
+
+1. Autores antiguos con originales y ediciones históricas identificables: completar fragmentos diarios sin repetirlos, verificando la traducción exacta.
+2. Clara Fey: consulta al archivo de la congregación y al catálogo de Durham para seleccionar cartas, meditaciones o conferencias auténticas.
+3. San Josemaría y santa Faustina: tramitar permisos escritos antes de cargar citas recurrentes.
+4. Otros autores contemporáneos (por ejemplo, santa Laura Montoya, san Óscar Romero, san Pío de Pietrelcina y san Alberto Hurtado): verificar titulares, ediciones y licencias individualmente.
+
+No se considera completada la carga de nueve fragmentos por autor mientras falten fuentes primarias, cotejo de edición o autorización. Los estados editoriales del banco son un control de trabajo, no una certificación jurídica.
