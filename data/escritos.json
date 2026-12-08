@@ -68,11 +68,11 @@
           "kindLabel": "Regla monástica",
           "primary": true,
           "rightsStatus": "public-domain-original",
-          "url": "https://osb.org/our-roots/the-rule/texts-and-translations-of-the-rule-of-saint-benedict/",
+          "url": "https://www.patrimoinedesabbayes.org/es/regla-de-san-benito.html",
           "linkLabel": "Consultar textos y traducciones",
-          "reference": "Capítulo 4, §21; capítulo 72, sobre el celo bueno.",
+          "reference": "Prólogo y 73 capítulos. Texto latino Regula sancti patris nostri Benedicti y versión castellana, Barcelona, V. Torras y J. Corominas, 1850; edición declarada de dominio público por el repositorio.",
           "description": "La Regla organiza la jornada monástica y orienta la convivencia: oración litúrgica, lectura, trabajo, obediencia al abad, acogida de huéspedes, corrección fraterna y cuidado de los débiles. Sus capítulos 4 y 72 reúnen instrumentos para una vida de buena conducta y celo fraterno.",
-          "digitalReproductionStatus": "translation-review-required"
+          "digitalReproductionStatus": "public-domain-original"
         }
       ],
       "dailyTexts": [
@@ -89,7 +89,14 @@
           "digitalRightsStatus": "verify-translation-and-reproduction"
         }
       ],
-      "intro": "La tradición escrita de san Benito se concentra en una regla práctica para ordenar la vida monástica mediante la oración, el trabajo, la obediencia, la humildad y la vida fraterna."
+      "intro": "La tradición escrita de san Benito se concentra en una regla práctica para ordenar la vida monástica mediante la oración, el trabajo, la obediencia, la humildad y la vida fraterna.",
+      "sourceResearch": [
+        {
+          "sourceName": "Patrimoine des abbayes — Regla de san Benito, latín y castellano",
+          "sourceUrl": "https://www.patrimoinedesabbayes.org/es/regla-de-san-benito.html",
+          "finding": "Publica el texto latino y la traducción castellana impresa en Barcelona en 1850, con prólogo y 73 capítulos. La página declara ambas versiones de dominio público; conservar la identificación exacta de la edición de 1850."
+        }
+      ]
     },
     {
       "authorId": "san-francisco-de-asis",
@@ -102,9 +109,9 @@
           "kindLabel": "Escrito personal",
           "primary": true,
           "rightsStatus": "public-domain-original",
-          "url": "https://www.franciscanos.org/esfa/escrit.html",
+          "url": "https://www.franciscanos.org/esfa/escritossf.html",
           "linkLabel": "Consultar escritos franciscanos",
-          "reference": "Testamento, §§1–2; texto cotejado en el Directorio Franciscano.",
+          "reference": "Testamento, §§1–41; texto disponible en el Directorio Franciscano. Confirmar la edición y el traductor de la versión castellana.",
           "description": "En este escrito de sus últimos años, Francisco recuerda su conversión, el encuentro con los leprosos, la vida entre los hermanos y su fidelidad al Evangelio. Es un testimonio personal de cómo comprendió su vocación.",
           "digitalReproductionStatus": "translation-review-required"
         },
@@ -114,7 +121,9 @@
           "kindLabel": "Regla religiosa",
           "rightsStatus": "public-domain-original",
           "description": "Texto normativo aprobado para la Orden de los Hermanos Menores. Presenta la forma de vida franciscana centrada en observar el Evangelio, vivir sin propiedad, orar, trabajar y permanecer en comunión con la Iglesia.",
-          "digitalReproductionStatus": "translation-review-required"
+          "digitalReproductionStatus": "translation-review-required",
+          "url": "https://www.franciscanos.org/esfa/escritossf.html",
+          "reference": "Regla bulada, 1223; texto disponible en el Directorio Franciscano. Confirmar edición y traductor."
         },
         {
           "id": "cantico",
@@ -122,7 +131,9 @@
           "kindLabel": "Cántico",
           "rightsStatus": "public-domain-original",
           "description": "Poema de alabanza a Dios por las criaturas. Reconoce al Creador a través del sol, la luna, el agua, el fuego y la tierra, y concluye con una invitación al perdón y a la aceptación de la muerte.",
-          "digitalReproductionStatus": "translation-review-required"
+          "digitalReproductionStatus": "translation-review-required",
+          "url": "https://www.franciscanos.org/esfa/escritossf.html",
+          "reference": "Cántico del Hermano Sol / Cántico de las criaturas; texto disponible en el Directorio Franciscano. Confirmar edición y traductor."
         }
       ],
       "dailyTexts": [
@@ -139,7 +150,14 @@
           "digitalRightsStatus": "verify-translation-and-reproduction"
         }
       ],
-      "intro": "Los escritos de san Francisco expresan una espiritualidad de conversión, fraternidad, pobreza evangélica, paz y cuidado de la creación."
+      "intro": "Los escritos de san Francisco expresan una espiritualidad de conversión, fraternidad, pobreza evangélica, paz y cuidado de la creación.",
+      "sourceResearch": [
+        {
+          "sourceName": "Directorio Franciscano — Escritos completos de san Francisco de Asís",
+          "sourceUrl": "https://www.franciscanos.org/esfa/escritossf.html",
+          "finding": "Índice y transcripciones en español de Admoniciones, cartas, reglas, Testamento, Cántico del Hermano Sol, Saludo a las virtudes y otros textos. Fuente franciscana especializada; la traducción y sus condiciones deben identificarse antes de reproducir fragmentos."
+        }
+      ]
     },
     {
       "authorId": "san-ignacio-de-loyola",
@@ -152,9 +170,10 @@
           "kindLabel": "Obra espiritual",
           "primary": true,
           "rightsStatus": "public-domain-original",
-          "reference": "§230, Contemplación para alcanzar amor.",
+          "reference": "Ejercicios Espirituales, anotaciones y numeración ignaciana [1–370]. Identificar edición y traducción del PDF antes de seleccionar citas.",
           "description": "Guía de oración y discernimiento organizada en cuatro semanas. Propone meditar la vida de Cristo, revisar los afectos y decisiones, y orientar la libertad hacia el servicio de Dios. El n.º 230 introduce la contemplación para alcanzar amor.",
-          "digitalReproductionStatus": "translation-review-required"
+          "digitalReproductionStatus": "edition-review-required",
+          "url": "https://jesuitascam.org/wp-content/uploads/2011/12/IgnacioDeLoyolaEjerciciosEspirituales.pdf"
         },
         {
           "id": "autobiografia",
@@ -187,7 +206,14 @@
           "digitalRightsStatus": "verify-translation-and-reproduction"
         }
       ],
-      "intro": "La obra de san Ignacio reúne orientaciones para el discernimiento, la oración y la organización de la Compañía de Jesús. Su propósito es ayudar a buscar y realizar la voluntad de Dios."
+      "intro": "La obra de san Ignacio reúne orientaciones para el discernimiento, la oración y la organización de la Compañía de Jesús. Su propósito es ayudar a buscar y realizar la voluntad de Dios.",
+      "sourceResearch": [
+        {
+          "sourceName": "Jesuitas de Centroamérica — Ejercicios Espirituales",
+          "sourceUrl": "https://jesuitascam.org/wp-content/uploads/2011/12/IgnacioDeLoyolaEjerciciosEspirituales.pdf",
+          "finding": "PDF en español de los Ejercicios Espirituales, con anotaciones y numeración propia. Antes de reproducir fragmentos se debe identificar edición, traductor y derechos del archivo."
+        }
+      ]
     },
     {
       "authorId": "san-juan-bosco",
@@ -244,7 +270,14 @@
           "digitalRightsStatus": "verify-translation-and-reproduction"
         }
       ],
-      "intro": "Los escritos de san Juan Bosco unen experiencia educativa, memoria personal y orientaciones para acompañar a los jóvenes con razón, religión y amorevolezza (trato afectuoso)."
+      "intro": "Los escritos de san Juan Bosco unen experiencia educativa, memoria personal y orientaciones para acompañar a los jóvenes con razón, religión y amorevolezza (trato afectuoso).",
+      "sourceResearch": [
+        {
+          "sourceName": "Salesianos — fuentes y escritos de Don Bosco",
+          "sourceUrl": "https://www.sdb.org/",
+          "finding": "Portal institucional de la congregación salesiana; punto de partida para localizar ediciones y archivos. No se ha verificado aquí una transcripción concreta del Sistema Preventivo ni de la Carta de Roma; mantener la obra en revisión."
+        }
+      ]
     },
     {
       "authorId": "santa-catalina-de-siena",
@@ -295,7 +328,9 @@
           "primary": true,
           "rightsStatus": "public-domain-original",
           "description": "Regla aprobada para las hermanas pobres de San Damián. Ordena una vida de oración, pobreza, comunión fraterna, trabajo y obediencia, manteniendo el ideal de vivir el Evangelio sin apropiarse de bienes.",
-          "digitalReproductionStatus": "translation-review-required"
+          "digitalReproductionStatus": "translation-review-required",
+          "url": "https://www.franciscanos.org/esscl/escritossc.html",
+          "reference": "Regla de santa Clara; edición castellana del Directorio Franciscano, traducción de Joaquín M. Beltrán, OFM."
         },
         {
           "id": "testamento",
@@ -303,7 +338,9 @@
           "kindLabel": "Escrito personal",
           "rightsStatus": "public-domain-original",
           "description": "Texto en el que Clara recuerda la gracia de su vocación, la inspiración de Francisco y la fidelidad a la pobreza evangélica. Es una exhortación a conservar la forma de vida recibida.",
-          "digitalReproductionStatus": "translation-review-required"
+          "digitalReproductionStatus": "translation-review-required",
+          "url": "https://www.franciscanos.org/esscl/escritossc.html",
+          "reference": "Testamento de santa Clara; edición castellana del Directorio Franciscano, traducción de Joaquín M. Beltrán, OFM."
         },
         {
           "id": "cartas",
@@ -311,7 +348,9 @@
           "kindLabel": "Epistolario",
           "rightsStatus": "public-domain-original",
           "description": "Cartas dirigidas a Inés de Praga. Presentan a Cristo como modelo de pobreza y humildad e invitan a perseverar en la contemplación, la fidelidad y la alegría espiritual.",
-          "digitalReproductionStatus": "translation-review-required"
+          "digitalReproductionStatus": "translation-review-required",
+          "url": "https://www.franciscanos.org/esscl/escritossc.html",
+          "reference": "Cartas I–IV a Inés de Praga; edición castellana del Directorio Franciscano, traducción de Joaquín M. Beltrán, OFM."
         }
       ],
       "dailyTexts": [
@@ -338,7 +377,14 @@
           "digitalRightsStatus": "verify-translation-and-reproduction"
         }
       ],
-      "intro": "Los escritos de santa Clara permiten conocer su forma de vida evangélica, la fraternidad de San Damián y su relación espiritual con santa Inés de Praga."
+      "intro": "Los escritos de santa Clara permiten conocer su forma de vida evangélica, la fraternidad de San Damián y su relación espiritual con santa Inés de Praga.",
+      "sourceResearch": [
+        {
+          "sourceName": "Directorio Franciscano — Escritos completos de santa Clara",
+          "sourceUrl": "https://www.franciscanos.org/esscl/escritossc.html",
+          "finding": "Incluye Bendición, cuatro cartas a Inés de Praga, carta a Ermentrudis, Regla y Testamento. La sección de índice identifica a Joaquín M. Beltrán, OFM, como traductor; se debe verificar titularidad y permiso de la traducción antes de su reproducción."
+        }
+      ]
     },
     {
       "authorId": "santa-laura-montoya",
@@ -351,13 +397,21 @@
           "kindLabel": "Obra autobiográfica",
           "primary": true,
           "rightsStatus": "review-required",
-          "reference": "Verificar edición, derechos, paginación y disponibilidad de fuente antes de incorporar fragmentos.",
+          "reference": "Historia de las misericordias de Dios en un alma. Autobiografía (1925–1933), manuscrito original de 1.135 páginas; descripción del acervo en artículo académico de la Universidad de Antioquia.",
           "description": "Relato de su infancia, vocación, dificultades, vida docente y nacimiento de la misión en Dabeiba. Permite seguir el desarrollo de su espiritualidad misionera y su comprensión de la dignidad de los pueblos indígenas. Para citas literales debe identificarse la edición autorizada.",
-          "digitalReproductionStatus": "edition-review-required"
+          "digitalReproductionStatus": "source-review-required",
+          "url": "https://revistas.udea.edu.co/public/journals/recursos_html/Rib-Html/rib-v43n1/0120-0976-rib-43-01-e7.html"
         }
       ],
       "dailyTexts": [],
-      "intro": "La producción escrita de santa Laura Montoya está vinculada a su experiencia misionera, a la fundación de las Misioneras de María Inmaculada y Santa Catalina de Siena y a su reflexión sobre la evangelización de los pueblos indígenas. La descripción es editorial y no sustituye una edición crítica."
+      "intro": "La producción escrita de santa Laura Montoya está vinculada a su experiencia misionera, a la fundación de las Misioneras de María Inmaculada y Santa Catalina de Siena y a su reflexión sobre la evangelización de los pueblos indígenas. La descripción es editorial y no sustituye una edición crítica.",
+      "sourceResearch": [
+        {
+          "sourceName": "Universidad de Antioquia — Las joyas del archivo Santa Laura Montoya Upegui",
+          "sourceUrl": "https://revistas.udea.edu.co/public/journals/recursos_html/Rib-Html/rib-v43n1/0120-0976-rib-43-01-e7.html",
+          "finding": "Estudio académico del archivo de la santa. Describe unas 28.000 páginas y géneros epistolar, teológico, poético, etnográfico y autobiográfico; identifica Historia de las misericordias de Dios en un alma (1925–1933), Lampos de luz (1941–1944) y apuntes espirituales."
+        }
+      ]
     },
     {
       "authorId": "santa-teresa-de-avila",
@@ -427,7 +481,14 @@
           "digitalRightsStatus": "verify-translation-and-reproduction"
         }
       ],
-      "intro": "Santa Teresa de Jesús escribió poesía, autobiografía y tratados de oración. Sus obras describen la experiencia interior, la amistad con Cristo y el camino de crecimiento espiritual."
+      "intro": "Santa Teresa de Jesús escribió poesía, autobiografía y tratados de oración. Sus obras describen la experiencia interior, la amistad con Cristo y el camino de crecimiento espiritual.",
+      "sourceResearch": [
+        {
+          "sourceName": "Biblioteca Virtual Miguel de Cervantes — Obras de Santa Teresa de Jesús",
+          "sourceUrl": "https://www.cervantesvirtual.com/",
+          "finding": "Repositorio académico útil para localizar ediciones históricas y transcripciones. Debe localizarse la ficha concreta de cada obra y comprobar edición, transcripción y derechos antes de incorporar fragmentos."
+        }
+      ]
     },
     {
       "authorId": "santa-teresita-de-lisieux",
@@ -987,5 +1048,10 @@
       "edition-review-required": "Identificar traductor, edición, año y condiciones de reproducción antes de publicar.",
       "source-review-required": "No publicar citas hasta verificar texto, atribución y localización en fuente primaria."
     }
+  },
+  "editorialProgress": {
+    "lastResearchDate": "2026-12-08",
+    "researchBatch": "primary-source-inventory",
+    "note": "Se añadieron fuentes documentales verificables y referencias bibliográficas a perfiles prioritarios. La presencia de una URL no certifica licencia de reproducción. No se añadieron citas nuevas en dailyTexts sin cotejo directo de edición y derechos."
   }
 }
