@@ -295,3 +295,70 @@ La existencia de manuscritos antiguos no significa que cualquier edición modern
 4. Otros autores contemporáneos (por ejemplo, santa Laura Montoya, san Óscar Romero, san Pío de Pietrelcina y san Alberto Hurtado): verificar titulares, ediciones y licencias individualmente.
 
 No se considera completada la carga de nueve fragmentos por autor mientras falten fuentes primarias, cotejo de edición o autorización. Los estados editoriales del banco son un control de trabajo, no una certificación jurídica.
+
+
+## Ampliación de fuentes primarias y bibliografía — 8 de diciembre de 2026
+
+Esta actualización amplía el inventario con repositorios y estudios concretos. Se distingue entre: (a) obra identificada; (b) transcripción o edición localizada; (c) texto cotejado; y (d) permiso de reproducción. Solo los dos primeros estados se han alcanzado para varias obras; no se afirma que todos los fragmentos estén listos para publicarse.
+
+### San Francisco de Asís
+
+El Directorio Franciscano ofrece un índice de escritos que incluye Admoniciones, cartas, reglas, Testamento, Cántico del Hermano Sol, Saludo a las virtudes, Oración ante el Crucifijo y La verdadera alegría: https://www.franciscanos.org/esfa/escritossf.html
+
+En el banco se han completado los enlaces y referencias del Testamento, la Regla bulada y el Cántico. El índice permite ampliar el repertorio hasta nueve jornadas con documentos distintos, pero cada texto debe revisarse en su sección individual. La página es una fuente franciscana de consulta; no se presume que toda traducción publicada allí esté libre de derechos.
+
+### Santa Clara de Asís
+
+El Directorio Franciscano ofrece los escritos completos: Bendición, cuatro cartas a Inés de Praga, carta a Ermentrudis, Regla y Testamento: https://www.franciscanos.org/esscl/escritossc.html
+
+La sección de índice identifica la traducción de Joaquín M. Beltrán, OFM: https://www.franciscanos.org/esscl/menud2.html
+
+Se añadieron enlaces y referencias para las cartas, la Regla y el Testamento. Es un corpus suficiente para planificar nueve lecturas distintas, pero antes de distribuir la traducción en la PWA hay que revisar su licencia o solicitar autorización al titular correspondiente.
+
+### San Benito Abad
+
+Se localizó una edición especialmente útil para el proyecto: texto latino y traducción castellana impresa en Barcelona en 1850, con prólogo y 73 capítulos. El repositorio declara de dominio público tanto el original latino como la versión castellana de 1850: https://www.patrimoinedesabbayes.org/es/regla-de-san-benito.html
+
+Se registró la referencia editorial completa en el banco. Es una candidata prioritaria para preparar nueve extractos temáticos, conservando la ortografía original o modernizándola solo mediante una transcripción editorial claramente declarada y cotejada.
+
+### San Ignacio de Loyola
+
+Se localizó un PDF de los *Ejercicios Espirituales* alojado por Jesuitas de Centroamérica: https://jesuitascam.org/wp-content/uploads/2011/12/IgnacioDeLoyolaEjerciciosEspirituales.pdf
+
+El documento contiene las anotaciones y la numeración ignaciana. Se incorporó el enlace y la referencia estructural [1–370]. No se declara libre la transcripción: falta identificar edición y traducción exactas del archivo.
+
+### San Francisco de Asís y santa Clara: criterios para la carga
+
+Para ambos autores existe un corpus amplio, por lo que la selección no debe depender de un único fragmento repetido. Propuesta de distribución:
+
+- San Francisco: Testamento; Admoniciones; Regla bulada; Carta a toda la Orden; Carta a los Fieles; Carta a un Ministro; Saludo a las virtudes; Cántico del Hermano Sol; La verdadera alegría (esta última debe tratarse con especial cuidado por su transmisión textual y atribución).
+- Santa Clara: Bendición; cartas I–IV a Inés de Praga; carta a Ermentrudis; Regla; Testamento. Seleccionar nueve unidades sin repetir el mismo pasaje y explicar cuando dos fragmentos procedan de una misma carta.
+
+La lista es una propuesta de selección, no una aprobación automática de cada texto o traducción.
+
+### Santa Laura Montoya
+
+Se añadió como fuente académica el estudio de la Universidad de Antioquia sobre la recuperación de su archivo: https://revistas.udea.edu.co/public/journals/recursos_html/Rib-Html/rib-v43n1/0120-0976-rib-43-01-e7.html
+
+El artículo describe un archivo de aproximadamente 28.000 páginas y documenta escritos epistolares, teológicos, poéticos, etnográficos y autobiográficos. Identifica *Historia de las misericordias de Dios en un alma* (1925–1933), de 1.135 páginas manuscritas y mecanografiadas, y la colección *Lampos de luz* (1941–1944), con meditaciones sobre pasajes evangélicos. Se añadió la referencia en el perfil de la santa. La consulta del estudio no autoriza a reproducir el contenido de esos manuscritos o ediciones; es necesario acceder al archivo y revisar las condiciones de uso.
+
+### San Juan Bosco y santa Teresa de Jesús
+
+Se añadieron puntos de partida institucionales o académicos para continuar la búsqueda, pero no se declaró verificada una transcripción concreta en esta fase:
+
+- Portal institucional salesiano: https://www.sdb.org/ — localizar las ediciones críticas del *Sistema preventivo*, las *Memorias del Oratorio* y la *Carta de Roma*.
+- Biblioteca Virtual Miguel de Cervantes: https://www.cervantesvirtual.com/ — localizar fichas concretas de *Libro de la vida*, *Camino de perfección* y *Las moradas*, identificando edición y transcripción.
+
+La mera existencia del portal no equivale a haber comprobado una obra concreta; las fichas y textos deben añadirse al banco una vez localizados.
+
+### Estado de la carga
+
+Se ampliaron los perfiles de san Francisco de Asís, santa Clara de Asís, san Benito, san Ignacio, santa Laura Montoya y san Juan Bosco. La ficha de Clara Fey ya cuenta con cinco referencias de investigación archivística y bibliográfica. Se incorporaron URLs y localizaciones, no nuevos fragmentos en `dailyTexts` en esta tanda: no se debe convertir una referencia secundaria o un PDF sin metadatos editoriales en una cita lista para distribución.
+
+### Próximo criterio de trabajo
+
+1. Priorizar san Benito: edición castellana de 1850 declarada de dominio público.
+2. Priorizar los escritos originales de san Francisco y santa Clara, comprobando el permiso de las traducciones del Directorio Franciscano.
+3. Consultar el archivo de la Congregación de la Madre Laura para obtener una selección autorizada y cotejable.
+4. Completar las fichas concretas de Teresa de Jesús, Juan Bosco, Agustín, Catalina de Siena y Tomás de Aquino.
+5. Solo entonces crear la asignación `novenaId + dayNumber -> workId + reference` y cargar nueve fragmentos diferentes donde el corpus y los derechos lo permitan.
