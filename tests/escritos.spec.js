@@ -96,6 +96,8 @@ test.describe("Escritos y legado espiritual", () => {
             const data = await (await fetch("./data/escritos.json")).json();
             return {
                 version: data.schemaVersion,
+                rightsPolicy: data.rightsPolicy,
+                claraFey: data.authors.find(author => author.authorId === "beata-clara-fey"),
                 count: data.authors.length,
                 uniqueAuthors: new Set(data.authors.map(x => x.authorId)).size === data.authors.length,
                 allWorksHaveDescription: data.authors.every(author =>
@@ -110,7 +112,11 @@ test.describe("Escritos y legado espiritual", () => {
             };
         });
         expect(result.version).toBe(1);
-        expect(result.count).toBe(27);
+        expect(result.rightsPolicy?.principle).toContain("no comercial");
+        expect(result.claraFey?.works.length).toBeGreaterThanOrEqual(4);
+        expect(result.claraFey?.dailyTexts).toEqual([]);
+        expect(result.claraFey?.works.every(work => work.digitalReproductionStatus !== "approved")).toBe(true);
+        expect(result.count).toBeGreaterThanOrEqual(28);
         expect(result.uniqueAuthors).toBe(true);
         expect(result.allWorksHaveDescription).toBe(true);
         expect(result.quotesHaveMetadata).toBe(true);
