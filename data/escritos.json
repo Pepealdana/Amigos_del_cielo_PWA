@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-08",
   "editorialPolicy": "La novena debe priorizar fragmentos auténticos de escritos propios, con obra y localización precisa. Se distinguen escritos propios, testimonios históricos y lecturas bíblicas/litúrgicas. No se atribuyen textos ajenos ni se muestran resúmenes editoriales como lecturas. Las traducciones y ediciones se verifican por separado en materia de derechos.",
   "authors": [
     {
@@ -18,7 +18,8 @@
           "description": "Seis cuadernos de experiencias espirituales y diálogos de oración. El hilo central es la misericordia divina recibida con confianza y comunicada mediante la oración, el perdón y las obras de misericordia. La aplicación ofrece esta descripción editorial y no transcribe el Diario, cuyo uso digital requiere autorización.",
           "reference": "Edición española: Marian Fathers of the Immaculate Conception. Confirmar número de párrafo y edición antes de citar.",
           "url": "https://www.saint-faustina.org/diary-full-text/",
-          "linkLabel": "Consultar el Diario en el sitio de la Congregación"
+          "linkLabel": "Consultar el Diario en el sitio de la Congregación",
+          "digitalReproductionStatus": "permission-required"
         }
       ],
       "dailyTexts": []
@@ -36,7 +37,8 @@
           "rightsStatus": "public-domain-original",
           "url": "https://www.newadvent.org/fathers/110110.htm",
           "linkLabel": "Consultar Libro X, capítulo 27",
-          "description": "Relato de su camino desde la inquietud interior hasta la conversión y la vida cristiana. En sus trece libros combina memoria personal, reflexión sobre el deseo humano, lectura del Génesis y alabanza a Dios."
+          "description": "Relato de su camino desde la inquietud interior hasta la conversión y la vida cristiana. En sus trece libros combina memoria personal, reflexión sobre el deseo humano, lectura del Génesis y alabanza a Dios.",
+          "digitalReproductionStatus": "translation-review-required"
         }
       ],
       "dailyTexts": [
@@ -48,7 +50,9 @@
           "attribution": "San Agustín",
           "note": "Fragmento breve; se conserva la formulación de la traducción consultada y se indica siempre el libro, capítulo y párrafo.",
           "sourceName": "Confesiones, Libro X, capítulo 27, §38 · texto cotejado",
-          "sourceUrl": "https://bdigital.uvhm.edu.mx/wp-content/uploads/2020/07/san-Agustin-Confesiones.pdf"
+          "sourceUrl": "https://bdigital.uvhm.edu.mx/wp-content/uploads/2020/07/san-Agustin-Confesiones.pdf",
+          "editorialVerificationStatus": "verify-source-and-edition",
+          "digitalRightsStatus": "verify-translation-and-reproduction"
         }
       ],
       "intro": "Los escritos de san Agustín exploran la búsqueda de Dios, la conversión, la memoria, el amor, la gracia y la vida de la Iglesia."
@@ -67,7 +71,8 @@
           "url": "https://osb.org/our-roots/the-rule/texts-and-translations-of-the-rule-of-saint-benedict/",
           "linkLabel": "Consultar textos y traducciones",
           "reference": "Capítulo 4, §21; capítulo 72, sobre el celo bueno.",
-          "description": "La Regla organiza la jornada monástica y orienta la convivencia: oración litúrgica, lectura, trabajo, obediencia al abad, acogida de huéspedes, corrección fraterna y cuidado de los débiles. Sus capítulos 4 y 72 reúnen instrumentos para una vida de buena conducta y celo fraterno."
+          "description": "La Regla organiza la jornada monástica y orienta la convivencia: oración litúrgica, lectura, trabajo, obediencia al abad, acogida de huéspedes, corrección fraterna y cuidado de los débiles. Sus capítulos 4 y 72 reúnen instrumentos para una vida de buena conducta y celo fraterno.",
+          "digitalReproductionStatus": "translation-review-required"
         }
       ],
       "dailyTexts": [
@@ -79,7 +84,9 @@
           "attribution": "San Benito Abad",
           "sourceName": "Biblioteca de la Abadía de Santo Domingo de Silos · Regla, capítulo IV",
           "sourceUrl": "https://www.bibliotecadesilos.es/es/contenido/index.asp?iddoc=22&pagina=5",
-          "note": "Traducción castellana de la Regla, capítulo IV, §21."
+          "note": "Traducción castellana de la Regla, capítulo IV, §21.",
+          "editorialVerificationStatus": "verify-source-and-edition",
+          "digitalRightsStatus": "verify-translation-and-reproduction"
         }
       ],
       "intro": "La tradición escrita de san Benito se concentra en una regla práctica para ordenar la vida monástica mediante la oración, el trabajo, la obediencia, la humildad y la vida fraterna."
@@ -98,21 +105,24 @@
           "url": "https://www.franciscanos.org/esfa/escrit.html",
           "linkLabel": "Consultar escritos franciscanos",
           "reference": "Testamento, §§1–2; texto cotejado en el Directorio Franciscano.",
-          "description": "En este escrito de sus últimos años, Francisco recuerda su conversión, el encuentro con los leprosos, la vida entre los hermanos y su fidelidad al Evangelio. Es un testimonio personal de cómo comprendió su vocación."
+          "description": "En este escrito de sus últimos años, Francisco recuerda su conversión, el encuentro con los leprosos, la vida entre los hermanos y su fidelidad al Evangelio. Es un testimonio personal de cómo comprendió su vocación.",
+          "digitalReproductionStatus": "translation-review-required"
         },
         {
           "id": "regla-bulada",
           "title": "Regla bulada",
           "kindLabel": "Regla religiosa",
           "rightsStatus": "public-domain-original",
-          "description": "Texto normativo aprobado para la Orden de los Hermanos Menores. Presenta la forma de vida franciscana centrada en observar el Evangelio, vivir sin propiedad, orar, trabajar y permanecer en comunión con la Iglesia."
+          "description": "Texto normativo aprobado para la Orden de los Hermanos Menores. Presenta la forma de vida franciscana centrada en observar el Evangelio, vivir sin propiedad, orar, trabajar y permanecer en comunión con la Iglesia.",
+          "digitalReproductionStatus": "translation-review-required"
         },
         {
           "id": "cantico",
           "title": "Cántico de las criaturas",
           "kindLabel": "Cántico",
           "rightsStatus": "public-domain-original",
-          "description": "Poema de alabanza a Dios por las criaturas. Reconoce al Creador a través del sol, la luna, el agua, el fuego y la tierra, y concluye con una invitación al perdón y a la aceptación de la muerte."
+          "description": "Poema de alabanza a Dios por las criaturas. Reconoce al Creador a través del sol, la luna, el agua, el fuego y la tierra, y concluye con una invitación al perdón y a la aceptación de la muerte.",
+          "digitalReproductionStatus": "translation-review-required"
         }
       ],
       "dailyTexts": [
@@ -124,7 +134,9 @@
           "attribution": "San Francisco de Asís",
           "sourceName": "Directorio Franciscano · Escritos de San Francisco de Asís",
           "sourceUrl": "https://www.franciscanos.org/esfa/teste.html",
-          "note": "Fragmento de un escrito autobiográfico del propio Francisco."
+          "note": "Fragmento de un escrito autobiográfico del propio Francisco.",
+          "editorialVerificationStatus": "verify-source-and-edition",
+          "digitalRightsStatus": "verify-translation-and-reproduction"
         }
       ],
       "intro": "Los escritos de san Francisco expresan una espiritualidad de conversión, fraternidad, pobreza evangélica, paz y cuidado de la creación."
@@ -141,21 +153,24 @@
           "primary": true,
           "rightsStatus": "public-domain-original",
           "reference": "§230, Contemplación para alcanzar amor.",
-          "description": "Guía de oración y discernimiento organizada en cuatro semanas. Propone meditar la vida de Cristo, revisar los afectos y decisiones, y orientar la libertad hacia el servicio de Dios. El n.º 230 introduce la contemplación para alcanzar amor."
+          "description": "Guía de oración y discernimiento organizada en cuatro semanas. Propone meditar la vida de Cristo, revisar los afectos y decisiones, y orientar la libertad hacia el servicio de Dios. El n.º 230 introduce la contemplación para alcanzar amor.",
+          "digitalReproductionStatus": "translation-review-required"
         },
         {
           "id": "autobiografia",
           "title": "Autobiografía",
           "kindLabel": "Relato autobiográfico",
           "rightsStatus": "public-domain-original",
-          "description": "Relato de la peregrinación espiritual de Ignacio: su conversión, el deseo de imitar a Cristo, las experiencias de oración y el discernimiento que condujo a la fundación de la Compañía de Jesús."
+          "description": "Relato de la peregrinación espiritual de Ignacio: su conversión, el deseo de imitar a Cristo, las experiencias de oración y el discernimiento que condujo a la fundación de la Compañía de Jesús.",
+          "digitalReproductionStatus": "translation-review-required"
         },
         {
           "id": "constituciones",
           "title": "Constituciones de la Compañía de Jesús",
           "kindLabel": "Documento fundacional",
           "rightsStatus": "public-domain-original",
-          "description": "Normas y criterios para la vida, formación, misión y gobierno de la Compañía de Jesús. Reflejan la importancia del discernimiento, la disponibilidad apostólica y la unión entre los miembros."
+          "description": "Normas y criterios para la vida, formación, misión y gobierno de la Compañía de Jesús. Reflejan la importancia del discernimiento, la disponibilidad apostólica y la unión entre los miembros.",
+          "digitalReproductionStatus": "translation-review-required"
         }
       ],
       "dailyTexts": [
@@ -167,7 +182,9 @@
           "attribution": "San Ignacio de Loyola",
           "sourceName": "Ejercicios Espirituales · texto castellano, n.º 230",
           "sourceUrl": "https://literaturacostumbristacolombianabygermanherreraj.wordpress.com/2012/05/04/libro-de-los-ejercicios-espirituales-san-ignacio-de-loyola/",
-          "note": "Texto del preámbulo de la Contemplación para alcanzar amor."
+          "note": "Texto del preámbulo de la Contemplación para alcanzar amor.",
+          "editorialVerificationStatus": "verify-source-and-edition",
+          "digitalRightsStatus": "verify-translation-and-reproduction"
         }
       ],
       "intro": "La obra de san Ignacio reúne orientaciones para el discernimiento, la oración y la organización de la Compañía de Jesús. Su propósito es ayudar a buscar y realizar la voluntad de Dios."
@@ -183,21 +200,24 @@
           "kindLabel": "Memorias",
           "primary": true,
           "rightsStatus": "public-domain-original",
-          "description": "Don Bosco narra los orígenes de su vocación y de su obra educativa: su infancia, la formación sacerdotal, los primeros encuentros con muchachos y el nacimiento del Oratorio. Es una memoria espiritual y pedagógica."
+          "description": "Don Bosco narra los orígenes de su vocación y de su obra educativa: su infancia, la formación sacerdotal, los primeros encuentros con muchachos y el nacimiento del Oratorio. Es una memoria espiritual y pedagógica.",
+          "digitalReproductionStatus": "translation-review-required"
         },
         {
           "id": "sistema-preventivo",
           "title": "El sistema preventivo en la educación de la juventud",
           "kindLabel": "Escrito pedagógico",
           "rightsStatus": "public-domain-original",
-          "description": "Expone el método educativo preventivo basado en la razón, la religión y el amor. Describe la presencia cercana del educador, la confianza, la asistencia y la corrección respetuosa como medios para formar a los jóvenes."
+          "description": "Expone el método educativo preventivo basado en la razón, la religión y el amor. Describe la presencia cercana del educador, la confianza, la asistencia y la corrección respetuosa como medios para formar a los jóvenes.",
+          "digitalReproductionStatus": "translation-review-required"
         },
         {
           "id": "carta-roma",
           "title": "Carta de Roma (1884)",
           "kindLabel": "Carta",
           "rightsStatus": "public-domain-original",
-          "description": "Carta de 1884 sobre la vida del Oratorio. Don Bosco contrasta una comunidad educativa distante con otra en la que los educadores están cercanos a los jóvenes, conocen sus necesidades y muestran afecto mediante su presencia."
+          "description": "Carta de 1884 sobre la vida del Oratorio. Don Bosco contrasta una comunidad educativa distante con otra en la que los educadores están cercanos a los jóvenes, conocen sus necesidades y muestran afecto mediante su presencia.",
+          "digitalReproductionStatus": "translation-review-required"
         }
       ],
       "dailyTexts": [
@@ -208,7 +228,9 @@
           "reference": "El sistema preventivo en la educación de la juventud (1877), primera parte.",
           "attribution": "San Juan Bosco",
           "sourceName": "SDB.ORG · Escritos de Don Bosco",
-          "sourceUrl": "https://www.sdb.org/es/Don_Bosco/Scritti/Escritos/El_sistema_preventivo_en_la_educacion_de_la_juventud"
+          "sourceUrl": "https://www.sdb.org/es/Don_Bosco/Scritti/Escritos/El_sistema_preventivo_en_la_educacion_de_la_juventud",
+          "editorialVerificationStatus": "verify-source-and-edition",
+          "digitalRightsStatus": "verify-translation-and-reproduction"
         },
         {
           "day": 2,
@@ -217,7 +239,9 @@
           "reference": "El sistema preventivo en la educación de la juventud (1877), primera parte.",
           "attribution": "San Juan Bosco",
           "sourceName": "SDB.ORG · Escritos de Don Bosco",
-          "sourceUrl": "https://www.sdb.org/es/Don_Bosco/Scritti/Escritos/El_sistema_preventivo_en_la_educacion_de_la_juventud"
+          "sourceUrl": "https://www.sdb.org/es/Don_Bosco/Scritti/Escritos/El_sistema_preventivo_en_la_educacion_de_la_juventud",
+          "editorialVerificationStatus": "verify-source-and-edition",
+          "digitalRightsStatus": "verify-translation-and-reproduction"
         }
       ],
       "intro": "Los escritos de san Juan Bosco unen experiencia educativa, memoria personal y orientaciones para acompañar a los jóvenes con razón, religión y amorevolezza (trato afectuoso)."
@@ -235,14 +259,16 @@
           "rightsStatus": "public-domain-original",
           "url": "https://www.dominicos.org/quienes-somos/grandes-figuras/santa-catalina-de-siena/fuentes-para-su-conocimiento/",
           "reference": "Obra dictada entre 1377 y 1378; estructura de 167 capítulos. La traducción moderna debe verificarse antes de reproducir fragmentos.",
-          "description": "Obra mística dictada hacia 1377–1378, presentada como conversación entre Dios y el alma. Desarrolla la providencia, la misericordia, Cristo como puente, el amor al prójimo y la renovación de la vida cristiana."
+          "description": "Obra mística dictada hacia 1377–1378, presentada como conversación entre Dios y el alma. Desarrolla la providencia, la misericordia, Cristo como puente, el amor al prójimo y la renovación de la vida cristiana.",
+          "digitalReproductionStatus": "translation-review-required"
         },
         {
           "id": "cartas",
           "title": "Cartas",
           "kindLabel": "Epistolario",
           "rightsStatus": "public-domain-original",
-          "description": "El epistolario reúne exhortaciones dirigidas a papas, gobernantes, religiosos y discípulos. Catalina llama a la conversión, la paz, la justicia y la reforma eclesial. Las cartas se identifican por destinatario y edición para evitar atribuciones imprecisas."
+          "description": "El epistolario reúne exhortaciones dirigidas a papas, gobernantes, religiosos y discípulos. Catalina llama a la conversión, la paz, la justicia y la reforma eclesial. Las cartas se identifican por destinatario y edición para evitar atribuciones imprecisas.",
+          "digitalReproductionStatus": "translation-review-required"
         },
         {
           "id": "epistolario",
@@ -250,7 +276,8 @@
           "kindLabel": "Cartas",
           "rightsStatus": "public-domain-original",
           "reference": "Cartas dirigidas a autoridades eclesiales, discípulos y comunidades; identificar carta y edición en cada cita.",
-          "description": "Conjunto de cartas dirigidas a papas, gobernantes, religiosos y discípulos. Complementa El diálogo con intervenciones concretas sobre la paz, la reforma de la Iglesia, la responsabilidad pública y la vida espiritual."
+          "description": "Conjunto de cartas dirigidas a papas, gobernantes, religiosos y discípulos. Complementa El diálogo con intervenciones concretas sobre la paz, la reforma de la Iglesia, la responsabilidad pública y la vida espiritual.",
+          "digitalReproductionStatus": "translation-review-required"
         }
       ],
       "dailyTexts": [],
@@ -267,21 +294,24 @@
           "kindLabel": "Regla religiosa",
           "primary": true,
           "rightsStatus": "public-domain-original",
-          "description": "Regla aprobada para las hermanas pobres de San Damián. Ordena una vida de oración, pobreza, comunión fraterna, trabajo y obediencia, manteniendo el ideal de vivir el Evangelio sin apropiarse de bienes."
+          "description": "Regla aprobada para las hermanas pobres de San Damián. Ordena una vida de oración, pobreza, comunión fraterna, trabajo y obediencia, manteniendo el ideal de vivir el Evangelio sin apropiarse de bienes.",
+          "digitalReproductionStatus": "translation-review-required"
         },
         {
           "id": "testamento",
           "title": "Testamento",
           "kindLabel": "Escrito personal",
           "rightsStatus": "public-domain-original",
-          "description": "Texto en el que Clara recuerda la gracia de su vocación, la inspiración de Francisco y la fidelidad a la pobreza evangélica. Es una exhortación a conservar la forma de vida recibida."
+          "description": "Texto en el que Clara recuerda la gracia de su vocación, la inspiración de Francisco y la fidelidad a la pobreza evangélica. Es una exhortación a conservar la forma de vida recibida.",
+          "digitalReproductionStatus": "translation-review-required"
         },
         {
           "id": "cartas",
           "title": "Cartas a santa Inés de Praga",
           "kindLabel": "Epistolario",
           "rightsStatus": "public-domain-original",
-          "description": "Cartas dirigidas a Inés de Praga. Presentan a Cristo como modelo de pobreza y humildad e invitan a perseverar en la contemplación, la fidelidad y la alegría espiritual."
+          "description": "Cartas dirigidas a Inés de Praga. Presentan a Cristo como modelo de pobreza y humildad e invitan a perseverar en la contemplación, la fidelidad y la alegría espiritual.",
+          "digitalReproductionStatus": "translation-review-required"
         }
       ],
       "dailyTexts": [
@@ -292,7 +322,9 @@
           "reference": "Bendición de santa Clara, §14.",
           "attribution": "Santa Clara de Asís",
           "sourceName": "Directorio Franciscano · Escritos completos de Santa Clara",
-          "sourceUrl": "https://www.franciscanos.org/esscl/escritossc.html"
+          "sourceUrl": "https://www.franciscanos.org/esscl/escritossc.html",
+          "editorialVerificationStatus": "verify-source-and-edition",
+          "digitalRightsStatus": "verify-translation-and-reproduction"
         },
         {
           "day": 2,
@@ -301,7 +333,9 @@
           "reference": "Carta II a santa Inés de Praga, §18.",
           "attribution": "Santa Clara de Asís",
           "sourceName": "Directorio Franciscano · Carta II a Inés de Praga",
-          "sourceUrl": "https://www.franciscanos.org/esscl/ctacla2.html"
+          "sourceUrl": "https://www.franciscanos.org/esscl/ctacla2.html",
+          "editorialVerificationStatus": "verify-source-and-edition",
+          "digitalRightsStatus": "verify-translation-and-reproduction"
         }
       ],
       "intro": "Los escritos de santa Clara permiten conocer su forma de vida evangélica, la fraternidad de San Damián y su relación espiritual con santa Inés de Praga."
@@ -318,7 +352,8 @@
           "primary": true,
           "rightsStatus": "review-required",
           "reference": "Verificar edición, derechos, paginación y disponibilidad de fuente antes de incorporar fragmentos.",
-          "description": "Relato de su infancia, vocación, dificultades, vida docente y nacimiento de la misión en Dabeiba. Permite seguir el desarrollo de su espiritualidad misionera y su comprensión de la dignidad de los pueblos indígenas. Para citas literales debe identificarse la edición autorizada."
+          "description": "Relato de su infancia, vocación, dificultades, vida docente y nacimiento de la misión en Dabeiba. Permite seguir el desarrollo de su espiritualidad misionera y su comprensión de la dignidad de los pueblos indígenas. Para citas literales debe identificarse la edición autorizada.",
+          "digitalReproductionStatus": "edition-review-required"
         }
       ],
       "dailyTexts": [],
@@ -338,28 +373,32 @@
           "url": "https://teresavila.com/poema/9-nada-te-turbe/",
           "linkLabel": "Consultar el poema",
           "reference": "Letrilla breve; la fuente consultada no atribuye con certeza la glosa extensa.",
-          "description": "Letrilla tradicionalmente atribuida a Teresa, conocida por su invitación a la confianza y a la perseverancia en Dios. La atribución de la glosa extensa no es segura; por eso aquí se conserva únicamente la forma breve tradicional."
+          "description": "Letrilla tradicionalmente atribuida a Teresa, conocida por su invitación a la confianza y a la perseverancia en Dios. La atribución de la glosa extensa no es segura; por eso aquí se conserva únicamente la forma breve tradicional.",
+          "digitalReproductionStatus": "translation-review-required"
         },
         {
           "id": "vida",
           "title": "Libro de la vida",
           "kindLabel": "Autobiografía",
           "rightsStatus": "public-domain-original",
-          "description": "Relato autobiográfico en el que Teresa describe su vida, su conversión, sus experiencias de oración y el desarrollo de sus fundaciones. Incluye enseñanzas sobre la oración y la acción de la gracia."
+          "description": "Relato autobiográfico en el que Teresa describe su vida, su conversión, sus experiencias de oración y el desarrollo de sus fundaciones. Incluye enseñanzas sobre la oración y la acción de la gracia.",
+          "digitalReproductionStatus": "translation-review-required"
         },
         {
           "id": "camino",
           "title": "Camino de perfección",
           "kindLabel": "Obra espiritual",
           "rightsStatus": "public-domain-original",
-          "description": "Tratado dirigido a sus hermanas sobre la oración, la vida comunitaria, la humildad, el amor fraterno y la confianza en Dios. Combina instrucciones prácticas con reflexiones sobre el Padrenuestro."
+          "description": "Tratado dirigido a sus hermanas sobre la oración, la vida comunitaria, la humildad, el amor fraterno y la confianza en Dios. Combina instrucciones prácticas con reflexiones sobre el Padrenuestro.",
+          "digitalReproductionStatus": "translation-review-required"
         },
         {
           "id": "moradas",
           "title": "Las moradas o Castillo interior",
           "kindLabel": "Obra espiritual",
           "rightsStatus": "public-domain-original",
-          "description": "También llamado Castillo interior. Presenta el alma como un castillo con distintas moradas y describe el progreso de la vida de oración hacia la unión con Dios."
+          "description": "También llamado Castillo interior. Presenta el alma como un castillo con distintas moradas y describe el progreso de la vida de oración hacia la unión con Dios.",
+          "digitalReproductionStatus": "translation-review-required"
         }
       ],
       "dailyTexts": [
@@ -371,7 +410,9 @@
           "attribution": "Santa Teresa de Ávila",
           "note": "Se reproduce la letrilla breve; no se incluye la glosa extensa.",
           "sourceName": "Letrilla «Nada te turbe» · atribución tradicional; glosa extensa excluida",
-          "sourceUrl": "https://es.wikisource.org/wiki/Nada_te_turbe"
+          "sourceUrl": "https://es.wikisource.org/wiki/Nada_te_turbe",
+          "editorialVerificationStatus": "verify-source-and-edition",
+          "digitalRightsStatus": "verify-translation-and-reproduction"
         },
         {
           "day": 2,
@@ -381,7 +422,9 @@
           "attribution": "Santa Teresa de Jesús",
           "note": "Transcripción cotejada con el texto histórico en castellano; se conserva la forma original de la fuente.",
           "sourceName": "Las moradas o Castillo interior, transcripción del texto histórico",
-          "sourceUrl": "https://people.duke.edu/~garci/garcitextos/TERESA-AVILA/Moradas/Moradas.html"
+          "sourceUrl": "https://people.duke.edu/~garci/garcitextos/TERESA-AVILA/Moradas/Moradas.html",
+          "editorialVerificationStatus": "verify-source-and-edition",
+          "digitalRightsStatus": "verify-translation-and-reproduction"
         }
       ],
       "intro": "Santa Teresa de Jesús escribió poesía, autobiografía y tratados de oración. Sus obras describen la experiencia interior, la amistad con Cristo y el camino de crecimiento espiritual."
@@ -398,7 +441,8 @@
           "primary": true,
           "rightsStatus": "review-required",
           "reference": "Manuscrito B, 3v. Verificar traducción y derechos de edición española.",
-          "description": "Los manuscritos A, B y C forman el núcleo de Historia de un alma. El primero relata su vida y vocación; el segundo expresa su comprensión de la misión en la Iglesia y el amor; el tercero recoge pruebas, madurez espiritual y abandono confiado en Dios. Esta es una síntesis editorial, no una transcripción."
+          "description": "Los manuscritos A, B y C forman el núcleo de Historia de un alma. El primero relata su vida y vocación; el segundo expresa su comprensión de la misión en la Iglesia y el amor; el tercero recoge pruebas, madurez espiritual y abandono confiado en Dios. Esta es una síntesis editorial, no una transcripción.",
+          "digitalReproductionStatus": "edition-review-required"
         }
       ],
       "dailyTexts": [
@@ -410,7 +454,9 @@
           "attribution": "Santa Teresita de Lisieux",
           "sourceName": "Historia de un alma, edición española de 1926; ejemplar catalogado con licencia CC0 1.0 por la Universitat de Lleida.",
           "sourceUrl": "https://fonsespecials.udl.cat/handle/10459.2/45289?show=full",
-          "note": "Fragmento cotejado con el texto de la autobiografía. Se conserva la redacción de la edición española de 1926."
+          "note": "Fragmento cotejado con el texto de la autobiografía. Se conserva la redacción de la edición española de 1926.",
+          "editorialVerificationStatus": "verify-source-and-edition",
+          "digitalRightsStatus": "verify-translation-and-reproduction"
         }
       ],
       "intro": "Los escritos de Teresa del Niño Jesús incluyen tres manuscritos autobiográficos, cartas, poemas y oraciones. Su enseñanza espiritual se conoce como el camino de la infancia espiritual: confianza y entrega a la misericordia de Dios."
@@ -427,7 +473,8 @@
           "primary": true,
           "rightsStatus": "review-required",
           "reference": "Cartas 94 (8 de mayo de 1919) y 114 (12 de julio de 1919). Verificar edición autorizada.",
-          "description": "Cartas dirigidas a familiares y personas cercanas. En ellas aparecen su vida cotidiana, la decisión de ingresar al Carmelo, la oración, la alegría, las dificultades y su deseo de vivir unida a Jesús. Las referencias deben cotejarse con la edición numerada."
+          "description": "Cartas dirigidas a familiares y personas cercanas. En ellas aparecen su vida cotidiana, la decisión de ingresar al Carmelo, la oración, la alegría, las dificultades y su deseo de vivir unida a Jesús. Las referencias deben cotejarse con la edición numerada.",
+          "digitalReproductionStatus": "edition-review-required"
         }
       ],
       "dailyTexts": [],
@@ -445,7 +492,8 @@
           "primary": true,
           "rightsStatus": "review-required",
           "reference": "Precisar volumen, edición y página.",
-          "description": "La colección reúne cartas, artículos y textos formativos relacionados con la Milicia de la Inmaculada, la evangelización mediante la prensa y la vida franciscana. Su lectura permite comprender la dimensión apostólica y mariana de su misión; no se atribuyen frases sin volumen y página."
+          "description": "La colección reúne cartas, artículos y textos formativos relacionados con la Milicia de la Inmaculada, la evangelización mediante la prensa y la vida franciscana. Su lectura permite comprender la dimensión apostólica y mariana de su misión; no se atribuyen frases sin volumen y página.",
+          "digitalReproductionStatus": "edition-review-required"
         }
       ],
       "dailyTexts": [],
@@ -463,7 +511,8 @@
           "primary": true,
           "rightsStatus": "review-required",
           "reference": "Precisar volumen, edición y página.",
-          "description": "Cartas de acompañamiento espiritual en las que aconseja perseverar en la oración, combatir el desaliento, vivir la humildad y confiar en la misericordia de Dios. Para reproducir fragmentos es necesario precisar carta, fecha y edición."
+          "description": "Cartas de acompañamiento espiritual en las que aconseja perseverar en la oración, combatir el desaliento, vivir la humildad y confiar en la misericordia de Dios. Para reproducir fragmentos es necesario precisar carta, fecha y edición.",
+          "digitalReproductionStatus": "edition-review-required"
         }
       ],
       "dailyTexts": [],
@@ -480,7 +529,8 @@
           "kindLabel": "Reglamento fundacional",
           "primary": true,
           "rightsStatus": "public-domain-original",
-          "description": "Reglamento de 1584 que establece modos concretos de servir a los enfermos en los hospitales. Da importancia a la atención diligente, la limpieza, el respeto, la asistencia espiritual y el cuidado de cada persona como si se atendiera al mismo Cristo."
+          "description": "Reglamento de 1584 que establece modos concretos de servir a los enfermos en los hospitales. Da importancia a la atención diligente, la limpieza, el respeto, la asistencia espiritual y el cuidado de cada persona como si se atendiera al mismo Cristo.",
+          "digitalReproductionStatus": "translation-review-required"
         }
       ],
       "dailyTexts": [],
@@ -498,7 +548,8 @@
           "primary": true,
           "rightsStatus": "historical-document",
           "reference": "La fórmula se cita en la homilía de san Juan Pablo II en Cartagena, 6 de julio de 1986.",
-          "description": "La fórmula de profesión expresa los compromisos religiosos de Claver. Se presenta como documento histórico, no como una obra literaria ni como una cita de una homilía posterior. Su vida se comprende también a través de testimonios y archivos sobre su ministerio."
+          "description": "La fórmula de profesión expresa los compromisos religiosos de Claver. Se presenta como documento histórico, no como una obra literaria ni como una cita de una homilía posterior. Su vida se comprende también a través de testimonios y archivos sobre su ministerio.",
+          "digitalReproductionStatus": "source-review-required"
         }
       ],
       "dailyTexts": [],
@@ -516,7 +567,8 @@
           "primary": true,
           "rightsStatus": "review-required",
           "reference": "Localizar la edición y la página del escrito fechado el 9 de febrero de 1901.",
-          "description": "Cartas y apuntes personales que muestran su vida espiritual, su devoción eucarística y su relación con Cristo crucificado. Los textos deben identificarse por fecha y edición antes de reproducirlos literalmente."
+          "description": "Cartas y apuntes personales que muestran su vida espiritual, su devoción eucarística y su relación con Cristo crucificado. Los textos deben identificarse por fecha y edición antes de reproducirlos literalmente.",
+          "digitalReproductionStatus": "edition-review-required"
         }
       ],
       "dailyTexts": [],
@@ -534,7 +586,8 @@
           "primary": true,
           "rightsStatus": "review-required",
           "reference": "Candidato para ampliar con fuentes bibliográficas específicas.",
-          "description": "Su producción incluye sermones parroquiales, estudios sobre los Padres de la Iglesia, escritos sobre la universidad y la Apología pro vita sua. En conjunto, examina la relación entre razón y fe, la formación intelectual y la búsqueda honesta de la verdad."
+          "description": "Su producción incluye sermones parroquiales, estudios sobre los Padres de la Iglesia, escritos sobre la universidad y la Apología pro vita sua. En conjunto, examina la relación entre razón y fe, la formación intelectual y la búsqueda honesta de la verdad.",
+          "digitalReproductionStatus": "edition-review-required"
         }
       ],
       "dailyTexts": [],
@@ -553,7 +606,8 @@
           "rightsStatus": "public-domain-original",
           "reference": "Edición digital en castellano ofrecida por los dominicos; traducción editorial con derechos que deben respetarse.",
           "url": "https://www.dominicos.org/estudio/recurso/suma-teologica/",
-          "description": "Obra teológica organizada en cuestiones y artículos. Presenta preguntas, objeciones, respuestas y argumentos para estudiar temas como Dios, la creación, la vida moral, Cristo y los sacramentos. La síntesis no reproduce la traducción de una edición moderna."
+          "description": "Obra teológica organizada en cuestiones y artículos. Presenta preguntas, objeciones, respuestas y argumentos para estudiar temas como Dios, la creación, la vida moral, Cristo y los sacramentos. La síntesis no reproduce la traducción de una edición moderna.",
+          "digitalReproductionStatus": "translation-review-required"
         }
       ],
       "dailyTexts": [],
@@ -573,7 +627,8 @@
           "rightsStatus": "official-text",
           "reference": "4 de marzo de 1979, n.º 10.",
           "url": "https://www.vatican.va/content/john-paul-ii/es/encyclicals/documents/hf_jp-ii_enc_04031979_redemptor-hominis.html",
-          "description": "Primera encíclica de su pontificado (1979). Presenta a Jesucristo como centro de la historia y revela la dignidad de cada persona; reflexiona sobre la misión de la Iglesia y la necesidad humana del amor."
+          "description": "Primera encíclica de su pontificado (1979). Presenta a Jesucristo como centro de la historia y revela la dignidad de cada persona; reflexiona sobre la misión de la Iglesia y la necesidad humana del amor.",
+          "digitalReproductionStatus": "source-review-required"
         },
         {
           "id": "dives-in-misericordia",
@@ -581,7 +636,8 @@
           "kindLabel": "Carta encíclica",
           "rightsStatus": "official-text",
           "reference": "30 de noviembre de 1980.",
-          "description": "Encíclica de 1980 dedicada a la misericordia divina. Explica cómo la misericordia revela el amor de Dios y orienta la misión de la Iglesia ante el sufrimiento y las necesidades humanas."
+          "description": "Encíclica de 1980 dedicada a la misericordia divina. Explica cómo la misericordia revela el amor de Dios y orienta la misión de la Iglesia ante el sufrimiento y las necesidades humanas.",
+          "digitalReproductionStatus": "source-review-required"
         },
         {
           "id": "fides-et-ratio",
@@ -589,7 +645,8 @@
           "kindLabel": "Carta encíclica",
           "rightsStatus": "official-text",
           "reference": "14 de septiembre de 1998.",
-          "description": "Encíclica de 1998 sobre la relación entre fe y razón. Defiende su complementariedad en la búsqueda de la verdad y reflexiona sobre la filosofía, la teología y las preguntas fundamentales de la existencia."
+          "description": "Encíclica de 1998 sobre la relación entre fe y razón. Defiende su complementariedad en la búsqueda de la verdad y reflexiona sobre la filosofía, la teología y las preguntas fundamentales de la existencia.",
+          "digitalReproductionStatus": "source-review-required"
         }
       ],
       "dailyTexts": [
@@ -600,7 +657,9 @@
           "reference": "Redemptor hominis, n.º 10.",
           "attribution": "San Juan Pablo II",
           "sourceName": "Santa Sede · Redemptor hominis, versión española",
-          "sourceUrl": "https://www.vatican.va/content/john-paul-ii/es/encyclicals/documents/hf_jp-ii_enc_04031979_redemptor-hominis.html"
+          "sourceUrl": "https://www.vatican.va/content/john-paul-ii/es/encyclicals/documents/hf_jp-ii_enc_04031979_redemptor-hominis.html",
+          "editorialVerificationStatus": "verify-source-and-edition",
+          "digitalRightsStatus": "verify-translation-and-reproduction"
         }
       ]
     },
@@ -618,7 +677,8 @@
           "rightsStatus": "restricted",
           "reference": "Colección Virtual San Óscar A. Romero, UCA.",
           "url": "https://coleccion.uca.edu.sv/s/oscar-a-romero/page/escritos",
-          "description": "Las homilías relacionan las lecturas bíblicas con la realidad de El Salvador, la vida de las comunidades y la defensa de los pobres. Constituyen una fuente central para conocer su predicación y su discernimiento pastoral."
+          "description": "Las homilías relacionan las lecturas bíblicas con la realidad de El Salvador, la vida de las comunidades y la defensa de los pobres. Constituyen una fuente central para conocer su predicación y su discernimiento pastoral.",
+          "digitalReproductionStatus": "permission-required"
         },
         {
           "id": "cartas-pastorales",
@@ -626,7 +686,8 @@
           "kindLabel": "Documentos pastorales",
           "rightsStatus": "restricted",
           "url": "https://coleccion.uca.edu.sv/s/oscar-a-romero/page/escritos",
-          "description": "Documentos en los que analiza la misión de la Iglesia, la justicia, la violencia, los derechos humanos y la situación social del país desde la doctrina cristiana."
+          "description": "Documentos en los que analiza la misión de la Iglesia, la justicia, la violencia, los derechos humanos y la situación social del país desde la doctrina cristiana.",
+          "digitalReproductionStatus": "permission-required"
         },
         {
           "id": "diario",
@@ -634,7 +695,8 @@
           "kindLabel": "Diario personal",
           "rightsStatus": "restricted",
           "url": "https://coleccion.uca.edu.sv/s/oscar-a-romero/page/escritos",
-          "description": "Registro personal de actividades, reuniones, decisiones pastorales, oración y acontecimientos de la Iglesia y del país. Permite estudiar el contexto de su ministerio y su proceso de discernimiento."
+          "description": "Registro personal de actividades, reuniones, decisiones pastorales, oración y acontecimientos de la Iglesia y del país. Permite estudiar el contexto de su ministerio y su proceso de discernimiento.",
+          "digitalReproductionStatus": "permission-required"
         }
       ],
       "dailyTexts": []
@@ -652,7 +714,8 @@
           "rightsStatus": "translation-review",
           "reference": "Obras completas, Epistolario, edición bilingüe BAC; verificar edición y derechos de traducción.",
           "url": "https://catalogo.upsa.es/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=342427",
-          "description": "Colección de cartas dirigidas a amigos, discípulos y comunidades. Incluye consejos sobre estudio bíblico, vida monástica, oración, penitencia y cuestiones doctrinales. Las traducciones modernas deben citarse con su edición correspondiente."
+          "description": "Colección de cartas dirigidas a amigos, discípulos y comunidades. Incluye consejos sobre estudio bíblico, vida monástica, oración, penitencia y cuestiones doctrinales. Las traducciones modernas deben citarse con su edición correspondiente.",
+          "digitalReproductionStatus": "edition-review-required"
         }
       ],
       "dailyTexts": [],
@@ -670,14 +733,16 @@
           "primary": true,
           "rightsStatus": "public-domain-original",
           "reference": "Obra ascética del siglo XVIII; cada fragmento deberá cotejarse con una edición histórica de dominio público.",
-          "description": "Tratado espiritual que explica el amor a Jesucristo como respuesta al amor de Dios. Desarrolla la oración, la conformidad con la voluntad divina, la paciencia y la perseverancia."
+          "description": "Tratado espiritual que explica el amor a Jesucristo como respuesta al amor de Dios. Desarrolla la oración, la conformidad con la voluntad divina, la paciencia y la perseverancia.",
+          "digitalReproductionStatus": "translation-review-required"
         },
         {
           "id": "glorias-maria",
           "title": "Las glorias de María",
           "kindLabel": "Obra mariana",
           "rightsStatus": "public-domain-original",
-          "description": "Obra de espiritualidad mariana que reúne reflexiones, explicaciones de la Salve, ejemplos y oraciones sobre la intercesión de María. Debe distinguirse la obra original de las ediciones y añadidos posteriores."
+          "description": "Obra de espiritualidad mariana que reúne reflexiones, explicaciones de la Salve, ejemplos y oraciones sobre la intercesión de María. Debe distinguirse la obra original de las ediciones y añadidos posteriores.",
+          "digitalReproductionStatus": "translation-review-required"
         }
       ],
       "dailyTexts": [
@@ -689,7 +754,9 @@
           "attribution": "San Alfonso María de Ligorio",
           "sourceName": "Tercera edición castellana, Barcelona, A. Pons y C.ª, 1845; traducción de Joaquim Roca y Cornet.",
           "sourceUrl": "https://verbo.vozcatolica.com/wp-content/uploads/2023/04/San-Alfonso-Practica-de-amor-a-Jesucristo.pdf",
-          "note": "Texto cotejado con una edición histórica castellana de 1845, disponible en dominio público."
+          "note": "Texto cotejado con una edición histórica castellana de 1845, disponible en dominio público.",
+          "editorialVerificationStatus": "verify-source-and-edition",
+          "digitalRightsStatus": "verify-translation-and-reproduction"
         }
       ],
       "intro": "San Alfonso María de Ligorio escribió obras de teología moral, espiritualidad y devoción mariana, con un lenguaje pastoral orientado a la vida cristiana cotidiana."
@@ -708,28 +775,32 @@
           "rightsStatus": "restricted",
           "reference": "Primera edición: 1934. Consultar la biblioteca digital oficial.",
           "url": "https://opusdei.org/es-co/article/escritos/",
-          "description": "Colección de puntos breves de meditación sobre la oración, la vida interior, la formación del carácter, el trabajo y el apostolado. Propone crecer en amistad con Dios y servir a los demás en las circunstancias ordinarias."
+          "description": "Colección de puntos breves de meditación sobre la oración, la vida interior, la formación del carácter, el trabajo y el apostolado. Propone crecer en amistad con Dios y servir a los demás en las circunstancias ordinarias.",
+          "digitalReproductionStatus": "permission-required"
         },
         {
           "id": "surco",
           "title": "Surco",
           "kindLabel": "Libro de espiritualidad",
           "rightsStatus": "restricted",
-          "description": "Puntos de meditación centrados en las virtudes humanas y cristianas: fortaleza, sinceridad, responsabilidad, amistad, trabajo y servicio. Invita a llevar la vida espiritual a las decisiones concretas."
+          "description": "Puntos de meditación centrados en las virtudes humanas y cristianas: fortaleza, sinceridad, responsabilidad, amistad, trabajo y servicio. Invita a llevar la vida espiritual a las decisiones concretas.",
+          "digitalReproductionStatus": "permission-required"
         },
         {
           "id": "forja",
           "title": "Forja",
           "kindLabel": "Libro de espiritualidad",
           "rightsStatus": "restricted",
-          "description": "Colección de reflexiones para la oración personal y el crecimiento interior. Recorre temas como la filiación divina, la lucha espiritual, la entrega, la alegría y la perseverancia."
+          "description": "Colección de reflexiones para la oración personal y el crecimiento interior. Recorre temas como la filiación divina, la lucha espiritual, la entrega, la alegría y la perseverancia.",
+          "digitalReproductionStatus": "permission-required"
         },
         {
           "id": "es-cristo-que-pasa",
           "title": "Es Cristo que pasa",
           "kindLabel": "Homilías",
           "rightsStatus": "restricted",
-          "description": "Recopilación de homilías sobre los principales tiempos y celebraciones del año litúrgico. Invita a contemplar la vida de Cristo y a traducir el Evangelio en la vida diaria."
+          "description": "Recopilación de homilías sobre los principales tiempos y celebraciones del año litúrgico. Invita a contemplar la vida de Cristo y a traducir el Evangelio en la vida diaria.",
+          "digitalReproductionStatus": "permission-required"
         }
       ],
       "dailyTexts": []
@@ -746,14 +817,16 @@
           "primary": true,
           "rightsStatus": "review-required",
           "reference": "Obra identificada; falta cotejar edición digital y condiciones de reproducción.",
-          "description": "Ensayo que reflexiona sobre la dignidad de la persona, la solidaridad y las obligaciones sociales. Presenta una visión cristiana de la convivencia y de la responsabilidad frente a la injusticia."
+          "description": "Ensayo que reflexiona sobre la dignidad de la persona, la solidaridad y las obligaciones sociales. Presenta una visión cristiana de la convivencia y de la responsabilidad frente a la injusticia.",
+          "digitalReproductionStatus": "edition-review-required"
         },
         {
           "id": "cartas",
           "title": "Cartas y escritos",
           "kindLabel": "Epistolario",
           "rightsStatus": "review-required",
-          "description": "La correspondencia y otros escritos permiten conocer su actividad sacerdotal, su formación, su trabajo con jóvenes y su preocupación por las personas excluidas."
+          "description": "La correspondencia y otros escritos permiten conocer su actividad sacerdotal, su formación, su trabajo con jóvenes y su preocupación por las personas excluidas.",
+          "digitalReproductionStatus": "edition-review-required"
         }
       ],
       "dailyTexts": [],
@@ -770,7 +843,8 @@
           "kindLabel": "Escritos autobiográficos y carta",
           "primary": true,
           "rightsStatus": "public-domain-original",
-          "description": "La Confessio narra la captura de Patricio, su conversión, su regreso a Irlanda y su misión evangelizadora. La Epistola ad Coroticum denuncia la violencia contra cristianos recién bautizados."
+          "description": "La Confessio narra la captura de Patricio, su conversión, su regreso a Irlanda y su misión evangelizadora. La Epistola ad Coroticum denuncia la violencia contra cristianos recién bautizados.",
+          "digitalReproductionStatus": "translation-review-required"
         }
       ],
       "dailyTexts": [
@@ -782,7 +856,9 @@
           "attribution": "San Patricio",
           "sourceName": "Confessio de san Patricio, texto latino editado por la Royal Irish Academy.",
           "sourceUrl": "https://www.confessio.ie/etexts/confessio_latin",
-          "note": "Traducción propia a partir del latín; no se atribuye a una traducción castellana moderna."
+          "note": "Traducción propia a partir del latín; no se atribuye a una traducción castellana moderna.",
+          "editorialVerificationStatus": "verify-source-and-edition",
+          "digitalRightsStatus": "verify-translation-and-reproduction"
         }
       ]
     },
@@ -798,7 +874,8 @@
           "kindLabel": "Epistolario misionero",
           "primary": true,
           "rightsStatus": "public-domain-original",
-          "description": "Cartas escritas desde Goa, Malaca, las Molucas y Japón entre 1542 y 1552. Relatan la misión, el acompañamiento de comunidades cristianas, la formación de catequistas y la comunicación con los compañeros de la Compañía de Jesús."
+          "description": "Cartas escritas desde Goa, Malaca, las Molucas y Japón entre 1542 y 1552. Relatan la misión, el acompañamiento de comunidades cristianas, la formación de catequistas y la comunicación con los compañeros de la Compañía de Jesús.",
+          "digitalReproductionStatus": "translation-review-required"
         }
       ],
       "dailyTexts": [
@@ -810,9 +887,105 @@
           "attribution": "San Francisco Javier",
           "sourceName": "Textos escogidos de San Francisco Javier: Cartas de viaje, transcripción de la carta n.º 59.",
           "sourceUrl": "https://doi.org/10.2307/j.ctv893j95.10",
-          "note": "Fragmento de una carta original del siglo XVI; se conserva la grafía modernizada de la transcripción consultada."
+          "note": "Fragmento de una carta original del siglo XVI; se conserva la grafía modernizada de la transcripción consultada.",
+          "editorialVerificationStatus": "verify-source-and-edition",
+          "digitalRightsStatus": "verify-translation-and-reproduction"
+        }
+      ]
+    },
+    {
+      "authorId": "beata-clara-fey",
+      "authorName": "Beata Clara Fey",
+      "status": "primary-sources-identified-rights-review",
+      "intro": "Clara Fey (1815–1894), fundadora de las Hermanas del Niño Jesús Pobre, dejó memorias, cartas, meditaciones, conferencias y escritos espirituales. La existencia de estos materiales está documentada por catálogos archivísticos y bibliográficos; todavía no se han cotejado fragmentos de una edición primaria para su publicación en la aplicación.",
+      "works": [
+        {
+          "id": "memorias",
+          "title": "Erster Bericht über den Ursprung der Armen-Schwestern vom hl. Franziskus",
+          "kindLabel": "Memorias de fundación",
+          "rightsStatus": "edition-review-required",
+          "digitalReproductionStatus": "edition-review-required",
+          "reference": "Manuscrito original conservado en el archivo de la casa madre; edición publicada en 2011, revisada editorialmente.",
+          "url": "https://schervier-orden.de/schervier-orden/publikationen/produkte/buch1.php",
+          "description": "Relato retrospectivo sobre la vida de Clara Fey y los orígenes de la congregación. La edición de 2011 declara que el manuscrito original se conserva en el archivo de la casa madre y que el texto fue editado para facilitar su lectura."
+        },
+        {
+          "id": "cartas",
+          "title": "Ein Lebensbild in Briefen: Clara Fey im Kreis ihrer Verwandten und Bekannten. Die Gründerin (1844–1848)",
+          "kindLabel": "Epistolario",
+          "rightsStatus": "edition-review-required",
+          "digitalReproductionStatus": "edition-review-required",
+          "reference": "Edición de J. M. Kijm, Simpelveld, 1991. Confirmar editorial y condiciones de reproducción.",
+          "url": "https://www.rheinische-geschichte.lvr.de/Persoenlichkeiten/clara-fey-/DE-2086/lido/57c6ad04c12383.78322441",
+          "description": "Selección de cartas de Clara Fey en su círculo familiar y de conocidos durante los primeros años de la fundación. El catálogo bibliográfico regional registra esta edición."
+        },
+        {
+          "id": "conferencias-meditaciones",
+          "title": "Clare Fey: texts from her conferences, letters and meditations",
+          "kindLabel": "Conferencias, cartas y meditaciones",
+          "rightsStatus": "edition-review-required",
+          "digitalReproductionStatus": "edition-review-required",
+          "reference": "Catálogo del archivo de las Sisters of the Poor Child Jesus, Durham University, D8/F1/25; traducción inglesa de Sr. Sharon Marie Peters.",
+          "url": "https://reed.dur.ac.uk/xtf/view?docId=ark%2F32150_s2br86b357t.xml",
+          "description": "El catálogo archivístico identifica un volumen de 55 páginas con textos de conferencias, cartas y meditaciones. No se ha localizado una transcripción pública autorizada."
+        },
+        {
+          "id": "textos-seleccionados",
+          "title": "Selected texts from the writings of Mother Clare Fey",
+          "kindLabel": "Selección de escritos",
+          "rightsStatus": "edition-review-required",
+          "digitalReproductionStatus": "edition-review-required",
+          "reference": "Catálogo del archivo de las Sisters of the Poor Child Jesus, Durham University, D8/F1/24; traducción inglesa de Sr. Sharon Marie Peters.",
+          "url": "https://reed.dur.ac.uk/xtf/view?docId=ark%2F32150_s2br86b357t.xml",
+          "description": "El catálogo identifica una selección de 36 páginas de escritos de Clara Fey. Se requiere consultar el documento y determinar los derechos de la traducción."
+        },
+        {
+          "id": "obras-espirituales",
+          "title": "Die Übung der Mutter Klara Fey; Betrachtungen; Kapitelermahnungen",
+          "kindLabel": "Obras espirituales",
+          "rightsStatus": "source-review-required",
+          "digitalReproductionStatus": "source-review-required",
+          "reference": "Obras registradas en Deutsche Biographie; localizar ejemplares históricos y cotejar edición concreta.",
+          "url": "https://www.deutsche-biographie.de/sfz15954.html?language=de",
+          "description": "La bibliografía biográfica registra obras de ejercicios espirituales, meditaciones y exhortaciones capitulares. Se requiere localizar ediciones históricas y confirmar el contenido antes de seleccionar citas."
+        }
+      ],
+      "dailyTexts": [],
+      "sourceResearch": [
+        {
+          "sourceName": "Sisters of the Poor Child Jesus Archive, Durham University",
+          "sourceUrl": "https://reed.dur.ac.uk/xtf/view?docId=ark%2F32150_s2br86b357t.xml",
+          "finding": "El catálogo identifica textos seleccionados, conferencias, cartas y meditaciones de Clara Fey."
+        },
+        {
+          "sourceName": "Deutsche Biographie, entrada Klara Fey",
+          "sourceUrl": "https://www.deutsche-biographie.de/sfz15954.html?language=de",
+          "finding": "Registra varias obras espirituales publicadas en el siglo XX; las ediciones impresas requieren revisión propia."
+        },
+        {
+          "sourceName": "Portal Rheinische Geschichte",
+          "sourceUrl": "https://www.rheinische-geschichte.lvr.de/Persoenlichkeiten/clara-fey-/DE-2086/lido/57c6ad04c12383.78322441",
+          "finding": "Identifica archivos de la congregación y una edición epistolar de 1991."
         }
       ]
     }
-  ]
+  ],
+  "rightsPolicy": {
+    "version": 1,
+    "principle": "La atribución bibliográfica no equivale a permiso de reproducción. La finalidad gratuita o no comercial no autoriza por sí sola la reproducción digital continuada de obras protegidas.",
+    "jurisdictions": [
+      "Colombia"
+    ],
+    "legalReference": {
+      "title": "Ley 23 de 1982, artículos 12 y 21",
+      "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=3431",
+      "note": "La reproducción y comunicación pública son actos sujetos a autorización; el artículo 21 establece el plazo general de protección patrimonial en Colombia. Verificar además tratados, titularidad y legislación aplicable a cada obra."
+    },
+    "statuses": {
+      "public-domain-original": "La obra original puede estar en dominio público; verificar por separado la traducción, edición, notas y digitalización.",
+      "permission-required": "No reproducir fragmentos de forma recurrente en la aplicación sin autorización escrita del titular.",
+      "edition-review-required": "Identificar traductor, edición, año y condiciones de reproducción antes de publicar.",
+      "source-review-required": "No publicar citas hasta verificar texto, atribución y localización en fuente primaria."
+    }
+  }
 }
