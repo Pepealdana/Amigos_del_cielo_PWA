@@ -108,6 +108,10 @@ test.describe("Escritos y legado espiritual", () => {
                 quotesHaveMetadata: data.authors.every(author => author.dailyTexts.every(entry =>
                     entry.excerpt && entry.reference && entry.attribution && entry.sourceName && entry.sourceUrl
                 )),
+                primarySources: ["san-francisco-de-asis", "santa-clara-de-asis", "san-benito-abad", "san-ignacio-de-loyola", "santa-laura-montoya"].every(id => {
+                    const author = data.authors.find(item => item.authorId === id);
+                    return author?.sourceResearch?.length > 0 && author.works.every(work => work.url);
+                }),
                 quoteCount: data.authors.reduce((total, author) => total + author.dailyTexts.length, 0)
             };
         });
@@ -120,6 +124,7 @@ test.describe("Escritos y legado espiritual", () => {
         expect(result.uniqueAuthors).toBe(true);
         expect(result.allWorksHaveDescription).toBe(true);
         expect(result.quotesHaveMetadata).toBe(true);
+        expect(result.primarySources).toBe(true);
         expect(result.quoteCount).toBe(15);
     });
 });
