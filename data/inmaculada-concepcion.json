@@ -1,0 +1,293 @@
+{
+  "id": "inmaculada-concepcion",
+  "name": "Inmaculada Concepción de la Santísima Virgen María",
+  "title": "Novena a la Inmaculada Concepción",
+  "subtitle": "María, preservada del pecado original por la gracia de Dios",
+  "image": "assets/images/santos/inmaculada.webp",
+  "feast": {
+    "day": 8,
+    "month": 12,
+    "text": "8 de diciembre",
+    "movable": false,
+    "note": "Solemnidad de la Inmaculada Concepción de la Santísima Virgen María."
+  },
+  "liturgicalRank": "Solemnidad",
+  "quote": {
+    "text": "«Alégrate, llena de gracia, el Señor está contigo»",
+    "reference": "Lucas 1,28. Traducción bíblica; verificar la edición utilizada en la publicación final."
+  },
+  "patronages": [
+    "Iglesia universal",
+    "Familias",
+    "Quienes buscan vivir en la gracia de Dios"
+  ],
+  "virtues": [
+    "Gracia",
+    "Fe",
+    "Humildad",
+    "Esperanza",
+    "Caridad",
+    "Entrega"
+  ],
+  "history": {
+    "short": "La solemnidad de la Inmaculada Concepción celebra que María, por una gracia singular de Dios y en previsión de los méritos de Jesucristo, fue preservada del pecado original desde el primer instante de su concepción.",
+    "extended": "La Iglesia celebra el 8 de diciembre la solemnidad de la Inmaculada Concepción de la Santísima Virgen María. El dogma, definido por el papa Pío IX en la constitución apostólica Ineffabilis Deus (8 de diciembre de 1854), enseña que María fue preservada inmune de toda mancha de pecado original desde el primer instante de su concepción, por singular gracia y privilegio de Dios omnipotente, en atención a los méritos de Jesucristo, Salvador del género humano. Esta novena contempla la gracia de Dios en María y nos invita a seguir a Cristo en la fe, la humildad y la caridad. La devoción nicaragüense de La Purísima cuenta con una ficha independiente."
+  },
+  "openingPrayer": "Dios nuestro, que preparaste a la Santísima Virgen María como digna morada de tu Hijo y la preservaste de toda mancha de pecado original, concédenos, por su intercesión, vivir atentos a tu gracia y caminar hacia Jesucristo. Amén.",
+  "closingPrayer": "María Inmaculada, Madre de Jesús y Madre nuestra, intercede por nosotros. Ayúdanos a acoger la gracia de Dios, a rechazar el pecado y a seguir a tu Hijo con fe, esperanza y caridad. Amén.",
+  "intentions": [
+    "Por la Iglesia y su misión evangelizadora.",
+    "Por las familias y los hogares.",
+    "Por quienes luchan contra el pecado y necesitan conversión.",
+    "Por los enfermos y quienes sufren.",
+    "Por la paz y la reconciliación entre los pueblos."
+  ],
+  "bibleReferences": [
+    "Gn 3,15",
+    "Lc 1,28",
+    "Lc 1,38",
+    "Lc 1,46-49",
+    "Ef 1,3-5"
+  ],
+  "days": [
+    {
+      "day": 1,
+      "theme": "Gracia",
+      "title": "Reconocer la iniciativa de Dios",
+      "life": {
+        "title": "Contemplemos el misterio",
+        "text": "Dios toma la iniciativa y prepara a María para su misión en la historia de la salvación."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La Inmaculada Concepción es obra de la gracia de Dios y está totalmente vinculada a la misión salvadora de Jesucristo. María nos enseña a acoger la Palabra y a responder con una vida de fe y caridad."
+      },
+      "virtue": "Gracia",
+      "reflection": "¿Reconozco que la gracia de Dios actúa antes de mis propios méritos?",
+      "intention": {
+        "title": "Intención del día",
+        "text": "Por quienes necesitan descubrir el amor gratuito de Dios."
+      },
+      "prayer": {
+        "title": "Oración del día",
+        "text": "Señor, enséñanos a reconocer tu gracia y a responder con un corazón agradecido. Amén."
+      },
+      "action": "Dedica un momento a dar gracias a Dios por su gracia.",
+      "closing": "María Inmaculada, ruega por nosotros."
+    },
+    {
+      "day": 2,
+      "theme": "Promesa",
+      "title": "La esperanza anunciada desde el comienzo",
+      "life": {
+        "title": "Contemplemos el misterio",
+        "text": "La tradición cristiana contempla en la promesa de Génesis 3,15 un anuncio de la victoria de Dios sobre el mal."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La Inmaculada Concepción es obra de la gracia de Dios y está totalmente vinculada a la misión salvadora de Jesucristo. María nos enseña a acoger la Palabra y a responder con una vida de fe y caridad."
+      },
+      "virtue": "Promesa",
+      "reflection": "¿Qué situación necesita hoy ser iluminada por la esperanza de Dios?",
+      "intention": {
+        "title": "Intención del día",
+        "text": "Por quienes viven situaciones de sufrimiento y desaliento."
+      },
+      "prayer": {
+        "title": "Oración del día",
+        "text": "Padre bueno, fortalece nuestra esperanza en tu promesa de salvación. Amén."
+      },
+      "action": "Lee y medita Génesis 3,15.",
+      "closing": "María Inmaculada, ruega por nosotros."
+    },
+    {
+      "day": 3,
+      "theme": "Plenitud de gracia",
+      "title": "Acoger el saludo del ángel",
+      "life": {
+        "title": "Contemplemos el misterio",
+        "text": "El saludo del ángel a María, «llena de gracia», ocupa un lugar central en la comprensión cristiana de su singular vocación."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La Inmaculada Concepción es obra de la gracia de Dios y está totalmente vinculada a la misión salvadora de Jesucristo. María nos enseña a acoger la Palabra y a responder con una vida de fe y caridad."
+      },
+      "virtue": "Plenitud de gracia",
+      "reflection": "¿Estoy disponible para escuchar y acoger la voluntad de Dios?",
+      "intention": {
+        "title": "Intención del día",
+        "text": "Por quienes buscan discernir su vocación."
+      },
+      "prayer": {
+        "title": "Oración del día",
+        "text": "María, ayúdanos a escuchar la Palabra y a responder con disponibilidad. Amén."
+      },
+      "action": "Reza el Ángelus y medita Lucas 1,28.",
+      "closing": "María Inmaculada, ruega por nosotros."
+    },
+    {
+      "day": 4,
+      "theme": "Inmaculada",
+      "title": "Contemplar la obra de la redención",
+      "life": {
+        "title": "Contemplemos el misterio",
+        "text": "La Inmaculada Concepción proclama que María fue preservada del pecado original desde el primer instante de su concepción, por una gracia singular de Dios y en atención a los méritos de Jesucristo."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La Inmaculada Concepción es obra de la gracia de Dios y está totalmente vinculada a la misión salvadora de Jesucristo. María nos enseña a acoger la Palabra y a responder con una vida de fe y caridad."
+      },
+      "virtue": "Inmaculada",
+      "reflection": "¿Dejo que Cristo transforme las áreas de mi vida que necesitan conversión?",
+      "intention": {
+        "title": "Intención del día",
+        "text": "Por la Iglesia, llamada a vivir en santidad."
+      },
+      "prayer": {
+        "title": "Oración del día",
+        "text": "Señor, que la gracia de Cristo nos purifique y renueve. Amén."
+      },
+      "action": "Haz un examen de conciencia y busca reconciliarte con Dios.",
+      "closing": "María Inmaculada, ruega por nosotros."
+    },
+    {
+      "day": 5,
+      "theme": "Fe",
+      "title": "El sí confiado de María",
+      "life": {
+        "title": "Contemplemos el misterio",
+        "text": "María respondió al anuncio del ángel con fe y disponibilidad: «Hágase en mí según tu palabra» (Lc 1,38)."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La Inmaculada Concepción es obra de la gracia de Dios y está totalmente vinculada a la misión salvadora de Jesucristo. María nos enseña a acoger la Palabra y a responder con una vida de fe y caridad."
+      },
+      "virtue": "Fe",
+      "reflection": "¿Qué respuesta concreta me pide hoy el Señor?",
+      "intention": {
+        "title": "Intención del día",
+        "text": "Por quienes atraviesan decisiones difíciles."
+      },
+      "prayer": {
+        "title": "Oración del día",
+        "text": "Madre de la fe, acompáñanos para decir sí a Dios con libertad y confianza. Amén."
+      },
+      "action": "Responde con generosidad a una invitación de Dios.",
+      "closing": "María Inmaculada, ruega por nosotros."
+    },
+    {
+      "day": 6,
+      "theme": "Humildad",
+      "title": "La grandeza de servir",
+      "life": {
+        "title": "Contemplemos el misterio",
+        "text": "María reconoce que Dios ha mirado la humildad de su sierva y proclama las maravillas que el Señor realiza."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La Inmaculada Concepción es obra de la gracia de Dios y está totalmente vinculada a la misión salvadora de Jesucristo. María nos enseña a acoger la Palabra y a responder con una vida de fe y caridad."
+      },
+      "virtue": "Humildad",
+      "reflection": "¿Pongo mis capacidades al servicio de los demás?",
+      "intention": {
+        "title": "Intención del día",
+        "text": "Por quienes sirven en silencio y sin reconocimiento."
+      },
+      "prayer": {
+        "title": "Oración del día",
+        "text": "Señor, líbranos del orgullo y enséñanos la humildad que sirve. Amén."
+      },
+      "action": "Realiza un servicio humilde sin buscar reconocimiento.",
+      "closing": "María Inmaculada, ruega por nosotros."
+    },
+    {
+      "day": 7,
+      "theme": "Esperanza",
+      "title": "María, signo de consuelo",
+      "life": {
+        "title": "Contemplemos el misterio",
+        "text": "La elección de María orienta la mirada hacia la victoria de Cristo y la promesa de una vida nueva."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La Inmaculada Concepción es obra de la gracia de Dios y está totalmente vinculada a la misión salvadora de Jesucristo. María nos enseña a acoger la Palabra y a responder con una vida de fe y caridad."
+      },
+      "virtue": "Esperanza",
+      "reflection": "¿A quién puedo llevar consuelo y esperanza?",
+      "intention": {
+        "title": "Intención del día",
+        "text": "Por los enfermos, los ancianos y quienes están solos."
+      },
+      "prayer": {
+        "title": "Oración del día",
+        "text": "Dios de esperanza, haznos instrumentos de consuelo para quienes sufren. Amén."
+      },
+      "action": "Acompaña a alguien que atraviese una dificultad.",
+      "closing": "María Inmaculada, ruega por nosotros."
+    },
+    {
+      "day": 8,
+      "theme": "Caridad",
+      "title": "Una fe que se vuelve servicio",
+      "life": {
+        "title": "Contemplemos el misterio",
+        "text": "Después de recibir el anuncio, María se pone en camino para servir a Isabel. La gracia recibida se convierte en caridad concreta."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La Inmaculada Concepción es obra de la gracia de Dios y está totalmente vinculada a la misión salvadora de Jesucristo. María nos enseña a acoger la Palabra y a responder con una vida de fe y caridad."
+      },
+      "virtue": "Caridad",
+      "reflection": "¿Qué servicio puedo realizar hoy sin esperar recompensa?",
+      "intention": {
+        "title": "Intención del día",
+        "text": "Por las familias y las personas necesitadas."
+      },
+      "prayer": {
+        "title": "Oración del día",
+        "text": "María, enséñanos a convertir la fe en servicio generoso. Amén."
+      },
+      "action": "Ayuda concretamente a una persona necesitada.",
+      "closing": "María Inmaculada, ruega por nosotros."
+    },
+    {
+      "day": 9,
+      "theme": "Entrega",
+      "title": "Caminar con María hacia Cristo",
+      "life": {
+        "title": "Contemplemos el misterio",
+        "text": "La Inmaculada Concepción no separa a María de Cristo: manifiesta la fuerza de su redención y conduce a los creyentes hacia Él."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La Inmaculada Concepción es obra de la gracia de Dios y está totalmente vinculada a la misión salvadora de Jesucristo. María nos enseña a acoger la Palabra y a responder con una vida de fe y caridad."
+      },
+      "virtue": "Entrega",
+      "reflection": "¿Qué compromiso de vida cristiana quiero renovar al terminar esta novena?",
+      "intention": {
+        "title": "Intención del día",
+        "text": "Por la fidelidad de todos los bautizados."
+      },
+      "prayer": {
+        "title": "Oración del día",
+        "text": "Señor, por intercesión de María Inmaculada, ayúdanos a vivir en tu gracia y a seguir a Jesucristo. Amén."
+      },
+      "action": "Renueva tu compromiso bautismal y participa en la Eucaristía.",
+      "closing": "María Inmaculada, ruega por nosotros."
+    }
+  ],
+  "metadata": {
+    "version": "1.0",
+    "language": "es",
+    "author": "Amigos del Cielo",
+    "license": "CC BY-NC-SA 4.0",
+    "updated": "2026-12-09"
+  },
+  "sources": [
+    "Pío IX, constitución apostólica Ineffabilis Deus, 8 de diciembre de 1854.",
+    "Sagrada Escritura: Gn 3,15; Lc 1,28; Lc 1,38; Lc 1,46-49; Ef 1,3-5.",
+    "Catecismo de la Iglesia Católica, §§ 490-493."
+  ],
+  "status": "published",
+  "category": "María"
+}
