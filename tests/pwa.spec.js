@@ -460,3 +460,27 @@ test.describe("Calendario litúrgico y programación de novenas", () => {
         });
     });
 });
+
+
+test.describe("Novenas marianas del 8 de diciembre", () => {
+    test("mantiene La Purísima y la Inmaculada Concepción como novenas independientes", async ({ page }) => {
+        await page.goto("/");
+        const result = await page.evaluate(async () => {
+            const catalog = await fetch("./data/catalog/maria.json").then(response => response.json());
+            const ids = ["la-purisima", "inmaculada-concepcion"];
+            const entries = ids.map(id => catalog.items.find(item => item.id === id));
+            const contents = await Promise.all(entries.map(item =>
+                fetch("./" + item.sourceFile).then(response => response.json())
+            ));
+            return {
+                entries: entries.map(item => ({ id: item.id, feast: item.feast, image: item.image })),
+                contents: contents.map(item => ({ id: item.id, days: item.days?.length, image: item.image }))
+            };
+        });
+        expect(result.entries.map(item => item.id)).toEqual(["la-purisima", "inmaculada-concepcion"]);
+        expect(result.entries.every(item => item.feast.day === 8 && item.feast.month === 12)).toBe(true);
+        expect(result.contents.every(item => item.days === 9)).toBe(true);
+        expect(result.contents[0].id).not.toBe(result.contents[1].id);
+        expect(result.entries[1].image).toBe("assets/images/santos/inmaculada.webp");
+    });
+});
