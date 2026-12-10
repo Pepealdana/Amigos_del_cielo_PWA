@@ -1,15 +1,15 @@
 {
   "id": "la-purisima",
-  "name": "La Purísima / Inmaculada Concepción",
+  "name": "La Purísima",
   "title": "La Purísima",
-  "subtitle": "Patrona de Nicaragua y expresión de la profunda devoción mariana de su pueblo",
+  "subtitle": "La devoción nicaragüense a María, concebida sin pecado original",
   "image": "assets/images/santos/la_purisima.webp",
   "feast": {
     "day": 8,
     "month": 12,
     "text": "8 de diciembre",
     "movable": false,
-    "note": "La solemnidad de la Inmaculada Concepción se celebra el 8 de diciembre; en Nicaragua, La Purísima es venerada como Madre y Patrona del pueblo."
+    "note": "En Nicaragua, la solemnidad de la Inmaculada Concepción se vive también mediante la tradición popular de La Purísima, con su novena, cantos y expresiones comunitarias."
   },
   "liturgicalRank": "Solemnidad",
   "quote": {
@@ -30,11 +30,11 @@
     "Perseverancia"
   ],
   "history": {
-    "short": "La Purísima es la advocación con la que Nicaragua honra de manera especial a la Inmaculada Concepción de María. La devoción ocupa un lugar central en la vida religiosa y cultural del pueblo nicaragüense.",
-    "extended": "La devoción a la Inmaculada Concepción tiene una presencia profundamente arraigada en Nicaragua, donde la Virgen es venerada afectuosamente como «La Purísima». San Juan Pablo II señaló en 1992 que Nicaragua se honra de tenerla como Patrona. La celebración de la novena y las expresiones populares de piedad mariana forman parte de una tradición religiosa que se transmite de generación en generación. En su carta al pueblo de Nicaragua de 2024, el papa Francisco recordó especialmente la novena de la Inmaculada y el tradicional grito «¿Quién causa tanta alegría? ¡La Concepción de María!», junto con la expresión «María de Nicaragua, Nicaragua de María». En 1996, San Juan Pablo II elevó al rango de basílica el templo de la Inmaculada Concepción de El Viejo, destacándolo como lugar de veneración a María, la Purísima Inmaculada. La solemnidad de la Inmaculada Concepción se celebra el 8 de diciembre en toda la Iglesia."
+    "short": "La Purísima es el nombre afectuoso con el que el pueblo nicaragüense honra a la Inmaculada Concepción de María. Su devoción se expresa en la novena, los cantos, los altares y la celebración comunitaria del 7 y 8 de diciembre.",
+    "extended": "La Purísima es la expresión propia de la devoción nicaragüense a la Inmaculada Concepción de María. La novena, los altares, los cantos y el tradicional grito «¿Quién causa tanta alegría? ¡La Concepción de María!» forman parte de una celebración religiosa y cultural transmitida entre generaciones. San Juan Pablo II recordó en 1992 que Nicaragua se honra de tener a la Inmaculada como Patrona. En 2024, el papa Francisco dirigió una carta al pueblo nicaragüense con motivo de la novena de la Inmaculada Concepción y recordó esta tradición. Esta ficha se dedica a la forma nicaragüense de celebrar La Purísima; la novena doctrinal y universal de la Inmaculada Concepción se presenta por separado."
   },
-  "openingPrayer": "La Purísima, Madre y Patrona de Nicaragua, acompáñanos en esta novena. Enséñanos a confiar en Dios, a vivir con esperanza y a caminar siempre hacia Jesucristo. Amén.",
-  "closingPrayer": "La Purísima Inmaculada, Madre de Dios y Patrona de Nicaragua, intercede por nosotros y ayúdanos a vivir con fe, esperanza, pureza y caridad. Amén.",
+  "openingPrayer": "La Purísima, Madre y Patrona de Nicaragua, acompáñanos en esta novena. Conserva en nuestros hogares la alegría de la fe, la unidad y la esperanza. Enséñanos a caminar con María hacia Jesucristo. Amén.",
+  "closingPrayer": "La Purísima, Madre de Nicaragua, recibe nuestra gratitud. Que la alegría de tu concepción inmaculada nos impulse a vivir en la fe, la reconciliación y la caridad. Amén.",
   "intentions": [
     "Por Nicaragua y todos sus habitantes.",
     "Por las familias y comunidades nicaragüenses.",
@@ -55,12 +55,12 @@
       "theme": "Fe",
       "title": "Creer en el amor de Dios",
       "life": {
-        "title": "Conozcamos su historia",
-        "text": "La devoción a La Purísima ocupa un lugar central en la vida de fe del pueblo nicaragüense y se expresa especialmente durante la novena de la Inmaculada Concepción."
+        "title": "La tradición de La Purísima",
+        "text": "En Nicaragua, las familias y comunidades celebran a María Inmaculada con la novena, cantos, altares y gestos de fraternidad. Esta tradición popular expresa una fe que se comparte y se transmite."
       },
       "learning": {
-        "title": "¿Qué podemos aprender?",
-        "text": "María nos conduce hacia Jesucristo y nos enseña a responder a Dios con fe, confianza, humildad y amor."
+        "title": "Vivamos esta devoción",
+        "text": "La alegría de La Purísima no se queda en una celebración exterior: nos invita a acoger a Cristo, reconciliarnos, compartir con los demás y mantener viva la fe en nuestras familias."
       },
       "virtue": "Fe",
       "reflection": "¿En qué aspecto de mi vida necesito renovar mi confianza en Dios?",
@@ -72,20 +72,20 @@
         "title": "Oración del día",
         "text": "La Purísima, enséñanos a reconocer el amor de Dios que nos precede. Que nuestra fe, como la de María, se traduzca en confianza y disponibilidad. Amén."
       },
-      "action": "Realiza hoy una obra concreta de oración, reconciliación o servicio.",
-      "closing": "La Purísima Inmaculada, ruega por nosotros."
+      "action": "Comparte con tu familia una oración por Nicaragua y sus habitantes.",
+      "closing": "La Purísima, Madre y Patrona de Nicaragua, ruega por nosotros."
     },
     {
       "day": 2,
       "theme": "Esperanza",
       "title": "Esperar en Dios",
       "life": {
-        "title": "Conozcamos su historia",
-        "text": "La devoción a La Purísima ocupa un lugar central en la vida de fe del pueblo nicaragüense y se expresa especialmente durante la novena de la Inmaculada Concepción."
+        "title": "La tradición de La Purísima",
+        "text": "En Nicaragua, las familias y comunidades celebran a María Inmaculada con la novena, cantos, altares y gestos de fraternidad. Esta tradición popular expresa una fe que se comparte y se transmite."
       },
       "learning": {
-        "title": "¿Qué podemos aprender?",
-        "text": "María nos conduce hacia Jesucristo y nos enseña a responder a Dios con fe, confianza, humildad y amor."
+        "title": "Vivamos esta devoción",
+        "text": "La alegría de La Purísima no se queda en una celebración exterior: nos invita a acoger a Cristo, reconciliarnos, compartir con los demás y mantener viva la fe en nuestras familias."
       },
       "virtue": "Esperanza",
       "reflection": "¿Qué preocupación necesito poner hoy en las manos del Señor?",
@@ -97,20 +97,20 @@
         "title": "Oración del día",
         "text": "Madre Inmaculada, acompaña a quienes esperan en medio de las pruebas. Enséñanos a mantener la esperanza puesta en Dios sin dejarnos vencer por el desánimo. Amén."
       },
-      "action": "Realiza hoy una obra concreta de oración, reconciliación o servicio.",
-      "closing": "La Purísima Inmaculada, ruega por nosotros."
+      "action": "Llama o visita a alguien que necesite compañía.",
+      "closing": "La Purísima, Madre y Patrona de Nicaragua, ruega por nosotros."
     },
     {
       "day": 3,
       "theme": "Pureza",
       "title": "Cuidar el corazón",
       "life": {
-        "title": "Conozcamos su historia",
-        "text": "La devoción a La Purísima ocupa un lugar central en la vida de fe del pueblo nicaragüense y se expresa especialmente durante la novena de la Inmaculada Concepción."
+        "title": "La tradición de La Purísima",
+        "text": "En Nicaragua, las familias y comunidades celebran a María Inmaculada con la novena, cantos, altares y gestos de fraternidad. Esta tradición popular expresa una fe que se comparte y se transmite."
       },
       "learning": {
-        "title": "¿Qué podemos aprender?",
-        "text": "María nos conduce hacia Jesucristo y nos enseña a responder a Dios con fe, confianza, humildad y amor."
+        "title": "Vivamos esta devoción",
+        "text": "La alegría de La Purísima no se queda en una celebración exterior: nos invita a acoger a Cristo, reconciliarnos, compartir con los demás y mantener viva la fe en nuestras familias."
       },
       "virtue": "Pureza",
       "reflection": "¿Qué puedo hacer para vivir con mayor rectitud y sinceridad?",
@@ -122,20 +122,20 @@
         "title": "Oración del día",
         "text": "La Purísima, ayúdanos a cuidar nuestro corazón. Que aprendamos a rechazar aquello que nos aleja de Dios y a cultivar pensamientos, palabras y acciones que reflejen su amor. Amén."
       },
-      "action": "Realiza hoy una obra concreta de oración, reconciliación o servicio.",
-      "closing": "La Purísima Inmaculada, ruega por nosotros."
+      "action": "Participa en una expresión de oración comunitaria.",
+      "closing": "La Purísima, Madre y Patrona de Nicaragua, ruega por nosotros."
     },
     {
       "day": 4,
       "theme": "Alegría",
       "title": "Reconocer los dones recibidos",
       "life": {
-        "title": "Conozcamos su historia",
-        "text": "La devoción a La Purísima ocupa un lugar central en la vida de fe del pueblo nicaragüense y se expresa especialmente durante la novena de la Inmaculada Concepción."
+        "title": "La tradición de La Purísima",
+        "text": "En Nicaragua, las familias y comunidades celebran a María Inmaculada con la novena, cantos, altares y gestos de fraternidad. Esta tradición popular expresa una fe que se comparte y se transmite."
       },
       "learning": {
-        "title": "¿Qué podemos aprender?",
-        "text": "María nos conduce hacia Jesucristo y nos enseña a responder a Dios con fe, confianza, humildad y amor."
+        "title": "Vivamos esta devoción",
+        "text": "La alegría de La Purísima no se queda en una celebración exterior: nos invita a acoger a Cristo, reconciliarnos, compartir con los demás y mantener viva la fe en nuestras familias."
       },
       "virtue": "Alegría",
       "reflection": "¿Qué motivo de gratitud puedo reconocer hoy?",
@@ -147,20 +147,20 @@
         "title": "Oración del día",
         "text": "Madre llena de gracia, enséñanos a reconocer los dones que recibimos. Que sepamos agradecer a Dios y compartir con alegría aquello que hemos recibido. Amén."
       },
-      "action": "Realiza hoy una obra concreta de oración, reconciliación o servicio.",
-      "closing": "La Purísima Inmaculada, ruega por nosotros."
+      "action": "Agradece a Dios por una gracia recibida y compártela.",
+      "closing": "La Purísima, Madre y Patrona de Nicaragua, ruega por nosotros."
     },
     {
       "day": 5,
       "theme": "Confianza",
       "title": "Abandonarse en la Providencia",
       "life": {
-        "title": "Conozcamos su historia",
-        "text": "La devoción a La Purísima ocupa un lugar central en la vida de fe del pueblo nicaragüense y se expresa especialmente durante la novena de la Inmaculada Concepción."
+        "title": "La tradición de La Purísima",
+        "text": "En Nicaragua, las familias y comunidades celebran a María Inmaculada con la novena, cantos, altares y gestos de fraternidad. Esta tradición popular expresa una fe que se comparte y se transmite."
       },
       "learning": {
-        "title": "¿Qué podemos aprender?",
-        "text": "María nos conduce hacia Jesucristo y nos enseña a responder a Dios con fe, confianza, humildad y amor."
+        "title": "Vivamos esta devoción",
+        "text": "La alegría de La Purísima no se queda en una celebración exterior: nos invita a acoger a Cristo, reconciliarnos, compartir con los demás y mantener viva la fe en nuestras familias."
       },
       "virtue": "Confianza",
       "reflection": "¿Qué temor necesito entregar a Dios?",
@@ -172,20 +172,20 @@
         "title": "Oración del día",
         "text": "La Purísima, ayúdanos a abandonarnos en la Providencia. Danos serenidad para aceptar lo que no podemos controlar y responsabilidad para hacer con amor aquello que sí está en nuestras manos. Amén."
       },
-      "action": "Realiza hoy una obra concreta de oración, reconciliación o servicio.",
-      "closing": "La Purísima Inmaculada, ruega por nosotros."
+      "action": "Realiza un gesto de reconciliación en tu hogar.",
+      "closing": "La Purísima, Madre y Patrona de Nicaragua, ruega por nosotros."
     },
     {
       "day": 6,
       "theme": "Familia",
       "title": "Construir hogares de fe",
       "life": {
-        "title": "Conozcamos su historia",
-        "text": "La devoción a La Purísima ocupa un lugar central en la vida de fe del pueblo nicaragüense y se expresa especialmente durante la novena de la Inmaculada Concepción."
+        "title": "La tradición de La Purísima",
+        "text": "En Nicaragua, las familias y comunidades celebran a María Inmaculada con la novena, cantos, altares y gestos de fraternidad. Esta tradición popular expresa una fe que se comparte y se transmite."
       },
       "learning": {
-        "title": "¿Qué podemos aprender?",
-        "text": "María nos conduce hacia Jesucristo y nos enseña a responder a Dios con fe, confianza, humildad y amor."
+        "title": "Vivamos esta devoción",
+        "text": "La alegría de La Purísima no se queda en una celebración exterior: nos invita a acoger a Cristo, reconciliarnos, compartir con los demás y mantener viva la fe en nuestras familias."
       },
       "virtue": "Familia",
       "reflection": "¿Cómo puedo fortalecer hoy la unidad de mi familia?",
@@ -197,20 +197,20 @@
         "title": "Oración del día",
         "text": "Madre Inmaculada, bendice nuestras familias. Que nuestros hogares sean lugares de oración, respeto, perdón y crecimiento en la fe. Amén."
       },
-      "action": "Realiza hoy una obra concreta de oración, reconciliación o servicio.",
-      "closing": "La Purísima Inmaculada, ruega por nosotros."
+      "action": "Reza por las familias nicaragüenses y por la unidad familiar.",
+      "closing": "La Purísima, Madre y Patrona de Nicaragua, ruega por nosotros."
     },
     {
       "day": 7,
       "theme": "Perseverancia",
       "title": "Permanecer firmes",
       "life": {
-        "title": "Conozcamos su historia",
-        "text": "La devoción a La Purísima ocupa un lugar central en la vida de fe del pueblo nicaragüense y se expresa especialmente durante la novena de la Inmaculada Concepción."
+        "title": "La tradición de La Purísima",
+        "text": "En Nicaragua, las familias y comunidades celebran a María Inmaculada con la novena, cantos, altares y gestos de fraternidad. Esta tradición popular expresa una fe que se comparte y se transmite."
       },
       "learning": {
-        "title": "¿Qué podemos aprender?",
-        "text": "María nos conduce hacia Jesucristo y nos enseña a responder a Dios con fe, confianza, humildad y amor."
+        "title": "Vivamos esta devoción",
+        "text": "La alegría de La Purísima no se queda en una celebración exterior: nos invita a acoger a Cristo, reconciliarnos, compartir con los demás y mantener viva la fe en nuestras familias."
       },
       "virtue": "Perseverancia",
       "reflection": "¿En qué compromiso cristiano necesito perseverar?",
@@ -222,20 +222,20 @@
         "title": "Oración del día",
         "text": "La Purísima, fortalece nuestra perseverancia. Cuando aparezcan las dificultades, recuérdanos que la fidelidad se construye también en las pequeñas decisiones de cada día. Amén."
       },
-      "action": "Realiza hoy una obra concreta de oración, reconciliación o servicio.",
-      "closing": "La Purísima Inmaculada, ruega por nosotros."
+      "action": "Comparte alimento o ayuda con una persona necesitada.",
+      "closing": "La Purísima, Madre y Patrona de Nicaragua, ruega por nosotros."
     },
     {
       "day": 8,
       "theme": "Caridad",
       "title": "Servir al hermano",
       "life": {
-        "title": "Conozcamos su historia",
-        "text": "La devoción a La Purísima ocupa un lugar central en la vida de fe del pueblo nicaragüense y se expresa especialmente durante la novena de la Inmaculada Concepción."
+        "title": "La tradición de La Purísima",
+        "text": "En Nicaragua, las familias y comunidades celebran a María Inmaculada con la novena, cantos, altares y gestos de fraternidad. Esta tradición popular expresa una fe que se comparte y se transmite."
       },
       "learning": {
-        "title": "¿Qué podemos aprender?",
-        "text": "María nos conduce hacia Jesucristo y nos enseña a responder a Dios con fe, confianza, humildad y amor."
+        "title": "Vivamos esta devoción",
+        "text": "La alegría de La Purísima no se queda en una celebración exterior: nos invita a acoger a Cristo, reconciliarnos, compartir con los demás y mantener viva la fe en nuestras familias."
       },
       "virtue": "Caridad",
       "reflection": "¿A quién puedo ayudar concretamente hoy?",
@@ -247,20 +247,20 @@
         "title": "Oración del día",
         "text": "Madre de la caridad, enséñanos a servir al hermano con humildad. Que no pasemos indiferentes ante quien necesita tiempo, escucha o ayuda. Amén."
       },
-      "action": "Realiza hoy una obra concreta de oración, reconciliación o servicio.",
-      "closing": "La Purísima Inmaculada, ruega por nosotros."
+      "action": "Promueve un momento de oración y fraternidad en tu comunidad.",
+      "closing": "La Purísima, Madre y Patrona de Nicaragua, ruega por nosotros."
     },
     {
       "day": 9,
       "theme": "Entrega",
       "title": "Caminar con María hacia Cristo",
       "life": {
-        "title": "Conozcamos su historia",
-        "text": "La devoción a La Purísima ocupa un lugar central en la vida de fe del pueblo nicaragüense y se expresa especialmente durante la novena de la Inmaculada Concepción."
+        "title": "La tradición de La Purísima",
+        "text": "En Nicaragua, las familias y comunidades celebran a María Inmaculada con la novena, cantos, altares y gestos de fraternidad. Esta tradición popular expresa una fe que se comparte y se transmite."
       },
       "learning": {
-        "title": "¿Qué podemos aprender?",
-        "text": "María nos conduce hacia Jesucristo y nos enseña a responder a Dios con fe, confianza, humildad y amor."
+        "title": "Vivamos esta devoción",
+        "text": "La alegría de La Purísima no se queda en una celebración exterior: nos invita a acoger a Cristo, reconciliarnos, compartir con los demás y mantener viva la fe en nuestras familias."
       },
       "virtue": "Entrega",
       "reflection": "¿Qué compromiso quiero mantener después de esta novena?",
@@ -272,16 +272,16 @@
         "title": "Oración del día",
         "text": "La Purísima, recibe nuestra entrega al finalizar esta novena. Condúcenos hacia Jesucristo y ayúdanos a vivir con un corazón cada vez más dispuesto a Dios. Amén."
       },
-      "action": "Realiza hoy una obra concreta de oración, reconciliación o servicio.",
-      "closing": "La Purísima Inmaculada, ruega por nosotros."
+      "action": "Concluye la novena con un compromiso concreto de fe y caridad.",
+      "closing": "La Purísima, Madre y Patrona de Nicaragua, ruega por nosotros."
     }
   ],
   "metadata": {
-    "version": "1.0",
+    "version": "1.1",
     "language": "es",
     "author": "Amigos del Cielo",
     "license": "CC BY-NC-SA 4.0",
-    "updated": "2026-09-28"
+    "updated": "2026-12-09"
   },
   "sources": [
     "San Juan Pablo II, Ángelus, 13 de septiembre de 1992.",
