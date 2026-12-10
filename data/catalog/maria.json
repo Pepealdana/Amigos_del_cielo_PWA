@@ -703,7 +703,7 @@
         "day": 8,
         "month": 12,
         "movable": false,
-        "liturgicalRank": "Solemnidad"
+        "liturgicalRank": "Devoción popular"
       },
       "prayerStructure": {
         "type": "standard-novena",
