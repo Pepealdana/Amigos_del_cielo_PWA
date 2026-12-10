@@ -680,7 +680,7 @@
     },
     {
       "id": "la-purisima",
-      "name": "La Purísima / Inmaculada Concepción",
+      "name": "La Purísima (devoción nicaragüense)",
       "status": "published",
       "category": "maria",
       "sourceFile": "data/la-purisima.json",
@@ -703,7 +703,42 @@
         "day": 8,
         "month": 12,
         "movable": false,
-        "liturgicalRank": "Memoria"
+        "liturgicalRank": "Solemnidad"
+      },
+      "prayerStructure": {
+        "type": "standard-novena",
+        "dailyPrayerFields": [
+          "prayer"
+        ],
+        "closingPrayers": [
+          "padre-nuestro",
+          "ave-maria",
+          "gloria"
+        ]
+      }
+    },
+    {
+      "id": "inmaculada-concepcion",
+      "name": "Inmaculada Concepción de la Santísima Virgen María",
+      "status": "published",
+      "category": "maria",
+      "sourceFile": "data/inmaculada-concepcion.json",
+      "priority": "existente",
+      "territorial": {
+        "origin": [],
+        "historicalLinks": [],
+        "specialDevotion": []
+      },
+      "groups": [
+        "advocaciones-marianas"
+      ],
+      "image": "assets/images/santos/inmaculada.webp",
+      "feast": {
+        "text": "8 de diciembre",
+        "day": 8,
+        "month": 12,
+        "movable": false,
+        "liturgicalRank": "Solemnidad"
       },
       "prayerStructure": {
         "type": "standard-novena",
