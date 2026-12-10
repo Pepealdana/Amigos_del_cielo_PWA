@@ -9,7 +9,7 @@ self.addEventListener("message", event => {
    SERVICE WORKER
 ========================================== */
 
-const CACHE_NAME = "amigos-del-cielo-v380";
+const CACHE_NAME = "amigos-del-cielo-v381";
 
 const APP_SHELL = [
     "./",
@@ -126,6 +126,7 @@ const APP_SHELL = [
     "./data/nuestra-senora-reina-de-la-paz.json",
     "./data/nuestra-senora-de-los-angeles.json",
     "./data/la-purisima.json",
+    "./data/inmaculada-concepcion.json",
     "./data/nuestra-senora-de-la-divina-providencia.json",
     "./data/virgen-de-los-treinta-y-tres.json",
     "./data/nuestra-senora-del-pilar.json",
@@ -295,6 +296,7 @@ const APP_SHELL = [
     "./assets/images/santos/nuestra_senora_reina_de_la_paz.webp",
     "./assets/images/santos/nuestra_senora_de_los_angeles.webp",
     "./assets/images/santos/la_purisima.webp",
+    "./assets/images/santos/inmaculada.webp",
     "./assets/images/santos/nuestra_senora_de_la_divina_providencia.webp",
     "./assets/images/santos/virgen_de_los_treinta_y_tres.webp",
     "./assets/images/santos/nuestra_senora_del_pilar.webp",
