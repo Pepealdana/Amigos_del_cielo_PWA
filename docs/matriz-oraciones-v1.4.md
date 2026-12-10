@@ -94,7 +94,7 @@ Esta matriz se reconstruye directamente desde los cuatro catálogos maestros y r
 | 86 | `santa-maria-la-antigua` | Santa María la Antigua | maria | `data/santa-maria-la-antigua.json` | standard-novena | `prayer` | Sí | padre-nuestro, ave-maria, gloria | Sí | — | COMPLETO · ESTRUCTURA Y ORACIÓN VALIDADA |
 | 87 | `nuestra-senora-reina-de-la-paz` | Nuestra Señora Reina de la Paz | maria | `data/nuestra-senora-reina-de-la-paz.json` | standard-novena | `prayer` | Sí | padre-nuestro, ave-maria, gloria | Sí | — | COMPLETO · ESTRUCTURA Y ORACIÓN VALIDADA |
 | 88 | `nuestra-senora-de-los-angeles` | Nuestra Señora de los Ángeles | maria | `data/nuestra-senora-de-los-angeles.json` | standard-novena | `prayer` | Sí | padre-nuestro, ave-maria, gloria | Sí | — | COMPLETO · ESTRUCTURA Y ORACIÓN VALIDADA |
-| 89 | `la-purisima` | La Purísima / Inmaculada Concepción | maria | `data/la-purisima.json` | standard-novena | `prayer` | Sí | padre-nuestro, ave-maria, gloria | Sí | — | COMPLETO · ESTRUCTURA Y ORACIÓN VALIDADA |
+| 89 | `la-purisima` | La Purísima (devoción nicaragüense) | maria | `data/la-purisima.json` | standard-novena | `prayer` | Sí | padre-nuestro, ave-maria, gloria | Sí | — | NOVENA DEVOCIONAL · 8 DE DICIEMBRE |
 | 90 | `nuestra-senora-de-la-divina-providencia` | Nuestra Señora de la Divina Providencia | maria | `data/nuestra-senora-de-la-divina-providencia.json` | standard-novena | `prayer` | Sí | padre-nuestro, ave-maria, gloria | Sí | — | COMPLETO · ESTRUCTURA Y ORACIÓN VALIDADA |
 | 91 | `virgen-de-los-treinta-y-tres` | Virgen de los Treinta y Tres | maria | `data/virgen-de-los-treinta-y-tres.json` | standard-novena | `prayer` | Sí | padre-nuestro, ave-maria, gloria | Sí | — | COMPLETO · ESTRUCTURA Y ORACIÓN VALIDADA |
 | 92 | `nuestra-senora-del-pilar` | Nuestra Señora del Pilar | maria | `data/nuestra-senora-del-pilar.json` | standard-novena | `prayer` | Sí | padre-nuestro, ave-maria, gloria | Sí | — | COMPLETO · ESTRUCTURA Y ORACIÓN VALIDADA |
@@ -118,3 +118,10 @@ Esta matriz se reconstruye directamente desde los cuatro catálogos maestros y r
 | 110 | `santos-arcangeles` | Santos Arcángeles Miguel, Gabriel y Rafael | devociones | `data/santos-arcangeles.json` | devotion-novena | `prayer` | Sí | padre-nuestro, ave-maria, gloria | Sí | — | COMPLETO · ESTRUCTURA Y ORACIÓN VALIDADA |
 | 111 | `senor-de-los-milagros-de-buga` | Señor de los Milagros de Buga | devociones | `data/senor-de-los-milagros-de-buga.json` | devotion-novena | `prayer` | Sí | padre-nuestro, ave-maria, gloria | Sí | — | COMPLETO · ESTRUCTURA Y ORACIÓN VALIDADA |
 | 112 | `senor-de-los-milagros-peru` | Señor de los Milagros del Perú | devociones | `data/senor-de-los-milagros-peru.json` | devotion-novena | `prayer` | Sí | padre-nuestro, ave-maria, gloria | Sí | — | COMPLETO · ESTRUCTURA Y ORACIÓN VALIDADA |
+
+
+### Separación de La Purísima e Inmaculada Concepción (2026-12-09)
+
+- `la-purisima` conserva la novena propia de la tradición nicaragüense y su imagen `la_purisima.webp`. Se clasifica como devoción popular vinculada a la solemnidad, no como una segunda solemnidad litúrgica.
+- `inmaculada-concepcion` incorpora una novena independiente de nueve días, con contenido doctrinal sobre el dogma, referencias bíblicas y la imagen `assets/images/santos/inmaculada.webp`.
+- Ambas fichas mantienen el 8 de diciembre como fecha de celebración. La agenda debe conservar ambas coincidencias; no se fusionan sus identificadores ni sus progresos.
