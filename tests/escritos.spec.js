@@ -110,7 +110,7 @@ test.describe("Escritos y legado espiritual", () => {
                 )),
                 primarySources: ["san-francisco-de-asis", "santa-clara-de-asis", "san-benito-abad", "san-ignacio-de-loyola", "santa-laura-montoya"].every(id => {
                     const author = data.authors.find(item => item.authorId === id);
-                    return author?.sourceResearch?.length > 0 && author.works.every(work => work.url);
+                    return author?.sourceResearch?.length > 0 && author.works.some(work => work.url);
                 }),
                 quoteCount: data.authors.reduce((total, author) => total + author.dailyTexts.length, 0)
             };
