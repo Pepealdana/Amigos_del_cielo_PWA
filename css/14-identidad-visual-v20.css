@@ -561,3 +561,199 @@ body.dark .header-brand .app-logo {
         border-radius: 20px;
     }
 }
+
+
+/* ==========================================================
+   AJUSTE DE CONSISTENCIA VISUAL — MENÚ, CATÁLOGO Y NOVENAS
+   Diciembre 2026 · v2.1
+========================================================== */
+
+/* El isotipo del menú conserva su archivo original sin una placa blanca. */
+.menu-logo {
+    display: block;
+    width: 58px;
+    height: 58px;
+    padding: 0;
+    object-fit: contain;
+    border: 0;
+    border-radius: 50%;
+    background: transparent;
+    box-shadow: none;
+}
+body.dark .menu-logo {
+    background: transparent;
+}
+
+/* El estado activo es inequívoco en todas las secciones, incluida Novenas. */
+.catalog-section-nav {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: .55rem;
+}
+.catalog-section-chip,
+.catalog-section-chip.active {
+    min-height: 48px;
+    padding: .65rem .55rem;
+    border: 1px solid color-mix(in srgb,var(--adc-section-accent) 34%,#fff);
+    border-radius: 999px;
+    font-size: .94rem;
+    font-weight: 650;
+}
+.catalog-section-chip.active,
+.catalog-section-chip[aria-current="page"],
+.catalog-section-chip[aria-pressed="true"] {
+    border: 2px solid var(--adc-section-accent);
+    background: var(--adc-section-accent);
+    color: #fff;
+    box-shadow: 0 4px 12px color-mix(in srgb,var(--adc-section-accent) 24%,transparent);
+    font-weight: 800;
+}
+body.dark .catalog-section-chip.active,
+body.dark .catalog-section-chip[aria-current="page"],
+body.dark .catalog-section-chip[aria-pressed="true"] {
+    border-color: var(--adc-section-accent);
+    background: var(--adc-section-accent);
+    color: #142536;
+}
+
+/* Escala tipográfica única para portadas y jornadas de novena. */
+.novena-page,
+#view .home:has(.prayer) {
+    --novena-text: 1rem;
+    --novena-small: .9rem;
+    --novena-heading: 1.2rem;
+    color: var(--color-text);
+    font-size: var(--novena-text);
+    line-height: 1.68;
+}
+.novena-page > h2,
+#view .home:has(.prayer) > h3 {
+    margin: 1.05rem 0 .55rem;
+    color: #304f70;
+    font-size: clamp(1.25rem,4.5vw,1.55rem);
+    line-height: 1.28;
+    letter-spacing: -.02em;
+}
+.novena-page .saint-subtitle,
+.novena-page .saint-title,
+.novena-page .saint-feast {
+    margin: .35rem 0;
+    font-size: var(--novena-small);
+    line-height: 1.5;
+}
+.novena-page .saint-description {
+    margin: 1rem 0;
+    font-size: var(--novena-text);
+    line-height: 1.72;
+}
+.novena-page .saint-quote {
+    margin: 1.1rem 0;
+    padding: 1rem 1.1rem;
+    font-size: .96rem;
+    line-height: 1.7;
+}
+.novena-page .novena-actions {
+    margin-top: 1.25rem;
+    padding: 1rem;
+}
+.novena-page .novena-actions-secondary {
+    gap: .65rem;
+}
+
+/* Espaciado vertical regular: evita bloques demasiado separados. */
+.novena-page > *,
+#view .home:has(.prayer) > * {
+    margin-block-start: 0;
+    margin-block-end: 1rem;
+}
+.novena-page .saint-image {
+    width: min(72vw, 300px);
+    margin: .35rem auto 1.1rem;
+    border-radius: 20px;
+}
+.novena-page .calendar-status,
+#view .home:has(.prayer) .calendar-status {
+    width: fit-content;
+    max-width: 100%;
+    margin: .75rem auto 1rem;
+    padding: .5rem .85rem;
+    font-size: .88rem;
+    line-height: 1.4;
+}
+#view .home:has(.prayer) .prayer {
+    margin: 1rem 0;
+    padding: 1rem 1.05rem;
+    border: 1px solid rgba(91,125,160,.14);
+    border-radius: 17px;
+    background: #fff;
+    box-shadow: 0 4px 16px rgba(39,67,96,.045);
+}
+#view .home:has(.prayer) .prayer-title {
+    margin: 0 0 .55rem;
+    color: #345879;
+    font-size: var(--novena-heading);
+    line-height: 1.35;
+}
+#view .home:has(.prayer) .prayer-content,
+#view .home:has(.prayer) .prayer-content p {
+    margin: 0;
+    font-size: var(--novena-text);
+    line-height: 1.78;
+}
+#view .home:has(.prayer) .spiritual-companion,
+#view .home:has(.prayer) .author-writing-day,
+#view .home:has(.prayer) .common-prayers {
+    margin: 1rem 0;
+    padding: 1rem 1.05rem;
+    border-radius: 17px;
+}
+#view .home:has(.prayer) .divider {
+    margin: .85rem 0;
+}
+#view .home:has(.prayer) .button-group {
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: .7rem;
+    margin: 1.15rem 0;
+}
+#view .home:has(.prayer) .prayer-day-status {
+    margin: 1rem 0;
+}
+#view .home:has(.prayer) .prayer-day-status .btn {
+    width: 100%;
+}
+
+/* Modo oscuro y lectura: mismas proporciones, contraste adaptado. */
+body.dark #view .home:has(.prayer) .prayer {
+    border-color: rgba(203,213,225,.13);
+    background: #223447;
+}
+body.dark .novena-page > h2,
+body.dark #view .home:has(.prayer) > h3,
+body.dark #view .home:has(.prayer) .prayer-title {
+    color: #dce9f5;
+}
+@media (max-width: 600px) {
+    .catalog-section-nav { gap: .45rem; }
+    .catalog-section-chip,
+    .catalog-section-chip.active {
+        min-height: 45px;
+        padding: .55rem .35rem;
+        font-size: .86rem;
+    }
+    .novena-page .saint-image {
+        width: min(74vw, 280px);
+    }
+    #view .home:has(.prayer) .prayer,
+    #view .home:has(.prayer) .spiritual-companion,
+    #view .home:has(.prayer) .author-writing-day,
+    #view .home:has(.prayer) .common-prayers {
+        margin-block: .85rem;
+        padding: .9rem;
+    }
+}
+@media (max-width: 360px) {
+    .catalog-section-chip,
+    .catalog-section-chip.active { font-size: .8rem; }
+    #view .home:has(.prayer) .button-group { grid-template-columns: 1fr; }
+}
