@@ -931,3 +931,51 @@ html[data-theme="oscuro"] #view:has(.home[data-novena-category]) {
     --adc-novena-canvas: #1b2937;
     color: #e1eaf3;
 }
+
+
+/* Próxima celebración: recuperar el margen interior en todos los tamaños. */
+.library-next-card {
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 1rem 1.25rem;
+    padding: clamp(1.1rem, 3.5vw, 1.5rem);
+    box-sizing: border-box;
+}
+.library-next-card > div:first-child {
+    min-width: 0;
+    gap: .45rem;
+}
+.library-next-card .library-card-label {
+    display: block;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+}
+.library-next-card > div:first-child strong {
+    display: block;
+    line-height: 1.3;
+    overflow-wrap: anywhere;
+    hyphens: auto;
+}
+.library-next-card .library-card-meta {
+    line-height: 1.4;
+}
+.library-next-count {
+    min-width: 3.5rem;
+    padding-inline: .15rem;
+}
+.library-next-card > .btn {
+    grid-column: 1 / -1;
+    justify-self: stretch;
+    width: 100%;
+    min-width: 0;
+}
+@media (max-width: 380px) {
+    .library-next-card {
+        grid-template-columns: minmax(0, 1fr) auto;
+        gap: .85rem;
+        padding: 1rem;
+    }
+    .library-next-count {
+        min-width: 2.8rem;
+    }
+}
