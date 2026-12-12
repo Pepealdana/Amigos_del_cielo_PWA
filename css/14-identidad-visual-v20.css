@@ -891,3 +891,43 @@ body.dark #view .home:has(.prayer) .common-prayers {
         --adc-reading-title-size: 1.4rem;
     }
 }
+
+
+/* Fondo contextual también dentro de las portadas y jornadas de novena. */
+#view:has(.novena-page[data-novena-category]),
+#view:has(.home[data-novena-category]) {
+    background: var(--adc-novena-canvas, #f1f4f8);
+    transition: background-color .25s ease;
+}
+
+/* Santos */
+#view:has([data-novena-category="santos"]) {
+    --adc-novena-canvas: #edf2fa;
+}
+/* Beatos */
+#view:has([data-novena-category="beatos"]) {
+    --adc-novena-canvas: #edf4ed;
+}
+/* Advocaciones marianas y devociones marianas */
+#view:has([data-novena-category="advocaciones marianas"]),
+#view:has([data-novena-category="maría"]),
+#view:has([data-novena-category="maria"]) {
+    --adc-novena-canvas: #eaf4f8;
+}
+/* Devociones */
+#view:has([data-novena-category="devociones"]) {
+    --adc-novena-canvas: #f2edf7;
+}
+/* Categorías generales o sin clasificación explícita */
+#view:has([data-novena-category="novenas"]) {
+    --adc-novena-canvas: #f8f1e8;
+}
+
+/* En modo oscuro, el fondo contextual se adapta sin perder contraste. */
+body.dark #view:has(.novena-page[data-novena-category]),
+body.dark #view:has(.home[data-novena-category]),
+html[data-theme="oscuro"] #view:has(.novena-page[data-novena-category]),
+html[data-theme="oscuro"] #view:has(.home[data-novena-category]) {
+    --adc-novena-canvas: #1b2937;
+    color: #e1eaf3;
+}
