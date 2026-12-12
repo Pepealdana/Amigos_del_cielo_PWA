@@ -1,0 +1,431 @@
+/* ==========================================================
+   AMIGOS DEL CIELO — IDENTIDAD VISUAL V2.0
+   Evolución visual sin sustituir imágenes ni alterar contenido.
+========================================================== */
+
+:root {
+    --adc-blue-900: #294765;
+    --adc-blue-700: #456b91;
+    --adc-blue-100: #eaf1f8;
+    --adc-blue-050: #f5f8fc;
+    --adc-gold: #c5a36a;
+    --adc-radius-lg: 22px;
+    --adc-radius-md: 16px;
+    --adc-shadow-soft: 0 8px 26px rgba(39, 67, 96, .075);
+    --adc-shadow-hover: 0 12px 30px rgba(39, 67, 96, .12);
+    --adc-section-bg: #f1f5fb;
+    --adc-section-accent: #6888ad;
+}
+
+body {
+    background:
+        radial-gradient(ellipse at 50% -12rem, rgba(210, 226, 243, .55), transparent 34rem),
+        var(--color-background);
+    color: var(--color-text);
+}
+
+#view {
+    width: min(100%, 1240px);
+    margin-inline: auto;
+    padding: clamp(1rem, 3vw, 2rem);
+}
+
+/* Cabecera institucional: azul cielo muy suave y marco para el isotipo. */
+.header {
+    background: linear-gradient(115deg, #f0f5fb 0%, #e6eff8 58%, #f7f8fb 100%);
+    border-bottom: 1px solid rgba(69, 107, 145, .16);
+    box-shadow: 0 5px 22px rgba(39, 67, 96, .045);
+}
+.header-top {
+    min-height: 76px;
+    padding-block: .7rem;
+}
+.header-brand {
+    justify-content: flex-start;
+}
+.header-brand .app-logo {
+    width: 46px;
+    height: 46px;
+    flex-basis: 46px;
+    padding: 5px;
+    object-fit: contain;
+    border: 1px solid rgba(197, 163, 106, .58);
+    border-radius: 15px;
+    background: rgba(255,255,255,.82);
+    box-shadow: 0 3px 10px rgba(39,67,96,.08);
+}
+.header-brand-name {
+    color: #294765;
+    letter-spacing: -.025em;
+    font-size: 1.04rem;
+}
+.header-brand-subtitle {
+    color: #6d8299;
+    letter-spacing: .01em;
+}
+.header .icon-button {
+    color: #456b91;
+    background: rgba(255,255,255,.45);
+    border-color: rgba(69,107,145,.12);
+}
+
+/* Menú: mantiene jerarquía y añade superficies tranquilas. */
+.side-menu {
+    background: var(--color-surface);
+}
+.menu-header {
+    margin: -.25rem -.25rem .8rem;
+    padding: 1.25rem .75rem 1rem;
+    border: 1px solid rgba(69,107,145,.12);
+    border-radius: 18px;
+    background: linear-gradient(145deg,#edf4fb,#f8f9fc);
+}
+.menu-logo {
+    width: 58px;
+    height: 58px;
+    padding: 5px;
+    border: 1px solid rgba(197,163,106,.5);
+    border-radius: 17px;
+    background: #fff;
+}
+.side-menu .menu-group button {
+    border-radius: 12px;
+}
+.side-menu .menu-group button.is-current {
+    background: #eaf1f8;
+    box-shadow: inset 3px 0 0 #c5a36a;
+}
+
+/* Inicio y biblioteca: ritmo editorial, no una cuadrícula de cajas excesivas. */
+.library-new,
+.home,
+.dashboard,
+.catalog-page,
+.novena-page {
+    color: var(--color-text);
+}
+.library-hero {
+    position: relative;
+    overflow: hidden;
+    padding: clamp(1.2rem, 3vw, 2rem);
+    border: 1px solid rgba(104,136,173,.15);
+    border-radius: var(--adc-radius-lg);
+    background: linear-gradient(125deg,#edf4fb 0%,#f7f9fc 72%,#f6f1e8 100%);
+}
+.library-hero::after {
+    content: "";
+    position: absolute;
+    width: 190px;
+    height: 190px;
+    right: -65px;
+    top: -85px;
+    border: 1px solid rgba(104,136,173,.15);
+    border-radius: 50%;
+    box-shadow: 0 0 0 22px rgba(255,255,255,.18),0 0 0 48px rgba(255,255,255,.12);
+    pointer-events: none;
+}
+.library-hero > * {
+    position: relative;
+    z-index: 1;
+}
+.library-hero .page-title {
+    color: #294765;
+    letter-spacing: -.035em;
+}
+.library-hero .page-subtitle {
+    color: #637991;
+}
+.library-section-heading h3 {
+    letter-spacing: -.02em;
+}
+.library-today-card {
+    padding: 1rem;
+    border: 1px solid rgba(104,136,173,.16);
+    border-radius: 20px;
+    background: linear-gradient(135deg,#f0f5fb,#fff);
+    box-shadow: var(--adc-shadow-soft);
+}
+.library-today-image,
+.library-continuity-image,
+.library-related-image {
+    border: 3px solid rgba(255,255,255,.92);
+    box-shadow: 0 4px 15px rgba(39,67,96,.12);
+}
+.library-today-image {
+    border-radius: 18px;
+}
+.library-today-content h4 {
+    color: #345879;
+}
+.library-action-card {
+    border-radius: 13px;
+    padding-inline: .75rem;
+}
+.library-action-card:hover {
+    background: #f1f5fa;
+}
+.library-action-icon {
+    background: #e8f0f8;
+    color: #52789e;
+}
+.library-continuity-card {
+    padding: 1rem;
+    border: 1px solid rgba(104,136,173,.14);
+    border-radius: 18px;
+    background: #f6f8fb;
+}
+
+/* Paleta por categoría, sin alterar retratos ni sus colores originales. */
+.catalog-page {
+    --adc-section-bg: #eef3fa;
+    --adc-section-accent: #6687ad;
+}
+.catalog-page:has(.catalog-section-chip[data-route="santos"].active) {
+    --adc-section-bg: #edf2fa;
+    --adc-section-accent: #6685ad;
+}
+.catalog-page:has(.catalog-section-chip[data-route="beatos"].active) {
+    --adc-section-bg: #edf4ed;
+    --adc-section-accent: #78977d;
+}
+.catalog-page:has(.catalog-section-chip[data-route="maria"].active) {
+    --adc-section-bg: #eaf4f8;
+    --adc-section-accent: #6b9eb4;
+}
+.catalog-page:has(.catalog-section-chip[data-route="devociones"].active) {
+    --adc-section-bg: #f2edf7;
+    --adc-section-accent: #927ca8;
+}
+.catalog-page:has(.catalog-section-chip[data-route="novenas"].active) {
+    --adc-section-bg: #f8f1e8;
+    --adc-section-accent: #b18e5d;
+}
+.catalog-head {
+    margin: 0 0 1rem;
+    padding: clamp(1.15rem,3vw,1.7rem);
+    border: 1px solid color-mix(in srgb,var(--adc-section-accent) 22%,transparent);
+    border-radius: var(--adc-radius-lg);
+    background: var(--adc-section-bg);
+}
+.catalog-head h2 {
+    color: #304f70;
+    letter-spacing: -.035em;
+}
+.catalog-head p {
+    color: #62768b;
+}
+.catalog-section-chip {
+    border-color: color-mix(in srgb,var(--adc-section-accent) 34%,transparent);
+    background: rgba(255,255,255,.62);
+    color: #405a73;
+    transition: background .18s ease,border-color .18s ease,color .18s ease;
+}
+.catalog-section-chip.active {
+    border-color: var(--adc-section-accent);
+    background: var(--adc-section-accent);
+    color: #fff;
+}
+.catalog-card {
+    min-height: 104px;
+    border: 1px solid rgba(69,107,145,.13);
+    border-radius: 17px;
+    background: var(--color-surface);
+    box-shadow: 0 3px 12px rgba(39,67,96,.045);
+    transition: transform .18s ease,box-shadow .18s ease,border-color .18s ease;
+}
+.catalog-card:hover {
+    transform: translateY(-2px);
+    border-color: rgba(104,136,173,.32);
+    box-shadow: var(--adc-shadow-hover);
+}
+.catalog-card-image,
+.catalog-card-placeholder {
+    width: 66px;
+    height: 78px;
+    flex-basis: 66px;
+    border: 3px solid #fff;
+    border-radius: 13px;
+    box-shadow: 0 3px 10px rgba(39,67,96,.12);
+}
+.catalog-card-placeholder {
+    background: var(--adc-section-bg);
+    color: var(--adc-section-accent);
+}
+.catalog-card-body strong {
+    color: #344f6b;
+}
+
+/* Portada de novena: conserva imagen original y la presenta dentro de un marco. */
+.novena-page {
+    max-width: 900px;
+    margin-inline: auto;
+}
+.novena-page > h2:first-of-type {
+    margin-top: 1.1rem;
+    color: #304f70;
+    font-size: clamp(1.65rem,5vw,2.25rem);
+    letter-spacing: -.035em;
+}
+.novena-page .saint-subtitle,
+.novena-page .saint-title,
+.novena-page .saint-feast {
+    color: var(--color-text-light);
+}
+.novena-page .saint-description {
+    max-width: 70ch;
+    line-height: 1.75;
+}
+.novena-page .saint-quote {
+    padding: 1.2rem 1.35rem;
+    border-left: 3px solid var(--adc-gold);
+    border-radius: 0 16px 16px 0;
+    background: #f7f4ed;
+}
+.novena-page .novena-actions {
+    padding: 1rem;
+    border: 1px solid rgba(104,136,173,.15);
+    border-radius: 18px;
+    background: #f5f8fb;
+}
+
+/* Lectura y oración: superficie cálida y tipografía descansada. */
+.prayer,
+.oracion,
+.novena-day,
+.day-content,
+.reading-content {
+    line-height: 1.8;
+}
+.novena-day,
+.day-content {
+    border-radius: 18px;
+}
+.novena-page button,
+.catalog-page button {
+    touch-action: manipulation;
+}
+
+/* Navegación inferior en sintonía con la cabecera. */
+.bottom-nav {
+    border-top-color: rgba(69,107,145,.14);
+    background: rgba(250,252,255,.94);
+    box-shadow: 0 -5px 22px rgba(39,67,96,.07);
+}
+.bottom-nav-item.active,
+.bottom-nav-item[aria-current="page"] {
+    background: #eaf1f8;
+    color: #345b80;
+}
+.bottom-nav-item.active .bottom-nav-icon {
+    color: #456f98;
+}
+
+/* Modo oscuro: conservar la identidad sin superficies pastel lavadas. */
+html[data-theme="oscuro"] body,
+body.dark {
+    --adc-section-bg: #26384a;
+    --adc-section-accent: #91aecb;
+}
+body.dark .header {
+    background: linear-gradient(115deg,#1d2c3b,#24374a);
+    border-bottom-color: rgba(203,213,225,.12);
+}
+body.dark .header-brand-name,
+body.dark .catalog-head h2,
+body.dark .library-hero .page-title,
+body.dark .novena-page > h2:first-of-type {
+    color: #dce9f5;
+}
+body.dark .header-brand-subtitle,
+body.dark .catalog-head p {
+    color: #a9bacb;
+}
+body.dark .header-brand .app-logo,
+body.dark .menu-logo {
+    background: #f7f9fc;
+}
+body.dark .menu-header,
+body.dark .library-hero,
+body.dark .library-today-card,
+body.dark .library-continuity-card,
+body.dark .catalog-head,
+body.dark .novena-page .novena-actions {
+    border-color: rgba(203,213,225,.13);
+    background: #223447;
+}
+body.dark .catalog-card {
+    border-color: rgba(203,213,225,.13);
+    background: #1d2b39;
+}
+body.dark .catalog-card-body strong {
+    color: #e1eaf3;
+}
+body.dark .catalog-section-chip {
+    background: #26394b;
+    color: #d4e0ec;
+}
+body.dark .catalog-section-chip.active {
+    background: var(--adc-section-accent);
+    color: #152536;
+}
+body.dark .bottom-nav {
+    background: rgba(25,38,51,.96);
+    border-top-color: rgba(203,213,225,.14);
+}
+body.dark .bottom-nav-item.active,
+body.dark .bottom-nav-item[aria-current="page"] {
+    background: #2a4055;
+    color: #dce9f5;
+}
+body.dark .novena-page .saint-quote {
+    background: #2b3540;
+}
+
+/* Responsive y accesibilidad. */
+@media (max-width: 600px) {
+    #view {
+        padding: .9rem .85rem 1.4rem;
+    }
+    .header-top {
+        min-height: 68px;
+    }
+    .header-brand .app-logo {
+        width: 40px;
+        height: 40px;
+        flex-basis: 40px;
+    }
+    .library-hero {
+        padding: 1.2rem;
+    }
+    .library-today-card {
+        grid-template-columns: 112px minmax(0,1fr);
+        gap: .9rem;
+    }
+    .library-today-image {
+        width: 112px;
+    }
+    .catalog-head {
+        padding: 1.1rem;
+    }
+    .catalog-card {
+        padding: .7rem;
+    }
+}
+@media (max-width: 360px) {
+    .header-brand-subtitle {
+        display: none;
+    }
+    .library-today-card {
+        grid-template-columns: 92px minmax(0,1fr);
+        gap: .7rem;
+    }
+    .library-today-image {
+        width: 92px;
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    .catalog-card,
+    .catalog-section-chip {
+        transition: none;
+    }
+}
