@@ -757,3 +757,137 @@ body.dark #view .home:has(.prayer) .prayer-title {
     .catalog-section-chip.active { font-size: .8rem; }
     #view .home:has(.prayer) .button-group { grid-template-columns: 1fr; }
 }
+
+
+/* ==========================================================
+   SISTEMA TIPOGRÁFICO Y FONDOS CONTEXTUALES — v2.2
+========================================================== */
+
+/*
+ * Escala editorial estable para toda la jornada:
+ * texto 16px, encabezados de sección 19px,
+ * título de jornada 24px y metadatos 14px.
+ * No depende del contenido opcional de cada novena.
+ */
+#view .home:has(.prayer),
+#view .novena-page {
+    --adc-reading-body-size: 1rem;
+    --adc-reading-section-size: 1.2rem;
+    --adc-reading-title-size: 1.5rem;
+    --adc-reading-meta-size: .875rem;
+    font-size: var(--adc-reading-body-size);
+    line-height: 1.7;
+}
+#view .home:has(.prayer) p,
+#view .home:has(.prayer) li,
+#view .home:has(.prayer) .prayer-content,
+#view .home:has(.prayer) .prayer-content p,
+#view .home:has(.prayer) .spiritual-companion,
+#view .home:has(.prayer) .spiritual-companion p,
+#view .home:has(.prayer) .author-writing-day,
+#view .home:has(.prayer) .author-writing-day p,
+#view .home:has(.prayer) .biblical-reading,
+#view .home:has(.prayer) .biblical-reading p,
+#view .home:has(.prayer) .featured-prayer,
+#view .home:has(.prayer) .featured-prayer p {
+    font-size: var(--adc-reading-body-size);
+    line-height: 1.72;
+}
+#view .home:has(.prayer) h2,
+#view .home:has(.prayer) h3,
+#view .home:has(.prayer) h4,
+#view .novena-page h3,
+#view .novena-page h4 {
+    font-size: var(--adc-reading-section-size);
+    line-height: 1.35;
+    margin-block: 0 .65rem;
+}
+#view .home:has(.prayer) > h3,
+#view .home:has(.prayer) > h2 {
+    font-size: var(--adc-reading-title-size);
+    line-height: 1.3;
+}
+#view .home:has(.prayer) .prayer-title,
+#view .home:has(.prayer) .spiritual-companion h3,
+#view .home:has(.prayer) .author-writing-day h3,
+#view .home:has(.prayer) .biblical-reading h3 {
+    font-size: var(--adc-reading-section-size);
+    line-height: 1.35;
+}
+#view .home:has(.prayer) small,
+#view .home:has(.prayer) .spiritual-companion-kicker,
+#view .home:has(.prayer) .spiritual-companion-source,
+#view .home:has(.prayer) .spiritual-companion-note,
+#view .home:has(.prayer) .author-writing-reference,
+#view .home:has(.prayer) .author-writing-attribution,
+#view .home:has(.prayer) .author-writing-note,
+#view .home:has(.prayer) .biblical-reading-instruction {
+    font-size: var(--adc-reading-meta-size);
+    line-height: 1.5;
+}
+#view .home:has(.prayer) > section,
+#view .home:has(.prayer) .prayer,
+#view .home:has(.prayer) .spiritual-companion,
+#view .home:has(.prayer) .author-writing-day,
+#view .home:has(.prayer) .biblical-reading,
+#view .home:has(.prayer) .common-prayers {
+    margin-block: .9rem;
+}
+#view .home:has(.prayer) .prayer,
+#view .home:has(.prayer) .spiritual-companion,
+#view .home:has(.prayer) .author-writing-day,
+#view .home:has(.prayer) .biblical-reading,
+#view .home:has(.prayer) .common-prayers {
+    padding: 1rem;
+}
+#view .home:has(.prayer) .divider {
+    margin-block: .85rem;
+}
+
+/* Fondo pastel contextual de la biblioteca y sus categorías.
+   Se aplica al lienzo, no a las tarjetas, para mantener su legibilidad. */
+body:has(#view .catalog-page) {
+    background: var(--adc-catalog-canvas, #f1f4f8);
+}
+body:has(#view .catalog-page:has(.catalog-section-chip[data-route="todos"].active)) {
+    --adc-catalog-canvas: #f1f4f8;
+}
+body:has(#view .catalog-page:has(.catalog-section-chip[data-route="santos"].active)) {
+    --adc-catalog-canvas: #edf2fa;
+}
+body:has(#view .catalog-page:has(.catalog-section-chip[data-route="beatos"].active)) {
+    --adc-catalog-canvas: #edf4ed;
+}
+body:has(#view .catalog-page:has(.catalog-section-chip[data-route="maria"].active)) {
+    --adc-catalog-canvas: #eaf4f8;
+}
+body:has(#view .catalog-page:has(.catalog-section-chip[data-route="devociones"].active)) {
+    --adc-catalog-canvas: #f2edf7;
+}
+body:has(#view .catalog-page:has(.catalog-section-chip[data-route="novenas"].active)) {
+    --adc-catalog-canvas: #f8f1e8;
+}
+#view:has(.catalog-page) {
+    background: transparent;
+    transition: background-color .25s ease;
+}
+
+/* El modo oscuro mantiene fondos profundos y evita los pasteles claros. */
+body.dark:has(#view .catalog-page),
+html[data-theme="oscuro"] body:has(#view .catalog-page) {
+    --adc-catalog-canvas: #1b2937;
+}
+body.dark #view .home:has(.prayer) .prayer,
+body.dark #view .home:has(.prayer) .spiritual-companion,
+body.dark #view .home:has(.prayer) .author-writing-day,
+body.dark #view .home:has(.prayer) .biblical-reading,
+body.dark #view .home:has(.prayer) .common-prayers {
+    color: #e1eaf3;
+}
+@media (max-width: 600px) {
+    #view .home:has(.prayer) {
+        --adc-reading-body-size: 1rem;
+        --adc-reading-section-size: 1.15rem;
+        --adc-reading-title-size: 1.4rem;
+    }
+}
