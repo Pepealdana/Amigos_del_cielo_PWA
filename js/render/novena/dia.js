@@ -51,7 +51,7 @@ function renderDia(
 
     return `
 
-        <section class="home" data-novena-category="${escaparHTML(String(novena.category || "Devociones").normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").toLowerCase())}">
+        <section class="home" data-novena-category="${escaparHTML(String(novena.category || "Devociones").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase())}">
 
             <div class="novena-context-nav">
                 <button
