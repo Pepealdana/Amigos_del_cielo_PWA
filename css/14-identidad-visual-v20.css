@@ -429,3 +429,135 @@ body.dark .novena-page .saint-quote {
         transition: none;
     }
 }
+
+
+/* Corrección de portada móvil: jerarquía visual aplicada al dashboard real. */
+.dashboard {
+    width: min(100%, 920px);
+    margin-inline: auto;
+    gap: clamp(1.25rem, 3vw, 2rem);
+}
+.saint-of-day {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: clamp(1.2rem, 4vw, 2.4rem) clamp(.9rem, 3vw, 1.8rem) 1.7rem;
+    border: 1px solid rgba(91, 125, 160, .16);
+    border-radius: 26px;
+    background: linear-gradient(155deg,#edf4fb 0%,#f8fafc 62%,#f4f0e8 100%);
+    box-shadow: 0 12px 34px rgba(39,67,96,.075);
+    text-align: center;
+}
+.saint-of-day .eyebrow {
+    margin: 0 0 1rem;
+    color: #6a7e92;
+    font-size: .78rem;
+    font-weight: 800;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+}
+.saint-of-day-image {
+    width: min(70vw, 340px);
+    aspect-ratio: 4 / 5;
+    max-height: 430px;
+    margin: 0 auto 1.2rem;
+    object-fit: cover;
+    object-position: center 18%;
+    border: 5px solid rgba(255,255,255,.9);
+    border-radius: 24px;
+    box-shadow: 0 10px 28px rgba(33,55,79,.18), 0 0 0 1px rgba(197,163,106,.4);
+}
+.saint-of-day h2 {
+    max-width: 18ch;
+    margin: .1rem 0 .4rem;
+    color: #304f70;
+    font-size: clamp(1.55rem,5vw,2.35rem);
+    line-height: 1.15;
+    letter-spacing: -.035em;
+}
+.saint-of-day-title {
+    margin: 0 0 .35rem;
+    color: #687d91;
+}
+.saint-of-day-feast {
+    margin: .35rem 0 .6rem;
+    color: #b18e5d;
+    font-weight: 750;
+}
+.saint-of-day .calendar-status {
+    margin: .5rem 0 1rem;
+    padding: .55rem .95rem;
+    border: 1px solid rgba(177,142,93,.18);
+    border-radius: 999px;
+    background: rgba(246,241,230,.9);
+    color: #405a73;
+    font-weight: 700;
+}
+.saint-of-day .btn-hero {
+    width: min(100%, 310px);
+    min-height: 58px;
+    border-radius: 999px;
+    box-shadow: 0 7px 18px rgba(41,71,101,.18);
+    font-size: 1.08rem;
+}
+.calendar-agenda,
+.continue-section,
+.home-search {
+    padding: 1.2rem;
+    border: 1px solid rgba(91,125,160,.14);
+    border-radius: 20px;
+    background: var(--color-surface);
+    box-shadow: var(--adc-shadow-soft);
+}
+.calendar-agenda h2,
+.continue-section > .section-kicker,
+.home-search > .section-kicker {
+    color: #3d5d7d;
+}
+.continue-card {
+    border-radius: 16px;
+    background: #f5f8fb;
+}
+.continue-image {
+    border: 3px solid #fff;
+    box-shadow: 0 4px 13px rgba(39,67,96,.12);
+}
+body.dark .saint-of-day {
+    border-color: rgba(203,213,225,.13);
+    background: linear-gradient(155deg,#223447,#1d2b39 65%,#302d29);
+}
+body.dark .saint-of-day h2,
+body.dark .calendar-agenda h2,
+body.dark .continue-section > .section-kicker,
+body.dark .home-search > .section-kicker {
+    color: #dce9f5;
+}
+body.dark .saint-of-day .eyebrow,
+body.dark .saint-of-day-title {
+    color: #a9bacb;
+}
+body.dark .saint-of-day .calendar-status {
+    border-color: rgba(203,213,225,.12);
+    background: #304254;
+    color: #e1eaf3;
+}
+body.dark .continue-card {
+    background: #26394b;
+}
+body.dark .header-brand .app-logo {
+    background: transparent;
+}
+@media (max-width: 600px) {
+    .dashboard { gap: 1rem; }
+    .saint-of-day {
+        padding: 1.2rem .8rem 1.35rem;
+        border-radius: 21px;
+    }
+    .saint-of-day-image {
+        width: min(72vw, 310px);
+        max-height: 390px;
+        margin-bottom: 1rem;
+        border-radius: 20px;
+    }
+}
