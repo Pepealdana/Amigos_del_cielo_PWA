@@ -793,7 +793,7 @@ function mostrarDevociones() {
 function mostrarRosario() {
     cerrarMenu();
     actualizarTituloPagina("Santo Rosario");
-    renderizar(renderRosario());
+    renderRosario();
 }
 
 function mostrarBiblioteca() {
