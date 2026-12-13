@@ -367,6 +367,7 @@ function registrarEventos() {
     registrarEvento("menu-maria", () => navegarDesdeMenu("maria"));
     registrarEvento("menu-novenas", () => navegarDesdeMenu("novenas"));
     registrarEvento("menu-devociones", () => navegarDesdeMenu("devociones"));
+    registrarEvento("menu-rosario", () => navegarDesdeMenu("rosario"));
     registrarEvento("menu-favoritas", () => navegarDesdeMenu("favoritas"));
     registrarEvento("menu-progreso", () => navegarDesdeMenu("progreso"));
 
