@@ -9,14 +9,14 @@ self.addEventListener("message", event => {
    SERVICE WORKER
 ========================================== */
 
-const CACHE_NAME = "amigos-del-cielo-v394";
+const CACHE_NAME = "amigos-del-cielo-v395";
 
 const APP_SHELL = [
     "./",
     "./index.html",
     "./manifest.json",
     "./css/09-experiencia-oracion.css",
-    "./css/10-navegacion-v19.css",
+    "./css/10-navegacion-v19.css?v=395",
     "./css/11-mobile-layout-fix.css?v=359",
     "./css/12-calendario-liturgico.css?v=365",
     "./css/13-escritos-espirituales.css?v=378",
@@ -278,7 +278,7 @@ const APP_SHELL = [
     "./assets/images/santos/santa_teresa_de_calcuta.webp",
     "./assets/images/santos/san_francisco_javier.webp",
     "./assets/images/santos/san_luis_gonzaga.webp",
-    "./assets/images/santos/santa_lucia_de_siracusa.webp",
+    "./assets/images/santos/santa_lucia_de_siracusa.webp?v=395",
     "./assets/images/santos/santa_cecilia.webp",
     "./assets/images/santos/santa_barbara.webp",
     "./assets/images/santos/san_roque.webp",
