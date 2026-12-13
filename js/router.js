@@ -13,6 +13,7 @@ const RUTAS_VALIDAS = new Set([
     "maria",
     "novenas",
     "devociones",
+    "rosario",
     "portada",
     "historia",
     "dia",
@@ -107,6 +108,12 @@ const router = {
             case "devociones":
 
                 mostrarDevociones();
+
+                break;
+
+            case "rosario":
+
+                mostrarRosario();
 
                 break;
 

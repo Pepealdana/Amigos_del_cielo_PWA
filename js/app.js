@@ -790,6 +790,12 @@ function mostrarDevociones() {
     mostrarCatalogoV2("devociones");
 }
 
+function mostrarRosario() {
+    cerrarMenu();
+    actualizarTituloPagina("Santo Rosario");
+    renderizar(renderRosario());
+}
+
 function mostrarBiblioteca() {
 
     cerrarMenu();

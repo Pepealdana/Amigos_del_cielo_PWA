@@ -1,0 +1,176 @@
+{
+  "title": "Santo Rosario",
+  "intro": "Contemplemos la vida de Jesús junto a María. Elige los misterios del día o comienza una oración guiada.",
+  "groups": [
+    {
+      "id": "gozosos",
+      "name": "Misterios gozosos",
+      "days": [
+        "lunes",
+        "sábado"
+      ],
+      "description": "La infancia de Jesús",
+      "mysteries": [
+        {
+          "title": "La Anunciación del ángel a María y la Encarnación del Hijo de Dios",
+          "reference": "Lucas 1, 26-27",
+          "scripture": "Al sexto mes el ángel Gabriel fue enviado por Dios a una ciudad de Galilea, llamada Nazaret, a una virgen desposada con un hombre llamado José, de la estirpe de David; el nombre de la virgen era María.",
+          "intention": "Pedimos por todas las madres que llevan un hijo en su seno y por todas las mujeres que desean dar la vida; por los matrimonios que esperan el don de un hijo y por quienes atraviesan dificultades para concebir. Que toda vida humana sea acogida, protegida y valorada como un don de Dios. Pedimos también por nuestros padres, que nos dieron la vida, y por las madres que han sufrido ante un embarazo difícil o una decisión dolorosa, para que encuentren misericordia, consuelo y acompañamiento. Por todos nosotros, para que, como María, sepamos escuchar la llamada de Dios y responder con confianza a aquello que Él nos pide en nuestra vida cotidiana."
+        },
+        {
+          "title": "La Visitación de María Santísima a su prima santa Isabel",
+          "reference": "Lucas 1, 39-42",
+          "scripture": "En aquellos días María se puso en camino y fue aprisa a la región montañosa, a una ciudad de Judá; entró en casa de Zacarías y saludó a Isabel. Y sucedió que, en cuanto Isabel oyó el saludo de María, saltó de gozo el niño en su seno, e Isabel quedó llena de Espíritu Santo; y exclamando a voz en grito, dijo: «Bendita tú entre las mujeres y bendito el fruto de tu seno».",
+          "intention": "Pedimos por quienes viven solos, por los enfermos, los ancianos, los agonizantes, los presos, los pobres y por todos aquellos que sufren en el alma o en el cuerpo. Que, siguiendo el ejemplo de María, sepamos acercarnos a quienes necesitan una palabra, una visita, una ayuda o simplemente nuestra compañía. Pedimos especialmente por quienes atraviesan momentos de tristeza, angustia o desánimo, para que encuentren personas que los acompañen y les devuelvan la esperanza. Y damos gracias a Dios por las personas que cada día salen a nuestro encuentro y son para nosotros presencia, consuelo y alegría."
+        },
+        {
+          "title": "El nacimiento de Jesús en Belén",
+          "reference": "Lucas 2, 1-7",
+          "scripture": "Sucedió que por aquellos días salió un edicto de César Augusto ordenando que se empadronase todo el mundo. Este primer empadronamiento tuvo lugar siendo Cirino gobernador de Siria. Iban todos a empadronarse, cada uno a su ciudad. Subió también José desde Galilea, de la ciudad de Nazaret, a Judea, a la ciudad de David, que se llama Belén, por ser él de la casa y familia de David, para empadronarse con María, su esposa, que estaba encinta. Y sucedió que, mientras ellos estaban allí, se le cumplieron los días del alumbramiento, y dio a luz a su hijo primogénito, le envolvió en pañales y le acostó en un pesebre, porque no tenían sitio en el alojamiento.",
+          "intention": "Pedimos por todas las familias que deben abandonar su hogar a causa de la guerra, la violencia, la pobreza o la falta de oportunidades; por la Iglesia perseguida, por los migrantes, refugiados y desplazados, para que encuentren un lugar seguro donde vivir y personas que los reciban con solidaridad. Pedimos por los niños que nacen en medio de la pobreza, la enfermedad o la dificultad, y por todas las familias que esperan un hijo. Por los pueblos que padecen la guerra y por sus víctimas, para que llegue pronto la paz. Que nunca permanezcamos indiferentes ante quien, como María y José, busca un lugar donde ser acogido."
+        },
+        {
+          "title": "La presentación del niño Jesús en el templo",
+          "reference": "Lucas 2, 21-24",
+          "scripture": "Cuando se cumplieron los ocho días para circuncidarle, se le dio el nombre de Jesús, como lo había llamado el ángel antes de ser concebido en el seno. Cuando se cumplieron los días de la purificación de ellos, según la Ley de Moisés, llevaron a Jesús a Jerusalén para presentarle al Señor, como está escrito en la Ley del Señor: Todo varón primogénito será consagrado al Señor y para ofrecer en sacrificio un par de tórtolas o dos pichones, conforme a lo que se dice en la Ley del Señor.",
+          "intention": "Pedimos por todas las familias, para que Cristo sea el centro y el corazón de cada hogar. Por los padres y madres, para que sepan acompañar a sus hijos, educarlos con amor y enseñarles a descubrir a Dios en sus vidas. Por los niños y jóvenes, especialmente por quienes sufren, se sienten solos o buscan un camino para su futuro. Por quienes se preparan para formar una familia y por los matrimonios que atraviesan dificultades. Pedimos también por las personas mayores y por quienes han fallecido, y por quienes tienen responsabilidades de gobierno, para que trabajen por la paz, la justicia, el bien común y la defensa de la vida."
+        },
+        {
+          "title": "El niño Jesús perdido y hallado en el templo",
+          "reference": "Lucas 2, 41-47",
+          "scripture": "Sus padres iban todos los años a Jerusalén a la fiesta de la Pascua. Cuando tuvo doce años, subieron ellos como de costumbre a la fiesta y, al volverse, pasados los días, el niño Jesús se quedó en Jerusalén, sin saberlo sus padres. Y sucedió que al cabo de tres días, le encontraron en el Templo sentado en medio de los maestros, escuchándoles y preguntándoles; todos los que le oían, estaban estupefactos por su inteligencia y sus respuestas.",
+          "intention": "Pedimos por los padres que sufren cuando sus hijos se alejan de ellos o toman caminos que les hacen daño; por los jóvenes que se encuentran confundidos, buscan su lugar en el mundo o se han alejado de Dios. Pedimos por quienes han perdido el sentido de su vida y por todos aquellos que buscan respuestas y necesitan encontrar nuevamente el camino hacia Dios. Que, como María y José, sepamos buscar a Jesús con perseverancia y que nunca nos cansemos de buscarlo. Pedimos también por los sacerdotes, religiosos y religiosas, por las vocaciones y por todos quienes nos ayudan a conocer y encontrar a Cristo."
+        }
+      ]
+    },
+    {
+      "id": "dolorosos",
+      "name": "Misterios dolorosos",
+      "days": [
+        "martes",
+        "viernes"
+      ],
+      "description": "La pasión y muerte de Jesús",
+      "mysteries": [
+        {
+          "title": "La oración de Jesús en el huerto de Getsemaní",
+          "reference": "Mateo 26, 36-39",
+          "scripture": "Entonces Jesús fue con ellos a un huerto, llamado Getsemaní, y dijo a sus discípulos: «Sentaos aquí mientras voy a orar». Y tomando consigo a Pedro y a los dos hijos de Zebedeo, comenzó a sentir tristeza y angustia. Entonces les dijo: «Mi alma está triste hasta el punto de morir; quedaos aquí y velad conmigo». Y adelantándose un poco, cayó rostro en tierra, y suplicaba así: «Padre mío, si es posible, que pase de mí esta copa, pero no sea como yo quiero, sino como quieras tú».",
+          "intention": "Pedimos por todas las personas que viven momentos de angustia, miedo o profunda soledad; por quienes padecen enfermedades graves, por los hospitalizados y por quienes los cuidan; por quienes están perdiendo poco a poco su independencia y por quienes sienten que nadie se acuerda de ellos. Pedimos especialmente por quienes atraviesan una noche de dolor y no encuentran respuesta a sus sufrimientos. Que, al contemplar a Jesús en Getsemaní, aprendamos también nosotros a poner nuestras preocupaciones en manos del Padre y a acompañar a quienes sufren."
+        },
+        {
+          "title": "La flagelación de Jesús atado a la columna",
+          "reference": "Mateo 27, 26",
+          "scripture": "Pilato puso en libertad a Barrabás; y a Jesús, después de haberlo hecho azotar, lo entregó para que fuera crucificado.",
+          "intention": "Pedimos por todas las personas que sufren violencia física o psicológica, por quienes son perseguidos por su fe, por quienes son víctimas de abuso, maltrato o explotación y por quienes viven en lugares donde no se respeta su dignidad. Pedimos por los refugiados, exiliados y desplazados que han tenido que abandonar sus hogares para proteger sus vidas. Que el Señor conceda fortaleza a quienes sufren, convierta el corazón de quienes hacen daño y nos enseñe a no ser indiferentes ante el sufrimiento de los demás."
+        },
+        {
+          "title": "La coronación de espinas",
+          "reference": "Mateo 27, 27-29",
+          "scripture": "Entonces los soldados del procurador llevaron consigo a Jesús al pretorio y reunieron alrededor de él a toda la cohorte. Lo desnudaron y le echaron encima un manto de púrpura y, trenzando una corona de espinas, se la pusieron sobre la cabeza, y en su mano derecha una caña, y doblando la rodilla delante de él, le hacían burla diciendo: «Salve, Rey de los judíos».",
+          "intention": "Pedimos por quienes son humillados, rechazados, discriminados o víctimas de acoso y burlas; por los niños y jóvenes que sufren acoso escolar, por quienes son despreciados por su apariencia, condición social, discapacidad o manera de ser. Pedimos por quienes han sido condenados injustamente y por quienes se encuentran privados de la libertad. Por quienes tienen la responsabilidad de impartir justicia, para que actúen siempre con verdad, prudencia y respeto por la dignidad de cada persona. Que aprendamos a reconocer a Cristo en aquellos a quienes otros humillan o desprecian."
+        },
+        {
+          "title": "Jesús con la cruz a cuestas, camino del Calvario",
+          "reference": "Marcos 15, 21-22",
+          "scripture": "Y obligaron a uno que pasaba, a Simón de Cirene, que volvía del campo, el padre de Alejandro y de Rufo, a que llevara su cruz. Lo condujeron al lugar del Gólgota, que quiere decir de la «Calavera».",
+          "intention": "Pedimos por quienes llevan una cruz pesada en su vida: por los enfermos, las personas con discapacidad, quienes sufren enfermedades graves, quienes enfrentan dificultades económicas, familiares o laborales y por todos aquellos que se sienten agotados por sus responsabilidades. Pedimos también por quienes acompañan y cuidan a personas enfermas o dependientes. Que sepamos, como Simón de Cirene, detenernos ante el sufrimiento de los demás y ayudarles a llevar su carga. Señor, enséñanos a no pasar de largo ante quien necesita nuestra ayuda."
+        },
+        {
+          "title": "La crucifixión y muerte de Jesús",
+          "reference": "Lucas 23, 33-46",
+          "scripture": "Llegados al lugar llamado «La Calavera», le crucificaron allí a él y a los dos malhechores, uno a la derecha y otro a la izquierda. Jesús decía: «Padre, perdónales, porque no saben lo que hacen». Era ya eso de mediodía cuando, al eclipsarse el sol, hubo oscuridad sobre toda la tierra hasta la media tarde. El velo del Santuario se rasgó por medio y Jesús, dando un fuerte grito dijo: «Padre, en tus manos pongo mi espíritu» y, dicho esto, expiró.",
+          "intention": "Pedimos por quienes tienen dificultad para perdonar y por quienes necesitan pedir perdón; por las familias divididas por heridas, resentimientos o conflictos que parecen no tener solución. Pedimos por quienes han perdido el sentido del bien y del mal, para que encuentren nuevamente el camino de la verdad y del amor. Encomendamos a todos nuestros difuntos, especialmente a quienes murieron en medio del dolor, la violencia o la soledad. Que, contemplando a Jesús que entrega su vida y dice: «Padre, en tus manos pongo mi espíritu», aprendamos a confiar en Dios y mantengamos viva la esperanza de la vida eterna."
+        }
+      ]
+    },
+    {
+      "id": "gloriosos",
+      "name": "Misterios gloriosos",
+      "days": [
+        "miércoles",
+        "domingo"
+      ],
+      "description": "La Resurrección y la gloria de Cristo y de María",
+      "mysteries": [
+        {
+          "title": "La Resurrección de Jesús",
+          "reference": "Lucas 24, 1-6",
+          "scripture": "El primer día de la semana, muy de mañana, fueron al sepulcro llevando los aromas que habían preparado. Pero encontraron que la piedra había sido retirada del sepulcro, y entraron, pero no hallaron el cuerpo del Señor Jesús. No sabían qué pensar de esto, cuando se presentaron ante ellas dos hombres con vestidos resplandecientes. Ellas, despavoridas, miraban al suelo, y ellos les dijeron: «¿Por qué buscáis entre los muertos al que está vivo? No está aquí, ha resucitado».",
+          "intention": "Pedimos por todos los bautizados, para que anunciemos con nuestra vida que Cristo está vivo y para que nuestra fe no se quede solamente en palabras. Pedimos por quienes viven en la tristeza, la desesperación o la oscuridad de la soledad; por quienes atraviesan un duelo y por las madres y padres que sufren por sus hijos. Encomendamos también a nuestros fieles difuntos, especialmente a quienes fallecieron a causa de la guerra, la violencia o enfermedades dolorosas. Que la esperanza de la Resurrección ilumine nuestras dificultades y nos ayude a descubrir que, incluso en los momentos más oscuros, Dios puede abrir un camino de vida."
+        },
+        {
+          "title": "La Ascensión de nuestro Señor Jesucristo al cielo",
+          "reference": "Marcos 16, 19",
+          "scripture": "El Señor Jesús, después de hablarles, ascendió al cielo y se sentó a la derecha de Dios.",
+          "intention": "Pedimos por la Iglesia, por los misioneros, sacerdotes, religiosos, religiosas, catequistas y por todos los cristianos llamados a anunciar el Evangelio con sus palabras y con sus obras. Pedimos por nuestras parroquias, comunidades y familias, para que sean lugares donde las personas puedan encontrarse con Dios. Que sepamos llevar la fe a nuestro trabajo, nuestros estudios, nuestras relaciones y nuestras decisiones cotidianas. Y que aprendamos a mirar al cielo sin olvidar las responsabilidades que tenemos aquí en la tierra."
+        },
+        {
+          "title": "La venida del Espíritu Santo sobre la santísima Virgen y los apóstoles",
+          "reference": "Hechos de los Apóstoles 2, 1-4",
+          "scripture": "Al llegar el día de Pentecostés, estaban todos reunidos en un mismo lugar. De repente vino del cielo un ruido como el de una ráfaga de viento impetuoso, que llenó toda la casa en la que se encontraban. Se les aparecieron unas lenguas como de fuego que se repartieron y se posaron sobre cada uno de ellos; quedaron todos llenos del Espíritu Santo y se pusieron a hablar en otras lenguas, según el Espíritu les concedía expresarse.",
+          "intention": "Pedimos por la unidad de los cristianos y por nuestras comunidades, para que sepamos superar las divisiones, los prejuicios y las diferencias que nos separan. Pedimos por quienes tienen dificultades para comunicarse, por las familias enfrentadas y por las personas que no encuentran palabras para expresar lo que sienten. Por los cristianos perseguidos que arriesgan su vida dando testimonio de su fe. Que el Espíritu Santo nos conceda sabiduría para hablar, humildad para escuchar y valentía para anunciar el Evangelio. Que seamos dóciles a sus inspiraciones y sepamos reconocer su acción en nuestra vida."
+        },
+        {
+          "title": "La Asunción de la santísima Virgen en cuerpo y alma al cielo",
+          "reference": "Lucas 1, 48-49",
+          "scripture": "Todas las generaciones me llamarán bienaventurada porque el Señor ha hecho obras grandes en mí.",
+          "intention": "Pedimos por nuestras familias, para que sepamos reconocer las obras de Dios en nuestra vida y agradecer los dones que recibimos cada día. Pedimos por las madres, especialmente por aquellas que han dedicado su vida al cuidado de sus hijos y familias; por los sacerdotes, religiosos y religiosas y por quienes sirven a los demás en hospitales, hogares y comunidades. Pedimos por quienes sienten que su vida ha perdido valor o sentido, para que descubran que cada persona tiene una dignidad y una misión ante Dios. Santa María, ayúdanos a reconocer con humildad las bendiciones recibidas y a compartirlas con los demás."
+        },
+        {
+          "title": "La coronación de la santísima Virgen como Reina del cielo y de la tierra",
+          "reference": "Apocalipsis 12, 1",
+          "scripture": "Una gran señal apareció en el cielo: una mujer, vestida de sol, con la luna bajo sus pies, y una corona de doce estrellas sobre su cabeza.",
+          "intention": "Pedimos por la paz y la reconciliación entre las naciones, por quienes gobiernan nuestros pueblos y por quienes tienen responsabilidades de autoridad, para que busquen siempre el bien común, la justicia y la dignidad de cada persona. Pedimos por las familias que viven enfrentamientos y divisiones, para que encuentren caminos de reconciliación. Por los enfermos, especialmente quienes se encuentran hospitalizados o atraviesan enfermedades graves, y por quienes los acompañan y cuidan. Santa María, Reina de la paz, intercede por nosotros y enséñanos a llevar a nuestros hogares y comunidades la paz que viene de Cristo."
+        }
+      ]
+    },
+    {
+      "id": "luminosos",
+      "name": "Misterios luminosos",
+      "days": [
+        "jueves"
+      ],
+      "description": "La vida pública y la misión de Jesús",
+      "mysteries": [
+        {
+          "title": "El bautismo de Jesús en el Jordán",
+          "reference": "Mateo 3, 16-17",
+          "scripture": "Bautizado Jesús, salió luego del agua; y en esto se abrieron los cielos y vio al Espíritu de Dios que bajaba en forma de paloma y venía sobre él. Y una voz que salía de los cielos decía: «Este es mi Hijo amado, en quien me complazco».",
+          "intention": "Pedimos por todos los bautizados, para que recordemos que somos hijos amados de Dios y vivamos de acuerdo con esa dignidad. Pedimos por los padres y padrinos que tienen la responsabilidad de acompañar a los niños en su camino de fe y por quienes se preparan para recibir el Bautismo. Por los niños, adolescentes y jóvenes que necesitan descubrir que su vida tiene valor y que son amados por Dios. Pedimos también por quienes se sienten rechazados, solos o sin valor, para que encuentren personas que les recuerden su dignidad y los ayuden a descubrir el amor de Dios."
+        },
+        {
+          "title": "La autorrevelación de Jesús en las bodas de Caná",
+          "reference": "Juan 2, 1-5",
+          "scripture": "Tres días después se celebraba una boda en Caná de Galilea y estaba allí la madre de Jesús. Fue invitado también a la boda Jesús con sus discípulos. Y, como faltara vino, porque se había acabado el vino de la boda, le dice a Jesús su madre: «No tienen vino». Jesús le responde: «¿Qué tengo yo contigo, mujer? Todavía no ha llegado mi hora». Dice su madre a los sirvientes: «Haced lo que él os diga».",
+          "intention": "Pedimos por los novios y por quienes sienten la llamada a formar una familia; por los matrimonios, para que su amor crezca tanto en los momentos de alegría como en las dificultades. Pedimos por las familias que atraviesan problemas económicos, enfermedades, conflictos o cualquier otra situación que amenace su unidad. Por los matrimonios separados, para que encuentren caminos de diálogo, reconciliación y, cuando sea posible, restauración. Que aprendamos de María a estar atentos a las necesidades de quienes nos rodean y, como ella, sepamos poner nuestras preocupaciones en las manos de Jesús y confiar en su palabra."
+        },
+        {
+          "title": "El llamado a la conversión y el anuncio del Reino de Dios",
+          "reference": "Marcos 1, 15",
+          "scripture": "El tiempo se ha cumplido y el Reino de Dios está cerca; convertíos y creed en el Evangelio.",
+          "intention": "Pedimos por quienes necesitan un cambio profundo en su vida y por todos nosotros, para que tengamos la humildad de reconocer nuestros errores y volver nuestro corazón hacia Dios. Pedimos por quienes viven atrapados en adicciones, violencia, resentimiento o cualquier situación que les impida vivir en libertad. Por los pueblos que padecen la guerra y por las víctimas y responsables de la violencia, para que haya conversión y se abran caminos de paz y reconciliación. Pedimos también por los cristianos perseguidos por su fe y por todos los que anuncian el Evangelio en lugares donde hacerlo implica grandes dificultades."
+        },
+        {
+          "title": "La Transfiguración del Señor",
+          "reference": "Mateo 17, 1-2",
+          "scripture": "Seis días después, Jesús tomó consigo a Pedro, a Santiago y a su hermano Juan, y los llevó aparte, a un monte alto. Y se transfiguró delante de ellos: su rostro se puso brillante como el sol y sus vestidos se volvieron blancos como la luz.",
+          "intention": "Pedimos por quienes viven momentos de oscuridad, tristeza, enfermedad o incertidumbre; por los enfermos, agonizantes, presos, pobres y por quienes sufren en el alma o en el cuerpo. Por quienes han perdido la esperanza, dudan de su fe o buscan un sentido para su vida. Que la luz de Cristo ilumine sus corazones y les muestre un camino de esperanza. Pedimos también por quienes acompañan a los que sufren, para que sean para ellos luz y consuelo."
+        },
+        {
+          "title": "La institución de la Eucaristía",
+          "reference": "Mateo 26, 26",
+          "scripture": "Mientras estaban comiendo, tomó Jesús pan y lo bendijo, lo partió y, dándoselo a sus discípulos, dijo: «Tomad, comed, éste es mi cuerpo».",
+          "intention": "Pedimos por quienes participan en la Eucaristía, para que al recibir a Cristo aprendamos a entregarnos a los demás con amor. Por quienes necesitan perdonar o pedir perdón y por las familias enfrentadas. Por nuestros sacerdotes, religiosos y religiosas, y por las vocaciones a la vida consagrada. Por quienes gobiernan, para que trabajen por la paz, la justicia y el bien común. Que la Eucaristía nos ayude a construir comunidades donde nadie se sienta solo, olvidado o excluido."
+        }
+      ]
+    }
+  ],
+  "prayers": {
+    "hail": "Dios te salve, María, llena eres de gracia; el Señor es contigo. Bendita tú eres entre todas las mujeres, y bendito es el fruto de tu vientre, Jesús. Santa María, Madre de Dios, ruega por nosotros, pecadores, ahora y en la hora de nuestra muerte. Amén.",
+    "ourFather": "Padre nuestro, que estás en el cielo, santificado sea tu Nombre; venga a nosotros tu reino; hágase tu voluntad en la tierra como en el cielo. Danos hoy nuestro pan de cada día; perdona nuestras ofensas, como también nosotros perdonamos a los que nos ofenden; no nos dejes caer en la tentación y líbranos del mal. Amén.",
+    "glory": "Gloria al Padre, y al Hijo, y al Espíritu Santo. Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.",
+    "creed": "Creo en Dios, Padre todopoderoso, creador del cielo y de la tierra. Creo en Jesucristo, su único Hijo, nuestro Señor, que fue concebido por obra y gracia del Espíritu Santo, nació de santa María Virgen, padeció bajo el poder de Poncio Pilato, fue crucificado, muerto y sepultado, descendió a los infiernos, al tercer día resucitó de entre los muertos, subió a los cielos y está sentado a la derecha de Dios, Padre todopoderoso. Desde allí ha de venir a juzgar a vivos y muertos. Creo en el Espíritu Santo, la santa Iglesia católica, la comunión de los santos, el perdón de los pecados, la resurrección de la carne y la vida eterna. Amén.",
+    "salve": "Dios te salve, Reina y Madre de misericordia, vida, dulzura y esperanza nuestra; Dios te salve. A ti llamamos los desterrados hijos de Eva; a ti suspiramos, gimiendo y llorando en este valle de lágrimas. Ea, pues, Señora, abogada nuestra, vuelve a nosotros esos tus ojos misericordiosos; y después de este destierro, muéstranos a Jesús, fruto bendito de tu vientre. ¡Oh clemente, oh piadosa, oh dulce Virgen María! Ruega por nosotros, santa Madre de Dios, para que seamos dignos de alcanzar las promesas de nuestro Señor Jesucristo. Amén."
+  }
+}
