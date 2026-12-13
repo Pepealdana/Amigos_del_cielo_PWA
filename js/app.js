@@ -370,6 +370,10 @@ function registrarEventos() {
     registrarEvento("menu-favoritas", () => navegarDesdeMenu("favoritas"));
     registrarEvento("menu-progreso", () => navegarDesdeMenu("progreso"));
 
+    ["novenas", "seguimiento", "comunidad", "aplicacion"].forEach(grupo => {
+        registrarEvento("menu-toggle-" + grupo, () => alternarGrupoMenu(grupo));
+    });
+
     registrarEvento(
 
         "menu-camino",
@@ -492,6 +496,17 @@ function registrarEvento(
 /* ==========================================
    MENÚ LATERAL
 ========================================== */
+
+function alternarGrupoMenu(grupo) {
+    const boton = document.getElementById("menu-toggle-" + grupo);
+    const panel = document.getElementById("menu-panel-" + grupo);
+    if (!boton || !panel) return;
+
+    const abrir = boton.getAttribute("aria-expanded") !== "true";
+    boton.setAttribute("aria-expanded", String(abrir));
+    panel.hidden = !abrir;
+    boton.classList.toggle("is-expanded", abrir);
+}
 
 function navegarDesdeMenu(ruta) {
     cerrarMenu();
