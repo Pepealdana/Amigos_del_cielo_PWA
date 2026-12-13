@@ -7,7 +7,7 @@
  function fresh(){return {groupId:null,mysteryIndex:0,decadeCount:0,mode:"guided",startedAt:new Date().toISOString(),updatedAt:new Date().toISOString(),completed:[]}}
  window.RosarioService={
   get(){return read()||fresh()},
-  start(groupId,mode){const old=read();const data=old&&old.groupId===groupId?old:fresh();data.groupId=groupId;data.mode=mode||"guided";data.updatedAt=new Date().toISOString();write(data);return data},
+  start(groupId,mode){const old=read();const data=old&&old.groupId===groupId&&!old.finishedAt?old:fresh();data.groupId=groupId;data.mode=mode||"guided";data.updatedAt=new Date().toISOString();write(data);return data},
   setMode(mode){const d=this.get();d.mode=mode;d.updatedAt=new Date().toISOString();write(d);return d},
   setCount(count){const d=this.get();d.decadeCount=Math.max(0,Math.min(10,Number(count)||0));d.updatedAt=new Date().toISOString();write(d);return d},
   setMystery(index){const d=this.get();const next=Math.max(0,Math.min(4,Number(index)||0));if(d.mysteryIndex!==next)d.decadeCount=0;d.mysteryIndex=next;d.updatedAt=new Date().toISOString();write(d);return d},
