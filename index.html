@@ -146,88 +146,61 @@
 
         </div>
 
-        <div class="menu-group">
-
-            <button id="menu-inicio" type="button" data-menu-route="inicio">
-                Inicio
-            </button>
-
+        <div class="menu-group menu-home-group">
+            <button id="menu-inicio" type="button" data-menu-route="inicio">Inicio</button>
         </div>
 
-        <div class="menu-group">
+        <section class="menu-accordion-group">
+            <button class="menu-accordion-trigger" id="menu-toggle-novenas" type="button" aria-expanded="false" aria-controls="menu-panel-novenas">
+                <span>Novenas y biblioteca</span><span class="menu-chevron" aria-hidden="true">⌄</span>
+            </button>
+            <div class="menu-accordion-panel" id="menu-panel-novenas" hidden>
+                <button id="menu-biblioteca" type="button" data-menu-route="biblioteca">Biblioteca</button>
+                <button id="menu-santos" type="button" data-menu-route="santos">Santos</button>
+                <button id="menu-beatos" type="button" data-menu-route="beatos">Beatos</button>
+                <button id="menu-maria" type="button" data-menu-route="maria">Advocaciones marianas</button>
+                <button id="menu-novenas" type="button" data-menu-route="novenas">Novenas</button>
+                <button id="menu-devociones" type="button" data-menu-route="devociones">Devociones</button>
+            </div>
+        </section>
 
-            <p class="menu-group-title">Explorar</p>
+        <section class="menu-accordion-group">
+            <button class="menu-accordion-trigger" id="menu-toggle-seguimiento" type="button" aria-expanded="false" aria-controls="menu-panel-seguimiento">
+                <span>Seguimiento</span><span class="menu-chevron" aria-hidden="true">⌄</span>
+            </button>
+            <div class="menu-accordion-panel" id="menu-panel-seguimiento" hidden>
+                <button id="menu-favoritas" type="button" data-menu-route="favoritas">Mis favoritos</button>
+                <button id="menu-progreso" type="button" data-menu-route="progreso">Progreso de novenas</button>
+            </div>
+        </section>
 
-            <button id="menu-biblioteca" type="button" data-menu-route="biblioteca">
-                Biblioteca
+        <section class="menu-accordion-group">
+            <button class="menu-accordion-trigger" id="menu-toggle-comunidad" type="button" aria-expanded="false" aria-controls="menu-panel-comunidad">
+                <span>Comunidad</span><span class="menu-chevron" aria-hidden="true">⌄</span>
             </button>
-            <button id="menu-santos" type="button" data-menu-route="santos">
-                Santos
-            </button>
-            <button id="menu-beatos" type="button" data-menu-route="beatos">
-                Beatos
-            </button>
-            <button id="menu-maria" type="button" data-menu-route="maria">
-                Advocaciones marianas
-            </button>
-            <button id="menu-novenas" type="button" data-menu-route="novenas">
-                Novenas
-            </button>
-            <button id="menu-devociones" type="button" data-menu-route="devociones">
-                Devociones
-            </button>
-            <button id="menu-rosario" type="button" data-menu-route="rosario">
-                Santo Rosario
-            </button>
+            <div class="menu-accordion-panel" id="menu-panel-comunidad" hidden>
+                <button id="menu-participa" type="button">Participa</button>
+                <button id="menu-compartir" type="button">Compartir Amigos del Cielo</button>
+            </div>
+        </section>
 
+        <div class="menu-group menu-direct-group">
+            <button id="menu-camino" type="button" data-menu-route="camino">Mi camino</button>
+            <button id="menu-rosario" type="button" data-menu-route="rosario">Santo Rosario</button>
         </div>
 
-        <div class="menu-group">
-
-            <p class="menu-group-title">SEGUIMIENTO</p>
-
-            <button id="menu-camino" type="button" data-menu-route="camino">
-                Mi camino
+        <section class="menu-accordion-group">
+            <button class="menu-accordion-trigger" id="menu-toggle-aplicacion" type="button" aria-expanded="false" aria-controls="menu-panel-aplicacion">
+                <span>Aplicación</span><span class="menu-chevron" aria-hidden="true">⌄</span>
             </button>
-            <button id="menu-favoritas" type="button" data-menu-route="favoritas">
-                Mis favoritos
-            </button>
-            <button id="menu-progreso" type="button" data-menu-route="progreso">
-                Progreso de novenas
-            </button>
+            <div class="menu-accordion-panel" id="menu-panel-aplicacion" hidden>
+                <button id="menu-configuracion" type="button">Configuración</button>
+                <button id="menu-instalar" type="button" hidden>Instalar aplicación</button>
+            </div>
+        </section>
 
-        </div>
-
-        <div class="menu-group">
-
-            <p class="menu-group-title">Comunidad</p>
-
-            <button id="menu-participa" type="button">
-                Participa
-            </button>
-
-            <button id="menu-compartir" type="button">
-                Compartir Amigos del Cielo
-            </button>
-
-        </div>
-
-        <div class="menu-group menu-group-last">
-
-            <p class="menu-group-title">Aplicación</p>
-
-            <button id="menu-configuracion" type="button">
-                Configuración
-            </button>
-
-            <button id="menu-instalar" type="button" hidden>
-                Instalar aplicación
-            </button>
-
-            <button id="menu-acerca" type="button">
-                Acerca de
-            </button>
-
+        <div class="menu-group menu-direct-group">
+            <button id="menu-acerca" type="button">Acerca de</button>
         </div>
 
     </nav>
