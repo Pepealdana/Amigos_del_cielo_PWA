@@ -135,3 +135,81 @@ body.dark .side-menu .menu-group button.is-current {
     background: rgba(127, 178, 214, .15);
     color: #c4e2f5;
 }
+
+
+/* Menú lateral compacto: categorías desplegables */
+.side-menu .menu-accordion-group {
+    display: flex;
+    flex-direction: column;
+    gap: .2rem;
+    margin: .08rem 0;
+}
+.side-menu .menu-accordion-trigger {
+    width: 100%;
+    min-height: 46px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: .75rem;
+    padding: .72rem .9rem;
+    border: 1px solid rgba(44, 74, 107, .10);
+    border-radius: 13px;
+    background: #f4f7fb;
+    color: var(--color-primary);
+    font-weight: 700;
+    text-align: left;
+}
+.side-menu .menu-accordion-trigger:active {
+    transform: none;
+}
+.side-menu .menu-chevron {
+    display: inline-block;
+    transition: transform .22s ease;
+    font-size: 1.1rem;
+}
+.side-menu .menu-accordion-trigger.is-expanded .menu-chevron {
+    transform: rotate(180deg);
+}
+.side-menu .menu-accordion-panel {
+    display: flex;
+    flex-direction: column;
+    gap: .18rem;
+    padding: .25rem 0 .3rem .55rem;
+    animation: menuPanelReveal .2s ease both;
+}
+.side-menu .menu-accordion-panel[hidden] {
+    display: none;
+}
+.side-menu .menu-accordion-panel button,
+.side-menu .menu-direct-group button,
+.side-menu .menu-home-group button {
+    width: 100%;
+    min-height: 42px;
+    padding: .55rem .85rem;
+    border-radius: 11px;
+    background: transparent;
+    color: var(--color-text);
+    text-align: left;
+    font-weight: 500;
+}
+.side-menu .menu-accordion-panel button.is-current,
+.side-menu .menu-direct-group button.is-current,
+.side-menu .menu-home-group button.is-current {
+    background: rgba(127, 178, 214, .20);
+    color: var(--color-primary);
+    font-weight: 750;
+    box-shadow: inset 3px 0 0 var(--color-accent);
+}
+.side-menu .menu-direct-group {
+    display: flex;
+    flex-direction: column;
+    gap: .15rem;
+}
+@keyframes menuPanelReveal {
+    from { opacity: 0; transform: translateY(-4px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+@media (prefers-reduced-motion: reduce) {
+    .side-menu .menu-accordion-panel { animation: none; }
+    .side-menu .menu-chevron { transition: none; }
+}
