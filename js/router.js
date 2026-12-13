@@ -420,6 +420,22 @@ function obtenerRutaNavegacionPrincipal(ruta) {
 }
 
 function actualizarNavegacionInferior(ruta) {
+    const grupoPorRuta = {
+        biblioteca: "novenas", todos: "novenas", santos: "novenas",
+        beatos: "novenas", maria: "novenas", novenas: "novenas",
+        devociones: "novenas", favoritas: "seguimiento", progreso: "seguimiento"
+    };
+    const grupoActivo = grupoPorRuta[ruta];
+    document.querySelectorAll(".menu-accordion-group").forEach(grupo => {
+        const boton = grupo.querySelector(".menu-accordion-trigger");
+        const panel = grupo.querySelector(".menu-accordion-panel");
+        if (!boton || !panel) return;
+        const coincide = boton.id === (grupoActivo ? "menu-toggle-" + grupoActivo : "");
+        boton.setAttribute("aria-expanded", String(coincide));
+        boton.classList.toggle("is-expanded", coincide);
+        panel.hidden = !coincide;
+    });
+
     const rutaPrincipal = obtenerRutaNavegacionPrincipal(ruta);
 
     document.querySelectorAll(".bottom-nav-item").forEach(boton => {
