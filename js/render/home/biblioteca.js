@@ -440,22 +440,48 @@ function renderExploradorBiblioteca() {
         ? "Elige una virtud"
         : "¿Qué estás viviendo?";
 
-    const seleccion = obtenerDefinicionBiblioteca(
-        explorador.modo,
-        explorador.seleccion
-    );
+    const opciones = definiciones.map(item => {
+        const activa = item.id === explorador.seleccion;
+        let contenidoActivo = "";
 
-    const opciones = definiciones.map(item => `
-        <button
-            class="library-discover-chip ${item.id === explorador.seleccion ? "is-selected" : ""}"
-            type="button"
-            data-action="library-explorer-select"
-            data-mode="${escaparHTML(explorador.modo)}"
-            data-id="${escaparHTML(item.id)}"
-            aria-pressed="${item.id === explorador.seleccion}">
-            <span>${escaparHTML(item.label)}</span>
-        </button>
-    `).join("");
+        if (activa && explorador.error) {
+            contenidoActivo = `
+                <div class="library-inline-recommendations" role="alert" aria-live="assertive">
+                    <strong>No pudimos completar la búsqueda.</strong>
+                    <p>${escaparHTML(explorador.error)}</p>
+                    <button type="button" class="btn btn-outline"
+                        data-action="library-explorer-select"
+                        data-mode="${escaparHTML(explorador.modo)}"
+                        data-id="${escaparHTML(item.id)}">Intentar nuevamente</button>
+                </div>`;
+        } else if (activa && explorador.cargando) {
+            contenidoActivo = `
+                <div class="library-inline-recommendations" role="status" aria-live="polite">
+                    <p>Buscando testimonios relacionados con <strong>${escaparHTML(item.label)}</strong>…</p>
+                </div>`;
+        } else if (activa && Array.isArray(explorador.resultados)) {
+            contenidoActivo = `
+                <div class="library-inline-recommendations">
+                    ${renderResultadosRelacionBiblioteca(item, explorador.resultados)}
+                </div>`;
+        }
+
+        return `
+            <div class="library-discover-option ${activa ? "is-open" : ""}">
+                <button
+                    class="library-discover-chip ${activa ? "is-selected" : ""}"
+                    type="button"
+                    data-action="library-explorer-select"
+                    data-mode="${escaparHTML(explorador.modo)}"
+                    data-id="${escaparHTML(item.id)}"
+                    aria-pressed="${activa}"
+                    aria-expanded="${activa}">
+                    <span>${escaparHTML(item.label)}</span>
+                    <span class="library-discover-option-chevron" aria-hidden="true"></span>
+                </button>
+                ${contenidoActivo}
+            </div>`;
+    }).join("");
 
     return `
         <div class="library-discover-panel">
@@ -464,49 +490,12 @@ function renderExploradorBiblioteca() {
                     <span class="library-kicker">${explorador.modo === "virtud" ? "Paso 1 · Elige" : "Paso 1 · Reconoce"}</span>
                     <strong>${titulo}</strong>
                 </div>
-                <button
-                    type="button"
-                    class="library-discover-clear"
-                    data-action="library-explorer-reset">
-                    Cambiar
-                </button>
+                <button type="button" class="library-discover-clear"
+                    data-action="library-explorer-reset">Cambiar</button>
             </div>
-
             <div class="library-discover-chips" aria-label="${escaparHTML(titulo)}">
                 ${opciones}
             </div>
-
-            ${explorador.error ? `
-                <div class="library-discover-error" role="alert" aria-live="assertive">
-                    <strong>No pudimos completar la búsqueda.</strong>
-                    <p>${escaparHTML(explorador.error)}</p>
-                    <button
-                        type="button"
-                        class="btn btn-outline"
-                        data-action="library-explorer-select"
-                        data-mode="${escaparHTML(explorador.modo)}"
-                        data-id="${escaparHTML(explorador.seleccion || "")}">
-                        Intentar nuevamente
-                    </button>
-                </div>
-            ` : explorador.cargando ? `
-                <div class="library-discover-loading" role="status" aria-live="polite">
-                    <span class="library-loading-dot" aria-hidden="true">✦</span>
-                    <p>Buscando testimonios relacionados…</p>
-                </div>
-            ` : seleccion && explorador.resultados ? `
-                ${renderResultadosRelacionBiblioteca(seleccion, explorador.resultados)}
-            ` : seleccion ? `
-                <div class="library-discover-hint">
-                    <strong>${escaparHTML(seleccion.label)}</strong>
-                    <p>Ahora busca ejemplos concretos de esta virtud en las historias de Amigos del Cielo.</p>
-                </div>
-            ` : `
-                <div class="library-discover-hint">
-                    <strong>Tu punto de partida</strong>
-                    <p>Selecciona una opción. La aplicación buscará relaciones documentadas en las fichas del catálogo.</p>
-                </div>
-            `}
         </div>
     `;
 }

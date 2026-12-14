@@ -85,3 +85,52 @@
  .camino-page .camino-explorer .library-discover-mode small{font-size:.76rem!important;line-height:1.35!important}
 }
 @media(prefers-reduced-motion:reduce){.camino-page .camino-explorer *{transition:none!important;animation:none!important}}
+
+/* Biblioteca: mismo ancho de portada que Mi Camino */
+.library-new{
+ width:100%!important;max-width:100%!important;margin:0!important;
+ padding-left:24px!important;padding-right:24px!important;
+ box-sizing:border-box!important;
+}
+.library-new>.library-hero{
+ width:100%!important;max-width:none!important;margin:0 0 1.35rem!important;
+}
+/* Recomendaciones desplegables junto a la categoría seleccionada */
+.camino-page .library-discover-option{width:100%;min-width:0}
+.camino-page .library-discover-option-chevron{
+ display:block;flex:0 0 10px;width:10px;height:10px;
+ border-right:2px solid currentColor;border-bottom:2px solid currentColor;
+ transform:rotate(45deg);transition:transform .2s ease;opacity:.7;margin:0 5px 5px 0;
+}
+.camino-page .library-discover-option.is-open .library-discover-option-chevron{
+ transform:rotate(225deg);margin-top:7px;margin-bottom:0;
+}
+.camino-page .library-discover-option.is-open>.library-discover-chip{
+ background:rgba(44,74,107,.055)!important;border-bottom-color:transparent!important;
+ padding-left:.8rem!important;padding-right:.8rem!important;
+}
+.camino-page .library-inline-recommendations{
+ width:100%;box-sizing:border-box;padding:.8rem .8rem 1.15rem;
+ background:rgba(44,74,107,.035);border-bottom:1px solid var(--border-subtle);
+ animation:library-inline-open .2s ease both;
+}
+.camino-page .library-inline-recommendations .library-related-results{margin:0}
+.camino-page .library-inline-recommendations .library-related-heading{margin-bottom:.65rem}
+.camino-page .library-inline-recommendations .library-related-list{
+ grid-template-columns:1fr!important;gap:.35rem!important;margin-top:.55rem!important;
+}
+.camino-page .library-inline-recommendations .library-related-card{
+ grid-template-columns:64px minmax(0,1fr)!important;gap:.8rem!important;padding:.8rem 0!important;
+}
+.camino-page .library-inline-recommendations .library-related-image{
+ width:64px!important;height:76px!important;border-radius:12px!important;
+}
+.camino-page .library-inline-recommendations .library-related-group h4{
+ margin:.7rem 0 .2rem;color:var(--color-primary)
+}
+.camino-page .library-inline-recommendations .library-related-button{margin-top:.4rem}
+@keyframes library-inline-open{from{opacity:0;transform:translateY(-5px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){
+ .camino-page .library-inline-recommendations{animation:none}
+ .camino-page .library-discover-option-chevron{transition:none}
+}

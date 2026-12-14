@@ -2321,6 +2321,20 @@ async function seleccionarExploradorBiblioteca(modo, id) {
         return;
     }
 
+    // Volver a pulsar la opción abierta la contrae.
+    if (
+        state.bibliotecaExplorador?.modo === modo &&
+        state.bibliotecaExplorador?.seleccion === id
+    ) {
+        state.bibliotecaExplorador = {
+            modo, seleccion: null, cargando: false,
+            resultados: null, error: null
+        };
+        if (router.rutaActual === "camino") mostrarCamino();
+        else mostrarBiblioteca();
+        return;
+    }
+
     state.bibliotecaExplorador = {
         modo,
         seleccion: id,
