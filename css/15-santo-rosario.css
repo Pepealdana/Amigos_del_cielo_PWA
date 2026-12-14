@@ -169,3 +169,51 @@
 .rosario-mystery-trigger:focus-visible,.rosario-group summary:focus-visible{outline:3px solid color-mix(in srgb,var(--group-ink) 45%,white);outline-offset:3px;border-radius:12px}
 @media(max-width:420px){.rosario-group summary{padding:18px 16px}.rosario-group-title{column-gap:7px}.rosario-group-title strong{white-space:normal}.rosario-hero-image{height:clamp(220px,68vw,310px);aspect-ratio:16/10}}
 @media(prefers-reduced-motion:reduce){.rosario-chevron{transition:none}}
+
+
+/* Correcciones finales de portada y separación de controles del Rosario v405 */
+.rosario-hero-image{
+  display:block;
+  width:100%;
+  height:auto!important;
+  max-height:none!important;
+  aspect-ratio:auto!important;
+  object-fit:contain!important;
+  object-position:center!important;
+}
+.rosario-session-actions{
+  display:flex!important;
+  width:100%;
+  justify-content:center!important;
+  align-items:center!important;
+  margin:8px auto 0!important;
+  padding:0!important;
+  text-align:center!important;
+}
+.rosario-session-actions .rosario-reset{
+  display:flex!important;
+  width:max-content;
+  max-width:100%;
+  justify-content:center!important;
+  align-items:center!important;
+  margin:0 auto!important;
+  padding:7px 12px!important;
+  text-align:center!important;
+}
+.rosario-inline-panel{
+  padding-bottom:0!important;
+  margin-bottom:0!important;
+}
+.rosario-run-card{
+  margin-bottom:0!important;
+  padding-bottom:0!important;
+}
+.rosario-detail-card{
+  padding-bottom:0!important;
+}
+.rosario-mystery-list li:has(.rosario-inline-panel:not([hidden])){
+  padding-bottom:0!important;
+}
+.rosario-mystery-list li:has(.rosario-inline-panel:not([hidden])) .rosario-mystery-trigger{
+  margin-bottom:0!important;
+}
