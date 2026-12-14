@@ -198,39 +198,31 @@ function renderBiblioteca(catalogo = []) {
                 <div class="library-action-grid">
 
                     <button class="library-action-card" type="button" data-route="novenas">
-                        
                         <span class="library-action-text">
                             <strong>Novenas</strong>
-                            <small>Comienza o continúa una novena.</small>
+                            <small>Comienza una novena o continúa tu oración.</small>
                         </span>
-                        
-                    </button>
-
-                    <button class="library-action-card" type="button" data-route="devociones">
-                        
-                        <span class="library-action-text">
-                            <strong>Devociones</strong>
-                            <small>Encuentra una forma de oración para este momento.</small>
-                        </span>
-                        
                     </button>
 
                     <button class="library-action-card" type="button" data-route="maria">
-                        
                         <span class="library-action-text">
                             <strong>María</strong>
-                            <small>Descubre advocaciones y su tradición devocional.</small>
+                            <small>Conoce sus advocaciones y tradiciones de oración.</small>
                         </span>
-                        
                     </button>
 
                     <button class="library-action-card" type="button" data-route="santos">
-                        
                         <span class="library-action-text">
                             <strong>Conocer santos</strong>
-                            <small>Explora vidas, vocaciones y testimonios de santidad.</small>
+                            <small>Descubre sus vidas, vocaciones y testimonios.</small>
                         </span>
-                        
+                    </button>
+
+                    <button class="library-action-card" type="button" data-route="rosario">
+                        <span class="library-action-text">
+                            <strong>Rezar el Rosario</strong>
+                            <small>Contempla los misterios de la vida de Jesús y María.</small>
+                        </span>
                     </button>
 
                 </div>
