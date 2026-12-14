@@ -1,15 +1,62 @@
 const { test, expect } = require("@playwright/test");
-test.describe("Santo Rosario",()=>{
- test("muestra portada real y grupos sin iconos decorativos",async({page})=>{await page.goto("/?ruta=rosario");await expect(page.getByRole("heading",{name:"Santo Rosario"})).toBeVisible();await expect(page.locator(".rosario-hero-image")).toHaveAttribute("src",/jesus-con-los-pueblos/);for(const name of ["Misterios gozosos","Misterios dolorosos","Misterios gloriosos","Misterios luminosos"])await expect(page.getByText(name,{exact:true})).toBeVisible();await expect(page.locator(".rosario-group-symbol,.rosario-chevron")).toHaveCount(0);});
- test("abre misterio y presenta Escritura e intenciones",async({page})=>{await page.goto("/?ruta=rosario");await page.locator('[data-group="gozosos"] summary').click();await page.getByRole("button",{name:/Anunciación/}).click();await expect(page.getByRole("heading",{name:/Anunciación/})).toBeVisible();await expect(page.getByText("Palabra de Dios")).toBeVisible();await expect(page.getByText("Intenciones")).toBeVisible();});
- test("permite marcar cuentas en ambos modos y guarda el avance",async({page})=>{await page.goto("/?ruta=rosario");await page.locator('[data-group="gozosos"] summary').click();await page.getByRole("button",{name:/Anunciación/}).click();await page.getByRole("button",{name:"Comenzar este misterio"}).click();await page.locator('[data-set-count="1"]').click();await page.locator('[data-set-count="2"]').click();await page.locator('[data-set-count="3"]').click();await expect(page.locator(".rosario-bead.done")).toHaveCount(3);await page.reload();await page.goto("/?ruta=rosario");await page.getByRole("button",{name:/Continuar donde lo dejaste/}).click();await expect(page.locator(".rosario-bead.done")).toHaveCount(3);});
- test("reinicio usa diálogo propio y restablece solo el misterio actual",async({page})=>{await page.goto("/?ruta=rosario");await page.locator('[data-group="gozosos"] summary').click();await page.getByRole("button",{name:/Anunciación/}).click();await page.getByRole("button",{name:"Comenzar este misterio"}).click();await page.locator('[data-set-count="4"]').click();await page.getByRole("button",{name:"Reiniciar este misterio"}).click();await expect(page.getByRole("dialog")).toBeVisible();await page.getByRole("button",{name:"Sí, reiniciar"}).click();await expect(page.locator(".rosario-bead.done")).toHaveCount(0);});
- test("completa diez cuentas y permite avanzar al siguiente misterio",async({page})=>{await page.goto("/?ruta=rosario");await page.locator('[data-group="gozosos"] summary').click();await page.getByRole("button",{name:/Anunciación/}).click();await page.getByRole("button",{name:"Comenzar este misterio"}).click();for(let i=1;i<=10;i++)await page.locator('[data-set-count="'+i+'"]').click();await expect(page.getByRole("heading",{name:"Gloria"})).toBeVisible();await page.getByRole("button",{name:"Continuar al siguiente misterio"}).click();await expect(page.getByText("Misterio 2 de 5")).toBeVisible();});
+
+test.describe("Santo Rosario", () => {
+  test.beforeEach(async ({ page }) => {
+    await page.goto("/?ruta=rosario");
+  });
+
+  test("restaura la imagen de portada y conserva el título", async ({ page }) => {
+    await expect(page.getByRole("heading", { name: "Santo Rosario" })).toBeVisible();
+    const image = page.locator(".rosario-hero-image");
+    await expect(image).toHaveAttribute("src", /jesus-con-los-pueblos\.webp/);
+    await expect(image).toBeVisible();
+  });
+
+  test("presenta categorías con descripción y chevron, sin rótulo Ver misterios", async ({ page }) => {
+    const group = page.locator('[data-group="gloriosos"]');
+    await expect(group.locator("summary")).toContainText("Misterios gloriosos");
+    await expect(group.locator("summary")).toContainText("La Resurrección y la gloria de Cristo y de María");
+    await expect(group.locator(".rosario-chevron svg")).toBeVisible();
+    await expect(group.locator(".rosario-open-label")).toHaveCount(0);
+  });
+
+  test("permite abrir y contraer una categoría y un misterio con el mismo control", async ({ page }) => {
+    const group = page.locator('[data-group="gozosos"]');
+    const summary = group.locator("summary");
+    await summary.click();
+    await expect(group).toHaveAttribute("open", "");
+    await summary.click();
+    await expect(group).not.toHaveAttribute("open", "");
+
+    await summary.click();
+    const mystery = page.locator('[data-open-mystery="gozosos"][data-index="0"]');
+    await mystery.click();
+    await expect(page.locator('[data-mystery-item="gozosos-0"] .rosario-inline-panel')).toBeVisible();
+    await expect(mystery).toHaveAttribute("aria-expanded", "true");
+    await mystery.click();
+    await expect(page.locator('[data-mystery-item="gozosos-0"] .rosario-inline-panel')).toBeHidden();
+    await expect(mystery).toHaveAttribute("aria-expanded", "false");
+  });
+
+  test("avanza las cuentas y reinicia solo el misterio seleccionado", async ({ page }) => {
+    await page.locator('[data-group="gozosos"] summary').click();
+    await page.locator('[data-open-mystery="gozosos"][data-index="0"]').click();
+    await page.locator('[data-count="1"]').click();
+    await page.locator('[data-count="1"]').click();
+    await expect(page.locator(".rosario-bead.done")).toHaveCount(2);
+    await page.getByRole("button", { name: "Reiniciar este misterio" }).click();
+    await expect(page.getByRole("dialog")).toBeVisible();
+    await page.getByRole("button", { name: "Sí, reiniciar" }).click();
+    await expect(page.locator(".rosario-bead.done")).toHaveCount(0);
+    await expect(page.locator("[data-resume-rosario]")).toHaveCount(0);
+  });
+
+  test("cambia de misterio y despliega el nuevo contenido en su propia posición", async ({ page }) => {
+    await page.locator('[data-group="gloriosos"] summary').click();
+    await page.locator('[data-open-mystery="gloriosos"][data-index="0"]').click();
+    await expect(page.locator('[data-mystery-item="gloriosos-0"] .rosario-inline-panel')).toBeVisible();
+    await page.locator('[data-open-mystery="gloriosos"][data-index="1"]').click();
+    await expect(page.locator('[data-mystery-item="gloriosos-0"] .rosario-inline-panel')).toBeHidden();
+    await expect(page.locator('[data-mystery-item="gloriosos-1"] .rosario-inline-panel')).toBeVisible();
+  });
 });
-
-test("no muestra continuar cuando no existe progreso pendiente",async({page})=>{await page.goto("/?ruta=rosario");await expect(page.locator("[data-resume-rosario]")).toHaveCount(0);});
-test("inserta el recorrido dentro del misterio elegido y coloca controles después del Avemaría",async({page})=>{await page.goto("/?ruta=rosario");await page.locator('[data-group="gloriosos"] summary').click();await page.getByRole("button",{name:/La Resurrección de Jesús/}).click();await page.getByRole("button",{name:"Comenzar este misterio"}).click();const item=page.locator('[data-mystery-item="gloriosos-0"]');await expect(item.locator(".rosario-run-card")).toBeVisible();await expect(page.locator("#rosario-groups")).toContainText("Misterios luminosos");const hail=item.locator(".rosario-hail");const controls=item.locator(".rosario-controls");await expect(hail).toBeVisible();await expect(controls).toBeVisible();expect(await controls.evaluate(el=>el.compareDocumentPosition(el.previousElementSibling)&Node.DOCUMENT_POSITION_FOLLOWING)).toBeTruthy();});
-test("cerrar recorrido conserva el progreso y permite retomarlo",async({page})=>{await page.goto("/?ruta=rosario");await page.locator('[data-group="gozosos"] summary').click();await page.getByRole("button",{name:/Anunciación/}).click();await page.getByRole("button",{name:"Comenzar este misterio"}).click();await page.locator('[data-set-count="2"]').click();await page.getByRole("button",{name:"Cerrar recorrido"}).click();await expect(page.locator("[data-resume-rosario]")).toBeVisible();await page.getByRole("button",{name:/Continuar donde lo dejaste/}).click();await expect(page.locator(".rosario-bead.done")).toHaveCount(2);});
-
-test("reiniciar misterio elimina su marca de completado y el progreso retomable",async({page})=>{await page.goto("/?ruta=rosario");await page.evaluate(()=>localStorage.setItem("adc-rosario-progress-v1",JSON.stringify({groupId:"gozosos",mysteryIndex:0,decadeCount:10,completed:[0],mode:"manual"})));await page.reload();await page.locator('[data-group="gozosos"] summary').click();await page.getByRole("button",{name:/Anunciación/}).click();await page.getByRole("button",{name:"Comenzar este misterio"}).click().catch(()=>{});await page.getByRole("button",{name:"Reiniciar este misterio"}).click();await page.getByRole("button",{name:"Sí, reiniciar"}).click();await expect(page.locator(".rosario-bead.done")).toHaveCount(0);await page.reload();await expect(page.locator("[data-resume-rosario]")).toHaveCount(0);});
-test("descartar recorrido borra el estado persistido",async({page})=>{await page.goto("/?ruta=rosario");await page.locator('[data-group="gozosos"] summary').click();await page.getByRole("button",{name:/Anunciación/}).click();await page.getByRole("button",{name:"Comenzar este misterio"}).click();await page.locator('[data-set-count="1"]').click();await page.getByRole("button",{name:"Descartar recorrido"}).click();await page.getByRole("button",{name:"Descartar recorrido"}).last().click();await expect(page.locator("[data-resume-rosario]")).toHaveCount(0);});
