@@ -1,0 +1,87 @@
+/* Identidad unificada v1 — encabezados, navegación y explorador */
+:root{--adc-hero-height:clamp(228px,34vw,300px)}
+.page-header,.library-hero,.catalog-head{
+ width:100%!important;max-width:none!important;min-height:0!important;height:var(--adc-hero-height)!important;
+ aspect-ratio:auto!important;box-sizing:border-box!important;padding:clamp(1.25rem,4vw,2rem)!important;
+ margin:0 0 1.35rem!important;border-radius:24px!important;
+ background-position:center,center 54%!important;background-size:cover!important;
+}
+.page-header,.library-hero,.catalog-head{justify-content:flex-end!important}
+.page-header .section-kicker,.library-hero .section-kicker,.library-hero .library-kicker{display:none!important}
+.page-header .page-title,.library-hero .page-title,.catalog-head h2{max-width:22ch!important}
+.camino-page>.page-header{background-position:center,center 56%!important}
+.catalog-page{width:100%;max-width:100%;box-sizing:border-box}
+.catalog-head>div{width:100%;position:relative;z-index:1}
+.catalog-head p{max-width:58ch!important}
+.catalog-context-nav,.context-back{display:none!important}
+/* Rosario: misma proporción que las demás portadas y sin sombra lateral */
+.rosario-page{max-width:100%!important}
+.rosario-hero{
+ position:relative!important;display:block!important;width:100%!important;max-width:none!important;
+ height:var(--adc-hero-height)!important;min-height:0!important;aspect-ratio:auto!important;
+ padding:0!important;margin:0 0 1.1rem!important;border:0!important;border-radius:24px!important;
+ overflow:hidden!important;background:transparent!important;box-shadow:none!important;text-align:left!important;
+}
+.rosario-hero-image{
+ display:block!important;width:100%!important;height:100%!important;max-height:none!important;
+ aspect-ratio:auto!important;object-fit:cover!important;object-position:center 54%!important;
+ border-radius:24px!important;
+}
+.rosario-page .rosario-hero:after{display:none!important;content:none!important}
+.rosario-page .rosario-hero h1{
+ position:absolute!important;z-index:2!important;left:clamp(1.2rem,4vw,2rem)!important;bottom:1.2rem!important;
+ margin:0!important;padding:0!important;color:#fff!important;font-size:clamp(1.8rem,5vw,2.5rem)!important;
+ line-height:1.1!important;text-shadow:0 2px 8px rgba(20,35,48,.32)!important;
+}
+/* Mi camino: selector editorial sin pictogramas tipo asistente */
+.camino-page .camino-explorer-hero-icon,
+.camino-page .library-discover-mode-icon,
+.camino-page .library-discover-start-icon,
+.camino-page .library-discover-chip-icon{display:none!important}
+.camino-page .camino-explorer .library-discover-modes{
+ display:flex!important;flex-direction:row!important;flex-wrap:nowrap!important;gap:1.2rem!important;
+ width:100%!important;margin:.4rem 0 1.2rem!important;padding:0 0 .55rem!important;
+ border-bottom:1px solid var(--border-subtle)!important;
+}
+.camino-page .camino-explorer .library-discover-mode{
+ flex:1 1 0!important;display:flex!important;align-items:center!important;justify-content:flex-start!important;
+ min-height:0!important;width:auto!important;margin:0!important;padding:.8rem .15rem!important;
+ border:0!important;border-bottom:3px solid transparent!important;border-radius:0!important;
+ background:transparent!important;box-shadow:none!important;color:var(--color-text)!important;
+ text-align:left!important;line-height:1.35!important;
+}
+.camino-page .camino-explorer .library-discover-mode strong{font-size:.98rem!important;font-weight:700!important}
+.camino-page .camino-explorer .library-discover-mode small{display:block!important;margin-top:.2rem!important;color:var(--color-text-light)!important;font-size:.82rem!important}
+.camino-page .camino-explorer .library-discover-mode.is-active{
+ border-bottom-color:var(--color-primary)!important;background:transparent!important;color:var(--color-primary)!important
+}
+.camino-page .camino-explorer .library-discover-mode.is-active strong{color:var(--color-primary)!important}
+.camino-page .camino-explorer .library-discover-mode.is-active small{color:var(--color-text-light)!important}
+.camino-page .camino-explorer .library-discover-panel{border-top:0!important;padding-top:.2rem!important}
+.camino-page .camino-explorer .library-discover-chips{
+ display:flex!important;flex-direction:column!important;gap:0!important;width:100%!important;margin-top:.7rem!important
+}
+.camino-page .camino-explorer .library-discover-chip{
+ display:flex!important;align-items:center!important;justify-content:space-between!important;gap:1rem!important;
+ width:100%!important;min-height:54px!important;padding:.8rem .25rem!important;
+ border:0!important;border-bottom:1px solid var(--border-subtle)!important;border-radius:0!important;
+ background:transparent!important;color:var(--color-text)!important;text-align:left!important;
+ font-size:.98rem!important;box-shadow:none!important;
+}
+.camino-page .camino-explorer .library-discover-chip:after{content:"›";color:var(--color-text-light);font-size:1.45rem;line-height:1}
+.camino-page .camino-explorer .library-discover-chip.is-selected{
+ background:rgba(44,74,107,.06)!important;color:var(--color-primary)!important;
+ border-bottom-color:var(--border-strong)!important;padding-left:.8rem!important;padding-right:.8rem!important
+}
+.camino-page .camino-explorer .library-discover-chip.is-selected:after{color:var(--color-primary)}
+.camino-page .camino-explorer .library-discover-panel-heading{margin-bottom:.35rem!important}
+.camino-page .camino-explorer .library-discover-start{border:0!important;border-left:3px solid var(--adc-gold)!important;border-radius:0!important;background:transparent!important;padding:.7rem 1rem!important}
+@media(max-width:600px){
+ :root{--adc-hero-height:clamp(220px,54vw,260px)}
+ .page-header,.library-hero,.catalog-head,.rosario-hero{border-radius:20px!important}
+ .camino-page .camino-explorer .library-discover-modes{gap:.75rem!important}
+ .camino-page .camino-explorer .library-discover-mode{padding:.65rem .05rem!important}
+ .camino-page .camino-explorer .library-discover-mode strong{font-size:.9rem!important}
+ .camino-page .camino-explorer .library-discover-mode small{font-size:.76rem!important;line-height:1.35!important}
+}
+@media(prefers-reduced-motion:reduce){.camino-page .camino-explorer *{transition:none!important;animation:none!important}}

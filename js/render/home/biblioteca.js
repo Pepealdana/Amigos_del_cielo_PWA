@@ -424,7 +424,6 @@ function renderExploradorBiblioteca() {
     if (!explorador.modo) {
         return `
             <div class="library-discover-start">
-                <span class="library-discover-start-icon" aria-hidden="true">✦</span>
                 <div>
                     <strong>Elige cómo quieres acercarte a una historia</strong>
                     <p>Una virtud puede convertirse en una pequeña forma de vivir la fe hoy.</p>
@@ -454,7 +453,6 @@ function renderExploradorBiblioteca() {
             data-mode="${escaparHTML(explorador.modo)}"
             data-id="${escaparHTML(item.id)}"
             aria-pressed="${item.id === explorador.seleccion}">
-            <span class="library-discover-chip-icon" aria-hidden="true">${escaparHTML(item.icon)}</span>
             <span>${escaparHTML(item.label)}</span>
         </button>
     `).join("");

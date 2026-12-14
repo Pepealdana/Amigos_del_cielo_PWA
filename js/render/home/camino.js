@@ -184,7 +184,6 @@ function renderCamino(
         <section class="page-shell camino-page">
 
             <header class="page-header">
-                <p class="section-kicker">Tu recorrido</p>
                 <h2 class="page-title">Mi camino</h2>
                 <p class="page-subtitle">
                     Un espacio para conservar tus favoritos, tu progreso y el santo que
@@ -380,7 +379,6 @@ function renderCamino(
 
                 <div class="camino-explorer-inner">
                     <div class="camino-explorer-hero">
-                    <div class="camino-explorer-hero-icon" aria-hidden="true">✦</div>
                     <div>
                         <p class="library-kicker">Conoce un camino</p>
                         <h3 id="camino-explorer-title">¿Qué quieres aprender de un santo?</h3>
@@ -398,7 +396,6 @@ function renderCamino(
                         data-action="library-explorer-mode"
                         data-mode="intencion"
                         aria-pressed="${state.bibliotecaExplorador?.modo === "intencion"}">
-                        <span class="library-discover-mode-icon" aria-hidden="true">⌁</span>
                         <span>
                             <strong>Desde lo que estoy viviendo</strong>
                             <small>Encuentra testimonios relacionados con una situación.</small>
@@ -411,7 +408,6 @@ function renderCamino(
                         data-action="library-explorer-mode"
                         data-mode="virtud"
                         aria-pressed="${state.bibliotecaExplorador?.modo === "virtud"}">
-                        <span class="library-discover-mode-icon" aria-hidden="true">✦</span>
                         <span>
                             <strong>Desde una virtud</strong>
                             <small>Elige una virtud y descubre cómo la vivieron otros.</small>
