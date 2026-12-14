@@ -1,0 +1,140 @@
+/* v422 — Santo Rosario vuelve a la misma altura que las portadas principales.
+   La diferencia anterior venía de dos reglas heredadas: margen superior -40px
+   en .rosario-page y altura 300px introducida en v421 frente a 270px del resto. */
+#view .rosario-page{
+  margin-top:0!important;
+  padding-top:0!important;
+  padding-left:0!important;
+  padding-right:0!important;
+}
+#view .rosario-page>.rosario-hero{
+  height:270px!important;
+  min-height:270px!important;
+  max-height:270px!important;
+  width:100vw!important;
+  margin-top:0!important;
+  padding:0!important;
+  border:0!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+  overflow:hidden!important;
+}
+#view .rosario-page>.rosario-hero .rosario-hero-image{
+  position:absolute!important;
+  inset:0!important;
+  width:100%!important;
+  height:100%!important;
+  min-height:100%!important;
+  max-height:100%!important;
+  object-fit:cover!important;
+  aspect-ratio:auto!important;
+  border:0!important;
+  border-radius:0!important;
+}
+#view .rosario-page>.rosario-hero h1{bottom:22px!important}
+
+/* Encabezado inteligente: cristal al desplazarse, se oculta al bajar y vuelve al subir. */
+.header{
+  position:sticky!important;
+  top:0!important;
+  z-index:850!important;
+  overflow:visible!important;
+  border-radius:0!important;
+  transform:translateY(0);
+  transition:transform 280ms cubic-bezier(.2,.75,.25,1),
+    background 260ms ease,box-shadow 260ms ease,backdrop-filter 260ms ease;
+  will-change:transform;
+}
+.header.is-scrolled{
+  background:rgba(238,246,252,.78)!important;
+  color:#294967!important;
+  backdrop-filter:blur(18px) saturate(1.35);
+  -webkit-backdrop-filter:blur(18px) saturate(1.35);
+  box-shadow:0 5px 24px rgba(30,60,88,.10)!important;
+  border-bottom:1px solid rgba(255,255,255,.42);
+}
+.header.is-scrolled .header-brand-name{color:#294967!important}
+.header.is-scrolled .header-brand-subtitle{color:#61788c!important}
+.header.is-scrolled .icon-button{color:#365d7e!important}
+.header.is-hidden{transform:translateY(-105%)}
+body.dark .header.is-scrolled{
+  background:rgba(26,42,57,.82)!important;
+  border-bottom-color:rgba(207,222,235,.12);
+  box-shadow:0 5px 24px rgba(0,0,0,.24)!important;
+}
+body.dark .header.is-scrolled .header-brand-name{color:#e2edf7!important}
+body.dark .header.is-scrolled .header-brand-subtitle{color:#b7c8d8!important}
+body.dark .header.is-scrolled .icon-button{color:#d8e6f2!important}
+
+/* Navegación inferior renovada: cinco destinos, superficie flotante y selección clara. */
+.bottom-nav{
+  display:grid!important;
+  grid-template-columns:repeat(5,minmax(0,1fr))!important;
+  align-items:center!important;
+  gap:4px!important;
+  padding:7px 8px calc(7px + env(safe-area-inset-bottom))!important;
+  background:rgba(250,252,255,.91)!important;
+  border:1px solid rgba(255,255,255,.78)!important;
+  border-radius:22px 22px 0 0!important;
+  box-shadow:0 -8px 28px rgba(35,64,91,.10)!important;
+  backdrop-filter:blur(18px) saturate(1.35);
+  -webkit-backdrop-filter:blur(18px) saturate(1.35);
+}
+.bottom-nav-item{
+  display:flex!important;
+  flex-direction:column!important;
+  justify-content:center!important;
+  align-items:center!important;
+  min-width:0!important;
+  min-height:60px!important;
+  padding:6px 2px!important;
+  gap:4px!important;
+  border:1px solid transparent!important;
+  border-radius:16px!important;
+  background:transparent!important;
+  color:#6d7e8d!important;
+  font-size:clamp(.62rem,2.5vw,.76rem)!important;
+  font-weight:650!important;
+  line-height:1.15!important;
+  transition:background 220ms ease,color 220ms ease,transform 180ms ease,border-color 220ms ease!important;
+}
+.bottom-nav-item .bottom-nav-icon{
+  display:grid!important;
+  place-items:center!important;
+  width:27px!important;height:27px!important;
+  transform:none!important;
+  transition:transform 220ms cubic-bezier(.2,.75,.25,1),color 220ms ease!important;
+}
+.bottom-nav-icon svg{width:23px!important;height:23px!important;display:block}
+.bottom-nav-item.active,.bottom-nav-item[aria-current="page"]{
+  background:linear-gradient(145deg,#e8f2fb,#dceaf6)!important;
+  border-color:rgba(104,145,179,.18)!important;
+  color:#294f70!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 3px 10px rgba(40,75,105,.08)!important;
+}
+.bottom-nav-item.active .bottom-nav-icon,
+.bottom-nav-item[aria-current="page"] .bottom-nav-icon{
+  transform:translateY(-2px)!important;color:#315f86!important;
+}
+.bottom-nav-item:active{transform:scale(.96)!important}
+body.dark .bottom-nav{
+  background:rgba(24,38,51,.94)!important;
+  border-color:rgba(205,222,238,.12)!important;
+  box-shadow:0 -8px 28px rgba(0,0,0,.28)!important;
+}
+body.dark .bottom-nav-item{color:#b3c3d1!important}
+body.dark .bottom-nav-item.active,body.dark .bottom-nav-item[aria-current="page"]{
+  background:linear-gradient(145deg,#304a61,#263d52)!important;
+  border-color:rgba(155,190,219,.22)!important;color:#edf6fd!important;
+}
+body.dark .bottom-nav-item.active .bottom-nav-icon,
+body.dark .bottom-nav-item[aria-current="page"] .bottom-nav-icon{color:#c6e0f5!important}
+@media(max-width:360px){
+ .bottom-nav{padding-inline:4px!important;gap:2px!important}
+ .bottom-nav-item{font-size:.60rem!important}
+ .bottom-nav-item .bottom-nav-icon{width:24px!important;height:24px!important}
+ .bottom-nav-icon svg{width:21px!important;height:21px!important}
+}
+@media(prefers-reduced-motion:reduce){
+ .header,.bottom-nav-item,.bottom-nav-item .bottom-nav-icon{transition:none!important}
+}

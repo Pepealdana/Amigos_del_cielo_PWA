@@ -93,6 +93,7 @@
     <link rel="stylesheet" href="css/18-experiencia-visual.css?v=1">
     <link rel="stylesheet" href="css/19-identidad-unificada.css?v=1">
     <link rel="stylesheet" href="css/20-rosario-portada.css?v=421">
+    <link rel="stylesheet" href="css/21-modernizacion-ui.css?v=422">
 </head>
 
 <body>
@@ -321,6 +322,26 @@
 
         <button
             class="bottom-nav-item"
+            data-route="rosario"
+            type="button"
+            aria-label="Santo Rosario">
+            <span class="bottom-nav-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="5" r="1.45"/>
+                    <circle cx="7.5" cy="7.2" r="1.25"/>
+                    <circle cx="5.4" cy="11.7" r="1.25"/>
+                    <circle cx="7.2" cy="16.2" r="1.25"/>
+                    <circle cx="11.8" cy="18.5" r="1.25"/>
+                    <circle cx="16.3" cy="16.7" r="1.25"/>
+                    <circle cx="18.5" cy="12.2" r="1.25"/>
+                    <path d="M12 6.5v3.2m0 0-2.1 2.1m2.1-2.1 2.1 2.1M12 9.7v3.1m0 0v2.1m-2.2 1.1 2.2-1.1 2.2 1.1M12 18.5v2.2m-2-2.2h4"/>
+                </svg>
+            </span>
+            <span>Rosario</span>
+        </button>
+
+        <button
+            class="bottom-nav-item"
             data-route="camino"
             type="button">
 
@@ -432,6 +453,7 @@
 
     <script src="js/app.js?v=337"></script>
     <script src="js/services/readingExperience.js"></script>
+    <script src="js/services/headerMotion.js?v=422"></script>
 
 </body>
 
