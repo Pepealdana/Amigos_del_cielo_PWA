@@ -149,3 +149,35 @@ body.dark .bottom-nav-item[aria-current="page"] .bottom-nav-icon{color:#c6e0f5!i
  .bottom-nav-item{font-size:.56rem!important}
  .bottom-nav-item>span:last-child{letter-spacing:-.02em}
 }
+
+
+/* v424 — Una única altura compacta para TODAS las portadas.
+   Corrige la regla antigua v420 que fijaba 270px a Santos/Biblioteca/Camino,
+   mientras Rosario ya utilizaba --adc-hero-height. */
+#view .page-header,
+#view .library-hero,
+#view .catalog-head,
+#view .catalog-page .catalog-head,
+#view .camino-page > .page-header,
+#view .page-shell > .page-header,
+#view .library-new > .library-hero,
+#view .rosario-page > .rosario-hero{
+  height:var(--adc-hero-height)!important;
+  min-height:var(--adc-hero-height)!important;
+  max-height:var(--adc-hero-height)!important;
+  box-sizing:border-box!important;
+  flex:none!important;
+  overflow:hidden!important;
+}
+#view .page-header,
+#view .library-hero,
+#view .catalog-head,
+#view .catalog-page .catalog-head,
+#view .camino-page > .page-header,
+#view .page-shell > .page-header,
+#view .library-new > .library-hero{
+  padding-top:18px!important;
+  padding-bottom:18px!important;
+  display:flex!important;
+  justify-content:flex-end!important;
+}
