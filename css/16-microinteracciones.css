@@ -1,0 +1,113 @@
+/* ==========================================================
+   AMIGOS DEL CIELO — MICROINTERACCIONES TRANSVERSALES
+   Movimiento breve, funcional y discreto. Sin animaciones
+   permanentes ni efectos que distraigan durante la oración.
+========================================================== */
+
+:root{
+  --motion-fast:140ms;
+  --motion-standard:220ms;
+  --motion-slow:280ms;
+  --motion-ease:cubic-bezier(.2,.7,.25,1);
+}
+
+/* Entrada de vistas: una sola animación corta al cambiar de sección. */
+#view > .home,
+#view > .library,
+#view > .dashboard,
+#view > .section{
+  animation:adc-view-enter 220ms var(--motion-ease) both;
+}
+@keyframes adc-view-enter{
+  from{opacity:.0;transform:translateY(7px)}
+  to{opacity:1;transform:translateY(0)}
+}
+
+/* Botones y controles: respuesta táctil localizada. */
+button,.btn,.icon-button,.bottom-nav-item,
+[role="button"],summary{
+  -webkit-tap-highlight-color:transparent;
+  transition:
+    color var(--motion-fast) ease,
+    background-color var(--motion-standard) ease,
+    border-color var(--motion-standard) ease,
+    box-shadow var(--motion-standard) ease,
+    transform var(--motion-fast) ease,
+    opacity var(--motion-standard) ease;
+}
+button:active:not(:disabled),.btn:active:not(:disabled),
+.icon-button:active,.bottom-nav-item:active,
+[role="button"]:active,summary:active{
+  transform:scale(.975);
+}
+button:disabled,.btn:disabled{transform:none}
+
+/* Elevación reservada a dispositivos con puntero; móvil no salta al tocar. */
+@media(hover:hover) and (pointer:fine){
+  .novena-card,.dashboard-card,.library-action-card,
+  .library-result,.camino-friend-card{
+    transition:transform var(--motion-standard) var(--motion-ease),
+      box-shadow var(--motion-standard) ease,
+      border-color var(--motion-standard) ease;
+  }
+  .novena-card:hover,.dashboard-card:hover,
+  .camino-friend-card:hover{
+    transform:translateY(-2px);
+  }
+}
+
+/* Menú lateral: desplazamiento en vez de cambio brusco de posición. */
+.side-menu{
+  left:0!important;
+  transform:translate3d(-102%,0,0);
+  transition:transform 260ms var(--motion-ease)!important;
+  will-change:transform;
+}
+.side-menu.open{transform:translate3d(0,0,0)}
+.menu-overlay{
+  transition:opacity 220ms ease,visibility 220ms ease!important;
+}
+
+/* Navegación inferior: realce discreto del destino activo. */
+.bottom-nav-item{
+  transition:background-color var(--motion-standard) ease,
+    color var(--motion-standard) ease,
+    transform var(--motion-fast) ease;
+}
+.bottom-nav-item .bottom-nav-icon{
+  transition:transform var(--motion-standard) var(--motion-ease),
+    opacity var(--motion-standard) ease;
+}
+.bottom-nav-item.active .bottom-nav-icon{
+  transform:translateY(-1px);
+}
+
+/* Desplegables y acordeones: el indicador rota, no necesita texto auxiliar. */
+.menu-chevron,.rosario-chevron,details>summary::after{
+  transition:transform var(--motion-standard) var(--motion-ease);
+}
+.menu-accordion-trigger.is-expanded .menu-chevron,
+details[open]>summary::after{
+  transform:rotate(180deg);
+}
+
+/* Modales: entrada corta; el fondo no escala ni parpadea. */
+.modal,.modal-content{
+  animation-duration:200ms!important;
+  animation-timing-function:var(--motion-ease)!important;
+}
+
+/* Respeta siempre la configuración de accesibilidad del sistema. */
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{
+    scroll-behavior:auto!important;
+    animation-duration:.01ms!important;
+    animation-iteration-count:1!important;
+    transition-duration:.01ms!important;
+    transition-delay:0ms!important;
+  }
+  .side-menu{transform:none!important;transition:none!important}
+  #view > .home,#view > .library,#view > .dashboard,#view > .section{
+    animation:none!important;
+  }
+}
