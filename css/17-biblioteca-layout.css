@@ -1,0 +1,143 @@
+/* ==========================================================
+   BIBLIOTECA — AJUSTE DE COMPOSICIÓN MÓVIL Y ACCESOS
+   Superficies ligeras, texto siempre contenido y legible.
+========================================================== */
+.library-new,
+.library-new *{box-sizing:border-box}
+
+/* Historias y caminos: bloques editoriales con respiración,
+   sin tarjetas blancas apretadas ni texto pegado al borde. */
+.library-new .library-santidad-paths{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:.25rem 1.5rem;
+  margin:1.1rem 0 0;
+  padding:.35rem 0;
+  border:0;
+  background:transparent;
+}
+.library-new .library-santidad-path{
+  display:block;
+  min-width:0;
+  width:100%;
+  margin:0;
+  padding:.9rem .85rem;
+  border:0;
+  border-bottom:1px solid var(--border-subtle);
+  border-radius:12px;
+  background:transparent;
+  box-shadow:none;
+  overflow-wrap:anywhere;
+}
+.library-new .library-santidad-path:nth-last-child(-n+2){border-bottom:0}
+.library-new .library-santidad-path strong{
+  display:block;
+  margin:0;
+  line-height:1.4;
+  overflow-wrap:anywhere;
+}
+.library-new .library-santidad-path p{
+  margin:.28rem 0 0;
+  line-height:1.55;
+  overflow-wrap:anywhere;
+}
+.library-new .library-santidad-callout{
+  margin:1rem 0 0;
+  padding:1rem 1.1rem;
+  border-left:3px solid #caa45d;
+  border-radius:0 14px 14px 0;
+  background:rgba(202,164,93,.07);
+}
+
+/* Accesos principales: cuatro destinos claros en una lista
+   editorial; sin iconos, cajas rígidas ni columnas estrechas. */
+.library-new .library-action-grid{
+  display:flex;
+  flex-direction:column;
+  gap:0;
+  width:100%;
+  margin:0;
+  padding:0;
+  border:0;
+}
+.library-new .library-action-card{
+  position:relative;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  width:100%;
+  min-width:0;
+  min-height:0;
+  margin:0;
+  padding:1rem 2.2rem 1rem .85rem!important;
+  border:0!important;
+  border-bottom:1px solid var(--border-subtle)!important;
+  border-radius:0!important;
+  background:transparent!important;
+  box-shadow:none!important;
+  color:var(--color-text);
+  text-align:left;
+  white-space:normal;
+}
+.library-new .library-action-card:first-child{
+  border-top:1px solid var(--border-subtle)!important;
+}
+.library-new .library-action-card::after{
+  content:"›";
+  position:absolute;
+  right:.55rem;
+  top:50%;
+  transform:translateY(-50%);
+  color:var(--color-text-light);
+  font-size:1.65rem;
+  font-weight:400;
+  line-height:1;
+  transition:transform 180ms ease,color 180ms ease;
+}
+.library-new .library-action-card:hover::after{
+  transform:translate(3px,-50%);
+  color:var(--color-primary);
+}
+.library-new .library-action-text{
+  display:block;
+  min-width:0;
+  width:100%;
+}
+.library-new .library-action-text strong{
+  display:block;
+  margin:0;
+  color:var(--color-primary);
+  font-size:1.02rem;
+  font-weight:750;
+  line-height:1.4;
+  overflow-wrap:anywhere;
+}
+.library-new .library-action-text small{
+  display:block;
+  margin:.25rem 0 0;
+  color:var(--color-text-light);
+  font-size:.9rem;
+  line-height:1.5;
+  white-space:normal;
+  overflow-wrap:anywhere;
+}
+.library-new .library-action-card:hover{
+  background:rgba(44,93,131,.035)!important;
+  transform:none;
+}
+body.dark .library-new .library-santidad-callout{
+  background:rgba(202,164,93,.09);
+}
+body.dark .library-new .library-action-card:hover{
+  background:rgba(127,178,214,.07)!important;
+}
+@media(max-width:640px){
+  .library-new .library-santidad-paths{grid-template-columns:1fr;gap:0}
+  .library-new .library-santidad-path,
+  .library-new .library-santidad-path:nth-last-child(-n+2){
+    padding:.8rem .75rem;
+    border-bottom:1px solid var(--border-subtle);
+  }
+  .library-new .library-santidad-path:last-child{border-bottom:0}
+  .library-new .library-action-card{padding:1rem 2rem .95rem .75rem!important}
+}
