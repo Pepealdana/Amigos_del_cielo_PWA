@@ -59,4 +59,27 @@ test.describe("Santo Rosario", () => {
     await expect(page.locator('[data-mystery-item="gloriosos-0"] .rosario-inline-panel')).toBeHidden();
     await expect(page.locator('[data-mystery-item="gloriosos-1"] .rosario-inline-panel')).toBeVisible();
   });
+
+  test("presenta las oraciones de cada decena en el orden correcto", async ({ page }) => {
+    await page.locator('[data-group="gozosos"] summary').click();
+    await page.locator('[data-open-mystery="gozosos"][data-index="0"]').click();
+
+    const run = page.locator(".rosario-run-card");
+    await expect(run.locator(".rosario-our-father")).toContainText("Padre Nuestro");
+    await expect(run.locator(".rosario-our-father")).toContainText("santificado sea tu Nombre");
+    await expect(run.locator(".rosario-hail")).toContainText("Avemaría");
+    const firstPrayer = await run.locator(".rosario-our-father").evaluate(el => el.compareDocumentPosition(el.nextElementSibling) & Node.DOCUMENT_POSITION_FOLLOWING);
+    expect(firstPrayer).toBeTruthy();
+
+    for (let i = 0; i < 10; i++) {
+      await run.locator('[data-count="1"]').click();
+    }
+
+    await expect(run.locator(".rosario-prayer-step").nth(0)).toContainText("Gloria al Padre");
+    await expect(run.locator(".rosario-fatima-prayer")).toContainText("Oh Jesús mío, perdónanos");
+    await expect(run.locator(".rosario-fatima-prayer")).toContainText("lleva al cielo a todas las almas");
+    await expect(run.locator(".rosario-fatima-prayer")).toContainText("especialmente las más necesitadas de tu misericordia");
+    await expect(run.getByRole("button", { name: "Continuar al siguiente misterio" })).toBeVisible();
+  });
+
 });
