@@ -29,13 +29,13 @@ function rosarioRunMarkup(g,m,p){
 }
 function renderRosario(){
  const view=document.getElementById("view");
- view.innerHTML='<section class="rosario-page"><header class="rosario-hero"><h1>Santo Rosario</h1></header><div class="rosario-intro"><p>Selecciona los misterios correspondientes al día y comienza a rezar. Tu avance se guarda en este dispositivo.</p></div><div id="rosario-resume-slot"></div><div id="rosario-groups" class="rosario-groups"></div><div id="rosario-dialog"></div></section>';
+ view.innerHTML='<section class="rosario-page"><header class="rosario-hero"><img class="rosario-hero-image" src="./assets/images/santos/jesus-con-los-pueblos.webp" alt="Jesús reúne a personas de distintos pueblos y generaciones" loading="eager"><h1>Santo Rosario</h1></header><div class="rosario-intro"><p>Selecciona los misterios correspondientes al día y comienza a rezar. Tu avance se guarda en este dispositivo.</p></div><div id="rosario-resume-slot"></div><div id="rosario-groups" class="rosario-groups"></div><div id="rosario-dialog"></div></section>';
  cargarDatosRosario().then(data=>{
   const groups=document.getElementById("rosario-groups");if(!groups)return;
   const saved=RosarioService.get();
   if(rosarioHasPendingProgress(saved)){rosarioExpandedGroup=saved.groupId;rosarioSelectedMystery={groupId:saved.groupId,index:saved.mysteryIndex}}
   document.getElementById("rosario-resume-slot").innerHTML=rosarioResumeMarkup(saved);
-  groups.innerHTML=data.groups.map(g=>'<details class="rosario-group rosario-'+g.id+'" data-group="'+g.id+'" '+(rosarioExpandedGroup===g.id?'open':'')+'><summary><span class="rosario-group-title"><strong>'+escapeRosario(g.name)+'</strong><small>'+escapeRosario(g.days.join(" y "))+' · '+escapeRosario(g.description)+'</small></span><span class="rosario-open-label" aria-hidden="true">Ver misterios</span></summary><div class="rosario-group-panel"><ol class="rosario-mystery-list">'+g.mysteries.map((m,i)=>'<li class="rosario-mystery-item" data-mystery-item="'+g.id+'-'+i+'"><button type="button" class="rosario-mystery-trigger" data-open-mystery="'+g.id+'" data-index="'+i+'"><span class="rosario-number">'+(i+1)+'</span><span>'+escapeRosario(m.title)+'</span></button>'+rosarioMysteryMarkup(g,m,i,saved)+'</li>').join("")+'</ol></div></details>').join("");
+  groups.innerHTML=data.groups.map(g=>'<details class="rosario-group rosario-'+g.id+'" data-group="'+g.id+'" '+(rosarioExpandedGroup===g.id?'open':'')+'><summary><span class="rosario-group-title"><strong>'+escapeRosario(g.name)+'</strong><small>'+escapeRosario(g.days.join(" y "))+' · '+escapeRosario(g.description)+'</small></span><span class="rosario-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="rosario-group-panel"><ol class="rosario-mystery-list">'+g.mysteries.map((m,i)=>'<li class="rosario-mystery-item" data-mystery-item="'+g.id+'-'+i+'"><button type="button" class="rosario-mystery-trigger" data-open-mystery="'+g.id+'" data-index="'+i+'"><span class="rosario-number">'+(i+1)+'</span><span>'+escapeRosario(m.title)+'</span></button>'+rosarioMysteryMarkup(g,m,i,saved)+'</li>').join("")+'</ol></div></details>').join("");
   document.querySelectorAll(".rosario-group").forEach(d=>d.addEventListener("toggle",()=>{if(d.open){rosarioExpandedGroup=d.dataset.group;document.querySelectorAll(".rosario-group").forEach(other=>{if(other!==d)other.open=false})}}));
   if(rosarioHasPendingProgress(saved))rosarioRefreshInline(false);
  });
@@ -57,6 +57,14 @@ document.addEventListener("click",event=>{
  const open=event.target.closest("[data-open-mystery]");
  if(open){
   const groupId=open.dataset.openMystery,index=Number(open.dataset.index),g=grupoRosario(groupId);
+  const same=!!(rosarioSelectedMystery&&rosarioSelectedMystery.groupId===groupId&&rosarioSelectedMystery.index===index);
+  if(same){
+   rosarioSelectedMystery=null;
+   const item=open.closest(".rosario-mystery-item");
+   const panel=item&&item.querySelector(".rosario-inline-panel");
+   if(panel){panel.hidden=true;panel.innerHTML="";}
+   return;
+  }
   rosarioExpandedGroup=groupId;rosarioSelectedMystery={groupId,index};
   RosarioService.start(groupId);RosarioService.setMystery(index);
   document.querySelectorAll(".rosario-group").forEach(d=>{d.open=d.dataset.group===groupId});
