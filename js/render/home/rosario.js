@@ -41,7 +41,7 @@ function renderRosario(){
  });
  return "";
 }
-function rosarioRefreshInline(scroll=true){
+function rosarioRefreshInline(scroll=true,beadFeedback=false){
  const p=RosarioService.get(),g=grupoRosario(p.groupId);if(!g)return;
  rosarioExpandedGroup=g.id;rosarioSelectedMystery={groupId:g.id,index:p.mysteryIndex};
  const group=document.querySelector('[data-group="'+g.id+'"]');if(group)group.open=true;
@@ -49,7 +49,7 @@ function rosarioRefreshInline(scroll=true){
  document.querySelectorAll(".rosario-inline-panel").forEach(panel=>{panel.hidden=true;panel.innerHTML=""});
  document.querySelectorAll("[data-open-mystery]").forEach(button=>{const active=button.dataset.openMystery===g.id&&Number(button.dataset.index)===p.mysteryIndex;button.setAttribute("aria-expanded",String(active));button.classList.toggle("is-active",active)});
  const item=document.querySelector('[data-mystery-item="'+g.id+'-'+p.mysteryIndex+'"]');
- if(item){const m=g.mysteries[p.mysteryIndex];item.querySelector(".rosario-inline-panel").outerHTML=rosarioMysteryMarkup(g,m,p.mysteryIndex,p);if(scroll)item.scrollIntoView({behavior:"smooth",block:"nearest"})}
+ if(item){const m=g.mysteries[p.mysteryIndex];item.querySelector(".rosario-inline-panel").outerHTML=rosarioMysteryMarkup(g,m,p.mysteryIndex,p);const panel=item.querySelector(".rosario-inline-panel");if(!scroll)panel.classList.add("rosario-no-enter");if(beadFeedback){const beadIndex=p.decadeCount>0?p.decadeCount-1:0;const bead=panel.querySelectorAll(".rosario-bead")[beadIndex];if(bead)bead.classList.add("rosario-bead-feedback");try{if(!window.matchMedia("(prefers-reduced-motion: reduce)").matches&&typeof navigator.vibrate==="function")navigator.vibrate(12)}catch(error){/* La vibración es opcional y depende del dispositivo. */}}if(scroll)item.scrollIntoView({behavior:"smooth",block:"nearest"})}
  const slot=document.getElementById("rosario-resume-slot");if(slot)slot.innerHTML=rosarioResumeMarkup(p);
 }
 document.addEventListener("click",event=>{
@@ -73,7 +73,7 @@ document.addEventListener("click",event=>{
   rosarioRefreshInline();return;
  }
  const count=event.target.closest("[data-count]");
- if(count){const p=RosarioService.get();RosarioService.setCount(p.decadeCount+Number(count.dataset.count));rosarioRefreshInline(false);return}
+ if(count){const p=RosarioService.get();const next=Math.max(0,Math.min(10,p.decadeCount+Number(count.dataset.count)));if(next===p.decadeCount)return;RosarioService.setCount(next);rosarioRefreshInline(false,true);return}
  if(event.target.closest("[data-next-mystery]")){
   const p=RosarioService.get();
   if(p.mysteryIndex===4){RosarioService.finish();rosarioSelectedMystery=null;const slot=document.getElementById("rosario-resume-slot");if(slot)slot.innerHTML="";const item=document.querySelector('[data-mystery-item="'+p.groupId+'-4"]');if(item)item.querySelector(".rosario-inline-panel").innerHTML='<article class="rosario-finished"><h3>Rosario completado</h3><p>Has terminado los cinco misterios. Que esta oración acompañe tu camino.</p><button type="button" class="rosario-primary" data-new-rosary>Comenzar otro Rosario</button></article>'}
