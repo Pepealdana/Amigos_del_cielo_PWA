@@ -2321,7 +2321,7 @@
         "movable": false,
         "liturgicalRank": "Memoria"
       },
-      "image": "assets/images/santos/santa_lucia_de_siracusa.webp?v=395",
+      "image": "assets/images/santos/santa_lucia_de_siracusa.webp",
       "prayerStructure": {
         "type": "standard-novena",
         "dailyPrayerFields": [
