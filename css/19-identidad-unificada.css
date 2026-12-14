@@ -209,3 +209,136 @@
   min-height:0!important;
  }
 }
+
+
+/* v416 — Portadas limpias, imagen visible y navegación editorial */
+:root{--adc-landscape:url("../assets/images/ambientes/amanecer-camino.png")}
+
+/* Un único lenguaje para todas las cabeceras: imagen clara, sin viñeta oscura */
+.page-header,.library-hero,.catalog-head{
+ background-color:#dce8ef!important;
+ background-image:linear-gradient(90deg,rgba(15,43,65,.20),rgba(15,43,65,.08) 56%,rgba(15,43,65,0)),var(--adc-landscape)!important;
+ background-size:cover!important;
+ background-position:center 54%!important;
+ border:0!important;border-radius:0!important;box-shadow:none!important;
+ min-height:clamp(190px,42vw,245px)!important;
+}
+/* En las portadas solo permanece el título; se retiran bajadas y etiquetas */
+.page-header .page-subtitle,
+.library-hero .page-subtitle,
+.library-hero .section-kicker,
+.library-hero .library-kicker,
+.catalog-head p,
+.catalog-head .section-kicker{display:none!important}
+.page-header .page-title,
+.library-hero .page-title,
+.catalog-head h2{
+ color:#fff!important;text-shadow:0 2px 12px rgba(10,30,48,.30)!important;
+ margin:0!important;max-width:22ch!important;
+}
+.page-header:after,.library-hero:after,.catalog-head:after{
+ height:3px!important;opacity:.65!important;
+}
+
+/* La portada comienza justo bajo la barra fija, sin franja del lienzo */
+#view{padding-top:0!important}
+.page-shell{padding-top:0!important}
+.page-shell>.page-header,
+.camino-page>.page-header,
+.library-new>.library-hero,
+.catalog-page>.catalog-head{
+ margin-top:-1px!important;
+}
+.library-new{padding-top:0!important}
+.library-new>.library-hero{
+ left:calc(50% - 50vw)!important;width:100vw!important;
+ margin-bottom:1.25rem!important;
+}
+@media(max-width:700px){
+ .page-header,.library-hero,.catalog-head{
+  height:clamp(190px,43vw,235px)!important;min-height:0!important;
+  padding:1.2rem 24px!important;
+  background-position:center 54%!important;
+ }
+ .page-header,.camino-page>.page-header{margin-top:-1px!important}
+ .library-new>.library-hero{margin-top:-1px!important}
+}
+
+/* La portada de la novena recomendada conserva su fotografía en tema oscuro */
+.saint-of-day{
+ background-image:linear-gradient(180deg,rgba(12,37,60,.12),rgba(12,37,60,.32)),var(--adc-landscape)!important;
+ background-size:cover!important;background-position:center 56%!important;
+}
+body.dark .saint-of-day{
+ background-color:#223447!important;
+ background-image:linear-gradient(180deg,rgba(8,25,41,.10),rgba(8,25,41,.36)),var(--adc-landscape)!important;
+ border-color:rgba(203,213,225,.18)!important;
+}
+body.dark .catalog-head{
+ background-color:#223447!important;
+ background-image:linear-gradient(90deg,rgba(8,25,41,.18),rgba(8,25,41,.06) 56%,rgba(8,25,41,0)),var(--adc-landscape)!important;
+}
+
+/* Rosario: texto y superficies legibles en modo oscuro */
+body.dark .rosario-page,
+html[data-theme="oscuro"] .rosario-page{color:#e8eef5!important}
+body.dark .rosario-detail-card,
+html[data-theme="oscuro"] .rosario-detail-card{
+ color:#e8eef5!important;background:transparent!important;
+}
+body.dark .rosario-detail-card h3,
+body.dark .rosario-detail-card h4,
+body.dark .rosario-hail h4,
+body.dark .rosario-prayer-step h4,
+html[data-theme="oscuro"] .rosario-detail-card h3,
+html[data-theme="oscuro"] .rosario-detail-card h4,
+html[data-theme="oscuro"] .rosario-hail h4,
+html[data-theme="oscuro"] .rosario-prayer-step h4{
+ color:#f1f5f9!important;
+}
+body.dark .rosario-detail-card p,
+body.dark .rosario-detail-card li,
+body.dark .rosario-detail-card strong,
+body.dark .rosario-intro,
+body.dark .rosario-group-title small,
+body.dark .rosario-progress-label,
+body.dark .rosario-manual-hint,
+html[data-theme="oscuro"] .rosario-detail-card p,
+html[data-theme="oscuro"] .rosario-detail-card li,
+html[data-theme="oscuro"] .rosario-detail-card strong,
+html[data-theme="oscuro"] .rosario-intro,
+html[data-theme="oscuro"] .rosario-group-title small,
+html[data-theme="oscuro"] .rosario-progress-label,
+html[data-theme="oscuro"] .rosario-manual-hint{
+ color:#d2dce7!important;
+}
+body.dark .rosario-detail-card blockquote,
+html[data-theme="oscuro"] .rosario-detail-card blockquote{
+ background:#263b50!important;border-left-color:#83a9cc!important;
+ color:#f1f5f9!important;border-radius:0 12px 12px 0!important;
+}
+body.dark .rosario-detail-card blockquote *,
+html[data-theme="oscuro"] .rosario-detail-card blockquote *{color:#f1f5f9!important}
+body.dark .rosario-hail,
+html[data-theme="oscuro"] .rosario-hail{
+ background:#263b50!important;color:#f1f5f9!important;
+}
+body.dark .rosario-group,
+html[data-theme="oscuro"] .rosario-group{
+ background:#1e3042!important;border-color:#40566b!important;
+}
+body.dark .rosario-group summary,
+html[data-theme="oscuro"] .rosario-group summary{color:#edf3f8!important}
+body.dark .rosario-chevron,
+html[data-theme="oscuro"] .rosario-chevron{
+ background:#30485f!important;color:#e8f0f7!important;border-color:#536d84!important;
+}
+body.dark .rosario-bead,
+html[data-theme="oscuro"] .rosario-bead{
+ background:#263b50!important;border-color:#7895b0!important;color:#edf3f8!important;
+}
+body.dark .rosario-bead.done,
+html[data-theme="oscuro"] .rosario-bead.done{
+ background:#476b8b!important;border-color:#a9c7e2!important;color:#fff!important;
+}
+body.dark .rosario-run-card{border-top-color:#43596d!important}
