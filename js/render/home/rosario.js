@@ -5,7 +5,7 @@ let rosarioSelectedMystery=null;
 async function cargarDatosRosario(){if(rosarioDataCache)return rosarioDataCache;const r=await fetch("./data/rosario.json");if(!r.ok)throw new Error("No se pudo cargar el contenido del Rosario.");rosarioDataCache=await r.json();return rosarioDataCache}
 function escapeRosario(value){return String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 function grupoRosario(id){return rosarioDataCache.groups.find(g=>g.id===id)}
-function rosarioHasPendingProgress(p){return !!(p&&p.groupId&&grupoRosario(p.groupId)&&!p.finishedAt&&p.startedAt)}
+function rosarioHasPendingProgress(p){return !!(p&&p.groupId&&grupoRosario(p.groupId)&&!p.finishedAt&&((Number(p.decadeCount)>0)||(Array.isArray(p.completed)&&p.completed.length>0)))}
 function rosarioResumeMarkup(p){if(!rosarioHasPendingProgress(p))return "";const g=grupoRosario(p.groupId);return '<button type="button" class="rosario-resume" data-resume-rosario><span>Continuar donde lo dejaste</span><small>'+escapeRosario(g.name)+' · Misterio '+(p.mysteryIndex+1)+' · '+p.decadeCount+'/10 cuentas</small></button>'}
 function rosarioDialog(title,message,confirmLabel,onConfirm){
  const host=document.getElementById("rosario-dialog");if(!host)return;
