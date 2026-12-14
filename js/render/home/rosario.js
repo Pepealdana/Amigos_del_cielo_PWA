@@ -21,17 +21,17 @@ function rosarioMysteryMarkup(g,m,i,p){
  const isRunning=selected&&p&&p.groupId===g.id&&!p.finishedAt&&p.mysteryIndex===i;
  let html='<div class="rosario-inline-panel" '+(selected?'':'hidden')+'>';
  if(selected){
-  html+='<article class="rosario-detail-card"><p class="rosario-kicker">'+escapeRosario(g.name)+' · Misterio '+(i+1)+'</p><h3>'+escapeRosario(m.title)+'</h3><section><h4>Palabra de Dios</h4><blockquote>«'+escapeRosario(m.scripture)+'»</blockquote><p class="rosario-reference">'+escapeRosario(m.reference)+'</p></section><section><h4>Intenciones</h4><p>'+escapeRosario(m.intention)+'</p></section>';
+  html+='<div class="rosario-detail-card"><p class="rosario-kicker">'+escapeRosario(g.name)+' · Misterio '+(i+1)+'</p><h3>'+escapeRosario(m.title)+'</h3><section><h4>Palabra de Dios</h4><blockquote>«'+escapeRosario(m.scripture)+'»</blockquote><p class="rosario-reference">'+escapeRosario(m.reference)+'</p></section><section><h4>Intenciones</h4><p>'+escapeRosario(m.intention)+'</p></section>';
   if(isRunning)html+=rosarioRunMarkup(g,m,p);
   else html+='<button class="rosario-primary" data-start-mystery="'+g.id+'" data-index="'+i+'">Comenzar este misterio</button>';
-  html+='</article>';
+  html+='</div>';
  }
  return html+'</div>';
 }
 function rosarioRunMarkup(g,m,p){
  const done=p.decadeCount;
  const beads=Array.from({length:10},(_,i)=>'<button type="button" class="rosario-bead '+(i<done?'done':'')+'" data-set-count="'+(i+1)+'" aria-label="'+(i<done?'Cuenta completada':'Marcar hasta la cuenta '+(i+1))+'" aria-pressed="'+(i<done?'true':'false')+'"><span>'+(i<done?'✓':i+1)+'</span></button>').join("");
- return '<section class="rosario-run-card"><div class="rosario-run-head"><p class="rosario-kicker">'+(p.mode==="guided"?"RECORRIDO GUIADO":"RECORRIDO MANUAL")+'</p><button data-rosario-close class="rosario-text-button">Cerrar recorrido</button></div><p class="rosario-progress-label">Misterio '+(p.mysteryIndex+1)+' de 5</p><div class="rosario-beads" aria-label="Diez cuentas del Avemaría">'+beads+'</div><div class="rosario-hail"><h4>Avemaría</h4><p>'+escapeRosario(rosarioDataCache.prayers.hail)+'</p></div><p class="rosario-manual-hint">Después de rezar el Avemaría, pulsa Siguiente para avanzar una cuenta.</p><div class="rosario-controls"><button class="rosario-step-back" data-count="-1" '+(done===0?'disabled':'')+'>Anterior</button><button class="rosario-step-next" data-count="1" '+(done===10?'disabled':'')+'>Siguiente</button></div>'+(done===10?'<div class="rosario-prayer-step"><h4>Gloria</h4><p>'+escapeRosario(rosarioDataCache.prayers.glory)+'</p></div><button class="rosario-primary" data-next-mystery>'+(p.mysteryIndex===4?'Finalizar Rosario':'Continuar al siguiente misterio')+'</button>':'')+'<button class="rosario-reset" data-reset>Reiniciar este misterio</button></section>';
+ return '<section class="rosario-run-card"><div class="rosario-run-head"><p class="rosario-kicker">'+(p.mode==="guided"?"RECORRIDO GUIADO":"RECORRIDO MANUAL")+'</p><button data-rosario-close class="rosario-text-button">Cerrar recorrido</button></div><p class="rosario-progress-label">Misterio '+(p.mysteryIndex+1)+' de 5</p><div class="rosario-beads" aria-label="Diez cuentas del Avemaría">'+beads+'</div><div class="rosario-hail"><h4>Avemaría</h4><p>'+escapeRosario(rosarioDataCache.prayers.hail)+'</p></div><p class="rosario-manual-hint">Después de rezar el Avemaría, pulsa Siguiente para avanzar una cuenta.</p><div class="rosario-controls"><button class="rosario-step-back" data-count="-1" '+(done===0?'disabled':'')+'>Anterior</button><button class="rosario-step-next" data-count="1" '+(done===10?'disabled':'')+'>Siguiente</button></div>'+(done===10?'<div class="rosario-prayer-step"><h4>Gloria</h4><p>'+escapeRosario(rosarioDataCache.prayers.glory)+'</p></div><button class="rosario-primary" data-next-mystery>'+(p.mysteryIndex===4?'Finalizar Rosario':'Continuar al siguiente misterio')+'</button>':'')+'<div class="rosario-session-actions"><button class="rosario-reset" data-reset>Reiniciar este misterio</button><button class="rosario-discard" data-discard>Descartar recorrido</button></div></section>';
 }
 function renderRosario(){
  const view=document.getElementById("view");
@@ -87,7 +87,8 @@ document.addEventListener("click",event=>{
   if(p.mysteryIndex===4){RosarioService.finish();document.getElementById("rosario-resume-slot").innerHTML="";const item=document.querySelector('[data-mystery-item="'+p.groupId+'-4"]');if(item)item.querySelector(".rosario-inline-panel").innerHTML='<article class="rosario-run-card rosario-finished"><h3>Rosario completado</h3><p>Has terminado los cinco misterios. Que esta oración acompañe tu camino.</p><button class="rosario-primary" data-new-rosary>Comenzar otro Rosario</button></article>'}
   else{RosarioService.completeMystery();rosarioRefreshInline()}return;
  }
- if(event.target.closest("[data-reset]")){rosarioDialog("Reiniciar este misterio","Se pondrán nuevamente en cero las diez cuentas de este misterio. ¿Deseas continuar?","Sí, reiniciar",()=>{RosarioService.setCount(0);rosarioRefreshInline()});return}
+ if(event.target.closest("[data-reset]")){rosarioDialog("Reiniciar este misterio","Se borrará el avance de sus diez cuentas. Los demás misterios conservarán su progreso. ¿Deseas continuar?","Sí, reiniciar",()=>{RosarioService.resetMystery();rosarioRefreshInline()});return}
+ if(event.target.closest("[data-discard]")){rosarioDialog("Descartar este recorrido","Se eliminará el avance guardado de este Rosario. Esta acción no se puede deshacer.","Descartar recorrido",()=>{RosarioService.clearSession();rosarioSelectedMystery=null;rosarioExpandedGroup=null;renderRosario()});return}
  if(event.target.closest("[data-rosario-close]")){rosarioSelectedMystery=null;document.querySelectorAll(".rosario-inline-panel").forEach(panel=>{panel.hidden=true;panel.innerHTML=""});return}
  if(event.target.closest("[data-new-rosary]")){const p=RosarioService.get();RosarioService.start(p.groupId,p.mode);RosarioService.setMystery(0);rosarioRefreshInline();return}
 });

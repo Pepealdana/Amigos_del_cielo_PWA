@@ -94,3 +94,33 @@
 @keyframes rosario-inline-in{from{opacity:0;transform:translateY(-5px)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){.rosario-inline-panel{animation:none}}
 @media(min-width:700px){.rosario-groups{display:flex;flex-direction:column}.rosario-hero-image{width:100%;height:auto;max-height:440px;object-fit:contain}}
+
+/* Rosario móvil: contenido en flujo, sin tarjetas anidadas ni pérdida de ancho */
+.rosario-mystery-list{padding:0 12px}
+.rosario-mystery-item{width:100%;min-width:0}
+.rosario-mystery-trigger{width:100%;min-width:0}
+.rosario-inline-panel{width:100%;min-width:0;padding:2px 0 18px;overflow:visible}
+.rosario-detail-card{width:100%;max-width:none;min-width:0;margin:0;padding:8px 5px 16px;border:0;border-radius:0;background:transparent;box-shadow:none;line-height:1.65}
+.rosario-detail-card section{margin:16px 0}
+.rosario-detail-card blockquote{margin:10px 0;padding:15px 17px;border-left:3px solid var(--group-line);border-radius:0 12px 12px 0}
+.rosario-run-card{width:100%;max-width:none;min-width:0;margin:16px 0 0;padding:16px 0 4px;border:0;border-top:1px solid var(--group-line);border-radius:0;background:transparent;box-shadow:none}
+.rosario-beads{width:min(100%,390px);max-width:390px;grid-template-columns:repeat(5,minmax(42px,1fr));gap:12px;margin:18px auto 20px;padding:0 5px}
+.rosario-bead{width:100%;min-width:42px;max-width:62px;justify-self:center;aspect-ratio:1;border:2px solid #d2dce4;border-radius:50%;background:#f7f9fb;color:#526a7c;font-size:1rem;box-shadow:0 2px 5px #29496712}
+.rosario-bead.done{background:var(--group-bg);border-color:var(--group-ink);color:var(--group-ink)}
+.rosario-hail{width:100%;margin:14px 0 10px;padding:16px 18px;border-radius:14px;background:var(--group-bg);line-height:1.7}
+.rosario-hail p{overflow-wrap:anywhere}
+.rosario-controls{justify-content:flex-end;margin:10px 0 0}
+.rosario-controls button{flex:0 1 132px;min-height:44px}
+.rosario-session-actions{display:flex;justify-content:center;align-items:center;gap:20px;flex-wrap:wrap;margin:14px 0 0}
+.rosario-reset,.rosario-discard{display:inline-flex;margin:0;padding:9px 5px;border:0;background:transparent;color:#526a7c;font-weight:650}
+.rosario-discard{color:#8a5b5b}
+.rosario-prayer-step{margin:16px 0;padding:14px 16px}
+@media(max-width:420px){
+ .rosario-page{padding-left:14px;padding-right:14px}
+ .rosario-mystery-list{padding-left:8px;padding-right:8px}
+ .rosario-detail-card{padding-left:2px;padding-right:2px}
+ .rosario-run-card{padding-left:0;padding-right:0}
+ .rosario-beads{gap:8px;padding:0 2px}
+ .rosario-bead{min-width:40px}
+ .rosario-hail{padding:14px 15px}
+}
