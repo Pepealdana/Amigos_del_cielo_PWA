@@ -478,3 +478,49 @@ body.dark .rosario-run-card{border-top-color:#43596d!important}
   max-height:var(--adc-hero-height)!important;
  }
 }
+
+/* v420 — Corrección de cascada: altura idéntica a la portada Rosario.
+   Aplicación explícita a cada encabezado real del DOM, sin depender de
+   variables heredadas ni de la altura intrínseca del contenido. */
+#view .catalog-page .catalog-head,
+#view .catalog-head,
+#view .camino-page > .page-header,
+#view .page-shell > .page-header,
+#view .library-new > .library-hero,
+#view .library-hero,
+#view .rosario-page > .rosario-hero{
+ height:270px!important;
+ min-height:270px!important;
+ max-height:270px!important;
+ box-sizing:border-box!important;
+ flex:none!important;
+ overflow:hidden!important;
+}
+#view .catalog-page .catalog-head,
+#view .catalog-head,
+#view .camino-page > .page-header,
+#view .page-shell > .page-header,
+#view .library-new > .library-hero,
+#view .library-hero{
+ padding-top:18px!important;
+ padding-bottom:18px!important;
+ display:flex!important;
+ justify-content:flex-end!important;
+}
+#view .rosario-page > .rosario-hero .rosario-hero-image{
+ height:100%!important;
+ max-height:100%!important;
+}
+@media(max-width:700px){
+ #view .catalog-page .catalog-head,
+ #view .catalog-head,
+ #view .camino-page > .page-header,
+ #view .page-shell > .page-header,
+ #view .library-new > .library-hero,
+ #view .library-hero,
+ #view .rosario-page > .rosario-hero{
+  height:270px!important;
+  min-height:270px!important;
+  max-height:270px!important;
+ }
+}
