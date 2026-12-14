@@ -463,3 +463,18 @@ body.dark .rosario-run-card{border-top-color:#43596d!important}
   animation:none!important;transition:none!important;
  }
 }
+
+/* v419 — Todas las portadas toman la altura compacta ya aprobada en Rosario.
+   La misma variable gobierna Santos, Mi camino, Biblioteca y Configuración,
+   tanto en tema claro como oscuro. */
+@media(max-width:700px){
+ :root{--adc-hero-height:clamp(190px,39vw,280px)}
+ #view .page-header,
+ #view .library-hero,
+ #view .catalog-head,
+ #view .rosario-page>.rosario-hero{
+  height:var(--adc-hero-height)!important;
+  min-height:var(--adc-hero-height)!important;
+  max-height:var(--adc-hero-height)!important;
+ }
+}
