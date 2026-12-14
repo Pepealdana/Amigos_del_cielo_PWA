@@ -1,0 +1,28 @@
+/* EXPERIENCIA VISUAL EDITORIAL — AMIGOS DEL CIELO */
+:root{--adc-landscape:url("../assets/images/ambientes/amanecer-camino.png");--adc-gold:#d7b36c}
+.page-header,.library-hero,.catalog-head{
+ position:relative;isolation:isolate;overflow:hidden;min-height:clamp(210px,34vw,310px);
+ display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;gap:.45rem;
+ margin:0 0 1.4rem;padding:clamp(1.25rem,4vw,2.2rem);
+ border:1px solid rgba(255,255,255,.48);border-radius:24px;
+ background-image:linear-gradient(90deg,rgba(10,34,57,.84),rgba(17,49,76,.58) 48%,rgba(17,49,76,.12)),var(--adc-landscape);
+ background-position:center,center 54%;background-size:cover;box-shadow:0 14px 34px rgba(24,53,78,.15)
+}
+.page-header:after,.library-hero:after,.catalog-head:after{content:"";position:absolute;z-index:-1;inset:auto 0 0;height:5px;background:linear-gradient(90deg,var(--adc-gold),transparent)}
+.page-header .section-kicker,.library-hero .section-kicker,.library-hero .library-kicker{color:#f4dca7;letter-spacing:.14em;text-transform:uppercase}
+.page-header .page-title,.library-hero .page-title,.catalog-head h2{max-width:18ch;margin:0;color:#fff!important;font-size:clamp(1.8rem,5.7vw,2.8rem);line-height:1.08;text-wrap:balance;text-shadow:0 2px 16px rgba(0,0,0,.28)}
+.page-header .page-subtitle,.library-hero .page-subtitle,.catalog-head p{max-width:58ch;margin:.25rem 0 0;color:rgba(255,255,255,.93)!important;font-size:clamp(.92rem,2.2vw,1.05rem);line-height:1.6;text-shadow:0 1px 10px rgba(0,0,0,.24)}
+.page-header .page-header-icon{color:#f4dca7}
+.library-hero{max-width:none;padding-top:clamp(2rem,6vw,3.2rem)}
+.catalog-head{display:flex;margin-bottom:1rem}.catalog-head>div{position:relative;z-index:1}
+.camino-page>.page-header{background-position:center,center 57%}
+.library-new .library-hero{background-position:center,center 58%}
+.saint-of-day{position:relative;isolation:isolate;overflow:hidden;padding:clamp(1.4rem,4vw,2rem);border-radius:24px;background-image:linear-gradient(180deg,rgba(12,37,60,.5),rgba(12,37,60,.82)),var(--adc-landscape);background-size:cover;background-position:center 56%;color:#fff}
+.saint-of-day .eyebrow,.saint-of-day h2,.saint-of-day .saint-of-day-title,.saint-of-day .saint-of-day-feast{color:#fff}
+.saint-of-day .saint-of-day-image{border:3px solid rgba(255,255,255,.82);box-shadow:0 14px 36px rgba(0,0,0,.28)}
+.rosario-page .rosario-hero{position:relative;isolation:isolate;overflow:hidden;border-radius:24px;box-shadow:0 14px 34px rgba(24,53,78,.16)}
+.rosario-page .rosario-hero:after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:linear-gradient(90deg,rgba(9,31,52,.66),rgba(9,31,52,.08))}
+.rosario-page .rosario-hero h1{position:absolute;z-index:1;left:clamp(1rem,4vw,2rem);bottom:clamp(1rem,4vw,2rem);margin:0;color:#fff;font-size:clamp(1.8rem,5vw,2.6rem);text-shadow:0 2px 14px rgba(0,0,0,.3)}
+@media(max-width:600px){.page-header,.library-hero,.catalog-head{min-height:220px;padding:1.2rem;border-radius:20px;background-position:center,62% center}.saint-of-day{border-radius:20px}}
+body.dark .page-header,body.dark .library-hero,body.dark .catalog-head{border-color:rgba(255,255,255,.12);box-shadow:0 14px 34px rgba(0,0,0,.28)}
+@media(prefers-reduced-motion:reduce){.page-header,.library-hero,.catalog-head,.saint-of-day{animation:none!important}}
