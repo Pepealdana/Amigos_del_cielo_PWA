@@ -82,4 +82,18 @@ test.describe("Santo Rosario", () => {
     await expect(run.getByRole("button", { name: "Continuar al siguiente misterio" })).toBeVisible();
   });
 
+
+  test("actualiza una cuenta sin volver a animar todo el panel", async ({ page }) => {
+    await page.locator('[data-group="gozosos"] summary').click();
+    await page.locator('[data-open-mystery="gozosos"][data-index="0"]').click();
+    const panel = page.locator('[data-mystery-item="gozosos-0"] .rosario-inline-panel');
+    await page.locator('[data-count="1"]').click();
+    await expect(panel).toHaveClass(/rosario-no-enter/);
+    await expect(panel.locator(".rosario-bead.done")).toHaveCount(1);
+    await expect(panel.locator(".rosario-bead-feedback")).toHaveCount(1);
+    await page.locator('[data-count="1"]').click();
+    await expect(panel.locator(".rosario-bead.done")).toHaveCount(2);
+    await expect(panel.locator(".rosario-bead-feedback")).toHaveCount(1);
+  });
+
 });
