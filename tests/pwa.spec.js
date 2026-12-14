@@ -484,3 +484,39 @@ test.describe("Novenas marianas del 8 de diciembre", () => {
         expect(result.entries[1].image).toBe("assets/images/santos/inmaculada.webp");
     });
 });
+
+test.describe("Santo Rosario: recorrido único", () => {
+    test("elimina la elección de modos y comienza al seleccionar un misterio", async ({ page }) => {
+        await page.goto("/?ruta=rosario");
+        await expect(page.getByRole("heading", { name: "Santo Rosario" })).toBeVisible();
+        await expect(page.locator(".rosario-hero-image")).toHaveCount(0);
+        await expect(page.locator("[data-rosario-mode]")).toHaveCount(0);
+        await page.locator('[data-open-mystery="gozosos"][data-index="0"]').click();
+        await expect(page.locator(".rosario-hail")).toContainText("Avemaría");
+        await expect(page.locator("[data-start-mystery]")).toHaveCount(0);
+        await expect(page.locator("[data-rosario-close]")).toHaveCount(0);
+        await expect(page.locator(".rosario-bead")).toHaveCount(10);
+        const progress = await page.evaluate(() =>
+            JSON.parse(localStorage.getItem("adc-rosario-progress-v1") || "null")
+        );
+        expect(progress.groupId).toBe("gozosos");
+        expect(progress.mysteryIndex).toBe(0);
+        expect(progress.startedAt).toBeTruthy();
+    });
+
+    test("el avance y reinicio del misterio actualizan las diez cuentas", async ({ page }) => {
+        await page.goto("/?ruta=rosario");
+        await page.locator('[data-open-mystery="gozosos"][data-index="0"]').click();
+        await page.locator('[data-count="1"]').click();
+        await expect(page.locator(".rosario-bead.done")).toHaveCount(1);
+        await page.locator("[data-reset]").click();
+        await page.getByRole("button", { name: "Sí, reiniciar" }).click();
+        await expect(page.locator(".rosario-bead.done")).toHaveCount(0);
+        const progress = await page.evaluate(() =>
+            JSON.parse(localStorage.getItem("adc-rosario-progress-v1") || "null")
+        );
+        expect(progress.decadeCount).toBe(0);
+        expect(progress.completed).toEqual([]);
+    });
+});
+
