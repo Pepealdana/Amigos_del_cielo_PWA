@@ -423,3 +423,43 @@ body.dark .rosario-run-card{border-top-color:#43596d!important}
  #view .page-header,#view .library-hero,#view .catalog-head{padding-left:max(32px,calc((100vw - 980px)/2 + 32px))!important;padding-right:max(32px,calc((100vw - 980px)/2 + 32px))!important}
  #view .rosario-page>.rosario-hero h1{left:max(32px,calc((100vw - 980px)/2 + 32px))!important}
 }
+
+/* v418 — Rosario: misma cota superior y proporción de las portadas principales */
+#view .rosario-page{
+ margin-top:-40px!important;
+ padding-top:0!important;
+}
+#view .rosario-page>.rosario-hero{
+ height:var(--adc-hero-height)!important;
+ min-height:var(--adc-hero-height)!important;
+ max-height:var(--adc-hero-height)!important;
+ margin-top:0!important;
+ margin-bottom:1.1rem!important;
+}
+#view .rosario-page>.rosario-hero .rosario-hero-image{
+ width:100%!important;height:100%!important;
+ object-fit:cover!important;object-position:center 48%!important;
+}
+/* Menú lateral: apertura siempre limpia y acordeones con transición suave */
+.side-menu .menu-accordion-trigger{
+ transition:background-color .22s ease,border-color .22s ease,color .22s ease;
+}
+.side-menu .menu-accordion-panel:not([hidden]){
+ animation:menuPanelReveal .24s cubic-bezier(.2,.75,.25,1) both!important;
+ transform-origin:top center;
+}
+.side-menu .menu-accordion-panel button{
+ transition:background-color .18s ease,color .18s ease,transform .18s ease;
+}
+.side-menu .menu-accordion-panel button:active{
+ transform:translateX(2px);
+}
+.side-menu .menu-chevron{
+ transition:transform .24s cubic-bezier(.2,.75,.25,1)!important;
+}
+@media(prefers-reduced-motion:reduce){
+ .side-menu .menu-accordion-trigger,.side-menu .menu-accordion-panel,
+ .side-menu .menu-accordion-panel button,.side-menu .menu-chevron{
+  animation:none!important;transition:none!important;
+ }
+}

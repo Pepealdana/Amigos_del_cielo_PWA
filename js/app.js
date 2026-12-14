@@ -540,7 +540,19 @@ function alternarMenu() {
     }
 }
 
+function restablecerAcordeonesMenu() {
+    document.querySelectorAll("#side-menu .menu-accordion-trigger").forEach(boton => {
+        boton.setAttribute("aria-expanded", "false");
+        boton.classList.remove("is-expanded");
+    });
+    document.querySelectorAll("#side-menu .menu-accordion-panel").forEach(panel => {
+        panel.hidden = true;
+    });
+}
+
 function abrirMenu() {
+    // Cada apertura comienza desde un estado predecible y contraído.
+    restablecerAcordeonesMenu();
     elementoConFocoAntesDelMenu =
         document.activeElement;
 
