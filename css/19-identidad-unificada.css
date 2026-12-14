@@ -178,3 +178,34 @@
 .camino-page .library-discover-option.is-open .library-discover-option-chevron{
  margin:0!important;
 }
+
+/* Refinamiento móvil: acercar la portada al encabezado superior */
+@media(max-width:700px){
+ .camino-page>.page-header{
+  margin-top:-10px!important;
+  height:clamp(205px,50vw,245px)!important;
+  min-height:0!important;
+ }
+}
+/* Biblioteca: la portada debe escapar del contenedor editorial con padding */
+.library-new>.library-hero{
+ position:relative!important;
+ width:100vw!important;max-width:none!important;
+ left:calc(50% - 50vw)!important;
+ transform:none!important;
+ margin-top:0!important;
+ margin-bottom:1.35rem!important;
+ box-sizing:border-box!important;
+ border-radius:0!important;
+ border-left:0!important;border-right:0!important;
+ box-shadow:none!important;
+}
+@media(max-width:700px){
+ .library-new>.library-hero{
+  width:100vw!important;
+  left:calc(50% - 50vw)!important;
+  padding-left:24px!important;padding-right:24px!important;
+  height:clamp(205px,50vw,245px)!important;
+  min-height:0!important;
+ }
+}
