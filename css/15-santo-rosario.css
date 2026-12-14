@@ -217,3 +217,19 @@
 .rosario-mystery-list li:has(.rosario-inline-panel:not([hidden])) .rosario-mystery-trigger{
   margin-bottom:0!important;
 }
+
+
+/* Feedback localizado para las cuentas: nunca anima ni repinta toda la vista. */
+.rosario-inline-panel.rosario-no-enter{animation:none!important}
+.rosario-bead-feedback{animation:rosario-bead-feedback .32s ease-out}
+@keyframes rosario-bead-feedback{
+  0%{transform:scale(.88);box-shadow:0 0 0 0 color-mix(in srgb,var(--group-ink,#34536e) 28%,transparent)}
+  55%{transform:scale(1.08);box-shadow:0 0 0 7px color-mix(in srgb,var(--group-ink,#34536e) 10%,transparent)}
+  100%{transform:scale(1);box-shadow:0 2px 5px #29496712}
+}
+.rosario-controls button{transition:background-color .18s ease,border-color .18s ease,color .18s ease,transform .12s ease,box-shadow .18s ease}
+.rosario-controls button:not(:disabled):active{transform:scale(.97);box-shadow:0 2px 7px #29496720}
+@media(prefers-reduced-motion:reduce){
+ .rosario-bead-feedback{animation:none!important}
+ .rosario-controls button{transition:none!important}
+}
