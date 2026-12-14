@@ -151,3 +151,21 @@
  .rosario-controls{gap:10px}
  .rosario-controls button{flex-basis:132px}
 }
+
+
+/* Ajuste de cabeceras desplegables y portada restaurada */
+.rosario-hero{padding:0 0 18px;overflow:hidden;border-radius:28px;background:linear-gradient(150deg,#e5eff8,#f8f3e8 60%,#e9edf5);box-shadow:0 10px 28px #29496712}
+.rosario-hero-image{display:block;width:100%;height:clamp(230px,62vw,410px);max-height:410px;aspect-ratio:16/10;object-fit:cover;object-position:center 43%;border-radius:28px 28px 0 0}
+.rosario-hero h1{margin:18px 12px 0}
+.rosario-group summary{gap:14px;padding:20px 22px}
+.rosario-group-title{display:flex;align-items:baseline;flex:1;min-width:0;flex-wrap:wrap;column-gap:9px;row-gap:3px}
+.rosario-group-title strong{font-size:1.05rem;white-space:nowrap}
+.rosario-group-title small{font-size:.88rem;line-height:1.35;color:#788794}
+.rosario-chevron{display:grid;place-items:center;flex:0 0 34px;width:34px;height:34px;border:1px solid color-mix(in srgb,var(--group-ink) 24%,white);border-radius:50%;color:var(--group-ink);background:#ffffffb8;transition:transform .24s ease,background .24s ease}
+.rosario-chevron svg{display:block;width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.rosario-group[open] .rosario-chevron{transform:rotate(180deg);background:var(--group-bg)}
+.rosario-open-label{display:none!important}
+.rosario-mystery-trigger[aria-expanded="true"] .rosario-number{background:var(--group-ink);color:white}
+.rosario-mystery-trigger:focus-visible,.rosario-group summary:focus-visible{outline:3px solid color-mix(in srgb,var(--group-ink) 45%,white);outline-offset:3px;border-radius:12px}
+@media(max-width:420px){.rosario-group summary{padding:18px 16px}.rosario-group-title{column-gap:7px}.rosario-group-title strong{white-space:normal}.rosario-hero-image{height:clamp(220px,68vw,310px);aspect-ratio:16/10}}
+@media(prefers-reduced-motion:reduce){.rosario-chevron{transition:none}}
