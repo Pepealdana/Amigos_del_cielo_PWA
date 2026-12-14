@@ -35,7 +35,7 @@ function renderRosario(){
   const saved=RosarioService.get();
   if(rosarioHasPendingProgress(saved)){rosarioExpandedGroup=saved.groupId;rosarioSelectedMystery={groupId:saved.groupId,index:saved.mysteryIndex}}
   document.getElementById("rosario-resume-slot").innerHTML=rosarioResumeMarkup(saved);
-  groups.innerHTML=data.groups.map(g=>'<details class="rosario-group rosario-'+g.id+'" data-group="'+g.id+'" '+(rosarioExpandedGroup===g.id?'open':'')+'><summary><span class="rosario-group-title"><strong>'+escapeRosario(g.name)+'</strong><small>'+escapeRosario(g.days.join(" y "))+' · '+escapeRosario(g.description)+'</small></span><span class="rosario-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="rosario-group-panel"><ol class="rosario-mystery-list">'+g.mysteries.map((m,i)=>'<li class="rosario-mystery-item" data-mystery-item="'+g.id+'-'+i+'"><button type="button" class="rosario-mystery-trigger" data-open-mystery="'+g.id+'" data-index="'+i+'"><span class="rosario-number">'+(i+1)+'</span><span>'+escapeRosario(m.title)+'</span></button>'+rosarioMysteryMarkup(g,m,i,saved)+'</li>').join("")+'</ol></div></details>').join("");
+  groups.innerHTML=data.groups.map(g=>'<details class="rosario-group rosario-'+g.id+'" data-group="'+g.id+'" '+(rosarioExpandedGroup===g.id?'open':'')+'><summary><span class="rosario-group-title"><strong>'+escapeRosario(g.name)+'</strong><small>'+escapeRosario(g.days.join(" y "))+' · '+escapeRosario(g.description)+'</small></span><span class="rosario-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="rosario-group-panel"><ol class="rosario-mystery-list">'+g.mysteries.map((m,i)=>'<li class="rosario-mystery-item" data-mystery-item="'+g.id+'-'+i+'"><button type="button" class="rosario-mystery-trigger" aria-expanded="'+(selected?'true':'false')+'" data-open-mystery="'+g.id+'" data-index="'+i+'"><span class="rosario-number">'+(i+1)+'</span><span>'+escapeRosario(m.title)+'</span></button>'+rosarioMysteryMarkup(g,m,i,saved)+'</li>').join("")+'</ol></div></details>').join("");
   document.querySelectorAll(".rosario-group").forEach(d=>d.addEventListener("toggle",()=>{if(d.open){rosarioExpandedGroup=d.dataset.group;document.querySelectorAll(".rosario-group").forEach(other=>{if(other!==d)other.open=false})}}));
   if(rosarioHasPendingProgress(saved))rosarioRefreshInline(false);
  });
@@ -47,6 +47,7 @@ function rosarioRefreshInline(scroll=true){
  const group=document.querySelector('[data-group="'+g.id+'"]');if(group)group.open=true;
  document.querySelectorAll(".rosario-group").forEach(other=>{if(other!==group)other.open=false});
  document.querySelectorAll(".rosario-inline-panel").forEach(panel=>{panel.hidden=true;panel.innerHTML=""});
+ document.querySelectorAll("[data-open-mystery]").forEach(button=>{const active=button.dataset.openMystery===g.id&&Number(button.dataset.index)===p.mysteryIndex;button.setAttribute("aria-expanded",String(active));button.classList.toggle("is-active",active)});
  const item=document.querySelector('[data-mystery-item="'+g.id+'-'+p.mysteryIndex+'"]');
  if(item){const m=g.mysteries[p.mysteryIndex];item.querySelector(".rosario-inline-panel").outerHTML=rosarioMysteryMarkup(g,m,p.mysteryIndex,p);if(scroll)item.scrollIntoView({behavior:"smooth",block:"nearest"})}
  const slot=document.getElementById("rosario-resume-slot");if(slot)slot.innerHTML=rosarioResumeMarkup(p);
@@ -63,6 +64,7 @@ document.addEventListener("click",event=>{
    const item=open.closest(".rosario-mystery-item");
    const panel=item&&item.querySelector(".rosario-inline-panel");
    if(panel){panel.hidden=true;panel.innerHTML="";}
+   open.setAttribute("aria-expanded","false");open.classList.remove("is-active");
    return;
   }
   rosarioExpandedGroup=groupId;rosarioSelectedMystery={groupId,index};
