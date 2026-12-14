@@ -1,6 +1,5 @@
-/* v422 — Santo Rosario vuelve a la misma altura que las portadas principales.
-   La diferencia anterior venía de dos reglas heredadas: margen superior -40px
-   en .rosario-page y altura 300px introducida en v421 frente a 270px del resto. */
+/* v423 — Santo Rosario comparte exactamente el token responsive de altura
+   con Santos, Biblioteca y Mi camino. Se elimina el desplazamiento heredado. */
 #view .rosario-page{
   margin-top:0!important;
   padding-top:0!important;
@@ -8,10 +7,12 @@
   padding-right:0!important;
 }
 #view .rosario-page>.rosario-hero{
-  height:270px!important;
-  min-height:270px!important;
-  max-height:270px!important;
+  height:var(--adc-hero-height)!important;
+  min-height:var(--adc-hero-height)!important;
+  max-height:var(--adc-hero-height)!important;
   width:100vw!important;
+  left:calc(50% - 50vw)!important;
+  transform:none!important;
   margin-top:0!important;
   padding:0!important;
   border:0!important;
@@ -26,6 +27,7 @@
   height:100%!important;
   min-height:100%!important;
   max-height:100%!important;
+  object-position:center 48%!important;
   object-fit:cover!important;
   aspect-ratio:auto!important;
   border:0!important;
@@ -137,4 +139,13 @@ body.dark .bottom-nav-item[aria-current="page"] .bottom-nav-icon{color:#c6e0f5!i
 }
 @media(prefers-reduced-motion:reduce){
  .header,.bottom-nav-item,.bottom-nav-item .bottom-nav-icon{transition:none!important}
+}
+
+/* Evitar que el encabezado desaparezca mientras el usuario interactúa con el menú. */
+.header:focus-within{transform:translateY(0)!important}
+/* La barra inferior mantiene áreas táctiles cómodas en pantallas estrechas. */
+.bottom-nav-item{min-height:56px!important}
+@media(max-width:340px){
+ .bottom-nav-item{font-size:.56rem!important}
+ .bottom-nav-item>span:last-child{letter-spacing:-.02em}
 }
