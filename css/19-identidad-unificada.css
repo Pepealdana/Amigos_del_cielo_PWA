@@ -134,3 +134,47 @@
  .camino-page .library-inline-recommendations{animation:none}
  .camino-page .library-discover-option-chevron{transition:none}
 }
+
+/* Prueba visual v2: portadas a sangre completa, de borde a borde */
+.page-header,.library-hero,.catalog-head,.rosario-hero{
+ width:100vw!important;max-width:none!important;
+ position:relative!important;left:50%!important;transform:translateX(-50%)!important;
+ margin-left:0!important;margin-right:0!important;
+ border-radius:0!important;border-left:0!important;border-right:0!important;
+ box-shadow:none!important;
+}
+.page-header,.library-hero,.catalog-head{
+ padding-left:max(24px,calc((100vw - 980px)/2 + 24px))!important;
+ padding-right:max(24px,calc((100vw - 980px)/2 + 24px))!important;
+ margin-top:0!important;margin-bottom:1.35rem!important;
+}
+.page-header:after,.library-hero:after,.catalog-head:after{left:0;right:0}
+.rosario-hero{
+ padding-left:0!important;padding-right:0!important;
+ margin-top:0!important;margin-bottom:1.1rem!important;
+}
+.rosario-hero-image{border-radius:0!important}
+@media(max-width:600px){
+ .page-header,.library-hero,.catalog-head,.rosario-hero{border-radius:0!important}
+ .page-header,.library-hero,.catalog-head{
+  padding-left:24px!important;padding-right:24px!important;
+ }
+}
+/* Una sola señal de despliegue, alineada en el extremo derecho */
+.camino-page .library-discover-option>.library-discover-chip{
+ display:grid!important;grid-template-columns:minmax(0,1fr) 16px!important;
+ align-items:center!important;column-gap:12px!important;text-align:left!important;
+}
+.camino-page .library-discover-option>.library-discover-chip:after{
+ content:none!important;display:none!important;
+}
+.camino-page .library-discover-option-chevron{
+ grid-column:2!important;justify-self:center!important;
+ margin:0!important;align-self:center!important;
+}
+.camino-page .library-discover-option.is-open>.library-discover-chip{
+ padding-left:.8rem!important;padding-right:.8rem!important;
+}
+.camino-page .library-discover-option.is-open .library-discover-option-chevron{
+ margin:0!important;
+}
