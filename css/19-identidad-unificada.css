@@ -342,3 +342,84 @@ html[data-theme="oscuro"] .rosario-bead.done{
  background:#476b8b!important;border-color:#a9c7e2!important;color:#fff!important;
 }
 body.dark .rosario-run-card{border-top-color:#43596d!important}
+
+
+/* v417 — Una sola altura de portada para todas las secciones.
+   Referencia visual: portada Santos en móvil (≈47vw). */
+:root{--adc-hero-height:clamp(190px,47.2vw,326px)}
+#view .page-header,
+#view .library-hero,
+#view .catalog-head,
+#view .rosario-page>.rosario-hero{
+ height:var(--adc-hero-height)!important;
+ min-height:0!important;
+ max-height:none!important;
+ box-sizing:border-box!important;
+ overflow:hidden!important;
+ margin-top:0!important;
+ border:0!important;
+ border-radius:0!important;
+ box-shadow:none!important;
+}
+/* Mantener los títulos en la misma zona visual inferior */
+#view .page-header,
+#view .library-hero,
+#view .catalog-head{
+ display:flex!important;
+ flex-direction:column!important;
+ justify-content:flex-end!important;
+ align-items:flex-start!important;
+ padding:1.2rem 24px!important;
+ background-position:center 54%!important;
+}
+#view .page-header .page-title,
+#view .library-hero .page-title,
+#view .catalog-head h2{
+ margin:0!important;
+}
+/* Rosario usa una imagen HTML, no un fondo CSS: igualar su caja y recorte */
+#view .rosario-page>.rosario-hero{
+ position:relative!important;
+ width:100vw!important;
+ max-width:none!important;
+ left:calc(50% - 50vw)!important;
+ transform:none!important;
+ padding:0!important;
+ background:transparent!important;
+}
+#view .rosario-page>.rosario-hero .rosario-hero-image{
+ position:absolute!important;
+ inset:0!important;
+ display:block!important;
+ width:100%!important;
+ height:100%!important;
+ max-height:none!important;
+ aspect-ratio:auto!important;
+ object-fit:cover!important;
+ object-position:center 48%!important;
+ border:0!important;
+ border-radius:0!important;
+}
+#view .rosario-page>.rosario-hero h1{
+ position:absolute!important;
+ z-index:2!important;
+ left:24px!important;
+ right:24px!important;
+ bottom:22px!important;
+ margin:0!important;
+ color:#fff!important;
+ text-align:left!important;
+ text-shadow:0 2px 12px rgba(12,30,48,.28)!important;
+}
+/* La portada de Biblioteca, Santos y Configuración conserva la misma caja
+   incluso dentro de sus contenedores con padding. */
+#view .library-new>.library-hero{
+ width:100vw!important;
+ left:calc(50% - 50vw)!important;
+ transform:none!important;
+}
+@media(min-width:701px){
+ :root{--adc-hero-height:clamp(260px,34vw,390px)}
+ #view .page-header,#view .library-hero,#view .catalog-head{padding-left:max(32px,calc((100vw - 980px)/2 + 32px))!important;padding-right:max(32px,calc((100vw - 980px)/2 + 32px))!important}
+ #view .rosario-page>.rosario-hero h1{left:max(32px,calc((100vw - 980px)/2 + 32px))!important}
+}
