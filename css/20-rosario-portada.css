@@ -1,0 +1,47 @@
+/* v421 — Santo Rosario: ampliar únicamente su portada para igualarla
+   visualmente a las demás secciones. El resto de portadas no se modifica. */
+#view .rosario-page > .rosario-hero{
+  position:relative!important;
+  display:block!important;
+  width:100vw!important;
+  height:300px!important;
+  min-height:300px!important;
+  max-height:300px!important;
+  box-sizing:border-box!important;
+  flex:none!important;
+  padding:0!important;
+  margin-top:0!important;
+  margin-bottom:1.1rem!important;
+  overflow:hidden!important;
+  border:0!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+}
+#view .rosario-page > .rosario-hero .rosario-hero-image{
+  position:absolute!important;
+  inset:0!important;
+  display:block!important;
+  width:100%!important;
+  height:100%!important;
+  min-height:100%!important;
+  max-height:100%!important;
+  aspect-ratio:auto!important;
+  object-fit:cover!important;
+  object-position:center 48%!important;
+  border:0!important;
+  border-radius:0!important;
+}
+#view .rosario-page > .rosario-hero h1{
+  position:absolute!important;
+  z-index:2!important;
+  left:24px!important;
+  right:24px!important;
+  bottom:22px!important;
+  margin:0!important;
+}
+@media(min-width:701px){
+ #view .rosario-page > .rosario-hero,
+ #view .rosario-page > .rosario-hero .rosario-hero-image{
+  height:300px!important;min-height:300px!important;max-height:300px!important;
+ }
+}
