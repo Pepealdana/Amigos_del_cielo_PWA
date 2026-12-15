@@ -204,17 +204,8 @@
             });
         };
 
-        if ("ResizeObserver" in window) {
-            restoreObserver?.disconnect();
-            restoreObserver = new ResizeObserver(() => {
-                // La siguiente iteración calcula de nuevo la altura y confirma
-                // scrollY; el observer no finaliza por sí solo la restauración.
-                if (!finished) window.setTimeout(attemptRestore, 0);
-            });
-            const view = document.getElementById("view");
-            if (view) restoreObserver.observe(view);
-            restoreObserver.observe(document.documentElement);
-        }
+        restoreObserver?.disconnect();
+        restoreObserver = null;
 
         attemptRestore();
     }
