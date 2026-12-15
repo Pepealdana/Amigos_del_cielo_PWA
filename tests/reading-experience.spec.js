@@ -65,6 +65,23 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
         await expect(page.locator("[data-adc-reading-settings]")).toBeVisible();
     });
 
+    test("Mi Camino permite abrir y cerrar la misma forma de exploración", async ({ page }) => {
+        await page.goto("/?ruta=camino");
+        const situations = page.locator('[data-action="library-explorer-mode"][data-mode="intencion"]');
+        const virtues = page.locator('[data-action="library-explorer-mode"][data-mode="virtud"]');
+
+        await situations.click();
+        await expect(situations).toHaveAttribute("aria-pressed", "true");
+        await situations.click();
+        await expect(situations).toHaveAttribute("aria-pressed", "false");
+
+        await virtues.click();
+        await expect(virtues).toHaveAttribute("aria-pressed", "true");
+        await situations.click();
+        await expect(situations).toHaveAttribute("aria-pressed", "true");
+        await expect(virtues).toHaveAttribute("aria-pressed", "false");
+    });
+
     test("guarda la última lectura y la muestra en Mi Camino", async ({ page }) => {
         await page.goto("/?ruta=dia&novena=san-jose&dia=3");
         await expect(page.locator(".adc-reader-toolbar")).toBeVisible();
