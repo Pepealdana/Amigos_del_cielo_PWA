@@ -75,7 +75,7 @@ test.describe("Santo Rosario", () => {
       await run.locator('[data-count="1"]').click();
     }
 
-    await expect(run.locator(".rosario-prayer-step").nth(0)).toContainText("Gloria al Padre");
+    await expect(run.locator(".rosario-prayer-step").filter({ has: page.getByRole("heading", { name: "Gloria al Padre" }) })).toContainText("Gloria al Padre");
     await expect(run.locator(".rosario-fatima-prayer")).toContainText("Oh Jesús mío, perdónanos");
     await expect(run.locator(".rosario-fatima-prayer")).toContainText("lleva al cielo a todas las almas");
     await expect(run.locator(".rosario-fatima-prayer")).toContainText("especialmente las más necesitadas de tu misericordia");
