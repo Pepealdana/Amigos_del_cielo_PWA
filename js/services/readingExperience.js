@@ -161,9 +161,12 @@
                 document.documentElement.scrollHeight - window.innerHeight
             );
 
-            // Espera a que el contenido permita llegar a la posición guardada.
-            // El límite evita dejar la restauración pendiente indefinidamente.
-            if (maximum >= position || frames >= 180) {
+            // Espera a que el contenido (incluidas imágenes y bloques tardíos)
+            // permita llegar a la posición guardada. En móviles y en E2E el render
+            // puede tardar más de 180 frames; terminar antes desplaza solo unos
+            // píxeles y deja una posición transitoria como si fuera la definitiva.
+            // El límite de 600 frames evita esperar indefinidamente.
+            if (maximum >= position || frames >= 600) {
                 finish();
                 return;
             }
