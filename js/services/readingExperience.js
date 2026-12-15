@@ -133,65 +133,90 @@
         if (!Number.isFinite(position) || position < 1) return;
 
         restorePending = true;
-        let frames = 0;
+        let attempts = 0;
+        let stableFrames = 0;
         let finished = false;
+        const startedAt = Date.now();
+        const maxWaitMs = 7000;
+        const requiredStableFrames = 5;
+        const previousRootBehavior = document.documentElement.style.scrollBehavior;
+        const previousBodyBehavior = document.body?.style.scrollBehavior || "";
 
-        const finish = () => {
+        // La restauración puede competir con el render asíncrono de la novena.
+        // Mantenerla activa hasta comprobar que scrollY llegó al destino evita
+        // declarar éxito solo porque el documento ya tenga altura suficiente.
+        document.documentElement.style.scrollBehavior = "auto";
+        if (document.body) document.body.style.scrollBehavior = "auto";
+
+        const getMaximum = () => Math.max(
+            0,
+            document.documentElement.scrollHeight,
+            document.body?.scrollHeight || 0
+        ) - window.innerHeight;
+
+        const finish = (destination) => {
             if (finished) return;
             finished = true;
             restoreObserver?.disconnect();
             restoreObserver = null;
-
-            const maximum = Math.max(
-                0,
-                document.documentElement.scrollHeight - window.innerHeight
-            );
-            const destination = Math.min(position, maximum);
-            window.scrollTo({ top: destination, behavior: "auto" });
+            document.documentElement.style.scrollBehavior = previousRootBehavior;
+            if (document.body) document.body.style.scrollBehavior = previousBodyBehavior;
             lastKnownScrollY = destination;
             restorePending = false;
         };
 
         const attemptRestore = () => {
             if (finished) return;
-            frames += 1;
+            attempts += 1;
 
-            const maximum = Math.max(
-                0,
-                document.documentElement.scrollHeight - window.innerHeight
-            );
+            const maximum = Math.max(0, getMaximum());
+            const canReachSavedPosition = maximum >= position;
+            const destination = canReachSavedPosition ? position : maximum;
 
-            // Espera a que el contenido (incluidas imágenes y bloques tardíos)
-            // permita llegar a la posición guardada. En móviles y en E2E el render
-            // puede tardar más de 180 frames; terminar antes desplaza solo unos
-            // píxeles y deja una posición transitoria como si fuera la definitiva.
-            // El límite de 600 frames evita esperar indefinidamente.
-            if (maximum >= position || frames >= 600) {
-                finish();
-                return;
-            }
+            // Reaplicar mientras el contenido termina de montarse: otros cambios
+            // de layout pueden desplazar la página después del primer scrollTo.
+            window.scrollTo(0, destination);
 
-            requestAnimationFrame(attemptRestore);
+            requestAnimationFrame(() => {
+                if (finished) return;
+
+                const reached = canReachSavedPosition &&
+                    Math.abs(window.scrollY - position) <= 2;
+
+                stableFrames = reached ? stableFrames + 1 : 0;
+
+                if (stableFrames >= requiredStableFrames) {
+                    finish(position);
+                    return;
+                }
+
+                if (Date.now() - startedAt >= maxWaitMs) {
+                    // Si el contenido nunca alcanza la altura guardada, al menos
+                    // dejar la lectura en el punto máximo disponible.
+                    const finalMaximum = Math.max(0, getMaximum());
+                    const finalDestination = Math.min(position, finalMaximum);
+                    window.scrollTo(0, finalDestination);
+                    finish(finalDestination);
+                    return;
+                }
+
+                window.setTimeout(attemptRestore, 80);
+            });
         };
 
         if ("ResizeObserver" in window) {
             restoreObserver?.disconnect();
             restoreObserver = new ResizeObserver(() => {
-                const maximum = Math.max(
-                    0,
-                    document.documentElement.scrollHeight - window.innerHeight
-                );
-                if (maximum >= position) finish();
+                // La siguiente iteración calcula de nuevo la altura y confirma
+                // scrollY; el observer no finaliza por sí solo la restauración.
+                if (!finished) window.setTimeout(attemptRestore, 0);
             });
-            // Observar también el contenedor de la vista: documentElement puede
-            // conservar la altura del viewport aunque el contenido de la novena
-            // siga creciendo. Así la restauración se reintenta al terminar el render.
             const view = document.getElementById("view");
             if (view) restoreObserver.observe(view);
             restoreObserver.observe(document.documentElement);
         }
 
-        requestAnimationFrame(attemptRestore);
+        attemptRestore();
     }
 
     function createReaderButton(action, text, label, pressed) {
