@@ -1,156 +1,70 @@
-/* ==========================================
-   CONFIGURACIÓN
-   Amigos del Cielo
-========================================== */
-
+/* CONFIGURACIÓN — Amigos del Cielo */
 function renderConfiguracion() {
-
-    const temaActual =
-        state.configuracion?.tema || "claro";
-
+    const temaActual = state.configuracion?.tema || "claro";
     return `
-        <section class="page-shell">
-
+        <section class="page-shell settings-page">
             <header class="page-header">
-                <h2 class="page-title">
-                    Configuración
-                </h2>
-
-                <p class="page-subtitle">
-                    Personaliza la apariencia y la experiencia
-                    de oración.
-                </p>
+                <h2 class="page-title">Configuración</h2>
+                <p class="page-subtitle">Ajusta tu experiencia de lectura, la apariencia y los datos de la aplicación.</p>
             </header>
 
-            <section class="simple-panel text-size-panel">
-
-                <h3>
-                    Tamaño del texto
-                </h3>
-
-                <p>
-                    Ajusta el tamaño de los textos de la aplicación
-                    según tu comodidad de lectura.
-                </p>
-
-                <div
-                    class="text-size-options"
-                    role="group"
-                    aria-label="Tamaño del texto">
-
-                    <button
-                        class="btn btn-text-size ${state.configuracion?.tamanoTexto === "pequeno" ? "active" : ""}"
-                        type="button"
-                        data-action="text-size"
-                        data-size="pequeno"
-                        aria-pressed="${state.configuracion?.tamanoTexto === "pequeno" ? "true" : "false"}">
-                        Pequeño
-                    </button>
-
-                    <button
-                        class="btn btn-text-size ${state.configuracion?.tamanoTexto === "normal" ? "active" : ""}"
-                        type="button"
-                        data-action="text-size"
-                        data-size="normal"
-                        aria-pressed="${state.configuracion?.tamanoTexto === "normal" ? "true" : "false"}">
-                        Normal
-                    </button>
-
-                    <button
-                        class="btn btn-text-size ${state.configuracion?.tamanoTexto === "grande" ? "active" : ""}"
-                        type="button"
-                        data-action="text-size"
-                        data-size="grande"
-                        aria-pressed="${state.configuracion?.tamanoTexto === "grande" ? "true" : "false"}">
-                        Grande
-                    </button>
-
+            <section class="simple-panel settings-section settings-reading-panel" aria-labelledby="settings-reading-title">
+                <div class="settings-section-heading">
+                    <span class="settings-section-symbol" aria-hidden="true">Aa</span>
+                    <div><h3 id="settings-reading-title">Lectura</h3><p>Personaliza la comodidad con la que lees y haces oración.</p></div>
                 </div>
-
+                <div class="settings-control-group text-size-panel">
+                    <h4>Tamaño del texto</h4>
+                    <p>Ajusta el tamaño de los textos de la aplicación según tu comodidad de lectura.</p>
+                    <div class="text-size-options" role="group" aria-label="Tamaño del texto">
+                        <button class="btn btn-text-size ${state.configuracion?.tamanoTexto === "pequeno" ? "active" : ""}" type="button" data-action="text-size" data-size="pequeno" aria-pressed="${state.configuracion?.tamanoTexto === "pequeno" ? "true" : "false"}">Pequeño</button>
+                        <button class="btn btn-text-size ${state.configuracion?.tamanoTexto === "normal" ? "active" : ""}" type="button" data-action="text-size" data-size="normal" aria-pressed="${state.configuracion?.tamanoTexto === "normal" ? "true" : "false"}">Normal</button>
+                        <button class="btn btn-text-size ${state.configuracion?.tamanoTexto === "grande" ? "active" : ""}" type="button" data-action="text-size" data-size="grande" aria-pressed="${state.configuracion?.tamanoTexto === "grande" ? "true" : "false"}">Grande</button>
+                    </div>
+                </div>
             </section>
 
-            <section class="simple-panel appearance-panel">
-
-                <h3>
-                    Apariencia
-                </h3>
-
-                <p>
-                    Elige cómo quieres ver Amigos del Cielo.
-                </p>
-
-                <div
-                    class="appearance-options"
-                    role="radiogroup"
-                    aria-label="Apariencia">
-
-                    <button
-                        class="appearance-option ${temaActual === "claro" ? "active" : ""}"
-                        type="button"
-                        data-action="theme"
-                        data-theme="claro"
-                        role="radio"
-                        aria-checked="${temaActual === "claro" ? "true" : "false"}">
-                        <span class="appearance-option-title">Claro</span>
-                        <span class="appearance-option-description">Usar siempre el tema claro.</span>
-                    </button>
-
-                    <button
-                        class="appearance-option ${temaActual === "oscuro" ? "active" : ""}"
-                        type="button"
-                        data-action="theme"
-                        data-theme="oscuro"
-                        role="radio"
-                        aria-checked="${temaActual === "oscuro" ? "true" : "false"}">
-                        <span class="appearance-option-title">Oscuro</span>
-                        <span class="appearance-option-description">Usar siempre el tema oscuro.</span>
-                    </button>
-
-                    <button
-                        class="appearance-option ${temaActual === "automatico" ? "active" : ""}"
-                        type="button"
-                        data-action="theme"
-                        data-theme="automatico"
-                        role="radio"
-                        aria-checked="${temaActual === "automatico" ? "true" : "false"}">
-                        <span class="appearance-option-title">Automático</span>
-                        <span class="appearance-option-description">Seguir la configuración del dispositivo.</span>
-                    </button>
-
+            <section class="simple-panel settings-section settings-appearance-panel" aria-labelledby="settings-appearance-title">
+                <div class="settings-section-heading">
+                    <span class="settings-section-symbol" aria-hidden="true">◐</span>
+                    <div><h3 id="settings-appearance-title">Apariencia</h3><p>Elige cómo quieres ver Amigos del Cielo.</p></div>
                 </div>
-
+                <div class="appearance-options" role="radiogroup" aria-label="Apariencia">
+                    <button class="appearance-option ${temaActual === "claro" ? "active" : ""}" type="button" data-action="theme" data-theme="claro" role="radio" aria-checked="${temaActual === "claro" ? "true" : "false"}">
+                        <span class="appearance-option-title">Claro</span><span class="appearance-option-description">Una lectura luminosa y serena.</span>
+                    </button>
+                    <button class="appearance-option ${temaActual === "oscuro" ? "active" : ""}" type="button" data-action="theme" data-theme="oscuro" role="radio" aria-checked="${temaActual === "oscuro" ? "true" : "false"}">
+                        <span class="appearance-option-title">Oscuro</span><span class="appearance-option-description">Tonos suaves para ambientes con poca luz.</span>
+                    </button>
+                    <button class="appearance-option ${temaActual === "automatico" ? "active" : ""}" type="button" data-action="theme" data-theme="automatico" role="radio" aria-checked="${temaActual === "automatico" ? "true" : "false"}">
+                        <span class="appearance-option-title">Automático</span><span class="appearance-option-description">Sigue la configuración del dispositivo.</span>
+                    </button>
+                </div>
             </section>
 
-            <section class="simple-panel">
-
-                <h3>
-                    Aplicación
-                </h3>
-
+            <section class="simple-panel settings-section settings-data-panel" aria-labelledby="settings-data-title">
+                <div class="settings-section-heading">
+                    <span class="settings-section-symbol" aria-hidden="true">▤</span>
+                    <div><h3 id="settings-data-title">Datos de la aplicación</h3><p>Información y respaldo de tu experiencia espiritual.</p></div>
+                </div>
                 <ul class="settings-list">
                     <li>Contenido disponible sin conexión después de la primera carga.</li>
                     <li>Guardado local del progreso y favoritos.</li>
                     <li>Calendario de festividades y novenas.</li>
                     <li>Preferencias visuales guardadas en el dispositivo.</li>
                 </ul>
-
-            </section>
-
-            <section class="simple-panel backup-panel">
-                <h3>Copias de seguridad</h3>
-                <p>Guarda tu progreso, favoritos, preferencias, intenciones y amigo del cielo anual en un archivo JSON local.</p>
-                <div class="button-group">
-                    <button class="btn btn-primary" type="button" data-action="backup-export">Exportar copia</button>
-                    <button class="btn btn-outline" type="button" data-action="backup-import-open">Restaurar copia</button>
+                <div class="settings-backup">
+                    <h4>Copias de seguridad</h4>
+                    <p>Guarda tu progreso, favoritos, preferencias, intenciones y amigo del cielo anual en un archivo JSON local.</p>
+                    <div class="button-group">
+                        <button class="btn btn-primary" type="button" data-action="backup-export">Exportar copia</button>
+                        <button class="btn btn-outline" type="button" data-action="backup-import-open">Restaurar copia</button>
+                    </div>
+                    <input id="backup-file" type="file" accept="application/json,.json" hidden>
+                    <p class="settings-help">El archivo queda bajo tu control. Puedes conservarlo o transferirlo a otro dispositivo.</p>
                 </div>
-                <input id="backup-file" type="file" accept="application/json,.json" hidden>
-                <p class="settings-help">El archivo queda bajo tu control. Puedes conservarlo o transferirlo a otro dispositivo.</p>
             </section>
-
-            <p class="version">
-                Versión ${APP_CONFIG.version}
-            </p>
-
+            <p class="version">Versión ${APP_CONFIG.version}</p>
         </section>
     `;
 }
