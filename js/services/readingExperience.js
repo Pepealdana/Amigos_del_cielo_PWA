@@ -446,14 +446,18 @@
     // justo antes de cambiar de vista, en vez de depender de que una función del
     // router haya sido envuelta en window (patrón sensible al orden de carga).
     function saveBeforeNavigation() {
+        // La vista de lectura ya estableció la clave al insertar su barra.
+        // Priorizarla evita depender de que la URL siga reflejando la ruta
+        // durante todas las variantes de navegación SPA.
         const reading = routeReading();
-        if (!reading) return;
+        const readingKey = activeReadingKey || reading?.key;
+        if (!readingKey) return;
 
-        activeReadingKey = reading.key;
-        lastKnownScrollY = Math.max(
-            0,
-            Math.round(Number.isFinite(window.scrollY) ? window.scrollY : lastKnownScrollY)
-        );
+        activeReadingKey = readingKey;
+        const currentPosition = Number(window.scrollY);
+        if (Number.isFinite(currentPosition)) {
+            lastKnownScrollY = Math.max(0, Math.round(currentPosition));
+        }
         savePosition();
         activeReadingKey = null;
     }
