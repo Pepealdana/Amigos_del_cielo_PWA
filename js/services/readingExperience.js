@@ -183,6 +183,11 @@
                 );
                 if (maximum >= position) finish();
             });
+            // Observar también el contenedor de la vista: documentElement puede
+            // conservar la altura del viewport aunque el contenido de la novena
+            // siga creciendo. Así la restauración se reintenta al terminar el render.
+            const view = document.getElementById("view");
+            if (view) restoreObserver.observe(view);
             restoreObserver.observe(document.documentElement);
         }
 
