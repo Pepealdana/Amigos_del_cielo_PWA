@@ -345,7 +345,7 @@ function renderCamino(
                         </span>
                         <div class="camino-prayer-card-copy">
                             <h4>Mis favoritos</h4>
-                            <strong class="camino-prayer-compact-number">\${Array.isArray(favoritos) ? favoritos.length : 0}</strong>
+                            <strong class="camino-prayer-compact-number">${Array.isArray(favoritos) ? favoritos.length : 0}</strong>
                         </div>
                         <button class="camino-prayer-action" type="button" data-route="favoritas">
                             Ver favoritos <span aria-hidden="true">→</span>
@@ -361,8 +361,8 @@ function renderCamino(
                         <div class="camino-prayer-card-copy">
                             <h4>Mi progreso</h4>
                             <div class="camino-prayer-stats camino-prayer-stats-compact">
-                                <span><strong>\${novenasEnCurso}</strong><small>En curso</small></span>
-                                <span><strong>\${novenasCompletadas}</strong><small>Completadas</small></span>
+                                <span><strong>${novenasEnCurso}</strong><small>En curso</small></span>
+                                <span><strong>${novenasCompletadas}</strong><small>Completadas</small></span>
                             </div>
                         </div>
                         <button class="camino-prayer-action" type="button" data-route="progreso">
@@ -384,11 +384,11 @@ function renderCamino(
                 </div>
                 <div class="camino-discover-mini-actions" aria-label="Formas de descubrir historias">
                     <button type="button" data-action="library-explorer-mode" data-mode="virtud"
-                        aria-pressed="\${state.bibliotecaExplorador?.modo === "virtud"}">Por virtud</button>
+                        aria-pressed="${state.bibliotecaExplorador?.modo === "virtud"}">Por virtud</button>
                     <button type="button" data-action="library-explorer-mode" data-mode="intencion"
-                        aria-pressed="\${state.bibliotecaExplorador?.modo === "intencion"}">Según lo que vivo</button>
+                        aria-pressed="${state.bibliotecaExplorador?.modo === "intencion"}">Según lo que vivo</button>
                 </div>
-                \${state.bibliotecaExplorador?.modo ? renderExploradorBiblioteca() : ""}
+                ${state.bibliotecaExplorador?.modo ? renderExploradorBiblioteca() : ""}
             </section>  </section>
 
 
