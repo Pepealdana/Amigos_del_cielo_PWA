@@ -154,8 +154,15 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
         await page.waitForFunction(() => window.scrollY >= 350);
 
         await page.goto("/?ruta=camino");
-        await page.goto("/?ruta=dia&novena=san-jose&dia=4");
 
+        // Comprobar la persistencia al abandonar la lectura, antes de volver
+        // a entrar: así se distingue un fallo de guardado de uno de restauración.
+        await expect.poll(
+            () => page.evaluate(() => JSON.parse(localStorage.getItem("adc-reading-experience"))?.positions?.["san-jose:4"] || 0),
+            { timeout: 5000 }
+        ).toBeGreaterThan(300);
+
+        await page.goto("/?ruta=dia&novena=san-jose&dia=4");
         await expect.poll(() => page.evaluate(() => window.scrollY), { timeout: 5000 })
             .toBeGreaterThan(300);
 
