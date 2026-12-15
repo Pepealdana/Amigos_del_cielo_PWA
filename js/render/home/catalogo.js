@@ -184,7 +184,7 @@ function renderCatalogoV2(
 
             <div class="catalog-grid">
                 ${publicados.length
-                    ? publicados.map(item => renderTarjetaCatalogoV2(item, seccion)).join("")
+                    ? publicados.map((item, index) => renderTarjetaCatalogoV2(item, seccion, index)).join("")
                     : renderCatalogoVacio(filtroPais, termino)}
             </div>
 
@@ -677,7 +677,7 @@ function mezclarCatalogoParaDescubrimiento(items = []) {
 }
 
 
-function renderTarjetaCatalogoV2(item, seccion) {
+function renderTarjetaCatalogoV2(item, seccion, indice = 0) {
     const imagen = item.image ||
         (item.sourceFile
             ? state.catalogo.find(n => n.id === item.id)?.image
@@ -710,6 +710,7 @@ function renderTarjetaCatalogoV2(item, seccion) {
     return `
         <button
             class="catalog-card"
+            data-reveal="stagger" data-reveal-index="${indice}"
             type="button"
             ${accion}
             aria-label="${textoAccion} ${escaparHTML(item.name)}">

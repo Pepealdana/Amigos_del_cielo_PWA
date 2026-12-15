@@ -1701,6 +1701,10 @@ function renderizar(html) {
 
     view.innerHTML = html;
 
+    if (typeof window.inicializarReveladoScroll === "function") {
+        window.inicializarReveladoScroll(view);
+    }
+
     window.requestAnimationFrame(() => {
         view.focus();
     });
