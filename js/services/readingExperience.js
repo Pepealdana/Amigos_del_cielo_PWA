@@ -209,7 +209,7 @@
     function addSettingsPanel() {
         const view = document.getElementById("view");
         const panel = view?.querySelector(".settings-reading-panel");
-        if (!panel || panel.querySelector("[data-adc-reading-settings]")) return;
+        if (!panel || panel.dataset.adcReadingSettings === "true") return;
 
         panel.dataset.adcReadingSettings = "true";
 
