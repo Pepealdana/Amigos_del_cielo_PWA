@@ -300,3 +300,139 @@ body.dark .header-brand-subtitle{color:#b5c8d8!important}
 @media(prefers-reduced-motion:reduce){
   .header-top,.header-brand .app-logo,.header #btn-menu.icon-button{transition:none!important}
 }
+
+
+/* V1.9.2 — identidad cohesionada: cabecera y navegación inferior */
+:root{
+  --adc-chrome-light:rgba(235,244,251,.94);
+  --adc-chrome-line:rgba(83,119,148,.16);
+  --adc-chrome-shadow:0 5px 20px rgba(32,64,91,.075);
+  --adc-chrome-dark:rgba(24,43,61,.94);
+  --adc-chrome-dark-line:rgba(171,199,220,.15);
+}
+.header{
+  background:linear-gradient(180deg,#f5f9fd 0%,#eaf2f9 100%)!important;
+  border-bottom:1px solid var(--adc-chrome-line)!important;
+  box-shadow:var(--adc-chrome-shadow)!important;
+  isolation:isolate;
+  transition:background .24s ease,border-color .24s ease,box-shadow .24s ease,transform .28s ease!important;
+}
+.header-top{
+  height:68px!important;
+  min-height:68px!important;
+  grid-template-columns:40px minmax(0,1fr)!important;
+}
+.header-brand .app-logo{
+  background:linear-gradient(145deg,#fff,#eaf2f8)!important;
+  box-shadow:0 2px 9px rgba(33,66,94,.12),0 0 0 3px rgba(255,255,255,.36)!important;
+}
+.header #btn-menu.icon-button{
+  background:linear-gradient(145deg,#fff,#e5eff7)!important;
+  border-color:rgba(73,112,143,.2)!important;
+  box-shadow:0 2px 8px rgba(34,66,94,.09),inset 0 1px 0 rgba(255,255,255,.9)!important;
+}
+.header #btn-menu.icon-button:hover{
+  background:linear-gradient(145deg,#fff,#dceaf5)!important;
+  border-color:rgba(73,112,143,.32)!important;
+}
+.header #btn-menu.icon-button:focus-visible{
+  outline:3px solid rgba(111,165,202,.58)!important;
+  outline-offset:3px!important;
+}
+.header.is-scrolled{
+  background:rgba(232,242,250,.82)!important;
+  border-bottom-color:rgba(255,255,255,.72)!important;
+  box-shadow:0 7px 24px rgba(31,61,86,.11)!important;
+  backdrop-filter:blur(20px) saturate(1.35)!important;
+  -webkit-backdrop-filter:blur(20px) saturate(1.35)!important;
+}
+.header.is-scrolled .header-top{
+  height:58px!important;min-height:58px!important;
+}
+html[data-theme="oscuro"] .header,body.dark .header{
+  background:linear-gradient(180deg,#1b3044 0%,#172a3d 100%)!important;
+  border-bottom-color:var(--adc-chrome-dark-line)!important;
+  box-shadow:0 5px 20px rgba(0,0,0,.2)!important;
+}
+html[data-theme="oscuro"] .header.is-scrolled,body.dark .header.is-scrolled{
+  background:rgba(23,41,59,.84)!important;
+  border-bottom-color:rgba(173,201,222,.16)!important;
+  box-shadow:0 7px 24px rgba(0,0,0,.25)!important;
+}
+html[data-theme="oscuro"] .header-brand .app-logo,body.dark .header-brand .app-logo{
+  background:linear-gradient(145deg,#f1f6fa,#dce9f2)!important;
+  box-shadow:0 2px 10px rgba(0,0,0,.22),0 0 0 3px rgba(174,203,224,.08)!important;
+}
+html[data-theme="oscuro"] .header #btn-menu.icon-button,body.dark .header #btn-menu.icon-button{
+  background:linear-gradient(145deg,#304d66,#243e55)!important;
+  border-color:rgba(176,204,224,.2)!important;
+  box-shadow:inset 0 1px 0 rgba(221,237,248,.08),0 3px 9px rgba(0,0,0,.12)!important;
+}
+html[data-theme="oscuro"] .header #btn-menu.icon-button:hover,body.dark .header #btn-menu.icon-button:hover{
+  background:linear-gradient(145deg,#385873,#29465f)!important;
+}
+html[data-theme="oscuro"] .header #btn-menu.icon-button:focus-visible,body.dark .header #btn-menu.icon-button:focus-visible{
+  outline:3px solid rgba(143,190,220,.58)!important;outline-offset:3px!important;
+}
+/* Barra inferior: mismo material visual que la cabecera, sin competir con el contenido. */
+.bottom-nav{
+  background:rgba(244,249,253,.91)!important;
+  border:1px solid rgba(111,145,170,.16)!important;
+  border-bottom:0!important;
+  box-shadow:0 -6px 24px rgba(32,62,87,.075)!important;
+  backdrop-filter:blur(20px) saturate(1.25)!important;
+  -webkit-backdrop-filter:blur(20px) saturate(1.25)!important;
+}
+.bottom-nav-item{
+  border:1px solid transparent!important;
+  border-radius:16px!important;
+  color:#657b8d!important;
+  transition:background .2s ease,color .2s ease,border-color .2s ease,transform .2s ease!important;
+}
+.bottom-nav-item:hover{
+  background:rgba(125,166,196,.1)!important;color:#315875!important;
+}
+.bottom-nav-item:active{transform:scale(.96)!important}
+.bottom-nav-item.active,.bottom-nav-item[aria-current="page"]{
+  background:linear-gradient(145deg,#e5f0f8,#dceaf5)!important;
+  border-color:rgba(112,153,182,.2)!important;
+  color:#294f6d!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.85),0 2px 8px rgba(48,82,109,.06)!important;
+}
+.bottom-nav-item:focus-visible{
+  outline:3px solid rgba(111,165,202,.55)!important;outline-offset:2px!important;
+}
+.bottom-nav-icon svg{transition:transform .2s ease!important}
+.bottom-nav-item.active .bottom-nav-icon svg,
+.bottom-nav-item[aria-current="page"] .bottom-nav-icon svg{transform:translateY(-1px)!important}
+html[data-theme="oscuro"] .bottom-nav,body.dark .bottom-nav{
+  background:rgba(23,41,58,.93)!important;
+  border-color:rgba(169,198,220,.16)!important;
+  box-shadow:0 -7px 26px rgba(0,0,0,.24)!important;
+}
+html[data-theme="oscuro"] .bottom-nav-item,body.dark .bottom-nav-item{color:#afc3d3!important}
+html[data-theme="oscuro"] .bottom-nav-item:hover,body.dark .bottom-nav-item:hover{
+  background:rgba(130,174,205,.12)!important;color:#d8e8f3!important;
+}
+html[data-theme="oscuro"] .bottom-nav-item.active,
+html[data-theme="oscuro"] .bottom-nav-item[aria-current="page"],
+body.dark .bottom-nav-item.active,body.dark .bottom-nav-item[aria-current="page"]{
+  background:linear-gradient(145deg,#2b4962,#243e55)!important;
+  border-color:rgba(163,196,220,.22)!important;
+  color:#e0edf6!important;
+  box-shadow:inset 0 1px 0 rgba(223,239,249,.08),0 2px 9px rgba(0,0,0,.12)!important;
+}
+html[data-theme="oscuro"] .bottom-nav-item:focus-visible,body.dark .bottom-nav-item:focus-visible{
+  outline-color:rgba(143,190,220,.58)!important;
+}
+@media(max-width:420px){
+  .header-top{height:66px!important;min-height:66px!important;grid-template-columns:38px minmax(0,1fr)!important;gap:9px!important}
+  .header.is-scrolled .header-top{height:57px!important;min-height:57px!important}
+  .bottom-nav{padding:.38rem .35rem calc(.38rem + env(safe-area-inset-bottom))!important}
+  .bottom-nav-item{min-height:56px!important;border-radius:14px!important}
+}
+@media(prefers-reduced-motion:reduce){
+  .header,.header-top,.header-brand .app-logo,.header #btn-menu.icon-button,
+  .bottom-nav-item,.bottom-nav-icon svg{transition:none!important}
+  .bottom-nav-item:active{transform:none!important}
+}
