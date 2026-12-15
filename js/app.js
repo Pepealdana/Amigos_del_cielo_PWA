@@ -1701,8 +1701,8 @@ function renderizar(html) {
 
     view.innerHTML = html;
 
-    if (typeof inicializarReveladoScroll === "function") {
-        inicializarReveladoScroll(view);
+    if (typeof window.inicializarReveladoScroll === "function") {
+        window.inicializarReveladoScroll(view);
     }
 
     window.requestAnimationFrame(() => {
