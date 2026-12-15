@@ -549,3 +549,11 @@ body[data-theme="dark"] .bottom-nav .bottom-nav-item[aria-current="page"]::befor
   .bottom-nav-item,.bottom-nav-item .bottom-nav-icon svg{transition:none!important}
   .bottom-nav-item:active,.bottom-nav-item:hover{transform:none!important}
 }
+
+
+/* V1.9.4 — sin marcador superior: el estado activo se expresa con la cápsula */
+.bottom-nav .bottom-nav-item.active::before,
+.bottom-nav .bottom-nav-item[aria-current="page"]::before{
+  content:none!important;
+  display:none!important;
+}
