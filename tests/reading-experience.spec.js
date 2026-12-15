@@ -62,7 +62,11 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
         await page.goto("/?ruta=configuracion");
         await expect(page.getByText("País o región")).toHaveCount(0);
         await expect(page.getByText("Espaciado de lectura")).toHaveCount(0);
+        await expect(page.locator(".settings-reading-panel")).toBeVisible();
+        await expect(page.locator(".settings-appearance-panel")).toBeVisible();
+        await expect(page.locator(".settings-data-panel")).toBeVisible();
         await expect(page.locator("[data-adc-reading-settings]")).toBeVisible();
+        await expect(page.locator(".settings-reading-panel")).toContainText("Modo oración");
     });
 
     test("Mi Camino permite abrir y cerrar la misma forma de exploración", async ({ page }) => {
