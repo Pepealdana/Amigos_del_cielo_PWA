@@ -80,15 +80,38 @@ function renderCamino(
     const misDevociones = resolverCompletados(catalogos.devociones)
         .sort(ordenarPorUltimaCompletacion);
 
-    const renderCaminoCollection = (items, tipo, titulo, descripcion) => {
+    const renderCaminoCollection = (items, tipo, titulo, descripcion, rutaExplorar, textoExplorar) => {
         const coleccion = Array.isArray(items) ? items : [];
-        if (!coleccion.length) return "";
+        const idSeccion = `camino-collection-${tipo}`;
+
+        if (!coleccion.length) {
+            return `
+                <section class="camino-collection camino-collection-${tipo} is-empty" aria-labelledby="${idSeccion}">
+                    <div class="camino-collection-heading">
+                        <div>
+                            <p class="camino-section-eyebrow">Colección personal</p>
+                            <h3 id="${idSeccion}">${titulo}</h3>
+                            <p>${descripcion}</p>
+                        </div>
+                    </div>
+                    <div class="camino-collection-empty">
+                        <span class="camino-collection-empty-mark" aria-hidden="true">✦</span>
+                        <div>
+                            <strong>Este espacio está esperando tus encuentros.</strong>
+                            <p>Cuando completes una novena, el contenido aparecerá aquí para que puedas volver a él.</p>
+                            <button class="camino-text-link" type="button" data-route="${rutaExplorar}">${textoExplorar}</button>
+                        </div>
+                    </div>
+                </section>
+            `;
+        }
 
         return `
-            <section class="camino-collection camino-collection-${tipo}" aria-labelledby="camino-collection-${tipo}">
+            <section class="camino-collection camino-collection-${tipo}" aria-labelledby="${idSeccion}">
                 <div class="camino-collection-heading">
                     <div>
-                        <h3 id="camino-collection-${tipo}">${titulo}</h3>
+                        <p class="camino-section-eyebrow">Colección personal</p>
+                        <h3 id="${idSeccion}">${titulo}</h3>
                         <p>${descripcion}</p>
                     </div>
                     <span class="camino-collection-count" aria-label="${coleccion.length} elementos">${coleccion.length}</span>
@@ -113,28 +136,12 @@ function renderCamino(
     };
 
     const coleccionesHTML = [
-        renderCaminoCollection(amigosDelCielo, "amigos", "Mi círculo de amigos", "Santos y beatos con quienes has caminado."),
-        renderCaminoCollection(jardinDeMaria, "maria", "Jardín de María", "Advocaciones marianas que ya forman parte de tu camino."),
-        renderCaminoCollection(misDevociones, "devociones", "Mis devociones", "Devociones cuyas novenas ya has recorrido.")
+        renderCaminoCollection(amigosDelCielo, "amigos", "Mi círculo de amigos", "Santos y beatos con quienes has caminado.", "santos", "Explorar santos"),
+        renderCaminoCollection(jardinDeMaria, "maria", "Jardín de María", "Advocaciones marianas que ya forman parte de tu camino.", "maria", "Conocer a María"),
+        renderCaminoCollection(misDevociones, "devociones", "Mis devociones", "Devociones cuyas novenas ya has recorrido.", "devociones", "Explorar devociones")
     ].join("");
 
-    const estadoCirculoHTML = amigosDelCielo.length
-        ? ""
-        : `
-            <section class="camino-circle-empty" aria-labelledby="camino-circle-empty-title">
-                <div class="camino-circle-empty-symbol" aria-hidden="true">✦</div>
-                <div>
-                    <h3 id="camino-circle-empty-title">Tu círculo aún está vacío</h3>
-                    <p>
-                        Cuando completes una novena de un santo o beato,
-                        aparecerá aquí como parte de tu camino y permanecerá aunque vuelvas a rezarla.
-                    </p>
-                    <button class="btn btn-outline" type="button" data-route="santos">
-                        Conocer santos
-                    </button>
-                </div>
-            </section>
-        `;
+    const estadoCirculoHTML = "";
 
     const anioActual = new Date().getFullYear();
 
@@ -186,8 +193,7 @@ function renderCamino(
             <header class="page-header">
                 <h2 class="page-title">Mi camino</h2>
                 <p class="page-subtitle">
-                    Un espacio para conservar tus favoritos, tu progreso y el santo que
-                    te acompaña este año mientras sigues tu propio camino.
+                    Un espacio para recordar tus encuentros, retomar la oración y seguir caminando junto a quienes te acercan a Cristo.
                 </p>
             </header>
 
@@ -315,60 +321,56 @@ function renderCamino(
 
             ${historialHTML}
 
-            <section class="camino-summary" style="display:grid !important;grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:12px !important;width:100% !important;max-width:760px !important;margin:1.5rem auto 2rem !important;">
+            <section class="camino-prayer-hub" aria-labelledby="camino-prayer-hub-title">
+                <div class="camino-section-intro">
+                    <div>
+                        <p class="camino-section-eyebrow">Tu recorrido</p>
+                        <h3 id="camino-prayer-hub-title">Mi vida de oración</h3>
+                    </div>
+                    <p>Lo que has guardado y las novenas que puedes retomar, reunidos en un mismo lugar.</p>
+                </div>
 
-                <article class="camino-summary-card camino-summary-favorites" style="min-width:0 !important;height:225px !important;padding:12px !important;box-sizing:border-box !important;">
-                    <div class="camino-summary-heading">
-                        <span class="camino-summary-icon" aria-hidden="true">
-                            <svg style="width:22px;height:22px;display:block;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                                <path d="M20.8 8.8c0 5.2-8.8 10.2-8.8 10.2S3.2 14 3.2 8.8A4.6 4.6 0 0 1 12 6.4a4.6 4.6 0 0 1 8.8 2.4Z"/>
-                            </svg>
-                        </span>
-                        <div>
-                            <strong>${Array.isArray(favoritos) ? favoritos.length : 0}</strong>
-                            <span>Favoritos</span>
+                <div class="camino-prayer-grid">
+                    <article class="camino-prayer-card camino-prayer-favorites">
+                        <div class="camino-prayer-card-top">
+                            <span class="camino-prayer-symbol" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M20.8 8.8c0 5.2-8.8 10.2-8.8 10.2S3.2 14 3.2 8.8A4.6 4.6 0 0 1 12 6.4a4.6 4.6 0 0 1 8.8 2.4Z"/>
+                                </svg>
+                            </span>
+                            <span class="camino-prayer-number">${Array.isArray(favoritos) ? favoritos.length : 0}</span>
                         </div>
-                    </div>
-
-                    <p class="camino-summary-description">
-                        Novenas y contenidos que has guardado para volver a ellos.
-                    </p>
-
-                    <button class="btn btn-outline" type="button" data-route="favoritas">
-                        Ver favoritos
-                    </button>
-                </article>
-
-                <article class="camino-summary-card camino-summary-progress" style="min-width:0 !important;height:225px !important;padding:12px !important;box-sizing:border-box !important;">
-                    <div class="camino-summary-heading">
-                        <span class="camino-summary-icon" aria-hidden="true">
-                            <svg style="width:22px !important;height:22px !important;display:block !important;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                                <circle cx="12" cy="12" r="8.5"/>
-                                <path d="M12 7v5l3.2 2"/>
-                            </svg>
-                        </span>
-                        <div>
-                            <strong>Progreso</strong>
-                            <span>Mis novenas</span>
+                        <div class="camino-prayer-card-copy">
+                            <h4>Mis favoritos</h4>
+                            <p>Contenidos que has guardado para volver a ellos en otro momento.</p>
                         </div>
-                    </div>
+                        <button class="camino-prayer-action" type="button" data-route="favoritas">
+                            Ver favoritos <span aria-hidden="true">→</span>
+                        </button>
+                    </article>
 
-                    <div class="camino-summary-progress-counts">
-                        <span>
-                            <strong>${novenasEnCurso}</strong>
-                            <small>En curso</small>
-                        </span>
-                        <span>
-                            <strong>${novenasCompletadas}</strong>
-                            <small>Completadas</small>
-                        </span>
-                    </div>
-
-                    <button class="btn btn-outline" type="button" data-route="progreso">
-                        Ver mi progreso
-                    </button>
-                </article>
-
+                    <article class="camino-prayer-card camino-prayer-progress">
+                        <div class="camino-prayer-card-top">
+                            <span class="camino-prayer-symbol" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="12" cy="12" r="8.5"/>
+                                    <path d="M12 7v5l3.2 2"/>
+                                </svg>
+                            </span>
+                            <span class="camino-prayer-number camino-prayer-number-word">Novenas</span>
+                        </div>
+                        <div class="camino-prayer-card-copy">
+                            <h4>Mi progreso</h4>
+                            <div class="camino-prayer-stats">
+                                <span><strong>${novenasEnCurso}</strong><small>En curso</small></span>
+                                <span><strong>${novenasCompletadas}</strong><small>Completadas</small></span>
+                            </div>
+                        </div>
+                        <button class="camino-prayer-action" type="button" data-route="progreso">
+                            Retomar mi camino <span aria-hidden="true">→</span>
+                        </button>
+                    </article>
+                </div>
             </section>
 
             ${estadoCirculoHTML}
