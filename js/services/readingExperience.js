@@ -148,11 +148,25 @@
         document.documentElement.style.scrollBehavior = "auto";
         if (document.body) document.body.style.scrollBehavior = "auto";
 
-        const getMaximum = () => Math.max(
-            0,
-            document.documentElement.scrollHeight,
-            document.body?.scrollHeight || 0
-        ) - window.innerHeight;
+        const getMaximum = () => {
+            const scrollingElement = document.scrollingElement || document.documentElement;
+            const height = Math.max(
+                scrollingElement.scrollHeight || 0,
+                document.documentElement.scrollHeight || 0,
+                document.body?.scrollHeight || 0
+            );
+            const viewport = scrollingElement.clientHeight || window.innerHeight || 0;
+            return Math.max(0, height - viewport);
+        };
+
+        const applyScrollPosition = (destination) => {
+            const scrollingElement = document.scrollingElement || document.documentElement;
+            // Escribir sobre el elemento de desplazamiento real evita diferencias
+            // entre Chromium de escritorio y Chromium Android al restaurar tras
+            // una navegación completa.
+            scrollingElement.scrollTop = destination;
+            window.scrollTo({ top: destination, left: 0, behavior: "instant" });
+        };
 
         const finish = (destination) => {
             if (finished) return;
@@ -175,7 +189,7 @@
 
             // Reaplicar mientras el contenido termina de montarse: otros cambios
             // de layout pueden desplazar la página después del primer scrollTo.
-            window.scrollTo(0, destination);
+            applyScrollPosition(destination);
 
             requestAnimationFrame(() => {
                 if (finished) return;
@@ -195,7 +209,7 @@
                     // dejar la lectura en el punto máximo disponible.
                     const finalMaximum = Math.max(0, getMaximum());
                     const finalDestination = Math.min(position, finalMaximum);
-                    window.scrollTo(0, finalDestination);
+                    applyScrollPosition(finalDestination);
                     finish(finalDestination);
                     return;
                 }
