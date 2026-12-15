@@ -381,6 +381,13 @@ const router = {
 
 };
 
+// El servicio de continuidad de lectura necesita interceptar la navegación
+// antes de que el router sustituya el contenido y cambie la altura del documento.
+// Se expone la misma instancia (no una copia) para mantener sincronizado el router.
+if (typeof window !== "undefined") {
+    window.router = router;
+}
+
 /* ==========================================
    NAVEGACIÓN
 ========================================== */
