@@ -458,6 +458,14 @@
     });
 
     function start() {
+        // Esta PWA restaura sus propias posiciones de lectura. Si el navegador
+        // conserva además su restauración automática al recargar, puede aplicar
+        // scrollY = 0 después de nuestro scrollTo() y borrar visualmente el avance.
+        // En modo manual, la única fuente de verdad es adc-reading-experience.
+        if ("scrollRestoration" in window.history) {
+            window.history.scrollRestoration = "manual";
+        }
+
         applyPreferences();
         refreshView();
         const view = document.getElementById("view");
