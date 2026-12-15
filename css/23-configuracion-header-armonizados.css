@@ -436,3 +436,116 @@ html[data-theme="oscuro"] .bottom-nav-item:focus-visible,body.dark .bottom-nav-i
   .bottom-nav-item,.bottom-nav-icon svg{transition:none!important}
   .bottom-nav-item:active{transform:none!important}
 }
+
+
+/* V1.9.3 — pulido de navegación, estados activos y movimiento */
+.bottom-nav{
+  border-top:1px solid rgba(116,151,178,.2)!important;
+  backdrop-filter:blur(22px) saturate(1.35)!important;
+  -webkit-backdrop-filter:blur(22px) saturate(1.35)!important;
+}
+.bottom-nav-item{
+  position:relative!important;
+  min-height:58px!important;
+  gap:.28rem!important;
+  font-weight:650!important;
+  letter-spacing:.005em!important;
+  outline-offset:2px!important;
+}
+.bottom-nav-item .bottom-nav-icon{
+  width:24px!important;height:24px!important;
+}
+.bottom-nav-item .bottom-nav-icon svg{
+  width:23px!important;height:23px!important;
+  stroke-width:1.85!important;
+}
+.bottom-nav .bottom-nav-item.active,
+.bottom-nav .bottom-nav-item[aria-current="page"]{
+  background:linear-gradient(145deg,#e4f0f8 0%,#d7e8f4 100%)!important;
+  border:1px solid rgba(91,137,171,.28)!important;
+  color:#244d6c!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.92),0 3px 12px rgba(39,77,105,.1)!important;
+  font-weight:750!important;
+}
+.bottom-nav .bottom-nav-item.active::before,
+.bottom-nav .bottom-nav-item[aria-current="page"]::before{
+  content:"";
+  position:absolute;
+  top:5px;left:50%;
+  width:18px;height:3px;
+  border-radius:99px;
+  transform:translateX(-50%);
+  background:#6598ba;
+  opacity:.9;
+}
+.bottom-nav .bottom-nav-item.active .bottom-nav-icon svg,
+.bottom-nav .bottom-nav-item[aria-current="page"] .bottom-nav-icon svg{
+  transform:translateY(-1px) scale(1.04)!important;
+}
+.bottom-nav-item:active{transform:scale(.975)!important}
+@media(hover:hover) and (pointer:fine){
+  .bottom-nav-item:hover{transform:translateY(-1px)!important}
+}
+/* El modo nocturno conserva el azul acero; el estado seleccionado debe ser inequívoco. */
+html.dark-preload .bottom-nav,
+html.dark-preload body .bottom-nav,
+html[data-theme="oscuro"] .bottom-nav,
+html[data-theme="oscuro"] body .bottom-nav,
+html[data-theme="dark"] .bottom-nav,
+body.dark .bottom-nav,
+body[data-theme="dark"] .bottom-nav{
+  background:rgba(20,39,57,.94)!important;
+  border-color:rgba(157,190,214,.2)!important;
+  box-shadow:0 -8px 28px rgba(0,0,0,.25)!important;
+}
+html.dark-preload .bottom-nav .bottom-nav-item,
+html[data-theme="oscuro"] .bottom-nav .bottom-nav-item,
+html[data-theme="dark"] .bottom-nav .bottom-nav-item,
+body.dark .bottom-nav .bottom-nav-item,
+body[data-theme="dark"] .bottom-nav .bottom-nav-item{
+  color:#b5c9d9!important;
+}
+html.dark-preload .bottom-nav .bottom-nav-item.active,
+html.dark-preload .bottom-nav .bottom-nav-item[aria-current="page"],
+html[data-theme="oscuro"] .bottom-nav .bottom-nav-item.active,
+html[data-theme="oscuro"] .bottom-nav .bottom-nav-item[aria-current="page"],
+html[data-theme="dark"] .bottom-nav .bottom-nav-item.active,
+html[data-theme="dark"] .bottom-nav .bottom-nav-item[aria-current="page"],
+body.dark .bottom-nav .bottom-nav-item.active,
+body.dark .bottom-nav .bottom-nav-item[aria-current="page"],
+body[data-theme="dark"] .bottom-nav .bottom-nav-item.active,
+body[data-theme="dark"] .bottom-nav .bottom-nav-item[aria-current="page"]{
+  background:linear-gradient(145deg,#355873 0%,#29465f 100%)!important;
+  border:1px solid rgba(164,198,222,.34)!important;
+  color:#edf5fb!important;
+  box-shadow:inset 0 1px 0 rgba(225,240,250,.13),0 3px 13px rgba(0,0,0,.2)!important;
+}
+html.dark-preload .bottom-nav .bottom-nav-item.active::before,
+html.dark-preload .bottom-nav .bottom-nav-item[aria-current="page"]::before,
+html[data-theme="oscuro"] .bottom-nav .bottom-nav-item.active::before,
+html[data-theme="oscuro"] .bottom-nav .bottom-nav-item[aria-current="page"]::before,
+html[data-theme="dark"] .bottom-nav .bottom-nav-item.active::before,
+html[data-theme="dark"] .bottom-nav .bottom-nav-item[aria-current="page"]::before,
+body.dark .bottom-nav .bottom-nav-item.active::before,
+body.dark .bottom-nav .bottom-nav-item[aria-current="page"]::before,
+body[data-theme="dark"] .bottom-nav .bottom-nav-item.active::before,
+body[data-theme="dark"] .bottom-nav .bottom-nav-item[aria-current="page"]::before{
+  background:#9bc9e5!important;opacity:1!important;
+}
+/* Transición de entrada para cada vista renderizada por la SPA. */
+#view.adc-view-enter{
+  animation:adc-view-transition 230ms cubic-bezier(.2,.7,.25,1) both;
+}
+@keyframes adc-view-transition{
+  from{opacity:.0;transform:translateY(7px)}
+  to{opacity:1;transform:translateY(0)}
+}
+@media(max-width:420px){
+  .bottom-nav{padding:.38rem .3rem calc(.38rem + env(safe-area-inset-bottom))!important}
+  .bottom-nav-item{min-height:58px!important;padding-inline:.12rem!important;font-size:.70rem!important}
+}
+@media(prefers-reduced-motion:reduce){
+  #view.adc-view-enter{animation:none!important}
+  .bottom-nav-item,.bottom-nav-item .bottom-nav-icon svg{transition:none!important}
+  .bottom-nav-item:active,.bottom-nav-item:hover{transform:none!important}
+}
