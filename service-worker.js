@@ -9,7 +9,7 @@ self.addEventListener("message", event => {
    SERVICE WORKER
 ========================================== */
 
-const CACHE_NAME = "amigos-del-cielo-v430";
+const CACHE_NAME = "amigos-del-cielo-v431";
 
 const APP_SHELL = [
     "./",
@@ -37,7 +37,7 @@ const APP_SHELL = [
     "./css/20-rosario-portada.css?v=421",
     "./css/21-modernizacion-ui.css?v=424",
     "./css/22-dark-mode-refinement.css?v=427",
-    "./css/23-configuracion-header-armonizados.css?v=1",
+    "./css/23-configuracion-header-armonizados.css?v=2",
     "./js/services/headerMotion.js?v=424",
     "./assets/images/ambientes/amanecer-camino.png",
     "./js/services/lecturasBiblicasService.js?v=377",
@@ -217,7 +217,7 @@ const APP_SHELL = [
     "./js/render/home/participa.js",
     "./js/render/home/acerca.js",
     "./js/router.js",
-    "./js/app.js?v=337",
+    "./js/app.js?v=339",
     "./assets/branding/isotipo-amigos-del-cielo.webp?v=285",
     "./assets/images/santos/beata_clara_fey.webp",
     "./assets/images/santos/beata_chiara_luce_badano.webp",
