@@ -1,6 +1,6 @@
 /* Amigos del Cielo — refinamiento cromático del tema oscuro v425
    Paleta nocturna azul-violeta: superficies suaves, texto cálido y legible. */
-:root{--adc-night-bg:#191827;--adc-night-surface:#242337;--adc-night-raised:#2d2b40;--adc-night-border:#403d55;--adc-night-text:#d8d2e1;--adc-night-muted:#b8b1c5;--adc-night-accent:#b5a2ce;--adc-night-accent-soft:#8f82ad}
+:root{--adc-night-bg:#111c2b;--adc-night-surface:#1a2a3d;--adc-night-raised:#22364b;--adc-night-border:#354c63;--adc-night-text:#d4e0eb;--adc-night-muted:#a9bbcc;--adc-night-accent:#8dbbd8;--adc-night-accent-soft:#648eae}
 body.dark,
 html[data-theme="oscuro"] body{
   --color-background:var(--adc-night-bg)!important;
@@ -8,10 +8,10 @@ html[data-theme="oscuro"] body{
   --color-surface-alt:var(--adc-night-raised)!important;
   --color-text:var(--adc-night-text)!important;
   --color-text-light:var(--adc-night-muted)!important;
-  --color-text-inverse:#211f30!important;
+  --color-text-inverse:#142337!important;
   --color-primary:var(--adc-night-accent)!important;
-  --color-primary-light:#c4b6d7!important;
-  --color-secondary:#a99bc5!important;
+  --color-primary-light:#a9cce2!important;
+  --color-secondary:#91abc2!important;
   --color-accent:#d1b985!important;
   --color-border:var(--adc-night-border)!important;
   background:var(--adc-night-bg)!important;
@@ -23,10 +23,10 @@ html.dark-preload{
   --color-surface-alt:var(--adc-night-raised);
   --color-text:var(--adc-night-text);
   --color-text-light:var(--adc-night-muted);
-  --color-text-inverse:#211f30;
+  --color-text-inverse:#142337;
   --color-primary:var(--adc-night-accent);
-  --color-primary-light:#c4b6d7;
-  --color-secondary:#a99bc5;
+  --color-primary-light:#a9cce2;
+  --color-secondary:#91abc2;
   --color-accent:#d1b985;
   --color-border:var(--adc-night-border);
   background:var(--adc-night-bg)!important;color:var(--adc-night-text)!important;
@@ -74,16 +74,16 @@ body.dark #view h4,body.dark #view h5{
 }
 
 /* Menú lateral: acordeones oscuros y etiquetas con contraste equilibrado. */
-body.dark .side-menu{background:#211f30!important;color:var(--adc-night-text)!important}
-body.dark .side-menu .menu-header{background:#29273a!important;border-color:var(--adc-night-border)!important}
-body.dark .side-menu .menu-header h2{color:#c8b9dc!important}
+body.dark .side-menu{background:#142337!important;color:var(--adc-night-text)!important}
+body.dark .side-menu .menu-header{background:#20354a!important;border-color:var(--adc-night-border)!important}
+body.dark .side-menu .menu-header h2{color:#b8d2e5!important}
 body.dark .side-menu .menu-header p{color:var(--adc-night-muted)!important}
 body.dark .side-menu .menu-accordion-trigger{
-  background:#302d43!important;color:#c8b9dc!important;
-  border:1px solid #403b56!important;box-shadow:none!important;
+  background:#263d53!important;color:#b8d2e5!important;
+  border:1px solid #3a536b!important;box-shadow:none!important;
 }
-body.dark .side-menu .menu-accordion-trigger .menu-chevron{color:#b5a2ce!important}
-body.dark .side-menu .menu-accordion-panel{background:#262438!important}
+body.dark .side-menu .menu-accordion-trigger .menu-chevron{color:#8dbbd8!important}
+body.dark .side-menu .menu-accordion-panel{background:#1d3044!important}
 body.dark .side-menu .menu-accordion-panel button,
 body.dark .side-menu .menu-group button,
 body.dark .side-menu button[data-menu-route]{
@@ -92,12 +92,12 @@ body.dark .side-menu button[data-menu-route]{
 body.dark .side-menu .menu-accordion-panel button:focus-visible,
 body.dark .side-menu .menu-accordion-panel button:hover,
 body.dark .side-menu .menu-group button:hover{
-  background:#343149!important;color:#e0d7eb!important;
+  background:#2a4259!important;color:#d8e5ef!important;
 }
 body.dark .side-menu button.active,
 body.dark .side-menu button[aria-current="page"]{
-  background:#343149!important;color:#e0d7eb!important;
-  border-left-color:#b5a2ce!important;
+  background:#2a4259!important;color:#d8e5ef!important;
+  border-left-color:#8dbbd8!important;
 }
 
 /* Santo Rosario: quitar tarjetas blancas y textos apagados por colores heredados. */
@@ -106,22 +106,18 @@ body.dark .rosario-group,
 body.dark .rosario-detail-card,
 body.dark .rosario-run-card,
 body.dark .rosario-dialog{
-  background:#252337!important;color:var(--adc-night-text)!important;
-  border-color:#454158!important;box-shadow:0 6px 20px rgba(0,0,0,.16)!important;
+  background:#1b2d41!important;color:var(--adc-night-text)!important;
+  border-color:#3b536b!important;box-shadow:0 6px 20px rgba(0,0,0,.16)!important;
 }
-body.dark .rosario-group{--group-bg:#302d43;--group-line:#514b65;--group-ink:#c9b9dc}
-body.dark .rosario-gozosos{--group-bg:#29394a;--group-line:#485c72;--group-ink:#b5c9df}
-body.dark .rosario-dolorosos{--group-bg:#402d3a;--group-line:#624553;--group-ink:#d2b2bd}
-body.dark .rosario-gloriosos{--group-bg:#2d3c36;--group-line:#4b6254;--group-ink:#b7cbb9}
-body.dark .rosario-luminosos{--group-bg:#403927;--group-line:#65583c;--group-ink:#d4c39a}
-body.dark .rosario-group summary{
-  background:linear-gradient(105deg,var(--group-bg),#302d40 88%)!important;
+body.dark .rosario-group{--group-bg:#263f56;--group-line:#46637d;--group-ink:#bfd7e9;--group-line:#46627c;--group-ink:#c1d9eb}
+body.dark .rosario-dolorosos{--group-bg:#263f56;--group-line:#46637d;--group-ink:#bfd7e9;--group-line:#496773;--group-ink:#c0dce0}
+body.dark .rosario-luminosos{--group-bg:#263f56;--group-line:#46637d;--group-ink:#bfd7e9;
   color:var(--adc-night-text)!important;
 }
 body.dark .rosario-group-title,
 body.dark .rosario-group-title strong,
 body.dark .rosario-open-label{color:var(--group-ink)!important}
-body.dark .rosario-group-title small{color:#b8b1c5!important}
+body.dark .rosario-group-title small{color:#a9bbcc!important}
 body.dark .rosario-mystery-list li{border-top-color:#49445b!important}
 body.dark .rosario-mystery-list button{
   color:#c9c2d3!important;background:transparent!important;
@@ -129,7 +125,7 @@ body.dark .rosario-mystery-list button{
 body.dark .rosario-mystery-list button:active,
 body.dark .rosario-mystery-list button:focus-visible{color:#e0d5ed!important}
 body.dark .rosario-number{
-  background:#39354d!important;color:#d5c9e3!important;
+  background:#304a63!important;color:#d2e0eb!important;
 }
 body.dark .rosario-detail-card h2,
 body.dark .rosario-detail-card h3,
@@ -147,36 +143,36 @@ body.dark .rosario-prayer-step p{color:#c9c2d3!important}
 body.dark .rosario-detail-card blockquote,
 body.dark .rosario-hail,
 body.dark .rosario-prayer-step{
-  background:#302d42!important;color:#cbc4d5!important;
-  border-left-color:#88799f!important;
+  background:#263d53!important;color:#cbc4d5!important;
+  border-left-color:#719fbe!important;
 }
 body.dark .rosario-reference,
 body.dark .rosario-progress-label,
-body.dark .rosario-manual-hint{color:#b8b1c5!important}
+body.dark .rosario-manual-hint{color:#a9bbcc!important}
 body.dark .rosario-bead{
-  background:#302d43!important;border-color:#625a75!important;color:#c9c0d6!important;
+  background:#263d53!important;border-color:#625a75!important;color:#c9c0d6!important;
 }
 body.dark .rosario-bead.done{
   background:#51465e!important;border-color:#8e7ca4!important;color:#e0d4e9!important;
 }
 body.dark .rosario-primary,
 body.dark .rosario-controls button{
-  background:#514663!important;border-color:#655878!important;color:#e4dbea!important;
+  background:#365873!important;border-color:#527895!important;color:#e0eaf2!important;
 }
 body.dark .rosario-controls button:disabled{
-  background:#302d3d!important;border-color:#454052!important;color:#8e879b!important;
+  background:#263448!important;border-color:#3b4c60!important;color:#8195a8!important;
 }
 body.dark .rosario-reset,
 body.dark .rosario-back,
 body.dark .rosario-text-button,
-body.dark .rosario-discard{color:#bdb2cf!important}
-body.dark .rosario-dialog h2{color:#d5c9e2!important}
-body.dark .rosario-dialog p:not(.rosario-kicker){color:#c1b9ce!important}
+body.dark .rosario-discard{color:#b5c7d8!important}
+body.dark .rosario-dialog h2{color:#cbdbe8!important}
+body.dark .rosario-dialog p:not(.rosario-kicker){color:#b8c9d9!important}
 body.dark .rosario-dialog-actions button{
   background:#343146!important;color:#d2c9df!important;border-color:#514b65!important;
 }
 body.dark .rosario-dialog-actions button.confirm{
-  background:#514663!important;color:#e4dbea!important;border-color:#655878!important;
+  background:#365873!important;color:#e0eaf2!important;border-color:#527895!important;
 }
 
 /* Controles, campos y navegación: sin blanco puro en el tema nocturno. */
@@ -188,22 +184,22 @@ body.dark #view .badge{
 body.dark #view input,
 body.dark #view textarea,
 body.dark #view select{
-  background:#2a283c!important;color:var(--adc-night-text)!important;
-  border-color:#4a455e!important;
+  background:#20354a!important;color:var(--adc-night-text)!important;
+  border-color:#405a72!important;
 }
 body.dark #view input::placeholder,
-body.dark #view textarea::placeholder{color:#a9a1b8!important}
+body.dark #view textarea::placeholder{color:#9eb2c5!important}
 body.dark .bottom-nav{
-  background:rgba(35,33,50,.96)!important;border-color:#403b54!important;
+  background:rgba(24,40,57,.97)!important;border-color:#403b54!important;
 }
-body.dark .bottom-nav-item{color:#b8b1c5!important}
+body.dark .bottom-nav-item{color:#a9bbcc!important}
 body.dark .bottom-nav-item.active,
 body.dark .bottom-nav-item[aria-current="page"]{
-  background:linear-gradient(145deg,#39354e,#302d43)!important;
-  color:#d8cce5!important;border-color:#514965!important;
+  background:linear-gradient(145deg,#39354e,#263d53)!important;
+  color:#d4e0eb!important;border-color:#45617a!important;
 }
 body.dark .bottom-nav-item.active .bottom-nav-icon,
-body.dark .bottom-nav-item[aria-current="page"] .bottom-nav-icon{color:#c5b3d9!important}
+body.dark .bottom-nav-item[aria-current="page"] .bottom-nav-icon{color:#a9cce2!important}
 @media(prefers-reduced-motion:reduce){
   body.dark *{scroll-behavior:auto}
 }
