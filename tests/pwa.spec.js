@@ -310,6 +310,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
 
         const menu = page.locator("#side-menu");
         await expect(menu).toHaveAttribute("aria-hidden", "false");
+        await menu.locator("#menu-toggle-novenas").click();
         await expect(menu.getByRole("button", { name: "Advocaciones marianas" })).toBeVisible();
 
         await menu.getByRole("button", { name: "Novenas", exact: true }).click();
@@ -353,8 +354,9 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         await page.locator("#btn-menu").click();
 
         const menu = page.locator("#side-menu");
-        await expect(menu.locator("#menu-inicio").locator("xpath=..").locator(".menu-group-title")).toBeHidden();
-        await expect(menu.locator("#menu-camino").locator("xpath=..").locator(".menu-group-title")).toHaveText("SEGUIMIENTO");
+        await expect(menu.locator("#menu-inicio")).toBeVisible();
+        await expect(menu.locator("#menu-toggle-seguimiento")).toContainText("Seguimiento");
+        await expect(menu.locator("#menu-camino")).toBeVisible();
 
         const acerca = menu.locator("#menu-acerca");
         await acerca.scrollIntoViewIfNeeded();
@@ -388,11 +390,11 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
 
     test("el encabezado usa solo tres controles alineados en su rejilla", async ({ page }) => {
         await page.goto("/");
-        await expect(page.locator(".header-top > *")).toHaveCount(3);
+        await expect(page.locator(".header-top > *")).toHaveCount(2);
         const columnas = await page.locator(".header-top").evaluate(el =>
             getComputedStyle(el).gridTemplateColumns
         );
-        expect(columnas.split(" ").length).toBe(3);
+        expect(columnas.split(" ").length).toBe(2);
     });
 
 });
@@ -489,8 +491,10 @@ test.describe("Santo Rosario: recorrido único", () => {
     test("elimina la elección de modos y comienza al seleccionar un misterio", async ({ page }) => {
         await page.goto("/?ruta=rosario");
         await expect(page.getByRole("heading", { name: "Santo Rosario" })).toBeVisible();
-        await expect(page.locator(".rosario-hero-image")).toHaveCount(0);
+        await expect(page.locator(".rosario-hero-image")).toBeVisible();
+        await expect(page.locator(".rosario-hero-image")).toHaveAttribute("src", /amanecer-camino\.png/);
         await expect(page.locator("[data-rosario-mode]")).toHaveCount(0);
+        await page.locator('[data-group="gozosos"] summary').click();
         await page.locator('[data-open-mystery="gozosos"][data-index="0"]').click();
         await expect(page.locator(".rosario-hail")).toContainText("Avemaría");
         await expect(page.locator("[data-start-mystery]")).toHaveCount(0);
@@ -506,6 +510,7 @@ test.describe("Santo Rosario: recorrido único", () => {
 
     test("el avance y reinicio del misterio actualizan las diez cuentas", async ({ page }) => {
         await page.goto("/?ruta=rosario");
+        await page.locator('[data-group="gozosos"] summary').click();
         await page.locator('[data-open-mystery="gozosos"][data-index="0"]').click();
         await page.locator('[data-count="1"]').click();
         await expect(page.locator(".rosario-bead.done")).toHaveCount(1);

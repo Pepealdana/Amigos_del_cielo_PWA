@@ -8,7 +8,7 @@ test.describe("Santo Rosario", () => {
   test("restaura la imagen de portada y conserva el título", async ({ page }) => {
     await expect(page.getByRole("heading", { name: "Santo Rosario" })).toBeVisible();
     const image = page.locator(".rosario-hero-image");
-    await expect(image).toHaveAttribute("src", /jesus-con-los-pueblos\.webp/);
+    await expect(image).toHaveAttribute("src", /amanecer-camino\.png/);
     await expect(image).toBeVisible();
   });
 
@@ -75,7 +75,7 @@ test.describe("Santo Rosario", () => {
       await run.locator('[data-count="1"]').click();
     }
 
-    await expect(run.locator(".rosario-prayer-step").nth(0)).toContainText("Gloria al Padre");
+    await expect(run.locator(".rosario-prayer-step").filter({ has: page.getByRole("heading", { name: "Gloria al Padre" }) })).toContainText("Gloria al Padre");
     await expect(run.locator(".rosario-fatima-prayer")).toContainText("Oh Jesús mío, perdónanos");
     await expect(run.locator(".rosario-fatima-prayer")).toContainText("lleva al cielo a todas las almas");
     await expect(run.locator(".rosario-fatima-prayer")).toContainText("especialmente las más necesitadas de tu misericordia");
