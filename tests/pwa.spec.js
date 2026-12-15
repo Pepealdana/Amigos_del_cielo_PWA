@@ -492,8 +492,9 @@ test.describe("Santo Rosario: recorrido único", () => {
         await page.goto("/?ruta=rosario");
         await expect(page.getByRole("heading", { name: "Santo Rosario" })).toBeVisible();
         await expect(page.locator(".rosario-hero-image")).toBeVisible();
-        await expect(page.locator(".rosario-hero-image")).toHaveAttribute("src", /amanecer-camino\\.png/);
+        await expect(page.locator(".rosario-hero-image")).toHaveAttribute("src", /amanecer-camino\.png/);
         await expect(page.locator("[data-rosario-mode]")).toHaveCount(0);
+        await page.locator('[data-group="gozosos"] summary').click();
         await page.locator('[data-open-mystery="gozosos"][data-index="0"]').click();
         await expect(page.locator(".rosario-hail")).toContainText("Avemaría");
         await expect(page.locator("[data-start-mystery]")).toHaveCount(0);
@@ -509,6 +510,7 @@ test.describe("Santo Rosario: recorrido único", () => {
 
     test("el avance y reinicio del misterio actualizan las diez cuentas", async ({ page }) => {
         await page.goto("/?ruta=rosario");
+        await page.locator('[data-group="gozosos"] summary').click();
         await page.locator('[data-open-mystery="gozosos"][data-index="0"]').click();
         await page.locator('[data-count="1"]').click();
         await expect(page.locator(".rosario-bead.done")).toHaveCount(1);
