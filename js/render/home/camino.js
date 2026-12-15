@@ -69,10 +69,11 @@ function renderCamino(
         new Date(obtenerFechaUltimaCompletacion(b)).getTime() -
         new Date(obtenerFechaUltimaCompletacion(a)).getTime();
 
-    const amigosDelCielo = [
-        ...resolverCompletados(catalogos.santos),
-        ...resolverCompletados(catalogos.beatos)
-    ].sort(ordenarPorUltimaCompletacion);
+    const amigosDelCielo = resolverCompletados(catalogos.santos)
+        .sort(ordenarPorUltimaCompletacion);
+
+    const beatosDelCamino = resolverCompletados(catalogos.beatos)
+        .sort(ordenarPorUltimaCompletacion);
 
     const jardinDeMaria = resolverCompletados(catalogos.maria)
         .sort(ordenarPorUltimaCompletacion);
@@ -83,60 +84,66 @@ function renderCamino(
     const renderCaminoCollection = (items, tipo, titulo, descripcion, rutaExplorar, textoExplorar) => {
         const coleccion = Array.isArray(items) ? items : [];
         const idSeccion = `camino-collection-${tipo}`;
+        const cantidad = coleccion.length;
+        const etiquetaCantidad = cantidad === 1 ? "encuentro" : "encuentros";
 
-        if (!coleccion.length) {
+        const tarjetas = coleccion.map(({ item, progreso, historial }) => {
+            const estado = obtenerEstadoProgresoNovena(item.id);
+            const etiqueta = progreso && estado.iniciada && !estado.completada
+                ? "En curso"
+                : `${historial.length} ${historial.length === 1 ? "novena" : "novenas"}`;
+
             return `
-                <section class="camino-collection camino-collection-${tipo} is-empty" aria-labelledby="${idSeccion}">
-                    <div class="camino-collection-heading">
-                        <div>
-                            <p class="camino-section-eyebrow">Colección personal</p>
-                            <h3 id="${idSeccion}">${titulo}</h3>
-                            <p>${descripcion}</p>
-                        </div>
-                    </div>
-                    <div class="camino-collection-empty">
-                        <span class="camino-collection-empty-mark" aria-hidden="true">✦</span>
-                        <div>
-                            <strong>Este espacio está esperando tus encuentros.</strong>
-                            <p>Cuando completes una novena, el contenido aparecerá aquí para que puedas volver a él.</p>
-                            <button class="camino-text-link" type="button" data-route="${rutaExplorar}">${textoExplorar}</button>
-                        </div>
-                    </div>
-                </section>
+                <button class="camino-gallery-card" type="button"
+                    data-action="open-camino-profile" data-id="${escaparHTML(item.id)}"
+                    aria-label="Abrir ${escaparHTML(item.name)}. ${escaparHTML(etiqueta)}">
+                    <span class="camino-gallery-image">
+                        ${item.image
+                            ? `<img src="${escaparHTML(item.image)}" alt="" loading="lazy">`
+                            : `<span class="camino-friend-placeholder" aria-hidden="true">✦</span>`}
+                    </span>
+                    <span class="camino-gallery-caption">
+                        <strong>${escaparHTML(item.name)}</strong>
+                        <small>${escaparHTML(etiqueta)}</small>
+                    </span>
+                </button>
             `;
-        }
+        }).join("");
 
         return `
-            <section class="camino-collection camino-collection-${tipo}" aria-labelledby="${idSeccion}">
-                <div class="camino-collection-heading">
-                    <div>
-                        <p class="camino-section-eyebrow">Colección personal</p>
-                        <h3 id="${idSeccion}">${titulo}</h3>
-                        <p>${descripcion}</p>
-                    </div>
-                    <span class="camino-collection-count" aria-label="${coleccion.length} elementos">${coleccion.length}</span>
+            <details class="camino-collection camino-collection-${tipo}" ${cantidad ? "" : ""}>
+                <summary class="camino-accordion-trigger" aria-controls="${idSeccion}">
+                    <span class="camino-accordion-copy">
+                        <span class="camino-section-eyebrow">Colección personal</span>
+                        <strong>${titulo}</strong>
+                        <small>${descripcion}</small>
+                    </span>
+                    <span class="camino-accordion-end">
+                        <span class="camino-collection-count" aria-label="${cantidad} ${etiquetaCantidad}">${cantidad}</span>
+                        <span class="camino-accordion-chevron" aria-hidden="true"></span>
+                    </span>
+                </summary>
+                <div class="camino-collection-panel" id="${idSeccion}">
+                    ${cantidad
+                        ? `<div class="camino-gallery" role="list" aria-label="${titulo}">${tarjetas}</div>`
+                        : `
+                            <div class="camino-collection-empty">
+                                <span class="camino-collection-empty-mark" aria-hidden="true">✦</span>
+                                <div>
+                                    <strong>Aún no hay encuentros en esta colección.</strong>
+                                    <p>Cuando completes una novena, su imagen aparecerá aquí.</p>
+                                    <button class="camino-text-link" type="button" data-route="${rutaExplorar}">${textoExplorar}</button>
+                                </div>
+                            </div>
+                        `}
                 </div>
-                <div class="camino-collection-row" role="list">
-                    ${coleccion.map(({ item, progreso, historial }) => `
-                        <button class="camino-friend-card" type="button" role="listitem"
-                            data-action="open-camino-profile" data-id="${escaparHTML(item.id)}"
-                            aria-label="Conocer a ${escaparHTML(item.name)}">
-                            <span class="camino-friend-portrait">
-                                ${item.image
-                                    ? `<img src="${escaparHTML(item.image)}" alt="" loading="lazy">`
-                                    : `<span class="camino-friend-placeholder" aria-hidden="true">✦</span>`}
-                            </span>
-                            <span class="camino-friend-name">${escaparHTML(item.name)}</span>
-                            <span class="camino-friend-meta">${progreso && obtenerEstadoProgresoNovena(item.id).iniciada && !obtenerEstadoProgresoNovena(item.id).completada ? "En curso" : `${historial.length} ${historial.length === 1 ? "novena" : "novenas"}`}</span>
-                        </button>
-                    `).join("")}
-                </div>
-            </section>
+            </details>
         `;
     };
 
     const coleccionesHTML = [
-        renderCaminoCollection(amigosDelCielo, "amigos", "Mi círculo de amigos", "Santos y beatos con quienes has caminado.", "santos", "Explorar santos"),
+        renderCaminoCollection(amigosDelCielo, "santos", "Mis santos", "Santos con quienes has caminado.", "santos", "Explorar santos"),
+        renderCaminoCollection(beatosDelCamino, "beatos", "Mis beatos", "Beatos que han acompañado tu oración.", "beatos", "Explorar beatos"),
         renderCaminoCollection(jardinDeMaria, "maria", "Jardín de María", "Advocaciones marianas que ya forman parte de tu camino.", "maria", "Conocer a María"),
         renderCaminoCollection(misDevociones, "devociones", "Mis devociones", "Devociones cuyas novenas ya has recorrido.", "devociones", "Explorar devociones")
     ].join("");
