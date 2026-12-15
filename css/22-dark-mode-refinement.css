@@ -1,18 +1,27 @@
-/* Amigos del Cielo — refinamiento cromático del tema oscuro v425
-   Paleta nocturna azul-violeta: superficies suaves, texto cálido y legible. */
-:root{--adc-night-bg:#111c2b;--adc-night-surface:#1a2a3d;--adc-night-raised:#22364b;--adc-night-border:#354c63;--adc-night-text:#d4e0eb;--adc-night-muted:#a9bbcc;--adc-night-accent:#8dbbd8;--adc-night-accent-soft:#648eae}
-body.dark,
-html[data-theme="oscuro"] body{
+/* Amigos del Cielo — tema nocturno azul v427
+   Una sola familia cromática: azul profundo, acero y cielo.
+   Sin superficies blancas ni acentos violetas. */
+:root{
+  --adc-night-bg:#101d2c;
+  --adc-night-surface:#192b3e;
+  --adc-night-raised:#22384e;
+  --adc-night-border:#38536c;
+  --adc-night-text:#d9e5ef;
+  --adc-night-muted:#aabed0;
+  --adc-night-accent:#91c2df;
+  --adc-night-accent-strong:#5f94b8;
+}
+body.dark,html[data-theme="oscuro"] body{
   --color-background:var(--adc-night-bg)!important;
   --color-surface:var(--adc-night-surface)!important;
   --color-surface-alt:var(--adc-night-raised)!important;
   --color-text:var(--adc-night-text)!important;
   --color-text-light:var(--adc-night-muted)!important;
-  --color-text-inverse:#142337!important;
+  --color-text-inverse:#14263a!important;
   --color-primary:var(--adc-night-accent)!important;
-  --color-primary-light:#a9cce2!important;
-  --color-secondary:#91abc2!important;
-  --color-accent:#d1b985!important;
+  --color-primary-light:#b5d8ec!important;
+  --color-secondary:#9bb8ce!important;
+  --color-accent:#c9b77f!important;
   --color-border:var(--adc-night-border)!important;
   background:var(--adc-night-bg)!important;
   color:var(--adc-night-text)!important;
@@ -23,183 +32,145 @@ html.dark-preload{
   --color-surface-alt:var(--adc-night-raised);
   --color-text:var(--adc-night-text);
   --color-text-light:var(--adc-night-muted);
-  --color-text-inverse:#142337;
+  --color-text-inverse:#14263a;
   --color-primary:var(--adc-night-accent);
-  --color-primary-light:#a9cce2;
-  --color-secondary:#91abc2;
-  --color-accent:#d1b985;
+  --color-primary-light:#b5d8ec;
+  --color-secondary:#9bb8ce;
+  --color-accent:#c9b77f;
   --color-border:var(--adc-night-border);
-  background:var(--adc-night-bg)!important;color:var(--adc-night-text)!important;
+  background:var(--adc-night-bg)!important;
+  color:var(--adc-night-text)!important;
 }
 html.dark-preload body{background:var(--adc-night-bg)!important;color:var(--adc-night-text)!important}
 
-/* Superficies compartidas: evitar paneles blancos heredados del tema claro. */
-body.dark #view .card,
-body.dark #view .dashboard-card,
-body.dark #view .novena-card,
-body.dark #view .modal-content,
-body.dark #view .prayer,
-body.dark #view .common-prayers,
+/* Tarjetas y contenido: reemplazar fondos blancos heredados. */
+body.dark #view .card,body.dark #view .dashboard-card,
+body.dark #view .novena-card,body.dark #view .modal-content,
+body.dark #view .prayer,body.dark #view .common-prayers,
 body.dark #view .common-prayers .prayer-card,
-body.dark #view .spiritual-companion,
-body.dark #view .author-writing-day,
-body.dark #view .biblical-reading,
-body.dark #view .reading-card,
-body.dark #view .empty-state,
-body.dark #view .history-card{
+body.dark #view .spiritual-companion,body.dark #view .author-writing-day,
+body.dark #view .biblical-reading,body.dark #view .reading-card,
+body.dark #view .empty-state,body.dark #view .history-card,
+html[data-theme="oscuro"] #view .card,html[data-theme="oscuro"] #view .dashboard-card,
+html[data-theme="oscuro"] #view .novena-card,html[data-theme="oscuro"] #view .modal-content,
+html[data-theme="oscuro"] #view .prayer,html[data-theme="oscuro"] #view .common-prayers,
+html[data-theme="oscuro"] #view .common-prayers .prayer-card,
+html[data-theme="oscuro"] #view .spiritual-companion,html[data-theme="oscuro"] #view .author-writing-day,
+html[data-theme="oscuro"] #view .biblical-reading,html[data-theme="oscuro"] #view .reading-card,
+html[data-theme="oscuro"] #view .empty-state,html[data-theme="oscuro"] #view .history-card{
   background:var(--adc-night-surface)!important;
   color:var(--adc-night-text)!important;
   border-color:var(--adc-night-border)!important;
 }
-body.dark #view p,
-body.dark #view li,
-body.dark #view .prayer-content,
-body.dark #view .prayer-content p,
-body.dark #view .common-prayers p,
-body.dark #view .common-prayers .prayer-card p,
-body.dark #view .biblical-reading p,
-body.dark #view .reading-card p{
+body.dark #view p,body.dark #view li,body.dark #view small,
+body.dark #view h1,body.dark #view h2,body.dark #view h3,
+body.dark #view h4,body.dark #view h5,
+html[data-theme="oscuro"] #view p,html[data-theme="oscuro"] #view li,
+html[data-theme="oscuro"] #view small,html[data-theme="oscuro"] #view h1,
+html[data-theme="oscuro"] #view h2,html[data-theme="oscuro"] #view h3,
+html[data-theme="oscuro"] #view h4,html[data-theme="oscuro"] #view h5{
   color:var(--adc-night-text);
 }
-body.dark #view small,
-body.dark #view .muted,
-body.dark #view .text-muted,
-body.dark #view .quote-reference,
-body.dark #view .prayer-reference{
-  color:var(--adc-night-muted)!important;
-}
-body.dark #view h1,body.dark #view h2,body.dark #view h3,
-body.dark #view h4,body.dark #view h5{
-  color:#c5d7e7;
-}
+body.dark #view small,body.dark #view .muted,body.dark #view .text-muted,
+body.dark #view .quote-reference,body.dark #view .prayer-reference,
+html[data-theme="oscuro"] #view small,html[data-theme="oscuro"] #view .muted,
+html[data-theme="oscuro"] #view .text-muted{color:var(--adc-night-muted)!important}
 
-/* Menú lateral: acordeones oscuros y etiquetas con contraste equilibrado. */
-body.dark .side-menu{background:#142337!important;color:var(--adc-night-text)!important}
-body.dark .side-menu .menu-header{background:#20354a!important;border-color:var(--adc-night-border)!important}
-body.dark .side-menu .menu-header h2{color:#b8d2e5!important}
+/* Menú lateral. */
+body.dark .side-menu,html[data-theme="oscuro"] .side-menu{
+  background:#15283b!important;color:var(--adc-night-text)!important;
+}
+body.dark .side-menu .menu-header,html[data-theme="oscuro"] .side-menu .menu-header{
+  background:#1d344a!important;border-color:var(--adc-night-border)!important;
+}
+body.dark .side-menu .menu-header h2{color:#c5deef!important}
 body.dark .side-menu .menu-header p{color:var(--adc-night-muted)!important}
 body.dark .side-menu .menu-accordion-trigger{
-  background:#263d53!important;color:#b8d2e5!important;
-  border:1px solid #3a536b!important;box-shadow:none!important;
+  background:#263f57!important;color:#c5deef!important;border:1px solid #3b5872!important;
+  box-shadow:none!important;
 }
-body.dark .side-menu .menu-accordion-trigger .menu-chevron{color:#8dbbd8!important}
-body.dark .side-menu .menu-accordion-panel{background:#1d3044!important}
+body.dark .side-menu .menu-accordion-trigger .menu-chevron{color:var(--adc-night-accent)!important}
+body.dark .side-menu .menu-accordion-panel{background:#1c3044!important}
 body.dark .side-menu .menu-accordion-panel button,
 body.dark .side-menu .menu-group button,
-body.dark .side-menu button[data-menu-route]{
-  color:var(--adc-night-text)!important;background:transparent!important;
-}
-body.dark .side-menu .menu-accordion-panel button:focus-visible,
+body.dark .side-menu button[data-menu-route]{color:var(--adc-night-text)!important}
 body.dark .side-menu .menu-accordion-panel button:hover,
-body.dark .side-menu .menu-group button:hover{
-  background:#2a4259!important;color:#d8e5ef!important;
-}
+body.dark .side-menu .menu-group button:hover,
 body.dark .side-menu button.active,
 body.dark .side-menu button[aria-current="page"]{
-  background:#2a4259!important;color:#d8e5ef!important;
-  border-left-color:#8dbbd8!important;
+  background:#2b4861!important;color:#e0edf6!important;border-left-color:var(--adc-night-accent)!important;
 }
 
-/* Santo Rosario: quitar tarjetas blancas y textos apagados por colores heredados. */
-body.dark .rosario-page{color:var(--adc-night-text)!important}
-body.dark .rosario-group,
-body.dark .rosario-detail-card,
-body.dark .rosario-run-card,
-body.dark .rosario-dialog{
-  background:#1b2d41!important;color:var(--adc-night-text)!important;
-  border-color:#3b536b!important;box-shadow:0 6px 20px rgba(0,0,0,.16)!important;
+/* Santo Rosario: cuatro degradados distintos dentro de la gama azul. */
+body.dark .rosario-page,html[data-theme="oscuro"] .rosario-page{color:var(--adc-night-text)!important}
+body.dark .rosario-group,body.dark .rosario-detail-card,
+body.dark .rosario-run-card,body.dark .rosario-dialog,
+html[data-theme="oscuro"] .rosario-group,html[data-theme="oscuro"] .rosario-detail-card,
+html[data-theme="oscuro"] .rosario-run-card,html[data-theme="oscuro"] .rosario-dialog{
+  background:#1a2d42!important;color:var(--adc-night-text)!important;
+  border-color:#3b5872!important;box-shadow:0 6px 20px rgba(0,0,0,.2)!important;
 }
-body.dark .rosario-group{--group-bg:#263f56;--group-line:#46637d;--group-ink:#bfd7e9;--group-line:#46627c;--group-ink:#c1d9eb}
-body.dark .rosario-dolorosos{--group-bg:#263f56;--group-line:#46637d;--group-ink:#bfd7e9;--group-line:#496773;--group-ink:#c0dce0}
-body.dark .rosario-luminosos{--group-bg:#263f56;--group-line:#46637d;--group-ink:#bfd7e9;
+body.dark .rosario-group{--group-bg:#29445d;--group-line:#4c6b86;--group-ink:#c4dced}
+body.dark .rosario-gozosos{--group-bg:#263f58;--group-line:#496783;--group-ink:#c3dced}
+body.dark .rosario-dolorosos{--group-bg:#303f57;--group-line:#536b86;--group-ink:#cbd8e8}
+body.dark .rosario-gloriosos{--group-bg:#254653;--group-line:#456b7b;--group-ink:#c1dfe7}
+body.dark .rosario-luminosos{--group-bg:#354c5c;--group-line:#5a778b;--group-ink:#d1e2eb}
+html[data-theme="oscuro"] .rosario-group{--group-bg:#29445d;--group-line:#4c6b86;--group-ink:#c4dced}
+html[data-theme="oscuro"] .rosario-gozosos{--group-bg:#263f58;--group-line:#496783;--group-ink:#c3dced}
+html[data-theme="oscuro"] .rosario-dolorosos{--group-bg:#303f57;--group-line:#536b86;--group-ink:#cbd8e8}
+html[data-theme="oscuro"] .rosario-gloriosos{--group-bg:#254653;--group-line:#456b7b;--group-ink:#c1dfe7}
+html[data-theme="oscuro"] .rosario-luminosos{--group-bg:#354c5c;--group-line:#5a778b;--group-ink:#d1e2eb}
+body.dark .rosario-group summary,html[data-theme="oscuro"] .rosario-group summary{
+  background:linear-gradient(110deg,var(--group-bg),#1d3045 90%)!important;
   color:var(--adc-night-text)!important;
 }
-body.dark .rosario-group-title,
-body.dark .rosario-group-title strong,
-body.dark .rosario-open-label{color:var(--group-ink)!important}
-body.dark .rosario-group-title small{color:#a9bbcc!important}
-body.dark .rosario-mystery-list li{border-top-color:#3b536b!important}
-body.dark .rosario-mystery-list button{
-  color:#c5d4e1!important;background:transparent!important;
-}
-body.dark .rosario-mystery-list button:active,
-body.dark .rosario-mystery-list button:focus-visible{color:#e0eaf2!important}
-body.dark .rosario-number{
-  background:#304a63!important;color:#d2e0eb!important;
-}
-body.dark .rosario-detail-card h2,
-body.dark .rosario-detail-card h3,
-body.dark .rosario-detail-card h4,
-body.dark .rosario-run-card h2,
-body.dark .rosario-hail h3,
-body.dark .rosario-prayer-step h3,
-body.dark .rosario-prayer-step h4{color:#c8d9e7!important}
-body.dark .rosario-detail-card p,
-body.dark .rosario-detail-card li,
-body.dark .rosario-detail-card strong,
-body.dark .rosario-run-card p,
-body.dark .rosario-hail p,
-body.dark .rosario-prayer-step p{color:#c5d4e1!important}
-body.dark .rosario-detail-card blockquote,
-body.dark .rosario-hail,
+body.dark .rosario-group-title,body.dark .rosario-group-title strong,
+body.dark .rosario-open-label,html[data-theme="oscuro"] .rosario-group-title,
+html[data-theme="oscuro"] .rosario-group-title strong,
+html[data-theme="oscuro"] .rosario-open-label{color:var(--group-ink)!important}
+body.dark .rosario-group-title small,html[data-theme="oscuro"] .rosario-group-title small{color:var(--adc-night-muted)!important}
+body.dark .rosario-mystery-list li,html[data-theme="oscuro"] .rosario-mystery-list li{border-top-color:#3c5871!important}
+body.dark .rosario-mystery-list button,html[data-theme="oscuro"] .rosario-mystery-list button{color:#cbd9e6!important;background:transparent!important}
+body.dark .rosario-number,html[data-theme="oscuro"] .rosario-number{background:#304c65!important;color:#d6e5ef!important}
+body.dark .rosario-detail-card h2,body.dark .rosario-detail-card h3,
+body.dark .rosario-detail-card h4,body.dark .rosario-run-card h2,
+body.dark .rosario-hail h3,body.dark .rosario-prayer-step h3,
+body.dark .rosario-prayer-step h4{color:#c8deed!important}
+body.dark .rosario-detail-card p,body.dark .rosario-detail-card li,
+body.dark .rosario-detail-card strong,body.dark .rosario-run-card p,
+body.dark .rosario-hail p,body.dark .rosario-prayer-step p{color:#c6d6e4!important}
+body.dark .rosario-detail-card blockquote,body.dark .rosario-hail,
 body.dark .rosario-prayer-step{
-  background:#263d53!important;color:#c2d0de!important;
-  border-left-color:#719fbe!important;
+  background:#263f57!important;color:#cbdbe8!important;border-left-color:#78a9ca!important;
 }
-body.dark .rosario-reference,
-body.dark .rosario-progress-label,
-body.dark .rosario-manual-hint{color:#a9bbcc!important}
-body.dark .rosario-bead{
-  background:#263d53!important;border-color:#59738b!important;color:#cbdbe8!important;
+body.dark .rosario-reference,body.dark .rosario-progress-label,
+body.dark .rosario-manual-hint{color:var(--adc-night-muted)!important}
+body.dark .rosario-bead{background:#263f57!important;border-color:#597a95!important;color:#d0dfeb!important}
+body.dark .rosario-bead.done{background:#3a607d!important;border-color:#83abc9!important;color:#f0f7fc!important}
+body.dark .rosario-primary,body.dark .rosario-controls button{
+  background:#365d79!important;border-color:#527d9b!important;color:#edf6fc!important;
 }
-body.dark .rosario-bead.done{
-  background:#3b5c76!important;border-color:#789ab4!important;color:#e0eaf2!important;
-}
-body.dark .rosario-primary,
-body.dark .rosario-controls button{
-  background:#365873!important;border-color:#527895!important;color:#e0eaf2!important;
-}
-body.dark .rosario-controls button:disabled{
-  background:#263448!important;border-color:#3b4c60!important;color:#8195a8!important;
-}
-body.dark .rosario-reset,
-body.dark .rosario-back,
-body.dark .rosario-text-button,
-body.dark .rosario-discard{color:#b5c7d8!important}
-body.dark .rosario-dialog h2{color:#cbdbe8!important}
-body.dark .rosario-dialog p:not(.rosario-kicker){color:#b8c9d9!important}
-body.dark .rosario-dialog-actions button{
-  background:#293f55!important;color:#c5d7e7!important;border-color:#405b73!important;
-}
-body.dark .rosario-dialog-actions button.confirm{
-  background:#365873!important;color:#e0eaf2!important;border-color:#527895!important;
-}
+body.dark .rosario-controls button:disabled{background:#26394b!important;border-color:#3b5369!important;color:#879bad!important}
+body.dark .rosario-reset,body.dark .rosario-back,
+body.dark .rosario-text-button,body.dark .rosario-discard{color:#b8cddd!important}
+body.dark .rosario-dialog h2{color:#d6e5ef!important}
+body.dark .rosario-dialog p:not(.rosario-kicker){color:#c0d0de!important}
+body.dark .rosario-dialog-actions button{background:#29435b!important;color:#d6e5ef!important;border-color:#45637d!important}
+body.dark .rosario-dialog-actions button.confirm{background:#365d79!important;color:#f0f7fc!important;border-color:#527d9b!important}
 
-/* Controles, campos y navegación: sin blanco puro en el tema nocturno. */
+/* Campos, botones y navegación sin blanco puro. */
 body.dark #view button:not(.rosario-bead):not(.bottom-nav-item),
-body.dark #view .chip,
-body.dark #view .badge{
-  border-color:var(--adc-night-border);
+body.dark #view .chip,body.dark #view .badge{border-color:var(--adc-night-border)}
+body.dark #view input,body.dark #view textarea,body.dark #view select{
+  background:#20384e!important;color:var(--adc-night-text)!important;border-color:#45627b!important;
 }
-body.dark #view input,
-body.dark #view textarea,
-body.dark #view select{
-  background:#20354a!important;color:var(--adc-night-text)!important;
-  border-color:#405a72!important;
-}
-body.dark #view input::placeholder,
-body.dark #view textarea::placeholder{color:#9eb2c5!important}
-body.dark .bottom-nav{
-  background:rgba(24,40,57,.97)!important;border-color:#354c63!important;
-}
-body.dark .bottom-nav-item{color:#a9bbcc!important}
-body.dark .bottom-nav-item.active,
-body.dark .bottom-nav-item[aria-current="page"]{
-  background:linear-gradient(145deg,#2d4962,#263d53)!important;
-  color:#d4e0eb!important;border-color:#45617a!important;
+body.dark #view input::placeholder,body.dark #view textarea::placeholder{color:#9eb5c8!important}
+body.dark .bottom-nav{background:rgba(21,39,56,.97)!important;border-color:#38536c!important}
+body.dark .bottom-nav-item{color:#adc1d2!important}
+body.dark .bottom-nav-item.active,body.dark .bottom-nav-item[aria-current="page"]{
+  background:linear-gradient(145deg,#2c4b65,#213c55)!important;
+  color:#e1edf6!important;border-color:#456783!important;
 }
 body.dark .bottom-nav-item.active .bottom-nav-icon,
-body.dark .bottom-nav-item[aria-current="page"] .bottom-nav-icon{color:#a9cce2!important}
-@media(prefers-reduced-motion:reduce){
-  body.dark *{scroll-behavior:auto}
-}
+body.dark .bottom-nav-item[aria-current="page"] .bottom-nav-icon{color:#b7d9ed!important}
+@media(prefers-reduced-motion:reduce){body.dark *{scroll-behavior:auto}}
