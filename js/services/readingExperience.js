@@ -17,6 +17,8 @@
     let preferences = readPreferences();
     let activeReadingKey = null;
     let restorePending = false;
+    let restoreSequence = 0;
+    let restoreTimer = null;
     let lastPositionSaveAt = 0;
     let lastKnownScrollY = 0;
     let restoreObserver = null;
@@ -129,6 +131,9 @@
     }
 
     function restorePosition(reading) {
+        const restoreId = ++restoreSequence;
+        if (restoreTimer !== null) window.clearTimeout(restoreTimer);
+        restoreTimer = null;
         const position = Number(preferences.positions[reading.key]);
         if (!Number.isFinite(position) || position < 1) return;
 
@@ -169,8 +174,9 @@
         };
 
         const finish = (destination) => {
-            if (finished) return;
+            if (finished || restoreId !== restoreSequence) return;
             finished = true;
+            restoreTimer = null;
             restoreObserver?.disconnect();
             restoreObserver = null;
             document.documentElement.style.scrollBehavior = previousRootBehavior;
@@ -180,7 +186,7 @@
         };
 
         const attemptRestore = () => {
-            if (finished) return;
+            if (finished || restoreId !== restoreSequence) return;
             attempts += 1;
 
             const maximum = Math.max(0, getMaximum());
@@ -192,7 +198,7 @@
             applyScrollPosition(destination);
 
             requestAnimationFrame(() => {
-                if (finished) return;
+                if (finished || restoreId !== restoreSequence) return;
 
                 const reached = canReachSavedPosition &&
                     Math.abs(window.scrollY - position) <= 2;
@@ -214,7 +220,7 @@
                     return;
                 }
 
-                window.setTimeout(attemptRestore, 80);
+                restoreTimer = window.setTimeout(attemptRestore, 80);
             });
         };
 
@@ -493,7 +499,11 @@
     }
 
     window.ADCReadingExperience = Object.freeze({
-        beforeNavigate: saveBeforeNavigation
+        beforeNavigate: saveBeforeNavigation,
+        restoreCurrentPosition: () => {
+            const reading = routeReading();
+            if (reading) restorePosition(reading);
+        }
     });
 
     function start() {
