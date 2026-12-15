@@ -98,13 +98,19 @@
         return { id, day, key: id + ":" + day };
     }
 
-    function savePosition() {
-        if (!activeReadingKey || !Number.isFinite(window.scrollY)) return;
+    function savePosition(options = {}) {
+        if (!activeReadingKey) return;
 
-        // Guardar la posición real en el instante de persistir. No usar el máximo
-        // histórico: el usuario puede desplazarse hacia arriba y los cambios de
-        // layout pueden dejar lastKnownScrollY desactualizado.
-        const position = Math.max(0, Math.round(window.scrollY));
+        // Durante pagehide/beforeunload algunos navegadores reajustan scrollY
+        // mientras desmontan el documento. En esos eventos se conserva la última
+        // posición observada por el listener de scroll, no ese valor transitorio.
+        const currentPosition = Number(window.scrollY);
+        const useLastKnown = options.useLastKnown === true;
+        const position = Math.max(0, Math.round(
+            useLastKnown && Number.isFinite(lastKnownScrollY)
+                ? lastKnownScrollY
+                : Number.isFinite(currentPosition) ? currentPosition : lastKnownScrollY
+        ));
         lastKnownScrollY = position;
         preferences.positions[activeReadingKey] = position;
         persist();
@@ -422,10 +428,10 @@
         savePosition();
     }, { passive: true });
 
-    window.addEventListener("pagehide", savePosition);
-    window.addEventListener("beforeunload", savePosition);
+    window.addEventListener("pagehide", () => savePosition({ useLastKnown: true }));
+    window.addEventListener("beforeunload", () => savePosition({ useLastKnown: true }));
     document.addEventListener("visibilitychange", () => {
-        if (document.visibilityState === "hidden") savePosition();
+        if (document.visibilityState === "hidden") savePosition({ useLastKnown: true });
     });
 
     // Guardar antes de que el router reemplace el contenido y el navegador

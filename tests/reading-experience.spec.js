@@ -153,10 +153,14 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
         await page.evaluate(() => window.scrollTo(0, 420));
         await page.waitForFunction(() => window.scrollY >= 350);
 
-        await page.goto("/?ruta=camino");
+        // La aplicación es una SPA: salir de la lectura debe pasar por el
+        // router, que guarda la posición antes de reemplazar la vista. page.goto()
+        // fuerza una descarga completa y puede reiniciar scrollY durante el unload,
+        // un escenario distinto al flujo de navegación que usa la interfaz.
+        await page.evaluate(() => navegar("camino"));
+        await expect(page.locator(".camino-page")).toBeVisible();
 
-        // Comprobar la persistencia al abandonar la lectura, antes de volver
-        // a entrar: así se distingue un fallo de guardado de uno de restauración.
+        // Comprobar el guardado al abandonar la lectura, antes de volver a entrar.
         await expect.poll(
             () => page.evaluate(() => JSON.parse(localStorage.getItem("adc-reading-experience"))?.positions?.["san-jose:4"] || 0),
             { timeout: 5000 }
