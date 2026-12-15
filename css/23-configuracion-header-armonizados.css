@@ -200,3 +200,103 @@ html[data-theme="oscuro"] #view .adc-reading-reset{
 @media(prefers-reduced-motion:reduce){
   .header .icon-button{transition:none!important}
 }
+
+
+/* V1.9.1 — refinamiento visual de la barra superior */
+.header{
+  padding:0!important;
+  min-height:0!important;
+  background:linear-gradient(180deg,rgba(249,252,255,.98),rgba(239,246,252,.96))!important;
+  border-bottom:1px solid rgba(89,126,154,.12)!important;
+  box-shadow:0 3px 14px rgba(36,69,96,.055)!important;
+}
+.header-top{
+  box-sizing:border-box!important;
+  width:100%!important;
+  height:70px!important;
+  min-height:70px!important;
+  padding:0 clamp(14px,3.8vw,24px)!important;
+  grid-template-columns:40px minmax(0,1fr)!important;
+  gap:12px!important;
+  transition:height .24s ease,min-height .24s ease,padding .24s ease!important;
+}
+.header-brand{gap:10px!important}
+.header-brand .app-logo{
+  width:42px!important;height:42px!important;flex:0 0 42px!important;
+  border:1px solid rgba(197,158,91,.5)!important;
+  box-shadow:0 2px 8px rgba(34,67,94,.09)!important;
+}
+.header-brand-name{
+  font-size:clamp(1.02rem,3.4vw,1.22rem)!important;
+  letter-spacing:-.035em!important;
+}
+.header-brand-subtitle{
+  margin-top:3px!important;
+  font-size:clamp(.68rem,2.25vw,.77rem)!important;
+  letter-spacing:.005em!important;
+}
+.header #btn-menu.icon-button{
+  width:40px!important;height:40px!important;min-height:40px!important;
+  border-radius:13px!important;
+  border-color:rgba(79,119,151,.14)!important;
+  background:linear-gradient(145deg,#fff,rgba(231,241,249,.9))!important;
+  box-shadow:0 2px 7px rgba(40,73,99,.055)!important;
+}
+.header #btn-menu.icon-button svg{width:20px!important;height:20px!important}
+.header.is-scrolled{
+  background:rgba(239,247,253,.82)!important;
+  box-shadow:0 5px 20px rgba(30,60,88,.085)!important;
+  border-bottom-color:rgba(255,255,255,.55)!important;
+}
+.header.is-scrolled .header-top{
+  height:62px!important;min-height:62px!important;
+}
+.header.is-scrolled .header-brand .app-logo{
+  width:38px!important;height:38px!important;flex-basis:38px!important;
+}
+.header.is-scrolled #btn-menu.icon-button{
+  width:38px!important;height:38px!important;min-height:38px!important;
+}
+html[data-theme="oscuro"] .header,
+body.dark .header{
+  background:linear-gradient(180deg,rgba(27,47,66,.98),rgba(22,39,56,.96))!important;
+  border-bottom-color:rgba(190,214,232,.11)!important;
+  box-shadow:0 3px 14px rgba(0,0,0,.17)!important;
+}
+html[data-theme="oscuro"] .header.is-scrolled,
+body.dark .header.is-scrolled{
+  background:rgba(25,44,62,.84)!important;
+  border-bottom-color:rgba(190,214,232,.13)!important;
+}
+html[data-theme="oscuro"] .header #btn-menu.icon-button,
+body.dark .header #btn-menu.icon-button{
+  color:#d6e6f2!important;
+  background:linear-gradient(145deg,#2b465e,#20384d)!important;
+  border-color:rgba(190,214,232,.15)!important;
+  box-shadow:none!important;
+}
+html[data-theme="oscuro"] .header-brand-name,
+body.dark .header-brand-name{color:#e1edf6!important}
+html[data-theme="oscuro"] .header-brand-subtitle,
+body.dark .header-brand-subtitle{color:#b5c8d8!important}
+@media(max-width:420px){
+  .header-top{
+    height:66px!important;min-height:66px!important;
+    padding:0 12px!important;grid-template-columns:38px minmax(0,1fr)!important;
+    gap:9px!important;
+  }
+  .header-brand{gap:8px!important}
+  .header-brand .app-logo{
+    width:40px!important;height:40px!important;flex-basis:40px!important;
+  }
+  .header-brand-name{font-size:1rem!important}
+  .header-brand-subtitle{font-size:.67rem!important}
+  .header #btn-menu.icon-button{
+    width:38px!important;height:38px!important;min-height:38px!important;
+    border-radius:12px!important;
+  }
+  .header.is-scrolled .header-top{height:58px!important;min-height:58px!important}
+}
+@media(prefers-reduced-motion:reduce){
+  .header-top,.header-brand .app-logo,.header #btn-menu.icon-button{transition:none!important}
+}
