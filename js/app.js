@@ -2278,28 +2278,6 @@ function manejarCambiosPWA(evento) {
         return;
     }
 
-    if (evento.target.id === "region-preferida") {
-        cambiarRegion(evento.target.value);
-    }
-
-}
-
-function cambiarRegion(region) {
-
-    const regionesValidas =
-        APP_CONFIG.regionesHispanohablantes.map(item => item.codigo);
-
-    if (!regionesValidas.includes(region)) {
-        return;
-    }
-
-    state.configuracion = {
-        ...state.configuracion,
-        region
-    };
-
-    guardarConfiguracion();
-    mostrarConfiguracion();
 }
 
 function abrirExploradorBiblioteca(modo) {
@@ -2307,13 +2285,19 @@ function abrirExploradorBiblioteca(modo) {
         return;
     }
 
-    state.bibliotecaExplorador = {
-        modo,
-        seleccion: null,
-        cargando: false,
-        resultados: null,
-        error: null
-    };
+    // La misma opción funciona como interruptor: abrir y volver a pulsar cierra.
+    // Cambiar de opción abre la nueva y sustituye la anterior.
+    if (state.bibliotecaExplorador?.modo === modo) {
+        state.bibliotecaExplorador = null;
+    } else {
+        state.bibliotecaExplorador = {
+            modo,
+            seleccion: null,
+            cargando: false,
+            resultados: null,
+            error: null
+        };
+    }
 
     if (router.rutaActual === "biblioteca") {
         mostrarBiblioteca();
