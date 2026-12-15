@@ -14,6 +14,7 @@
     }
 
     function revelar(elemento) {
+        elemento.inert = false;
         elemento.classList.remove("adc-reveal-pending");
         elemento.classList.add("adc-reveal-visible");
         elemento.removeAttribute("data-reveal-index");
@@ -41,6 +42,10 @@
     }
 
     window.inicializarReveladoScroll = function (contenedor) {
+        if (observador) {
+            observador.disconnect();
+            observador = null;
+        }
         if (!contenedor) return;
 
         const elementos = contenedor.querySelectorAll('[data-reveal="stagger"]');
@@ -66,6 +71,7 @@
             const indice = Number(elemento.getAttribute("data-reveal-index")) || 0;
             const retraso = Math.min(indice, 4) * 70;
             elemento.style.setProperty("--adc-reveal-delay", retraso + "ms");
+            elemento.inert = true;
             elemento.classList.add("adc-reveal-pending");
             instancia.observe(elemento);
         });
