@@ -315,7 +315,8 @@ function renderCamino(
 
             ${historialHTML}
 
-            <div class="camino-section-intro"><p class="camino-eyebrow">Tu vida de oración</p><h3>Lo que has ido construyendo</h3><p>Cada oración, cada novena y cada encuentro forman parte de tu camino.</p></div>\n            <section class="camino-summary" aria-label="Tu vida de oración">
+            <div class="camino-section-intro"><p class="camino-eyebrow">Tu vida de oración</p><h3>Lo que has ido construyendo</h3><p>Cada oración, cada novena y cada encuentro forman parte de tu camino.</p></div>
+            <section class="camino-summary" aria-label="Tu vida de oración">
 
                 <article class="camino-summary-card camino-summary-favorites">
                     <div class="camino-summary-heading">
