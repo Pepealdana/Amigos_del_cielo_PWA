@@ -1,7 +1,6 @@
 /* ==========================================================
-   AMIGOS DEL CIELO — REVELADO PROGRESIVO AL DESPLAZARSE
-   Observador compartido, activación única por elemento y
-   compatibilidad con movimiento reducido.
+   AMIGOS DEL CIELO — REVELADO PROGRESIVO
+   Animación escalonada al entrar en el área visible.
 ========================================================== */
 
 (function () {
@@ -21,32 +20,30 @@
     }
 
     function crearObservador() {
-        if (observador || !("IntersectionObserver" in window)) {
-            return observador;
-        }
+        if (observador || !("IntersectionObserver" in window)) return observador;
 
         observador = new IntersectionObserver((entradas, instancia) => {
             entradas.forEach(entrada => {
                 if (!entrada.isIntersecting) return;
-
                 revelar(entrada.target);
                 instancia.unobserve(entrada.target);
             });
         }, {
             root: null,
-            rootMargin: "0px 0px -36px 0px",
-            threshold: 0.12
+            rootMargin: "0px 0px -28px 0px",
+            threshold: 0.08
         });
 
         return observador;
     }
 
     window.inicializarReveladoScroll = function (contenedor) {
+        if (!contenedor) return;
+
         if (observador) {
             observador.disconnect();
             observador = null;
         }
-        if (!contenedor) return;
 
         const elementos = contenedor.querySelectorAll('[data-reveal="stagger"]');
         if (!elementos.length) return;
@@ -63,13 +60,10 @@
         }
 
         elementos.forEach(elemento => {
-            if (elemento.classList.contains("adc-reveal-visible") ||
-                elemento.classList.contains("adc-reveal-pending")) {
-                return;
-            }
-
+            elemento.classList.remove("adc-reveal-visible", "adc-reveal-pending");
             const indice = Number(elemento.getAttribute("data-reveal-index")) || 0;
-            const retraso = Math.min(indice, 4) * 70;
+            // Repite una secuencia corta para que las listas largas no acumulen esperas.
+            const retraso = (indice % 6) * 85;
             elemento.style.setProperty("--adc-reveal-delay", retraso + "ms");
             elemento.inert = true;
             elemento.classList.add("adc-reveal-pending");
