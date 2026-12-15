@@ -340,7 +340,6 @@
         if (settingAction) {
             const action = settingAction.dataset.adcSetting;
             if (action === "focus") toggleFocus();
-            if (action === "spacing") toggleSpacing();
             if (action === "reset") {
                 preferences.scale = 1;
                 preferences.prayerMode = false;
