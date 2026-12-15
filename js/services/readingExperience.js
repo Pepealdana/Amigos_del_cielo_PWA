@@ -101,10 +101,11 @@
     function savePosition() {
         if (!activeReadingKey || !Number.isFinite(window.scrollY)) return;
 
-        // Durante una navegación o un cambio de layout el navegador puede reducir
-        // scrollY antes de pagehide. Conservamos el último valor observado en scroll.
-        const currentPosition = Math.max(0, Math.round(window.scrollY));
-        const position = Math.max(currentPosition, lastKnownScrollY);
+        // Guardar la posición real en el instante de persistir. No usar el máximo
+        // histórico: el usuario puede desplazarse hacia arriba y los cambios de
+        // layout pueden dejar lastKnownScrollY desactualizado.
+        const position = Math.max(0, Math.round(window.scrollY));
+        lastKnownScrollY = position;
         preferences.positions[activeReadingKey] = position;
         persist();
     }
