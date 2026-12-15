@@ -156,3 +156,85 @@ body.dark #view .catalog-search-box{
     transform:none!important;
   }
 }
+
+
+/* V1.9.6 — correcciones tras revisión en Android
+   Evita que los estilos globales alteren componentes editoriales. */
+
+/* Mi camino conserva sus líneas inferiores rectas: el borde no debe curvarse. */
+#view .camino-page .camino-explorer .library-discover-mode{
+  min-height:0!important;
+  border:0!important;
+  border-bottom:3px solid transparent!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+  transform:none!important;
+}
+#view .camino-page .camino-explorer .library-discover-mode.is-active{
+  border:0!important;
+  border-bottom:3px solid var(--color-primary)!important;
+  border-radius:0!important;
+  background:transparent!important;
+}
+#view .camino-page .camino-explorer .library-discover-chip{
+  min-height:54px!important;
+  border:0!important;
+  border-bottom:1px solid var(--border-subtle)!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+  background:transparent!important;
+}
+#view .camino-page .camino-explorer .library-discover-chip.is-selected{
+  border:0!important;
+  border-bottom:1px solid var(--border-strong)!important;
+  border-radius:0!important;
+  background:rgba(44,74,107,.06)!important;
+}
+body.dark #view .camino-page .camino-explorer .library-discover-chip.is-selected,
+html[data-theme="oscuro"] #view .camino-page .camino-explorer .library-discover-chip.is-selected{
+  background:rgba(127,178,214,.10)!important;
+}
+
+/* Los controles de respaldo recuperan una altura de botón normal. */
+#view .settings-backup .button-group{
+  align-items:stretch!important;
+}
+#view .settings-backup .button-group>.btn{
+  flex:1 1 145px!important;
+  width:auto!important;
+  min-height:54px!important;
+  height:54px!important;
+  max-height:54px!important;
+  padding:.75rem 1.1rem!important;
+  line-height:1.25!important;
+  border-radius:999px!important;
+}
+#view .settings-section-symbol{
+  width:38px!important;
+  height:38px!important;
+  flex-basis:38px!important;
+  border-radius:12px!important;
+  font-size:1rem!important;
+}
+
+/* Iconos de la navegación inferior equilibrados con sus etiquetas. */
+.bottom-nav-item .bottom-nav-icon{
+  width:22px!important;
+  height:22px!important;
+}
+.bottom-nav-item .bottom-nav-icon svg{
+  width:20px!important;
+  height:20px!important;
+}
+
+/* Evita el salto inicial: el header no anima hasta que termina el primer pintado. */
+.header:not(.adc-header-ready){
+  transition:none!important;
+  transform:none!important;
+}
+.header.adc-header-ready{
+  will-change:transform;
+}
+@media(prefers-reduced-motion:reduce){
+  .header.adc-header-ready{will-change:auto}
+}
