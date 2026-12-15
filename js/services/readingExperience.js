@@ -9,7 +9,6 @@
     const STORAGE_KEY = "adc-reading-experience";
     const DEFAULTS = {
         scale: 1,
-        paragraphSpacing: false,
         prayerMode: false,
         lastReading: null,
         positions: {}
@@ -55,7 +54,6 @@
 
             return {
                 scale: Number.isFinite(scale) ? Math.min(1.25, Math.max(0.9, scale)) : DEFAULTS.scale,
-                paragraphSpacing: stored.paragraphSpacing === true,
                 prayerMode: stored.prayerMode === true,
                 lastReading: validLastReading
                     ? {
@@ -86,7 +84,6 @@
         const body = document.body;
         if (!body) return;
         body.style.setProperty("--adc-reading-scale", String(preferences.scale));
-        body.classList.toggle("adc-reading-spaced", Boolean(preferences.paragraphSpacing));
         body.classList.toggle("adc-prayer-mode", Boolean(preferences.prayerMode && routeReading()));
     }
 
@@ -167,13 +164,7 @@
                 preferences.prayerMode
             ),
             createReaderButton("smaller", "A−", "Reducir tamaño del texto"),
-            createReaderButton("larger", "A+", "Aumentar tamaño del texto"),
-            createReaderButton(
-                "spacing",
-                preferences.paragraphSpacing ? "Espaciado amplio" : "Espaciado normal",
-                "Alternar espacio entre párrafos",
-                preferences.paragraphSpacing
-            )
+            createReaderButton("larger", "A+", "Aumentar tamaño del texto")
         );
 
         main.append(label, actions);
@@ -240,21 +231,13 @@
             preferences.prayerMode
         );
 
-        const spacingRow = createSettingsRow(
-            "Espaciado de lectura",
-            "Amplía la separación entre párrafos.",
-            "spacing",
-            preferences.paragraphSpacing ? "Amplio" : "Normal",
-            preferences.paragraphSpacing
-        );
-
         const reset = document.createElement("button");
         reset.type = "button";
         reset.className = "adc-reading-reset";
         reset.dataset.adcSetting = "reset";
         reset.textContent = "Restablecer preferencias de lectura";
 
-        panel.append(title, intro, focusRow, spacingRow, reset);
+        panel.append(title, intro, focusRow, reset);
 
         const textPanel = shell.querySelector(".text-size-panel");
         if (textPanel?.nextSibling) shell.insertBefore(panel, textPanel.nextSibling);
@@ -327,18 +310,6 @@
         updateSettingsButtons();
     }
 
-    function toggleSpacing() {
-        preferences.paragraphSpacing = !preferences.paragraphSpacing;
-        persist();
-        applyPreferences();
-        const readerButton = document.querySelector('[data-adc-reader="spacing"]');
-        if (readerButton) {
-            readerButton.textContent = preferences.paragraphSpacing ? "Espaciado amplio" : "Espaciado normal";
-            readerButton.setAttribute("aria-pressed", String(preferences.paragraphSpacing));
-        }
-        updateSettingsButtons();
-    }
-
     function changeScale(delta) {
         preferences.scale = Math.min(1.25, Math.max(0.9, Math.round((preferences.scale + delta) * 100) / 100));
         persist();
@@ -349,14 +320,9 @@
 
     function updateSettingsButtons() {
         const focus = document.querySelector('[data-adc-setting="focus"]');
-        const spacing = document.querySelector('[data-adc-setting="spacing"]');
         if (focus) {
             focus.textContent = preferences.prayerMode ? "Activado" : "Desactivado";
             focus.setAttribute("aria-pressed", String(preferences.prayerMode));
-        }
-        if (spacing) {
-            spacing.textContent = preferences.paragraphSpacing ? "Amplio" : "Normal";
-            spacing.setAttribute("aria-pressed", String(preferences.paragraphSpacing));
         }
     }
 
@@ -365,7 +331,6 @@
         if (readerAction) {
             const action = readerAction.dataset.adcReader;
             if (action === "focus") toggleFocus();
-            if (action === "spacing") toggleSpacing();
             if (action === "smaller") changeScale(-0.05);
             if (action === "larger") changeScale(0.05);
             return;
@@ -378,7 +343,6 @@
             if (action === "spacing") toggleSpacing();
             if (action === "reset") {
                 preferences.scale = 1;
-                preferences.paragraphSpacing = false;
                 preferences.prayerMode = false;
                 persist();
                 applyPreferences();
