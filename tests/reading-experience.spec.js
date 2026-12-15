@@ -1,7 +1,7 @@
 const { test, expect } = require("@playwright/test");
 
 test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
-    test("activa el modo oración y conserva tamaño y espaciado", async ({ page }) => {
+    test("activa el modo oración y conserva el tamaño del texto", async ({ page }) => {
         await page.goto("/?ruta=dia&novena=san-jose&dia=2");
 
         const toolbar = page.locator(".adc-reader-toolbar");
@@ -11,20 +11,17 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
         await expect(page.locator("body")).toHaveClass(/adc-prayer-mode/);
 
         await toolbar.getByRole("button", { name: "Aumentar tamaño del texto" }).click();
-        await toolbar.getByRole("button", { name: "Alternar espacio entre párrafos" }).click();
 
         const saved = await page.evaluate(() => JSON.parse(localStorage.getItem("adc-reading-experience")));
         expect(saved.prayerMode).toBe(true);
         expect(saved.scale).toBeGreaterThan(1);
-        expect(saved.paragraphSpacing).toBe(true);
 
         await page.reload();
         await expect(page.locator("body")).toHaveClass(/adc-prayer-mode/);
-        await expect(page.locator("body")).toHaveClass(/adc-reading-spaced/);
         await expect(page.locator(".adc-reader-toolbar")).toBeVisible();
     });
 
-    test("distribuye los cuatro controles de lectura en una fila en móvil", async ({ page }) => {
+    test("distribuye los tres controles de lectura en una fila en móvil", async ({ page }) => {
         await page.setViewportSize({ width: 390, height: 844 });
         await page.goto("/?ruta=dia&novena=san-jose&dia=2");
 
@@ -42,7 +39,7 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
             };
         });
 
-        expect(layout.columns).toBe(4);
+        expect(layout.columns).toBe(3);
         expect(new Set(layout.rows).size).toBe(1);
         expect(layout.widths.every(width => width > 0)).toBe(true);
     });
@@ -58,8 +55,14 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
         await panel.getByRole("button", { name: "Restablecer preferencias de lectura" }).click();
         const saved = await page.evaluate(() => JSON.parse(localStorage.getItem("adc-reading-experience")));
         expect(saved.prayerMode).toBe(false);
-        expect(saved.paragraphSpacing).toBe(false);
         expect(saved.scale).toBe(1);
+    });
+
+    test("Configuración ya no muestra opciones de país ni espaciado", async ({ page }) => {
+        await page.goto("/?ruta=configuracion");
+        await expect(page.getByText("País o región")).toHaveCount(0);
+        await expect(page.getByText("Espaciado de lectura")).toHaveCount(0);
+        await expect(page.locator("[data-adc-reading-settings]")).toBeVisible();
     });
 
     test("guarda la última lectura y la muestra en Mi Camino", async ({ page }) => {
