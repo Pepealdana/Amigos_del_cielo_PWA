@@ -1,0 +1,200 @@
+/* V1.9 — Armonización de Configuración y cabecera */
+:root{
+  --adc-header-ink:#294967;
+  --adc-header-muted:#6d8194;
+  --adc-header-glass:rgba(245,249,253,.94);
+  --adc-header-line:rgba(74,111,143,.13);
+}
+.header{
+  background:linear-gradient(180deg,rgba(248,251,255,.98),rgba(235,243,250,.94))!important;
+  border-bottom:1px solid var(--adc-header-line)!important;
+  box-shadow:0 3px 16px rgba(34,65,92,.055)!important;
+}
+.header-top{
+  min-height:76px!important;
+  max-width:1120px!important;
+  padding:.65rem clamp(.85rem,3vw,1.5rem)!important;
+  grid-template-columns:46px minmax(0,1fr) 46px!important;
+  gap:clamp(.55rem,2vw,.9rem)!important;
+}
+.header-brand{
+  justify-content:center!important;
+  gap:.72rem!important;
+}
+.header-brand .app-logo{
+  width:44px!important;
+  height:44px!important;
+  flex:0 0 44px!important;
+  object-fit:contain!important;
+  border:1px solid rgba(194,157,91,.48)!important;
+  border-radius:50%!important;
+  background:rgba(255,255,255,.76)!important;
+  box-shadow:0 2px 8px rgba(35,65,90,.09)!important;
+}
+.header-brand-name{
+  color:var(--adc-header-ink)!important;
+  font-family:Georgia,"Times New Roman",serif!important;
+  font-size:clamp(1rem,3.2vw,1.22rem)!important;
+  font-weight:700!important;
+  letter-spacing:-.025em!important;
+}
+.header-brand-subtitle{
+  margin-top:.22rem!important;
+  color:var(--adc-header-muted)!important;
+  font-size:clamp(.68rem,2.2vw,.79rem)!important;
+  line-height:1.25!important;
+}
+.header .icon-button{
+  width:44px!important;height:44px!important;min-height:44px!important;
+  display:grid!important;place-items:center!important;
+  color:#456985!important;
+  border:1px solid rgba(77,116,148,.12)!important;
+  border-radius:50%!important;
+  background:linear-gradient(145deg,rgba(255,255,255,.96),rgba(231,240,248,.88))!important;
+  box-shadow:0 2px 9px rgba(38,69,96,.055),inset 0 1px 0 rgba(255,255,255,.9)!important;
+  transition:background .2s ease,border-color .2s ease,transform .2s ease!important;
+}
+.header .icon-button:hover{
+  background:#fff!important;border-color:rgba(77,116,148,.25)!important;
+  transform:translateY(-1px)!important;
+}
+.header .icon-button svg{width:21px!important;height:21px!important}
+.header.is-scrolled{
+  background:rgba(241,247,252,.86)!important;
+  border-bottom-color:rgba(255,255,255,.65)!important;
+  box-shadow:0 5px 22px rgba(30,60,88,.09)!important;
+}
+.header.is-scrolled .header-brand-name{color:#294967!important}
+.header.is-scrolled .header-brand-subtitle{color:#61788c!important}
+.header.is-scrolled .icon-button{color:#365d7e!important}
+body.dark .header,
+html[data-theme="oscuro"] .header{
+  background:linear-gradient(180deg,rgba(25,43,61,.98),rgba(21,37,53,.96))!important;
+  border-bottom-color:rgba(186,211,231,.12)!important;
+  box-shadow:0 3px 16px rgba(0,0,0,.16)!important;
+}
+body.dark .header-brand-name,
+html[data-theme="oscuro"] .header-brand-name{color:#e1edf6!important}
+body.dark .header-brand-subtitle,
+html[data-theme="oscuro"] .header-brand-subtitle{color:#b2c5d5!important}
+body.dark .header-brand .app-logo,
+html[data-theme="oscuro"] .header-brand .app-logo{
+  background:#eaf2f8!important;border-color:rgba(201,177,123,.55)!important;
+}
+body.dark .header .icon-button,
+html[data-theme="oscuro"] .header .icon-button{
+  color:#d4e4f0!important;
+  background:linear-gradient(145deg,#29435a,#20364a)!important;
+  border-color:rgba(194,216,233,.14)!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.04)!important;
+}
+body.dark .header.is-scrolled,
+html[data-theme="oscuro"] .header.is-scrolled{background:rgba(25,42,58,.88)!important}
+
+/* Configuración: tres áreas con jerarquía, ritmo y superficies coherentes. */
+#view .settings-page{width:min(100%,900px);margin-inline:auto;padding-bottom:2rem}
+#view .settings-page>.page-header{
+  margin-bottom:1rem!important;
+}
+#view .settings-section{
+  margin:0 0 .85rem!important;
+  padding:clamp(1.1rem,4vw,1.55rem)!important;
+  border:1px solid rgba(72,111,143,.12)!important;
+  border-radius:24px!important;
+  background:linear-gradient(145deg,rgba(255,255,255,.98),rgba(248,251,254,.96))!important;
+  box-shadow:0 5px 20px rgba(36,68,94,.045)!important;
+}
+#view .settings-section-heading{
+  display:flex;align-items:center;gap:.85rem;
+  margin:0 0 1.1rem;
+}
+#view .settings-section-symbol{
+  width:42px;height:42px;flex:0 0 42px;
+  display:grid;place-items:center;
+  border-radius:14px;
+  background:linear-gradient(145deg,#e8f2fa,#dceaf5);
+  color:#355d7e;font-weight:800;font-size:1.05rem;
+}
+#view .settings-section-heading h3{
+  margin:0!important;color:#2d4d69!important;
+  font-size:1.22rem!important;line-height:1.2!important;
+}
+#view .settings-section-heading p{
+  margin:.25rem 0 0!important;color:#718294!important;
+  font-size:.91rem!important;line-height:1.45!important;
+}
+#view .settings-control-group{
+  padding-top:1rem;border-top:1px solid rgba(73,108,137,.12);
+}
+#view .settings-control-group h4,
+#view .settings-backup h4{
+  margin:0 0 .35rem;color:#304e69;font-size:1rem;
+}
+#view .settings-control-group>p,
+#view .settings-backup>p{
+  margin:0 0 .9rem;color:#718092;line-height:1.55;
+}
+#view .settings-prayer-row{
+  margin-top:1.05rem;padding-top:1rem;
+  border-top:1px solid rgba(73,108,137,.12);
+}
+#view .adc-reading-reset{
+  margin-top:.9rem;min-height:42px;padding:.55rem .8rem;
+  border:1px solid rgba(73,108,137,.18);border-radius:12px;
+  background:rgba(239,245,250,.7);color:#365873;font-weight:650;
+}
+#view .settings-data-panel .settings-list{
+  margin:.1rem 0 1.2rem;padding-left:1.2rem;
+}
+#view .settings-data-panel .settings-list li{
+  margin:.42rem 0;color:#566b7d;line-height:1.45;
+}
+#view .settings-backup{
+  padding-top:1rem;border-top:1px solid rgba(73,108,137,.12);
+}
+#view .settings-backup .button-group{display:flex;flex-wrap:wrap;gap:.65rem}
+#view .settings-backup .button-group .btn{flex:1 1 145px}
+#view .settings-help{margin-top:.8rem!important;font-size:.83rem!important}
+#view .settings-page>.version{
+  margin:1rem 0 0;text-align:center;color:var(--color-text-light);font-size:.8rem;
+}
+body.dark #view .settings-section,
+html[data-theme="oscuro"] #view .settings-section{
+  background:linear-gradient(145deg,#1b3044,#192b3e)!important;
+  border-color:#38536c!important;
+  box-shadow:0 5px 20px rgba(0,0,0,.12)!important;
+}
+body.dark #view .settings-section-heading h3,
+html[data-theme="oscuro"] #view .settings-section-heading h3,
+body.dark #view .settings-control-group h4,
+html[data-theme="oscuro"] #view .settings-control-group h4,
+body.dark #view .settings-backup h4,
+html[data-theme="oscuro"] #view .settings-backup h4{color:#d9e8f3!important}
+body.dark #view .settings-section-heading p,
+html[data-theme="oscuro"] #view .settings-section-heading p,
+body.dark #view .settings-control-group>p,
+html[data-theme="oscuro"] #view .settings-control-group>p,
+body.dark #view .settings-backup>p,
+html[data-theme="oscuro"] #view .settings-backup>p,
+body.dark #view .settings-data-panel .settings-list li,
+html[data-theme="oscuro"] #view .settings-data-panel .settings-list li{color:#afc2d2!important}
+body.dark #view .settings-section-symbol,
+html[data-theme="oscuro"] #view .settings-section-symbol{
+  color:#c5dfef;background:linear-gradient(145deg,#304b63,#263f56);
+}
+body.dark #view .adc-reading-reset,
+html[data-theme="oscuro"] #view .adc-reading-reset{
+  color:#d7e7f2;background:#263e54;border-color:#49647c;
+}
+@media(max-width:420px){
+  .header-top{min-height:70px!important;padding:.55rem .75rem!important;grid-template-columns:42px minmax(0,1fr) 42px!important;gap:.35rem!important}
+  .header-brand{gap:.55rem!important}
+  .header-brand .app-logo{width:40px!important;height:40px!important;flex-basis:40px!important}
+  .header .icon-button{width:40px!important;height:40px!important;min-height:40px!important}
+  .header-brand-name{font-size:1rem!important}
+  .header-brand-subtitle{font-size:.68rem!important}
+  #view .settings-section{border-radius:20px!important;padding:1rem!important}
+}
+@media(prefers-reduced-motion:reduce){
+  .header .icon-button{transition:none!important}
+}
