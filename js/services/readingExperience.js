@@ -442,7 +442,14 @@
 
         const originalNavigate = window.router.ir.bind(window.router);
         const guardedNavigate = function (...args) {
-            if (activeReadingKey) savePosition();
+            if (activeReadingKey) {
+                // Guardar antes de que el router cambie la vista y liberar la clave.
+                // El MutationObserver de refreshView() se ejecuta después del render;
+                // si conserva la clave, puede sobrescribir la posición correcta con
+                // el scroll reajustado por el nuevo contenido (por ejemplo, 2 px).
+                savePosition();
+                activeReadingKey = null;
+            }
             return originalNavigate(...args);
         };
         guardedNavigate.__adcReadingPositionGuard = true;
