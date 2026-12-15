@@ -1,0 +1,158 @@
+/* Amigos del Cielo — V1.9.5
+   Pulido visual y microinteracciones transversales.
+   Se prioriza claridad, tactilidad y movimiento discreto.
+*/
+:root{
+  --adc-control-radius:18px;
+  --adc-card-radius:22px;
+  --adc-pill-radius:999px;
+  --adc-motion-fast:150ms;
+  --adc-motion-ui:210ms;
+  --adc-motion-ease:cubic-bezier(.2,.72,.25,1);
+}
+
+/* Controles con una geometría coherente y más amable. */
+#view button:not(.bottom-nav-item):not(.icon-button):not(.rosario-bead):not(.menu-accordion-trigger):not(.menu-close-button):not(.library-action-card):not(.library-result){
+  border-radius:var(--adc-control-radius);
+}
+#view .btn,
+#view .catalog-section-chip,
+#view .catalog-filter-trigger,
+#view .catalog-search-submit,
+#view .catalog-filter-apply,
+#view .catalog-filter-reset,
+#view .catalog-clear-filters,
+#view .catalog-active-filter,
+#view .library-discover-mode,
+#view .library-discover-chip{
+  border-radius:var(--adc-pill-radius)!important;
+}
+.side-menu .menu-accordion-trigger{
+  border-radius:20px!important;
+  transition:background-color var(--adc-motion-ui) ease,
+    border-color var(--adc-motion-ui) ease,
+    box-shadow var(--adc-motion-ui) ease,
+    transform var(--adc-motion-fast) ease!important;
+}
+
+/* El buscador reserva espacio real al texto y al botón en móviles estrechos. */
+#view .catalog-search-box{
+  display:flex!important;
+  align-items:center!important;
+  gap:clamp(.35rem,2vw,.65rem)!important;
+  width:100%!important;
+  min-width:0!important;
+  box-sizing:border-box!important;
+  border-radius:var(--adc-pill-radius)!important;
+}
+#view .catalog-search-box>span{
+  flex:0 0 22px!important;
+  width:22px!important;
+  text-align:center!important;
+}
+#view .catalog-search-box input{
+  flex:1 1 0!important;
+  width:0!important;
+  min-width:0!important;
+  max-width:100%!important;
+  text-overflow:ellipsis!important;
+}
+#view .catalog-search-submit{
+  flex:0 0 auto!important;
+  white-space:nowrap!important;
+  padding-inline:clamp(.8rem,3vw,1.15rem)!important;
+}
+@media(max-width:360px){
+  #view .catalog-search-box{gap:.28rem!important;padding-inline:.55rem!important}
+  #view .catalog-search-box>span{flex-basis:18px!important;width:18px!important}
+  #view .catalog-search-submit{padding-inline:.7rem!important;font-size:.88rem!important}
+}
+
+/* Estados táctiles breves: sin saltos ni escalados exagerados. */
+#view button:not(:disabled):not(.bottom-nav-item):not(.icon-button):not(.rosario-bead),
+.side-menu button:not(:disabled),
+.bottom-nav-item{
+  -webkit-tap-highlight-color:transparent;
+  touch-action:manipulation;
+  transition:
+    color var(--adc-motion-ui) ease,
+    background-color var(--adc-motion-ui) ease,
+    border-color var(--adc-motion-ui) ease,
+    box-shadow var(--adc-motion-ui) ease,
+    transform var(--adc-motion-fast) var(--adc-motion-ease)!important;
+}
+#view button:active:not(:disabled):not(.bottom-nav-item):not(.icon-button):not(.rosario-bead),
+.side-menu button:active:not(:disabled),
+.bottom-nav-item:active{
+  transform:scale(.975)!important;
+}
+#view button:disabled{transform:none!important;cursor:not-allowed}
+
+/* Foco visible claro para navegación con teclado y accesibilidad. */
+#view button:focus-visible,
+.side-menu button:focus-visible{
+  outline:3px solid rgba(111,166,205,.62)!important;
+  outline-offset:3px!important;
+}
+body.dark #view button:focus-visible,
+body.dark .side-menu button:focus-visible{
+  outline-color:rgba(151,197,228,.72)!important;
+}
+
+/* Desplegables: indicador y superficie responden sin movimientos bruscos. */
+.menu-chevron,.rosario-chevron,details>summary::after{
+  transition:transform var(--adc-motion-ui) var(--adc-motion-ease)!important;
+}
+.menu-accordion-trigger:active{transform:scale(.99)!important}
+#view details>summary{
+  -webkit-tap-highlight-color:transparent;
+  transition:color var(--adc-motion-ui) ease,
+    background-color var(--adc-motion-ui) ease,
+    border-color var(--adc-motion-ui) ease!important;
+}
+
+/* Elevación mínima reservada a ratón/trackpad; no se aplica al tocar. */
+@media(hover:hover) and (pointer:fine){
+  #view button:not(:disabled):not(.bottom-nav-item):not(.icon-button):not(.rosario-bead):hover{
+    filter:brightness(1.025);
+  }
+  #view .catalog-section-chip:hover,
+  #view .catalog-filter-trigger:hover,
+  #view .catalog-search-submit:hover,
+  #view .btn:hover{
+    transform:translateY(-1px);
+  }
+}
+
+/* El encabezado queda por encima del contenido al reaparecer al subir.
+   El título de portada conserva su capa y no recibe recortes propios. */
+.header{isolation:isolate}
+#view .page-header .page-title,
+#view .library-hero .page-title,
+#view .catalog-head h2,
+#view .rosario-hero h1{
+  position:relative;
+  z-index:2;
+}
+
+/* Ajustes de superficies redondeadas para coherencia en ambos temas. */
+#view .catalog-search-box,
+#view .catalog-filter-sheet,
+#view .settings-section,
+#view .settings-card{
+  border-radius:var(--adc-card-radius);
+}
+body.dark #view .catalog-search-box{
+  border-color:rgba(151,184,210,.24);
+}
+
+/* Nunca forzar animaciones si el usuario solicita movimiento reducido. */
+@media(prefers-reduced-motion:reduce){
+  #view *,#view *::before,#view *::after,
+  .side-menu,.side-menu *,.bottom-nav,.bottom-nav *,.header{
+    scroll-behavior:auto!important;
+    animation:none!important;
+    transition:none!important;
+    transform:none!important;
+  }
+}
