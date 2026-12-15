@@ -710,7 +710,7 @@ function renderTarjetaCatalogoV2(item, seccion, indice = 0) {
     return `
         <button
             class="catalog-card"
-            ${seccion === "santos" ? `data-reveal="stagger" data-reveal-index="${indice}"` : ""}
+            data-reveal="stagger" data-reveal-index="${indice}"
             type="button"
             ${accion}
             aria-label="${textoAccion} ${escaparHTML(item.name)}">
