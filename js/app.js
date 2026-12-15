@@ -441,16 +441,7 @@ function registrarEventos() {
         () => navegarDesdeMenu("acerca")
 
     );
-
-    registrarEvento(
-
-        "btn-header-settings",
-
-        () => navegar("configuracion")
-
-    );
-
-    window.addEventListener(
+window.addEventListener(
         "online",
         () => mostrarEstadoConexion(true)
     );
