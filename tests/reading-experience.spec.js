@@ -157,7 +157,7 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
         // router, que guarda la posición antes de reemplazar la vista. page.goto()
         // fuerza una descarga completa y puede reiniciar scrollY durante el unload,
         // un escenario distinto al flujo de navegación que usa la interfaz.
-        await page.evaluate(() => window.router.ir("camino"));
+        await page.evaluate(() => navegar("camino"));
         await expect(page.locator(".camino-page")).toBeVisible();
 
         // Comprobar el guardado al abandonar la lectura, antes de volver a entrar.
