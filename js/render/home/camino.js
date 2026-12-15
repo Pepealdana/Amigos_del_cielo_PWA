@@ -389,7 +389,7 @@ function renderCamino(
                         aria-pressed="${state.bibliotecaExplorador?.modo === "intencion"}">Según lo que vivo</button>
                 </div>
                 ${state.bibliotecaExplorador?.modo ? renderExploradorBiblioteca() : ""}
-            </section>  </section>
+            </section>
 
 
         </section>
