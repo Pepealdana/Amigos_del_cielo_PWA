@@ -70,7 +70,7 @@ body.dark #view .prayer-reference{
 }
 body.dark #view h1,body.dark #view h2,body.dark #view h3,
 body.dark #view h4,body.dark #view h5{
-  color:#d2c9df;
+  color:#c5d7e7;
 }
 
 /* Menú lateral: acordeones oscuros y etiquetas con contraste equilibrado. */
@@ -118,12 +118,12 @@ body.dark .rosario-group-title,
 body.dark .rosario-group-title strong,
 body.dark .rosario-open-label{color:var(--group-ink)!important}
 body.dark .rosario-group-title small{color:#a9bbcc!important}
-body.dark .rosario-mystery-list li{border-top-color:#49445b!important}
+body.dark .rosario-mystery-list li{border-top-color:#3b536b!important}
 body.dark .rosario-mystery-list button{
-  color:#c9c2d3!important;background:transparent!important;
+  color:#c5d4e1!important;background:transparent!important;
 }
 body.dark .rosario-mystery-list button:active,
-body.dark .rosario-mystery-list button:focus-visible{color:#e0d5ed!important}
+body.dark .rosario-mystery-list button:focus-visible{color:#e0eaf2!important}
 body.dark .rosario-number{
   background:#304a63!important;color:#d2e0eb!important;
 }
@@ -133,27 +133,27 @@ body.dark .rosario-detail-card h4,
 body.dark .rosario-run-card h2,
 body.dark .rosario-hail h3,
 body.dark .rosario-prayer-step h3,
-body.dark .rosario-prayer-step h4{color:#d2c5e1!important}
+body.dark .rosario-prayer-step h4{color:#c8d9e7!important}
 body.dark .rosario-detail-card p,
 body.dark .rosario-detail-card li,
 body.dark .rosario-detail-card strong,
 body.dark .rosario-run-card p,
 body.dark .rosario-hail p,
-body.dark .rosario-prayer-step p{color:#c9c2d3!important}
+body.dark .rosario-prayer-step p{color:#c5d4e1!important}
 body.dark .rosario-detail-card blockquote,
 body.dark .rosario-hail,
 body.dark .rosario-prayer-step{
-  background:#263d53!important;color:#cbc4d5!important;
+  background:#263d53!important;color:#c2d0de!important;
   border-left-color:#719fbe!important;
 }
 body.dark .rosario-reference,
 body.dark .rosario-progress-label,
 body.dark .rosario-manual-hint{color:#a9bbcc!important}
 body.dark .rosario-bead{
-  background:#263d53!important;border-color:#625a75!important;color:#c9c0d6!important;
+  background:#263d53!important;border-color:#59738b!important;color:#cbdbe8!important;
 }
 body.dark .rosario-bead.done{
-  background:#51465e!important;border-color:#8e7ca4!important;color:#e0d4e9!important;
+  background:#3b5c76!important;border-color:#789ab4!important;color:#e0eaf2!important;
 }
 body.dark .rosario-primary,
 body.dark .rosario-controls button{
@@ -169,7 +169,7 @@ body.dark .rosario-discard{color:#b5c7d8!important}
 body.dark .rosario-dialog h2{color:#cbdbe8!important}
 body.dark .rosario-dialog p:not(.rosario-kicker){color:#b8c9d9!important}
 body.dark .rosario-dialog-actions button{
-  background:#343146!important;color:#d2c9df!important;border-color:#514b65!important;
+  background:#293f55!important;color:#c5d7e7!important;border-color:#405b73!important;
 }
 body.dark .rosario-dialog-actions button.confirm{
   background:#365873!important;color:#e0eaf2!important;border-color:#527895!important;
@@ -190,12 +190,12 @@ body.dark #view select{
 body.dark #view input::placeholder,
 body.dark #view textarea::placeholder{color:#9eb2c5!important}
 body.dark .bottom-nav{
-  background:rgba(24,40,57,.97)!important;border-color:#403b54!important;
+  background:rgba(24,40,57,.97)!important;border-color:#354c63!important;
 }
 body.dark .bottom-nav-item{color:#a9bbcc!important}
 body.dark .bottom-nav-item.active,
 body.dark .bottom-nav-item[aria-current="page"]{
-  background:linear-gradient(145deg,#39354e,#263d53)!important;
+  background:linear-gradient(145deg,#2d4962,#263d53)!important;
   color:#d4e0eb!important;border-color:#45617a!important;
 }
 body.dark .bottom-nav-item.active .bottom-nav-icon,
