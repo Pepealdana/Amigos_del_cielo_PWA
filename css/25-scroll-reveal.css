@@ -1,34 +1,41 @@
 /* ==========================================================
    AMIGOS DEL CIELO — REVELADO PROGRESIVO
-   Primera aplicación: tarjetas del catálogo de Santos.
+   Animación por keyframes: no depende de calcular una
+   transición entre dos estilos que puedan pintarse juntos.
 ========================================================== */
 
+@keyframes adc-card-reveal {
+    from {
+        opacity: 0;
+        transform: translate3d(0, 20px, 0);
+    }
+    to {
+        opacity: 1;
+        transform: translate3d(0, 0, 0);
+    }
+}
+
 #view .catalog-card[data-reveal="stagger"] {
-    transition:
-        opacity 480ms cubic-bezier(.2,.72,.25,1),
-        transform 480ms cubic-bezier(.2,.72,.25,1);
-    transition-delay: var(--adc-reveal-delay, 0ms);
+    will-change: opacity, transform;
 }
 
 #view .catalog-card.adc-reveal-pending {
     opacity: 0;
-    transform: translate3d(0, 18px, 0);
+    transform: translate3d(0, 20px, 0);
     pointer-events: none;
 }
 
 #view .catalog-card.adc-reveal-visible {
-    opacity: 1;
-    transform: translate3d(0, 0, 0);
+    animation: adc-card-reveal 560ms cubic-bezier(.2,.72,.25,1) var(--adc-reveal-delay, 0ms) both;
     pointer-events: auto;
 }
 
 @media (prefers-reduced-motion: reduce) {
-    #view .catalog-card[data-reveal="stagger"],
     #view .catalog-card.adc-reveal-pending,
     #view .catalog-card.adc-reveal-visible {
         opacity: 1 !important;
         transform: none !important;
-        transition: none !important;
-        transition-delay: 0ms !important;
+        animation: none !important;
+        pointer-events: auto;
     }
 }
