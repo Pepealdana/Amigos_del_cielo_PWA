@@ -437,32 +437,29 @@
         if (document.visibilityState === "hidden") savePosition({ useLastKnown: true });
     });
 
-    // Guardar antes de que el router reemplace el contenido y el navegador
-    // ajuste el scroll por el cambio de altura del documento.
-    function protectRouterNavigation() {
-        if (!window.router || typeof window.router.ir !== "function" ||
-            window.router.ir.__adcReadingPositionGuard) return;
+    // Punto de integración explícito con el router. Se consulta la URL vigente
+    // justo antes de cambiar de vista, en vez de depender de que una función del
+    // router haya sido envuelta en window (patrón sensible al orden de carga).
+    function saveBeforeNavigation() {
+        const reading = routeReading();
+        if (!reading) return;
 
-        const originalNavigate = window.router.ir.bind(window.router);
-        const guardedNavigate = function (...args) {
-            if (activeReadingKey) {
-                // Guardar antes de que el router cambie la vista y liberar la clave.
-                // El MutationObserver de refreshView() se ejecuta después del render;
-                // si conserva la clave, puede sobrescribir la posición correcta con
-                // el scroll reajustado por el nuevo contenido (por ejemplo, 2 px).
-                savePosition();
-                activeReadingKey = null;
-            }
-            return originalNavigate(...args);
-        };
-        guardedNavigate.__adcReadingPositionGuard = true;
-        window.router.ir = guardedNavigate;
+        activeReadingKey = reading.key;
+        lastKnownScrollY = Math.max(
+            0,
+            Math.round(Number.isFinite(window.scrollY) ? window.scrollY : lastKnownScrollY)
+        );
+        savePosition();
+        activeReadingKey = null;
     }
+
+    window.ADCReadingExperience = Object.freeze({
+        beforeNavigate: saveBeforeNavigation
+    });
 
     function start() {
         applyPreferences();
         refreshView();
-        protectRouterNavigation();
         const view = document.getElementById("view");
         if (!view || !("MutationObserver" in window)) return;
         observer = new MutationObserver(() => refreshView());
