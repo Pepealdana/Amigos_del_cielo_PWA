@@ -208,20 +208,10 @@
 
     function addSettingsPanel() {
         const view = document.getElementById("view");
-        const shell = view?.querySelector(".page-shell");
-        const heading = shell?.querySelector(".page-title");
-        if (!shell || heading?.textContent?.trim() !== "Configuración" ||
-            shell.querySelector("[data-adc-reading-settings]")) return;
+        const panel = view?.querySelector(".settings-reading-panel");
+        if (!panel || panel.querySelector("[data-adc-reading-settings]")) return;
 
-        const panel = document.createElement("section");
-        panel.className = "simple-panel adc-reading-settings";
         panel.dataset.adcReadingSettings = "true";
-
-        const title = document.createElement("h3");
-        title.textContent = "Lectura y oración";
-
-        const intro = document.createElement("p");
-        intro.textContent = "Configura una experiencia de lectura más cómoda y tranquila.";
 
         const focusRow = createSettingsRow(
             "Modo oración",
@@ -230,6 +220,7 @@
             preferences.prayerMode ? "Activado" : "Desactivado",
             preferences.prayerMode
         );
+        focusRow.classList.add("settings-prayer-row");
 
         const reset = document.createElement("button");
         reset.type = "button";
@@ -237,11 +228,7 @@
         reset.dataset.adcSetting = "reset";
         reset.textContent = "Restablecer preferencias de lectura";
 
-        panel.append(title, intro, focusRow, reset);
-
-        const textPanel = shell.querySelector(".text-size-panel");
-        if (textPanel?.nextSibling) shell.insertBefore(panel, textPanel.nextSibling);
-        else shell.appendChild(panel);
+        panel.append(focusRow, reset);
     }
 
     function addRecentReading() {
