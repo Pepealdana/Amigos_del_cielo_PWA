@@ -6,126 +6,55 @@
 /**
  * Sección genérica.
  */
-
-function renderSeccion(
-    titulo,
-    contenido
-) {
-
+function renderSeccion(titulo, contenido) {
     return `
-
         <section class="section">
-
-            <h2 class="section-title">
-
-                ${titulo}
-
-            </h2>
-
+            <h2 class="section-title">${titulo}</h2>
             ${contenido}
-
         </section>
-
     `;
-
 }
 
 /**
  * Sección con lista.
  */
-
-function renderListaSeccion(
-    titulo,
-    items
-) {
-
-    return renderSeccion(
-
-        titulo,
-
-        renderLista(items)
-
-    );
-
+function renderListaSeccion(titulo, items) {
+    return renderSeccion(titulo, renderLista(items));
 }
 
 /**
  * Imagen principal del santo.
  */
-
-function renderImagenNovena(
-    novena
-) {
-
+function renderImagenNovena(novena) {
     return `
-
         <img
-
             src="${escaparHTML(novena.image)}"
-
             alt="${escaparHTML(novena.name)}"
-
             class="saint-image">
-
     `;
-
 }
 
 /**
  * Encabezado de la novena.
  */
-
-function renderCabeceraNovena(
-    novena
-) {
-
+function renderCabeceraNovena(novena) {
     return `
-
-        ${renderImagenNovena(
-
-            novena
-
-        )}
-
-        <h2>
-
-            ${escaparHTML(novena.name)}
-
-        </h2>
-
-        <p class="saint-title">
-
-            ${escaparHTML(novena.title)}
-
-        </p>
-
+        ${renderImagenNovena(novena)}
+        <h2>${escaparHTML(novena.name)}</h2>
+        <p class="saint-title">${escaparHTML(novena.title)}</p>
     `;
-
 }
 
 /**
  * Festividad.
  */
-
-function renderFestividad(
-    novena
-) {
-
+function renderFestividad(novena) {
     return `
-
         <p class="saint-feast">
-
             📅
-            ${formatearFechaLiturgica(
-
-                novena.feast
-
-            )}
-
+            ${formatearFechaLiturgica(novena.feast)}
         </p>
-
     `;
-
 }
 
 /**
@@ -142,7 +71,20 @@ function obtenerRelacionesNovena(items) {
 }
 
 /**
- * Patronazgos: tarjetas compactas y adaptables.
+ * Encabezado editorial compartido por las relaciones de la novena.
+ */
+function renderEncabezadoRelaciones(titulo, numero, id) {
+    return `
+        <header class="novena-relations-heading">
+            <span class="novena-relations-index" aria-hidden="true">${numero}</span>
+            <h3 id="${id}" class="novena-relations-title">${titulo}</h3>
+            <span class="novena-relations-rule" aria-hidden="true"></span>
+        </header>
+    `;
+}
+
+/**
+ * Patronazgos: lista editorial numerada, sin iconografía decorativa.
  */
 function renderPatronazgos(novena) {
     const patronazgos = obtenerRelacionesNovena(novena?.patronages);
@@ -150,24 +92,21 @@ function renderPatronazgos(novena) {
 
     return `
         <section class="novena-relations novena-patronages" aria-labelledby="novena-patronages-title">
-            <header class="novena-relations-heading">
-                <span class="novena-relations-kicker" aria-hidden="true">✦</span>
-                <h3 id="novena-patronages-title" class="novena-relations-title">Patronazgos</h3>
-            </header>
-            <div class="novena-patronages-grid">
+            ${renderEncabezadoRelaciones("Patronazgos", "01", "novena-patronages-title")}
+            <ol class="novena-relations-list novena-patronages-list">
                 ${patronazgos.map((item, index) => `
-                    <article class="novena-patronage-card" data-reveal="stagger" data-reveal-index="${index}">
-                        <span class="novena-patronage-mark" aria-hidden="true">✧</span>
-                        <span>${escaparHTML(item)}</span>
-                    </article>
+                    <li class="novena-relation-row" data-reveal="stagger" data-reveal-index="${index}">
+                        <span class="novena-relation-number" aria-hidden="true">${String(index + 1).padStart(2, "0")}</span>
+                        <span class="novena-relation-text">${escaparHTML(item)}</span>
+                    </li>
                 `).join("")}
-            </div>
+            </ol>
         </section>
     `;
 }
 
 /**
- * Virtudes: etiquetas visuales que aprovechan el ancho disponible.
+ * Virtudes: lista tipográfica compacta con el mismo lenguaje editorial.
  */
 function renderVirtudes(novena) {
     const virtudes = obtenerRelacionesNovena(novena?.virtues);
@@ -175,15 +114,11 @@ function renderVirtudes(novena) {
 
     return `
         <section class="novena-relations novena-virtues" aria-labelledby="novena-virtues-title">
-            <header class="novena-relations-heading">
-                <span class="novena-relations-kicker" aria-hidden="true">✧</span>
-                <h3 id="novena-virtues-title" class="novena-relations-title">Virtudes</h3>
-            </header>
-            <ul class="novena-virtues-list" aria-label="Virtudes destacadas">
+            ${renderEncabezadoRelaciones("Virtudes", "02", "novena-virtues-title")}
+            <ul class="novena-relations-list novena-virtues-list">
                 ${virtudes.map((item, index) => `
-                    <li class="novena-virtue-chip" data-reveal="stagger" data-reveal-index="${index}">
-                        <span class="novena-virtue-dot" aria-hidden="true"></span>
-                        <span>${escaparHTML(item)}</span>
+                    <li class="novena-virtue-row" data-reveal="stagger" data-reveal-index="${index}">
+                        <span class="novena-virtue-text">${escaparHTML(item)}</span>
                     </li>
                 `).join("")}
             </ul>
@@ -194,19 +129,10 @@ function renderVirtudes(novena) {
 /**
  * Botonera estándar.
  */
-
-function renderBotonera(
-    botones
-) {
-
+function renderBotonera(botones) {
     return `
-
         <div class="button-group">
-
             ${botones.join("")}
-
         </div>
-
     `;
-
 }
