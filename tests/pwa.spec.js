@@ -202,6 +202,33 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         await expect(page.getByRole("heading", { name: "Tu vida de oración" })).toBeVisible();
     });
     
+    test("Inicio mantiene accesibles las novenas pausadas cuando no hay novenas activas", async ({ page }) => {
+        await page.addInitScript(() => {
+            localStorage.setItem("adc-progress", JSON.stringify({
+                "santa-teresita-de-lisieux": {
+                    dia: 4, diaInicio: 1, diasVisitados: [1, 2, 3],
+                    iniciada: true, completada: false, pausada: true,
+                    fechaInicio: "2026-11-01T12:00:00.000Z",
+                    fechaPausa: "2026-11-04T12:00:00.000Z",
+                    fecha: "2026-11-04T12:00:00.000Z",
+                    historialCompletaciones: []
+                }
+            }));
+        });
+        await page.goto("/");
+        await expect(page.getByText("Tus novenas están en pausa")).toBeVisible();
+        const pausada = page.locator(".paused-continue-card").filter({ hasText: "Santa Teresita de Lisieux" });
+        await expect(pausada).toBeVisible();
+        await expect(pausada.getByRole("button", { name: "Reanudar" })).toBeVisible();
+        await expect(pausada.getByRole("button", { name: "Dejar de rezar" })).toBeVisible();
+        await pausada.getByRole("button", { name: "Reanudar" }).click();
+        await expect(page).toHaveURL(/[?&]ruta=dia/);
+        await expect(page).toHaveURL(/[?&]novena=santa-teresita-de-lisieux/);
+        const registro = await page.evaluate(() => JSON.parse(localStorage.getItem("adc-progress"))["santa-teresita-de-lisieux"]);
+        expect(registro.diasVisitados).toEqual([1, 2, 3]);
+        expect(registro.pausada).toBe(false);
+    });
+
     test("Inicio permite pausar y reanudar sin perder los días rezados", async ({ page }) => {
         await page.addInitScript(() => {
             localStorage.setItem("adc-progress", JSON.stringify({
