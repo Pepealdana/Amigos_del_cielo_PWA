@@ -727,10 +727,16 @@ function renderTarjetaCatalogoV2(item, seccion, indice = 0) {
         .map(codigo => paisesDisponibles.find(p => p.id === codigo)?.name)
         .filter(Boolean);
 
+    const mesFiesta = Number(item?.feast?.month);
+    const mesAtributo = Number.isInteger(mesFiesta) && mesFiesta >= 1 && mesFiesta <= 12
+        ? MESES_BUSQUEDA_CATALOGO[mesFiesta]
+        : "";
+
     return `
         <button
             class="catalog-card"
             data-reveal="stagger" data-reveal-index="${indice}"
+            data-search-month="${escaparHTML(mesAtributo)}"
             type="button"
             ${accion}
             aria-label="${textoAccion} ${escaparHTML(item.name)}">
@@ -739,15 +745,14 @@ function renderTarjetaCatalogoV2(item, seccion, indice = 0) {
                     src="${escaparHTML(imagen)}"
                     alt=""
                     class="catalog-card-image"
-                    loading="lazy">
+                    loading="lazy"
+                    decoding="async">
             ` : `
                 <span class="catalog-card-placeholder" aria-hidden="true">✦</span>
             `}
             <span class="catalog-card-body">
                 <strong>${escaparHTML(item.name)}</strong>
-                <small>
-                    ${escaparHTML(obtenerDatoSecundarioCatalogo(item, seccion))}
-                </small>
+                <small>${escaparHTML(obtenerDatoSecundarioCatalogo(item, seccion))}</small>
             </span>
         </button>
     `;
