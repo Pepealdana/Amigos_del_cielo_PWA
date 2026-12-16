@@ -179,7 +179,7 @@ function renderCatalogoV2(
         .filter(item => idsVisibles.has(item.id));
 
     return `
-        <section class="catalog-page page-shell">
+        <section class="catalog-page catalog-page--${seccion} page-shell">
             <header class="catalog-head">
                 <div>
                     <h2>${escaparHTML(datos.titulo)}</h2>
