@@ -294,12 +294,6 @@ async function iniciarApp() {
 
         await restaurarRutaDesdeURL();
 
-        // La experiencia de lectura puede haberse inicializado antes de que
-        // termine la carga asíncrona del catálogo y el router. Reaplicar aquí
-        // garantiza que la vista de la novena ya esté montada y tenga su altura
-        // definitiva antes de restaurar la posición guardada.
-        window.ADCReadingExperience?.restoreCurrentPosition?.();
-
     }
 
     catch (error) {
