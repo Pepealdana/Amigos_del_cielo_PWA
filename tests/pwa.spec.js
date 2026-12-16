@@ -195,17 +195,17 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         expect(resultado.despues).toBe(resultado.antes);
     });
 
-    test("separa novenas en curso y en pausa y conserva los días al pausar", async ({ page }) => {
+    test("la ruta antigua de Mi progreso conduce a Mi Camino", async ({ page }) => {
+        await page.goto("/?ruta=progreso");
+        await expect(page.locator(".camino-page")).toBeVisible();
+        await expect(page.getByRole("heading", { name: "Mi progreso" })).toHaveCount(0);
+        await expect(page.getByRole("heading", { name: "Tu vida de oración" })).toBeVisible();
+    });
+    
+    test("Inicio mantiene accesibles las novenas pausadas cuando no hay novenas activas", async ({ page }) => {
         await page.addInitScript(() => {
             localStorage.setItem("adc-progress", JSON.stringify({
                 "san-jose": {
-                    dia: 3, diaInicio: 1, diasVisitados: [1, 2],
-                    iniciada: true, completada: false, pausada: false,
-                    fechaInicio: "2026-12-01T12:00:00.000Z",
-                    fecha: "2026-12-03T12:00:00.000Z",
-                    historialCompletaciones: []
-                },
-                "santa-teresita-de-lisieux": {
                     dia: 4, diaInicio: 1, diasVisitados: [1, 2, 3],
                     iniciada: true, completada: false, pausada: true,
                     fechaInicio: "2026-11-01T12:00:00.000Z",
@@ -215,22 +215,45 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
                 }
             }));
         });
-        await page.goto("/?ruta=progreso");
-        await expect(page.getByRole("heading", { name: "En curso" })).toBeVisible();
-        await expect(page.getByRole("heading", { name: "En pausa" })).toBeVisible();
-        const activa = page.locator(".continue-card").filter({ hasText: "San José" });
-        await activa.getByRole("button", { name: "Pausar" }).click();
-        const grupoPausadas = page.locator(".progress-group").filter({
-            has: page.locator("#progress-pausadas")
-        });
-        const grupoActivas = page.locator(".progress-group").filter({
-            has: page.locator("#progress-activas")
-        });
-        await expect(grupoPausadas).toContainText("San José");
-        await expect(grupoActivas).toHaveCount(0);
+        await page.goto("/");
+        const pausada = page.locator(".paused-continue-card").filter({ hasText: "San José" });
+        await expect(pausada).toBeVisible();
+        await expect(pausada.getByRole("button", { name: "Reanudar" })).toBeVisible();
+        await expect(pausada.getByRole("button", { name: "Dejar de rezar" })).toBeVisible();
+        await pausada.getByRole("button", { name: "Reanudar" }).click();
+        await expect(page).toHaveURL(/[?&]ruta=dia/);
+        await expect(page).toHaveURL(/[?&]novena=san-jose/);
         const registro = await page.evaluate(() => JSON.parse(localStorage.getItem("adc-progress"))["san-jose"]);
+        expect(registro.diasVisitados).toEqual([1, 2, 3]);
+        expect(registro.pausada).toBe(false);
+    });
+
+    test("Inicio permite pausar y reanudar sin perder los días rezados", async ({ page }) => {
+        await page.addInitScript(() => {
+            localStorage.setItem("adc-progress", JSON.stringify({
+                "san-jose": { dia: 3, diaInicio: 1, diasVisitados: [1, 2], iniciada: true, completada: false, pausada: false, fechaInicio: "2026-12-01T12:00:00.000Z", fecha: "2026-12-03T12:00:00.000Z", historialCompletaciones: [] },
+                "santa-teresita-de-lisieux": { dia: 4, diaInicio: 1, diasVisitados: [1, 2, 3], iniciada: true, completada: false, pausada: true, fechaInicio: "2026-11-01T12:00:00.000Z", fechaPausa: "2026-11-04T12:00:00.000Z", fecha: "2026-11-04T12:00:00.000Z", historialCompletaciones: [] }
+            }));
+        });
+        await page.goto("/");
+        const activa = page.locator(".continue-card").filter({ hasText: "San José" });
+        const pausada = page.locator(".paused-continue-card").filter({ hasText: "Santa Teresita de Lisieux" });
+        await expect(activa).toContainText("Siguiente: día 3 de 9");
+        await expect(activa.getByRole("button", { name: "Pausar" })).toBeVisible();
+        await expect(pausada).toContainText("siguiente: día 4 de 9");
+        await expect(pausada.getByRole("button", { name: "Reanudar" })).toBeVisible();
+        await activa.getByRole("button", { name: "Pausar" }).click();
+        await expect(page.locator(".paused-continue-card").filter({ hasText: "San José" })).toBeVisible();
+        let registro = await page.evaluate(() => JSON.parse(localStorage.getItem("adc-progress"))["san-jose"]);
         expect(registro.diasVisitados).toEqual([1, 2]);
         expect(registro.pausada).toBe(true);
+        await pausada.getByRole("button", { name: "Reanudar" }).click();
+        await expect(page).toHaveURL(/[?&]ruta=dia/);
+        await expect(page).toHaveURL(/[?&]novena=santa-teresita-de-lisieux/);
+        registro = await page.evaluate(() => JSON.parse(localStorage.getItem("adc-progress"))["santa-teresita-de-lisieux"]);
+        expect(registro.diasVisitados).toEqual([1, 2, 3]);
+        expect(registro.pausada).toBe(false);
+        await expect(page.locator(".adc-reader-toolbar")).toBeVisible();
     });
 
     test("oculta del inicio las novenas completadas y conserva las activas", async ({ page }) => {

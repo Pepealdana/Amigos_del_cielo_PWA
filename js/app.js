@@ -369,7 +369,6 @@ function registrarEventos() {
     registrarEvento("menu-devociones", () => navegarDesdeMenu("devociones"));
     registrarEvento("menu-rosario", () => navegarDesdeMenu("rosario"));
     registrarEvento("menu-favoritas", () => navegarDesdeMenu("favoritas"));
-    registrarEvento("menu-progreso", () => navegarDesdeMenu("progreso"));
 
     ["novenas", "seguimiento", "comunidad", "aplicacion"].forEach(grupo => {
         registrarEvento("menu-toggle-" + grupo, () => alternarGrupoMenu(grupo));
@@ -1250,30 +1249,6 @@ function mostrarCamino() {
 
 }
 
-function mostrarProgreso() {
-
-    cerrarMenu();
-
-    actualizarTituloPagina(
-
-        "Mi progreso"
-
-    );
-
-    renderizar(
-
-        renderProgreso(
-
-            state.catalogo,
-
-            state.progreso
-
-        )
-
-    );
-
-}
-
 /* ==========================================
    CONFIGURACIÓN
 ========================================== */
@@ -1999,8 +1974,9 @@ function manejarClicksPWA(evento) {
         }
 
         if (tipo === "pause-novena" && id) {
-            pausarNovena(id);
-            mostrarProgreso();
+            if (pausarNovena(id)) {
+                mostrarInicio();
+            }
             return;
         }
 

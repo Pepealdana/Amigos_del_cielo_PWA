@@ -76,12 +76,17 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
         const summary = page.locator(".camino-prayer-hub-social");
         await expect(summary).toBeVisible();
         await expect(summary.getByRole("heading", { name: "Tu vida de oración" })).toBeVisible();
+        await expect(summary.locator(".camino-prayer-social-footer")).toHaveCount(0);
 
         const stats = summary.locator(".camino-prayer-social-stat");
         await expect(stats).toHaveCount(3);
         await expect(stats.nth(0)).toContainText("Favoritos");
         await expect(stats.nth(1)).toContainText("En curso");
         await expect(stats.nth(2)).toContainText("Completadas");
+        await expect(stats.nth(1)).not.toHaveAttribute("data-route", "progreso");
+        await expect(stats.nth(2)).not.toHaveAttribute("data-route", "progreso");
+        await expect(stats.nth(1).locator("button")).toHaveCount(0);
+        await expect(stats.nth(2).locator("button")).toHaveCount(0);
 
         const columns = await stats.first().evaluate(element =>
             getComputedStyle(element.parentElement).gridTemplateColumns.split(" ").length

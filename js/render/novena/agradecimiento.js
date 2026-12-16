@@ -13,7 +13,6 @@ function obtenerEtiquetaRetornoNovena(rutaOrigen = "biblioteca") {
         novenas: "Volver a Novenas",
         devociones: "Volver a Devociones",
         favoritas: "Volver a Favoritas",
-        progreso: "Volver a Mi progreso",
         camino: "Volver a Mi camino"
     };
 
