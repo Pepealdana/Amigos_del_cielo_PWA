@@ -16,7 +16,7 @@ async function esperarServiceWorker(page) {
 }
 
 async function expectControlOutsideBottomNav(locator) {
-    await locator.scrollIntoViewIfNeeded();
+    await locator.evaluate(element => element.scrollIntoView({ block: "center", inline: "nearest" }));
     await expect.poll(() => locator.evaluate(button => {
         const nav = document.querySelector(".bottom-nav");
         if (!nav) return true;
