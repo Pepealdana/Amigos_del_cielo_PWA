@@ -17,6 +17,9 @@ let indiceBusquedaCatalogoPromise = null;
 
 /** Construye el índice semántico desde los JSON fuente al realizar la primera búsqueda. */
 async function cargarIndiceBusquedaCatalogo() {
+    // El índice puede invocarse desde una búsqueda o desde pruebas antes
+    // de que la ruta haya inicializado los catálogos V2.
+    await cargarCatalogosV2();
     if (state.indiceBusquedaCatalogo?.completo) return state.indiceBusquedaCatalogo;
     if (indiceBusquedaCatalogoPromise) return indiceBusquedaCatalogoPromise;
     indiceBusquedaCatalogoPromise = (async () => {
