@@ -78,7 +78,7 @@ function renderPortadaNovena(novena) {
 
             ${String(novena.description || "").trim() ? `
                 <section class="novena-intro" aria-label="Presentación de la novena" data-reveal="stagger">
-                    <p class="novena-intro-text">${escaparHTML(novena.description.trim())}</p>
+                    <p class="novena-intro-text">${escaparHTML(String(novena.description || "").trim())}</p>
                 </section>
             ` : ""}
 
