@@ -33,6 +33,7 @@ function obtenerTextoBusquedaCatalogo(item) {
         ...(Array.isArray(item?.searchTerms) ? item.searchTerms : []),
         ...(Array.isArray(item?.search) ? item.search : []),
         ...(Array.isArray(item?.keywords) ? item.keywords : []),
+        item?.searchIndex || "",
         ...(Array.isArray(item?.groups) ? item.groups.map(obtenerNombreGrupoCatalogo) : [])
     ].filter(Boolean).join(" "));
 }
