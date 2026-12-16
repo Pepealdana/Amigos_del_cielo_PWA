@@ -222,7 +222,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         await expect(pausada.getByRole("button", { name: "Dejar de rezar" })).toBeVisible();
         await pausada.getByRole("button", { name: "Reanudar" }).click();
         await expect(page).toHaveURL(/[?&]ruta=dia/);
-        await expect(page).toHaveURL(/[?&]novena=santa-teresita-de-lisieux/);
+        await expect(page).toHaveURL(/[?&]novena=san-jose/);
         const registro = await page.evaluate(() => JSON.parse(localStorage.getItem("adc-progress"))["san-jose"]);
         expect(registro.diasVisitados).toEqual([1, 2, 3]);
         expect(registro.pausada).toBe(false);
