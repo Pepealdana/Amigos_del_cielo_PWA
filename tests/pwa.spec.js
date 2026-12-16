@@ -233,6 +233,36 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         expect(resultado.reconciliacion).toBe(true);
     });
 
+    test("el buscador reutiliza las mismas asociaciones de Mi Camino", async ({ page }) => {
+        await page.goto("/?ruta=todos");
+        const resultado = await page.evaluate(async () => {
+            const indice = await cargarIndiceBusquedaCatalogo();
+            const id = "nuestra-senora-reina-de-la-paz";
+            const item = state.catalogo.find(entrada => entrada.id === id);
+            const asociaciones = indice.associationsById[id] || [];
+            const tieneAsociacion = (tipo, asociacionId) =>
+                asociaciones.some(asociacion =>
+                    asociacion.tipo === tipo && asociacion.id === asociacionId
+                );
+            return {
+                indexado: Boolean(indice.termsById[id]),
+                esperanza: coincideBusquedaCatalogo(item, "esperanza"),
+                constructoresDePaz: coincideBusquedaCatalogo(item, "constructores de paz"),
+                reconciliacion: coincideBusquedaCatalogo(item, "reconciliacion"),
+                asociacionVirtudEsperanza: tieneAsociacion("virtud", "esperanza"),
+                asociacionIntencionPaz: tieneAsociacion("intencion", "paz"),
+                asociaciones: asociaciones.length
+            };
+        });
+        expect(resultado.indexado).toBe(true);
+        expect(resultado.esperanza).toBe(true);
+        expect(resultado.constructoresDePaz).toBe(true);
+        expect(resultado.reconciliacion).toBe(true);
+        expect(resultado.asociacionVirtudEsperanza).toBe(true);
+        expect(resultado.asociacionIntencionPaz).toBe(true);
+        expect(resultado.asociaciones).toBeGreaterThan(0);
+    });
+
     test("el lector de novena no repite el aviso de preferencias guardadas", async ({ page }) => {
         await page.goto("/?ruta=dia&novena=san-jose&dia=1");
         await expect(page.locator(".adc-reader-toolbar")).toBeVisible();
