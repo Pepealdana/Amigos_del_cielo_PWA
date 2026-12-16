@@ -69,6 +69,29 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
         await expect(page.locator(".settings-reading-panel")).toContainText("Modo oración");
     });
 
+    test("muestra el resumen de oración en tres indicadores circulares y accesibles", async ({ page }) => {
+        await page.setViewportSize({ width: 390, height: 844 });
+        await page.goto("/?ruta=camino");
+
+        const summary = page.locator(".camino-prayer-hub-social");
+        await expect(summary).toBeVisible();
+        await expect(summary.getByRole("heading", { name: "Tu vida de oración" })).toBeVisible();
+
+        const stats = summary.locator(".camino-prayer-social-stat");
+        await expect(stats).toHaveCount(3);
+        await expect(stats.nth(0)).toContainText("Favoritos");
+        await expect(stats.nth(1)).toContainText("En curso");
+        await expect(stats.nth(2)).toContainText("Completadas");
+
+        const columns = await stats.first().evaluate(element =>
+            getComputedStyle(element.parentElement).gridTemplateColumns.split(" ").length
+        );
+        expect(columns).toBe(3);
+
+        await stats.nth(0).click();
+        await expect(page).toHaveURL(/[?&]ruta=favoritas/);
+    });
+
     test("Mi Camino permite abrir y cerrar la misma forma de exploración", async ({ page }) => {
         await page.goto("/?ruta=camino");
         const situations = page.locator('[data-action="library-explorer-mode"][data-mode="intencion"]');
