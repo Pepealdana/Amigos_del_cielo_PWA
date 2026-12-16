@@ -38,6 +38,9 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         const scripts = await page.locator("script[src]").evaluateAll(elements =>
             elements.map(element => new URL(element.src).pathname + new URL(element.src).search)
         );
+        const styles = await page.locator('link[rel="stylesheet"][href]').evaluateAll(elements =>
+            elements.map(element => new URL(element.href).pathname + new URL(element.href).search)
+        );
         const serviceWorker = await page.evaluate(async () =>
             fetch("./service-worker.js").then(response => response.text())
         );
@@ -51,7 +54,10 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
             expect(scripts.some(script => script.endsWith("/" + asset))).toBe(true);
             expect(serviceWorker).toContain('"./' + asset + '"');
         }
-        expect(serviceWorker).toMatch(/const CACHE_NAME = "amigos-del-cielo-v\d+";/);
+        const navigationStylesheet = "css/32-navegacion-inferior-editorial.css?v=1";
+        expect(styles.some(style => style.endsWith("/" + navigationStylesheet))).toBe(true);
+        expect(serviceWorker).toContain('"./' + navigationStylesheet + '"');
+        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v453";');
     });
 
     test("mantiene URL interna y permite atrás/adelante", async ({ page }) => {
@@ -788,13 +794,74 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         await expect(page.locator('[data-action="confirm-abandon-novena"]')).toBeVisible();
     });
 
-    test("la navegación inferior mantiene una sola sección principal activa", async ({ page }) => {
+    test("la navegación inferior conserva exactamente cinco destinos y sus rutas", async ({ page }) => {
+        await page.setViewportSize({ width: 390, height: 844 });
+        await page.goto("/");
+
+        const nav = page.locator(".bottom-nav");
+        const items = nav.locator(".bottom-nav-item");
+        await expect(items).toHaveCount(5);
+
+        const destinations = await items.evaluateAll(elements =>
+            elements.map(element => ({
+                route: element.dataset.route,
+                label: element.querySelector(":scope > span:last-child")?.textContent.trim(),
+                hasIcon: Boolean(element.querySelector(".bottom-nav-icon svg"))
+            }))
+        );
+        expect(destinations).toEqual([
+            { route: "inicio", label: "Inicio", hasIcon: true },
+            { route: "santos", label: "Santos", hasIcon: true },
+            { route: "biblioteca", label: "Biblioteca", hasIcon: true },
+            { route: "rosario", label: "Rosario", hasIcon: true },
+            { route: "camino", label: "Mi camino", hasIcon: true }
+        ]);
+
+        for (const route of ["inicio", "santos", "biblioteca", "rosario", "camino"]) {
+            await nav.locator(`[data-route="${route}"]`).click();
+            await expect(page).toHaveURL(new RegExp(`[?&]ruta=${route}(?:&|$)`));
+            await expect(nav.locator(`[data-route="${route}"]`)).toHaveAttribute("aria-current", "page");
+            await expect(nav.locator('[aria-current="page"]')).toHaveCount(1);
+        }
+
         await page.goto("/?ruta=beatos");
-        await expect(page.locator(".bottom-nav [data-route=\"biblioteca\"]")).toHaveAttribute("aria-current", "page");
-        await expect(page.locator(".bottom-nav [data-route=\"inicio\"]")).not.toHaveAttribute("aria-current", "page");
+        await expect(nav.locator('[data-route="biblioteca"]')).toHaveAttribute("aria-current", "page");
         await page.goto("/?ruta=progreso");
-        await expect(page.locator(".bottom-nav [data-route=\"camino\"]")).toHaveAttribute("aria-current", "page");
-        await expect(page.locator(".bottom-nav [data-route=\"biblioteca\"]")).not.toHaveAttribute("aria-current", "page");
+        await expect(nav.locator('[data-route="camino"]')).toHaveAttribute("aria-current", "page");
+        await page.goto("/?ruta=favoritas");
+        await expect(nav.locator('[data-route="camino"]')).toHaveAttribute("aria-current", "page");
+    });
+
+    test("la barra editorial ocupa el ancho móvil y muestra una marca discreta en el destino activo", async ({ page }) => {
+        await page.setViewportSize({ width: 320, height: 740 });
+        await page.goto("/");
+
+        const nav = page.locator(".bottom-nav");
+        const geometry = await nav.evaluate(element => {
+            const rect = element.getBoundingClientRect();
+            const activeMark = getComputedStyle(element.querySelector(".bottom-nav-item.active"), "::after");
+            return {
+                left: Math.round(rect.left),
+                width: Math.round(rect.width),
+                viewportWidth: document.documentElement.clientWidth,
+                borderRadius: getComputedStyle(element).borderRadius,
+                activeMarkVisible: activeMark.content !== "none" && Number(activeMark.opacity) > 0
+            };
+        });
+
+        expect(geometry.left).toBe(0);
+        expect(geometry.width).toBe(geometry.viewportWidth);
+        expect(geometry.borderRadius).toBe("0px");
+        expect(geometry.activeMarkVisible).toBe(true);
+
+        const itemBounds = await nav.locator(".bottom-nav-item").evaluateAll(elements =>
+            elements.map(element => {
+                const rect = element.getBoundingClientRect();
+                return { left: rect.left, right: rect.right, width: rect.width };
+            })
+        );
+        expect(itemBounds).toHaveLength(5);
+        expect(itemBounds.every(item => item.width > 0 && item.left >= 0 && item.right <= 320)).toBe(true);
     });
 
     test("el encabezado usa solo tres controles alineados en su rejilla", async ({ page }) => {
