@@ -101,19 +101,10 @@ function renderPortadaNovena(novena) {
 
             ${renderObrasDelAutor(novena)}
 
-            ${Array.isArray(novena.patronages)
-                ? renderListaSeccion(
-                    "Patronazgos",
-                    novena.patronages.map(escaparHTML)
-                )
-                : ""}
+            ${renderPatronazgos(novena)}
 
-            ${Array.isArray(novena.virtues)
-                ? renderListaSeccion(
-                    "Virtudes",
-                    novena.virtues.map(escaparHTML)
-                )
-                : ""}
+            ${renderVirtudes(novena)}
+
 
             <div class="novena-actions">
 
