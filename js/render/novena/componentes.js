@@ -129,39 +129,66 @@ function renderFestividad(
 }
 
 /**
- * Patronazgos.
+ * Normaliza relaciones para su presentación sin alterar los datos originales.
+ * El escape HTML se aplica una sola vez, al generar cada etiqueta.
  */
+function obtenerRelacionesNovena(items) {
+    if (!Array.isArray(items)) return [];
 
-function renderPatronazgos(
-    novena
-) {
-
-    return renderListaSeccion(
-
-        "Patrono de",
-
-        novena.patronages
-
-    );
-
+    return items
+        .filter(item => typeof item === "string")
+        .map(item => item.trim())
+        .filter(Boolean);
 }
 
 /**
- * Virtudes.
+ * Patronazgos: tarjetas compactas y adaptables.
  */
+function renderPatronazgos(novena) {
+    const patronazgos = obtenerRelacionesNovena(novena?.patronages);
+    if (!patronazgos.length) return "";
 
-function renderVirtudes(
-    novena
-) {
+    return `
+        <section class="novena-relations novena-patronages" aria-labelledby="novena-patronages-title">
+            <header class="novena-relations-heading">
+                <span class="novena-relations-kicker" aria-hidden="true">✦</span>
+                <h3 id="novena-patronages-title" class="novena-relations-title">Patronazgos</h3>
+            </header>
+            <div class="novena-patronages-grid">
+                ${patronazgos.map((item, index) => `
+                    <article class="novena-patronage-card" data-reveal="stagger" data-reveal-index="${index}">
+                        <span class="novena-patronage-mark" aria-hidden="true">✧</span>
+                        <span>${escaparHTML(item)}</span>
+                    </article>
+                `).join("")}
+            </div>
+        </section>
+    `;
+}
 
-    return renderListaSeccion(
+/**
+ * Virtudes: etiquetas visuales que aprovechan el ancho disponible.
+ */
+function renderVirtudes(novena) {
+    const virtudes = obtenerRelacionesNovena(novena?.virtues);
+    if (!virtudes.length) return "";
 
-        "Virtudes",
-
-        novena.virtues
-
-    );
-
+    return `
+        <section class="novena-relations novena-virtues" aria-labelledby="novena-virtues-title">
+            <header class="novena-relations-heading">
+                <span class="novena-relations-kicker" aria-hidden="true">✧</span>
+                <h3 id="novena-virtues-title" class="novena-relations-title">Virtudes</h3>
+            </header>
+            <ul class="novena-virtues-list" aria-label="Virtudes destacadas">
+                ${virtudes.map((item, index) => `
+                    <li class="novena-virtue-chip" data-reveal="stagger" data-reveal-index="${index}">
+                        <span class="novena-virtue-dot" aria-hidden="true"></span>
+                        <span>${escaparHTML(item)}</span>
+                    </li>
+                `).join("")}
+            </ul>
+        </section>
+    `;
 }
 
 /**
