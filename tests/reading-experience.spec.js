@@ -82,6 +82,8 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
         await expect(stats.nth(0)).toContainText("Favoritos");
         await expect(stats.nth(1)).toContainText("En curso");
         await expect(stats.nth(2)).toContainText("Completadas");
+        await expect(stats.nth(1)).not.toHaveAttribute("data-route", "progreso");
+        await expect(stats.nth(2)).not.toHaveAttribute("data-route", "progreso");
 
         const columns = await stats.first().evaluate(element =>
             getComputedStyle(element.parentElement).gridTemplateColumns.split(" ").length
