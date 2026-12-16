@@ -1,48 +1,193 @@
 /* ==========================================================
-   AMIGOS DEL CIELO — PATRONAZGOS Y VIRTUDES
-   Presentación editorial, compacta y accesible.
-   El revelado utiliza el IntersectionObserver compartido.
+   AMIGOS DEL CIELO — RELACIONES DE LA NOVENA
+   Lenguaje editorial: listas, jerarquía tipográfica y detalles
+   de libro espiritual. Sin iconos decorativos ni tarjetas.
 ========================================================== */
 
 .novena-page .novena-relations,
-.saint-history-page .novena-relations{margin:1.65rem 0}
+.saint-history-page .novena-relations {
+    margin: 2rem 0 2.15rem;
+}
 
-.novena-relations-heading{display:flex;align-items:center;gap:.65rem;margin:0 0 .9rem}
-.novena-relations-kicker{display:grid;flex:0 0 2rem;width:2rem;height:2rem;place-items:center;border:1px solid rgba(217,182,107,.42);border-radius:50%;background:rgba(217,182,107,.14);color:var(--color-primary);font-size:1rem}
-.novena-relations-title{margin:0;color:var(--color-primary);font-size:1.08rem;font-weight:750;letter-spacing:.01em;line-height:1.3}
+.novena-relations-heading {
+    display: flex;
+    align-items: center;
+    gap: .7rem;
+    margin: 0 0 .8rem;
+}
 
-.novena-patronages-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem}
-.novena-patronage-card{display:flex;align-items:center;gap:.65rem;min-width:0;min-height:3.55rem;padding:.8rem .85rem;border:1px solid rgba(44,74,107,.11);border-radius:16px;background:linear-gradient(145deg,rgba(44,74,107,.055),rgba(217,182,107,.10));color:var(--color-text);font-size:.91rem;font-weight:620;line-height:1.35;overflow-wrap:anywhere;transition:transform 220ms ease,border-color 220ms ease,box-shadow 220ms ease,background-color 220ms ease}
-.novena-patronage-mark{display:grid;flex:0 0 1.8rem;width:1.8rem;height:1.8rem;place-items:center;border-radius:10px;background:rgba(217,182,107,.2);color:var(--color-primary);font-size:1rem}
+.novena-relations-index {
+    flex: 0 0 auto;
+    color: var(--color-secondary, #b99554);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: .78rem;
+    font-weight: 700;
+    letter-spacing: .08em;
+    font-variant-numeric: tabular-nums;
+}
 
-.novena-virtues-list{display:flex;flex-wrap:wrap;gap:.55rem;margin:0;padding:0;list-style:none}
-.novena-virtue-chip{display:inline-flex;align-items:center;gap:.48rem;max-width:100%;min-height:2.35rem;padding:.48rem .82rem;border:1px solid rgba(44,74,107,.12);border-radius:999px;background:rgba(44,74,107,.065);color:var(--color-primary);font-size:.86rem;font-weight:650;line-height:1.25;overflow-wrap:anywhere;transition:transform 200ms ease,background-color 200ms ease,border-color 200ms ease}
-.novena-virtue-dot{flex:0 0 .42rem;width:.42rem;height:.42rem;border-radius:50%;background:var(--color-secondary,#D9B66B);box-shadow:0 0 0 3px rgba(217,182,107,.15)}
+.novena-relations-title {
+    margin: 0;
+    color: var(--color-primary);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.22rem;
+    font-weight: 600;
+    letter-spacing: -.015em;
+    line-height: 1.25;
+}
+
+.novena-relations-rule {
+    flex: 1 1 auto;
+    height: 1px;
+    margin-left: .35rem;
+    background: linear-gradient(
+        90deg,
+        rgba(185, 149, 84, .65),
+        rgba(185, 149, 84, .08)
+    );
+}
+
+.novena-relations-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.novena-patronages-list {
+    border-top: 1px solid rgba(44, 74, 107, .14);
+}
+
+.novena-relation-row {
+    display: grid;
+    grid-template-columns: 2.1rem minmax(0, 1fr);
+    align-items: baseline;
+    gap: .55rem;
+    min-width: 0;
+    padding: .78rem .15rem .82rem 0;
+    border-bottom: 1px solid rgba(44, 74, 107, .13);
+}
+
+.novena-relation-number {
+    color: var(--color-secondary, #b99554);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: .78rem;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: .035em;
+}
+
+.novena-relation-text,
+.novena-virtue-text {
+    color: var(--color-text);
+    font-size: .98rem;
+    font-weight: 500;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.novena-virtues-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 1.4rem;
+    border-top: 1px solid rgba(44, 74, 107, .14);
+}
+
+.novena-virtue-row {
+    display: flex;
+    align-items: baseline;
+    min-width: 0;
+    padding: .72rem .1rem .75rem 0;
+    border-bottom: 1px solid rgba(44, 74, 107, .13);
+}
+
+.novena-virtue-text {
+    color: var(--color-primary);
+    font-size: .94rem;
+    font-weight: 550;
+}
 
 .novena-page .novena-relations [data-reveal="stagger"],
-.saint-history-page .novena-relations [data-reveal="stagger"]{will-change:opacity,transform}
+.saint-history-page .novena-relations [data-reveal="stagger"] {
+    will-change: opacity, transform;
+}
+
 .novena-page .novena-relations [data-reveal="stagger"].adc-reveal-pending,
-.saint-history-page .novena-relations [data-reveal="stagger"].adc-reveal-pending{opacity:0;transform:translate3d(0,16px,0);pointer-events:none}
+.saint-history-page .novena-relations [data-reveal="stagger"].adc-reveal-pending {
+    opacity: 0;
+    transform: translate3d(0, 12px, 0);
+    pointer-events: none;
+}
+
 .novena-page .novena-relations [data-reveal="stagger"].adc-reveal-visible,
-.saint-history-page .novena-relations [data-reveal="stagger"].adc-reveal-visible{animation:adc-relation-reveal 480ms cubic-bezier(.2,.72,.25,1) var(--adc-reveal-delay,0ms) both;pointer-events:auto}
-@keyframes adc-relation-reveal{from{opacity:0;transform:translate3d(0,16px,0) scale(.985)}to{opacity:1;transform:translate3d(0,0,0) scale(1)}}
-
-@media(hover:hover) and (pointer:fine){
- .novena-patronage-card:hover{transform:translateY(-2px);border-color:rgba(44,74,107,.25);box-shadow:0 8px 20px rgba(35,62,88,.09)}
- .novena-virtue-chip:hover{transform:translateY(-1px);border-color:rgba(44,74,107,.24);background:rgba(217,182,107,.16)}
+.saint-history-page .novena-relations [data-reveal="stagger"].adc-reveal-visible {
+    animation: adc-relation-reveal 420ms cubic-bezier(.2, .72, .25, 1) var(--adc-reveal-delay, 0ms) both;
+    pointer-events: auto;
 }
-body.dark .novena-relations-title,body.dark .novena-relations-kicker,body.dark .novena-patronage-mark,body.dark .novena-virtue-chip{color:var(--color-primary-light,#c4d9eb)}
-body.dark .novena-patronage-card{border-color:rgba(190,213,235,.14);background:linear-gradient(145deg,rgba(117,153,184,.13),rgba(217,182,107,.09));color:var(--color-text)}
-body.dark .novena-virtue-chip{border-color:rgba(190,213,235,.16);background:rgba(117,153,184,.13)}
-body.dark .novena-virtue-dot{background:#d9b66b}
 
-@media(max-width:380px){
- .novena-patronages-grid{gap:.55rem}
- .novena-patronage-card{gap:.5rem;min-height:3.25rem;padding:.7rem .62rem;font-size:.84rem}
- .novena-patronage-mark{flex-basis:1.55rem;width:1.55rem;height:1.55rem}
- .novena-virtues-list{gap:.45rem}
- .novena-virtue-chip{min-height:2.2rem;padding:.44rem .7rem;font-size:.82rem}
+@keyframes adc-relation-reveal {
+    from { opacity: 0; transform: translate3d(0, 12px, 0); }
+    to { opacity: 1; transform: translate3d(0, 0, 0); }
 }
-@media(prefers-reduced-motion:reduce){
- .novena-page .novena-relations [data-reveal="stagger"],.saint-history-page .novena-relations [data-reveal="stagger"]{animation:none!important;opacity:1!important;transform:none!important;transition:none!important;pointer-events:auto!important}
+
+body.dark .novena-relations-title,
+body.dark .novena-relation-text,
+body.dark .novena-virtue-text {
+    color: var(--color-text);
+}
+
+body.dark .novena-relations-index,
+body.dark .novena-relation-number {
+    color: #d9b66b;
+}
+
+body.dark .novena-relations-rule {
+    background: linear-gradient(90deg, rgba(217, 182, 107, .58), rgba(217, 182, 107, .08));
+}
+
+body.dark .novena-patronages-list,
+body.dark .novena-virtues-list {
+    border-color: rgba(190, 213, 235, .18);
+}
+
+body.dark .novena-relation-row,
+body.dark .novena-virtue-row {
+    border-color: rgba(190, 213, 235, .15);
+}
+
+@media (max-width: 380px) {
+    .novena-page .novena-relations,
+    .saint-history-page .novena-relations {
+        margin: 1.7rem 0 1.85rem;
+    }
+
+    .novena-relations-title {
+        font-size: 1.15rem;
+    }
+
+    .novena-relation-row {
+        grid-template-columns: 1.8rem minmax(0, 1fr);
+        gap: .45rem;
+        padding-top: .7rem;
+        padding-bottom: .72rem;
+    }
+
+    .novena-virtues-list {
+        column-gap: .9rem;
+    }
+
+    .novena-relation-text,
+    .novena-virtue-text {
+        font-size: .91rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .novena-page .novena-relations [data-reveal="stagger"],
+    .saint-history-page .novena-relations [data-reveal="stagger"] {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+        pointer-events: auto !important;
+    }
 }
