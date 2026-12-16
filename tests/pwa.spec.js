@@ -50,7 +50,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
             expect(scripts.some(script => script.endsWith("/" + asset))).toBe(true);
             expect(serviceWorker).toContain('"./' + asset + '"');
         }
-        expect(serviceWorker).toMatch(/const CACHE_NAME = "amigos-del-cielo-v\\d+";/);
+        expect(serviceWorker).toMatch(/const CACHE_NAME = "amigos-del-cielo-v\d+";/);
     });
 
     test("mantiene URL interna y permite atrás/adelante", async ({ page }) => {
