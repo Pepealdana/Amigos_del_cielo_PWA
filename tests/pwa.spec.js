@@ -15,6 +15,21 @@ async function esperarServiceWorker(page) {
         .toBe(true);
 }
 
+async function expectControlOutsideBottomNav(locator) {
+    await locator.scrollIntoViewIfNeeded();
+    await expect.poll(() => locator.evaluate(button => {
+        const nav = document.querySelector(".bottom-nav");
+        if (!nav) return true;
+        const controlRect = button.getBoundingClientRect();
+        const navRect = nav.getBoundingClientRect();
+        const overlaps = controlRect.right > navRect.left &&
+            controlRect.left < navRect.right &&
+            controlRect.bottom > navRect.top &&
+            controlRect.top < navRect.bottom;
+        return !overlaps;
+    })).toBe(true);
+}
+
 test.describe("Amigos del Cielo — navegación PWA", () => {
 
     test("publica los renderizadores de novena con URLs versionadas y coherentes en el App Shell", async ({ page }) => {
@@ -35,7 +50,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
             expect(scripts.some(script => script.endsWith("/" + asset))).toBe(true);
             expect(serviceWorker).toContain('"./' + asset + '"');
         }
-        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v449";');
+        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v450";');
     });
 
     test("mantiene URL interna y permite atrás/adelante", async ({ page }) => {
@@ -727,6 +742,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
 
         await next.click();
         await expect(page).toHaveURL(/[?&]dia=3(?:&|$)/);
+        await expectControlOutsideBottomNav(previous);
         await previous.click();
         await expect(page).toHaveURL(/[?&]dia=2(?:&|$)/);
 
@@ -752,6 +768,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         const abandon = page.locator(".novena-day-abandon [data-action='abandon-novena']");
         await expect(abandon).toBeVisible();
         await expect(page.locator(".novena-day-navigation")).not.toContainText("Dejar de rezar");
+        await expectControlOutsideBottomNav(abandon);
         await abandon.click();
         await expect(page.getByText(/¿Quieres dejar de rezar esta novena/)).toBeVisible();
         await expect(page.locator('[data-action="confirm-abandon-novena"]')).toBeVisible();
