@@ -33,6 +33,7 @@ async function cargarIndiceBusquedaCatalogo() {
 
         for (const item of contenidos) {
             if (!item?.id) continue;
+            if (item._relacionesNoDisponibles === true) fallidos++;
             try {
                 const asociaciones = obtenerAsociacionesBusquedaBiblioteca(item);
                 indice[item.id] = [...new Set([
