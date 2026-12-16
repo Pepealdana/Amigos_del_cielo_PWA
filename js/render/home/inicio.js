@@ -365,6 +365,12 @@ function renderInicio(catalogo = [], progreso = {}) {
         : [];
 
     if (!principal?.novena) {
+        if (novenasPausadas.length) {
+            return renderEmptyState(
+                "Tus novenas están en pausa",
+                "Puedes retomarlas cuando quieras; conservan los días que ya rezaste."
+            ) + renderNovenasPausadasInicio(novenasPausadas);
+        }
         return renderEmptyState(
             "No hay novenas disponibles",
             "Agrega una novena al catálogo para comenzar."
