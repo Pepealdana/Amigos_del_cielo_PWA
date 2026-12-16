@@ -9,7 +9,7 @@ self.addEventListener("message", event => {
    SERVICE WORKER
 ========================================== */
 
-const CACHE_NAME = "amigos-del-cielo-v439";
+const CACHE_NAME = "amigos-del-cielo-v440";
 
 const APP_SHELL = [
     "./",
@@ -40,6 +40,7 @@ const APP_SHELL = [
     "./css/23-configuracion-header-armonizados.css?v=6",
     "./css/24-pulido-microinteracciones.css?v=2",
     "./css/25-scroll-reveal.css?v=2",
+    "./css/26-mi-camino-redesign.css?v=2",
     "./js/services/headerMotion.js?v=426",
     "./js/services/scrollReveal.js?v=2",
     "./assets/images/ambientes/amanecer-camino.png",
