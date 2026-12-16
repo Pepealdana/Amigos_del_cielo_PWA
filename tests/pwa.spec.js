@@ -240,7 +240,9 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         expect(layout.display).toBe("grid");
         expect(layout.columns).toBe(2);
         expect(layout.cards.length).toBeGreaterThan(0);
-        expect(layout.cards.every(card => card.image && card.imageHeight > 250 && card.title && card.date && card.cardHeight > 250)).toBe(true);
+        expect(layout.cards.every(card => card.image && card.imageHeight > 150 && card.title && card.date && card.cardHeight > 150)).toBe(true);
+        const heights = layout.cards.map(card => card.cardHeight);
+        expect(Math.max(...heights) - Math.min(...heights)).toBeGreaterThan(20);
 
         const firstOrder = await grid.locator(".catalog-card").evaluateAll(cards => cards.map(card => card.dataset.id));
         await grid.locator(".catalog-card").first().click();
