@@ -1974,8 +1974,9 @@ function manejarClicksPWA(evento) {
         }
 
         if (tipo === "pause-novena" && id) {
-            pausarNovena(id);
-            mostrarProgreso();
+            if (pausarNovena(id)) {
+                mostrarInicio();
+            }
             return;
         }
 
