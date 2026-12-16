@@ -214,6 +214,42 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         await expect(page.locator("#view .novena-page, .catalog-profile-image")).toBeVisible();
     });
 
+    test("Santos muestra una galería fotográfica editorial con fecha integrada y orden estable", async ({ page }) => {
+        await page.setViewportSize({ width: 390, height: 844 });
+        await page.goto("/?ruta=santos");
+        const grid = page.locator(".catalog-page--santos .catalog-grid");
+        await expect(grid).toBeVisible();
+        const layout = await grid.evaluate(element => {
+            const cards = [...element.querySelectorAll(".catalog-card")].slice(0, 6);
+            return {
+                display: getComputedStyle(element).display,
+                columns: getComputedStyle(element).gridTemplateColumns.split(" ").length,
+                cards: cards.map(card => {
+                    const image = card.querySelector(".catalog-card-image");
+                    const title = card.querySelector(".catalog-card-body strong");
+                    const date = card.querySelector(".catalog-card-body small");
+                    const rect = card.getBoundingClientRect();
+                    return { image: Boolean(image && image.getAttribute("src")),
+                        imageHeight: image?.getBoundingClientRect().height || 0,
+                        title: title?.textContent.trim() || "",
+                        date: date?.textContent.trim() || "",
+                        cardHeight: rect.height };
+                })
+            };
+        });
+        expect(layout.display).toBe("grid");
+        expect(layout.columns).toBe(2);
+        expect(layout.cards.length).toBeGreaterThan(0);
+        expect(layout.cards.every(card => card.image && card.imageHeight > 250 && card.title && card.date && card.cardHeight > 250)).toBe(true);
+
+        const firstOrder = await grid.locator(".catalog-card").evaluateAll(cards => cards.map(card => card.dataset.id));
+        await grid.locator(".catalog-card").first().click();
+        await page.goBack();
+        await expect(grid).toBeVisible();
+        const returnedOrder = await grid.locator(".catalog-card").evaluateAll(cards => cards.map(card => card.dataset.id));
+        expect(returnedOrder).toEqual(firstOrder);
+    });
+
     test("el índice de búsqueda incluye virtudes, patronazgos e intenciones de los JSON fuente", async ({ page }) => {
         await page.goto("/?ruta=todos");
         const resultado = await page.evaluate(async () => {
