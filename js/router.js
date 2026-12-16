@@ -152,7 +152,7 @@ const router = {
 
             case "progreso":
 
-                mostrarProgreso();
+                mostrarCamino();
 
                 break;
 
