@@ -166,6 +166,58 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         await expect(card.getByRole("button", { name: "Pausar" })).toBeVisible();
     });
 
+    test("la búsqueda de Biblioteca encuentra palabras clave y meses sin perder categorías", async ({ page }) => {
+        await page.goto("/?ruta=todos");
+        const input = page.locator("#catalog-search-input");
+        await input.fill("reina paz");
+        await page.locator("#catalog-search-form button[type=submit]").click();
+        const results = page.locator(".catalog-card");
+        await expect(results).toHaveCount(1);
+        await expect(results.first()).toContainText("Nuestra Señora Reina de la Paz");
+
+        await input.fill("noviembre");
+        await page.locator("#catalog-search-form button[type=submit]").click();
+        await expect.poll(() => results.count()).toBeGreaterThan(0);
+        const meses = await results.evaluateAll(cards => cards.map(card => card.dataset.searchMonth));
+        expect(meses.length).toBeGreaterThan(0);
+        expect(meses.every(mes => mes === "noviembre")).toBe(true);
+
+        await page.locator('.catalog-section-nav [data-route="santos"]').click();
+        await expect(page.locator("#catalog-search-input")).toHaveValue("noviembre");
+        await expect(page.locator(".catalog-section-chip.active")).toContainText("Santos");
+    });
+
+    test("Biblioteca presenta un mosaico fotográfico adaptable y conserva el acceso a las fichas", async ({ page }) => {
+        await page.setViewportSize({ width: 390, height: 844 });
+        await page.goto("/?ruta=santos");
+        const grid = page.locator(".catalog-grid");
+        await expect(grid).toBeVisible();
+        const layout = await grid.evaluate(element => ({
+            columns: getComputedStyle(element).columnCount,
+            cards: [...element.querySelectorAll(".catalog-card")].slice(0, 4).map(card => {
+                const image = card.querySelector(".catalog-card-image");
+                return {
+                    imageVisible: Boolean(image && image.getAttribute("src")),
+                    imageWidth: image?.getBoundingClientRect().width || 0,
+                    title: card.querySelector("strong")?.textContent?.trim() || "",
+                    date: card.querySelector("small")?.textContent?.trim() || ""
+                };
+            })
+        }));
+        expect(layout.columns).toBe("2");
+        expect(layout.cards.length).toBeGreaterThan(0);
+        expect(layout.cards.every(card => card.imageVisible && card.imageWidth > 0 && card.title && card.date)).toBe(true);
+        await grid.locator(".catalog-card").first().click();
+        await expect(page.locator(".novena-page, .profile-page, .saint-profile")).toBeVisible();
+    });
+
+    test("el lector de novena no repite el aviso de preferencias guardadas", async ({ page }) => {
+        await page.goto("/?ruta=dia&novena=san-jose&dia=1");
+        await expect(page.locator(".adc-reader-toolbar")).toBeVisible();
+        await expect(page.locator(".adc-reader-help")).toHaveCount(0);
+        await expect(page.getByText("Tus preferencias y tu última novena se guardan en este dispositivo.")).toHaveCount(0);
+    });
+
     test("genera y valida una copia de seguridad local", async ({ page }) => {
         await page.goto("/");
         const resultado = await page.evaluate(() => {
