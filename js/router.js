@@ -42,6 +42,12 @@ const router = {
 
     ) {
 
+        // Guardar la posición de lectura antes de actualizar la URL o sustituir
+        // el contenido. El servicio decide si la ruta actual es una lectura.
+        if (typeof window !== "undefined") {
+            window.ADCReadingExperience?.beforeNavigate?.();
+        }
+
         const rutaNormalizada =
             RUTAS_VALIDAS.has(ruta)
                 ? ruta

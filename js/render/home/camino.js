@@ -69,11 +69,12 @@ function renderCamino(
         new Date(obtenerFechaUltimaCompletacion(b)).getTime() -
         new Date(obtenerFechaUltimaCompletacion(a)).getTime();
 
-    const amigosDelCielo = resolverCompletados(catalogos.santos)
-        .sort(ordenarPorUltimaCompletacion);
-
-    const beatosDelCamino = resolverCompletados(catalogos.beatos)
-        .sort(ordenarPorUltimaCompletacion);
+    // Santos y beatos comparten una sola colección para evitar dividir
+    // el recorrido espiritual en dos listados distintos.
+    const santosYBeatos = [
+        ...resolverCompletados(catalogos.santos),
+        ...resolverCompletados(catalogos.beatos)
+    ].sort(ordenarPorUltimaCompletacion);
 
     const jardinDeMaria = resolverCompletados(catalogos.maria)
         .sort(ordenarPorUltimaCompletacion);
@@ -142,8 +143,7 @@ function renderCamino(
     };
 
     const coleccionesHTML = [
-        renderCaminoCollection(amigosDelCielo, "santos", "Mis santos", "Santos con quienes has caminado.", "santos", "Explorar santos"),
-        renderCaminoCollection(beatosDelCamino, "beatos", "Mis beatos", "Beatos que han acompañado tu oración.", "beatos", "Explorar beatos"),
+        renderCaminoCollection(santosYBeatos, "santos-beatos", "Mis santos y beatos", "Santos y beatos con quienes has caminado.", "santos", "Explorar santos"),
         renderCaminoCollection(jardinDeMaria, "maria", "Jardín de María", "Advocaciones marianas que ya forman parte de tu camino.", "maria", "Conocer a María"),
         renderCaminoCollection(misDevociones, "devociones", "Mis devociones", "Devociones cuyas novenas ya has recorrido.", "devociones", "Explorar devociones")
     ].join("");
@@ -329,52 +329,44 @@ function renderCamino(
             ${historialHTML}
 
             <section class="camino-prayer-hub" aria-labelledby="camino-prayer-hub-title">
-                <div class="camino-section-intro">
+                <div class="camino-section-intro camino-section-intro-compact">
                     <div>
                         <p class="camino-section-eyebrow">Tu recorrido</p>
                         <h3 id="camino-prayer-hub-title">Mi vida de oración</h3>
                     </div>
-                    <p>Lo que has guardado y las novenas que puedes retomar, reunidos en un mismo lugar.</p>
+                    <p>Tus favoritos y tu avance, de un vistazo.</p>
                 </div>
-
                 <div class="camino-prayer-grid">
                     <article class="camino-prayer-card camino-prayer-favorites">
-                        <div class="camino-prayer-card-top">
-                            <span class="camino-prayer-symbol" aria-hidden="true">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-                                    <path d="M20.8 8.8c0 5.2-8.8 10.2-8.8 10.2S3.2 14 3.2 8.8A4.6 4.6 0 0 1 12 6.4a4.6 4.6 0 0 1 8.8 2.4Z"/>
-                                </svg>
-                            </span>
-                            <span class="camino-prayer-number">${Array.isArray(favoritos) ? favoritos.length : 0}</span>
-                        </div>
+                        <span class="camino-prayer-symbol" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M20.8 8.8c0 5.2-8.8 10.2-8.8 10.2S3.2 14 3.2 8.8A4.6 4.6 0 0 1 12 6.4a4.6 4.6 0 0 1 8.8 2.4Z"/>
+                            </svg>
+                        </span>
                         <div class="camino-prayer-card-copy">
                             <h4>Mis favoritos</h4>
-                            <p>Contenidos que has guardado para volver a ellos en otro momento.</p>
+                            <strong class="camino-prayer-compact-number">${Array.isArray(favoritos) ? favoritos.length : 0}</strong>
                         </div>
                         <button class="camino-prayer-action" type="button" data-route="favoritas">
                             Ver favoritos <span aria-hidden="true">→</span>
                         </button>
                     </article>
-
                     <article class="camino-prayer-card camino-prayer-progress">
-                        <div class="camino-prayer-card-top">
-                            <span class="camino-prayer-symbol" aria-hidden="true">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-                                    <circle cx="12" cy="12" r="8.5"/>
-                                    <path d="M12 7v5l3.2 2"/>
-                                </svg>
-                            </span>
-                            <span class="camino-prayer-number camino-prayer-number-word">Novenas</span>
-                        </div>
+                        <span class="camino-prayer-symbol" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="8.5"/>
+                                <path d="M12 7v5l3.2 2"/>
+                            </svg>
+                        </span>
                         <div class="camino-prayer-card-copy">
                             <h4>Mi progreso</h4>
-                            <div class="camino-prayer-stats">
+                            <div class="camino-prayer-stats camino-prayer-stats-compact">
                                 <span><strong>${novenasEnCurso}</strong><small>En curso</small></span>
                                 <span><strong>${novenasCompletadas}</strong><small>Completadas</small></span>
                             </div>
                         </div>
                         <button class="camino-prayer-action" type="button" data-route="progreso">
-                            Retomar mi camino <span aria-hidden="true">→</span>
+                            Ver progreso <span aria-hidden="true">→</span>
                         </button>
                     </article>
                 </div>
@@ -384,49 +376,19 @@ function renderCamino(
 
             ${coleccionesHTML}
 
-            <section class="camino-explorer library-discover" aria-labelledby="camino-explorer-title">
-
-                <div class="camino-explorer-inner">
-                    <div class="camino-explorer-hero">
-                    <div>
-                        <p class="library-kicker">Conoce un camino</p>
-                        <h3 id="camino-explorer-title">¿Qué quieres aprender de un santo?</h3>
-                        <p>
-                            La santidad no se queda en una idea. Se descubre en decisiones,
-                            gestos y formas concretas de amar a Dios y a los demás.
-                        </p>
-                    </div>
+            <section class="camino-explorer camino-discover-mini" aria-labelledby="camino-explorer-title">
+                <div class="camino-discover-mini-copy">
+                    <p class="camino-section-eyebrow">Un paso más en tu camino</p>
+                    <h3 id="camino-explorer-title">Descubre una virtud para vivir hoy</h3>
+                    <p>Encuentra santos y testimonios que pueden inspirarte.</p>
                 </div>
-
-                <div class="library-discover-modes" aria-label="Formas de explorar">
-                    <button
-                        class="library-discover-mode ${state.bibliotecaExplorador?.modo === "intencion" ? "is-active" : ""}"
-                        type="button"
-                        data-action="library-explorer-mode"
-                        data-mode="intencion"
-                        aria-pressed="${state.bibliotecaExplorador?.modo === "intencion"}">
-                        <span>
-                            <strong>Desde lo que estoy viviendo</strong>
-                            <small>Encuentra testimonios relacionados con una situación.</small>
-                        </span>
-                    </button>
-
-                    <button
-                        class="library-discover-mode ${state.bibliotecaExplorador?.modo === "virtud" ? "is-active" : ""}"
-                        type="button"
-                        data-action="library-explorer-mode"
-                        data-mode="virtud"
-                        aria-pressed="${state.bibliotecaExplorador?.modo === "virtud"}">
-                        <span>
-                            <strong>Desde una virtud</strong>
-                            <small>Elige una virtud y descubre cómo la vivieron otros.</small>
-                        </span>
-                    </button>
+                <div class="camino-discover-mini-actions" aria-label="Formas de descubrir historias">
+                    <button type="button" data-action="library-explorer-mode" data-mode="virtud"
+                        aria-pressed="${state.bibliotecaExplorador?.modo === "virtud"}">Por virtud</button>
+                    <button type="button" data-action="library-explorer-mode" data-mode="intencion"
+                        aria-pressed="${state.bibliotecaExplorador?.modo === "intencion"}">Según lo que vivo</button>
                 </div>
-
-                    ${renderExploradorBiblioteca()}
-                </div>
-
+                ${state.bibliotecaExplorador?.modo ? renderExploradorBiblioteca() : ""}
             </section>
 
 

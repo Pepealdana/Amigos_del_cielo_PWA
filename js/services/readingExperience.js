@@ -11,33 +11,15 @@
         scale: 1,
         prayerMode: false,
         lastReading: null,
-        positions: {}
     };
 
     let preferences = readPreferences();
-    let activeReadingKey = null;
-    let restorePending = false;
-    let lastPositionSaveAt = 0;
-    let lastKnownScrollY = 0;
-    let restoreObserver = null;
     let observer = null;
 
     function readPreferences() {
         try {
             const stored = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
             const scale = Number(stored.scale);
-            const rawPositions = stored.positions && typeof stored.positions === "object"
-                ? stored.positions
-                : {};
-            const positions = {};
-
-            Object.entries(rawPositions).forEach(([key, value]) => {
-                const position = Number(value);
-                if (key.length <= 180 && Number.isFinite(position) && position >= 0 && position <= 10000000) {
-                    positions[key] = Math.round(position);
-                }
-            });
-
             const last = stored.lastReading && typeof stored.lastReading === "object"
                 ? stored.lastReading
                 : null;
@@ -65,10 +47,9 @@
                         updatedAt: typeof last.updatedAt === "string" ? last.updatedAt : null
                     }
                     : null,
-                positions
             };
         } catch {
-            return { ...DEFAULTS, positions: {} };
+            return { ...DEFAULTS };
         }
     }
 
@@ -98,24 +79,6 @@
         return { id, day, key: id + ":" + day };
     }
 
-    function savePosition(options = {}) {
-        if (!activeReadingKey) return;
-
-        // Durante pagehide/beforeunload algunos navegadores reajustan scrollY
-        // mientras desmontan el documento. En esos eventos se conserva la última
-        // posición observada por el listener de scroll, no ese valor transitorio.
-        const currentPosition = Number(window.scrollY);
-        const useLastKnown = options.useLastKnown === true;
-        const position = Math.max(0, Math.round(
-            useLastKnown && Number.isFinite(lastKnownScrollY)
-                ? lastKnownScrollY
-                : Number.isFinite(currentPosition) ? currentPosition : lastKnownScrollY
-        ));
-        lastKnownScrollY = position;
-        preferences.positions[activeReadingKey] = position;
-        persist();
-    }
-
     function rememberReading(reading) {
         if (!reading) return;
         const title = document.querySelector("#view .home h2, #view .home h1")?.textContent?.trim();
@@ -126,64 +89,6 @@
             updatedAt: new Date().toISOString()
         };
         persist();
-    }
-
-    function restorePosition(reading) {
-        const position = Number(preferences.positions[reading.key]);
-        if (!Number.isFinite(position) || position < 1) return;
-
-        restorePending = true;
-        let frames = 0;
-        let finished = false;
-
-        const finish = () => {
-            if (finished) return;
-            finished = true;
-            restoreObserver?.disconnect();
-            restoreObserver = null;
-
-            const maximum = Math.max(
-                0,
-                document.documentElement.scrollHeight - window.innerHeight
-            );
-            const destination = Math.min(position, maximum);
-            window.scrollTo({ top: destination, behavior: "auto" });
-            lastKnownScrollY = destination;
-            restorePending = false;
-        };
-
-        const attemptRestore = () => {
-            if (finished) return;
-            frames += 1;
-
-            const maximum = Math.max(
-                0,
-                document.documentElement.scrollHeight - window.innerHeight
-            );
-
-            // Espera a que el contenido permita llegar a la posición guardada.
-            // El límite evita dejar la restauración pendiente indefinidamente.
-            if (maximum >= position || frames >= 180) {
-                finish();
-                return;
-            }
-
-            requestAnimationFrame(attemptRestore);
-        };
-
-        if ("ResizeObserver" in window) {
-            restoreObserver?.disconnect();
-            restoreObserver = new ResizeObserver(() => {
-                const maximum = Math.max(
-                    0,
-                    document.documentElement.scrollHeight - window.innerHeight
-                );
-                if (maximum >= position) finish();
-            });
-            restoreObserver.observe(document.documentElement);
-        }
-
-        requestAnimationFrame(attemptRestore);
     }
 
     function createReaderButton(action, text, label, pressed) {
@@ -202,10 +107,7 @@
         const home = document.querySelector("#view .home");
         if (!home) return;
 
-        // La clave debe actualizarse aunque el toolbar ya exista en la vista.
-        activeReadingKey = reading.key;
         if (home.querySelector("[data-adc-reader-toolbar]")) return;
-        lastKnownScrollY = Math.max(0, Math.round(window.scrollY));
 
         const wrapper = document.createElement("div");
         wrapper.dataset.adcReaderToolbar = "true";
@@ -239,7 +141,7 @@
         const help = document.createElement("p");
         help.className = "adc-reader-help";
         help.setAttribute("aria-live", "polite");
-        help.textContent = "Tus preferencias y la posición de lectura se guardan en este dispositivo.";
+        help.textContent = "Tus preferencias y tu última novena se guardan en este dispositivo.";
 
         toolbar.append(main, help);
         wrapper.appendChild(toolbar);
@@ -247,7 +149,6 @@
 
         rememberReading(reading);
         applyPreferences();
-        restorePosition(reading);
     }
 
     function createSettingsRow(title, description, action, buttonText, pressed) {
@@ -338,11 +239,8 @@
     function refreshView() {
         const reading = routeReading();
         if (reading) {
-            if (activeReadingKey && activeReadingKey !== reading.key) savePosition();
             addReaderToolbar(reading);
         } else {
-            if (activeReadingKey) savePosition();
-            activeReadingKey = null;
             addSettingsPanel();
             addRecentReading();
             applyPreferences();
@@ -415,51 +313,20 @@
         }
     });
 
-    window.addEventListener("scroll", () => {
-        if (!activeReadingKey || restorePending) return;
-
-        // Registrar cada posición observada evita perder el último desplazamiento
-        // si pagehide ocurre antes del siguiente guardado limitado por tiempo.
-        lastKnownScrollY = Math.max(0, Math.round(window.scrollY));
-
-        const now = Date.now();
-        if (now - lastPositionSaveAt < 250) return;
-        lastPositionSaveAt = now;
-        savePosition();
-    }, { passive: true });
-
-    window.addEventListener("pagehide", () => savePosition({ useLastKnown: true }));
-    window.addEventListener("beforeunload", () => savePosition({ useLastKnown: true }));
-    document.addEventListener("visibilitychange", () => {
-        if (document.visibilityState === "hidden") savePosition({ useLastKnown: true });
-    });
-
-    // Guardar antes de que el router reemplace el contenido y el navegador
-    // ajuste el scroll por el cambio de altura del documento.
-    function protectRouterNavigation() {
-        if (!window.router || typeof window.router.ir !== "function" ||
-            window.router.ir.__adcReadingPositionGuard) return;
-
-        const originalNavigate = window.router.ir.bind(window.router);
-        const guardedNavigate = function (...args) {
-            if (activeReadingKey) {
-                // Guardar antes de que el router cambie la vista y liberar la clave.
-                // El MutationObserver de refreshView() se ejecuta después del render;
-                // si conserva la clave, puede sobrescribir la posición correcta con
-                // el scroll reajustado por el nuevo contenido (por ejemplo, 2 px).
-                savePosition();
-                activeReadingKey = null;
-            }
-            return originalNavigate(...args);
-        };
-        guardedNavigate.__adcReadingPositionGuard = true;
-        window.router.ir = guardedNavigate;
+    // La continuidad se conserva por novena y día, no por píxeles de scroll.
+    // Así el navegador puede gestionar el desplazamiento de forma nativa.
+    function saveBeforeNavigation() {
+        const reading = routeReading();
+        if (reading) rememberReading(reading);
     }
+
+    window.ADCReadingExperience = Object.freeze({
+        beforeNavigate: saveBeforeNavigation
+    });
 
     function start() {
         applyPreferences();
         refreshView();
-        protectRouterNavigation();
         const view = document.getElementById("view");
         if (!view || !("MutationObserver" in window)) return;
         observer = new MutationObserver(() => refreshView());
