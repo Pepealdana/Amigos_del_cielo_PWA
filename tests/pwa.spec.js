@@ -168,14 +168,13 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
 
     test("la búsqueda de Biblioteca encuentra palabras clave y meses sin perder categorías", async ({ page }) => {
         await page.goto("/?ruta=todos");
-        const input = page.locator("#catalog-search-input");
-        await input.fill("reina paz");
+        await page.locator("#catalog-search-input").fill("reina paz");
         await page.locator("#catalog-search-form button[type=submit]").click();
         const results = page.locator(".catalog-card");
         await expect(results).toHaveCount(1);
         await expect(results.first()).toContainText("Nuestra Señora Reina de la Paz");
 
-        await input.fill("noviembre");
+        await page.locator("#catalog-search-input").fill("noviembre");
         await page.locator("#catalog-search-form button[type=submit]").click();
         await expect.poll(() => results.count()).toBeGreaterThan(0);
         const meses = await results.evaluateAll(cards => cards.map(card => card.dataset.searchMonth));
