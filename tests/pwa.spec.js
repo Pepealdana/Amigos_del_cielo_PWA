@@ -281,6 +281,16 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         await expect(firstCard).toBeVisible();
         await firstCard.click();
 
+        const identity = page.locator(".novena-page .novena-identity");
+        await expect(identity.locator(".novena-identity-name")).toBeVisible();
+        await expect(identity.locator(".novena-identity-feast time")).toBeVisible();
+        await expect(identity).not.toContainText("📅");
+        await expect(page.locator(".novena-page .novena-intro-text")).toBeVisible();
+        const status = identity.locator(".novena-identity-status");
+        if (await status.count()) {
+            await expect(status).toContainText(/Próximo inicio|Novena en curso/);
+        }
+
         const patronages = page.locator(".novena-page .novena-patronages");
         const virtues = page.locator(".novena-page .novena-virtues");
         await expect(patronages).toBeVisible();
