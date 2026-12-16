@@ -35,7 +35,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
             expect(scripts.some(script => script.endsWith("/" + asset))).toBe(true);
             expect(serviceWorker).toContain('"./' + asset + '"');
         }
-        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v447";');
+        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v448";');
     });
 
     test("mantiene URL interna y permite atrás/adelante", async ({ page }) => {
@@ -696,6 +696,65 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         await expect(menu).toHaveAttribute("aria-hidden", "true");
         await expect(trigger).toHaveAttribute("aria-expanded", "false");
         await expect(trigger).toBeFocused();
+    });
+
+
+    test("la portada agrupa acciones y conserva los identificadores funcionales", async ({ page }) => {
+        await page.goto("/?ruta=santos");
+        const firstCard = page.locator(".catalog-page--santos .catalog-card").first();
+        await expect(firstCard).toBeVisible();
+        await firstCard.click();
+
+        const actions = page.locator(".novena-page .novena-actions--editorial");
+        await expect(actions.locator('[data-action="start-novena"]')).toBeVisible();
+        await expect(actions.locator('[data-route="historia"]')).toBeVisible();
+        await expect(actions.locator('[data-action="favorite-novena"]')).toBeVisible();
+        await expect(actions.locator('[data-action="share-novena"]')).toBeVisible();
+        await expect(actions.locator(".novena-actions-tools button")).toHaveCount(3);
+        await expect(actions.locator(".novena-actions-danger")).toHaveCount(0);
+
+        await actions.locator('[data-action="start-novena"]').click();
+        await expect(page).toHaveURL(/[?&]ruta=dia/);
+        await expect(page.locator(".novena-day-navigation")).toBeVisible();
+    });
+
+    test("la navegación diaria conserva límites y permite avanzar y retroceder", async ({ page }) => {
+        await page.goto("/?ruta=dia&novena=san-jose&dia=2");
+        const previous = page.locator('.novena-day-navigation [data-action="previous-day"]');
+        const next = page.locator('.novena-day-navigation [data-action="next-day"]');
+        await expect(previous).toBeEnabled();
+        await expect(next).toBeEnabled();
+
+        await next.click();
+        await expect(page).toHaveURL(/[?&]dia=3(?:&|$)/);
+        await previous.click();
+        await expect(page).toHaveURL(/[?&]dia=2(?:&|$)/);
+
+        await page.goto("/?ruta=dia&novena=san-jose&dia=1");
+        await expect(page.locator('.novena-day-navigation [data-action="previous-day"]')).toBeDisabled();
+        await page.goto("/?ruta=dia&novena=san-jose&dia=9");
+        await expect(page.locator('.novena-day-navigation [data-action="next-day"]')).toBeDisabled();
+    });
+
+    test("dejar de rezar está separado de la navegación diaria y pide confirmación", async ({ page }) => {
+        await page.addInitScript(() => {
+            localStorage.setItem("adc-progress", JSON.stringify({
+                "san-jose": {
+                    dia: 2, diaInicio: 1, diasVisitados: [1],
+                    iniciada: true, completada: false, pausada: false,
+                    fechaInicio: "2026-12-01T12:00:00.000Z",
+                    fecha: "2026-12-02T12:00:00.000Z",
+                    historialCompletaciones: []
+                }
+            }));
+        });
+        await page.goto("/?ruta=dia&novena=san-jose&dia=2");
+        const abandon = page.locator(".novena-day-abandon [data-action='abandon-novena']");
+        await expect(abandon).toBeVisible();
+        await expect(page.locator(".novena-day-navigation")).not.toContainText("Dejar de rezar");
+        await abandon.click();
+        await expect(page.getByText(/¿Quieres dejar de rezar esta novena/)).toBeVisible();
+        await expect(page.locator('[data-action="confirm-abandon-novena"]')).toBeVisible();
     });
 
     test("la navegación inferior mantiene una sola sección principal activa", async ({ page }) => {
