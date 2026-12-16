@@ -308,6 +308,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
             Boolean(String(state.novenaActual?.description || "").trim())
         );
         if (hasDescription) {
+            await intro.scrollIntoViewIfNeeded();
             await expect(intro).toBeVisible();
             await expect(intro.locator(".novena-intro-text")).not.toBeEmpty();
         } else {
