@@ -172,7 +172,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         await page.locator("#catalog-search-form button[type=submit]").click();
         const results = page.locator(".catalog-card");
         await expect(results.filter({ hasText: "Nuestra Señora Reina de la Paz" })).toHaveCount(1);
-        await expect(results.count()).resolves.toBeGreaterThan(0);
+        await expect(results.first()).toBeVisible();
 
         await page.locator("#catalog-search-input").fill("esperanza");
         await page.locator("#catalog-search-form button[type=submit]").click();
