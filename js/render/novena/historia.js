@@ -98,19 +98,10 @@ function renderHistoria(novena) {
 
             <div class="divider"></div>
 
-            ${renderPatronazgos(
+            ${renderPatronazgos(novena)}
 
-                novena
+            ${renderVirtudes(novena)}
 
-            )}
-
-            <div class="divider"></div>
-
-            ${renderVirtudes(
-
-                novena
-
-            )}
 
             <div class="button-group">
 
