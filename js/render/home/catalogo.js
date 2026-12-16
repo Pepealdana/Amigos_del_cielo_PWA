@@ -737,6 +737,7 @@ function renderTarjetaCatalogoV2(item, seccion, indice = 0) {
     return `
         <button
             class="catalog-card"
+            data-id="${escaparHTML(item.id)}"
             data-reveal="stagger" data-reveal-index="${indice}"
             data-search-month="${escaparHTML(mesAtributo)}"
             type="button"
