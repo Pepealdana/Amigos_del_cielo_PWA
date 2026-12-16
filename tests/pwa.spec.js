@@ -273,7 +273,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         expect(returnedOrder).toEqual(firstOrder);
     });
 
-    test("la portada y la historia comparten el diseño de patronazgos y virtudes con revelado progresivo", async ({ page }) => {
+    test("la portada y la historia comparten el diseño editorial de patronazgos y virtudes", async ({ page }) => {
         await page.setViewportSize({ width: 390, height: 844 });
         await page.goto("/?ruta=santos");
         const firstCard = page.locator(".catalog-page--santos .catalog-card").first();
@@ -284,19 +284,19 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         const virtues = page.locator(".novena-page .novena-virtues");
         await expect(patronages).toBeVisible();
         await expect(virtues).toBeVisible();
-        await expect(patronages.locator(".novena-patronage-card").first()).toBeVisible();
-        await expect(virtues.locator(".novena-virtue-chip").first()).toBeVisible();
+        await expect(patronages.locator(".novena-relation-row").first()).toBeVisible();
+        await expect(virtues.locator(".novena-virtue-row").first()).toBeVisible();
 
         const structure = await page.evaluate(() => ({
-            patronageItems: document.querySelectorAll(".novena-page .novena-patronage-card").length,
-            virtueItems: document.querySelectorAll(".novena-page .novena-virtue-chip").length,
-            legacyLists: document.querySelectorAll(".novena-page .novena-relations .list").length,
+            patronageItems: document.querySelectorAll(".novena-page .novena-relation-row").length,
+            virtueItems: document.querySelectorAll(".novena-page .novena-virtue-row").length,
+            legacyCards: document.querySelectorAll(".novena-page .novena-patronage-card, .novena-page .novena-virtue-chip").length,\n            decorativeMarks: document.querySelectorAll(".novena-page .novena-relations-kicker, .novena-page .novena-patronage-mark, .novena-page .novena-virtue-dot").length,
             revealTargets: document.querySelectorAll(".novena-page [data-reveal='stagger']").length,
             horizontalOverflow: document.documentElement.scrollWidth > window.innerWidth
         }));
         expect(structure.patronageItems).toBeGreaterThan(0);
         expect(structure.virtueItems).toBeGreaterThan(0);
-        expect(structure.legacyLists).toBe(0);
+        expect(structure.legacyCards).toBe(0);\n        expect(structure.decorativeMarks).toBe(0);
         expect(structure.revealTargets).toBeGreaterThan(0);
         expect(structure.horizontalOverflow).toBe(false);
 
