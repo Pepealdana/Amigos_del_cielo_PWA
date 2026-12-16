@@ -39,7 +39,7 @@ function obtenerTextoBusquedaCatalogo(item) {
 
 function coincideBusquedaCatalogo(item, consulta) {
     const tokens = normalizarTextoBusqueda(consulta)
-        .split(/\\s+/)
+        .split(/\s+/)
         .filter(Boolean);
     if (!tokens.length) return true;
 
