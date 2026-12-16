@@ -44,7 +44,8 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
 
         for (const asset of [
             "js/render/novena/componentes.js?v=446",
-            "js/render/novena/portada.js?v=446",
+            "js/render/novena/portada.js?v=447",
+            "js/render/novena/dia.js?v=391",
             "js/render/novena/historia.js?v=445"
         ]) {
             expect(scripts.some(script => script.endsWith("/" + asset))).toBe(true);
