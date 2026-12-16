@@ -277,6 +277,30 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         expect(registro.pausada).toBe(false);
     });
 
+    test("cancelar la pausa mantiene la novena activa y su avance intacto", async ({ page }) => {
+        await page.addInitScript(() => {
+            localStorage.setItem("adc-progress", JSON.stringify({
+                "san-jose": {
+                    dia: 3, diaInicio: 1, diasVisitados: [1, 2],
+                    iniciada: true, completada: false, pausada: false,
+                    fechaInicio: "2026-12-01T12:00:00.000Z",
+                    fecha: "2026-12-03T12:00:00.000Z",
+                    historialCompletaciones: []
+                }
+            }));
+        });
+        await page.goto("/");
+        const activa = page.locator(".continue-card").filter({ hasText: "San José" });
+        await activa.getByRole("button", { name: "Pausar" }).click();
+        await expect(page.getByRole("heading", { name: "Pausar novena" })).toBeVisible();
+        await page.getByRole("button", { name: "Seguir rezando" }).click();
+        await expect(activa).toBeVisible();
+        const registro = await page.evaluate(() => JSON.parse(localStorage.getItem("adc-progress"))["san-jose"]);
+        expect(registro.pausada).toBe(false);
+        expect(registro.diasVisitados).toEqual([1, 2]);
+        await expect(page.locator(".paused-continue-card")).toHaveCount(0);
+    });
+
     test("Inicio permite pausar y reanudar sin perder los días rezados", async ({ page }) => {
         await page.addInitScript(() => {
             localStorage.setItem("adc-progress", JSON.stringify({
@@ -292,6 +316,9 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         await expect(pausada).toContainText("siguiente: día 4 de 9");
         await expect(pausada.getByRole("button", { name: "Reanudar" })).toBeVisible();
         await activa.getByRole("button", { name: "Pausar" }).click();
+        await expect(page.getByRole("heading", { name: "Pausar novena" })).toBeVisible();
+        await expect(page.getByText(/Tu avance y los días que ya rezaste quedarán guardados/)).toBeVisible();
+        await page.getByRole("button", { name: "Sí, pausar novena" }).click();
         await expect(page.locator(".paused-continue-card").filter({ hasText: "San José" })).toBeVisible();
         let registro = await page.evaluate(() => JSON.parse(localStorage.getItem("adc-progress"))["san-jose"]);
         expect(registro.diasVisitados).toEqual([1, 2]);

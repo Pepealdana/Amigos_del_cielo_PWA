@@ -1138,6 +1138,41 @@ function reiniciarYComenzarNovena(id) {
     });
 }
 
+function solicitarPausaNovena(id) {
+    if (!id) return;
+
+    const novena = buscarNovenaPorId(state.catalogo, id);
+    const estado = obtenerEstadoProgresoNovena(id);
+
+    if (!novena || !estado.iniciada || estado.completada || estado.pausada) {
+        return;
+    }
+
+    const contenido = `
+        <p>¿Deseas pausar la novena de <strong>${escaparHTML(novena.name)}</strong>?</p>
+        <p>Tu avance y los días que ya rezaste quedarán guardados. Podrás reanudarla cuando quieras desde la sección «En pausa» de Inicio.</p>
+        <div class="button-group modal-action-group">
+            <button class="btn btn-primary" type="button"
+                data-action="confirm-pause-novena" data-id="${escaparHTML(id)}">
+                Sí, pausar novena
+            </button>
+        </div>
+    `;
+
+    mostrarModal("Pausar novena", contenido, "Seguir rezando");
+}
+
+function confirmarPausaNovena(id) {
+    if (!id) return;
+
+    const pausada = pausarNovena(id);
+    cerrarModal();
+
+    if (pausada) {
+        mostrarInicio();
+    }
+}
+
 function solicitarAbandonoNovena(id) {
     if (!id) {
         return;
@@ -1974,9 +2009,12 @@ function manejarClicksPWA(evento) {
         }
 
         if (tipo === "pause-novena" && id) {
-            if (pausarNovena(id)) {
-                mostrarInicio();
-            }
+            solicitarPausaNovena(id);
+            return;
+        }
+
+        if (tipo === "confirm-pause-novena" && id) {
+            confirmarPausaNovena(id);
             return;
         }
 
