@@ -252,6 +252,50 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         expect(returnedOrder).toEqual(firstOrder);
     });
 
+    test("la portada y la historia comparten el diseño de patronazgos y virtudes con revelado progresivo", async ({ page }) => {
+        await page.setViewportSize({ width: 390, height: 844 });
+        await page.goto("/?ruta=santos");
+        const firstCard = page.locator(".catalog-page--santos .catalog-card").first();
+        await expect(firstCard).toBeVisible();
+        await firstCard.click();
+
+        const patronages = page.locator(".novena-page .novena-patronages");
+        const virtues = page.locator(".novena-page .novena-virtues");
+        await expect(patronages).toBeVisible();
+        await expect(virtues).toBeVisible();
+        await expect(patronages.locator(".novena-patronage-card").first()).toBeVisible();
+        await expect(virtues.locator(".novena-virtue-chip").first()).toBeVisible();
+
+        const structure = await page.evaluate(() => ({
+            patronageItems: document.querySelectorAll(".novena-page .novena-patronage-card").length,
+            virtueItems: document.querySelectorAll(".novena-page .novena-virtue-chip").length,
+            legacyLists: document.querySelectorAll(".novena-page .novena-relations .list").length,
+            revealTargets: document.querySelectorAll(".novena-page [data-reveal='stagger']").length,
+            horizontalOverflow: document.documentElement.scrollWidth > window.innerWidth
+        }));
+        expect(structure.patronageItems).toBeGreaterThan(0);
+        expect(structure.virtueItems).toBeGreaterThan(0);
+        expect(structure.legacyLists).toBe(0);
+        expect(structure.revealTargets).toBeGreaterThan(0);
+        expect(structure.horizontalOverflow).toBe(false);
+
+        await page.locator('.novena-page [data-route="historia"]').click();
+        await expect(page.locator(".saint-history-page .novena-patronages")).toBeVisible();
+        await expect(page.locator(".saint-history-page .novena-virtues")).toBeVisible();
+    });
+
+    test("las relaciones de novena permanecen visibles cuando el dispositivo solicita movimiento reducido", async ({ page }) => {
+        await page.emulateMedia({ reducedMotion: "reduce" });
+        await page.goto("/?ruta=santos");
+        await page.locator(".catalog-page--santos .catalog-card").first().click();
+
+        const items = page.locator(".novena-page [data-reveal='stagger']");
+        await expect(items.first()).toBeVisible();
+        await expect.poll(() => items.first().evaluate(element =>
+            getComputedStyle(element).opacity
+        )).toBe("1");
+    });
+
     test("el índice de búsqueda incluye virtudes, patronazgos e intenciones de los JSON fuente", async ({ page }) => {
         await page.goto("/?ruta=todos");
         const resultado = await page.evaluate(async () => {
