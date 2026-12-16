@@ -46,7 +46,7 @@ async function cargarIndiceBusquedaCatalogo() {
             while (pendientes.length) {
                 const item = pendientes.shift();
                 try {
-                    const ruta = "./" + item.sourceFile.replace(/^\\.\\//, "");
+                    const ruta = "./" + item.sourceFile.replace(/^\.\//, "");
                     const response = await fetch(ruta, { cache: "default" });
                     if (!response.ok) throw new Error("HTTP " + response.status);
                     indice[item.id] = extraerTerminos(await response.json());
