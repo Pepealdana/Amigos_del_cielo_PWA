@@ -14,7 +14,6 @@
     };
 
     let preferences = readPreferences();
-    let activeReadingKey = null;
     let observer = null;
 
     function readPreferences() {
@@ -108,8 +107,6 @@
         const home = document.querySelector("#view .home");
         if (!home) return;
 
-        // La clave debe actualizarse aunque el toolbar ya exista en la vista.
-        activeReadingKey = reading.key;
         if (home.querySelector("[data-adc-reader-toolbar]")) return;
 
         const wrapper = document.createElement("div");
@@ -144,7 +141,7 @@
         const help = document.createElement("p");
         help.className = "adc-reader-help";
         help.setAttribute("aria-live", "polite");
-        help.textContent = "Tus preferencias y la posición de lectura se guardan en este dispositivo.";
+        help.textContent = "Tus preferencias y tu última novena se guardan en este dispositivo.";
 
         toolbar.append(main, help);
         wrapper.appendChild(toolbar);
@@ -242,10 +239,8 @@
     function refreshView() {
         const reading = routeReading();
         if (reading) {
-            activeReadingKey = reading.key;
             addReaderToolbar(reading);
         } else {
-            activeReadingKey = null;
             addSettingsPanel();
             addRecentReading();
             applyPreferences();
