@@ -28,14 +28,14 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         );
 
         for (const asset of [
-            "js/render/novena/componentes.js?v=445",
-            "js/render/novena/portada.js?v=445",
+            "js/render/novena/componentes.js?v=446",
+            "js/render/novena/portada.js?v=446",
             "js/render/novena/historia.js?v=445"
         ]) {
             expect(scripts.some(script => script.endsWith("/" + asset))).toBe(true);
             expect(serviceWorker).toContain('"./' + asset + '"');
         }
-        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v445";');
+        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v447";');
     });
 
     test("mantiene URL interna y permite atrás/adelante", async ({ page }) => {
@@ -268,35 +268,48 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         const firstOrder = await grid.locator(".catalog-card").evaluateAll(cards => cards.map(card => card.dataset.id));
         await grid.locator(".catalog-card").first().click();
         await page.goBack();
+        await expect(page).toHaveURL(/(?:[?&])ruta=santos(?:&|$)/);
         await expect(grid).toBeVisible();
         const returnedOrder = await grid.locator(".catalog-card").evaluateAll(cards => cards.map(card => card.dataset.id));
         expect(returnedOrder).toEqual(firstOrder);
     });
 
-    test("la portada y la historia comparten el diseño de patronazgos y virtudes con revelado progresivo", async ({ page }) => {
+    test("la portada y la historia comparten el diseño editorial de patronazgos y virtudes", async ({ page }) => {
         await page.setViewportSize({ width: 390, height: 844 });
         await page.goto("/?ruta=santos");
         const firstCard = page.locator(".catalog-page--santos .catalog-card").first();
         await expect(firstCard).toBeVisible();
         await firstCard.click();
 
+        const identity = page.locator(".novena-page .novena-identity");
+        await expect(identity.locator(".novena-identity-name")).toBeVisible();
+        await expect(identity.locator(".novena-identity-feast time")).toBeVisible();
+        await expect(identity).not.toContainText("📅");
+        await expect(page.locator(".novena-page .novena-intro-text")).toBeVisible();
+        const status = identity.locator(".novena-identity-status");
+        if (await status.count()) {
+            await expect(status).toContainText(/Próximo inicio|Novena en curso/);
+        }
+
         const patronages = page.locator(".novena-page .novena-patronages");
         const virtues = page.locator(".novena-page .novena-virtues");
         await expect(patronages).toBeVisible();
         await expect(virtues).toBeVisible();
-        await expect(patronages.locator(".novena-patronage-card").first()).toBeVisible();
-        await expect(virtues.locator(".novena-virtue-chip").first()).toBeVisible();
+        await expect(patronages.locator(".novena-relation-row").first()).toBeVisible();
+        await expect(virtues.locator(".novena-virtue-row").first()).toBeVisible();
 
         const structure = await page.evaluate(() => ({
-            patronageItems: document.querySelectorAll(".novena-page .novena-patronage-card").length,
-            virtueItems: document.querySelectorAll(".novena-page .novena-virtue-chip").length,
-            legacyLists: document.querySelectorAll(".novena-page .novena-relations .list").length,
+            patronageItems: document.querySelectorAll(".novena-page .novena-relation-row").length,
+            virtueItems: document.querySelectorAll(".novena-page .novena-virtue-row").length,
+            legacyCards: document.querySelectorAll(".novena-page .novena-patronage-card, .novena-page .novena-virtue-chip").length,
+            decorativeMarks: document.querySelectorAll(".novena-page .novena-relations-kicker, .novena-page .novena-patronage-mark, .novena-page .novena-virtue-dot").length,
             revealTargets: document.querySelectorAll(".novena-page [data-reveal='stagger']").length,
             horizontalOverflow: document.documentElement.scrollWidth > window.innerWidth
         }));
         expect(structure.patronageItems).toBeGreaterThan(0);
         expect(structure.virtueItems).toBeGreaterThan(0);
-        expect(structure.legacyLists).toBe(0);
+        expect(structure.legacyCards).toBe(0);
+        expect(structure.decorativeMarks).toBe(0);
         expect(structure.revealTargets).toBeGreaterThan(0);
         expect(structure.horizontalOverflow).toBe(false);
 
