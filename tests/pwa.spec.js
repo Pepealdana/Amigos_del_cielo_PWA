@@ -282,6 +282,9 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
 
         const firstOrder = await grid.locator(".catalog-card").evaluateAll(cards => cards.map(card => card.dataset.id));
         await grid.locator(".catalog-card").first().click();
+        // abrirNovena carga el JSON de forma asíncrona antes de insertar la ruta en el historial.
+        await expect(page).toHaveURL(/[?&]ruta=portada(?:&|$)/);
+        await expect(page.locator(".novena-page")).toBeVisible();
         await page.goBack();
         await expect(page).toHaveURL(/(?:[?&])ruta=santos(?:&|$)/);
         await expect(grid).toBeVisible();
@@ -300,7 +303,16 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         await expect(identity.locator(".novena-identity-name")).toBeVisible();
         await expect(identity.locator(".novena-identity-feast time")).toBeVisible();
         await expect(identity).not.toContainText("📅");
-        await expect(page.locator(".novena-page .novena-intro-text")).toBeVisible();
+        const intro = page.locator(".novena-page .novena-intro");
+        const hasDescription = await page.evaluate(() =>
+            Boolean(String(state.novenaActual?.description || "").trim())
+        );
+        if (hasDescription) {
+            await expect(intro).toBeVisible();
+            await expect(intro.locator(".novena-intro-text")).not.toBeEmpty();
+        } else {
+            await expect(intro).toHaveCount(0);
+        }
         const status = identity.locator(".novena-identity-status");
         if (await status.count()) {
             await expect(status).toContainText(/Próximo inicio|Novena en curso/);
