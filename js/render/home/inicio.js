@@ -324,11 +324,17 @@ function renderInicio(catalogo = [], progreso = {}) {
     const principal =
         obtenerContenidoPrincipalInicio(catalogo, progreso);
 
-    const continuidad =
+    const continuidadEncontrada =
         obtenerProgresoPrincipal(
             catalogo,
             progreso
         );
+
+    // Una novena pausada se administra en su propio bloque para evitar
+    // duplicarla como recomendación principal de continuidad.
+    const continuidad = continuidadEncontrada?.estado?.pausada
+        ? null
+        : continuidadEncontrada;
 
     const novenasConProgreso = typeof obtenerNovenasEnCurso === "function"
         ? obtenerNovenasEnCurso(catalogo)
