@@ -228,6 +228,12 @@ body.dark .novena-day-page .novena-day-abandon .btn {
 }
 
 
+/* Reserva recorrido real al final de la pantalla para que el contenido
+   pueda subir por encima de la navegación inferior fija. */
+.novena-day-page {
+    padding-bottom: calc(6rem + env(safe-area-inset-bottom));
+}
+
 /* Los controles deben desplazarse a una zona realmente pulsable.
    scroll-margin en el contenedor no protege sus botones hijos. */
 .novena-day-navigation .novena-day-control,
