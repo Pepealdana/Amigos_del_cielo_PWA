@@ -28,14 +28,14 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         );
 
         for (const asset of [
-            "js/render/novena/componentes.js?v=445",
-            "js/render/novena/portada.js?v=445",
+            "js/render/novena/componentes.js?v=446",
+            "js/render/novena/portada.js?v=446",
             "js/render/novena/historia.js?v=445"
         ]) {
             expect(scripts.some(script => script.endsWith("/" + asset))).toBe(true);
             expect(serviceWorker).toContain('"./' + asset + '"');
         }
-        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v445";');
+        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v447";');
     });
 
     test("mantiene URL interna y permite atrás/adelante", async ({ page }) => {
@@ -268,6 +268,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         const firstOrder = await grid.locator(".catalog-card").evaluateAll(cards => cards.map(card => card.dataset.id));
         await grid.locator(".catalog-card").first().click();
         await page.goBack();
+        await expect(page).toHaveURL(/(?:[?&])ruta=santos(?:&|$)/);
         await expect(grid).toBeVisible();
         const returnedOrder = await grid.locator(".catalog-card").evaluateAll(cards => cards.map(card => card.dataset.id));
         expect(returnedOrder).toEqual(firstOrder);
