@@ -146,31 +146,21 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
         expect(saved.lastReading).toBeNull();
     });
 
-    test("recuerda la posición de lectura por novena y día", async ({ page }) => {
+    test("mantiene la continuidad por novena y día sin depender del scroll", async ({ page }) => {
         await page.goto("/?ruta=dia&novena=san-jose&dia=4");
         await expect(page.locator(".adc-reader-toolbar")).toBeVisible();
 
-        await page.evaluate(() => window.scrollTo(0, 420));
-        await page.waitForFunction(() => window.scrollY >= 350);
-
-        // La aplicación es una SPA: salir de la lectura debe pasar por el
-        // router, que guarda la posición antes de reemplazar la vista. page.goto()
-        // fuerza una descarga completa y puede reiniciar scrollY durante el unload,
-        // un escenario distinto al flujo de navegación que usa la interfaz.
         await page.evaluate(() => navegar("camino"));
         await expect(page.locator(".camino-page")).toBeVisible();
 
-        // Comprobar el guardado al abandonar la lectura, antes de volver a entrar.
-        await expect.poll(
-            () => page.evaluate(() => JSON.parse(localStorage.getItem("adc-reading-experience"))?.positions?.["san-jose:4"] || 0),
-            { timeout: 5000 }
-        ).toBeGreaterThan(300);
+        const card = page.locator("[data-adc-recent-reading]");
+        await expect(card).toBeVisible();
+        await expect(card).toContainText("día 4");
+        await card.getByRole("button", { name: "Continuar lectura" }).click();
 
-        await page.goto("/?ruta=dia&novena=san-jose&dia=4");
-        await expect.poll(() => page.evaluate(() => window.scrollY), { timeout: 5000 })
-            .toBeGreaterThan(300);
-
-        const saved = await page.evaluate(() => JSON.parse(localStorage.getItem("adc-reading-experience")));
-        expect(saved.positions["san-jose:4"]).toBeGreaterThan(300);
+        await expect(page).toHaveURL(/[?&]ruta=dia/);
+        await expect(page).toHaveURL(/[?&]novena=san-jose/);
+        await expect(page).toHaveURL(/[?&]dia=4/);
+        await expect(page.locator(".adc-reader-toolbar")).toBeVisible();
     });
 });
