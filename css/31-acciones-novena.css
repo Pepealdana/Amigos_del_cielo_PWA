@@ -226,3 +226,11 @@ body.dark .novena-day-page .novena-day-abandon .btn {
         transform: none;
     }
 }
+
+
+/* Los controles deben desplazarse a una zona realmente pulsable.
+   scroll-margin en el contenedor no protege sus botones hijos. */
+.novena-day-navigation .novena-day-control,
+.novena-day-page .novena-day-abandon .btn {
+    scroll-margin-block: 2rem calc(76px + env(safe-area-inset-bottom) + 1rem);
+}
