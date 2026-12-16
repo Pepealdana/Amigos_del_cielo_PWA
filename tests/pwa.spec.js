@@ -17,6 +17,27 @@ async function esperarServiceWorker(page) {
 
 test.describe("Amigos del Cielo — navegación PWA", () => {
 
+    test("publica los renderizadores de novena con URLs versionadas y coherentes en el App Shell", async ({ page }) => {
+        await page.goto("/");
+
+        const scripts = await page.locator("script[src]").evaluateAll(elements =>
+            elements.map(element => new URL(element.src).pathname + new URL(element.src).search)
+        );
+        const serviceWorker = await page.evaluate(async () =>
+            fetch("./service-worker.js").then(response => response.text())
+        );
+
+        for (const asset of [
+            "js/render/novena/componentes.js?v=445",
+            "js/render/novena/portada.js?v=445",
+            "js/render/novena/historia.js?v=445"
+        ]) {
+            expect(scripts).toContain("/" + asset);
+            expect(serviceWorker).toContain('"./' + asset + '"');
+        }
+n        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v445";');
+    });
+
     test("mantiene URL interna y permite atrás/adelante", async ({ page }) => {
         await page.goto("/?ruta=biblioteca");
 
