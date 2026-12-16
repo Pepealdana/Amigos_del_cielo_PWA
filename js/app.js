@@ -369,7 +369,6 @@ function registrarEventos() {
     registrarEvento("menu-devociones", () => navegarDesdeMenu("devociones"));
     registrarEvento("menu-rosario", () => navegarDesdeMenu("rosario"));
     registrarEvento("menu-favoritas", () => navegarDesdeMenu("favoritas"));
-    registrarEvento("menu-progreso", () => navegarDesdeMenu("progreso"));
 
     ["novenas", "seguimiento", "comunidad", "aplicacion"].forEach(grupo => {
         registrarEvento("menu-toggle-" + grupo, () => alternarGrupoMenu(grupo));
@@ -1246,30 +1245,6 @@ function mostrarCamino() {
             state.favoritos,
             state.patronoAnual
         )
-    );
-
-}
-
-function mostrarProgreso() {
-
-    cerrarMenu();
-
-    actualizarTituloPagina(
-
-        "Mi progreso"
-
-    );
-
-    renderizar(
-
-        renderProgreso(
-
-            state.catalogo,
-
-            state.progreso
-
-        )
-
     );
 
 }
