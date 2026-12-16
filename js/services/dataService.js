@@ -15,67 +15,66 @@ let catalogosV2Cargados = false;
 const novenasCargadas = new Map();
 let indiceBusquedaCatalogoPromise = null;
 
-/** Construye el índice semántico desde los JSON fuente al realizar la primera búsqueda. */
+/**
+ * Construye el índice semántico reutilizando las relaciones reales de Mi Camino.
+ * Solo incorpora etiquetas y palabras cuando el puntuador compartido reconoce
+ * esa relación para el contenido.
+ */
 async function cargarIndiceBusquedaCatalogo() {
-    // El índice puede invocarse desde una búsqueda o desde pruebas antes
-    // de que la ruta haya inicializado los catálogos V2.
     await cargarCatalogosV2();
     if (state.indiceBusquedaCatalogo?.completo) return state.indiceBusquedaCatalogo;
     if (indiceBusquedaCatalogoPromise) return indiceBusquedaCatalogoPromise;
+
     indiceBusquedaCatalogoPromise = (async () => {
-        const catalogos = state.catalogosV2 || {};
-        const items = ["santos", "beatos", "maria", "devociones"]
-            .flatMap(clave => Array.isArray(catalogos[clave]) ? catalogos[clave] : [])
-            .filter(item => item?.status === "published" && item?.id && item?.sourceFile);
+        const contenidos = await cargarContenidoBibliotecaCompleto();
         const indice = {};
-        const pendientes = [...items];
+        const asociacionesPorId = {};
         let fallidos = 0;
-        const extraerTerminos = datos => {
-            const terminos = [datos?.subtitle, datos?.description,
-                ...(Array.isArray(datos?.virtues) ? datos.virtues : []),
-                ...(Array.isArray(datos?.patronages) ? datos.patronages : []),
-                ...(Array.isArray(datos?.keywords) ? datos.keywords : []),
-                ...(Array.isArray(datos?.searchTerms) ? datos.searchTerms : []),
-                ...(Array.isArray(datos?.tags) ? datos.tags : []),
-                ...(Array.isArray(datos?.intentions) ? datos.intentions : []),
-                ...(Array.isArray(datos?.days) ? datos.days.flatMap(dia => [
-                    dia?.theme, dia?.virtue, dia?.title, dia?.intention?.text,
-                    dia?.reflection, dia?.action
-                ]) : [])];
-            return [...new Set(terminos.filter(valor => typeof valor === "string" && valor.trim())
-                .map(valor => valor.trim()))].join(" ");
-        };
-        const trabajador = async () => {
-            while (pendientes.length) {
-                const item = pendientes.shift();
-                try {
-                    const ruta = "./" + item.sourceFile.replace(/^\.\//, "");
-                    const response = await fetch(ruta, { cache: "default" });
-                    if (!response.ok) throw new Error("HTTP " + response.status);
-                    indice[item.id] = extraerTerminos(await response.json());
-                } catch (error) {
-                    fallidos++;
-                    console.warn("No se pudo indexar la ficha " + item.id, error);
-                }
+
+        for (const item of contenidos) {
+            if (!item?.id) continue;
+            try {
+                const asociaciones = obtenerAsociacionesBusquedaBiblioteca(item);
+                indice[item.id] = [...new Set([
+                    obtenerTextoContenidoBiblioteca(item),
+                    obtenerTextoDiasBiblioteca(item),
+                    ...asociaciones.flatMap(asociacion => [
+                        asociacion.label,
+                        ...asociacion.keywords
+                    ])
+                ].filter(valor => typeof valor === "string" && valor.trim())
+                    .map(valor => valor.trim()))].join(" ");
+                asociacionesPorId[item.id] = asociaciones;
+            } catch (error) {
+                fallidos++;
+                console.warn("No se pudo indexar las relaciones de " + item.id, error);
             }
-        };
-        const concurrencia = Math.min(8, pendientes.length);
-        await Promise.all(Array.from({ length: concurrencia }, () => trabajador()));
-        for (const item of items) {
+        }
+
+        for (const item of contenidos) {
             const terminos = indice[item.id] || "";
             item.searchIndex = terminos;
             const maestro = (state.catalogo || []).find(entry => entry.id === item.id);
             if (maestro) maestro.searchIndex = terminos;
+            const catalogoV2 = buscarContenidoCatalogoV2(item.id);
+            if (catalogoV2) catalogoV2.searchIndex = terminos;
         }
-        const resultado = { completo: fallidos === 0, indexados: Object.keys(indice).length,
-            total: items.length, fallidos, termsById: indice };
+
+        const resultado = {
+            completo: fallidos === 0,
+            indexados: Object.keys(indice).length,
+            total: contenidos.length,
+            fallidos,
+            termsById: indice,
+            associationsById: asociacionesPorId
+        };
         state.indiceBusquedaCatalogo = resultado;
         if (fallidos) indiceBusquedaCatalogoPromise = null;
         return resultado;
     })();
+
     return indiceBusquedaCatalogoPromise;
 }
-
 
 async function cargarCatalogosV2() {
 
