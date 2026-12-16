@@ -1655,6 +1655,10 @@ function mostrarDia(
 
     );
 
+    // Cada día es una nueva pantalla de lectura: evita conservar el scroll
+    // del botón anterior bajo la barra inferior fija tras sustituir el DOM.
+    window.requestAnimationFrame(() => window.scrollTo(0, 0));
+
     if (
         actualizarURL &&
         state.novenaActual?.id

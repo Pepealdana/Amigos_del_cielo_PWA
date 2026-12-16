@@ -76,9 +76,11 @@ function renderPortadaNovena(novena) {
 
             ${renderIdentidadNovena(novena, mensajeCalendario)}
 
-            <section class="novena-intro" aria-label="Presentación de la novena" data-reveal="stagger">
-                <p class="novena-intro-text">${escaparHTML(novena.description || "")}</p>
-            </section>
+            ${String(novena.description || "").trim() ? `
+                <section class="novena-intro" aria-label="Presentación de la novena" data-reveal="stagger">
+                    <p class="novena-intro-text">${escaparHTML(String(novena.description || "").trim())}</p>
+                </section>
+            ` : ""}
 
             ${novena.quote?.text ? `
 
@@ -110,12 +112,12 @@ function renderPortadaNovena(novena) {
             ${renderVirtudes(novena)}
 
 
-            <div class="novena-actions">
+            <div class="novena-actions novena-actions--editorial">
 
                 <div class="novena-actions-primary">
 
                     <button
-                        class="btn btn-primary"
+                        class="btn btn-primary novena-action novena-action--start"
                         type="button"
                         data-action="start-novena">
 
@@ -132,11 +134,11 @@ function renderPortadaNovena(novena) {
                 </div>
 
                 <div
-                    class="novena-actions-secondary"
-                    aria-label="Acciones adicionales">
+                    class="novena-actions-secondary novena-actions-tools"
+                    aria-label="Otras acciones de la novena">
 
                     <button
-                        class="btn btn-outline"
+                        class="btn btn-outline novena-action novena-action--history"
                         type="button"
                         data-route="historia">
 
@@ -145,7 +147,7 @@ function renderPortadaNovena(novena) {
                     </button>
 
                     <button
-                        class="btn btn-secondary"
+                        class="btn btn-secondary novena-action novena-action--favorite"
                         type="button"
                         data-action="favorite-novena"
                         data-id="${escaparHTML(novena.id)}">
@@ -157,7 +159,7 @@ function renderPortadaNovena(novena) {
                     </button>
 
                     <button
-                        class="btn btn-secondary"
+                        class="btn btn-secondary novena-action novena-action--share"
                         type="button"
                         data-action="share-novena">
 
@@ -165,19 +167,21 @@ function renderPortadaNovena(novena) {
 
                     </button>
 
-                    ${puedeAbandonar ? `
+
+
+                </div>
+
+                ${puedeAbandonar ? `
+                    <div class="novena-actions-danger">
                         <button
-                            class="btn btn-outline"
+                            class="btn btn-outline novena-action novena-action--abandon"
                             type="button"
                             data-action="abandon-novena"
                             data-id="${escaparHTML(novena.id)}">
-
                             Dejar de rezar
-
                         </button>
-                    ` : ""}
-
-                </div>
+                    </div>
+                ` : ""}
 
             </div>
 

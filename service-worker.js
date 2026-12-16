@@ -9,7 +9,7 @@ self.addEventListener("message", event => {
    SERVICE WORKER
 ========================================== */
 
-const CACHE_NAME = "amigos-del-cielo-v447";
+const CACHE_NAME = "amigos-del-cielo-v452";
 
 const APP_SHELL = [
     "./",
@@ -45,6 +45,7 @@ const APP_SHELL = [
     "./css/28-biblioteca-mosaico.css?v=1",
     "./css/29-santos-galeria.css?v=1",
     "./css/30-patronazgos-virtudes.css?v=2",
+    "./css/31-acciones-novena.css?v=4",
     "./js/services/headerMotion.js?v=426",
     "./js/services/scrollReveal.js?v=2",
     "./assets/images/ambientes/amanecer-camino.png",
@@ -209,9 +210,9 @@ const APP_SHELL = [
     "./js/render/shared/modal.js",
     "./js/render/shared/oracion.js",
     "./js/render/novena/componentes.js?v=446",
-    "./js/render/novena/portada.js?v=446",
+    "./js/render/novena/portada.js?v=447",
     "./js/render/novena/historia.js?v=445",
-    "./js/render/novena/dia.js?v=390",
+    "./js/render/novena/dia.js?v=391",
     "./js/render/novena/oraciones.js",
     "./js/render/novena/intenciones.js",
     "./js/render/novena/agradecimiento.js",
@@ -225,7 +226,7 @@ const APP_SHELL = [
     "./js/render/home/participa.js",
     "./js/render/home/acerca.js",
     "./js/router.js",
-    "./js/app.js?v=339",
+    "./js/app.js?v=340",
     "./assets/branding/isotipo-amigos-del-cielo.webp?v=285",
     "./assets/images/santos/beata_clara_fey.webp",
     "./assets/images/santos/beata_chiara_luce_badano.webp",

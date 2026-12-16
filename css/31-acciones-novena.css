@@ -1,0 +1,242 @@
+/* ==========================================================
+   ACCIONES DE NOVENA — IDENTIDAD EDITORIAL
+   Alcance deliberadamente limitado a portada y lectura diaria.
+========================================================== */
+
+.novena-page .novena-actions--editorial {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+    width: 100%;
+    margin: 2rem 0 1.25rem;
+}
+
+.novena-actions--editorial .novena-actions-primary,
+.novena-actions--editorial .novena-actions-tools,
+.novena-actions--editorial .novena-actions-danger {
+    width: 100%;
+    min-width: 0;
+}
+
+.novena-actions--editorial .novena-action,
+.novena-day-navigation .novena-day-control {
+    min-width: 0;
+    min-height: 52px;
+    border-radius: 16px;
+    font: inherit;
+    font-weight: 700;
+    letter-spacing: .01em;
+    transition:
+        transform .18s ease,
+        box-shadow .18s ease,
+        background-color .18s ease,
+        border-color .18s ease,
+        color .18s ease;
+}
+
+.novena-actions--editorial .novena-action--start {
+    display: flex;
+    width: 100%;
+    min-height: 58px;
+    align-items: center;
+    justify-content: center;
+    padding: .95rem 1.25rem;
+    border: 1px solid var(--color-primary, #2C4A6B);
+    border-radius: 18px;
+    background: var(--color-primary, #2C4A6B);
+    color: #fff;
+    box-shadow: 0 8px 20px rgba(44, 74, 107, .18);
+    font-size: 1rem;
+}
+
+.novena-actions--editorial .novena-actions-tools {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: .65rem;
+}
+
+.novena-actions--editorial .novena-actions-tools .novena-action {
+    display: flex;
+    min-height: 54px;
+    align-items: center;
+    justify-content: center;
+    padding: .7rem .45rem;
+    border: 1px solid var(--color-border, rgba(44, 74, 107, .16));
+    border-radius: 15px;
+    background: var(--color-surface, #fff);
+    color: var(--color-primary, #2C4A6B);
+    box-shadow: 0 2px 8px rgba(28, 45, 65, .05);
+    font-size: .86rem;
+    line-height: 1.25;
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+.novena-actions--editorial .novena-actions-tools .novena-action--favorite {
+    border-color: rgba(217, 182, 107, .55);
+    background: rgba(217, 182, 107, .10);
+}
+
+.novena-actions--editorial .novena-actions-danger {
+    display: flex;
+    justify-content: center;
+    padding-top: .2rem;
+}
+
+.novena-actions--editorial .novena-action--abandon {
+    min-height: 44px;
+    padding: .55rem 1rem;
+    border: 1px solid transparent;
+    background: transparent;
+    color: var(--color-text-light, #667085);
+    box-shadow: none;
+    font-size: .86rem;
+    font-weight: 600;
+}
+
+.novena-actions--editorial .novena-action:disabled,
+.novena-day-navigation .novena-day-control:disabled {
+    cursor: not-allowed;
+    opacity: .42;
+    transform: none;
+    box-shadow: none;
+}
+
+.novena-day-page .novena-day-navigation {
+    /* Evita que la barra inferior fija tape los controles al desplazarlos a la vista. */
+    scroll-margin-block: 2rem 8rem;
+    display: grid;
+    grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
+    gap: .75rem;
+    width: 100%;
+    margin: 1.5rem 0 7rem;
+}
+
+.novena-day-navigation .novena-day-control {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .55rem;
+    padding: .85rem 1rem;
+    font-size: .95rem;
+}
+
+.novena-day-navigation .novena-day-control--previous {
+    border: 1px solid var(--color-border, rgba(44, 74, 107, .2));
+    background: var(--color-surface, #fff);
+    color: var(--color-primary, #2C4A6B);
+}
+
+.novena-day-navigation .novena-day-control--next {
+    border: 1px solid var(--color-primary, #2C4A6B);
+    background: var(--color-primary, #2C4A6B);
+    color: #fff;
+    box-shadow: 0 6px 16px rgba(44, 74, 107, .16);
+}
+
+.novena-day-page .novena-day-abandon {
+    display: flex;
+    justify-content: center;
+    margin: .75rem 0 8rem;
+    scroll-margin-block: 2rem 8rem;
+}
+
+.novena-day-page .novena-day-abandon .btn {
+    min-height: 44px;
+    border-color: transparent;
+    background: transparent;
+    color: var(--color-text-light, #667085);
+    font-size: .86rem;
+    box-shadow: none;
+}
+
+.novena-actions--editorial .novena-action:focus-visible,
+.novena-day-navigation .novena-day-control:focus-visible {
+    outline: 3px solid var(--color-secondary, #7FB2D6);
+    outline-offset: 3px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .novena-actions--editorial .novena-action:not(:disabled):hover,
+    .novena-day-navigation .novena-day-control:not(:disabled):hover {
+        transform: translateY(-2px);
+    }
+
+    .novena-actions--editorial .novena-action--start:hover,
+    .novena-day-navigation .novena-day-control--next:not(:disabled):hover {
+        box-shadow: 0 11px 24px rgba(44, 74, 107, .22);
+    }
+
+    .novena-actions--editorial .novena-actions-tools .novena-action:not(:disabled):hover,
+    .novena-day-navigation .novena-day-control--previous:not(:disabled):hover {
+        border-color: var(--color-secondary, #7FB2D6);
+        background: rgba(127, 178, 214, .10);
+    }
+}
+
+body.dark .novena-actions--editorial .novena-actions-tools .novena-action,
+body.dark .novena-day-navigation .novena-day-control--previous {
+    border-color: var(--color-border, #4B5563);
+    background: var(--color-surface, #1F2937);
+    color: var(--color-text, #F3F4F6);
+}
+
+body.dark .novena-actions--editorial .novena-action--favorite {
+    border-color: rgba(230, 197, 122, .38);
+    background: rgba(230, 197, 122, .10);
+    color: #E6C57A;
+}
+
+body.dark .novena-actions--editorial .novena-action--abandon,
+body.dark .novena-day-page .novena-day-abandon .btn {
+    color: var(--color-text-light, #AEB8C5);
+}
+
+@media (max-width: 380px) {
+    .novena-actions--editorial .novena-actions-tools {
+        gap: .4rem;
+    }
+
+    .novena-actions--editorial .novena-actions-tools .novena-action {
+        min-height: 50px;
+        padding-inline: .25rem;
+        font-size: .78rem;
+    }
+
+    .novena-day-page .novena-day-navigation {
+        grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+        gap: .5rem;
+    }
+
+    .novena-day-navigation .novena-day-control {
+        gap: .3rem;
+        padding-inline: .55rem;
+        font-size: .86rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .novena-actions--editorial .novena-action,
+    .novena-day-navigation .novena-day-control {
+        transition: none;
+    }
+
+    .novena-actions--editorial .novena-action:not(:disabled):hover,
+    .novena-day-navigation .novena-day-control:not(:disabled):hover {
+        transform: none;
+    }
+}
+
+
+/* Reserva recorrido real al final de la pantalla para que el contenido
+   pueda subir por encima de la navegación inferior fija. */
+.novena-day-page {
+    padding-bottom: calc(6rem + env(safe-area-inset-bottom));
+}
+
+/* Los controles deben desplazarse a una zona realmente pulsable.
+   scroll-margin en el contenedor no protege sus botones hijos. */
+.novena-day-navigation .novena-day-control,
+.novena-day-page .novena-day-abandon .btn {
+    scroll-margin-block: 2rem calc(76px + env(safe-area-inset-bottom) + 1rem);
+}
