@@ -3,6 +3,50 @@
    Amigos del Cielo
 ========================================== */
 
+const MESES_BUSQUEDA_CATALOGO = [
+    "", "enero", "febrero", "marzo", "abril", "mayo", "junio",
+    "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"
+];
+
+function obtenerTextoBusquedaCatalogo(item) {
+    const feast = item?.feast || {};
+    const mes = Number(feast.month);
+    const mesTexto = Number.isInteger(mes) && mes >= 1 && mes <= 12
+        ? MESES_BUSQUEDA_CATALOGO[mes]
+        : "";
+    const dia = Number(feast.day);
+    const fechaNumerica = Number.isInteger(dia) && dia >= 1 && dia <= 31 &&
+        Number.isInteger(mes) && mes >= 1 && mes <= 12
+        ? `${dia}/${String(mes).padStart(2, "0")} ${String(dia).padStart(2, "0")}/${String(mes).padStart(2, "0")}`
+        : "";
+
+    return normalizarTextoBusqueda([
+        item?.name,
+        item?.title,
+        item?.subtitle,
+        item?.description,
+        item?.category,
+        item?.feast?.text,
+        mesTexto,
+        fechaNumerica,
+        ...(Array.isArray(item?.tags) ? item.tags : []),
+        ...(Array.isArray(item?.searchTerms) ? item.searchTerms : []),
+        ...(Array.isArray(item?.search) ? item.search : []),
+        ...(Array.isArray(item?.keywords) ? item.keywords : []),
+        ...(Array.isArray(item?.groups) ? item.groups.map(obtenerNombreGrupoCatalogo) : [])
+    ].filter(Boolean).join(" "));
+}
+
+function coincideBusquedaCatalogo(item, consulta) {
+    const tokens = normalizarTextoBusqueda(consulta)
+        .split(/\\s+/)
+        .filter(Boolean);
+    if (!tokens.length) return true;
+
+    const texto = obtenerTextoBusquedaCatalogo(item);
+    return tokens.every(token => texto.includes(token));
+}
+
 function renderCatalogoV2(
     seccion,
     pais = state.paisCatalogo || "ALL",
@@ -91,7 +135,7 @@ function renderCatalogoV2(
             ? grupo
             : "ALL";
 
-    const termino = String(state.busquedaCatalogo || "").trim().toLocaleLowerCase("es");
+    const termino = String(state.busquedaCatalogo || "").trim();
 
     const catalogoFiltrado = datos.catalogo.filter(item => {
         const territorial = item.territorial || {};
@@ -111,20 +155,7 @@ function renderCatalogoV2(
             filtroGrupo === "ALL" ||
             gruposItem.includes(filtroGrupo);
 
-        const textoItem = [
-            item.name,
-            item.title,
-            item.description,
-            ...(item.tags || []),
-            ...(item.searchTerms || [])
-        ]
-            .filter(Boolean)
-            .join(" ")
-            .toLocaleLowerCase("es");
-
-        const coincideBusqueda =
-            !termino ||
-            textoItem.includes(termino);
+        const coincideBusqueda = coincideBusquedaCatalogo(item, termino);
 
         return coincidePais && coincideGrupo && coincideBusqueda;
     });
@@ -323,9 +354,7 @@ function contarResultadosFiltroCatalogo(
     grupo
 ) {
     const catalogo = obtenerCatalogoParaFiltrosCatalogo(seccion);
-    const termino = String(state.busquedaCatalogo || "")
-        .trim()
-        .toLocaleLowerCase("es");
+    const termino = String(state.busquedaCatalogo || "").trim();
 
     return catalogo.filter(item => {
         const territorial = item.territorial || {};
@@ -344,20 +373,9 @@ function contarResultadosFiltroCatalogo(
             grupo === "ALL" ||
             gruposItem.includes(grupo);
 
-        const textoItem = [
-            item.name,
-            item.title,
-            item.description,
-            ...(item.tags || []),
-            ...(item.searchTerms || [])
-        ]
-            .filter(Boolean)
-            .join(" ")
-            .toLocaleLowerCase("es");
-
         return coincidePais &&
             coincideGrupo &&
-            (!termino || textoItem.includes(termino)) &&
+            coincideBusquedaCatalogo(item, termino) &&
             item.status === "published";
     }).length;
 }
@@ -564,9 +582,11 @@ function renderCatalogoVacio(pais, termino = "") {
     const nombrePais = (state.catalogosV2.paises || [])
         .find(item => item.id === pais)?.name;
 
-    const texto = nombrePais
-        ? `Todavía no hay contenidos publicados específicamente asociados a ${nombrePais} en esta sección.`
-        : "Todavía no hay contenidos publicados en esta sección.";
+    const texto = termino
+        ? `No encontramos coincidencias para «${termino}». Prueba con otra palabra, un mes o limpia la búsqueda.`
+        : (nombrePais
+            ? `Todavía no hay contenidos publicados específicamente asociados a ${nombrePais} en esta sección.`
+            : "Todavía no hay contenidos publicados en esta sección.");
 
     return `
         <div class="catalog-empty">
