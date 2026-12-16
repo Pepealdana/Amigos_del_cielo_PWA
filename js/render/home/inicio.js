@@ -653,7 +653,7 @@ function renderInicio(catalogo = [], progreso = {}) {
                                     <div class="button-group progress-card-actions">
                                         <button class="btn btn-primary continue-action" type="button" data-action="${accion}" data-id="${escaparHTML(novena.id)}">${textoAccion}</button>
                                         ${!completadaNovena ? `<button class="btn btn-outline" type="button" data-action="pause-novena" data-id="${escaparHTML(novena.id)}">Pausar</button>` : ""}
-                                    </div>on>
+                                    </div>
                                 </article>
                             `;
                         }).join("")
