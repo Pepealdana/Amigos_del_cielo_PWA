@@ -501,8 +501,17 @@
     window.ADCReadingExperience = Object.freeze({
         beforeNavigate: saveBeforeNavigation,
         restoreCurrentPosition: () => {
-            const reading = routeReading();
-            if (reading) restorePosition(reading);
+            // Esperar a que el navegador complete el ciclo de renderizado de la
+            // ruta inicial. La vista puede insertarse durante una tarea asíncrona
+            // y todavía recibir ajustes de altura en el mismo ciclo de carga.
+            requestAnimationFrame(() => {
+                requestAnimationFrame(() => {
+                    window.setTimeout(() => {
+                        const reading = routeReading();
+                        if (reading) restorePosition(reading);
+                    }, 120);
+                });
+            });
         }
     });
 
