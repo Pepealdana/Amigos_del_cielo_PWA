@@ -328,47 +328,35 @@ function renderCamino(
 
             ${historialHTML}
 
-            <section class="camino-prayer-hub" aria-labelledby="camino-prayer-hub-title">
-                <div class="camino-section-intro camino-section-intro-compact">
+            <section class="camino-prayer-hub camino-prayer-hub-social" aria-labelledby="camino-prayer-hub-title">
+                <div class="camino-prayer-social-heading">
                     <div>
                         <p class="camino-section-eyebrow">Tu recorrido</p>
-                        <h3 id="camino-prayer-hub-title">Mi vida de oración</h3>
+                        <h3 id="camino-prayer-hub-title">Tu vida de oración</h3>
                     </div>
-                    <p>Tus favoritos y tu avance, de un vistazo.</p>
+                    <span class="camino-prayer-social-mark" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M20.8 8.8c0 5.2-8.8 10.2-8.8 10.2S3.2 14 3.2 8.8A4.6 4.6 0 0 1 12 6.4a4.6 4.6 0 0 1 8.8 2.4Z"/>
+                        </svg>
+                    </span>
                 </div>
-                <div class="camino-prayer-grid">
-                    <article class="camino-prayer-card camino-prayer-favorites">
-                        <span class="camino-prayer-symbol" aria-hidden="true">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-                                <path d="M20.8 8.8c0 5.2-8.8 10.2-8.8 10.2S3.2 14 3.2 8.8A4.6 4.6 0 0 1 12 6.4a4.6 4.6 0 0 1 8.8 2.4Z"/>
-                            </svg>
-                        </span>
-                        <div class="camino-prayer-card-copy">
-                            <h4>Mis favoritos</h4>
-                            <strong class="camino-prayer-compact-number">${Array.isArray(favoritos) ? favoritos.length : 0}</strong>
-                        </div>
-                        <button class="camino-prayer-action" type="button" data-route="favoritas">
-                            Ver favoritos <span aria-hidden="true">→</span>
-                        </button>
-                    </article>
-                    <article class="camino-prayer-card camino-prayer-progress">
-                        <span class="camino-prayer-symbol" aria-hidden="true">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-                                <circle cx="12" cy="12" r="8.5"/>
-                                <path d="M12 7v5l3.2 2"/>
-                            </svg>
-                        </span>
-                        <div class="camino-prayer-card-copy">
-                            <h4>Mi progreso</h4>
-                            <div class="camino-prayer-stats camino-prayer-stats-compact">
-                                <span><strong>${novenasEnCurso}</strong><small>En curso</small></span>
-                                <span><strong>${novenasCompletadas}</strong><small>Completadas</small></span>
-                            </div>
-                        </div>
-                        <button class="camino-prayer-action" type="button" data-route="progreso">
-                            Ver progreso <span aria-hidden="true">→</span>
-                        </button>
-                    </article>
+                <div class="camino-prayer-social-stats" aria-label="Resumen de tu vida de oración">
+                    <button class="camino-prayer-social-stat" type="button" data-route="favoritas" aria-label="Ver ${Array.isArray(favoritos) ? favoritos.length : 0} favoritos">
+                        <span class="camino-prayer-social-number">${Array.isArray(favoritos) ? favoritos.length : 0}</span>
+                        <span class="camino-prayer-social-label">Favoritos</span>
+                    </button>
+                    <button class="camino-prayer-social-stat" type="button" data-route="progreso" aria-label="Ver ${novenasEnCurso} novenas en curso">
+                        <span class="camino-prayer-social-number">${novenasEnCurso}</span>
+                        <span class="camino-prayer-social-label">En curso</span>
+                    </button>
+                    <button class="camino-prayer-social-stat" type="button" data-route="progreso" aria-label="Ver ${novenasCompletadas} novenas completadas">
+                        <span class="camino-prayer-social-number">${novenasCompletadas}</span>
+                        <span class="camino-prayer-social-label">Completadas</span>
+                    </button>
+                </div>
+                <div class="camino-prayer-social-footer">
+                    <span>Cada oración deja huella.</span>
+                    <button type="button" data-route="progreso">Ver mi camino <span aria-hidden="true">→</span></button>
                 </div>
             </section>
 
