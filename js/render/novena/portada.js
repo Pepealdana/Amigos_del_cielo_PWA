@@ -76,9 +76,11 @@ function renderPortadaNovena(novena) {
 
             ${renderIdentidadNovena(novena, mensajeCalendario)}
 
-            <section class="novena-intro" aria-label="Presentación de la novena" data-reveal="stagger">
-                <p class="novena-intro-text">${escaparHTML(novena.description || "")}</p>
-            </section>
+            ${String(novena.description || "").trim() ? `
+                <section class="novena-intro" aria-label="Presentación de la novena" data-reveal="stagger">
+                    <p class="novena-intro-text">${escaparHTML(novena.description.trim())}</p>
+                </section>
+            ` : ""}
 
             ${novena.quote?.text ? `
 
