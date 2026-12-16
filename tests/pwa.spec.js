@@ -174,6 +174,10 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         await expect(results).toHaveCount(1);
         await expect(results.first()).toContainText("Nuestra Señora Reina de la Paz");
 
+        await page.locator("#catalog-search-input").fill("esperanza");
+        await page.locator("#catalog-search-form button[type=submit]").click();
+        await expect(results.filter({ hasText: "Nuestra Señora Reina de la Paz" })).toHaveCount(1);
+
         await page.locator("#catalog-search-input").fill("noviembre");
         await page.locator("#catalog-search-form button[type=submit]").click();
         await expect.poll(() => results.count()).toBeGreaterThan(0);
@@ -208,6 +212,25 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         expect(layout.cards.every(card => card.imageVisible && card.imageWidth > 0 && card.title && card.date)).toBe(true);
         await grid.locator(".catalog-card").first().click();
         await expect(page.locator("#view .novena-page, .catalog-profile-image")).toBeVisible();
+    });
+
+    test("el índice de búsqueda incluye virtudes, patronazgos e intenciones de los JSON fuente", async ({ page }) => {
+        await page.goto("/?ruta=todos");
+        const resultado = await page.evaluate(async () => {
+            const indice = await cargarIndiceBusquedaCatalogo();
+            const reina = state.catalogo.find(item => item.id === "nuestra-senora-reina-de-la-paz");
+            return {
+                total: indice.total, indexados: indice.indexados, completo: indice.completo,
+                esperanza: coincideBusquedaCatalogo(reina, "esperanza"),
+                constructores: coincideBusquedaCatalogo(reina, "constructores de paz"),
+                reconciliacion: coincideBusquedaCatalogo(reina, "reconciliacion")
+            };
+        });
+        expect(resultado.completo).toBe(true);
+        expect(resultado.indexados).toBeGreaterThan(100);
+        expect(resultado.esperanza).toBe(true);
+        expect(resultado.constructores).toBe(true);
+        expect(resultado.reconciliacion).toBe(true);
     });
 
     test("el lector de novena no repite el aviso de preferencias guardadas", async ({ page }) => {
