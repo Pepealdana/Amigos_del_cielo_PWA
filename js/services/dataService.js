@@ -13,6 +13,69 @@ const CATALOG_V2_PATHS = {
 
 let catalogosV2Cargados = false;
 const novenasCargadas = new Map();
+let indiceBusquedaCatalogoPromise = null;
+
+/**
+ * Construye el índice semántico reutilizando las relaciones reales de Mi Camino.
+ * Solo incorpora etiquetas y palabras cuando el puntuador compartido reconoce
+ * esa relación para el contenido.
+ */
+async function cargarIndiceBusquedaCatalogo() {
+    await cargarCatalogosV2();
+    if (state.indiceBusquedaCatalogo?.completo) return state.indiceBusquedaCatalogo;
+    if (indiceBusquedaCatalogoPromise) return indiceBusquedaCatalogoPromise;
+
+    indiceBusquedaCatalogoPromise = (async () => {
+        const contenidos = await cargarContenidoBibliotecaCompleto();
+        const indice = {};
+        const asociacionesPorId = {};
+        let fallidos = 0;
+
+        for (const item of contenidos) {
+            if (!item?.id) continue;
+            if (item._relacionesNoDisponibles === true) fallidos++;
+            try {
+                const asociaciones = obtenerAsociacionesBusquedaBiblioteca(item);
+                indice[item.id] = [...new Set([
+                    obtenerTextoContenidoBiblioteca(item),
+                    obtenerTextoDiasBiblioteca(item),
+                    ...asociaciones.flatMap(asociacion => [
+                        asociacion.label,
+                        ...asociacion.keywords
+                    ])
+                ].filter(valor => typeof valor === "string" && valor.trim())
+                    .map(valor => valor.trim()))].join(" ");
+                asociacionesPorId[item.id] = asociaciones;
+            } catch (error) {
+                fallidos++;
+                console.warn("No se pudo indexar las relaciones de " + item.id, error);
+            }
+        }
+
+        for (const item of contenidos) {
+            const terminos = indice[item.id] || "";
+            item.searchIndex = terminos;
+            const maestro = (state.catalogo || []).find(entry => entry.id === item.id);
+            if (maestro) maestro.searchIndex = terminos;
+            const catalogoV2 = buscarContenidoCatalogoV2(item.id);
+            if (catalogoV2) catalogoV2.searchIndex = terminos;
+        }
+
+        const resultado = {
+            completo: fallidos === 0,
+            indexados: Object.keys(indice).length,
+            total: contenidos.length,
+            fallidos,
+            termsById: indice,
+            associationsById: asociacionesPorId
+        };
+        state.indiceBusquedaCatalogo = resultado;
+        if (fallidos) indiceBusquedaCatalogoPromise = null;
+        return resultado;
+    })();
+
+    return indiceBusquedaCatalogoPromise;
+}
 
 async function cargarCatalogosV2() {
 

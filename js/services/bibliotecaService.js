@@ -610,6 +610,31 @@ function puntuarRelacionBiblioteca(item, definicion, tipo) {
     };
 }
 
+/**
+ * Devuelve las mismas relaciones semánticas que utiliza Mi Camino.
+ * El buscador aplica el mismo puntuador y umbrales del explorador.
+ */
+function obtenerAsociacionesBusquedaBiblioteca(item) {
+    const asociaciones = [];
+    for (const [tipo, definiciones, minimo] of [
+        ["virtud", BIBLIOTECA_VIRTUDES, 6],
+        ["intencion", BIBLIOTECA_INTENCIONES, 4]
+    ]) {
+        for (const definicion of definiciones) {
+            const relacion = puntuarRelacionBiblioteca(item, definicion, tipo);
+            if (relacion.score < minimo) continue;
+            asociaciones.push({
+                tipo,
+                id: definicion.id,
+                label: definicion.label,
+                keywords: [...(definicion.keywords || [])],
+                coincidencias: relacion.coincidencias
+            });
+        }
+    }
+    return asociaciones;
+}
+
 async function obtenerResultadosBiblioteca(tipo, id) {
     const definicion = obtenerDefinicionBiblioteca(tipo, id);
 

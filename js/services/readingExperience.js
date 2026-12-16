@@ -138,12 +138,7 @@
 
         main.append(label, actions);
 
-        const help = document.createElement("p");
-        help.className = "adc-reader-help";
-        help.setAttribute("aria-live", "polite");
-        help.textContent = "Tus preferencias y tu última novena se guardan en este dispositivo.";
-
-        toolbar.append(main, help);
+        toolbar.append(main);
         wrapper.appendChild(toolbar);
         home.insertBefore(wrapper, home.firstChild);
 
