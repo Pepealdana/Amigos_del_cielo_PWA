@@ -520,11 +520,12 @@ function renderBusquedaCatalogo(valor = "") {
                     id="catalog-search-input"
                     type="search"
                     value="${escaparHTML(valor)}"
-                    placeholder="Busca por nombre, título o palabra clave"
+                    placeholder="Nombre, palabra clave, virtud o mes"
                     autocomplete="off"
                     spellcheck="false">
                 <button type="submit" class="catalog-search-submit">Buscar</button>
             </div>
+            <p class="catalog-search-hint">Puedes buscar temas como «paz», virtudes, patronazgos o meses como «noviembre».</p>
         </form>
     `;
 }
