@@ -306,6 +306,19 @@ function obtenerTituloPrincipal(tipo) {
     return "Próxima novena";
 }
 
+function renderNovenasPausadasInicio(novenasPausadas = []) {
+    if (!novenasPausadas.length) return "";
+    const tarjetas = novenasPausadas.map(({ novena, estado }) => {
+        const imagen = novena.image
+            ? '<img src="' + escaparHTML(novena.image) + '" alt="" class="continue-image" loading="lazy">'
+            : '<div class="continue-image continue-image-placeholder" aria-hidden="true">✦</div>';
+        return '<article class="continue-card paused-continue-card">' + imagen +
+            '<div class="continue-content"><h3>' + escaparHTML(novena.name) + '</h3><p>En pausa · siguiente: día ' + estado.siguienteDia + ' de ' + estado.totalDias + '</p><div class="progress-track" aria-label="' + estado.porcentaje + '% completado"><div class="progress-fill" style="width:' + estado.porcentaje + '%"></div></div></div>' +
+            '<div class="button-group progress-card-actions"><button class="btn btn-primary continue-action" type="button" data-action="resume-novena" data-id="' + escaparHTML(novena.id) + '">Reanudar</button><button class="btn btn-outline" type="button" data-action="abandon-novena" data-id="' + escaparHTML(novena.id) + '">Dejar de rezar</button></div></article>';
+    }).join("");
+    return '<section class="continue-section paused-novenas-section" aria-labelledby="paused-novenas-title"><p class="section-kicker" id="paused-novenas-title">En pausa</p><p class="section-description">Puedes retomarlas cuando quieras; conservan los días que ya rezaste.</p><div class="continue-list">' + tarjetas + '</div></section>';
+}
+
 function renderInicio(catalogo = [], progreso = {}) {
 
     const principal =
@@ -333,17 +346,17 @@ function renderInicio(catalogo = [], progreso = {}) {
                 return fechaB - fechaA;
             })
         : [];
+
     const novenasPausadas = typeof obtenerNovenasPausadas === "function"
         ? obtenerNovenasPausadas(catalogo).map(novena => ({
             novena,
-            progreso: progreso?.[novena.id] || {},
-            estado: obtenerEstadoProgresoNovena(novena.id)
-        })).sort((x, y) =>
-            new Date(y.progreso?.fecha || 0).getTime() -
-            new Date(x.progreso?.fecha || 0).getTime()
+            estado: obtenerEstadoProgresoNovena(novena.id),
+            progreso: progreso?.[novena.id] || {}
+        })).sort((a, b) =>
+            new Date(b.progreso?.fecha || 0).getTime() -
+            new Date(a.progreso?.fecha || 0).getTime()
         )
         : [];
-
 
     if (!principal?.novena) {
         return renderEmptyState(
@@ -652,7 +665,7 @@ function renderInicio(catalogo = [], progreso = {}) {
                                     </div>
                                     <div class="button-group progress-card-actions">
                                         <button class="btn btn-primary continue-action" type="button" data-action="${accion}" data-id="${escaparHTML(novena.id)}">${textoAccion}</button>
-                                        ${!completadaNovena ? `<button class="btn btn-outline" type="button" data-action="pause-novena" data-id="${escaparHTML(novena.id)}">Pausar</button>` : ""}
+                                        ${!completadaNovena ? '<button class="btn btn-outline" type="button" data-action="pause-novena" data-id="' + escaparHTML(novena.id) + '">Pausar</button>' : ""}
                                     </div>
                                 </article>
                             `;
@@ -714,28 +727,9 @@ function renderInicio(catalogo = [], progreso = {}) {
 
             </section>
 
-            ${novenasPausadas.length ? `
-                <section class="continue-section paused-novenas-section" aria-labelledby="paused-novenas-title">
-                    <p class="section-kicker" id="paused-novenas-title">En pausa</p>
-                    <p class="section-description">Puedes retomarlas cuando quieras; conservan los días que ya rezaste.</p>
-                    <div class="continue-list">
-                        ${novenasPausadas.map(({ novena, estado }) => {
-                            const imagen = novena.image ? `<img src="${escaparHTML(novena.image)}" alt="" class="continue-image" loading="lazy">` : `<div class="continue-image continue-image-placeholder" aria-hidden="true">✦</div>`;
-                            return `
-                                <article class="continue-card paused-continue-card">
-                                    ${imagen}
-                                    <div class="continue-content"><h3>${escaparHTML(novena.name)}</h3><p>En pausa · siguiente: día ${estado.siguienteDia} de ${estado.totalDias}</p><div class="progress-track" aria-label="${estado.porcentaje}% completado"><div class="progress-fill" style="width:${estado.porcentaje}%"></div></div></div>
-                                    <div class="button-group progress-card-actions">
-                                        <button class="btn btn-primary continue-action" type="button" data-action="resume-novena" data-id="${escaparHTML(novena.id)}">Reanudar</button>
-                                        <button class="btn btn-outline" type="button" data-action="abandon-novena" data-id="${escaparHTML(novena.id)}">Dejar de rezar</button>
-                                    </div>
-                                </article>
-                            `;
-                        }).join("")}
-                    </div>
-                </section>
-            ` : ""}
+            ${renderNovenasPausadasInicio(novenasPausadas)}
 
         </section>
 
     `;
+}
