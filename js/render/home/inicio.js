@@ -457,7 +457,11 @@ function renderInicio(catalogo = [], progreso = {}) {
     const textoBoton = esCelebracionDelDia ? "Rezar esta novena" : "Abrir novena";
 
     const celebracionesHoy = obtenerCelebracionesDelDia(catalogo);
-    const agendaNovenas = obtenerNovenasCalendarioProximas(catalogo);
+    const agendaNovenas = obtenerNovenasCalendarioProximas(catalogo).filter(({ novena }) => {
+        const estadoProgreso = obtenerEstadoProgresoNovena(novena.id);
+        // Las ya iniciadas se muestran únicamente en «Continuar» o «En pausa».
+        return !estadoProgreso.iniciada && !estadoProgreso.completada;
+    });
 
     return `
 
@@ -531,13 +535,17 @@ function renderInicio(catalogo = [], progreso = {}) {
                                 month: estado.inicio.getMonth() + 1
                             });
                             const fechaFin = formatearFechaLiturgica(novena.feast);
+                            const imagen = novena.image
+                                ? `<img class="calendar-agenda-image" src="${escaparHTML(novena.image)}" alt="" loading="lazy">`
+                                : `<span class="calendar-agenda-image calendar-agenda-image-placeholder" aria-hidden="true">✦</span>`;
                             return `
-                                <li>
+                                <li class="calendar-agenda-item">
+                                    ${imagen}
                                     <div class="calendar-agenda-content">
                                         <strong>${escaparHTML(novena.name)}</strong>
                                         <span>${escaparHTML(mensaje)} · ${escaparHTML(fechaInicio)} – ${escaparHTML(fechaFin)}</span>
                                     </div>
-                                    <button type="button" class="btn btn-secondary" data-action="open-novena" data-id="${escaparHTML(novena.id)}">${estado.estado === "en-curso" ? "Continuar" : "Comenzar"}</button>
+                                    <button type="button" class="btn btn-secondary" data-action="open-novena" data-id="${escaparHTML(novena.id)}">Rezar</button>
                                 </li>
                             `;
                         }).join("")}
@@ -619,125 +627,34 @@ function renderInicio(catalogo = [], progreso = {}) {
 
             </section>
 
-            <section class="continue-section">
-
-                <p class="section-kicker">
-                    ${novenasConProgreso.length > 0
-                        ? "Continuar"
-                        : (mostrarPerfilSanto ? "Conocer" : (continuidad ? "Continuar" : "Comenzar"))}
-                </p>
-
-                <div class="continue-list">
-
-                    ${novenasConProgreso.length > 0
-                        ? novenasConProgreso.map(({ novena, estado }) => {
-                            const diaNovena = estado.siguienteDia;
-                            const totalNovena = estado.totalDias;
-                            const porcentajeNovena = estado.porcentaje;
-                            const completadaNovena = estado.completada;
-                            const textoEstado = completadaNovena
-                                ? "Novena completada"
-                                : `Siguiente: día ${diaNovena} de ${totalNovena}`;
-                            const accion = completadaNovena
-                                ? "restart-novena"
-                                : "continue-novena";
-                            const textoAccion = completadaNovena
-                                ? "Volver a rezar"
-                                : "Continuar";
-
-                            const imagen =
-                                novena.image
-                                    ? `
-                                        <img
-                                            src="${escaparHTML(novena.image)}"
-                                            alt=""
-                                            class="continue-image"
-                                            loading="lazy">
-                                    `
-                                    : `
-                                        <div
-                                            class="continue-image continue-image-placeholder"
-                                            aria-hidden="true">
-                                            ✦
-                                        </div>
-                                    `;
-
+            ${novenasConProgreso.length ? `
+                <section class="continue-section" aria-labelledby="continue-title">
+                    <p class="section-kicker" id="continue-title">Continuar</p>
+                    <div class="continue-list">
+                        ${novenasConProgreso.map(({ novena, estado }) => {
+                            const imagen = novena.image
+                                ? `<img src="${escaparHTML(novena.image)}" alt="" class="continue-image" loading="lazy">`
+                                : `<div class="continue-image continue-image-placeholder" aria-hidden="true">✦</div>`;
                             return `
                                 <article class="continue-card">
                                     ${imagen}
                                     <div class="continue-content">
                                         <h3>${escaparHTML(novena.name)}</h3>
-                                        <p>${textoEstado}</p>
-                                        <div class="progress-track"
-                                             aria-label="${porcentajeNovena}% completado">
-                                            <div class="progress-fill"
-                                                 style="width:${porcentajeNovena}%">
-                                            </div>
+                                        <p>Siguiente: día ${estado.siguienteDia} de ${estado.totalDias}</p>
+                                        <div class="progress-track" aria-label="${estado.porcentaje}% completado">
+                                            <div class="progress-fill" style="width:${estado.porcentaje}%"></div>
                                         </div>
                                     </div>
                                     <div class="button-group progress-card-actions">
-                                        <button class="btn btn-primary continue-action" type="button" data-action="${accion}" data-id="${escaparHTML(novena.id)}">${textoAccion}</button>
-                                        ${!completadaNovena ? '<button class="btn btn-outline" type="button" data-action="pause-novena" data-id="' + escaparHTML(novena.id) + '">Pausar</button>' : ""}
+                                        <button class="btn btn-primary continue-action" type="button" data-action="continue-novena" data-id="${escaparHTML(novena.id)}">Continuar</button>
+                                        <button class="btn btn-outline" type="button" data-action="pause-novena" data-id="${escaparHTML(novena.id)}">Pausar</button>
                                     </div>
                                 </article>
                             `;
-                        }).join("")
-                        : `
-                            <article class="continue-card">
-
-                                ${imagenContinuar}
-
-                                <div class="continue-content">
-
-                                    <h3>
-                                        ${escaparHTML(novenaContinuar.name)}
-                                    </h3>
-
-                                    <p>
-                                        ${mostrarPerfilSanto
-                                            ? "Descubre su vida y su testimonio"
-                                            : (continuidad
-                                                ? (completada
-                                                    ? "Novena completada"
-                                                    : `Día ${dia} de ${total}`)
-                                                : "Aún no has iniciado esta novena")}
-                                    </p>
-
-                                    ${continuidad ? `
-                                        <div
-                                            class="progress-track"
-                                            aria-label="${porcentaje}% completado">
-
-                                            <div
-                                                class="progress-fill"
-                                                style="width:${porcentaje}%">
-                                            </div>
-
-                                        </div>
-                                    ` : ""}
-
-                                </div>
-
-                                <button
-                                    class="btn btn-primary continue-action"
-                                    type="button"
-                                    data-action="${mostrarPerfilSanto ? "open-profile" : (completada ? "restart-novena" : "continue-novena")}"
-                                    data-id="${escaparHTML(novenaContinuar.id)}">
-
-                                    ${mostrarPerfilSanto
-                                        ? "Conocer al santo"
-                                        : (completada
-                                            ? "Volver a rezar"
-                                            : (continuidad ? "Continuar" : "Comenzar"))}
-
-                                </button>
-
-                            </article>
-                        `}
-
-                </div>
-
-            </section>
+                        }).join("")}
+                    </div>
+                </section>
+            ` : ""}
 
             ${renderNovenasPausadasInicio(novenasPausadas)}
 
