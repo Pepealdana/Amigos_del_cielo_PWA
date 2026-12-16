@@ -3,6 +3,32 @@
    Amigos del Cielo
 ========================================== */
 
+
+/**
+ * Identidad editorial: nombre, títulos, festividad y estado.
+ */
+function renderIdentidadNovena(novena, mensajeCalendario) {
+    return `
+        <header class="novena-identity">
+            <h2 class="novena-identity-name">${escaparHTML(novena.name || "")}</h2>
+            ${novena.subtitle ? `<p class="novena-identity-subtitle">${escaparHTML(novena.subtitle)}</p>` : ""}
+            ${novena.title ? `<p class="novena-identity-title">${escaparHTML(novena.title)}</p>` : ""}
+            <div class="novena-identity-meta">
+                <p class="novena-identity-feast" data-reveal="stagger">
+                    <span class="novena-identity-meta-label">Celebración</span>
+                    <time>${escaparHTML(formatearFechaLiturgica(novena.feast))}</time>
+                </p>
+                ${mensajeCalendario ? `
+                    <p class="novena-identity-status" data-reveal="stagger">
+                        <span class="novena-identity-status-dot" aria-hidden="true"></span>
+                        ${escaparHTML(mensajeCalendario)}
+                    </p>
+                ` : ""}
+            </div>
+        </header>
+    `;
+}
+
 function renderPortadaNovena(novena) {
 
     const estado =
@@ -48,33 +74,9 @@ function renderPortadaNovena(novena) {
 
             ${renderImagenNovena(novena)}
 
-            <h2>
-                ${escaparHTML(novena.name)}
-            </h2>
-
-            <p class="saint-subtitle">
-                ${escaparHTML(novena.subtitle || "")}
-            </p>
-
-            <p class="saint-title">
-                ${escaparHTML(novena.title || "")}
-            </p>
-
-            <p class="saint-feast">
-                📅 ${escaparHTML(
-                    formatearFechaLiturgica(novena.feast)
-                )}
-            </p>
-
-            ${mensajeCalendario ? `
-                <p class="calendar-status">
-                    ${escaparHTML(mensajeCalendario)}
-                </p>
-            ` : ""}
-
-            <p class="saint-description">
-                ${escaparHTML(novena.description || "")}
-            </p>
+            ${renderIdentidadNovena(novena, mensajeCalendario)}\n\n<section class="novena-intro" aria-label="Presentación de la novena" data-reveal="stagger">
+                <p class="novena-intro-text">${escaparHTML(novena.description || "")}</p>
+            </section>
 
             ${novena.quote?.text ? `
 
