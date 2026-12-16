@@ -345,18 +345,14 @@ function renderCamino(
                         <span class="camino-prayer-social-number">${Array.isArray(favoritos) ? favoritos.length : 0}</span>
                         <span class="camino-prayer-social-label">Favoritos</span>
                     </button>
-                    <button class="camino-prayer-social-stat" type="button" data-route="progreso" aria-label="Ver ${novenasEnCurso} novenas en curso">
+                    <div class="camino-prayer-social-stat" aria-label="${novenasEnCurso} novenas en curso">
                         <span class="camino-prayer-social-number">${novenasEnCurso}</span>
                         <span class="camino-prayer-social-label">En curso</span>
-                    </button>
-                    <button class="camino-prayer-social-stat" type="button" data-route="progreso" aria-label="Ver ${novenasCompletadas} novenas completadas">
+                    </div>
+                    <div class="camino-prayer-social-stat" aria-label="${novenasCompletadas} novenas completadas">
                         <span class="camino-prayer-social-number">${novenasCompletadas}</span>
                         <span class="camino-prayer-social-label">Completadas</span>
-                    </button>
-                </div>
-                <div class="camino-prayer-social-footer">
-                    <span>Cada oración deja huella.</span>
-                    <button type="button" data-route="progreso">Ver mi camino <span aria-hidden="true">→</span></button>
+                    </div>
                 </div>
             </section>
 
