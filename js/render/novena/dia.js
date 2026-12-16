@@ -155,28 +155,30 @@ function renderDia(
                     `}
             </div>
 
-            <div class="button-group">
-
+            <nav class="novena-day-navigation" aria-label="Navegación entre días">
                 <button
-                    class="btn btn-secondary"
+                    class="btn btn-secondary novena-day-control novena-day-control--previous"
                     type="button"
                     data-action="previous-day"
-                    ${anteriorDisponible ? "" : "disabled"}>
-                    ← Anterior
+                    ${anteriorDisponible ? "" : "disabled"}
+                    aria-label="Ir al día anterior">
+                    <span aria-hidden="true">←</span>
+                    <span>Anterior</span>
                 </button>
 
                 <button
-                    class="btn btn-primary"
+                    class="btn btn-primary novena-day-control novena-day-control--next"
                     type="button"
                     data-action="next-day"
-                    ${siguienteDisponible ? "" : "disabled"}>
-                    Siguiente →
+                    ${siguienteDisponible ? "" : "disabled"}
+                    aria-label="Ir al día siguiente">
+                    <span>Siguiente</span>
+                    <span aria-hidden="true">→</span>
                 </button>
-
-            </div>
+            </nav>
 
             ${obtenerEstadoProgresoNovena(novena.id).iniciada && !obtenerEstadoProgresoNovena(novena.id).completada ? `
-                <div class="novena-abandon-action">
+                <div class="novena-abandon-action novena-day-abandon">
                     <button
                         class="btn btn-outline"
                         type="button"
