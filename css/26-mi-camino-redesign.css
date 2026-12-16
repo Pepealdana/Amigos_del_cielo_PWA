@@ -958,3 +958,159 @@ html[data-theme="oscuro"] #view .camino-page .camino-discover-mini{
     transition:none!important;
   }
 }
+
+
+/* ==========================================================
+   MI CAMINO · MI VIDA DE ORACIÓN COMPACTA
+   Jerarquía breve, indicadores claros y brillo de entrada
+========================================================== */
+#view .camino-page .camino-prayer-hub{
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+  margin:1.1rem auto 1.35rem;
+  padding:1rem 1.1rem;
+  border-radius:19px;
+  background:linear-gradient(118deg,rgba(237,244,248,.94),rgba(255,255,255,.82) 58%,rgba(251,245,233,.72));
+  box-shadow:0 5px 18px rgba(25,48,70,.055);
+}
+#view .camino-page .camino-prayer-hub::after{
+  content:"";
+  position:absolute;
+  z-index:-1;
+  inset:0;
+  border-radius:inherit;
+  pointer-events:none;
+  background:linear-gradient(108deg,transparent 20%,rgba(255,255,255,.62) 48%,transparent 72%);
+  transform:translateX(-120%);
+  animation:camino-prayer-sheen 1.25s ease-out .18s 1 both;
+}
+#view .camino-page .camino-section-intro.camino-section-intro-compact{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:.5rem 1rem;
+  margin:0 0 .7rem;
+}
+#view .camino-page .camino-section-intro-compact .camino-section-eyebrow{
+  margin:0 0 .12rem;
+  font-size:.63rem;
+  letter-spacing:.12em;
+}
+#view .camino-page .camino-section-intro-compact h3{
+  font-size:clamp(1.05rem,2.8vw,1.28rem);
+  line-height:1.12;
+}
+#view .camino-page .camino-section-intro-compact>p{
+  max-width:18ch;
+  margin:0;
+  font-size:.76rem;
+  line-height:1.35;
+  text-align:right;
+}
+#view .camino-page .camino-prayer-grid{
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:.65rem;
+}
+#view .camino-page .camino-prayer-card{
+  position:relative;
+  display:grid;
+  grid-template-columns:32px minmax(0,1fr);
+  grid-template-rows:auto auto;
+  align-items:center;
+  column-gap:.55rem;
+  min-height:0;
+  padding:.7rem .75rem .55rem;
+  border-radius:15px;
+  box-shadow:0 3px 11px rgba(25,48,70,.045);
+}
+#view .camino-page .camino-prayer-card:hover{
+  transform:translateY(-2px);
+}
+#view .camino-page .camino-prayer-card-top{display:none}
+#view .camino-page .camino-prayer-symbol{
+  grid-column:1;
+  grid-row:1;
+  width:32px;
+  height:32px;
+  flex-basis:32px;
+  border-radius:11px;
+}
+#view .camino-page .camino-prayer-symbol svg{
+  width:18px;
+  height:18px;
+}
+#view .camino-page .camino-prayer-card-copy{
+  grid-column:2;
+  grid-row:1;
+  align-self:center;
+}
+#view .camino-page .camino-prayer-card-copy h4{
+  margin:0 0 .12rem;
+  font-size:.78rem;
+  line-height:1.2;
+}
+#view .camino-page .camino-prayer-compact-number{
+  display:block;
+  color:var(--color-primary);
+  font-size:1.35rem;
+  font-weight:850;
+  line-height:1.05;
+  font-variant-numeric:tabular-nums;
+}
+#view .camino-page .camino-prayer-stats{
+  gap:.25rem;
+  margin:.2rem 0 0;
+}
+#view .camino-page .camino-prayer-stats span{
+  gap:.2rem;
+  padding:.2rem .34rem;
+  border-radius:7px;
+}
+#view .camino-page .camino-prayer-stats strong{font-size:.86rem}
+#view .camino-page .camino-prayer-stats small{font-size:.61rem}
+#view .camino-page .camino-prayer-action{
+  grid-column:1 / -1;
+  grid-row:2;
+  min-height:28px;
+  margin-top:.48rem;
+  padding:.32rem 0 0;
+  font-size:.72rem;
+}
+#view .camino-page .camino-prayer-action span{
+  font-size:1rem;
+}
+@keyframes camino-prayer-sheen{
+  from{transform:translateX(-120%)}
+  to{transform:translateX(120%)}
+}
+body.dark #view .camino-page .camino-prayer-hub,
+html[data-theme="oscuro"] #view .camino-page .camino-prayer-hub{
+  background:linear-gradient(118deg,rgba(35,56,76,.88),rgba(24,36,49,.82) 58%,rgba(83,69,48,.2));
+}
+body.dark #view .camino-page .camino-prayer-hub::after,
+html[data-theme="oscuro"] #view .camino-page .camino-prayer-hub::after{
+  background:linear-gradient(108deg,transparent 20%,rgba(255,255,255,.13) 48%,transparent 72%);
+}
+@media(max-width:480px){
+  #view .camino-page .camino-prayer-hub{padding:.8rem .7rem}
+  #view .camino-page .camino-section-intro.camino-section-intro-compact{
+    align-items:flex-end;
+    margin-bottom:.55rem;
+  }
+  #view .camino-page .camino-section-intro-compact>p{
+    max-width:14ch;
+    font-size:.68rem;
+  }
+  #view .camino-page .camino-prayer-grid{gap:.5rem}
+  #view .camino-page .camino-prayer-card{padding:.62rem .55rem .48rem;column-gap:.4rem}
+  #view .camino-page .camino-prayer-symbol{width:29px;height:29px}
+  #view .camino-page .camino-prayer-card-copy h4{font-size:.72rem}
+  #view .camino-page .camino-prayer-stats{flex-wrap:wrap}
+  #view .camino-page .camino-prayer-stats span{padding:.17rem .27rem}
+  #view .camino-page .camino-prayer-stats small{font-size:.57rem}
+  #view .camino-page .camino-prayer-action{font-size:.67rem}
+}
+@media(prefers-reduced-motion:reduce){
+  #view .camino-page .camino-prayer-hub::after{animation:none}
+}
