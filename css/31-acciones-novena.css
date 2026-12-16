@@ -102,7 +102,7 @@
     box-shadow: none;
 }
 
-.novena-page .novena-day-navigation {
+.novena-day-page .novena-day-navigation {
     display: grid;
     grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
     gap: .75rem;
@@ -132,13 +132,13 @@
     box-shadow: 0 6px 16px rgba(44, 74, 107, .16);
 }
 
-.novena-page .novena-day-abandon {
+.novena-day-page .novena-day-abandon {
     display: flex;
     justify-content: center;
     margin: .75rem 0 1rem;
 }
 
-.novena-page .novena-day-abandon .btn {
+.novena-day-page .novena-day-abandon .btn {
     min-height: 44px;
     border-color: transparent;
     background: transparent;
@@ -185,7 +185,7 @@ body.dark .novena-actions--editorial .novena-action--favorite {
 }
 
 body.dark .novena-actions--editorial .novena-action--abandon,
-body.dark .novena-page .novena-day-abandon .btn {
+body.dark .novena-day-page .novena-day-abandon .btn {
     color: var(--color-text-light, #AEB8C5);
 }
 
@@ -200,7 +200,7 @@ body.dark .novena-page .novena-day-abandon .btn {
         font-size: .78rem;
     }
 
-    .novena-page .novena-day-navigation {
+    .novena-day-page .novena-day-navigation {
         grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
         gap: .5rem;
     }
