@@ -117,6 +117,55 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         ).toBeVisible();
     });
 
+    test("las novenas de agenda muestran imagen e invitan a rezar, nunca a continuar", async ({ page }) => {
+        await page.goto("/");
+        const agenda = page.locator("#upcoming-novenas-title").locator("..");
+        await expect(agenda).toBeVisible();
+        const items = agenda.locator(".calendar-agenda-item");
+        const count = await items.count();
+        for (let i = 0; i < count; i++) {
+            const item = items.nth(i);
+            await expect(item.locator(".calendar-agenda-image")).toBeVisible();
+            await expect(item.getByRole("button", { name: "Rezar", exact: true })).toBeVisible();
+            await expect(item.getByRole("button", { name: "Continuar" })).toHaveCount(0);
+        }
+        await expect(page.locator("#continue-title")).toHaveCount(0);
+    });
+
+    test("las tarjetas de Continuar se distribuyen sin superponer texto y botones en móvil", async ({ page }) => {
+        await page.setViewportSize({ width: 390, height: 844 });
+        await page.addInitScript(() => {
+            localStorage.setItem("adc-progress", JSON.stringify({
+                "san-jose": {
+                    dia: 3, diaInicio: 1, diasVisitados: [1, 2],
+                    iniciada: true, completada: false, pausada: false,
+                    fechaInicio: "2026-12-01T12:00:00.000Z",
+                    fecha: "2026-12-03T12:00:00.000Z",
+                    historialCompletaciones: []
+                }
+            }));
+        });
+        await page.goto("/");
+        const card = page.locator(".continue-card").filter({ hasText: "San José" });
+        await expect(card).toBeVisible();
+        const layout = await card.evaluate(element => {
+            const content = element.querySelector(".continue-content").getBoundingClientRect();
+            const actions = element.querySelector(".progress-card-actions").getBoundingClientRect();
+            const title = element.querySelector("h3");
+            return {
+                contentBottom: content.bottom,
+                actionsTop: actions.top,
+                titleFits: title.scrollWidth <= title.clientWidth + 1,
+                cardWidth: element.getBoundingClientRect().width
+            };
+        });
+        expect(layout.actionsTop).toBeGreaterThanOrEqual(layout.contentBottom - 1);
+        expect(layout.titleFits).toBe(true);
+        expect(layout.cardWidth).toBeLessThanOrEqual(390);
+        await expect(card.getByRole("button", { name: "Continuar" })).toBeVisible();
+        await expect(card.getByRole("button", { name: "Pausar" })).toBeVisible();
+    });
+
     test("genera y valida una copia de seguridad local", async ({ page }) => {
         await page.goto("/");
         const resultado = await page.evaluate(() => {
