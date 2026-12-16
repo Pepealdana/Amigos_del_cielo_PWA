@@ -2201,16 +2201,17 @@ function manejarClicksPWA(evento) {
 
 }
 
-function manejarFormularioCatalogo(evento) {
-    if (evento.target.id !== "catalog-search-form") {
-        return;
-    }
-
+async function manejarFormularioCatalogo(evento) {
+    if (evento.target.id !== "catalog-search-form") return;
     evento.preventDefault();
-
-    state.busquedaCatalogo =
-        document.getElementById("catalog-search-input")?.value || "";
-
+    state.busquedaCatalogo = document.getElementById("catalog-search-input")?.value || "";
+    if (typeof cargarIndiceBusquedaCatalogo === "function") {
+        try {
+            await cargarIndiceBusquedaCatalogo();
+        } catch (error) {
+            console.warn("Índice ampliado no disponible; se usa el catálogo básico.", error);
+        }
+    }
     mostrarCatalogoV2(
         router.rutaActual,
         state.paisCatalogo || "ALL",
