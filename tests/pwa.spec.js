@@ -208,7 +208,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         expect(layout.cards.length).toBeGreaterThan(0);
         expect(layout.cards.every(card => card.imageVisible && card.imageWidth > 0 && card.title && card.date)).toBe(true);
         await grid.locator(".catalog-card").first().click();
-        await expect(page.locator(".novena-page, .profile-page, .saint-profile")).toBeVisible();
+        await expect(page.locator(".catalog-profile-image")).toBeVisible();
     });
 
     test("el lector de novena no repite el aviso de preferencias guardadas", async ({ page }) => {
