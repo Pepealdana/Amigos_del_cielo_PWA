@@ -179,7 +179,7 @@ function renderCatalogoV2(
         .filter(item => idsVisibles.has(item.id));
 
     return `
-        <section class="catalog-page page-shell">
+        <section class="catalog-page catalog-page--${seccion} page-shell">
             <header class="catalog-head">
                 <div>
                     <h2>${escaparHTML(datos.titulo)}</h2>
@@ -737,6 +737,7 @@ function renderTarjetaCatalogoV2(item, seccion, indice = 0) {
     return `
         <button
             class="catalog-card"
+            data-id="${escaparHTML(item.id)}"
             data-reveal="stagger" data-reveal-index="${indice}"
             data-search-month="${escaparHTML(mesAtributo)}"
             type="button"
