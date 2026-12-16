@@ -290,13 +290,15 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         const structure = await page.evaluate(() => ({
             patronageItems: document.querySelectorAll(".novena-page .novena-relation-row").length,
             virtueItems: document.querySelectorAll(".novena-page .novena-virtue-row").length,
-            legacyCards: document.querySelectorAll(".novena-page .novena-patronage-card, .novena-page .novena-virtue-chip").length,\n            decorativeMarks: document.querySelectorAll(".novena-page .novena-relations-kicker, .novena-page .novena-patronage-mark, .novena-page .novena-virtue-dot").length,
+            legacyCards: document.querySelectorAll(".novena-page .novena-patronage-card, .novena-page .novena-virtue-chip").length,
+            decorativeMarks: document.querySelectorAll(".novena-page .novena-relations-kicker, .novena-page .novena-patronage-mark, .novena-page .novena-virtue-dot").length,
             revealTargets: document.querySelectorAll(".novena-page [data-reveal='stagger']").length,
             horizontalOverflow: document.documentElement.scrollWidth > window.innerWidth
         }));
         expect(structure.patronageItems).toBeGreaterThan(0);
         expect(structure.virtueItems).toBeGreaterThan(0);
-        expect(structure.legacyCards).toBe(0);\n        expect(structure.decorativeMarks).toBe(0);
+        expect(structure.legacyCards).toBe(0);
+        expect(structure.decorativeMarks).toBe(0);
         expect(structure.revealTargets).toBeGreaterThan(0);
         expect(structure.horizontalOverflow).toBe(false);
 
