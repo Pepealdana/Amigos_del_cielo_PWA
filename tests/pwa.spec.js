@@ -819,7 +819,11 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
 
         for (const route of ["inicio", "santos", "biblioteca", "rosario", "camino"]) {
             await nav.locator(`[data-route="${route}"]`).click();
-            await expect(page).toHaveURL(new RegExp(`[?&]ruta=${route}(?:&|$)`));
+            if (route === "inicio") {
+                await expect(page).toHaveURL(/\/$/);
+            } else {
+                await expect(page).toHaveURL(new RegExp(`[?&]ruta=${route}(?:&|$)`));
+            }
             await expect(nav.locator(`[data-route="${route}"]`)).toHaveAttribute("aria-current", "page");
             await expect(nav.locator('[aria-current="page"]')).toHaveCount(1);
         }
