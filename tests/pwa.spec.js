@@ -64,7 +64,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         const libraryStylesheet = "css/33-biblioteca-identidad-editorial.css?v=1";
         expect(styles.some(style => style.endsWith("/" + libraryStylesheet))).toBe(true);
         expect(serviceWorker).toContain('"./' + libraryStylesheet + '"');
-        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v461";');
+        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v462";');
     });
 
     test("el header sincroniza el scroll restaurado sin animar la carga inicial", async ({ page }) => {
@@ -1320,7 +1320,9 @@ test.describe("Biblioteca: seguimiento de novenas y próximas celebraciones", ()
         await expect(rows.filter({ hasText: "Santa Teresita de Lisieux" }).locator('[data-action="resume-novena"]')).toHaveText("Reanudar");
         await expect(rows.filter({ hasText: "Santa Teresita de Lisieux" })).toContainText("Retomas en el día 4");
         await expect(rows.locator('[data-action="abandon-novena"]')).toHaveCount(4);
-        await expect(rows.locator("img")).toHaveCount(0);
+        await expect(rows.locator(".library-follow-image")).toHaveCount(4);
+        await expect(rows.locator(".library-follow-image").first()).toHaveAttribute("src", /assets/);
+        await expect(rows.locator(".library-follow-progress")).toHaveCount(4);
         const overflow = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth);
         expect(overflow).toBe(false);
     });
@@ -1336,6 +1338,8 @@ test.describe("Biblioteca: seguimiento de novenas y próximas celebraciones", ()
         await expect(upcoming.filter({ hasText: "Nuestra Señora de Andacollo" })).toContainText("La novena comienza mañana");
         await expect(upcoming.filter({ hasText: "Nuestra Señora de Andacollo" })).toContainText("Celebración: 26 de diciembre");
         await expect(upcoming.filter({ hasText: "Nuestra Señora de Andacollo" }).locator(".library-upcoming-button")).toHaveText("Iniciar contenido");
+        await expect(upcoming.filter({ hasText: "Nuestra Señora de Andacollo" }).locator(".library-upcoming-image")).toBeVisible();
+        await expect(upcoming.filter({ hasText: "Nuestra Señora de Andacollo" }).locator(".library-upcoming-image")).toHaveAttribute("src", /assets/);
     });
 
     test("dejar de rezar desde Biblioteca pide confirmación y actualiza el listado", async ({ page }) => {
