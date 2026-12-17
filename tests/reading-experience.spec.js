@@ -88,13 +88,13 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
         const columns = await stats.first().evaluate(element =>
             getComputedStyle(element.parentElement).gridTemplateColumns.split(" ").length
         );
-        expect(columns).toBe(3);
+        expect(columns).toBe(2)
 
         await stats.nth(0).click();
         await expect(page).toHaveURL(/[?&]ruta=favoritas/);
     });
 
-    test("Mi Camino permite abrir y cerrar la misma forma de exploración", async ({ page }) => {
+    test("Inspiración permite abrir y cerrar la misma forma de exploración", async ({ page }) => {
         await page.goto("/?ruta=camino");
         const situations = page.locator('[data-action="library-explorer-mode"][data-mode="intencion"]');
         const virtues = page.locator('[data-action="library-explorer-mode"][data-mode="virtud"]');
