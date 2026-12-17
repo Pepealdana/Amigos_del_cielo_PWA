@@ -61,7 +61,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         const navigationStylesheet = "css/32-navegacion-inferior-editorial.css?v=1";
         expect(styles.some(style => style.endsWith("/" + navigationStylesheet))).toBe(true);
         expect(serviceWorker).toContain('"./' + navigationStylesheet + '"');
-        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v455";');
+        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v456";');
     });
 
     test("mantiene URL interna y permite atrás/adelante", async ({ page }) => {
