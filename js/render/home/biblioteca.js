@@ -293,17 +293,16 @@ function renderBiblioteca(catalogo = []) {
                                     : `La novena comienza en ${diasInicio} días`;
                             return `
                                 <article class="library-upcoming-item">
-                                    <div class="library-upcoming-copy">
-                                        <span class="library-card-label">Próxima novena</span>
-                                        <strong>${escaparHTML(novena.name)}</strong>
-                                        <span class="library-upcoming-start">${inicioLabel} · ${escaparHTML(formatearFechaLiturgica({ day: estado.inicio.getDate(), month: estado.inicio.getMonth() + 1 }))}</span>
-                                        <span class="library-upcoming-feast">Celebración: ${escaparHTML(formatearFechaLiturgica(novena.feast))}</span>
+                                    <div class="library-upcoming-visual">
+                                        ${obtenerImagenBiblioteca(novena) ? `<img class="library-upcoming-image" src="${escaparHTML(obtenerImagenBiblioteca(novena))}" alt="${escaparHTML(novena.name)}" loading="lazy" decoding="async">` : `<span class="library-upcoming-image library-visual-placeholder" aria-hidden="true">✦</span>`}
+                                        <div class="library-upcoming-copy">
+                                            <span class="library-card-label">Próxima novena</span>
+                                            <strong>${escaparHTML(novena.name)}</strong>
+                                            <span class="library-upcoming-start">${inicioLabel} · ${escaparHTML(formatearFechaLiturgica({ day: estado.inicio.getDate(), month: estado.inicio.getMonth() + 1 }))}</span>
+                                            <span class="library-upcoming-feast">Celebración: ${escaparHTML(formatearFechaLiturgica(novena.feast))}</span>
+                                        </div>
                                     </div>
-                                    <button class="btn btn-outline library-upcoming-button" type="button"
-                                        data-action="open-novena"
-                                        data-id="${escaparHTML(novena.id)}">
-                                        Iniciar contenido
-                                    </button>
+                                    <button class="btn btn-outline library-upcoming-button" type="button" data-action="open-novena" data-id="${escaparHTML(novena.id)}">Iniciar contenido</button>
                                 </article>
                             `;
                         }).join("")}
