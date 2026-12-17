@@ -385,12 +385,7 @@ body.dark .novena-page .novena-intro {
     line-height: 1.45;
 }
 
-@media (max-width: 600px) {
-    .novena-day-page .saint-image,
-    .saint-history-page .saint-image {
-        width: min(74vw, 280px);
-    }
-}
+/* Las tres vistas conservan el mismo ancho de imagen en todos los breakpoints. */
 
 @media (max-width: 380px) {
     #view .home.novena-day-page .novena-identity-name,
