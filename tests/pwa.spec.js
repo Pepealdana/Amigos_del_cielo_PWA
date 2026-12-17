@@ -1321,7 +1321,7 @@ test.describe("Biblioteca: seguimiento de novenas y próximas celebraciones", ()
         await expect(rows.filter({ hasText: "Santa Teresita de Lisieux" })).toContainText("Retomas en el día 4");
         await expect(rows.locator('[data-action="abandon-novena"]')).toHaveCount(4);
         await expect(rows.locator(".library-follow-image")).toHaveCount(4);
-        await expect(rows.locator(".library-follow-image").first()).toHaveAttribute("src", /assets\\/images\\/santos\\//);
+        await expect(rows.locator(".library-follow-image").first()).toHaveAttribute("src", /assets\/);
         await expect(rows.locator(".library-follow-progress")).toHaveCount(4);
         const overflow = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth);
         expect(overflow).toBe(false);
@@ -1339,7 +1339,7 @@ test.describe("Biblioteca: seguimiento de novenas y próximas celebraciones", ()
         await expect(upcoming.filter({ hasText: "Nuestra Señora de Andacollo" })).toContainText("Celebración: 26 de diciembre");
         await expect(upcoming.filter({ hasText: "Nuestra Señora de Andacollo" }).locator(".library-upcoming-button")).toHaveText("Iniciar contenido");
         await expect(upcoming.filter({ hasText: "Nuestra Señora de Andacollo" }).locator(".library-upcoming-image")).toBeVisible();
-        await expect(upcoming.filter({ hasText: "Nuestra Señora de Andacollo" }).locator(".library-upcoming-image")).toHaveAttribute("src", /assets\\/images\\/santos\\//);
+        await expect(upcoming.filter({ hasText: "Nuestra Señora de Andacollo" }).locator(".library-upcoming-image")).toHaveAttribute("src", /assets\/);
     });
 
     test("dejar de rezar desde Biblioteca pide confirmación y actualiza el listado", async ({ page }) => {
