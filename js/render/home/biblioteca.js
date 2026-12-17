@@ -294,7 +294,7 @@ function renderBiblioteca(catalogo = []) {
                                     <div class="library-upcoming-copy">
                                         <span class="library-card-label">Próxima novena</span>
                                         <strong>${escaparHTML(novena.name)}</strong>
-                                        <span class="library-upcoming-start">${inicioLabel} · ${escaparHTML(formatearFechaLiturgica(estado.inicio))}</span>
+                                        <span class="library-upcoming-start">${inicioLabel} · ${escaparHTML(formatearFechaLiturgica({ day: estado.inicio.getDate(), month: estado.inicio.getMonth() + 1 }))}</span>
                                         <span class="library-upcoming-feast">Celebración: ${escaparHTML(formatearFechaLiturgica(novena.feast))}</span>
                                     </div>
                                     <button class="btn btn-outline library-upcoming-button" type="button"
