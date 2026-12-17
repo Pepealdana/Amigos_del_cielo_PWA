@@ -414,11 +414,22 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
             }
 
             for (const novena of novenas) {
-                // abrirNovena/navegar pueden actualizar el estado de la novena activa.
-                // Conservamos el nombre del catálogo antes de iniciar el recorrido.
-                const expectedName = String(novena.name || "").trim();
-
                 await abrirNovena(novena.id);
+
+                // La interfaz se alimenta del JSON completo cargado por cargarNovena(),
+                // no del nombre resumido del índice del catálogo. Comparamos las vistas
+                // con la misma fuente de datos que realmente renderiza la aplicación.
+                const expectedName = String(state.novenaActual?.name || "").trim();
+                if (!expectedName || state.novenaActual?.id !== novena.id) {
+                    failures.push({
+                        id: novena.id,
+                        view: "carga",
+                        reasons: ["contenido-no-cargado-o-identidad-invalida"],
+                        expectedName
+                    });
+                    continue;
+                }
+
                 await esperarRenderVista();
                 const portada = inspectHeader(".novena-page", novena, expectedName, "portada");
 
