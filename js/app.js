@@ -2298,13 +2298,24 @@ function manejarCambiosPWA(evento) {
 
 }
 
+function actualizarExploradorInspiracion() {
+    if (router.rutaActual !== "camino") return;
+
+    const contenedor = document.getElementById("inspiracion-explorer-content");
+    if (!contenedor) return;
+
+    contenedor.innerHTML = state.bibliotecaExplorador?.modo
+        ? renderExploradorBiblioteca()
+        : "";
+}
+
 function abrirExploradorBiblioteca(modo) {
     if (!["intencion", "virtud"].includes(modo)) {
         return;
     }
 
     // La misma opción funciona como interruptor: abrir y volver a pulsar cierra.
-    // Cambiar de opción abre la nueva y sustituye la anterior.
+    // En Inspiración se actualiza solo el explorador para evitar reconstruir la página.
     if (state.bibliotecaExplorador?.modo === modo) {
         state.bibliotecaExplorador = null;
     } else {
@@ -2320,7 +2331,7 @@ function abrirExploradorBiblioteca(modo) {
     if (router.rutaActual === "biblioteca") {
         mostrarBiblioteca();
     } else if (router.rutaActual === "camino") {
-        mostrarCamino();
+        actualizarExploradorInspiracion();
     }
 }
 
@@ -2330,12 +2341,11 @@ async function seleccionarExploradorBiblioteca(modo, id) {
     }
 
     const definicion = obtenerDefinicionBiblioteca(modo, id);
+    if (!definicion) return;
 
-    if (!definicion) {
-        return;
-    }
+    const esInspiracion = router.rutaActual === "camino";
 
-    // Volver a pulsar la opción abierta la contrae.
+    // Volver a pulsar la opción abierta la contrae sin reconstruir Inspiración.
     if (
         state.bibliotecaExplorador?.modo === modo &&
         state.bibliotecaExplorador?.seleccion === id
@@ -2344,8 +2354,8 @@ async function seleccionarExploradorBiblioteca(modo, id) {
             modo, seleccion: null, cargando: false,
             resultados: null, error: null
         };
-        if (router.rutaActual === "camino") mostrarCamino();
-        else mostrarBiblioteca();
+        if (esInspiracion) actualizarExploradorInspiracion();
+        else if (router.rutaActual === "biblioteca") mostrarBiblioteca();
         return;
     }
 
@@ -2353,17 +2363,21 @@ async function seleccionarExploradorBiblioteca(modo, id) {
         modo,
         seleccion: id,
         cargando: true,
-        resultados: null
+        resultados: null,
+        error: null
     };
 
-    if (router.rutaActual === "camino") {
-        mostrarCamino();
-    } else {
-        mostrarBiblioteca();
-    }
+    if (esInspiracion) actualizarExploradorInspiracion();
+    else if (router.rutaActual === "biblioteca") mostrarBiblioteca();
 
     try {
         const resultado = await obtenerResultadosBiblioteca(modo, id);
+
+        // Una respuesta antigua nunca debe sustituir la selección más reciente.
+        if (
+            state.bibliotecaExplorador?.modo !== modo ||
+            state.bibliotecaExplorador?.seleccion !== id
+        ) return;
 
         state.bibliotecaExplorador = {
             modo,
@@ -2374,6 +2388,11 @@ async function seleccionarExploradorBiblioteca(modo, id) {
         };
     } catch (error) {
         console.error("Error cargando relaciones de Biblioteca:", error);
+
+        if (
+            state.bibliotecaExplorador?.modo !== modo ||
+            state.bibliotecaExplorador?.seleccion !== id
+        ) return;
 
         state.bibliotecaExplorador = {
             modo,
@@ -2387,7 +2406,7 @@ async function seleccionarExploradorBiblioteca(modo, id) {
     if (router.rutaActual === "biblioteca") {
         mostrarBiblioteca();
     } else if (router.rutaActual === "camino") {
-        mostrarCamino();
+        actualizarExploradorInspiracion();
     }
 }
 
