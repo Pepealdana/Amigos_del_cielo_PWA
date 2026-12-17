@@ -449,7 +449,7 @@ function renderExploradorBiblioteca() {
                 <strong>No pudimos completar la búsqueda.</strong>
                 <p>${escaparHTML(explorador.error)}</p>
                 <button type="button" class="btn btn-outline"
-                    data-action="library-explorer-select"
+                    data-action="library-explorer-retry"
                     data-mode="${escaparHTML(explorador.modo)}"
                     data-id="${escaparHTML(explorador.seleccion)}">Intentar nuevamente</button>
             </div>`;
