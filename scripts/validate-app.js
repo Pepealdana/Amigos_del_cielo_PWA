@@ -252,41 +252,54 @@ function checkInteractiveActions() {
   walk(path.join(ROOT, "js"));
 
   const actions = new Set();
-  const routes = new Set();
   const handlers = new Set();
+  const routes = new Set();
   const routerRoutes = new Set();
+
+  function addStaticValue(target, value) {
+    const normalized = value.trim();
+    // Los atributos construidos con estado/interpolaciones se validan en ejecución,
+    // no como si su expresión completa fuera el nombre literal de una acción.
+    if (!normalized || normalized.includes("${") || normalized.includes("{") ||
+        normalized.includes("}") || normalized.includes("+")) return;
+    target.add(normalized);
+  }
 
   for (const file of files) {
     const source = fs.readFileSync(path.join(ROOT, file), "utf8");
 
-    for (const match of source.matchAll(/data-action\\s*=\\s*["']([^"']+)["']/g)) {
-      if (!match[1].includes("${") && !match[1].includes("{")) actions.add(match[1]);
+    // HTML escrito en template literals.
+    for (const match of source.matchAll(/data-action\s*=\s*["']([^"']+)["']/g)) {
+      addStaticValue(actions, match[1]);
+    }
+    for (const match of source.matchAll(/data-route\s*=\s*["']([^"']+)["']/g)) {
+      addStaticValue(routes, match[1]);
     }
 
-    for (const match of source.matchAll(/data-action=\\?"([^"]+)\\?"/g)) {
-      actions.add(match[1]);
+    // HTML escrito en strings JavaScript con comillas escapadas.
+    for (const match of source.matchAll(/data-action=\\?["']([^"'\\]+)\\?["']/g)) {
+      addStaticValue(actions, match[1]);
     }
 
-    for (const match of source.matchAll(/case\\s+["']([^"']+)["']\\s*:/g)) {
+    // El despachador actual usa comparaciones tipo === y algunos switch/case.
+    for (const match of source.matchAll(/\b(?:tipo|accion)\s*===\s*["']([^"']+)["']/g)) {
       handlers.add(match[1]);
     }
-
-    for (const match of source.matchAll(/data-route\\s*=\\s*["']([^"']+)["']/g)) {
-      routes.add(match[1]);
-    }
-
-    for (const match of source.matchAll(/case\\s+["']([^"']+)["']\\s*:/g)) {
-      routerRoutes.add(match[1]);
+    for (const match of source.matchAll(/\bcase\s+["']([^"']+)["']\s*:/g)) {
+      handlers.add(match[1]);
     }
   }
 
+  // Acciones resueltas por delegación o por controladores compartidos.
   const knownDirectActions = new Set([
-    "open-novena", "open-profile", "open-camino-profile", "open-camino-history", "explore-camino-virtue", "draw-patron", "open-patron-profile",
+    "open-novena", "open-profile", "open-camino-profile", "open-camino-history",
+    "explore-camino-virtue", "draw-patron", "open-patron-profile",
     "continue-novena", "next-day", "previous-day", "favorite-novena",
-    "share-novena", "start-novena", "finish-novena", "restart-novena", "abandon-novena", "confirm-abandon-novena",
-    "toggle-extended-history", "text-size", "theme", "retry-app",
-    "go-library", "go-camino", "library-explorer-mode", "library-explorer-select",
-    "library-explorer-reset", "go-novena", "share-app", "region"
+    "share-novena", "start-novena", "finish-novena", "restart-novena",
+    "abandon-novena", "confirm-abandon-novena", "toggle-extended-history",
+    "text-size", "theme", "retry-app", "go-library", "go-camino",
+    "library-explorer-mode", "library-explorer-select", "library-explorer-reset",
+    "go-novena", "share-app", "region"
   ]);
 
   for (const action of actions) {
@@ -297,7 +310,17 @@ function checkInteractiveActions() {
 
   const indexSource = fs.readFileSync(path.join(ROOT, "index.html"), "utf8");
   for (const match of indexSource.matchAll(/data-route\s*=\s*["']([^"']+)["']/g)) {
-    routes.add(match[1]);
+    addStaticValue(routes, match[1]);
+  }
+
+  // Las rutas se declaran en el router central. Leerlo explícitamente evita
+  // confundir una ruta válida con una acción o ruta que no tenga destino.
+  const routerFile = path.join(ROOT, "js", "router.js");
+  if (fs.existsSync(routerFile)) {
+    const routerSource = fs.readFileSync(routerFile, "utf8");
+    for (const match of routerSource.matchAll(/\bcase\s+["']([^"']+)["']\s*:/g)) {
+      routerRoutes.add(match[1]);
+    }
   }
 
   for (const route of routes) {
