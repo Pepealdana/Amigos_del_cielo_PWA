@@ -9,7 +9,7 @@ self.addEventListener("message", event => {
    SERVICE WORKER
 ========================================== */
 
-const CACHE_NAME = "amigos-del-cielo-v458";
+const CACHE_NAME = "amigos-del-cielo-v459";
 
 const APP_SHELL = [
     "./",
@@ -37,7 +37,7 @@ const APP_SHELL = [
     "./css/20-rosario-portada.css?v=421",
     "./css/21-modernizacion-ui.css?v=424",
     "./css/22-dark-mode-refinement.css?v=427",
-    "./css/23-configuracion-header-armonizados.css?v=6",
+    "./css/23-configuracion-header-armonizados.css?v=7",
     "./css/24-pulido-microinteracciones.css?v=2",
     "./css/25-scroll-reveal.css?v=2",
     "./css/26-mi-camino-redesign.css?v=2",
@@ -47,11 +47,11 @@ const APP_SHELL = [
     "./css/30-patronazgos-virtudes.css?v=5",
     "./css/31-acciones-novena.css?v=4",
     "./css/32-navegacion-inferior-editorial.css?v=1",
-    "./js/services/headerMotion.js?v=426",
+    "./js/services/headerMotion.js?v=427",
     "./js/services/scrollReveal.js?v=2",
     "./assets/images/ambientes/amanecer-camino.png",
-    "./js/services/lecturasBiblicasService.js?v=377",
-    "./js/services/acompanamientoEspiritualService.js?v=378",
+    "./js/services/lecturasBiblicasService.js?v=378",
+    "./js/services/acompanamientoEspiritualService.js?v=379",
     "./data/san-juan-pablo-ii.json",
     "./data/san-maximiliano-maria-kolbe.json",
     "./data/santa-monica.json",
