@@ -313,7 +313,23 @@ test.describe("Inspiración — explorador sin parpadeo", () => {
         expect(layout.columns.split(" ").length).toBe(2);
         expect(layout.direction).toBe("row");
         expect(layout.number).toBeGreaterThan(0);
+        expect(layout.number).toBeLessThanOrEqual(40);
         expect(layout.label).toBeGreaterThan(0);
+        const summaryCard = page.locator(".camino-prayer-hub-social");
+        const cardGeometry = await summaryCard.evaluate(node => {
+            const rect = node.getBoundingClientRect();
+            const stat = node.querySelector(".camino-prayer-social-stat");
+            return {
+                height: rect.height,
+                statBackground: getComputedStyle(stat).backgroundColor,
+                statRadius: getComputedStyle(stat).borderRadius,
+                overflow: document.documentElement.scrollWidth > window.innerWidth
+            };
+        });
+        expect(cardGeometry.height).toBeLessThan(190);
+        expect(cardGeometry.statBackground).not.toBe("rgba(0, 0, 0, 0)");
+        expect(cardGeometry.statRadius).not.toBe("0px");
+        expect(cardGeometry.overflow).toBe(false);
         await expect(page.locator(".inspiracion-virtue")).toBeVisible();
         expect(await page.locator(".inspiracion-virtue").evaluate(node =>
             getComputedStyle(node, "::after").content
