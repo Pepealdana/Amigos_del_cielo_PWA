@@ -99,7 +99,16 @@
                 if (Number.isFinite(pixels)) baseSizes.set(element, pixels);
             });
             baseSizes.forEach((pixels, element) => {
-                element.style.fontSize = (pixels * preferences.scale) + "px";
+                // Varios estilos editoriales fijan tamaños con !important.
+                // La asignación normal de style.fontSize no los supera;
+                // por eso A+ parecía funcionar en títulos, pero no en algunos
+                // párrafos y subtítulos. Aplicamos el mismo nivel de prioridad
+                // y conservamos el tamaño base de cada nodo.
+                element.style.setProperty(
+                    "font-size",
+                    (pixels * preferences.scale) + "px",
+                    "important"
+                );
             });
         }
     }
@@ -269,6 +278,10 @@
         const reading = routeReading();
         if (reading) {
             addReaderToolbar(reading);
+            // La vista puede terminar de renderizarse o incorporar contenido
+            // después de crear la barra. Reaplicar preferencias garantiza
+            // que todo texto nuevo reciba el tamaño seleccionado.
+            applyPreferences();
         } else {
             addSettingsPanel();
             addRecentReading();
