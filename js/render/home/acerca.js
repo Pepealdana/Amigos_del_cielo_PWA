@@ -252,7 +252,7 @@ function renderAcerca() {
                     </li>
 
                     <li>
-                        <strong>Mi camino</strong>
+                        <strong>Inspiración</strong>
                         <span>Consulta y continúa el progreso de tus novenas.</span>
                     </li>
 
