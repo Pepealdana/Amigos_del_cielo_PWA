@@ -1324,6 +1324,19 @@ test.describe("Biblioteca: seguimiento de novenas y próximas celebraciones", ()
         expect(overflow).toBe(false);
     });
 
+    test("separa el inicio de la novena de la fecha de celebración", async ({ page }) => {
+        await page.clock.install({ time: new Date("2026-12-17T12:00:00") });
+        await page.setViewportSize({ width: 390, height: 844 });
+        await page.goto("/?ruta=biblioteca");
+
+        const upcoming = page.locator(".library-upcoming-item");
+        await expect(upcoming.first()).toBeVisible();
+        await expect(page.locator("#library-next-title")).toHaveText("Próximas celebraciones");
+        await expect(upcoming.filter({ hasText: "Nuestra Señora de Andacollo" })).toContainText("La novena comienza mañana");
+        await expect(upcoming.filter({ hasText: "Nuestra Señora de Andacollo" })).toContainText("Celebración: 26 de diciembre");
+        await expect(upcoming.filter({ hasText: "Nuestra Señora de Andacollo" }).locator(".library-upcoming-button")).toHaveText("Iniciar contenido");
+    });
+
     test("dejar de rezar desde Biblioteca pide confirmación y actualiza el listado", async ({ page }) => {
         await page.addInitScript(() => {
             localStorage.setItem("adc-progress", JSON.stringify({
