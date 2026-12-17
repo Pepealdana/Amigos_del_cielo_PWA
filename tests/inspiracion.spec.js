@@ -27,7 +27,7 @@ test.describe("Inspiración — accesibilidad y colecciones", () => {
 
             await expect(gallery).toHaveAttribute("role", "list");
             const items = gallery.locator('[role="listitem"]');
-            await expect(items).toHaveCountGreaterThan(0);
+            expect(await items.count()).toBeGreaterThan(0);
 
             for (let j = 0; j < await items.count(); j++) {
                 const button = items.nth(j).getByRole("button");
