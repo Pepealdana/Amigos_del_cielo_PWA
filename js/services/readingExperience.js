@@ -68,6 +68,33 @@
         if (!body) return;
         body.style.setProperty("--adc-reading-scale", String(preferences.scale));
         body.classList.toggle("adc-prayer-mode", Boolean(preferences.prayerMode && routeReading()));
+
+        // Escala cada elemento que contiene texto directamente. Capturamos
+        // primero su tamaño computado original para conservar la jerarquía
+        // tipográfica (títulos, párrafos, listas, etiquetas y citas).
+        // La captura se hace una sola vez por nodo para evitar escalados acumulativos.
+        const readingRoot = document.querySelector("#view .novena-day-page");
+        if (readingRoot) {
+            const walker = document.createTreeWalker(readingRoot, NodeFilter.SHOW_TEXT);
+            const textElements = new Set();
+            while (walker.nextNode()) {
+                const node = walker.currentNode;
+                if (!node.nodeValue.trim()) continue;
+                const element = node.parentElement;
+                if (!element || element.closest("button, nav, .adc-reader-toolbar, script, style, svg")) continue;
+                textElements.add(element);
+            }
+            textElements.forEach(element => {
+                if (!element.dataset.adcReadingBaseFontSize) {
+                    const baseSize = getComputedStyle(element).fontSize;
+                    if (baseSize) element.dataset.adcReadingBaseFontSize = baseSize;
+                }
+                const baseSize = element.dataset.adcReadingBaseFontSize;
+                if (baseSize) {
+                    element.style.fontSize = `calc(var(--adc-reading-scale) * ${baseSize})`;
+                }
+            });
+        }
     }
 
     function routeReading() {
