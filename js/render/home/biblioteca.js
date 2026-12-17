@@ -248,7 +248,7 @@ function renderBiblioteca(catalogo = []) {
                                     </span>
                                     <strong class="library-follow-name">${escaparHTML(novena.name)}</strong>
                                     <span class="library-follow-day">
-                                        ${estado.pausada ? "Quedaste en" : "Te corresponde"}
+                                        ${estado.pausada ? "Retomas en" : "Te corresponde"}
                                         el día ${estado.siguienteDia} de ${estado.totalDias}
                                         <span class="library-follow-completed">· ${estado.cantidadRezada} ${estado.cantidadRezada === 1 ? "día rezado" : "días rezados"}</span>
                                     </span>
