@@ -376,30 +376,54 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
                 const font = name ? getComputedStyle(name).fontFamily : "";
                 const titleSize = name ? getComputedStyle(name).fontSize : "";
                 const imageWidth = image ? getComputedStyle(image).width : "";
+                const legacyHeaderFeast = root?.querySelector(
+                    ":scope > .saint-feast, .novena-identity .saint-feast"
+                );
+                const reasons = [];
 
-                if (!identity ||
-                    name?.textContent.trim() !== novena.name ||
-                    !feast ||
-                    !image ||
-                    !font.toLowerCase().includes("georgia") ||
-                    !titleSize ||
-                    !imageWidth ||
-                    identity.textContent.includes("📅") ||
-                    root.querySelector(".saint-feast")) {
-                    failures.push({ id: novena.id, view, title: name?.textContent.trim(), font, titleSize, imageWidth });
+                if (!root) reasons.push("vista-no-renderizada");
+                if (!identity) reasons.push("identidad-ausente");
+                if (name?.textContent.trim() !== novena.name) reasons.push("nombre-no-coincide");
+                if (!feast || !feast.textContent.trim()) reasons.push("fecha-ausente");
+                if (!image || !image.getAttribute("src")) reasons.push("imagen-ausente");
+                if (!font.toLowerCase().includes("georgia")) reasons.push("tipografia-no-georgia");
+                if (!titleSize) reasons.push("tamano-titulo-ausente");
+                if (!imageWidth) reasons.push("ancho-imagen-ausente");
+                if (identity?.textContent.includes("📅")) reasons.push("emoji-calendario-en-identidad");
+                if (legacyHeaderFeast) reasons.push("cabecera-legada-saint-feast");
+
+                if (reasons.length) {
+                    failures.push({
+                        id: novena.id,
+                        view,
+                        reasons,
+                        title: name?.textContent.trim() || "",
+                        font,
+                        titleSize,
+                        imageWidth
+                    });
                 }
 
                 return { titleSize, imageWidth, font };
             }
 
+            function esperarRenderVista() {
+                return new Promise(resolve => {
+                    requestAnimationFrame(() => requestAnimationFrame(resolve));
+                });
+            }
+
             for (const novena of novenas) {
                 await abrirNovena(novena.id);
+                await esperarRenderVista();
                 const portada = inspectHeader(".novena-page", novena, "portada");
 
                 navegar("historia");
+                await esperarRenderVista();
                 const historia = inspectHeader(".saint-history-page", novena, "historia");
 
                 navegar("dia", { dia: 1 });
+                await esperarRenderVista();
                 const dia = inspectHeader(".novena-day-page", novena, "día");
 
                 if (portada.titleSize !== historia.titleSize ||
