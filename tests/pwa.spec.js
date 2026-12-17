@@ -1262,10 +1262,12 @@ test.describe("Santo Rosario: recorrido único", () => {
             document.documentElement.classList.add("dark-preload");
         });
 
-        const card = page.locator(".library-today-card");
-        await expect(card).toBeVisible();
-        const background = await card.evaluate(element => getComputedStyle(element).backgroundColor);
-        expect(background).not.toBe("rgb(255, 255, 255)");
+        const library = page.locator(".library-new");
+        await expect(library).toBeVisible();
+        const ink = await library.evaluate(element =>
+            getComputedStyle(element).getPropertyValue("--library-ink").trim()
+        );
+        expect(ink).toBe("#e0ebf4");
     });
 
 });
