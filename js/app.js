@@ -2310,10 +2310,20 @@ function manejarCambiosPWA(evento) {
 function actualizarExploradorInspiracion() {
     if (router.rutaActual !== "camino") return;
 
+    const modoActivo = state.bibliotecaExplorador?.modo || null;
+
+    // Mantener sincronizado el estado accesible de ambos controles sin
+    // reconstruir la sección ni perder el foco del botón pulsado.
+    document.querySelectorAll('[data-action="library-explorer-mode"]').forEach(boton => {
+        const activo = boton.dataset.mode === modoActivo;
+        boton.setAttribute("aria-pressed", String(activo));
+        boton.classList.toggle("is-active", activo);
+    });
+
     const contenedor = document.getElementById("inspiracion-explorer-content");
     if (!contenedor) return;
 
-    contenedor.innerHTML = state.bibliotecaExplorador?.modo
+    contenedor.innerHTML = modoActivo
         ? renderExploradorBiblioteca()
         : "";
 }
