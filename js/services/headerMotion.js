@@ -28,15 +28,25 @@
       ticking=false;
     }
 
-    /* Establece el estado inicial sin transición para evitar el parpadeo. */
-    update();
-    window.requestAnimationFrame(()=>{
+    /* Sincroniza el estado inicial sin animaciones. Se repite en pageshow
+       para cubrir recargas y restauraciones desde la caché de navegación. */
+    function initializeHeader(){
+      header.classList.remove("adc-header-ready");
+      const y=Math.max(0,window.scrollY||document.documentElement.scrollTop||0);
+      header.classList.remove("is-hidden");
+      header.classList.toggle("is-scrolled",y>12);
+      lastY=y;
+      update();
       window.requestAnimationFrame(()=>{
-        initialized=true;
-        header.classList.add("adc-header-ready");
-        lastY=window.scrollY||document.documentElement.scrollTop||0;
+        window.requestAnimationFrame(()=>{
+          initialized=true;
+          header.classList.add("adc-header-ready");
+          lastY=Math.max(0,window.scrollY||document.documentElement.scrollTop||0);
+        });
       });
-    });
+    }
+
+    initializeHeader();
 
     window.addEventListener("scroll",()=>{
       if(!ticking){
@@ -45,11 +55,7 @@
       }
     },{passive:true});
 
-    window.addEventListener("pageshow",()=>{
-      lastY=window.scrollY||document.documentElement.scrollTop||0;
-      header.classList.remove("is-hidden");
-      header.classList.toggle("is-scrolled",lastY>12);
-    });
+    window.addEventListener("pageshow",initializeHeader);
 
     document.addEventListener("focusin",e=>{
       if(e.target.closest("input,textarea,select"))header.classList.remove("is-hidden");
