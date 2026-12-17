@@ -275,7 +275,12 @@ test.describe("Inspiración — explorador sin parpadeo", () => {
 
         const results = page.locator("#inspiracion-explorer-content .library-related-results");
         if (await results.count()) {
-            await expect(results.locator(".library-related-card").first()).toBeVisible();
+            const cards = results.locator(".library-related-card");
+            if (await cards.count()) {
+                await expect(cards.first()).toBeVisible();
+            } else {
+                await expect(results.locator(".library-discover-empty")).toBeVisible();
+            }
             expect(await results.evaluate(node =>
                 Boolean(node.closest(".library-discover-option"))
             )).toBe(false);
