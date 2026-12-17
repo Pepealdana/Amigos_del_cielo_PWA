@@ -202,14 +202,34 @@ function obtenerPatronoAnual(anio = new Date().getFullYear()) {
 }
 
 function registrarPatronoAnual(anio, santo) {
-    if (!anio || !santo?.id) return false;
+    const anioActual = new Date().getFullYear();
+    const clave = String(anio);
 
-    state.patronoAnual[String(anio)] = {
+    // Solo se puede registrar el amigo del año vigente y una única vez.
+    // La comprobación se hace también en la capa de almacenamiento para
+    // impedir sobrescrituras desde cualquier otro flujo de la aplicación.
+    if (
+        !Number.isInteger(Number(anio)) ||
+        Number(anio) !== anioActual ||
+        !santo?.id ||
+        !state.patronoAnual ||
+        Object.prototype.hasOwnProperty.call(state.patronoAnual, clave)
+    ) {
+        return false;
+    }
+
+    const registro = {
         santoId: santo.id,
         fechaAsignacion: new Date().toISOString()
     };
 
-    return guardarPatronoAnual();
+    state.patronoAnual[clave] = registro;
+
+    if (guardarPatronoAnual()) return true;
+
+    // Si el almacenamiento falla, no dejar una elección fantasma en memoria.
+    delete state.patronoAnual[clave];
+    return false;
 }
 
 /* ==========================================
