@@ -735,7 +735,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         });
         await page.goto("/");
         const activa = page.locator(".continue-card").filter({ hasText: "San José" });
-        const pausada = page.locator(".paused-continue-card").filter({ hasText: "Santa Teresita" });
+        const pausada = page.locator(".paused-continue-card").filter({ hasText: "Santa Teresita de Lisieux" });
         await expect(activa).toContainText("Siguiente: día 3 de 9");
         await expect(activa.getByRole("button", { name: "Pausar" })).toBeVisible();
         await expect(pausada).toContainText("siguiente: día 4 de 9");
