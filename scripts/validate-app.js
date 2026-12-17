@@ -269,23 +269,23 @@ function checkInteractiveActions() {
     const source = fs.readFileSync(path.join(ROOT, file), "utf8");
 
     // HTML escrito en template literals.
-    for (const match of source.matchAll(/data-action\\s*=\\s*["']([^"']+)["']/g)) {
+    for (const match of source.matchAll(/data-action\s*=\s*["']([^"']+)["']/g)) {
       addStaticValue(actions, match[1]);
     }
-    for (const match of source.matchAll(/data-route\\s*=\\s*["']([^"']+)["']/g)) {
+    for (const match of source.matchAll(/data-route\s*=\s*["']([^"']+)["']/g)) {
       addStaticValue(routes, match[1]);
     }
 
     // HTML escrito en strings JavaScript con comillas escapadas.
-    for (const match of source.matchAll(/data-action=\\\\?["']([^"'\\\\]+)\\\\?["']/g)) {
+    for (const match of source.matchAll(/data-action=\\?["']([^"'\\]+)\\?["']/g)) {
       addStaticValue(actions, match[1]);
     }
 
     // El despachador actual usa comparaciones tipo === y algunos switch/case.
-    for (const match of source.matchAll(/\\b(?:tipo|accion)\\s*===\\s*["']([^"']+)["']/g)) {
+    for (const match of source.matchAll(/\b(?:tipo|accion)\s*===\s*["']([^"']+)["']/g)) {
       handlers.add(match[1]);
     }
-    for (const match of source.matchAll(/\\bcase\\s+["']([^"']+)["']\\s*:/g)) {
+    for (const match of source.matchAll(/\bcase\s+["']([^"']+)["']\s*:/g)) {
       handlers.add(match[1]);
     }
   }
@@ -309,7 +309,7 @@ function checkInteractiveActions() {
   }
 
   const indexSource = fs.readFileSync(path.join(ROOT, "index.html"), "utf8");
-  for (const match of indexSource.matchAll(/data-route\\s*=\\s*["']([^"']+)["']/g)) {
+  for (const match of indexSource.matchAll(/data-route\s*=\s*["']([^"']+)["']/g)) {
     addStaticValue(routes, match[1]);
   }
 
@@ -318,7 +318,7 @@ function checkInteractiveActions() {
   const routerFile = path.join(ROOT, "js", "router.js");
   if (fs.existsSync(routerFile)) {
     const routerSource = fs.readFileSync(routerFile, "utf8");
-    for (const match of routerSource.matchAll(/\\bcase\\s+["']([^"']+)["']\\s*:/g)) {
+    for (const match of routerSource.matchAll(/\bcase\s+["']([^"']+)["']\s*:/g)) {
       routerRoutes.add(match[1]);
     }
   }
