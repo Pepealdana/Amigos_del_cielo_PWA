@@ -9,7 +9,7 @@ const FUENTES_PONTIFICIAS_DIA = [
     {
         keys: ["pobres", "pobreza", "caridad", "misericordia", "servicio", "necesitados"],
         quote: "El amor cristiano supera cualquier barrera, acerca a los lejanos, reúne a los extraños.",
-        author: "León XIV",
+        author: "Papa León XIV",
         document: "Exhortación apostólica Dilexi te",
         reference: "§120",
         url: "https://www.vatican.va/content/leo-xiv/es/apost_exhortations/documents/20251004-dilexi-te.html",
@@ -19,7 +19,7 @@ const FUENTES_PONTIFICIAS_DIA = [
     {
         keys: ["dignidad", "paz", "fraternidad", "respeto", "unidad", "dialogo", "justicia"],
         quote: "El verdadero progreso nace siempre de un corazón abierto al otro, de una inteligencia dispuesta a escuchar.",
-        author: "León XIV",
+        author: "Papa León XIV",
         document: "Carta encíclica Magnifica humanitas",
         reference: "§15",
         url: "https://www.vatican.va/content/leo-xiv/es/encyclicals/documents/20260515-magnifica-humanitas.html",
@@ -29,7 +29,7 @@ const FUENTES_PONTIFICIAS_DIA = [
     {
         keys: ["amor", "caridad", "fraternidad", "amistad", "familia", "unidad"],
         quote: "El amor no es solamente un sentimiento.",
-        author: "Benedicto XVI",
+        author: "Papa Benedicto XVI",
         document: "Carta encíclica Deus caritas est",
         reference: "§17",
         url: "https://www.vatican.va/content/benedict-xvi/es/encyclicals/documents/hf_ben-xvi_enc_20051225_deus-caritas-est.html",
@@ -39,7 +39,7 @@ const FUENTES_PONTIFICIAS_DIA = [
     {
         keys: ["esperanza", "confianza", "perseverancia", "fortaleza", "sufrimiento", "prueba", "consuelo"],
         quote: "Nuestra esperanza es siempre y esencialmente también esperanza para los otros.",
-        author: "Benedicto XVI",
+        author: "Papa Benedicto XVI",
         document: "Carta encíclica Spe salvi",
         reference: "§48",
         url: "https://www.vatican.va/content/benedict-xvi/es/encyclicals/documents/hf_ben-xvi_enc_20071130_spe-salvi.html",
@@ -49,7 +49,7 @@ const FUENTES_PONTIFICIAS_DIA = [
     {
         keys: ["misericordia", "perdon", "reconciliacion", "conversion", "pecado"],
         quote: "Con Jesucristo siempre nace y renace la alegría.",
-        author: "Francisco",
+        author: "Papa Francisco",
         document: "Exhortación apostólica Evangelii gaudium",
         reference: "§1",
         url: "https://www.vatican.va/content/francesco/es/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html",
@@ -59,7 +59,7 @@ const FUENTES_PONTIFICIAS_DIA = [
     {
         keys: ["servicio", "servir", "pobres", "pobreza", "educacion", "educador", "ninos", "jóvenes", "jovenes", "acogida"],
         quote: "Los pobres tienen mucho que enseñarnos.",
-        author: "Francisco",
+        author: "Papa Francisco",
         document: "Exhortación apostólica Evangelii gaudium",
         reference: "§198",
         url: "https://www.vatican.va/content/francesco/es/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html",
@@ -69,7 +69,7 @@ const FUENTES_PONTIFICIAS_DIA = [
     {
         keys: ["vocacion", "llamada", "discernimiento", "juventud", "joven", "decision"],
         quote: "Él está en ti, Él está contigo y nunca se va.",
-        author: "Francisco",
+        author: "Papa Francisco",
         document: "Exhortación apostólica Christus vivit",
         reference: "§2",
         url: "https://www.vatican.va/content/francesco/es/apost_exhortations/documents/papa-francesco_esortazione-ap_20190325_christus-vivit.html",
@@ -79,7 +79,7 @@ const FUENTES_PONTIFICIAS_DIA = [
     {
         keys: ["creacion", "ecologia", "naturaleza", "francisco de asis", "cuidado"],
         quote: "Nos invitan a «labrar y cuidar» el jardín del mundo.",
-        author: "Francisco",
+        author: "Papa Francisco",
         document: "Carta encíclica Laudato si'",
         reference: "§67",
         url: "https://www.vatican.va/content/francesco/es/encyclicals/documents/papa-francesco_20150524_enciclica-laudato-si.html",
@@ -89,7 +89,7 @@ const FUENTES_PONTIFICIAS_DIA = [
     {
         keys: ["dignidad", "respeto", "justicia", "verdad", "integridad"],
         quote: "Cada ser humano es creado por amor, hecho a imagen y semejanza de Dios.",
-        author: "Francisco",
+        author: "Papa Francisco",
         document: "Carta encíclica Laudato si'",
         reference: "§65",
         url: "https://www.vatican.va/content/francesco/es/encyclicals/documents/papa-francesco_20150524_enciclica-laudato-si.html",
@@ -99,7 +99,7 @@ const FUENTES_PONTIFICIAS_DIA = [
     {
         keys: ["maria", "virgen", "madre", "rosario", "anunciacion", "advocacion"],
         quote: "Santa María, Madre de Dios, Madre nuestra, enséñanos a creer, esperar y amar contigo.",
-        author: "Benedicto XVI",
+        author: "Papa Benedicto XVI",
         document: "Carta encíclica Spe salvi",
         reference: "§50",
         url: "https://www.vatican.va/content/benedict-xvi/es/encyclicals/documents/hf_ben-xvi_enc_20071130_spe-salvi.html",
@@ -109,7 +109,7 @@ const FUENTES_PONTIFICIAS_DIA = [
     {
         keys: ["oracion", "contemplacion", "silencio", "eucaristia", "adoracion", "vida interior"],
         quote: "La oración es un ejercicio del deseo.",
-        author: "Benedicto XVI, citando a san Agustín",
+        author: "Papa Benedicto XVI, citando a san Agustín",
         document: "Carta encíclica Spe salvi",
         reference: "§33",
         url: "https://www.vatican.va/content/benedict-xvi/es/encyclicals/documents/hf_ben-xvi_enc_20071130_spe-salvi.html",
@@ -119,7 +119,7 @@ const FUENTES_PONTIFICIAS_DIA = [
     {
         keys: ["mision", "apostolado", "evangelizacion", "testimonio", "martirio"],
         quote: "La alegría del Evangelio llena el corazón y la vida entera de los que se encuentran con Jesús.",
-        author: "Francisco",
+        author: "Papa Francisco",
         document: "Exhortación apostólica Evangelii gaudium",
         reference: "§1",
         url: "https://www.vatican.va/content/francesco/es/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html",
@@ -182,7 +182,6 @@ function obtenerAcompanamientoEspiritual(novena, dia) {
         kind: "pontifical",
         heading: "Para meditar",
         ...source,
-        note: "Fragmento de un documento pontificio relacionado con el tema de esta jornada."
     };
 }
 
@@ -201,7 +200,7 @@ function renderAcompanamientoEspiritual(novena, dia) {
             <p class="spiritual-companion-author">${escaparHTML(item.author || "")}</p>
             <p class="spiritual-companion-source">${escaparHTML(sourceLine)}</p>
             ${item.source ? `<p class="spiritual-companion-source">${escaparHTML(item.source)}</p>` : ""}
-            <p class="spiritual-companion-note">${escaparHTML(item.note)}</p>
+            ${item.note ? `<p class="spiritual-companion-note">${escaparHTML(item.note)}</p>` : ""}
             ${item.url ? `<p class="spiritual-companion-source">Fuente documental: <a href="${escaparHTML(item.url)}" target="_blank" rel="noopener noreferrer">Santa Sede</a></p>` : ""}
             ${item.guide ? `<p class="spiritual-companion-guide"><strong>Para meditar:</strong> ${escaparHTML(item.guide)}</p>` : ""}
             ${item.question ? `<p class="spiritual-companion-question"><strong>Pregunta para la oración:</strong> ${escaparHTML(item.question)}</p>` : ""}
