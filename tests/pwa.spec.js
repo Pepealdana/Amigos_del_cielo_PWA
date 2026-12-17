@@ -61,7 +61,10 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         const navigationStylesheet = "css/32-navegacion-inferior-editorial.css?v=1";
         expect(styles.some(style => style.endsWith("/" + navigationStylesheet))).toBe(true);
         expect(serviceWorker).toContain('"./' + navigationStylesheet + '"');
-        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v459";');
+        const libraryStylesheet = "css/33-biblioteca-identidad-editorial.css?v=1";
+        expect(styles.some(style => style.endsWith("/" + libraryStylesheet))).toBe(true);
+        expect(serviceWorker).toContain('"./' + libraryStylesheet + '"');
+        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v460";');
     });
 
     test("el header sincroniza el scroll restaurado sin animar la carga inicial", async ({ page }) => {
@@ -1223,5 +1226,49 @@ test.describe("Santo Rosario: recorrido único", () => {
         expect(progress.decadeCount).toBe(0);
         expect(progress.completed).toEqual([]);
     });
+    test("Biblioteca aplica la identidad editorial y conserva búsqueda y accesos en móvil", async ({ page }) => {
+        await page.setViewportSize({ width: 390, height: 844 });
+        await page.goto("/?ruta=biblioteca");
+
+        const library = page.locator(".library-new");
+        await expect(library).toBeVisible();
+        await expect(library.locator(".library-hero .page-title")).toContainText("Biblioteca espiritual");
+        await expect(library.locator(".library-today")).toBeVisible();
+        await expect(library.locator(".library-action-card")).toHaveCount(4);
+        await expect(library.locator("#library-search")).toBeVisible();
+
+        const visual = await library.evaluate(element => {
+            const heading = element.querySelector(".library-section-heading h3");
+            const today = element.querySelector(".library-today-card");
+            return {
+                headingFont: heading ? getComputedStyle(heading).fontFamily : "",
+                todayRadius: today ? getComputedStyle(today).borderRadius : "",
+                horizontalOverflow: document.documentElement.scrollWidth > window.innerWidth
+            };
+        });
+        expect(visual.headingFont.toLowerCase()).toContain("georgia");
+        expect(visual.todayRadius).not.toBe("0px");
+        expect(visual.horizontalOverflow).toBe(false);
+
+        await library.locator("#library-search").fill("san jose");
+        await expect(library.locator("#library-list .library-result").first()).toBeVisible();
+        await expect(library.locator("#library-list")).toContainText("San José");
+    });
+
+    test("Biblioteca conserva contraste de superficies en modo oscuro", async ({ page }) => {
+        await page.goto("/?ruta=biblioteca");
+        await page.evaluate(() => {
+            document.documentElement.dataset.theme = "oscuro";
+            document.documentElement.classList.add("dark-preload");
+        });
+
+        const library = page.locator(".library-new");
+        await expect(library).toBeVisible();
+        const ink = await library.evaluate(element =>
+            getComputedStyle(element).getPropertyValue("--library-ink").trim()
+        );
+        expect(ink).toBe("#e0ebf4");
+    });
+
 });
 

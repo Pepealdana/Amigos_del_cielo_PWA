@@ -1,0 +1,540 @@
+/* ==========================================================
+   BIBLIOTECA — IDENTIDAD EDITORIAL ESPIRITUAL
+   Opción A: azul profundo, serif editorial, dorado discreto,
+   superficies claras y ritmo de lectura. Solo presentación.
+========================================================== */
+
+#view .library-new {
+  --library-ink: #294967;
+  --library-muted: #718397;
+  --library-gold: #c59e5b;
+  --library-paper: #f5f8fb;
+  --library-surface: #fff;
+  --library-line: rgba(72, 105, 135, .16);
+  --library-shadow: 0 5px 20px rgba(36, 68, 94, .055);
+  width: 100%;
+  max-width: 1040px;
+  margin-inline: auto;
+  padding: 0 24px 3rem;
+  color: var(--color-text, #334b60);
+  box-sizing: border-box;
+}
+
+#view .library-new .library-hero {
+  margin-bottom: clamp(1.5rem, 3vw, 2.25rem) !important;
+}
+
+/* Los bloques se leen como capítulos de una misma obra editorial. */
+#view .library-new > section:not(.library-hero) {
+  position: relative;
+  margin: 0;
+  padding: clamp(1.45rem, 3vw, 2rem) 0;
+  border-top: 1px solid var(--library-line);
+  background: transparent;
+}
+
+#view .library-new .library-section-heading {
+  align-items: flex-end;
+  margin-bottom: 1rem;
+}
+
+#view .library-new .library-kicker {
+  margin: 0 0 .42rem;
+  color: var(--library-muted);
+  font-size: .69rem;
+  font-weight: 750;
+  letter-spacing: .13em;
+  line-height: 1.35;
+  text-transform: uppercase;
+}
+
+#view .library-new .library-section-heading h3 {
+  color: var(--library-ink);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.35rem, 3.8vw, 1.75rem);
+  font-weight: 600;
+  letter-spacing: -.025em;
+  line-height: 1.2;
+}
+
+#view .library-new .library-section-heading h3::after {
+  content: "";
+  display: block;
+  width: 34px;
+  height: 2px;
+  margin-top: .72rem;
+  border-radius: 2px;
+  background: var(--library-gold);
+  opacity: .85;
+}
+
+/* Introducción: lectura editorial, no una tarjeta de marketing. */
+#view .library-new .library-santidad-intro {
+  max-width: 72ch;
+  color: var(--color-text-light, #64788a);
+  font-size: .98rem;
+  line-height: 1.75;
+}
+
+#view .library-new .library-santidad-intro p {
+  margin: 0 0 .8rem;
+}
+
+#view .library-new .library-santidad-paths {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 1.5rem;
+  margin: 1.2rem 0 0;
+  padding: .45rem 0;
+  border-top: 1px solid var(--library-line);
+  border-bottom: 1px solid var(--library-line);
+  background: transparent;
+}
+
+#view .library-new .library-santidad-path,
+#view .library-new .library-santidad-path:nth-last-child(-n+2) {
+  min-width: 0;
+  padding: .9rem .25rem;
+  border: 0;
+  border-bottom: 1px solid var(--library-line);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+#view .library-new .library-santidad-path:nth-last-child(-n+2) {
+  border-bottom: 0;
+}
+
+#view .library-new .library-santidad-path strong {
+  color: var(--library-ink);
+  font-size: .94rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+#view .library-new .library-santidad-path p {
+  margin: .25rem 0 0;
+  color: var(--library-muted);
+  font-size: .86rem;
+  line-height: 1.5;
+}
+
+#view .library-new .library-santidad-callout {
+  max-width: 72ch;
+  margin-top: 1.15rem;
+  padding: .85rem 1rem;
+  border-left: 2px solid var(--library-gold);
+  border-radius: 0 10px 10px 0;
+  background: rgba(197, 158, 91, .075);
+}
+
+#view .library-new .library-santidad-callout strong {
+  color: var(--library-ink);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.08rem;
+  font-weight: 600;
+}
+
+#view .library-new .library-santidad-callout p {
+  margin: .25rem 0 0;
+  color: var(--library-muted);
+  line-height: 1.5;
+}
+
+/* Santo del día: pieza editorial destacada, imagen con proporción estable. */
+#view .library-new .library-today-card {
+  display: grid;
+  grid-template-columns: minmax(112px, 176px) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(1rem, 3vw, 1.6rem);
+  max-width: 820px;
+  padding: clamp(.8rem, 2.5vw, 1.15rem);
+  border: 1px solid var(--library-line);
+  border-radius: 18px;
+  background: linear-gradient(145deg, #fff 0%, #f7fafd 100%);
+  box-shadow: var(--library-shadow);
+}
+
+#view .library-new .library-today-image {
+  display: block;
+  width: 100%;
+  max-width: 176px;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border: 1px solid rgba(197, 158, 91, .32);
+  border-radius: 12px;
+  box-shadow: none;
+}
+
+#view .library-new .library-card-label {
+  color: var(--library-muted);
+  font-size: .68rem;
+  font-weight: 750;
+  letter-spacing: .12em;
+}
+
+#view .library-new .library-today-content h4 {
+  margin: .35rem 0;
+  color: var(--library-ink);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.3rem, 3.5vw, 1.8rem);
+  font-weight: 600;
+  line-height: 1.18;
+}
+
+#view .library-new .library-today-content p,
+#view .library-new .library-today-content .library-card-meta {
+  color: var(--library-muted);
+  line-height: 1.55;
+}
+
+#view .library-new .library-today-content .btn {
+  margin-top: 1rem;
+}
+
+/* Accesos: navegación en forma de índice editorial, no mosaico de cajas. */
+#view .library-new .library-action-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 1.5rem;
+  border-top: 1px solid var(--library-line);
+}
+
+#view .library-new .library-action-card,
+#view .library-new .library-action-card:first-child {
+  min-width: 0;
+  min-height: 78px;
+  padding: .9rem 1.8rem .9rem .2rem !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--library-line) !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  color: var(--library-ink);
+  text-align: left;
+}
+
+#view .library-new .library-action-card:nth-child(odd),
+#view .library-new .library-action-card:nth-child(even) {
+  padding-left: .2rem;
+  padding-right: 1.8rem;
+  border-right: 0;
+}
+
+#view .library-new .library-action-card::after {
+  right: .3rem;
+  color: var(--library-gold);
+  font-size: 1.45rem;
+}
+
+#view .library-new .library-action-text strong {
+  color: var(--library-ink);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.08rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+#view .library-new .library-action-text small {
+  margin-top: .22rem;
+  color: var(--library-muted);
+  font-size: .84rem;
+  line-height: 1.45;
+}
+
+#view .library-new .library-action-card:hover {
+  background: rgba(41, 73, 103, .035) !important;
+}
+
+/* Continuidad: el progreso acompaña, no compite con el título. */
+#view .library-new .library-continuity-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  max-width: 820px;
+  padding: 1rem;
+  border: 1px solid var(--library-line);
+  border-radius: 16px;
+  background: var(--library-surface);
+  box-shadow: var(--library-shadow);
+}
+
+#view .library-new .library-continuity-image {
+  width: 68px;
+  height: 84px;
+  flex: 0 0 68px;
+  object-fit: cover;
+  border: 1px solid rgba(197, 158, 91, .3);
+  border-radius: 10px;
+  box-shadow: none;
+}
+
+#view .library-new .library-continuity-content > strong {
+  color: var(--library-ink);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.12rem;
+  font-weight: 600;
+}
+
+#view .library-new .library-progress {
+  height: 5px;
+  background: #e5ebf0;
+}
+
+#view .library-new .library-progress span {
+  background: var(--library-gold);
+}
+
+/* Calendario: una pequeña nota de agenda litúrgica. */
+#view .library-new .library-next-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 1rem;
+  max-width: 820px;
+  padding: 1rem;
+  border: 1px solid var(--library-line);
+  border-radius: 15px;
+  background: var(--library-paper);
+}
+
+#view .library-new .library-next-card strong {
+  color: var(--library-ink);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.08rem;
+  font-weight: 600;
+}
+
+#view .library-new .library-next-count strong {
+  font-family: inherit;
+  font-size: 1.35rem;
+}
+
+/* Búsqueda: control claro, cómodo y visible sin convertirse en protagonista. */
+#view .library-new .library-search-box {
+  max-width: 760px;
+  min-height: 54px;
+  padding: .3rem 1rem;
+  border: 1px solid rgba(72, 105, 135, .24);
+  border-radius: 13px;
+  background: var(--library-surface);
+  box-shadow: 0 2px 8px rgba(36, 68, 94, .035);
+}
+
+#view .library-new .library-search-box:focus-within {
+  border-color: #6d91ad;
+  outline: 3px solid rgba(109, 145, 173, .16);
+  box-shadow: none;
+}
+
+#view .library-new .library-search-box input {
+  min-height: 44px;
+  color: var(--color-text, #334b60);
+  font-size: .98rem;
+}
+
+#view .library-new .library-search-hint {
+  max-width: 760px;
+  margin-top: .75rem;
+  padding: .8rem 0;
+  color: var(--library-muted);
+  line-height: 1.55;
+}
+
+#view .library-new .library-results {
+  max-width: 760px;
+}
+
+#view .library-new .library-result {
+  grid-template-columns: 54px minmax(0, 1fr) 18px;
+  gap: .85rem;
+  min-height: 82px;
+  padding: .8rem .45rem;
+  border-bottom: 1px solid var(--library-line);
+  border-radius: 10px;
+}
+
+#view .library-new .library-result-image {
+  width: 54px;
+  height: 68px;
+  object-fit: cover;
+  border: 1px solid rgba(197, 158, 91, .25);
+  border-radius: 8px;
+}
+
+#view .library-new .library-result-content strong {
+  color: var(--library-ink);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: .98rem;
+  font-weight: 600;
+}
+
+#view .library-new .library-result-content span,
+#view .library-new .library-result-content small {
+  color: var(--library-muted);
+}
+
+#view .library-new .library-result:focus-visible,
+#view .library-new .library-action-card:focus-visible {
+  outline: 3px solid rgba(109, 145, 173, .48);
+  outline-offset: 3px;
+}
+
+#view .library-new .library-empty-today,
+#view .library-new .library-no-results {
+  max-width: 760px;
+  padding: 1rem;
+  border-left: 2px solid var(--library-gold);
+  border-radius: 0 10px 10px 0;
+  background: rgba(197, 158, 91, .07);
+  color: var(--library-muted);
+}
+
+/* Modo oscuro: conserva azul acero, superficies diferenciadas y oro tenue. */
+html[data-theme="oscuro"] #view .library-new,
+html.dark-preload #view .library-new,
+body.dark #view .library-new {
+  --library-ink: #e0ebf4;
+  --library-muted: #b2c4d3;
+  --library-paper: #1d3348;
+  --library-surface: #1b3044;
+  --library-line: rgba(177, 202, 221, .17);
+  --library-shadow: 0 5px 18px rgba(0, 0, 0, .16);
+}
+
+html[data-theme="oscuro"] #view .library-new .library-today-card,
+html.dark-preload #view .library-new .library-today-card,
+body.dark #view .library-new .library-today-card {
+  background: linear-gradient(145deg, #20384e, #1b3044);
+  border-color: var(--library-line);
+}
+
+html[data-theme="oscuro"] #view .library-new .library-continuity-card,
+html.dark-preload #view .library-new .library-continuity-card,
+body.dark #view .library-new .library-continuity-card {
+  background: #1b3044;
+  border-color: var(--library-line);
+}
+
+html[data-theme="oscuro"] #view .library-new .library-next-card,
+html.dark-preload #view .library-new .library-next-card {
+  background: #1d3348;
+  border-color: var(--library-line);
+}
+
+html[data-theme="oscuro"] #view .library-new .library-search-box,
+html.dark-preload #view .library-new .library-search-box,
+body.dark #view .library-new .library-search-box {
+  background: #192d40;
+  border-color: rgba(177, 202, 221, .24);
+}
+
+html[data-theme="oscuro"] #view .library-new .library-search-box input,
+html.dark-preload #view .library-new .library-search-box input,
+body.dark #view .library-new .library-search-box input {
+  color: #e0ebf4;
+}
+
+html[data-theme="oscuro"] #view .library-new .library-action-card:hover,
+html.dark-preload #view .library-new .library-action-card:hover,
+body.dark #view .library-new .library-action-card:hover {
+  background: rgba(177, 202, 221, .07) !important;
+}
+
+html[data-theme="oscuro"] #view .library-new .library-progress,
+html.dark-preload #view .library-new .library-progress,
+body.dark #view .library-new .library-progress {
+  background: #354b5f;
+}
+
+@media (max-width: 700px) {
+  #view .library-new {
+    padding-inline: 18px;
+  }
+
+  #view .library-new .library-santidad-paths,
+  #view .library-new .library-action-grid {
+    grid-template-columns: 1fr;
+  }
+
+  #view .library-new .library-santidad-path,
+  #view .library-new .library-santidad-path:nth-last-child(-n+2) {
+    padding: .8rem .15rem;
+    border-bottom: 1px solid var(--library-line);
+  }
+
+  #view .library-new .library-santidad-path:last-child {
+    border-bottom: 0;
+  }
+
+  #view .library-new .library-action-card,
+  #view .library-new .library-action-card:nth-child(odd),
+  #view .library-new .library-action-card:nth-child(even) {
+    min-height: 72px;
+    padding: .85rem 1.8rem .85rem .15rem !important;
+  }
+
+  #view .library-new .library-today-card {
+    grid-template-columns: 104px minmax(0, 1fr);
+    gap: .9rem;
+    padding: .75rem;
+  }
+
+  #view .library-new .library-today-image {
+    width: 104px;
+  }
+
+  #view .library-new .library-today-content h4 {
+    font-size: 1.25rem;
+  }
+
+  #view .library-new .library-today-content .btn {
+    width: 100%;
+    min-height: 42px;
+  }
+
+  #view .library-new .library-continuity-card {
+    align-items: flex-start;
+    padding: .8rem;
+  }
+
+  #view .library-new .library-next-card {
+    grid-template-columns: minmax(0, 1fr) auto;
+    padding: .85rem;
+  }
+
+  #view .library-new .library-next-card .btn {
+    grid-column: 1 / -1;
+    width: 100%;
+  }
+}
+
+@media (max-width: 380px) {
+  #view .library-new {
+    padding-inline: 14px;
+  }
+
+  #view .library-new .library-today-card {
+    grid-template-columns: 88px minmax(0, 1fr);
+    gap: .75rem;
+  }
+
+  #view .library-new .library-today-image {
+    width: 88px;
+  }
+
+  #view .library-new .library-today-content h4 {
+    font-size: 1.12rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #view .library-new *,
+  #view .library-new *::before,
+  #view .library-new *::after {
+    scroll-behavior: auto !important;
+    animation: none !important;
+    transition: none !important;
+  }
+}
