@@ -69,10 +69,12 @@
         body.style.setProperty("--adc-reading-scale", String(preferences.scale));
         body.classList.toggle("adc-prayer-mode", Boolean(preferences.prayerMode && routeReading()));
 
-        // Escala cada elemento que contiene texto directamente. Capturamos
-        // primero su tamaño computado original para conservar la jerarquía
-        // tipográfica (títulos, párrafos, listas, etiquetas y citas).
-        // La captura se hace una sola vez por nodo para evitar escalados acumulativos.
+        // Escala todos los contenedores semánticos de cada texto, no solo
+        // el nodo más profundo. En algunas novenas el párrafo contiene spans,
+        // strong o enlaces con estilos propios; escalar únicamente esos hijos
+        // deja intacto el tamaño calculado del párrafo y rompe la lectura.
+        // Primero capturamos todos los tamaños base y después aplicamos el factor,
+        // evitando que los ancestros ya escalados alteren la medida de sus hijos.
         const readingRoot = document.querySelector("#view .novena-day-page");
         if (readingRoot) {
             const walker = document.createTreeWalker(readingRoot, NodeFilter.SHOW_TEXT);
@@ -80,22 +82,24 @@
             while (walker.nextNode()) {
                 const node = walker.currentNode;
                 if (!node.nodeValue.trim()) continue;
-                const element = node.parentElement;
+                let element = node.parentElement;
                 if (!element || element.closest("button, nav, .adc-reader-toolbar, script, style, svg")) continue;
-                textElements.add(element);
+                while (element && element !== readingRoot) {
+                    textElements.add(element);
+                    element = element.parentElement;
+                }
             }
+            const baseSizes = new Map();
             textElements.forEach(element => {
                 if (!element.dataset.adcReadingBaseFontSize) {
                     const baseSize = getComputedStyle(element).fontSize;
                     if (baseSize) element.dataset.adcReadingBaseFontSize = baseSize;
                 }
-                const baseSize = element.dataset.adcReadingBaseFontSize;
-                if (baseSize) {
-                    const pixels = Number.parseFloat(baseSize);
-                    if (Number.isFinite(pixels)) {
-                        element.style.fontSize = (pixels * preferences.scale) + "px";
-                    }
-                }
+                const pixels = Number.parseFloat(element.dataset.adcReadingBaseFontSize || "");
+                if (Number.isFinite(pixels)) baseSizes.set(element, pixels);
+            });
+            baseSizes.forEach((pixels, element) => {
+                element.style.fontSize = (pixels * preferences.scale) + "px";
             });
         }
     }
