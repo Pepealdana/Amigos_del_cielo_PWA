@@ -91,7 +91,10 @@
                 }
                 const baseSize = element.dataset.adcReadingBaseFontSize;
                 if (baseSize) {
-                    element.style.fontSize = `calc(var(--adc-reading-scale) * ${baseSize})`;
+                    const pixels = Number.parseFloat(baseSize);
+                    if (Number.isFinite(pixels)) {
+                        element.style.fontSize = (pixels * preferences.scale) + "px";
+                    }
                 }
             });
         }
