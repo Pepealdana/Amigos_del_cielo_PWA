@@ -191,4 +191,26 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
         await expect(page).toHaveURL(/[?&]dia=4/);
         await expect(page.locator(".adc-reader-toolbar")).toBeVisible();
     });
+
+    test("protege la elección del amigo del cielo contra sobrescrituras", async ({ page }) => {
+        await page.goto("/?ruta=camino");
+        const result = await page.evaluate(() => {
+            const year = new Date().getFullYear();
+            const original = {
+                santoId: "santa-lucia-de-siracusa",
+                fechaAsignacion: "2026-01-01T12:00:00.000Z"
+            };
+            state.patronoAnual[String(year)] = original;
+            const accepted = registrarPatronoAnual(year, { id: "san-jose" });
+            return {
+                accepted,
+                saved: state.patronoAnual[String(year)],
+                otherYearAccepted: registrarPatronoAnual(year + 1, { id: "san-jose" })
+            };
+        });
+
+        expect(result.accepted).toBe(false);
+        expect(result.saved.santoId).toBe("santa-lucia-de-siracusa");
+        expect(result.otherYearAccepted).toBe(false);
+    });
 });
