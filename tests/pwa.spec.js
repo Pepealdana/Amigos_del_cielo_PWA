@@ -54,14 +54,14 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
             expect(scripts.some(script => script.endsWith("/" + asset))).toBe(true);
             expect(serviceWorker).toContain('"./' + asset + '"');
         }
-        const editorialStylesheet = "css/30-patronazgos-virtudes.css?v=4";
+        const editorialStylesheet = "css/30-patronazgos-virtudes.css?v=5";
         expect(styles.some(style => style.endsWith("/" + editorialStylesheet))).toBe(true);
         expect(serviceWorker).toContain('"./' + editorialStylesheet + '"');
 
         const navigationStylesheet = "css/32-navegacion-inferior-editorial.css?v=1";
         expect(styles.some(style => style.endsWith("/" + navigationStylesheet))).toBe(true);
         expect(serviceWorker).toContain('"./' + navigationStylesheet + '"');
-        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v457";');
+        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v458";');
     });
 
     test("mantiene URL interna y permite atrás/adelante", async ({ page }) => {
