@@ -2137,6 +2137,15 @@ function manejarClicksPWA(evento) {
             return;
         }
 
+        if (tipo === "library-explorer-retry" && accion.dataset.mode && accion.dataset.id) {
+            seleccionarExploradorBiblioteca(
+                accion.dataset.mode,
+                accion.dataset.id,
+                true
+            );
+            return;
+        }
+
         if (tipo === "library-explorer-reset") {
             state.bibliotecaExplorador = {
                 modo: null,
@@ -2148,7 +2157,7 @@ function manejarClicksPWA(evento) {
             if (router.rutaActual === "biblioteca") {
                 mostrarBiblioteca();
             } else if (router.rutaActual === "camino") {
-                mostrarCamino();
+                actualizarExploradorInspiracion();
             }
             return;
         }
@@ -2335,7 +2344,7 @@ function abrirExploradorBiblioteca(modo) {
     }
 }
 
-async function seleccionarExploradorBiblioteca(modo, id) {
+async function seleccionarExploradorBiblioteca(modo, id, forzarBusqueda = false) {
     if (!["intencion", "virtud"].includes(modo) || !id) {
         return;
     }
@@ -2348,7 +2357,8 @@ async function seleccionarExploradorBiblioteca(modo, id) {
     // Volver a pulsar la opción abierta la contrae sin reconstruir Inspiración.
     if (
         state.bibliotecaExplorador?.modo === modo &&
-        state.bibliotecaExplorador?.seleccion === id
+        state.bibliotecaExplorador?.seleccion === id &&
+        !forzarBusqueda
     ) {
         state.bibliotecaExplorador = {
             modo, seleccion: null, cargando: false,
