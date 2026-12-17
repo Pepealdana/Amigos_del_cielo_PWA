@@ -197,18 +197,19 @@ function renderCamino(
     return `
         <section class="page-shell camino-page">
 
-            <header class="page-header">
-                <h2 class="page-title">Inspiración</h2>
-                <p class="page-subtitle">
-                    Un espacio para recordar tus encuentros, retomar la oración y seguir caminando junto a quienes te acercan a Cristo.
-                </p>
+            <header class="inspiracion-hero" aria-label="Mis amigos del cielo">
+                <div class="inspiracion-hero-copy">
+                    <span class="inspiracion-hero-kicker">Amigos que acompañan tu vida</span>
+                    <h2>Mis amigos del cielo</h2>
+                    <p>Historias que inspiran, vidas que acompañan y virtudes para vivir cada día.</p>
+                </div>
             </header>
 
             <section class="annual-patron-card">
 
                 <div class="annual-patron-header">
                     <span class="annual-patron-kicker">
-                        Amigo del cielo para el año:
+                        Tu amigo del cielo del año
                     </span>
                     <span class="annual-patron-year">
                         ${new Date().getFullYear()}
@@ -216,7 +217,7 @@ function renderCamino(
                 </div>
 
                 ${patron ? `
-                    <div class="annual-patron-result">
+                    <div class="annual-patron-result annual-patron-result-featured">
 
                         ${patron.santo.image ? `
                             <img
@@ -313,6 +314,10 @@ function renderCamino(
                             Conocer a mi amigo del cielo
                         </button>
 
+                        <p class="annual-patron-description">
+                            Cada año recibes un amigo del cielo para conocer su vida, descubrir sus virtudes y aprender de su testimonio.
+                        </p>
+
                         <p class="annual-patron-tradition">
                             Esta experiencia está inspirada en una práctica
                             que Santa Faustina recoge en su Diario y que hoy
@@ -349,10 +354,6 @@ function renderCamino(
                         <span class="camino-prayer-social-number">${novenasEnCurso}</span>
                         <span class="camino-prayer-social-label">En curso</span>
                     </div>
-                    <div class="camino-prayer-social-stat" aria-label="${novenasCompletadas} novenas completadas">
-                        <span class="camino-prayer-social-number">${novenasCompletadas}</span>
-                        <span class="camino-prayer-social-label">Completadas</span>
-                    </div>
                 </div>
             </section>
 
@@ -360,11 +361,11 @@ function renderCamino(
 
             ${coleccionesHTML}
 
-            <section class="camino-explorer camino-discover-mini" aria-labelledby="camino-explorer-title">
+            <section class="camino-explorer camino-discover-mini inspiracion-virtue" aria-labelledby="camino-explorer-title">
                 <div class="camino-discover-mini-copy">
-                    <p class="camino-section-eyebrow">Un paso más en tu camino</p>
-                    <h3 id="camino-explorer-title">Descubre una virtud para vivir hoy</h3>
-                    <p>Encuentra santos y testimonios que pueden inspirarte.</p>
+                    <p class="camino-section-eyebrow">Una compañía para cada día</p>
+                    <h3 id="camino-explorer-title">Una virtud para vivir hoy</h3>
+                    <p>Descubre cómo un amigo del cielo puede inspirarte a vivir con esperanza, paciencia, humildad y amor.</p>
                 </div>
                 <div class="camino-discover-mini-actions" aria-label="Formas de descubrir historias">
                     <button type="button" data-action="library-explorer-mode" data-mode="virtud"
