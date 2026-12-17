@@ -87,6 +87,13 @@ function obtenerLecturaBiblica(novena, dia) {
         passage: selected.passage,
         focus: selected.focus,
         question: selected.question,
-        reference: selected.book + " " + selected.passage
+        reference: ["Mateo", "Marcos", "Lucas", "Juan"].includes(selected.book)
+            ? "Evangelio según " + ({
+                Mateo: "san Mateo",
+                Marcos: "san Marcos",
+                Lucas: "san Lucas",
+                Juan: "san Juan"
+            })[selected.book] + " " + selected.passage
+            : selected.book + " " + selected.passage
     };
 }

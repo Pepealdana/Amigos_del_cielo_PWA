@@ -557,3 +557,13 @@ body[data-theme="dark"] .bottom-nav .bottom-nav-item[aria-current="page"]::befor
   content:none!important;
   display:none!important;
 }
+
+
+/* Evita que la cabecera anime cambios de estado antes de sincronizar
+   el scroll restaurado por el navegador durante la carga o pageshow. */
+.header:not(.adc-header-ready),
+.header:not(.adc-header-ready) .header-top,
+.header:not(.adc-header-ready) .header-brand .app-logo,
+.header:not(.adc-header-ready) #btn-menu.icon-button {
+  transition:none!important;
+}

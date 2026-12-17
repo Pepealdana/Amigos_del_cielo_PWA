@@ -61,7 +61,28 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         const navigationStylesheet = "css/32-navegacion-inferior-editorial.css?v=1";
         expect(styles.some(style => style.endsWith("/" + navigationStylesheet))).toBe(true);
         expect(serviceWorker).toContain('"./' + navigationStylesheet + '"');
-        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v458";');
+        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v459";');
+    });
+
+    test("el header sincroniza el scroll restaurado sin animar la carga inicial", async ({ page }) => {
+        await page.goto("/");
+        const header = page.locator(".header");
+        await expect(header).toHaveClass(/adc-header-ready/);
+        await expect(header).not.toHaveClass(/is-hidden/);
+
+        const transitionStates = await header.evaluate(element => {
+            const readyDuration = getComputedStyle(element).transitionDuration;
+            element.classList.remove("adc-header-ready");
+            const initialDuration = getComputedStyle(element).transitionDuration;
+            element.classList.add("adc-header-ready");
+            return { initialDuration, readyDuration };
+        });
+        expect(transitionStates.initialDuration.split(",").every(value => parseFloat(value) === 0)).toBe(true);
+        expect(transitionStates.readyDuration).not.toBe("0s");
+
+        await page.reload({ waitUntil: "domcontentloaded" });
+        await expect(header).toHaveClass(/adc-header-ready/);
+        await expect(header).not.toHaveClass(/is-hidden/);
     });
 
     test("mantiene URL interna y permite atrás/adelante", async ({ page }) => {
@@ -301,6 +322,39 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         await expect(grid).toBeVisible();
         const returnedOrder = await grid.locator(".catalog-card").evaluateAll(cards => cards.map(card => card.dataset.id));
         expect(returnedOrder).toEqual(firstOrder);
+    });
+
+    test("la lectura pontificia elimina la nota genérica y nombra correctamente a los papas", async ({ page }) => {
+        await page.goto("/");
+        const result = await page.evaluate(() => {
+            const source = obtenerFuentePontificiaDelDia(
+                { name: "Servicio y caridad" },
+                { day: 1, title: "Servicio a los pobres", virtue: "caridad" }
+            );
+            const rendered = renderAcompanamientoEspiritual(
+                { name: "Servicio y caridad" },
+                { day: 1, title: "Servicio a los pobres", virtue: "caridad" }
+            );
+            return {
+                author: source.author,
+                rendered,
+                authors: FUENTES_PONTIFICIAS_DIA.map(item => item.author)
+            };
+        });
+        expect(result.author).toBe("Papa León XIV");
+        expect(result.rendered).not.toContain("Fragmento de un documento pontificio relacionado con el tema de esta jornada.");
+        expect(result.rendered).toContain("Papa León XIV");
+        expect(result.authors.filter(author => author === "Francisco" || author === "León XIV" || author === "Benedicto XVI")).toHaveLength(0);
+        expect(result.authors).toContain("Papa Francisco");
+    });
+
+    test("las referencias de los evangelios se presentan como Evangelio según", async ({ page }) => {
+        await page.goto("/");
+        const reference = await page.evaluate(() => obtenerLecturaBiblica(
+            { id: "san-francisco-de-asis" },
+            { day: 2, virtue: "oracion", title: "Oración", theme: "oracion" }
+        ).reference);
+        expect(reference).toMatch(/^Evangelio según san Mateo /);
     });
 
     test("la portada y la historia comparten el diseño editorial de patronazgos y virtudes", async ({ page }) => {
