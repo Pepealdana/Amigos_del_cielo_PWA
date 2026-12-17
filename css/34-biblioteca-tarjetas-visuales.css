@@ -229,3 +229,14 @@ body.dark #view .library-new .library-follow-progress { background: #354b5f; }
 @media (prefers-reduced-motion: reduce) {
   #view .library-new .library-follow-progress > span { transition: none; }
 }
+
+
+/* Buscador compacto: sin panel de ayuda ni espacio reservado cuando está vacío. */
+#view .library-new .library-search-section {
+  padding-bottom: clamp(.8rem, 2vw, 1.2rem);
+}
+#view .library-new .library-search-section .library-results:empty {
+  display: none;
+  margin: 0;
+  padding: 0;
+}

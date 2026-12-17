@@ -91,7 +91,7 @@ function calcularDiasHastaBiblioteca(fecha) {
 
 function obtenerImagenBiblioteca(item) {
     const imagen = typeof item?.image === "string" ? item.image.trim() : "";
-    return /^assets\/images\/[a-zA-Z0-9/_-]+\.(?:webp|png|jpe?g)$/i.test(imagen) ? imagen : "";
+    return /^assets\/images\/[\p{L}\p{N}/_-]+\.(?:webp|png|jpe?g)$/iu.test(imagen) ? imagen : "";
 }
 
 function renderBiblioteca(catalogo = []) {
@@ -330,14 +330,7 @@ function renderBiblioteca(catalogo = []) {
                 </div>
 
                 <div id="library-list" class="library-results">
-                    ${state.busqueda?.trim()
-                        ? renderResultadosBiblioteca(state.busqueda)
-                        : `
-                            <div class="library-search-hint">
-                                <span aria-hidden="true" class="library-search-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10.8" cy="10.8" r="5.8"/><path d="m15.2 15.2 4.2 4.2"/></svg></span>
-                                <p>Escribe un nombre o una palabra para buscar dentro de la biblioteca.</p>
-                            </div>
-                        `}
+                    ${renderResultadosBiblioteca(state.busqueda || "")}
                 </div>
             </section>
 
@@ -373,12 +366,7 @@ function renderResultadosBiblioteca(texto = "") {
     const termino = String(texto).trim();
 
     if (!termino) {
-        return `
-            <div class="library-search-hint">
-                <span aria-hidden="true" class="library-search-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10.8" cy="10.8" r="5.8"/><path d="m15.2 15.2 4.2 4.2"/></svg></span>
-                <p>Escribe un nombre o una palabra para buscar dentro de la biblioteca.</p>
-            </div>
-        `;
+        return "";
     }
 
     const resultados = typeof buscarNovenas === "function"
