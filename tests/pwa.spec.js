@@ -306,9 +306,12 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
     test("la portada y la historia comparten el diseño editorial de patronazgos y virtudes", async ({ page }) => {
         await page.setViewportSize({ width: 390, height: 844 });
         await page.goto("/?ruta=santos");
-        const firstCard = page.locator(".catalog-page--santos .catalog-card").first();
-        await expect(firstCard).toBeVisible();
-        await firstCard.click();
+        // Elegimos una novena conocida con patronazgos y virtudes para que
+        // la prueba no dependa del orden variable del catálogo o de tarjetas
+        // que solo abren una ficha sin novena.
+        const targetCard = page.locator('.catalog-page--santos .catalog-card[data-id="santa-marta-de-betania"]');
+        await expect(targetCard).toBeVisible();
+        await targetCard.click();
 
         const identity = page.locator(".novena-page .novena-identity");
         await expect(identity.locator(".novena-identity-name")).toBeVisible();
