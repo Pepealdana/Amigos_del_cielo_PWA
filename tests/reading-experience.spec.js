@@ -114,14 +114,14 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
         await expect(virtues).toHaveAttribute("aria-pressed", "false");
     });
 
-    test("guarda la última lectura y la muestra en Mi Camino", async ({ page }) => {
+    test("guarda la última lectura y la muestra en Inicio", async ({ page }) => {
         await page.goto("/?ruta=dia&novena=san-jose&dia=3");
         await expect(page.locator(".adc-reader-toolbar")).toBeVisible();
 
         const last = await page.evaluate(() => JSON.parse(localStorage.getItem("adc-reading-experience")).lastReading);
         expect(last).toMatchObject({ id: "san-jose", day: 3 });
 
-        await page.goto("/?ruta=camino");
+        await page.goto("/?ruta=inicio");
         const card = page.locator("[data-adc-recent-reading]");
         await expect(card).toBeVisible();
         await expect(card).toContainText("día 3");
