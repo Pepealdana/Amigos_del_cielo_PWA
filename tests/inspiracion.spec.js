@@ -57,15 +57,6 @@ test.describe("Inspiración — accesibilidad y colecciones", () => {
                 historialCompletaciones: [{ fechaFinalizacion: "2026-12-01T12:00:00.000Z" }]
             }]));
 
-            window.obtenerEstadoProgresoNovena = id => ({
-                iniciada: true,
-                completada: seleccionados.some(item => item.id === id)
-            });
-            window.obtenerHistorialCompletaciones = id =>
-                seleccionados.some(item => item.id === id)
-                    ? [{ fechaFinalizacion: "2026-12-01T12:00:00.000Z" }]
-                    : [];
-
             mostrarCamino();
         });
 
@@ -76,6 +67,11 @@ test.describe("Inspiración — accesibilidad y colecciones", () => {
         await expect(santosSection.locator(".camino-collection-count")).toHaveText("2");
         await expect(mariaSection.locator(".camino-collection-count")).toHaveText("1");
         await expect(devocionesSection.locator(".camino-collection-count")).toHaveText("1");
+
+        const semanticItems = santosSection.locator('[role="listitem"]');
+        await expect(semanticItems).toHaveCount(2);
+        await expect(semanticItems.first().getByRole("button")).toHaveAttribute("type", "button");
+        await expect(semanticItems.first().getByRole("button")).not.toHaveAttribute("role");
 
         await santosSection.locator("summary").click();
         const card = santosSection.locator(".camino-gallery-card").first();
