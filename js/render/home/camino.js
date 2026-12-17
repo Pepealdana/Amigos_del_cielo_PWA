@@ -91,7 +91,7 @@ function renderCamino(
                 : `${historial.length} ${historial.length === 1 ? "novena" : "novenas"}`;
 
             return `
-                <button class="camino-gallery-card" type="button"
+                <button class="camino-gallery-card" type="button" role="listitem"
                     data-action="open-camino-profile" data-id="${escaparHTML(item.id)}"
                     aria-label="Abrir ${escaparHTML(item.name)}. ${escaparHTML(etiqueta)}">
                     <span class="camino-gallery-image">
@@ -108,7 +108,7 @@ function renderCamino(
         }).join("");
 
         return `
-            <details class="camino-collection camino-collection-${tipo}" ${cantidad ? "" : ""}>
+            <details class="camino-collection camino-collection-${tipo}">
                 <summary class="camino-accordion-trigger" aria-controls="${idSeccion}">
                     <span class="camino-accordion-copy">
                         <span class="camino-section-eyebrow">Colección personal</span>
