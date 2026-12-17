@@ -54,14 +54,14 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
             expect(scripts.some(script => script.endsWith("/" + asset))).toBe(true);
             expect(serviceWorker).toContain('"./' + asset + '"');
         }
-        const editorialStylesheet = "css/30-patronazgos-virtudes.css?v=3";
+        const editorialStylesheet = "css/30-patronazgos-virtudes.css?v=4";
         expect(styles.some(style => style.endsWith("/" + editorialStylesheet))).toBe(true);
         expect(serviceWorker).toContain('"./' + editorialStylesheet + '"');
 
         const navigationStylesheet = "css/32-navegacion-inferior-editorial.css?v=1";
         expect(styles.some(style => style.endsWith("/" + navigationStylesheet))).toBe(true);
         expect(serviceWorker).toContain('"./' + navigationStylesheet + '"');
-        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v454";');
+        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v455";');
     });
 
     test("mantiene URL interna y permite atrás/adelante", async ({ page }) => {
@@ -358,13 +358,13 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
     });
 
 
-    test("las 77 novenas publicadas conservan la misma cabecera editorial en portada, historia y día", async ({ page }) => {
-        test.setTimeout(180_000);
+    test("todas las novenas publicadas del catálogo V2 conservan la misma cabecera editorial en portada, historia y día", async ({ page }) => {
+        test.setTimeout(360_000);
         await page.goto("/");
 
         const audit = await page.evaluate(async () => {
-            const response = await fetch("./data/novenas.json");
-            const novenas = (await response.json()).filter(item => item.status === "published");
+            await cargarCatalogo();
+            const novenas = (state.catalogo || []).filter(item => item.status === "published");
             const failures = [];
 
             function inspectHeader(selector, novena, view) {
@@ -418,7 +418,9 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
             return { total: novenas.length, failures };
         });
 
-        expect(audit.total).toBe(77);
+        // El catálogo actual contiene 119 entradas publicadas; el recorrido es dinámico
+        // y también incluirá automáticamente las nuevas incorporaciones.
+        expect(audit.total).toBeGreaterThanOrEqual(119);
         expect(audit.failures).toEqual([]);
     });
 
