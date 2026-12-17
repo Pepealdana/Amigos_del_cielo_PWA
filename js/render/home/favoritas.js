@@ -16,8 +16,8 @@ function renderFavoritas(catalogo = [], favoritos = []) {
                     class="context-back"
                     type="button"
                     data-route="camino"
-                    aria-label="Volver a Mi Camino">
-                    ← Volver a Mi Camino
+                    aria-label="Volver a Inspiración">
+                    ← Volver a Inspiración
                 </button>
             </div>
 
