@@ -1275,7 +1275,7 @@ function mostrarFavoritas() {
 function mostrarCamino() {
 
     cerrarMenu();
-    actualizarTituloPagina("Mi camino");
+    actualizarTituloPagina("Inspiración");
 
     renderizar(
         renderCamino(
@@ -1795,7 +1795,7 @@ function mostrarError(
 
     if (accion === "camino") {
         botones.push(
-            '<button class="btn btn-primary" type="button" data-action="go-camino">Volver a Mi Camino</button>'
+            '<button class="btn btn-primary" type="button" data-action="go-camino">Volver a Inspiración</button>'
         );
     }
 
