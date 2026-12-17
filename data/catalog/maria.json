@@ -680,7 +680,7 @@
     },
     {
       "id": "la-purisima",
-      "name": "La Purísima (devoción nicaragüense)",
+      "name": "La Purísima",
       "status": "published",
       "category": "maria",
       "sourceFile": "data/la-purisima.json",
