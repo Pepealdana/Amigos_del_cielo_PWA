@@ -61,7 +61,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         const navigationStylesheet = "css/32-navegacion-inferior-editorial.css?v=1";
         expect(styles.some(style => style.endsWith("/" + navigationStylesheet))).toBe(true);
         expect(serviceWorker).toContain('"./' + navigationStylesheet + '"');
-        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v456";');
+        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v457";');
     });
 
     test("mantiene URL interna y permite atrás/adelante", async ({ page }) => {
@@ -892,7 +892,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
 
     test("la identidad de la novena mantiene la misma jerarquía en portada, historia y día", async ({ page }) => {
         await page.goto("/?ruta=santos");
-        await page.locator(".catalog-page--santos .catalog-card").first().click();
+        await page.locator('.catalog-page--santos .catalog-card[data-id="santa-marta-de-betania"]').click();
         await expect(page.locator(".novena-page .novena-identity-name")).toBeVisible();
         const portada = await page.locator(".novena-page .novena-identity-name").evaluate(el => ({
             family: getComputedStyle(el).fontFamily,
