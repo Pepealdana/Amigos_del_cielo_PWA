@@ -64,7 +64,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         const libraryStylesheet = "css/33-biblioteca-identidad-editorial.css?v=1";
         expect(styles.some(style => style.endsWith("/" + libraryStylesheet))).toBe(true);
         expect(serviceWorker).toContain('"./' + libraryStylesheet + '"');
-        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v464";');
+        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v465";');
     });
 
     test("el header sincroniza el scroll restaurado sin animar la carga inicial", async ({ page }) => {
