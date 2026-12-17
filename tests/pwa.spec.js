@@ -1318,6 +1318,7 @@ test.describe("Biblioteca: seguimiento de novenas y próximas celebraciones", ()
         await expect(page.locator(".library-section-description").first()).toContainText("2 activas · 2 en pausa");
         await expect(rows.filter({ hasText: "San José" }).locator('[data-action="continue-novena"]')).toHaveText("Continuar");
         await expect(rows.filter({ hasText: "Santa Teresita de Lisieux" }).locator('[data-action="resume-novena"]')).toHaveText("Reanudar");
+        await expect(rows.filter({ hasText: "Santa Teresita de Lisieux" })).toContainText("Retomas en el día 4");
         await expect(rows.locator('[data-action="abandon-novena"]')).toHaveCount(4);
         await expect(rows.locator("img")).toHaveCount(0);
         const overflow = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth);
