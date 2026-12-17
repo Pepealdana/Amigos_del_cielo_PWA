@@ -310,3 +310,104 @@ body.dark #view .camino-page .inspiracion-virtue .library-related-count{
     transition:none!important;
   }
 }
+
+
+/* ==========================================================
+   TU RECORRIDO · OPCIÓN A
+   Resumen compacto con dos indicadores en superficies propias.
+========================================================== */
+#view .camino-page .camino-prayer-hub-social{
+  padding:.85rem 1rem;
+  margin:.8rem auto 1rem;
+  border-radius:18px;
+  background:linear-gradient(120deg,rgba(237,244,248,.82),rgba(255,255,255,.82) 68%,rgba(251,245,233,.52));
+  box-shadow:0 3px 12px rgba(25,48,70,.035);
+}
+#view .camino-page .camino-prayer-social-heading{
+  margin-bottom:.55rem;
+}
+#view .camino-page .camino-prayer-social-heading h3{
+  font-size:clamp(1.05rem,2.6vw,1.2rem);
+}
+#view .camino-page .camino-prayer-social-mark{
+  width:34px;
+  height:34px;
+  flex-basis:34px;
+}
+#view .camino-page .camino-prayer-social-mark svg{
+  width:18px;
+  height:18px;
+}
+#view .camino-page .camino-prayer-social-stats{
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  align-items:stretch;
+  gap:.55rem;
+}
+#view .camino-page .camino-prayer-social-stat{
+  display:flex;
+  flex-direction:row;
+  align-items:center;
+  justify-content:flex-start;
+  gap:.6rem;
+  min-height:62px;
+  padding:.55rem .65rem;
+  border:1px solid rgba(44,74,107,.09);
+  border-radius:14px;
+  background:rgba(255,255,255,.76);
+  text-align:left;
+}
+#view .camino-page .camino-prayer-social-number{
+  flex:0 0 36px;
+  width:36px;
+  height:36px;
+  border:0;
+  background:rgba(237,244,248,.88);
+  box-shadow:none;
+  font-size:1.2rem;
+}
+#view .camino-page .camino-prayer-social-label{
+  font-size:.8rem;
+  line-height:1.25;
+  text-align:left;
+}
+#view .camino-page .camino-prayer-social-stat:hover .camino-prayer-social-number,
+#view .camino-page .camino-prayer-social-stat:focus-visible .camino-prayer-social-number{
+  transform:none;
+  box-shadow:none;
+}
+#view .camino-page .camino-prayer-social-stat:not(button):hover .camino-prayer-social-number{
+  box-shadow:none;
+}
+body.dark #view .camino-page .camino-prayer-hub-social,
+html[data-theme="oscuro"] #view .camino-page .camino-prayer-hub-social{
+  background:linear-gradient(120deg,rgba(35,56,76,.72),rgba(24,36,49,.68));
+}
+body.dark #view .camino-page .camino-prayer-social-stat,
+html[data-theme="oscuro"] #view .camino-page .camino-prayer-social-stat{
+  border-color:rgba(167,194,216,.14);
+  background:rgba(255,255,255,.045);
+}
+body.dark #view .camino-page .camino-prayer-social-number,
+html[data-theme="oscuro"] #view .camino-page .camino-prayer-social-number{
+  background:rgba(127,178,214,.12);
+  box-shadow:none;
+}
+@media(max-width:480px){
+  #view .camino-page .camino-prayer-hub-social{
+    padding:.75rem .8rem;
+    margin:.7rem auto .9rem;
+  }
+  #view .camino-page .camino-prayer-social-stats{gap:.45rem}
+  #view .camino-page .camino-prayer-social-stat{
+    min-height:58px;
+    gap:.5rem;
+    padding:.5rem .55rem;
+  }
+  #view .camino-page .camino-prayer-social-number{
+    flex-basis:34px;
+    width:34px;
+    height:34px;
+    font-size:1.12rem;
+  }
+  #view .camino-page .camino-prayer-social-label{font-size:.76rem}
+}
