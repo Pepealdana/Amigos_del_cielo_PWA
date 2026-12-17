@@ -118,6 +118,9 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
         const last = await page.evaluate(() => JSON.parse(localStorage.getItem("adc-reading-experience")).lastReading);
         expect(last).toMatchObject({ id: "san-jose", day: 3 });
 
+        await page.goto("/?ruta=camino");
+        await expect(page.locator("[data-adc-recent-reading]")).toHaveCount(0);
+
         await page.goto("/?ruta=inicio");
         const card = page.locator("[data-adc-recent-reading]");
         await expect(card).toBeVisible();
