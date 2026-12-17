@@ -333,3 +333,73 @@ body.dark .novena-page .novena-intro {
         font-size: .96rem;
     }
 }
+
+
+/* ==========================================================
+   CABECERA EDITORIAL COMPARTIDA EN PORTADA, HISTORIA Y DÍA
+   Las tres vistas deben conservar la misma jerarquía visual.
+========================================================== */
+
+.novena-page .novena-identity,
+.novena-day-page .novena-identity,
+.saint-history-page .novena-identity {
+    margin: 1.45rem 0 1.35rem;
+}
+
+.novena-page .saint-image,
+.novena-day-page .saint-image,
+.saint-history-page .saint-image {
+    width: min(72vw, 300px);
+    margin: .35rem auto 1.1rem;
+    border-radius: 20px;
+}
+
+#view .novena-page .novena-identity-name,
+#view .home.novena-day-page .novena-identity-name,
+#view .home.saint-history-page .novena-identity-name {
+    max-width: 22ch;
+    margin: 0 0 .55rem;
+    color: var(--color-primary);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(1.65rem, 5.5vw, 2.15rem);
+    font-weight: 650;
+    letter-spacing: -.035em;
+    line-height: 1.16;
+    text-wrap: pretty;
+}
+
+#view .home.novena-day-page .novena-identity-subtitle,
+#view .home.saint-history-page .novena-identity-subtitle {
+    margin: 0 0 .3rem;
+    color: var(--color-text-light);
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+#view .home.novena-day-page .novena-identity-title,
+#view .home.saint-history-page .novena-identity-title {
+    margin: .15rem 0 0;
+    color: var(--color-primary);
+    font-size: 1.02rem;
+    font-weight: 550;
+    line-height: 1.45;
+}
+
+@media (max-width: 600px) {
+    .novena-day-page .saint-image,
+    .saint-history-page .saint-image {
+        width: min(74vw, 280px);
+    }
+}
+
+@media (max-width: 380px) {
+    #view .home.novena-day-page .novena-identity-name,
+    #view .home.saint-history-page .novena-identity-name {
+        font-size: 1.58rem;
+    }
+
+    .novena-day-page .novena-identity,
+    .saint-history-page .novena-identity {
+        margin-top: 1.2rem;
+    }
+}
