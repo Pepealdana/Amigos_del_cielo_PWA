@@ -238,3 +238,80 @@ test.describe("Integridad de catálogos", () => {
         expect(Object.values(result.counts).every(count => count > 0)).toBe(true);
     });
 });
+
+test.describe("Inspiración — explorador sin parpadeo", () => {
+    test("cambia de modo y despliega resultados sin reconstruir toda la pantalla", async ({ page }) => {
+        await page.setViewportSize({ width: 390, height: 844 });
+        await page.goto("/?ruta=camino");
+        await page.waitForFunction(() =>
+            Array.isArray(state.catalogosV2?.santos) &&
+            state.catalogosV2.santos.length > 0
+        );
+
+        await page.evaluate(() => {
+            window.__inspiracionHeroAntes = document.querySelector(".inspiracion-hero");
+        });
+
+        await page.locator('[data-action="library-explorer-mode"][data-mode="virtud"]').click();
+        await expect(page.locator("#inspiracion-explorer-content .library-discover-panel")).toBeVisible();
+        expect(await page.evaluate(() =>
+            window.__inspiracionHeroAntes === document.querySelector(".inspiracion-hero")
+        )).toBe(true);
+
+        await page.locator('#inspiracion-explorer-content [data-action="library-explorer-select"][data-id="fe"]').click();
+        await page.waitForFunction(() =>
+            state.bibliotecaExplorador?.modo === "virtud" &&
+            state.bibliotecaExplorador?.seleccion === "fe" &&
+            state.bibliotecaExplorador.cargando === false &&
+            Array.isArray(state.bibliotecaExplorador.resultados)
+        );
+
+        await expect(page.locator("#inspiracion-explorer-content .library-explorer-results")).toBeVisible();
+        await expect(page.locator("#inspiracion-explorer-content .library-discover-chip[data-id='fe']")).toHaveAttribute("aria-pressed", "true");
+        expect(await page.evaluate(() =>
+            window.__inspiracionHeroAntes === document.querySelector(".inspiracion-hero")
+        )).toBe(true);
+        await expect(page.locator("#inspiracion-explorer-content .library-inline-recommendations")).toHaveCount(0);
+
+        const results = page.locator("#inspiracion-explorer-content .library-related-results");
+        if (await results.count()) {
+            await expect(results.locator(".library-related-card").first()).toBeVisible();
+            expect(await results.evaluate(node =>
+                Boolean(node.closest(".library-discover-option"))
+            )).toBe(false);
+        }
+
+        await page.locator('[data-action="library-explorer-mode"][data-mode="intencion"]').click();
+        await expect(page.locator("#inspiracion-explorer-content .library-discover-panel")).toBeVisible();
+        await expect(page.locator("#inspiracion-explorer-content .library-discover-chip").first()).toContainText("Salud y enfermedad");
+        expect(await page.evaluate(() =>
+            window.__inspiracionHeroAntes === document.querySelector(".inspiracion-hero")
+        )).toBe(true);
+    });
+
+    test("presenta favoritos y novenas en curso en una sola fila compacta", async ({ page }) => {
+        await page.setViewportSize({ width: 390, height: 844 });
+        await page.goto("/?ruta=camino");
+        const stats = page.locator(".camino-prayer-social-stats");
+        await expect(stats).toBeVisible();
+        const layout = await stats.evaluate(node => {
+            const stat = node.querySelector(".camino-prayer-social-stat");
+            const number = stat?.querySelector(".camino-prayer-social-number");
+            const label = stat?.querySelector(".camino-prayer-social-label");
+            return {
+                columns: getComputedStyle(node).gridTemplateColumns,
+                direction: getComputedStyle(stat).flexDirection,
+                number: number?.getBoundingClientRect().width,
+                label: label?.getBoundingClientRect().width
+            };
+        });
+        expect(layout.columns.split(" ").length).toBe(2);
+        expect(layout.direction).toBe("row");
+        expect(layout.number).toBeGreaterThan(0);
+        expect(layout.label).toBeGreaterThan(0);
+        await expect(page.locator(".inspiracion-virtue")).toBeVisible();
+        expect(await page.locator(".inspiracion-virtue").evaluate(node =>
+            getComputedStyle(node, "::after").content
+        )).toBe("none");
+    });
+});
