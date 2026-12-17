@@ -144,7 +144,7 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
                 positions: {}
             }));
         });
-        await page.goto("/?ruta=camino");
+        await page.goto("/?ruta=inicio");
         await expect(page.locator("body")).toHaveClass(/dark/);
 
         const button = page.locator("[data-adc-resume-reading]");
