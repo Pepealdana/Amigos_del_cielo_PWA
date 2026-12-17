@@ -30,31 +30,36 @@ function obtenerSantoDelDiaBiblioteca() {
         : null;
 }
 
-function obtenerNovenaEnCursoBiblioteca() {
-    if (typeof obtenerProgresoPrincipal !== "function") {
-        return null;
+function obtenerNovenasSeguimientoBiblioteca() {
+    if (typeof obtenerNovenasConProgreso !== "function") {
+        return [];
     }
 
-    return obtenerProgresoPrincipal(
-        obtenerContenidoBiblioteca(),
-        state.progreso || {}
-    );
+    return obtenerNovenasConProgreso(obtenerContenidoBiblioteca())
+        .map(novena => ({
+            novena,
+            estado: obtenerEstadoProgresoNovena(novena.id),
+            progreso: state.progreso?.[novena.id] || {}
+        }))
+        .filter(item => item.estado.iniciada && !item.estado.completada)
+        .sort((a, b) => {
+            if (a.estado.pausada !== b.estado.pausada) {
+                return a.estado.pausada ? 1 : -1;
+            }
+            return new Date(b.progreso.fecha || b.progreso.fechaInicio || 0).getTime()
+                - new Date(a.progreso.fecha || a.progreso.fechaInicio || 0).getTime();
+        });
 }
 
-function obtenerProximaCelebracionBiblioteca() {
+function obtenerProximasCelebracionesBiblioteca() {
     if (typeof obtenerCandidatosCalendario !== "function") {
-        return null;
+        return [];
     }
 
-    const candidatos = obtenerCandidatosCalendario(
-        obtenerContenidoBiblioteca()
-    )
+    return obtenerCandidatosCalendario(obtenerContenidoBiblioteca())
         .filter(item => item.estado?.estado === "proxima")
-        .sort((a, b) =>
-            a.fechaRelevante.getTime() - b.fechaRelevante.getTime()
-        );
-
-    return candidatos[0] || null;
+        .sort((a, b) => a.estado.inicio.getTime() - b.estado.inicio.getTime())
+        .slice(0, 4);
 }
 
 function calcularDiasHastaBiblioteca(fecha) {
@@ -87,8 +92,8 @@ function calcularDiasHastaBiblioteca(fecha) {
 function renderBiblioteca(catalogo = []) {
     const contenido = obtenerContenidoBiblioteca();
     const santoDelDia = obtenerSantoDelDiaBiblioteca();
-    const novenaEnCurso = obtenerNovenaEnCursoBiblioteca();
-    const proxima = obtenerProximaCelebracionBiblioteca();
+    const novenasSeguimiento = obtenerNovenasSeguimientoBiblioteca();
+    const proximas = obtenerProximasCelebracionesBiblioteca();
 
     const santos = Array.isArray(state.catalogosV2?.santos)
         ? state.catalogosV2.santos.filter(item => item?.status === "published")
@@ -106,14 +111,8 @@ function renderBiblioteca(catalogo = []) {
         ? state.catalogosV2.devociones.filter(item => item?.status === "published")
         : [];
 
-    const diasProxima = proxima
-        ? calcularDiasHastaBiblioteca(proxima.estado.inicio)
-        : null;
-
-    const estadoProgresoBiblioteca = novenaEnCurso?.estado || null;
-    const porcentaje = estadoProgresoBiblioteca?.porcentaje || 0;
-    const diaContinuacionBiblioteca =
-        estadoProgresoBiblioteca?.siguienteDia || 1;
+    const cantidadActivas = novenasSeguimiento.filter(item => !item.estado.pausada).length;
+    const cantidadPausadas = novenasSeguimiento.filter(item => item.estado.pausada).length;
 
     return `
         <section class="library-new page-shell">
@@ -228,80 +227,85 @@ function renderBiblioteca(catalogo = []) {
                 </div>
             </section>
 
-            ${novenaEnCurso ? `
+            ${novenasSeguimiento.length ? `
                 <section class="library-continuity" aria-labelledby="library-continuity-title">
                     <div class="library-section-heading">
                         <div>
                             <p class="library-kicker">Tu oración</p>
                             <h3 id="library-continuity-title">Continúa donde lo dejaste</h3>
+                            <p class="library-section-description">
+                                ${cantidadActivas} activas · ${cantidadPausadas} en pausa
+                            </p>
                         </div>
                     </div>
 
-                    <article class="library-continuity-card">
-                        ${novenaEnCurso.novena.image ? `
-                            <img
-                                src="${escaparHTML(novenaEnCurso.novena.image)}"
-                                alt=""
-                                class="library-continuity-image"
-                                loading="lazy">
-                        ` : ""}
-
-                        <div class="library-continuity-content">
-                            <strong>${escaparHTML(novenaEnCurso.novena.name)}</strong>
-                            <span>
-                                Día ${escaparHTML(String(diaContinuacionBiblioteca))}
-                                de ${escaparHTML(String(APP_CONFIG.diasNovena || 9))}
-                            </span>
-
-                            <div class="library-progress" aria-label="Progreso de la novena">
-                                <span style="width:${porcentaje}%"></span>
-                            </div>
-
-                            <button
-                                class="btn btn-primary"
-                                type="button"
-                                data-action="continue-novena"
-                                data-id="${escaparHTML(novenaEnCurso.novena.id)}">
-                                Continuar oración
-                            </button>
-                        </div>
-                    </article>
+                    <div class="library-follow-list">
+                        ${novenasSeguimiento.map(({ novena, estado }) => `
+                            <article class="library-follow-item">
+                                <div class="library-follow-main">
+                                    <span class="library-follow-status ${estado.pausada ? "is-paused" : "is-active"}">
+                                        ${estado.pausada ? "En pausa" : "Activa"}
+                                    </span>
+                                    <strong class="library-follow-name">${escaparHTML(novena.name)}</strong>
+                                    <span class="library-follow-day">
+                                        ${estado.pausada ? "Retomas en" : "Te corresponde"}
+                                        el día ${estado.siguienteDia} de ${estado.totalDias}
+                                        <span class="library-follow-completed">· ${estado.cantidadRezada} ${estado.cantidadRezada === 1 ? "día rezado" : "días rezados"}</span>
+                                    </span>
+                                </div>
+                                <div class="library-follow-actions">
+                                    <button class="btn btn-primary library-follow-primary" type="button"
+                                        data-action="${estado.pausada ? "resume-novena" : "continue-novena"}"
+                                        data-id="${escaparHTML(novena.id)}">
+                                        ${estado.pausada ? "Reanudar" : "Continuar"}
+                                    </button>
+                                    <button class="library-follow-abandon" type="button"
+                                        data-action="abandon-novena"
+                                        data-id="${escaparHTML(novena.id)}">
+                                        Dejar de rezar
+                                    </button>
+                                </div>
+                            </article>
+                        `).join("")}
+                    </div>
                 </section>
             ` : ""}
-
-            ${proxima ? `
+            
+            ${proximas.length ? `
                 <section class="library-next" aria-labelledby="library-next-title">
                     <div class="library-section-heading">
                         <div>
                             <p class="library-kicker">Calendario</p>
-                            <h3 id="library-next-title">Próximamente</h3>
+                            <h3 id="library-next-title">Próximas celebraciones</h3>
+                            <p class="library-section-description">Conoce cuándo comienza cada novena y cuándo se celebra su festividad.</p>
                         </div>
                     </div>
 
-                    <article class="library-next-card">
-                        <div>
-                            <span class="library-card-label">Próxima celebración</span>
-                            <strong>${escaparHTML(proxima.novena.name)}</strong>
-                            <span class="library-card-meta">
-                                ${escaparHTML(
-                                    formatearFechaLiturgica(proxima.novena.feast)
-                                )}
-                            </span>
-                        </div>
-
-                        <div class="library-next-count">
-                            <strong>${diasProxima === 0 ? "Hoy" : diasProxima === 1 ? "Mañana" : String(diasProxima)}</strong>
-                            ${diasProxima > 1 ? "<span>días</span>" : ""}
-                        </div>
-
-                        <button
-                            class="btn btn-outline"
-                            type="button"
-                            data-action="open-novena"
-                            data-id="${escaparHTML(proxima.novena.id)}">
-                            Ver contenido
-                        </button>
-                    </article>
+                    <div class="library-upcoming-list">
+                        ${proximas.map(({ novena, estado }) => {
+                            const diasInicio = calcularDiasHastaBiblioteca(estado.inicio);
+                            const inicioLabel = diasInicio === 0
+                                ? "La novena comienza hoy"
+                                : diasInicio === 1
+                                    ? "La novena comienza mañana"
+                                    : `La novena comienza en ${diasInicio} días`;
+                            return `
+                                <article class="library-upcoming-item">
+                                    <div class="library-upcoming-copy">
+                                        <span class="library-card-label">Próxima novena</span>
+                                        <strong>${escaparHTML(novena.name)}</strong>
+                                        <span class="library-upcoming-start">${inicioLabel} · ${escaparHTML(formatearFechaLiturgica({ day: estado.inicio.getDate(), month: estado.inicio.getMonth() + 1 }))}</span>
+                                        <span class="library-upcoming-feast">Celebración: ${escaparHTML(formatearFechaLiturgica(novena.feast))}</span>
+                                    </div>
+                                    <button class="btn btn-outline library-upcoming-button" type="button"
+                                        data-action="open-novena"
+                                        data-id="${escaparHTML(novena.id)}">
+                                        Iniciar contenido
+                                    </button>
+                                </article>
+                            `;
+                        }).join("")}
+                    </div>
                 </section>
             ` : ""}
 

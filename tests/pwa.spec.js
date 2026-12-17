@@ -64,7 +64,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         const libraryStylesheet = "css/33-biblioteca-identidad-editorial.css?v=1";
         expect(styles.some(style => style.endsWith("/" + libraryStylesheet))).toBe(true);
         expect(serviceWorker).toContain('"./' + libraryStylesheet + '"');
-        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v460";');
+        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v461";');
     });
 
     test("el header sincroniza el scroll restaurado sin animar la carga inicial", async ({ page }) => {
@@ -1272,3 +1272,90 @@ test.describe("Santo Rosario: recorrido único", () => {
 
 });
 
+
+
+test.describe("Biblioteca: seguimiento de novenas y próximas celebraciones", () => {
+    test("muestra todas las novenas activas y pausadas con sus acciones correspondientes", async ({ page }) => {
+        await page.addInitScript(() => {
+            localStorage.setItem("adc-progress", JSON.stringify({
+                "san-jose": {
+                    dia: 3, diaInicio: 1, diasVisitados: [1, 2],
+                    iniciada: true, completada: false, pausada: false,
+                    fechaInicio: "2026-12-01T12:00:00.000Z",
+                    fecha: "2026-12-03T12:00:00.000Z",
+                    historialCompletaciones: []
+                },
+                "santa-teresita-de-lisieux": {
+                    dia: 4, diaInicio: 1, diasVisitados: [1, 2, 3],
+                    iniciada: true, completada: false, pausada: true,
+                    fechaInicio: "2026-11-01T12:00:00.000Z",
+                    fechaPausa: "2026-11-04T12:00:00.000Z",
+                    fecha: "2026-11-04T12:00:00.000Z",
+                    historialCompletaciones: []
+                },
+                "santa-marta-de-betania": {
+                    dia: 2, diaInicio: 1, diasVisitados: [1],
+                    iniciada: true, completada: false, pausada: false,
+                    fechaInicio: "2026-12-02T12:00:00.000Z",
+                    fecha: "2026-12-02T12:00:00.000Z",
+                    historialCompletaciones: []
+                },
+                "virgen-de-guadalupe": {
+                    dia: 2, diaInicio: 1, diasVisitados: [1],
+                    iniciada: true, completada: false, pausada: true,
+                    fechaInicio: "2026-11-02T12:00:00.000Z",
+                    fechaPausa: "2026-11-03T12:00:00.000Z",
+                    fecha: "2026-11-03T12:00:00.000Z",
+                    historialCompletaciones: []
+                }
+            }));
+        });
+        await page.setViewportSize({ width: 390, height: 844 });
+        await page.goto("/?ruta=biblioteca");
+
+        const rows = page.locator(".library-follow-item");
+        await expect(rows).toHaveCount(4);
+        await expect(page.locator(".library-section-description").first()).toContainText("2 activas · 2 en pausa");
+        await expect(rows.filter({ hasText: "San José" }).locator('[data-action="continue-novena"]')).toHaveText("Continuar");
+        await expect(rows.filter({ hasText: "Santa Teresita de Lisieux" }).locator('[data-action="resume-novena"]')).toHaveText("Reanudar");
+        await expect(rows.filter({ hasText: "Santa Teresita de Lisieux" })).toContainText("Retomas en el día 4");
+        await expect(rows.locator('[data-action="abandon-novena"]')).toHaveCount(4);
+        await expect(rows.locator("img")).toHaveCount(0);
+        const overflow = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth);
+        expect(overflow).toBe(false);
+    });
+
+    test("separa el inicio de la novena de la fecha de celebración", async ({ page }) => {
+        await page.clock.install({ time: new Date("2026-12-17T12:00:00") });
+        await page.setViewportSize({ width: 390, height: 844 });
+        await page.goto("/?ruta=biblioteca");
+
+        const upcoming = page.locator(".library-upcoming-item");
+        await expect(upcoming.first()).toBeVisible();
+        await expect(page.locator("#library-next-title")).toHaveText("Próximas celebraciones");
+        await expect(upcoming.filter({ hasText: "Nuestra Señora de Andacollo" })).toContainText("La novena comienza mañana");
+        await expect(upcoming.filter({ hasText: "Nuestra Señora de Andacollo" })).toContainText("Celebración: 26 de diciembre");
+        await expect(upcoming.filter({ hasText: "Nuestra Señora de Andacollo" }).locator(".library-upcoming-button")).toHaveText("Iniciar contenido");
+    });
+
+    test("dejar de rezar desde Biblioteca pide confirmación y actualiza el listado", async ({ page }) => {
+        await page.addInitScript(() => {
+            localStorage.setItem("adc-progress", JSON.stringify({
+                "san-jose": {
+                    dia: 2, diaInicio: 1, diasVisitados: [1],
+                    iniciada: true, completada: false, pausada: false,
+                    fechaInicio: "2026-12-01T12:00:00.000Z",
+                    fecha: "2026-12-02T12:00:00.000Z",
+                    historialCompletaciones: []
+                }
+            }));
+        });
+        await page.goto("/?ruta=biblioteca");
+        await page.locator('.library-follow-item [data-action="abandon-novena"]').click();
+        await expect(page.getByText(/¿Quieres dejar de rezar esta novena/)).toBeVisible();
+        await page.locator('[data-action="confirm-abandon-novena"]').click();
+        await expect(page.locator(".library-continuity")).toHaveCount(0);
+        const saved = await page.evaluate(() => JSON.parse(localStorage.getItem("adc-progress") || "{}"));
+        expect(saved["san-jose"].iniciada).toBe(false);
+    });
+});
