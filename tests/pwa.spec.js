@@ -669,7 +669,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         expect(resultado.despues).toBe(resultado.antes);
     });
 
-    test("la ruta antigua de Mi progreso conduce a Mi Camino", async ({ page }) => {
+    test("la ruta antigua de Mi progreso conduce a Inspiración", async ({ page }) => {
         await page.goto("/?ruta=progreso");
         await expect(page.locator(".camino-page")).toBeVisible();
         await expect(page.getByRole("heading", { name: "Mi progreso" })).toHaveCount(0);
@@ -1037,7 +1037,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
             { route: "santos", label: "Santos", hasIcon: true },
             { route: "biblioteca", label: "Biblioteca", hasIcon: true },
             { route: "rosario", label: "Rosario", hasIcon: true },
-            { route: "camino", label: "Mi camino", hasIcon: true }
+            { route: "camino", label: "Inspiración", hasIcon: true }
         ]);
 
         for (const route of ["inicio", "santos", "biblioteca", "rosario", "camino"]) {
