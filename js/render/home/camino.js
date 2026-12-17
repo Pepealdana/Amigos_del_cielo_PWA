@@ -371,7 +371,9 @@ function renderCamino(
                     <button type="button" data-action="library-explorer-mode" data-mode="intencion"
                         aria-pressed="${state.bibliotecaExplorador?.modo === "intencion"}">Según lo que vivo</button>
                 </div>
-                ${state.bibliotecaExplorador?.modo ? renderExploradorBiblioteca() : ""}
+                <div id="inspiracion-explorer-content" class="inspiracion-explorer-content">
+                    ${state.bibliotecaExplorador?.modo ? renderExploradorBiblioteca() : ""}
+                </div>
             </section>
 
 
