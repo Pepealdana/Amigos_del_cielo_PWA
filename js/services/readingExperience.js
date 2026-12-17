@@ -238,7 +238,7 @@
 
     function addRecentReading() {
         const view = document.getElementById("view");
-        const page = view?.querySelector(".camino-page");
+        const page = view?.querySelector(".dashboard");
         const last = preferences.lastReading;
         if (!page || !last?.id || !Number.isInteger(Number(last.day)) ||
             page.querySelector("[data-adc-recent-reading]")) return;
@@ -269,7 +269,7 @@
         copy.append(kicker, heading, description);
         card.append(copy, button);
 
-        const header = page.querySelector(".page-header, .camino-hero");
+        const header = page.querySelector(".saint-of-day");
         if (header?.nextSibling) page.insertBefore(card, header.nextSibling);
         else page.insertBefore(card, page.firstChild);
     }

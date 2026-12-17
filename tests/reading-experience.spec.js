@@ -69,7 +69,7 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
         await expect(page.locator(".settings-reading-panel")).toContainText("Modo oración");
     });
 
-    test("muestra el resumen de oración en tres indicadores circulares y accesibles", async ({ page }) => {
+    test("muestra favoritos y novenas en curso sin duplicar completadas", async ({ page }) => {
         await page.setViewportSize({ width: 390, height: 844 });
         await page.goto("/?ruta=camino");
 
@@ -79,25 +79,22 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
         await expect(summary.locator(".camino-prayer-social-footer")).toHaveCount(0);
 
         const stats = summary.locator(".camino-prayer-social-stat");
-        await expect(stats).toHaveCount(3);
+        await expect(stats).toHaveCount(2);
         await expect(stats.nth(0)).toContainText("Favoritos");
         await expect(stats.nth(1)).toContainText("En curso");
-        await expect(stats.nth(2)).toContainText("Completadas");
         await expect(stats.nth(1)).not.toHaveAttribute("data-route", "progreso");
-        await expect(stats.nth(2)).not.toHaveAttribute("data-route", "progreso");
         await expect(stats.nth(1).locator("button")).toHaveCount(0);
-        await expect(stats.nth(2).locator("button")).toHaveCount(0);
 
         const columns = await stats.first().evaluate(element =>
             getComputedStyle(element.parentElement).gridTemplateColumns.split(" ").length
         );
-        expect(columns).toBe(3);
+        expect(columns).toBe(2)
 
         await stats.nth(0).click();
         await expect(page).toHaveURL(/[?&]ruta=favoritas/);
     });
 
-    test("Mi Camino permite abrir y cerrar la misma forma de exploración", async ({ page }) => {
+    test("Inspiración permite abrir y cerrar la misma forma de exploración", async ({ page }) => {
         await page.goto("/?ruta=camino");
         const situations = page.locator('[data-action="library-explorer-mode"][data-mode="intencion"]');
         const virtues = page.locator('[data-action="library-explorer-mode"][data-mode="virtud"]');
@@ -114,7 +111,7 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
         await expect(virtues).toHaveAttribute("aria-pressed", "false");
     });
 
-    test("guarda la última lectura y la muestra en Mi Camino", async ({ page }) => {
+    test("guarda la última lectura y la muestra en Inicio", async ({ page }) => {
         await page.goto("/?ruta=dia&novena=san-jose&dia=3");
         await expect(page.locator(".adc-reader-toolbar")).toBeVisible();
 
@@ -122,6 +119,9 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
         expect(last).toMatchObject({ id: "san-jose", day: 3 });
 
         await page.goto("/?ruta=camino");
+        await expect(page.locator("[data-adc-recent-reading]")).toHaveCount(0);
+
+        await page.goto("/?ruta=inicio");
         const card = page.locator("[data-adc-recent-reading]");
         await expect(card).toBeVisible();
         await expect(card).toContainText("día 3");
@@ -144,7 +144,7 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
                 positions: {}
             }));
         });
-        await page.goto("/?ruta=camino");
+        await page.goto("/?ruta=inicio");
         await expect(page.locator("body")).toHaveClass(/dark/);
 
         const button = page.locator("[data-adc-resume-reading]");
@@ -167,7 +167,7 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
                 positions: {}
             }));
         });
-        await page.goto("/?ruta=camino");
+        await page.goto("/?ruta=inicio");
 
         await expect(page.locator("[data-adc-recent-reading]")).toHaveCount(0);
         const saved = await page.evaluate(() => JSON.parse(localStorage.getItem("adc-reading-experience")));
@@ -178,8 +178,8 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
         await page.goto("/?ruta=dia&novena=san-jose&dia=4");
         await expect(page.locator(".adc-reader-toolbar")).toBeVisible();
 
-        await page.evaluate(() => navegar("camino"));
-        await expect(page.locator(".camino-page")).toBeVisible();
+        await page.evaluate(() => navegar("inicio"));
+        await expect(page.locator(".dashboard")).toBeVisible();
 
         const card = page.locator("[data-adc-recent-reading]");
         await expect(card).toBeVisible();
@@ -190,5 +190,27 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
         await expect(page).toHaveURL(/[?&]novena=san-jose/);
         await expect(page).toHaveURL(/[?&]dia=4/);
         await expect(page.locator(".adc-reader-toolbar")).toBeVisible();
+    });
+
+    test("protege la elección del amigo del cielo contra sobrescrituras", async ({ page }) => {
+        await page.goto("/?ruta=camino");
+        const result = await page.evaluate(() => {
+            const year = new Date().getFullYear();
+            const original = {
+                santoId: "santa-lucia-de-siracusa",
+                fechaAsignacion: "2026-01-01T12:00:00.000Z"
+            };
+            state.patronoAnual[String(year)] = original;
+            const accepted = registrarPatronoAnual(year, { id: "san-jose" });
+            return {
+                accepted,
+                saved: state.patronoAnual[String(year)],
+                otherYearAccepted: registrarPatronoAnual(year + 1, { id: "san-jose" })
+            };
+        });
+
+        expect(result.accepted).toBe(false);
+        expect(result.saved.santoId).toBe("santa-lucia-de-siracusa");
+        expect(result.otherYearAccepted).toBe(false);
     });
 });
