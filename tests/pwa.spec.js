@@ -367,7 +367,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
             const novenas = (state.catalogo || []).filter(item => item.status === "published");
             const failures = [];
 
-            function inspectHeader(selector, novena, view) {
+            function inspectHeader(selector, novena, expectedName, view) {
                 const root = document.querySelector(selector);
                 const identity = root?.querySelector(".novena-identity");
                 const name = identity?.querySelector(".novena-identity-name");
@@ -383,7 +383,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
 
                 if (!root) reasons.push("vista-no-renderizada");
                 if (!identity) reasons.push("identidad-ausente");
-                if (name?.textContent.trim() !== novena.name) reasons.push("nombre-no-coincide");
+                if (name?.textContent.trim() !== expectedName) reasons.push("nombre-no-coincide");
                 if (!feast || !feast.textContent.trim()) reasons.push("fecha-ausente");
                 if (!image || !image.getAttribute("src")) reasons.push("imagen-ausente");
                 if (!font.toLowerCase().includes("georgia")) reasons.push("tipografia-no-georgia");
@@ -414,17 +414,21 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
             }
 
             for (const novena of novenas) {
+                // abrirNovena/navegar pueden actualizar el estado de la novena activa.
+                // Conservamos el nombre del catálogo antes de iniciar el recorrido.
+                const expectedName = String(novena.name || "").trim();
+
                 await abrirNovena(novena.id);
                 await esperarRenderVista();
-                const portada = inspectHeader(".novena-page", novena, "portada");
+                const portada = inspectHeader(".novena-page", novena, expectedName, "portada");
 
                 navegar("historia");
                 await esperarRenderVista();
-                const historia = inspectHeader(".saint-history-page", novena, "historia");
+                const historia = inspectHeader(".saint-history-page", novena, expectedName, "historia");
 
                 navegar("dia", { dia: 1 });
                 await esperarRenderVista();
-                const dia = inspectHeader(".novena-day-page", novena, "día");
+                const dia = inspectHeader(".novena-day-page", novena, expectedName, "día");
 
                 if (portada.titleSize !== historia.titleSize ||
                     portada.titleSize !== dia.titleSize ||
