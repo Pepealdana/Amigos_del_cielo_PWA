@@ -398,3 +398,51 @@ body.dark .novena-page .novena-intro {
         margin-top: 1.2rem;
     }
 }
+
+
+/* IDENTIDAD EDITORIAL: misma tipografía y jerarquía en portada, historia y día.
+   Estas reglas se aplican al componente compartido, sin depender de la etiqueta
+   h2/h3 ni de los estilos genéricos de cada pantalla. */
+#view .novena-page .novena-identity-name,
+#view .novena-day-page .novena-identity-name,
+#view .saint-history-page .novena-identity-name {
+    color: var(--color-primary) !important;
+    font-family: Georgia, "Times New Roman", serif !important;
+    font-size: clamp(1.65rem, 5.5vw, 2.15rem) !important;
+    font-weight: 650 !important;
+    letter-spacing: -.035em !important;
+    line-height: 1.16 !important;
+}
+#view .novena-page .novena-identity-subtitle,
+#view .novena-day-page .novena-identity-subtitle,
+#view .saint-history-page .novena-identity-subtitle {
+    color: var(--color-text-light) !important;
+    font-family: inherit !important;
+    font-size: 1rem !important;
+    font-weight: 400 !important;
+    line-height: 1.5 !important;
+}
+#view .novena-page .novena-identity-title,
+#view .novena-day-page .novena-identity-title,
+#view .saint-history-page .novena-identity-title {
+    color: var(--color-primary) !important;
+    font-family: inherit !important;
+    font-size: 1.02rem !important;
+    font-weight: 550 !important;
+    line-height: 1.45 !important;
+}
+@media(max-width:380px) {
+    #view .novena-page .novena-identity-name,
+    #view .novena-day-page .novena-identity-name,
+    #view .saint-history-page .novena-identity-name {
+        font-size: 1.58rem !important;
+    }
+}
+body.dark #view .novena-page .novena-identity-name,
+body.dark #view .novena-day-page .novena-identity-name,
+body.dark #view .saint-history-page .novena-identity-name,
+body.dark #view .novena-page .novena-identity-title,
+body.dark #view .novena-day-page .novena-identity-title,
+body.dark #view .saint-history-page .novena-identity-title {
+    color: var(--color-text) !important;
+}

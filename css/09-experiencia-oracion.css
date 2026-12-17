@@ -159,10 +159,6 @@ body.adc-reading-spaced #view .home li {
     line-height: 1.85;
 }
 
-#view .home > :not(.adc-reader-toolbar) {
-    font-size: calc(1em * var(--adc-reading-scale));
-}
-
 body.adc-prayer-mode {
     --color-background: #f6f3ec;
     background: #f6f3ec;

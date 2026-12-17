@@ -54,14 +54,14 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
             expect(scripts.some(script => script.endsWith("/" + asset))).toBe(true);
             expect(serviceWorker).toContain('"./' + asset + '"');
         }
-        const editorialStylesheet = "css/30-patronazgos-virtudes.css?v=4";
+        const editorialStylesheet = "css/30-patronazgos-virtudes.css?v=5";
         expect(styles.some(style => style.endsWith("/" + editorialStylesheet))).toBe(true);
         expect(serviceWorker).toContain('"./' + editorialStylesheet + '"');
 
         const navigationStylesheet = "css/32-navegacion-inferior-editorial.css?v=1";
         expect(styles.some(style => style.endsWith("/" + navigationStylesheet))).toBe(true);
         expect(serviceWorker).toContain('"./' + navigationStylesheet + '"');
-        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v455";');
+        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v458";');
     });
 
     test("mantiene URL interna y permite atrás/adelante", async ({ page }) => {
@@ -270,7 +270,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
             const cards = [...element.querySelectorAll(".catalog-card")].slice(0, 6);
             return {
                 display: getComputedStyle(element).display,
-                columns: getComputedStyle(element).gridTemplateColumns.split(" ").length,
+                columns: Number(getComputedStyle(element).columnCount),
                 cards: cards.map(card => {
                     const image = card.querySelector(".catalog-card-image");
                     const title = card.querySelector(".catalog-card-body strong");
@@ -284,7 +284,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
                 })
             };
         });
-        expect(layout.display).toBe("grid");
+        expect(layout.display).toBe("block");
         expect(layout.columns).toBe(2);
         expect(layout.cards.length).toBeGreaterThan(0);
         expect(layout.cards.every(card => card.image && card.imageHeight > 150 && card.title && card.date && card.cardHeight > 150)).toBe(true);
@@ -306,9 +306,12 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
     test("la portada y la historia comparten el diseño editorial de patronazgos y virtudes", async ({ page }) => {
         await page.setViewportSize({ width: 390, height: 844 });
         await page.goto("/?ruta=santos");
-        const firstCard = page.locator(".catalog-page--santos .catalog-card").first();
-        await expect(firstCard).toBeVisible();
-        await firstCard.click();
+        // Elegimos una novena conocida con patronazgos y virtudes para que
+        // la prueba no dependa del orden variable del catálogo o de tarjetas
+        // que solo abren una ficha sin novena.
+        const targetCard = page.locator('.catalog-page--santos .catalog-card[data-id="santa-marta-de-betania"]');
+        await expect(targetCard).toBeVisible();
+        await targetCard.click();
 
         const identity = page.locator(".novena-page .novena-identity");
         await expect(identity.locator(".novena-identity-name")).toBeVisible();
@@ -861,6 +864,59 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         await actions.locator('[data-action="start-novena"]').click();
         await expect(page).toHaveURL(/[?&]ruta=dia/);
         await expect(page.locator(".novena-day-navigation")).toBeVisible();
+    });
+
+    test("los controles de lectura escalan títulos y texto de todos los apartados del día", async ({ page }) => {
+        await page.goto("/?ruta=dia&novena=san-jose&dia=1");
+        const title = page.locator(".novena-day-page h3").first();
+        const paragraph = page.locator(".novena-day-page p").filter({ hasText: /.+/ }).first();
+        await expect(title).toBeVisible();
+        await expect(paragraph).toBeVisible();
+        const before = await page.evaluate(() => ({
+            title: getComputedStyle(document.querySelector(".novena-day-page h3")).fontSize,
+            paragraph: getComputedStyle([...document.querySelectorAll(".novena-day-page p")].find(el => el.textContent.trim())).fontSize
+        }));
+        await page.locator('[data-adc-reader="larger"]').click();
+        await expect.poll(() => title.evaluate(el => getComputedStyle(el).fontSize)).not.toBe(before.title);
+        await expect.poll(() => paragraph.evaluate(el => getComputedStyle(el).fontSize)).not.toBe(before.paragraph);
+        const larger = await page.evaluate(() => ({
+            title: parseFloat(getComputedStyle(document.querySelector(".novena-day-page h3")).fontSize),
+            paragraph: parseFloat(getComputedStyle([...document.querySelectorAll(".novena-day-page p")].find(el => el.textContent.trim())).fontSize)
+        }));
+        expect(larger.title).toBeGreaterThan(parseFloat(before.title));
+        expect(larger.paragraph).toBeGreaterThan(parseFloat(before.paragraph));
+        await page.locator('[data-adc-reader="smaller"]').click();
+        await expect.poll(() => title.evaluate(el => getComputedStyle(el).fontSize)).toBe(before.title);
+        await expect.poll(() => paragraph.evaluate(el => getComputedStyle(el).fontSize)).toBe(before.paragraph);
+    });
+
+    test("la identidad de la novena mantiene la misma jerarquía en portada, historia y día", async ({ page }) => {
+        await page.goto("/?ruta=santos");
+        await page.locator('.catalog-page--santos .catalog-card[data-id="santa-marta-de-betania"]').click();
+        await expect(page.locator(".novena-page .novena-identity-name")).toBeVisible();
+        const portada = await page.locator(".novena-page .novena-identity-name").evaluate(el => ({
+            family: getComputedStyle(el).fontFamily,
+            size: getComputedStyle(el).fontSize,
+            weight: getComputedStyle(el).fontWeight
+        }));
+        await page.locator('[data-route="historia"]').click();
+        await expect(page.locator(".saint-history-page .novena-identity-name")).toBeVisible();
+        const historia = await page.locator(".saint-history-page .novena-identity-name").evaluate(el => ({
+            family: getComputedStyle(el).fontFamily,
+            size: getComputedStyle(el).fontSize,
+            weight: getComputedStyle(el).fontWeight
+        }));
+        await page.goBack();
+        await expect(page.locator(".novena-page")).toBeVisible();
+        await page.locator('[data-action="start-novena"]').click();
+        await expect(page.locator(".novena-day-page .novena-identity-name")).toBeVisible();
+        const dia = await page.locator(".novena-day-page .novena-identity-name").evaluate(el => ({
+            family: getComputedStyle(el).fontFamily,
+            size: getComputedStyle(el).fontSize,
+            weight: getComputedStyle(el).fontWeight
+        }));
+        expect(historia).toEqual(portada);
+        expect(dia).toEqual(portada);
     });
 
     test("la navegación diaria conserva límites y permite avanzar y retroceder", async ({ page }) => {

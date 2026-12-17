@@ -68,6 +68,49 @@
         if (!body) return;
         body.style.setProperty("--adc-reading-scale", String(preferences.scale));
         body.classList.toggle("adc-prayer-mode", Boolean(preferences.prayerMode && routeReading()));
+
+        // Escala todos los contenedores semánticos de cada texto, no solo
+        // el nodo más profundo. En algunas novenas el párrafo contiene spans,
+        // strong o enlaces con estilos propios; escalar únicamente esos hijos
+        // deja intacto el tamaño calculado del párrafo y rompe la lectura.
+        // Primero capturamos todos los tamaños base y después aplicamos el factor,
+        // evitando que los ancestros ya escalados alteren la medida de sus hijos.
+        const readingRoot = document.querySelector("#view .novena-day-page");
+        if (readingRoot) {
+            const walker = document.createTreeWalker(readingRoot, NodeFilter.SHOW_TEXT);
+            const textElements = new Set();
+            while (walker.nextNode()) {
+                const node = walker.currentNode;
+                if (!node.nodeValue.trim()) continue;
+                let element = node.parentElement;
+                if (!element || element.closest("button, nav, .adc-reader-toolbar, script, style, svg")) continue;
+                while (element && element !== readingRoot) {
+                    textElements.add(element);
+                    element = element.parentElement;
+                }
+            }
+            const baseSizes = new Map();
+            textElements.forEach(element => {
+                if (!element.dataset.adcReadingBaseFontSize) {
+                    const baseSize = getComputedStyle(element).fontSize;
+                    if (baseSize) element.dataset.adcReadingBaseFontSize = baseSize;
+                }
+                const pixels = Number.parseFloat(element.dataset.adcReadingBaseFontSize || "");
+                if (Number.isFinite(pixels)) baseSizes.set(element, pixels);
+            });
+            baseSizes.forEach((pixels, element) => {
+                // Varios estilos editoriales fijan tamaños con !important.
+                // La asignación normal de style.fontSize no los supera;
+                // por eso A+ parecía funcionar en títulos, pero no en algunos
+                // párrafos y subtítulos. Aplicamos el mismo nivel de prioridad
+                // y conservamos el tamaño base de cada nodo.
+                element.style.setProperty(
+                    "font-size",
+                    (pixels * preferences.scale) + "px",
+                    "important"
+                );
+            });
+        }
     }
 
     function routeReading() {
@@ -235,6 +278,10 @@
         const reading = routeReading();
         if (reading) {
             addReaderToolbar(reading);
+            // La vista puede terminar de renderizarse o incorporar contenido
+            // después de crear la barra. Reaplicar preferencias garantiza
+            // que todo texto nuevo reciba el tamaño seleccionado.
+            applyPreferences();
         } else {
             addSettingsPanel();
             addRecentReading();
