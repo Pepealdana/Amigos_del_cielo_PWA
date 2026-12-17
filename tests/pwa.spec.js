@@ -64,7 +64,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         const libraryStylesheet = "css/33-biblioteca-identidad-editorial.css?v=1";
         expect(styles.some(style => style.endsWith("/" + libraryStylesheet))).toBe(true);
         expect(serviceWorker).toContain('"./' + libraryStylesheet + '"');
-        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v462";');
+        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v463";');
     });
 
     test("el header sincroniza el scroll restaurado sin animar la carga inicial", async ({ page }) => {
@@ -1253,6 +1253,22 @@ test.describe("Santo Rosario: recorrido único", () => {
         await library.locator("#library-search").fill("san jose");
         await expect(library.locator("#library-list .library-result").first()).toBeVisible();
         await expect(library.locator("#library-list")).toContainText("San José");
+    });
+
+    test("Biblioteca admite imágenes con caracteres españoles y no muestra ayuda bajo el buscador", async ({ page }) => {
+        await page.goto("/?ruta=biblioteca");
+        const library = page.locator(".library-new");
+        const search = library.locator("#library-search");
+        const results = library.locator("#library-list");
+        await expect(search).toBeVisible();
+        await expect(results.locator(".library-search-hint")).toHaveCount(0);
+        await expect(results).toBeEmpty();
+        await search.fill("Laura Vicuña");
+        const result = results.locator(".library-result").filter({ hasText: "Laura Vicuña" }).first();
+        await expect(result).toBeVisible();
+        const image = result.locator("img.library-result-image");
+        await expect(image).toHaveAttribute("src", /beata_laura_vicuña\\.webp/);
+        await expect.poll(() => image.evaluate(element => element.complete && element.naturalWidth > 0)).toBe(true);
     });
 
     test("Biblioteca conserva contraste de superficies en modo oscuro", async ({ page }) => {
