@@ -9,7 +9,7 @@ self.addEventListener("message", event => {
    SERVICE WORKER
 ========================================== */
 
-const CACHE_NAME = "amigos-del-cielo-v453";
+const CACHE_NAME = "amigos-del-cielo-v454";
 
 const APP_SHELL = [
     "./",
@@ -44,7 +44,7 @@ const APP_SHELL = [
     "./css/27-inicio-agenda-continuidad.css?v=1",
     "./css/28-biblioteca-mosaico.css?v=1",
     "./css/29-santos-galeria.css?v=1",
-    "./css/30-patronazgos-virtudes.css?v=2",
+    "./css/30-patronazgos-virtudes.css?v=3",
     "./css/31-acciones-novena.css?v=4",
     "./css/32-navegacion-inferior-editorial.css?v=1",
     "./js/services/headerMotion.js?v=426",
@@ -210,10 +210,10 @@ const APP_SHELL = [
     "./js/render/shared/loader.js",
     "./js/render/shared/modal.js",
     "./js/render/shared/oracion.js",
-    "./js/render/novena/componentes.js?v=446",
+    "./js/render/novena/componentes.js?v=447",
     "./js/render/novena/portada.js?v=447",
-    "./js/render/novena/historia.js?v=445",
-    "./js/render/novena/dia.js?v=391",
+    "./js/render/novena/historia.js?v=446",
+    "./js/render/novena/dia.js?v=392",
     "./js/render/novena/oraciones.js",
     "./js/render/novena/intenciones.js",
     "./js/render/novena/agradecimiento.js",
