@@ -43,10 +43,6 @@ function renderCamino(
         return estado.iniciada && !estado.completada;
     }).length;
 
-    const novenasCompletadas = entradasProgreso.filter(([id]) =>
-        obtenerEstadoProgresoNovena(id).completada
-    ).length;
-
     const catalogos = state.catalogosV2 || {};
 
     const resolverCompletados = (lista = []) => (Array.isArray(lista) ? lista : [])
@@ -216,6 +212,10 @@ function renderCamino(
                     </span>
                 </div>
 
+                <p class="annual-patron-description">
+                    Cada año recibes un amigo del cielo para conocer su vida, descubrir sus virtudes y aprender de su testimonio.
+                </p>
+
                 ${patron ? `
                     <div class="annual-patron-result annual-patron-result-featured">
 
@@ -313,10 +313,6 @@ function renderCamino(
                             data-action="draw-patron">
                             Conocer a mi amigo del cielo
                         </button>
-
-                        <p class="annual-patron-description">
-                            Cada año recibes un amigo del cielo para conocer su vida, descubrir sus virtudes y aprender de su testimonio.
-                        </p>
 
                         <p class="annual-patron-tradition">
                             Esta experiencia está inspirada en una práctica
