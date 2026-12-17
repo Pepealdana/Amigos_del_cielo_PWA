@@ -1233,7 +1233,11 @@ function confirmarAbandonoNovena(id) {
         state.novenaActual = null;
     }
 
-    navegar("inicio");
+    if (router.rutaActual === "biblioteca") {
+        mostrarBiblioteca();
+    } else {
+        navegar("inicio");
+    }
 }
 
 /* ==========================================
