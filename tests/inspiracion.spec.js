@@ -13,9 +13,22 @@ test.describe("Inspiración — accesibilidad y colecciones", () => {
         for (let i = 0; i < count; i++) {
             const collection = collections.nth(i);
             await collection.locator("summary").click();
+
             const gallery = collection.locator(".camino-gallery");
+            const galleryCount = await gallery.count();
+
+            // Una colección sin encuentros muestra su estado vacío y no crea
+            // una galería ficticia. Solo las colecciones con tarjetas exponen
+            // el patrón list > listitem > button.
+            if (galleryCount === 0) {
+                await expect(collection.locator(".camino-collection-empty")).toBeVisible();
+                continue;
+            }
+
             await expect(gallery).toHaveAttribute("role", "list");
             const items = gallery.locator('[role="listitem"]');
+            await expect(items).toHaveCountGreaterThan(0);
+
             for (let j = 0; j < await items.count(); j++) {
                 const button = items.nth(j).getByRole("button");
                 await expect(button).toHaveAttribute("type", "button");
