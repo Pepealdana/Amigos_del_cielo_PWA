@@ -414,16 +414,7 @@ function renderResultadosBiblioteca(texto = "") {
 function renderExploradorBiblioteca() {
     const explorador = state.bibliotecaExplorador || {};
 
-    if (!explorador.modo) {
-        return `
-            <div class="library-discover-start">
-                <div>
-                    <strong>Elige cómo quieres acercarte a una historia</strong>
-                    <p>Una virtud puede convertirse en una pequeña forma de vivir la fe hoy.</p>
-                </div>
-            </div>
-        `;
-    }
+    if (!explorador.modo) return "";
 
     const definiciones = explorador.modo === "virtud"
         ? BIBLIOTECA_VIRTUDES
@@ -435,32 +426,8 @@ function renderExploradorBiblioteca() {
 
     const opciones = definiciones.map(item => {
         const activa = item.id === explorador.seleccion;
-        let contenidoActivo = "";
-
-        if (activa && explorador.error) {
-            contenidoActivo = `
-                <div class="library-inline-recommendations" role="alert" aria-live="assertive">
-                    <strong>No pudimos completar la búsqueda.</strong>
-                    <p>${escaparHTML(explorador.error)}</p>
-                    <button type="button" class="btn btn-outline"
-                        data-action="library-explorer-select"
-                        data-mode="${escaparHTML(explorador.modo)}"
-                        data-id="${escaparHTML(item.id)}">Intentar nuevamente</button>
-                </div>`;
-        } else if (activa && explorador.cargando) {
-            contenidoActivo = `
-                <div class="library-inline-recommendations" role="status" aria-live="polite">
-                    <p>Buscando testimonios relacionados con <strong>${escaparHTML(item.label)}</strong>…</p>
-                </div>`;
-        } else if (activa && Array.isArray(explorador.resultados)) {
-            contenidoActivo = `
-                <div class="library-inline-recommendations">
-                    ${renderResultadosRelacionBiblioteca(item, explorador.resultados)}
-                </div>`;
-        }
-
         return `
-            <div class="library-discover-option ${activa ? "is-open" : ""}">
+            <div class="library-discover-option">
                 <button
                     class="library-discover-chip ${activa ? "is-selected" : ""}"
                     type="button"
@@ -472,9 +439,33 @@ function renderExploradorBiblioteca() {
                     <span>${escaparHTML(item.label)}</span>
                     <span class="library-discover-option-chevron" aria-hidden="true"></span>
                 </button>
-                ${contenidoActivo}
             </div>`;
     }).join("");
+
+    let resultados = "";
+    if (explorador.seleccion && explorador.error) {
+        resultados = `
+            <div class="library-explorer-feedback" role="alert" aria-live="assertive">
+                <strong>No pudimos completar la búsqueda.</strong>
+                <p>${escaparHTML(explorador.error)}</p>
+                <button type="button" class="btn btn-outline"
+                    data-action="library-explorer-select"
+                    data-mode="${escaparHTML(explorador.modo)}"
+                    data-id="${escaparHTML(explorador.seleccion)}">Intentar nuevamente</button>
+            </div>`;
+    } else if (explorador.seleccion && explorador.cargando) {
+        resultados = `
+            <div class="library-explorer-feedback" role="status" aria-live="polite">
+                Buscando testimonios relacionados con <strong>${escaparHTML(
+                    obtenerDefinicionBiblioteca(explorador.modo, explorador.seleccion)?.label || ""
+                )}</strong>…
+            </div>`;
+    } else if (explorador.seleccion && Array.isArray(explorador.resultados)) {
+        const definicion = obtenerDefinicionBiblioteca(explorador.modo, explorador.seleccion);
+        resultados = definicion
+            ? renderResultadosRelacionBiblioteca(definicion, explorador.resultados)
+            : "";
+    }
 
     return `
         <div class="library-discover-panel">
@@ -488,6 +479,9 @@ function renderExploradorBiblioteca() {
             </div>
             <div class="library-discover-chips" aria-label="${escaparHTML(titulo)}">
                 ${opciones}
+            </div>
+            <div class="library-explorer-results" aria-live="polite">
+                ${resultados}
             </div>
         </div>
     `;
