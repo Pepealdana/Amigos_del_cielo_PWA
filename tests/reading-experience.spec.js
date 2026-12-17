@@ -69,7 +69,7 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
         await expect(page.locator(".settings-reading-panel")).toContainText("Modo oración");
     });
 
-    test("muestra el resumen de oración en tres indicadores circulares y accesibles", async ({ page }) => {
+    test("muestra favoritos y novenas en curso sin duplicar completadas", async ({ page }) => {
         await page.setViewportSize({ width: 390, height: 844 });
         await page.goto("/?ruta=camino");
 
@@ -79,7 +79,7 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
         await expect(summary.locator(".camino-prayer-social-footer")).toHaveCount(0);
 
         const stats = summary.locator(".camino-prayer-social-stat");
-        await expect(stats).toHaveCount(3);
+        await expect(stats).toHaveCount(2);
         await expect(stats.nth(0)).toContainText("Favoritos");
         await expect(stats.nth(1)).toContainText("En curso");
         await expect(stats.nth(2)).toContainText("Completadas");
