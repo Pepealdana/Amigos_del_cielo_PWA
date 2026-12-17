@@ -1267,7 +1267,7 @@ test.describe("Santo Rosario: recorrido único", () => {
         const result = results.locator(".library-result").filter({ hasText: "Laura Vicuña" }).first();
         await expect(result).toBeVisible();
         const image = result.locator("img.library-result-image");
-        await expect(image).toHaveAttribute("src", /beata_laura_vicuña\\.webp/);
+        await expect(image).toHaveAttribute("src", /beata_laura_vicuña\.webp/);
         await expect.poll(() => image.evaluate(element => element.complete && element.naturalWidth > 0)).toBe(true);
     });
 
