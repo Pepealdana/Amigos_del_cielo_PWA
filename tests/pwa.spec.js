@@ -887,6 +887,35 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         await expect.poll(() => paragraph.evaluate(el => getComputedStyle(el).fontSize)).toBe(before.paragraph);
     });
 
+    test("la identidad de la novena mantiene la misma jerarquía en portada, historia y día", async ({ page }) => {
+        await page.goto("/?ruta=santos");
+        await page.locator(".catalog-page--santos .catalog-card").first().click();
+        await expect(page.locator(".novena-page .novena-identity-name")).toBeVisible();
+        const portada = await page.locator(".novena-page .novena-identity-name").evaluate(el => ({
+            family: getComputedStyle(el).fontFamily,
+            size: getComputedStyle(el).fontSize,
+            weight: getComputedStyle(el).fontWeight
+        }));
+        await page.locator('[data-route="historia"]').click();
+        await expect(page.locator(".saint-history-page .novena-identity-name")).toBeVisible();
+        const historia = await page.locator(".saint-history-page .novena-identity-name").evaluate(el => ({
+            family: getComputedStyle(el).fontFamily,
+            size: getComputedStyle(el).fontSize,
+            weight: getComputedStyle(el).fontWeight
+        }));
+        await page.goBack();
+        await expect(page.locator(".novena-page")).toBeVisible();
+        await page.locator('[data-action="start-novena"]').click();
+        await expect(page.locator(".novena-day-page .novena-identity-name")).toBeVisible();
+        const dia = await page.locator(".novena-day-page .novena-identity-name").evaluate(el => ({
+            family: getComputedStyle(el).fontFamily,
+            size: getComputedStyle(el).fontSize,
+            weight: getComputedStyle(el).fontWeight
+        }));
+        expect(historia).toEqual(portada);
+        expect(dia).toEqual(portada);
+    });
+
     test("la navegación diaria conserva límites y permite avanzar y retroceder", async ({ page }) => {
         await page.goto("/?ruta=dia&novena=san-jose&dia=2");
         const previous = page.locator('.novena-day-navigation [data-action="previous-day"]');
