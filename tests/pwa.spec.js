@@ -735,7 +735,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         });
         await page.goto("/");
         const activa = page.locator(".continue-card").filter({ hasText: "San José" });
-        const pausada = page.locator(".paused-continue-card").filter({ hasText: "Santa Teresita de Lisieux" });
+        const pausada = page.locator(".paused-continue-card").filter({ hasText: "Santa Teresita" });
         await expect(activa).toContainText("Siguiente: día 3 de 9");
         await expect(activa.getByRole("button", { name: "Pausar" })).toBeVisible();
         await expect(pausada).toContainText("siguiente: día 4 de 9");
@@ -1293,14 +1293,14 @@ test.describe("Biblioteca: seguimiento de novenas y próximas celebraciones", ()
                     fecha: "2026-11-04T12:00:00.000Z",
                     historialCompletaciones: []
                 },
-                "santa-rita-de-cascia": {
+                "santa-marta-de-betania": {
                     dia: 2, diaInicio: 1, diasVisitados: [1],
                     iniciada: true, completada: false, pausada: false,
                     fechaInicio: "2026-12-02T12:00:00.000Z",
                     fecha: "2026-12-02T12:00:00.000Z",
                     historialCompletaciones: []
                 },
-                "santa-eduviges-de-silesia": {
+                "virgen-de-guadalupe": {
                     dia: 2, diaInicio: 1, diasVisitados: [1],
                     iniciada: true, completada: false, pausada: true,
                     fechaInicio: "2026-11-02T12:00:00.000Z",
