@@ -1,0 +1,208 @@
+/* ==========================================================
+   INSPIRACIÓN — identidad visual de encuentro
+   Estilos aislados: no modifican rutas ni componentes globales.
+========================================================== */
+
+#view .inspiracion-hero{
+  position:relative;
+  display:flex;
+  align-items:flex-end;
+  min-height:clamp(190px,34vw,310px);
+  margin:0 0 1.25rem;
+  padding:clamp(1.25rem,4vw,2rem);
+  overflow:hidden;
+  isolation:isolate;
+  border-radius:0 0 26px 26px;
+  color:#fff;
+  background:
+    linear-gradient(90deg,rgba(10,34,59,.68),rgba(10,34,59,.08)),
+    url("../assets/images/ambientes/amanecer-camino.png") center 48%/cover,
+    linear-gradient(135deg,#315c80,#e2c58a);
+  box-shadow:0 12px 30px rgba(28,55,78,.16);
+}
+#view .inspiracion-hero::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  background:linear-gradient(0deg,rgba(9,29,49,.48),transparent 65%);
+}
+#view .inspiracion-hero-copy{max-width:680px}
+#view .inspiracion-hero-kicker{
+  display:block;
+  margin-bottom:.4rem;
+  color:#f4d99a;
+  font-size:.72rem;
+  font-weight:800;
+  letter-spacing:.13em;
+  text-transform:uppercase;
+}
+#view .inspiracion-hero h2{
+  margin:0;
+  color:#fff;
+  font-size:clamp(1.8rem,5vw,2.8rem);
+  line-height:1.08;
+  text-shadow:0 2px 12px rgba(0,0,0,.28);
+}
+#view .inspiracion-hero p{
+  max-width:520px;
+  margin:.65rem 0 0;
+  color:rgba(255,255,255,.94);
+  font-size:clamp(.88rem,2.3vw,1.02rem);
+  line-height:1.5;
+}
+
+#view .camino-page .annual-patron-card{
+  overflow:hidden;
+  border:1px solid rgba(194,164,104,.36);
+  border-radius:26px;
+  background:linear-gradient(145deg,#fffaf0 0%,#f5f8fb 48%,#e9f2fa 100%);
+  box-shadow:0 14px 34px rgba(35,65,91,.12);
+}
+#view .camino-page .annual-patron-header{
+  padding:1rem 1.25rem;
+  background:linear-gradient(100deg,rgba(244,224,181,.58),rgba(221,237,247,.7));
+}
+#view .camino-page .annual-patron-result-featured{
+  display:grid;
+  grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);
+  align-items:center;
+  gap:clamp(1rem,3vw,2rem);
+  padding:clamp(1rem,3vw,1.6rem);
+}
+#view .camino-page .annual-patron-result-featured .annual-patron-image{
+  display:block;
+  width:100%;
+  height:clamp(290px,48vw,510px);
+  max-height:none;
+  object-fit:cover;
+  object-position:center 28%;
+  border-radius:22px;
+  box-shadow:0 12px 30px rgba(31,55,78,.2);
+}
+#view .camino-page .annual-patron-result-featured .annual-patron-content{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  gap:.35rem;
+  text-align:left;
+}
+#view .camino-page .annual-patron-result-featured .annual-patron-content h3{
+  margin:.15rem 0;
+  font-size:clamp(1.45rem,3vw,2.1rem);
+  line-height:1.15;
+}
+#view .camino-page .annual-patron-result-featured .annual-patron-content .btn{
+  margin-top:.8rem;
+}
+#view .camino-page .annual-patron-description{
+  max-width:650px;
+  margin:.6rem auto 1rem;
+  color:var(--color-text-light,#687789);
+  font-size:.92rem;
+  line-height:1.6;
+}
+#view .camino-page .annual-patron-intro{
+  padding:clamp(1.25rem,4vw,2rem);
+  text-align:center;
+  background:
+    radial-gradient(circle at 12% 18%,rgba(235,201,132,.2),transparent 34%),
+    radial-gradient(circle at 88% 80%,rgba(137,185,219,.22),transparent 38%);
+}
+#view .camino-page .annual-patron-intro .annual-patron-description{
+  max-width:580px;
+}
+#view .camino-page .camino-prayer-social-stats{
+  grid-template-columns:repeat(2,minmax(0,1fr));
+}
+#view .camino-page .inspiracion-virtue{
+  position:relative;
+  overflow:hidden;
+  padding:clamp(1.25rem,4vw,2rem);
+  border:1px solid rgba(202,166,113,.28);
+  border-radius:26px;
+  background:
+    radial-gradient(circle at 92% 12%,rgba(248,213,157,.48),transparent 34%),
+    radial-gradient(circle at 8% 92%,rgba(180,210,226,.5),transparent 38%),
+    linear-gradient(125deg,#fff7e9,#f0f6fb 58%,#f8edf0);
+  box-shadow:0 12px 28px rgba(35,65,91,.09);
+}
+#view .camino-page .inspiracion-virtue::after{
+  content:"✦";
+  position:absolute;
+  top:.3rem;
+  right:1rem;
+  color:rgba(190,151,82,.22);
+  font-size:5rem;
+  pointer-events:none;
+}
+#view .camino-page .inspiracion-virtue .camino-discover-mini-copy,
+#view .camino-page .inspiracion-virtue .camino-discover-mini-actions,
+#view .camino-page .inspiracion-virtue .library-explorer{
+  position:relative;
+  z-index:1;
+}
+#view .camino-page .inspiracion-virtue h3{
+  max-width:650px;
+  font-size:clamp(1.25rem,3vw,1.65rem);
+}
+#view .camino-page .inspiracion-virtue .camino-discover-mini-actions button{
+  border-radius:999px;
+  box-shadow:0 4px 14px rgba(35,65,91,.07);
+}
+html[data-theme="oscuro"] #view .inspiracion-hero,
+body.dark #view .inspiracion-hero{
+  box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+html[data-theme="oscuro"] #view .camino-page .annual-patron-card,
+body.dark #view .camino-page .annual-patron-card{
+  background:linear-gradient(145deg,#26394a,#1e2d3b 60%,#253747);
+  border-color:rgba(210,181,125,.25);
+}
+html[data-theme="oscuro"] #view .camino-page .annual-patron-header,
+body.dark #view .camino-page .annual-patron-header{
+  background:linear-gradient(100deg,rgba(126,97,52,.18),rgba(84,126,155,.18));
+}
+html[data-theme="oscuro"] #view .camino-page .inspiracion-virtue,
+body.dark #view .camino-page .inspiracion-virtue{
+  background:linear-gradient(125deg,#293747,#263a49 58%,#3b303b);
+  border-color:rgba(210,181,125,.2);
+}
+@media(max-width:700px){
+  #view .inspiracion-hero{
+    min-height:210px;
+    margin-inline:-.0rem;
+    border-radius:0 0 22px 22px;
+    background-position:58% center;
+  }
+  #view .camino-page .annual-patron-result-featured{
+    grid-template-columns:minmax(0,1fr);
+    gap:1rem;
+  }
+  #view .camino-page .annual-patron-result-featured .annual-patron-image{
+    width:min(100%,430px);
+    height:clamp(350px,112vw,520px);
+    margin:0 auto;
+    object-position:center 24%;
+  }
+  #view .camino-page .annual-patron-result-featured .annual-patron-content{
+    align-items:center;
+    text-align:center;
+  }
+  #view .camino-page .annual-patron-result-featured .annual-patron-content .btn{
+    align-self:stretch;
+  }
+}
+@media(max-width:480px){
+  #view .camino-page .annual-patron-card{border-radius:22px}
+  #view .camino-page .annual-patron-result-featured{padding:.85rem}
+  #view .camino-page .annual-patron-result-featured .annual-patron-image{
+    height:clamp(360px,118vw,470px);
+    border-radius:19px;
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  #view .inspiracion-hero,
+  #view .camino-page .annual-patron-card,
+  #view .camino-page .inspiracion-virtue{scroll-behavior:auto}
+}
