@@ -3,11 +3,17 @@ const { test, expect } = require("@playwright/test");
 test.describe("Inspiración — accesibilidad y colecciones", () => {
     test("las tarjetas conservan el rol nativo de botón dentro de elementos de lista", async ({ page }) => {
         await page.goto("/?ruta=camino");
-        const galleries = page.locator(".camino-gallery");
-        const count = await galleries.count();
+        await page.waitForFunction(() =>
+            Array.isArray(state.catalogosV2?.santos) &&
+            state.catalogosV2.santos.length > 0
+        );
+        const collections = page.locator(".camino-collection");
+        const count = await collections.count();
 
         for (let i = 0; i < count; i++) {
-            const gallery = galleries.nth(i);
+            const collection = collections.nth(i);
+            await collection.locator("summary").click();
+            const gallery = collection.locator(".camino-gallery");
             await expect(gallery).toHaveAttribute("role", "list");
             const items = gallery.locator('[role="listitem"]');
             for (let j = 0; j < await items.count(); j++) {
@@ -39,6 +45,14 @@ test.describe("Inspiración — accesibilidad y colecciones", () => {
 
     test("renderiza elementos de las tres colecciones, cuenta encuentros y abre sus perfiles", async ({ page }) => {
         await page.goto("/?ruta=camino");
+        await page.waitForFunction(() =>
+            ["santos", "beatos", "maria", "devociones"].every(category =>
+                Array.isArray(state.catalogosV2?.[category]) &&
+                state.catalogosV2[category].some(item =>
+                    item?.status === "published" && item?.id
+                )
+            )
+        );
         await page.evaluate(() => {
             const catalogos = state.catalogosV2;
             const primero = items => items.find(item => item.status === "published" && item.id);
@@ -65,12 +79,11 @@ test.describe("Inspiración — accesibilidad y colecciones", () => {
         await expect(mariaSection.locator(".camino-collection-count")).toHaveText("1");
         await expect(devocionesSection.locator(".camino-collection-count")).toHaveText("1");
 
+        await santosSection.locator("summary").click();
         const semanticItems = santosSection.locator('[role="listitem"]');
         await expect(semanticItems).toHaveCount(2);
-        await expect(semanticItems.first().getByRole("button")).toHaveAttribute("type", "button");
-        await expect(semanticItems.first().getByRole("button")).not.toHaveAttribute("role");
-
-        await santosSection.locator("summary").click();
+        await expect(semanticItems.first().locator("button")).toHaveAttribute("type", "button");
+        await expect(semanticItems.first().locator("button")).not.toHaveAttribute("role");
         const card = santosSection.locator(".camino-gallery-card").first();
         await expect(card).toBeVisible();
         const name = await card.locator("strong").textContent();
@@ -164,9 +177,18 @@ test.describe("Inspiración — amigo del cielo anual", () => {
 
     test("conserva el historial de amigos de años anteriores", async ({ page }) => {
         await page.goto("/?ruta=camino");
+        await page.waitForFunction(() =>
+            Array.isArray(state.catalogosV2?.santos) &&
+            state.catalogosV2.santos.some(item =>
+                item?.status === "published" && item?.id
+            )
+        );
         const result = await page.evaluate(() => {
             const current = new Date().getFullYear();
-            const santo = state.catalogosV2.santos.find(item => item.status === "published");
+            const santo = state.catalogosV2.santos.find(item =>
+                item?.status === "published" && item?.id
+            );
+            if (!santo) throw new Error("No hay santos publicados para probar el historial");
             const previous = current - 1;
             state.patronoAnual[String(previous)] = {
                 santoId: santo.id,
