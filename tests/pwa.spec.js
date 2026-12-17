@@ -270,7 +270,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
             const cards = [...element.querySelectorAll(".catalog-card")].slice(0, 6);
             return {
                 display: getComputedStyle(element).display,
-                columns: getComputedStyle(element).gridTemplateColumns.split(" ").length,
+                columns: Number(getComputedStyle(element).columnCount),
                 cards: cards.map(card => {
                     const image = card.querySelector(".catalog-card-image");
                     const title = card.querySelector(".catalog-card-body strong");
@@ -284,7 +284,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
                 })
             };
         });
-        expect(layout.display).toBe("grid");
+        expect(layout.display).toBe("block");
         expect(layout.columns).toBe(2);
         expect(layout.cards.length).toBeGreaterThan(0);
         expect(layout.cards.every(card => card.image && card.imageHeight > 150 && card.title && card.date && card.cardHeight > 150)).toBe(true);
@@ -861,6 +861,30 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         await actions.locator('[data-action="start-novena"]').click();
         await expect(page).toHaveURL(/[?&]ruta=dia/);
         await expect(page.locator(".novena-day-navigation")).toBeVisible();
+    });
+
+    test("los controles de lectura escalan títulos y texto de todos los apartados del día", async ({ page }) => {
+        await page.goto("/?ruta=dia&novena=san-jose&dia=1");
+        const title = page.locator(".novena-day-page h3").first();
+        const paragraph = page.locator(".novena-day-page p").filter({ hasText: /.+/ }).first();
+        await expect(title).toBeVisible();
+        await expect(paragraph).toBeVisible();
+        const before = await page.evaluate(() => ({
+            title: getComputedStyle(document.querySelector(".novena-day-page h3")).fontSize,
+            paragraph: getComputedStyle([...document.querySelectorAll(".novena-day-page p")].find(el => el.textContent.trim())).fontSize
+        }));
+        await page.locator('[data-adc-reader="larger"]').click();
+        await expect.poll(() => title.evaluate(el => getComputedStyle(el).fontSize)).not.toBe(before.title);
+        await expect.poll(() => paragraph.evaluate(el => getComputedStyle(el).fontSize)).not.toBe(before.paragraph);
+        const larger = await page.evaluate(() => ({
+            title: parseFloat(getComputedStyle(document.querySelector(".novena-day-page h3")).fontSize),
+            paragraph: parseFloat(getComputedStyle([...document.querySelectorAll(".novena-day-page p")].find(el => el.textContent.trim())).fontSize)
+        }));
+        expect(larger.title).toBeGreaterThan(parseFloat(before.title));
+        expect(larger.paragraph).toBeGreaterThan(parseFloat(before.paragraph));
+        await page.locator('[data-adc-reader="smaller"]').click();
+        await expect.poll(() => title.evaluate(el => getComputedStyle(el).fontSize)).toBe(before.title);
+        await expect.poll(() => paragraph.evaluate(el => getComputedStyle(el).fontSize)).toBe(before.paragraph);
     });
 
     test("la navegación diaria conserva límites y permite avanzar y retroceder", async ({ page }) => {
