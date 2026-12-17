@@ -64,7 +64,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         const libraryStylesheet = "css/33-biblioteca-identidad-editorial.css?v=1";
         expect(styles.some(style => style.endsWith("/" + libraryStylesheet))).toBe(true);
         expect(serviceWorker).toContain('"./' + libraryStylesheet + '"');
-        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v460";');
+        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v461";');
     });
 
     test("el header sincroniza el scroll restaurado sin animar la carga inicial", async ({ page }) => {
@@ -1332,7 +1332,7 @@ test.describe("Biblioteca: seguimiento de novenas y próximas celebraciones", ()
         const upcoming = page.locator(".library-upcoming-item");
         await expect(upcoming.first()).toBeVisible();
         await expect(page.locator("#library-next-title")).toHaveText("Próximas celebraciones");
-        await expect(upcoming.filter({ hasText: "Nuestra Señora del Rosario de Andacollo" })).toContainText("La novena comienza mañana");
+        await expect(upcoming.filter({ hasText: "Nuestra Señora de Andacollo" })).toContainText("La novena comienza mañana");
         await expect(upcoming.filter({ hasText: "Nuestra Señora del Rosario de Andacollo" })).toContainText("Celebración: 26 de diciembre");
         await expect(upcoming.filter({ hasText: "Nuestra Señora del Rosario de Andacollo" }).locator(".library-upcoming-button")).toHaveText("Iniciar contenido");
     });
