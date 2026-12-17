@@ -1,5 +1,5 @@
 /* ==========================================
-   MI CAMINO
+   INSPIRACIÓN
    Amigos del Cielo
 ========================================== */
 
@@ -198,7 +198,7 @@ function renderCamino(
         <section class="page-shell camino-page">
 
             <header class="page-header">
-                <h2 class="page-title">Mi camino</h2>
+                <h2 class="page-title">Inspiración</h2>
                 <p class="page-subtitle">
                     Un espacio para recordar tus encuentros, retomar la oración y seguir caminando junto a quienes te acercan a Cristo.
                 </p>

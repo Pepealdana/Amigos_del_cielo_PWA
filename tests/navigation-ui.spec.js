@@ -9,7 +9,7 @@ test.describe("Navegación móvil modernizada", () => {
     await expect(nav.getByText("Santos")).toBeVisible();
     await expect(nav.getByText("Biblioteca")).toBeVisible();
     await expect(nav.getByText("Rosario")).toBeVisible();
-    await expect(nav.getByText("Mi camino")).toBeVisible();
+    await expect(nav.getByText("Inspiración")).toBeVisible();
 
     await nav.locator('[data-route="rosario"]').click();
     await expect(page.getByRole("heading", { name: "Santo Rosario" })).toBeVisible();
