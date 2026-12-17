@@ -1319,7 +1319,7 @@ test.describe("Biblioteca: seguimiento de novenas y próximas celebraciones", ()
         await expect(rows.filter({ hasText: "San José" }).locator('[data-action="continue-novena"]')).toHaveText("Continuar");
         await expect(rows.filter({ hasText: "Santa Teresita de Lisieux" }).locator('[data-action="resume-novena"]')).toHaveText("Reanudar");
         await expect(rows.locator('[data-action="abandon-novena"]')).toHaveCount(4);
-        await expect(rows.first()).not.toContainText("library-continuity-image");
+        await expect(rows.locator("img")).toHaveCount(0);
         const overflow = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth);
         expect(overflow).toBe(false);
     });
@@ -1332,9 +1332,9 @@ test.describe("Biblioteca: seguimiento de novenas y próximas celebraciones", ()
         const upcoming = page.locator(".library-upcoming-item");
         await expect(upcoming.first()).toBeVisible();
         await expect(page.locator("#library-next-title")).toHaveText("Próximas celebraciones");
-        await expect(upcoming.filter({ hasText: "Nuestra Señora de Andacollo" })).toContainText("La novena comienza mañana");
-        await expect(upcoming.filter({ hasText: "Nuestra Señora de Andacollo" })).toContainText("Celebración: 26 de diciembre");
-        await expect(upcoming.filter({ hasText: "Nuestra Señora de Andacollo" }).locator(".library-upcoming-button")).toHaveText("Iniciar contenido");
+        await expect(upcoming.filter({ hasText: "Nuestra Señora del Rosario de Andacollo" })).toContainText("La novena comienza mañana");
+        await expect(upcoming.filter({ hasText: "Nuestra Señora del Rosario de Andacollo" })).toContainText("Celebración: 26 de diciembre");
+        await expect(upcoming.filter({ hasText: "Nuestra Señora del Rosario de Andacollo" }).locator(".library-upcoming-button")).toHaveText("Iniciar contenido");
     });
 
     test("dejar de rezar desde Biblioteca pide confirmación y actualiza el listado", async ({ page }) => {
