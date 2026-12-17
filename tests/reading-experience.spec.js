@@ -82,11 +82,8 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
         await expect(stats).toHaveCount(2);
         await expect(stats.nth(0)).toContainText("Favoritos");
         await expect(stats.nth(1)).toContainText("En curso");
-        await expect(stats.nth(2)).toContainText("Completadas");
         await expect(stats.nth(1)).not.toHaveAttribute("data-route", "progreso");
-        await expect(stats.nth(2)).not.toHaveAttribute("data-route", "progreso");
         await expect(stats.nth(1).locator("button")).toHaveCount(0);
-        await expect(stats.nth(2).locator("button")).toHaveCount(0);
 
         const columns = await stats.first().evaluate(element =>
             getComputedStyle(element.parentElement).gridTemplateColumns.split(" ").length
@@ -167,7 +164,7 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
                 positions: {}
             }));
         });
-        await page.goto("/?ruta=camino");
+        await page.goto("/?ruta=inicio");
 
         await expect(page.locator("[data-adc-recent-reading]")).toHaveCount(0);
         const saved = await page.evaluate(() => JSON.parse(localStorage.getItem("adc-reading-experience")));
@@ -178,8 +175,8 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
         await page.goto("/?ruta=dia&novena=san-jose&dia=4");
         await expect(page.locator(".adc-reader-toolbar")).toBeVisible();
 
-        await page.evaluate(() => navegar("camino"));
-        await expect(page.locator(".camino-page")).toBeVisible();
+        await page.evaluate(() => navegar("inicio"));
+        await expect(page.locator(".dashboard")).toBeVisible();
 
         const card = page.locator("[data-adc-recent-reading]");
         await expect(card).toBeVisible();
