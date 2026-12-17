@@ -41,21 +41,18 @@ test.describe("Inspiración — accesibilidad y colecciones", () => {
         await page.goto("/?ruta=camino");
         await page.evaluate(() => {
             const catalogos = state.catalogosV2;
-            const primero = (items, categoria) => items.find(item =>
-                item.status === "published" && item.category === categoria
-            ) || items.find(item => item.status === "published");
+            const primero = items => items.find(item => item.status === "published" && item.id);
+            const seleccionados = [
+                primero(catalogos.santos),
+                primero(catalogos.beatos),
+                primero(catalogos.maria),
+                primero(catalogos.devociones)
+            ].filter(Boolean);
 
-            const santos = primero(catalogos.santos, "santos");
-            const maria = primero(catalogos.maria, "maria");
-            const devocion = primero(catalogos.devociones, "devociones");
-            const beato = primero(catalogos.beatos, "beatos");
-            const seleccionados = [santos, maria, devocion, beato].filter(Boolean);
-
-            state.progreso = Object.fromEntries(seleccionados.map(item => [item.id, {
-                completada: true,
-                fechaFinalizacion: "2026-12-01T12:00:00.000Z",
-                historialCompletaciones: [{ fechaFinalizacion: "2026-12-01T12:00:00.000Z" }]
-            }]));
+            for (const item of seleccionados) {
+                const registrado = registrarCompletacion(item.id, "2026-12-01T12:00:00.000Z");
+                if (!registrado) throw new Error("No se pudo registrar la completación de " + item.id);
+            }
 
             mostrarCamino();
         });
