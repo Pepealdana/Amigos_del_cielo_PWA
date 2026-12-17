@@ -46,18 +46,22 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         );
 
         for (const asset of [
-            "js/render/novena/componentes.js?v=446",
+            "js/render/novena/componentes.js?v=447",
             "js/render/novena/portada.js?v=447",
-            "js/render/novena/dia.js?v=391",
-            "js/render/novena/historia.js?v=445"
+            "js/render/novena/dia.js?v=392",
+            "js/render/novena/historia.js?v=446"
         ]) {
             expect(scripts.some(script => script.endsWith("/" + asset))).toBe(true);
             expect(serviceWorker).toContain('"./' + asset + '"');
         }
+        const editorialStylesheet = "css/30-patronazgos-virtudes.css?v=4";
+        expect(styles.some(style => style.endsWith("/" + editorialStylesheet))).toBe(true);
+        expect(serviceWorker).toContain('"./' + editorialStylesheet + '"');
+
         const navigationStylesheet = "css/32-navegacion-inferior-editorial.css?v=1";
         expect(styles.some(style => style.endsWith("/" + navigationStylesheet))).toBe(true);
         expect(serviceWorker).toContain('"./' + navigationStylesheet + '"');
-        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v453";');
+        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v455";');
     });
 
     test("mantiene URL interna y permite atrás/adelante", async ({ page }) => {
@@ -351,6 +355,112 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         await page.locator('.novena-page [data-route="historia"]').click();
         await expect(page.locator(".saint-history-page .novena-patronages")).toBeVisible();
         await expect(page.locator(".saint-history-page .novena-virtues")).toBeVisible();
+    });
+
+
+    test("todas las novenas publicadas del catálogo V2 conservan la misma cabecera editorial en portada, historia y día", async ({ page }) => {
+        test.setTimeout(360_000);
+        await page.goto("/");
+
+        const audit = await page.evaluate(async () => {
+            await cargarCatalogo();
+            const novenas = (state.catalogo || []).filter(item => item.status === "published");
+            const failures = [];
+
+            function inspectHeader(selector, novena, expectedName, view) {
+                const root = document.querySelector(selector);
+                const identity = root?.querySelector(".novena-identity");
+                const name = identity?.querySelector(".novena-identity-name");
+                const feast = identity?.querySelector(".novena-identity-feast time");
+                const image = root?.querySelector(".saint-image");
+                const font = name ? getComputedStyle(name).fontFamily : "";
+                const titleSize = name ? getComputedStyle(name).fontSize : "";
+                const imageWidth = image ? getComputedStyle(image).width : "";
+                const legacyHeaderFeast = root?.querySelector(
+                    ":scope > .saint-feast, .novena-identity .saint-feast"
+                );
+                const reasons = [];
+
+                if (!root) reasons.push("vista-no-renderizada");
+                if (!identity) reasons.push("identidad-ausente");
+                if (name?.textContent.trim() !== expectedName) reasons.push("nombre-no-coincide");
+                if (!feast || !feast.textContent.trim()) reasons.push("fecha-ausente");
+                if (!image || !image.getAttribute("src")) reasons.push("imagen-ausente");
+                if (!font.toLowerCase().includes("georgia")) reasons.push("tipografia-no-georgia");
+                if (!titleSize) reasons.push("tamano-titulo-ausente");
+                if (!imageWidth) reasons.push("ancho-imagen-ausente");
+                if (identity?.textContent.includes("📅")) reasons.push("emoji-calendario-en-identidad");
+                if (legacyHeaderFeast) reasons.push("cabecera-legada-saint-feast");
+
+                if (reasons.length) {
+                    failures.push({
+                        id: novena.id,
+                        view,
+                        reasons,
+                        title: name?.textContent.trim() || "",
+                        font,
+                        titleSize,
+                        imageWidth
+                    });
+                }
+
+                return { titleSize, imageWidth, font };
+            }
+
+            function esperarRenderVista() {
+                return new Promise(resolve => {
+                    requestAnimationFrame(() => requestAnimationFrame(resolve));
+                });
+            }
+
+            for (const novena of novenas) {
+                await abrirNovena(novena.id);
+
+                // La interfaz se alimenta del JSON completo cargado por cargarNovena(),
+                // no del nombre resumido del índice del catálogo. Comparamos las vistas
+                // con la misma fuente de datos que realmente renderiza la aplicación.
+                const expectedName = String(state.novenaActual?.name || "").trim();
+                if (!expectedName || state.novenaActual?.id !== novena.id) {
+                    failures.push({
+                        id: novena.id,
+                        view: "carga",
+                        reasons: ["contenido-no-cargado-o-identidad-invalida"],
+                        expectedName
+                    });
+                    continue;
+                }
+
+                await esperarRenderVista();
+                const portada = inspectHeader(".novena-page", novena, expectedName, "portada");
+
+                navegar("historia");
+                await esperarRenderVista();
+                const historia = inspectHeader(".saint-history-page", novena, expectedName, "historia");
+
+                navegar("dia", { dia: 1 });
+                await esperarRenderVista();
+                const dia = inspectHeader(".novena-day-page", novena, expectedName, "día");
+
+                if (portada.titleSize !== historia.titleSize ||
+                    portada.titleSize !== dia.titleSize ||
+                    portada.imageWidth !== historia.imageWidth ||
+                    portada.imageWidth !== dia.imageWidth) {
+                    failures.push({
+                        id: novena.id,
+                        view: "consistencia",
+                        sizes: [portada.titleSize, historia.titleSize, dia.titleSize],
+                        images: [portada.imageWidth, historia.imageWidth, dia.imageWidth]
+                    });
+                }
+            }
+
+            return { total: novenas.length, failures };
+        });
+
+        // El catálogo actual contiene 119 entradas publicadas; el recorrido es dinámico
+        // y también incluirá automáticamente las nuevas incorporaciones.
+        expect(audit.total).toBeGreaterThanOrEqual(119);
+        expect(audit.failures).toEqual([]);
     });
 
     test("las relaciones de novena permanecen visibles cuando el dispositivo solicita movimiento reducido", async ({ page }) => {

@@ -42,12 +42,6 @@ function renderHistoria(novena) {
 
             )}
 
-            ${renderFestividad(
-
-                novena
-
-            )}
-
             <div class="divider"></div>
 
             ${renderOracion(

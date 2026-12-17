@@ -37,11 +37,10 @@ function renderImagenNovena(novena) {
 /**
  * Encabezado de la novena.
  */
-function renderCabeceraNovena(novena) {
+function renderCabeceraNovena(novena, mensajeCalendario = "") {
     return `
         ${renderImagenNovena(novena)}
-        <h2>${escaparHTML(novena.name)}</h2>
-        <p class="saint-title">${escaparHTML(novena.title)}</p>
+        ${renderIdentidadNovena(novena, mensajeCalendario)}
     `;
 }
 
@@ -50,9 +49,9 @@ function renderCabeceraNovena(novena) {
  */
 function renderFestividad(novena) {
     return `
-        <p class="saint-feast">
-            📅
-            ${formatearFechaLiturgica(novena.feast)}
+        <p class="novena-identity-feast">
+            <span class="novena-identity-meta-label">Celebración</span>
+            <time>${escaparHTML(formatearFechaLiturgica(novena.feast))}</time>
         </p>
     `;
 }

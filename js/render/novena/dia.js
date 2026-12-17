@@ -33,7 +33,7 @@ function renderDia(
 
     const mensajeCalendario =
         estadoCalendario?.estado === "en-curso"
-            ? `Calendario litúrgico · Día ${estadoCalendario.dia} de ${total}`
+            ? `Novena en curso · Día ${estadoCalendario.dia} de ${total}`
             : "";
 
     const anteriorDisponible =
@@ -64,17 +64,11 @@ function renderDia(
                 </button>
             </div>
 
-            ${renderCabeceraNovena(novena)}
+            ${renderCabeceraNovena(novena, mensajeCalendario)}
 
             ${crearBadge(
                 "Día " + dia.day + " de " + total
             )}
-
-            ${mensajeCalendario ? `
-                <p class="calendar-status">
-                    ${escaparHTML(mensajeCalendario)}
-                </p>
-            ` : ""}
 
             ${renderOracionAperturaNovena(novena, numeroDia)}
 
