@@ -147,6 +147,39 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         });
     });
 
+    test("una pestaña en lectura aplaza la recarga si otra pestaña activa el Service Worker", async ({ page }) => {
+        await page.addInitScript(() => {
+            const registrarCarga = () => {
+                const cargas = Number(sessionStorage.getItem("adc-controllerchange-loads") || "0") + 1;
+                sessionStorage.setItem("adc-controllerchange-loads", String(cargas));
+            };
+            registrarCarga();
+        });
+
+        await page.goto("/");
+        await esperarServiceWorker(page);
+
+        // Simula que otra pestaña activó una nueva versión mientras esta lee.
+        await page.evaluate(() => {
+            window.router.rutaActual = "dia";
+            navigator.serviceWorker.dispatchEvent(new Event("controllerchange"));
+        });
+
+        await expect.poll(() => page.evaluate(
+            () => Number(sessionStorage.getItem("adc-controllerchange-loads") || "0")
+        )).toBe(1);
+
+        // Al salir de la lectura, el cambio de controlador pendiente debe aplicarse.
+        await page.evaluate(() => {
+            window.router.rutaActual = "inicio";
+            window.recargarTrasCambioControladorSiEsSeguroPWA();
+        });
+
+        await expect.poll(() => page.evaluate(
+            () => Number(sessionStorage.getItem("adc-controllerchange-loads") || "0")
+        )).toBe(2);
+    });
+
     test("el Service Worker nuevo no se activa por la fuerza durante su instalación", async ({ page }) => {
         await page.goto("/");
         const [serviceWorker, app] = await Promise.all([
