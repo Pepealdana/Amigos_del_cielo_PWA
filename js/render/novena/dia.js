@@ -89,7 +89,7 @@ function renderDia(
 
             ${renderOracionAperturaNovena(novena, numeroDia)}
 
-            <h3>
+            <h3 id="novena-day-title" tabindex="-1">
                 ${escaparHTML(dia.title)}
             </h3>
 
