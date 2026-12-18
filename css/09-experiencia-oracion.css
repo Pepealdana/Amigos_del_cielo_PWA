@@ -317,6 +317,22 @@ body.dark button[data-adc-prayer-exit] {
 }
 
 
+/* Los avisos de acción se ubican por encima del aviso de conectividad. */
+#action-feedback {
+    bottom: calc(var(--bottom-nav-height) + var(--safe-bottom) + 3.6rem);
+}
+@media (min-width: 901px) {
+    #action-feedback {
+        left: auto;
+        right: 1rem;
+        bottom: 4rem;
+        transform: translateY(8px);
+    }
+    #action-feedback.show {
+        transform: translateY(0);
+    }
+}
+
 /* Cambio breve entre días: discreto y sin animar cada bloque de oración. */
 #view .novena-day-page {
     animation: novena-day-enter 140ms ease-out both;
