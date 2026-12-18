@@ -2790,6 +2790,12 @@ function aplicarTema() {
     document.body.classList.toggle("dark", oscuro);
     document.documentElement.dataset.theme =
         oscuro ? "oscuro" : "claro";
+    document.documentElement.style.colorScheme =
+        oscuro ? "dark" : "light";
+
+    // La clase solo evita el destello inicial; nunca debe imponerse
+    // sobre un cambio de tema realizado después de iniciar la aplicación.
+    document.documentElement.classList.remove("dark-preload");
 
     const metaThemeColor =
         document.querySelector('meta[name="theme-color"]');

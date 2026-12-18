@@ -270,6 +270,17 @@ const router = {
 
         }
 
+        const rutasDetalleNovena = ["portada", "historia", "dia"];
+        const origenNovena = rutasDetalleNovena.includes(ruta)
+            ? (datos?.origenNovena || state?.origenNovena || "biblioteca")
+            : null;
+        const origenValido = RUTAS_VALIDAS.has(origenNovena) &&
+            !rutasDetalleNovena.includes(origenNovena);
+
+        if (origenValido) {
+            url.searchParams.set("origen", origenNovena);
+        }
+
         if (ruta === "dia") {
 
             const dia =
@@ -291,6 +302,9 @@ const router = {
                     ...(datos || {}),
                     ...(novenaId
                         ? { novenaId }
+                        : {}),
+                    ...(origenValido
+                        ? { origenNovena }
                         : {})
                 }
             };
@@ -333,6 +347,13 @@ const router = {
                 params.get("dia")
             );
 
+        const origenSolicitado = params.get("origen");
+        const rutasDetalleNovena = ["portada", "historia", "dia"];
+        const origenNovena = RUTAS_VALIDAS.has(origenSolicitado) &&
+            !rutasDetalleNovena.includes(origenSolicitado)
+                ? origenSolicitado
+                : "biblioteca";
+
         if (novenaId) {
 
             const ruta =
@@ -351,6 +372,7 @@ const router = {
                 ruta,
                 datos: {
                     novenaId,
+                    origenNovena,
                     ...(ruta === "dia"
                         ? {
                             dia:
@@ -420,25 +442,40 @@ function navegar(
    NAVEGACIÓN INFERIOR
 ========================================== */
 
+function obtenerRutaContextualNovena(ruta) {
+    if (!["portada", "historia", "dia"].includes(ruta)) {
+        return ruta;
+    }
+
+    const origen = state?.origenNovena;
+    return RUTAS_VALIDAS.has(origen) &&
+        !["portada", "historia", "dia"].includes(origen)
+            ? origen
+            : "biblioteca";
+}
+
 function obtenerRutaNavegacionPrincipal(ruta) {
-    if (["favoritas", "progreso"].includes(ruta)) {
+    const rutaContextual = obtenerRutaContextualNovena(ruta);
+
+    if (["favoritas", "progreso"].includes(rutaContextual)) {
         return "camino";
     }
 
-    if (["todos", "beatos", "maria", "novenas", "devociones"].includes(ruta)) {
+    if (["todos", "beatos", "maria", "novenas", "devociones"].includes(rutaContextual)) {
         return "biblioteca";
     }
 
-    return ruta;
+    return rutaContextual;
 }
 
 function actualizarNavegacionInferior(ruta) {
+    const rutaContextual = obtenerRutaContextualNovena(ruta);
     const grupoPorRuta = {
         biblioteca: "novenas", todos: "novenas", santos: "novenas",
         beatos: "novenas", maria: "novenas", novenas: "novenas",
         devociones: "novenas", favoritas: "seguimiento", progreso: "seguimiento"
     };
-    const grupoActivo = grupoPorRuta[ruta];
+    const grupoActivo = grupoPorRuta[rutaContextual];
     document.querySelectorAll(".menu-accordion-group").forEach(grupo => {
         const boton = grupo.querySelector(".menu-accordion-trigger");
         const panel = grupo.querySelector(".menu-accordion-panel");
@@ -464,7 +501,7 @@ function actualizarNavegacionInferior(ruta) {
     });
 
     document.querySelectorAll("[data-menu-route]").forEach(boton => {
-        const activo = boton.dataset.menuRoute === ruta;
+        const activo = boton.dataset.menuRoute === rutaContextual;
 
         boton.classList.toggle("is-current", activo);
 
@@ -554,6 +591,9 @@ async function restaurarRutaDesdeURL() {
             return;
 
         }
+
+        state.origenNovena =
+            destino.datos?.origenNovena || "biblioteca";
 
         if (
             !state.novenaActual ||
