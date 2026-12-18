@@ -292,3 +292,63 @@ body.dark.adc-prayer-mode #view .home h3 {
         animation: none !important;
     }
 }
+
+/* Controles de lectura administrados desde Configuración. */
+.adc-reading-scale-row {
+    align-items: center;
+}
+
+.adc-reading-scale-controls {
+    display: flex;
+    align-items: center;
+    gap: .55rem;
+    flex: 0 0 auto;
+}
+
+.adc-reading-scale-controls button {
+    min-width: 44px;
+    min-height: 44px;
+    padding: .5rem .7rem;
+    border: 1px solid var(--border-subtle, #d8e0e8);
+    border-radius: 12px;
+    background: var(--color-surface, #fff);
+    color: var(--color-primary, #2C4A6B);
+    font: inherit;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.adc-reading-scale-controls button:disabled {
+    opacity: .42;
+    cursor: not-allowed;
+}
+
+.adc-reading-scale-value {
+    min-width: 3.5rem;
+    color: var(--color-primary, #2C4A6B);
+    font-weight: 800;
+    text-align: center;
+    font-variant-numeric: tabular-nums;
+}
+
+body.dark .adc-reading-scale-controls button {
+    background: #263444;
+    color: #d9e8f5;
+    border-color: rgba(169, 201, 225, .28);
+}
+
+body.dark .adc-reading-scale-value {
+    color: #d9e8f5;
+}
+
+@media (max-width: 520px) {
+    .adc-reading-scale-row {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .adc-reading-scale-controls {
+        align-self: flex-end;
+    }
+}
+
