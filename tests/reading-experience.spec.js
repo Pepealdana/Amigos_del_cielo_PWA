@@ -297,7 +297,6 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
         await expect(page).toHaveURL(/[?&]dia=3(?:&|$)/);
         const heading = page.locator("#novena-day-title");
         await expect(heading).toBeFocused();
-        await expect(heading).toContainText(/Día|/);
         const top = await heading.evaluate(element => element.getBoundingClientRect().top + window.scrollY);
         expect(top).toBeLessThan(500);
     });
