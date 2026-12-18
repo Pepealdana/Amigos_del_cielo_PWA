@@ -9,13 +9,13 @@ self.addEventListener("message", event => {
    SERVICE WORKER
 ========================================== */
 
-const CACHE_NAME = "amigos-del-cielo-v474";
+const CACHE_NAME = "amigos-del-cielo-v475";
 
 const APP_SHELL = [
     "./",
     "./index.html",
     "./manifest.json",
-    "./css/09-experiencia-oracion.css?v=6",
+    "./css/09-experiencia-oracion.css?v=7",
     "./css/10-navegacion-v19.css?v=395",
     "./css/11-mobile-layout-fix.css?v=360",
     "./css/12-calendario-liturgico.css?v=365",
@@ -219,7 +219,7 @@ const APP_SHELL = [
     "./js/render/novena/componentes.js?v=447",
     "./js/render/novena/portada.js?v=447",
     "./js/render/novena/historia.js?v=446",
-    "./js/render/novena/dia.js?v=393",
+    "./js/render/novena/dia.js?v=394",
     "./js/render/novena/oraciones.js",
     "./js/render/novena/intenciones.js",
     "./js/render/novena/agradecimiento.js",
@@ -233,7 +233,7 @@ const APP_SHELL = [
     "./js/render/home/participa.js",
     "./js/render/home/acerca.js",
     "./js/router.js",
-    "./js/app.js?v=343",
+    "./js/app.js?v=344",
     "./assets/branding/isotipo-amigos-del-cielo.webp?v=285",
     "./assets/images/santos/beata_clara_fey.webp",
     "./assets/images/santos/beata_chiara_luce_badano.webp",
