@@ -109,6 +109,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         expect(app).toContain('document.addEventListener("visibilitychange"');
         expect(app).toContain('window.addEventListener("pageshow"');
         expect(app).toContain("INTERVALO_COMPROBACION_PWA");
+        expect(app).toContain("new MutationObserver");
         expect(app).toContain("registro.waiting");
     });
 
