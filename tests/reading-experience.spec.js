@@ -297,8 +297,7 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
         await expect(page).toHaveURL(/[?&]dia=3(?:&|$)/);
         const heading = page.locator("#novena-day-title");
         await expect(heading).toBeFocused();
-        const scrollY = await page.evaluate(() => window.scrollY);
-        expect(scrollY).toBeLessThan(5);
+        await expect.poll(() => page.evaluate(() => window.scrollY)).toBeLessThan(5);
     });
 
     test("el modo oración recupera la navegación al salir de la lectura", async ({ page }) => {
