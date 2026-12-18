@@ -1646,7 +1646,10 @@ function mostrarDia(
     // El cambio de día comienza en el encabezado de lectura. El foco se
     // mueve sin desplazarlo y el scroll vuelve al inicio de forma predecible.
     window.requestAnimationFrame(() => {
-        window.scrollTo({ top: 0, behavior: "auto" });
+        // Asigna scrollTop directamente para evitar que scroll-behavior:smooth
+        // convierta el reinicio en una animación que compita con el cambio de vista.
+        document.documentElement.scrollTop = 0;
+        document.body.scrollTop = 0;
         document.getElementById("novena-day-title")?.focus({ preventScroll: true });
     });
 
@@ -1711,7 +1714,8 @@ function renderizar(html) {
     }
 
     window.requestAnimationFrame(() => {
-        view.focus();
+        // El foco del contenedor no debe desplazar la lectura ni la página.
+        view.focus({ preventScroll: true });
     });
 
 }
