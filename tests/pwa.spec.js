@@ -110,7 +110,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         expect(app).toContain('window.addEventListener("pageshow"');
         expect(app).toContain("INTERVALO_COMPROBACION_PWA");
         expect(app).toContain("new MutationObserver");
-        expect(app).toContain("registro.waiting");
+        expect(app).toContain("registroServiceWorkerActual?.waiting");
     });
 
     test("el header sincroniza el scroll restaurado sin animar la carga inicial", async ({ page }) => {
