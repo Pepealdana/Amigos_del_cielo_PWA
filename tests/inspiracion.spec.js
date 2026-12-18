@@ -281,14 +281,36 @@ test.describe("Inspiración — explorador sin parpadeo", () => {
             } else {
                 await expect(results.locator(".library-discover-empty")).toBeVisible();
             }
-            expect(await results.evaluate(node =>
-                Boolean(node.closest(".library-discover-option"))
-            )).toBe(false);
+            expect(await results.evaluate(node => ({
+                immediatelyAfterSelectedOption: node.previousElementSibling?.matches(".library-discover-option") &&
+                    Boolean(node.previousElementSibling.querySelector('.library-discover-chip[aria-pressed="true"]')),
+                insideOptionsList: Boolean(node.parentElement?.matches(".library-discover-chips"))
+            }))).toEqual({
+                immediatelyAfterSelectedOption: true,
+                insideOptionsList: true
+            });
         }
 
         await page.locator('[data-action="library-explorer-mode"][data-mode="intencion"]').click();
         await expect(page.locator("#inspiracion-explorer-content .library-discover-panel")).toBeVisible();
         await expect(page.locator("#inspiracion-explorer-content .library-discover-chip").first()).toContainText("Salud y enfermedad");
+        await page.locator('#inspiracion-explorer-content [data-action="library-explorer-select"]').first().click();
+        await page.waitForFunction(() =>
+            state.bibliotecaExplorador?.modo === "intencion" &&
+            Boolean(state.bibliotecaExplorador?.seleccion) &&
+            state.bibliotecaExplorador.cargando === false &&
+            Array.isArray(state.bibliotecaExplorador.resultados)
+        );
+        const intentionResults = page.locator("#inspiracion-explorer-content .library-explorer-results");
+        await expect(intentionResults).toBeVisible();
+        expect(await intentionResults.evaluate(node => ({
+            immediatelyAfterSelectedOption: node.previousElementSibling?.matches(".library-discover-option") &&
+                Boolean(node.previousElementSibling.querySelector('.library-discover-chip[aria-pressed="true"]')),
+            insideOptionsList: Boolean(node.parentElement?.matches(".library-discover-chips"))
+        }))).toEqual({
+            immediatelyAfterSelectedOption: true,
+            insideOptionsList: true
+        });
         expect(await page.evaluate(() =>
             window.__inspiracionHeroAntes === document.querySelector(".inspiracion-hero")
         )).toBe(true);
