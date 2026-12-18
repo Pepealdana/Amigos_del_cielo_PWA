@@ -150,7 +150,8 @@ function renderPortadaNovena(novena) {
                         class="btn btn-secondary novena-action novena-action--favorite"
                         type="button"
                         data-action="favorite-novena"
-                        data-id="${escaparHTML(novena.id)}">
+                        data-id="${escaparHTML(novena.id)}"
+                        aria-pressed="${esFavorita(novena.id) ? "true" : "false"}">
 
                         ${esFavorita(novena.id)
                             ? "En favoritas"
