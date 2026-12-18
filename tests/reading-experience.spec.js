@@ -326,4 +326,37 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
         await expect(page.locator("#action-feedback")).toContainText("Novena retirada de favoritas.");
         await expect(page.locator('[data-action="favorite-novena"]')).toHaveAttribute("aria-pressed", "false");
     });
+
+    test("confirma el uso de compartir nativo sin confundirlo con el estado de conexión", async ({ page }) => {
+        await page.addInitScript(() => {
+            Object.defineProperty(navigator, "share", {
+                configurable: true,
+                value: async () => {}
+            });
+        });
+        await page.goto("/?ruta=portada&novena=san-jose");
+        await page.locator('[data-action="share-novena"]').click();
+        await expect(page.locator("#action-feedback")).toContainText("Contenido compartido.");
+        await expect(page.locator("#connection-status")).toBeHidden();
+    });
+
+    test("confirma cuando compartir recurre al portapapeles", async ({ page }) => {
+        await page.addInitScript(() => {
+            Object.defineProperty(navigator, "share", {
+                configurable: true,
+                value: undefined
+            });
+            Object.defineProperty(navigator, "clipboard", {
+                configurable: true,
+                value: {
+                    writeText: async text => { window.__copiedShareText = text; }
+                }
+            });
+        });
+        await page.goto("/?ruta=portada&novena=san-jose");
+        await page.locator('[data-action="share-novena"]').click();
+        await expect(page.locator("#action-feedback")).toContainText("Enlace copiado al portapapeles.");
+        const copied = await page.evaluate(() => window.__copiedShareText);
+        expect(copied).toContain("Novena a San José");
+    });
 });
