@@ -1110,7 +1110,10 @@ function reiniciarYComenzarNovena(id) {
         return;
     }
 
-    reiniciarNovena(id);
+    if (!reiniciarNovena(id)) {
+        mostrarConfirmacionAccion("No se pudo reiniciar la novena. Tu progreso anterior se ha conservado.");
+        return;
+    }
 
     abrirNovena(id).then(() => {
 
