@@ -70,24 +70,24 @@ function renderDia(
 
             ${renderCabeceraNovena(novena, mensajeCalendario)}
 
-            \${crearBadge(
+            ${crearBadge(
                 "Día " + dia.day + " de " + total
             )}
 
             <section class="novena-reading-progress" aria-label="Avance de la novena">
                 <div class="novena-reading-progress-label">
                     <span>Avance de la novena</span>
-                    <strong>\${estadoProgreso.cantidadRezada} de \${total} días rezados</strong>
+                    <strong>${estadoProgreso.cantidadRezada} de ${total} días rezados</strong>
                 </div>
                 <progress
                     class="novena-reading-progress-meter"
-                    max="\${total}"
-                    value="\${estadoProgreso.cantidadRezada}"
+                    max="${total}"
+                    value="${estadoProgreso.cantidadRezada}"
                     aria-label="Progreso de la novena">
                 </progress>
             </section>
 
-            \${renderOracionAperturaNovena(novena, numeroDia)}
+            ${renderOracionAperturaNovena(novena, numeroDia)}
 
             <h3>
                 ${escaparHTML(dia.title)}
@@ -153,7 +153,7 @@ function renderDia(
                 ${estaDiaRezado(novena.id, numeroDia)
                     ? `
                         <p class="text-muted">
-                            \${marcadoAhora ? "Día marcado como rezado." : "Este día ya está marcado como rezado."}
+                            ${marcadoAhora ? "Día marcado como rezado." : "Este día ya está marcado como rezado."}
                         </p>
                     `
                     : `
