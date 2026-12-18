@@ -2765,18 +2765,28 @@ document.addEventListener("DOMContentLoaded", () => {
 
             window.addEventListener("online", comprobarActualizacionPWA);
 
-            // Al terminar una lectura u oración, el router actualiza #view.
-            // Observamos ese cambio para activar una versión que haya quedado esperando.
-            const vistaPrincipal = document.getElementById("view");
-            if (vistaPrincipal && "MutationObserver" in window) {
-                const observadorDeNavegacion = new MutationObserver(() => {
-                    if (puedeAplicarActualizacionPWA()) {
-                        recargarTrasCambioControladorSiEsSeguroPWA();
-                        activarActualizacionPendientePWA();
-                    }
+            // Reintenta aplicar cambios cuando termina cualquier estado que
+            // bloqueaba la actualización: navegación, cierre de modal o pérdida
+            // de foco de un campo editable.
+            const procesarActualizacionPendientePWA = () => {
+                if (!puedeAplicarActualizacionPWA()) return;
+                recargarTrasCambioControladorSiEsSeguroPWA();
+                activarActualizacionPendientePWA();
+            };
+
+            document.addEventListener("focusout", procesarActualizacionPendientePWA);
+
+            // Observar el documento completo: los modales y menús pueden vivir
+            // fuera de #view y su cierre no siempre provoca una navegación.
+            if ("MutationObserver" in window) {
+                const observadorDeEstadosPWA = new MutationObserver(() => {
+                    procesarActualizacionPendientePWA();
                 });
-                observadorDeNavegacion.observe(vistaPrincipal, {
-                    childList: true
+                observadorDeEstadosPWA.observe(document.body, {
+                    childList: true,
+                    subtree: true,
+                    attributes: true,
+                    attributeFilter: ["class", "hidden", "aria-hidden"]
                 });
             }
 
@@ -2784,7 +2794,7 @@ document.addEventListener("DOMContentLoaded", () => {
             window.setInterval(() => {
                 if (document.visibilityState === "visible") {
                     comprobarActualizacionPWA();
-                    activarActualizacionPendientePWA();
+                    procesarActualizacionPendientePWA();
                 }
             }, INTERVALO_COMPROBACION_PWA);
         })
