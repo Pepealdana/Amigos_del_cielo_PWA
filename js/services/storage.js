@@ -65,7 +65,14 @@ function alternarFavorita(id) {
         state.favoritos.push(id);
     }
 
-    guardarFavoritos();
+    if (guardarFavoritos()) return true;
+
+    // No reflejar en memoria un cambio que no pudo persistirse.
+    state.favoritos = state.favoritos.filter(item => item !== id);
+    if (esFavorita(id)) {
+        state.favoritos.push(id);
+    }
+    return false;
 }
 
 /* ==========================================
