@@ -40,6 +40,28 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
         await expect(page.locator(".novena-day-page")).toBeVisible();
     });
 
+    test("permite salir del modo oración aunque la preferencia esté guardada", async ({ page }) => {
+        await page.addInitScript(() => {
+            localStorage.setItem("adc-reading-experience", JSON.stringify({
+                prayerMode: true,
+                lastReading: { id: "san-jose", day: 2, title: "San José" }
+            }));
+        });
+        await page.goto("/?ruta=dia&novena=san-jose&dia=2");
+
+        await expect(page.locator("body")).toHaveClass(/adc-prayer-mode/);
+        const exit = page.getByRole("button", { name: "Salir del modo oración y mostrar los menús" });
+        await expect(exit).toBeVisible();
+        await exit.click();
+
+        await expect(page.locator("body")).not.toHaveClass(/adc-prayer-mode/);
+        await expect(page.locator(".header")).toBeVisible();
+        await expect(page.locator(".bottom-nav")).toBeVisible();
+        const saved = await page.evaluate(() => JSON.parse(localStorage.getItem("adc-reading-experience")));
+        expect(saved.prayerMode).toBe(false);
+        await expect(page.locator("[data-adc-prayer-exit]")).toHaveCount(0);
+    });
+
     test("muestra un único selector de tamaño de texto en Configuración móvil", async ({ page }) => {
         await page.setViewportSize({ width: 390, height: 844 });
         await page.goto("/?ruta=configuracion");
