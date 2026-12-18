@@ -993,6 +993,71 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         );
     });
 
+    test("abre una novena no visitada cuando la aplicación ya está preparada y sin conexión", async ({
+        page,
+        context
+    }) => {
+        await page.goto("/");
+        await esperarServiceWorker(page);
+
+        // Esta novena no se ha abierto durante esta prueba. Debe estar disponible
+        // porque sus datos publicados forman parte del App Shell precargado.
+        await context.setOffline(true);
+        await page.goto(
+            "/?ruta=dia&novena=san-alfonso-maria-de-ligorio&dia=1",
+            { waitUntil: "domcontentloaded" }
+        );
+
+        await expect(
+            page.getByRole("heading", { name: "Discernir un nuevo rumbo" })
+        ).toBeVisible();
+
+        await expect(page.locator("body")).not.toContainText(
+            "Error iniciando la aplicación"
+        );
+    });
+
+    test("el App Shell incluye los archivos de las 119 novenas publicadas para uso offline", async ({ page }) => {
+        await page.goto("/");
+
+        const auditoria = await page.evaluate(async () => {
+            const catalogos = ["santos", "beatos", "maria", "devociones"];
+            const [serviceWorker, ...respuestas] = await Promise.all([
+                fetch("./service-worker.js").then(response => response.text()),
+                ...catalogos.map(nombre =>
+                    fetch("./data/catalog/" + nombre + ".json").then(response => {
+                        if (!response.ok) throw new Error("No se pudo leer el catálogo " + nombre);
+                        return response.json();
+                    })
+                )
+            ]);
+
+            const inicio = serviceWorker.indexOf("const APP_SHELL = [");
+            const fin = serviceWorker.indexOf("];", inicio);
+            if (inicio < 0 || fin < 0) throw new Error("No se pudo identificar APP_SHELL");
+
+            const bloque = serviceWorker.slice(inicio, fin);
+            const recursos = new Set(
+                [...bloque.matchAll(/["'](\.\/[^"']+)["']/g)]
+                    .map(coincidencia => coincidencia[1].split("?")[0])
+            );
+
+            const publicados = respuestas.flatMap(catalogo =>
+                (catalogo.items || [])
+                    .filter(item => item.status === "published" && item.sourceFile)
+                    .map(item => item.sourceFile.replace(/^\.\//, ""))
+            );
+
+            return {
+                totalPublicados: publicados.length,
+                faltantes: publicados.filter(ruta => !recursos.has("./" + ruta))
+            };
+        });
+
+        expect(auditoria.totalPublicados).toBeGreaterThanOrEqual(119);
+        expect(auditoria.faltantes).toEqual([]);
+    });
+
 
     test("el menú lateral ofrece accesos directos y refleja la sección activa", async ({ page }) => {
         // El menú es permanente a partir de 901 px; validar aquí el panel desplegable.
