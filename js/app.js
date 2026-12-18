@@ -656,47 +656,30 @@ function mantenerFocoEnContenedor(evento, contenedor, selector) {
         primero.focus();
     }
 }
+function mostrarConfirmacionAccion(mensaje) {
+    const indicador = document.getElementById("action-feedback");
+    if (!indicador || !mensaje) return;
+
+    indicador.textContent = mensaje;
+    indicador.classList.remove("online", "offline");
+    indicador.hidden = false;
+    indicador.classList.add("show");
+
+    window.clearTimeout(mostrarConfirmacionAccion.temporizador);
+    mostrarConfirmacionAccion.temporizador = window.setTimeout(() => {
+        indicador.classList.remove("show");
+        indicador.hidden = true;
+    }, 2600);
+}
+
 function mostrarResultadoCompartir(resultado) {
+    if (!resultado?.compartido) return;
 
-    if (!resultado?.compartido) {
-        return;
-    }
-
-    if (
+    mostrarConfirmacionAccion(
         resultado.metodo === "portapapeles"
-    ) {
-
-        const indicador =
-            document.getElementById(
-                "connection-status"
-            );
-
-        if (!indicador) {
-            return;
-        }
-
-        indicador.textContent =
-            "Enlace copiado al portapapeles";
-
-        indicador.classList.remove(
-            "online",
-            "offline"
-        );
-
-        indicador.hidden = false;
-        indicador.classList.add("show");
-
-        window.clearTimeout(
-            mostrarResultadoCompartir.temporizador
-        );
-
-        mostrarResultadoCompartir.temporizador =
-            window.setTimeout(() => {
-                indicador.classList.remove("show");
-            }, 2500);
-
-    }
-
+            ? "Enlace copiado al portapapeles."
+            : "Contenido compartido."
+    );
 }
 
 function mostrarEstadoConexion(online) {
@@ -1660,9 +1643,15 @@ function mostrarDia(
 
     );
 
-    // Cada día es una nueva pantalla de lectura: evita conservar el scroll
-    // del botón anterior bajo la barra inferior fija tras sustituir el DOM.
-    window.requestAnimationFrame(() => window.scrollTo(0, 0));
+    // El cambio de día comienza en el encabezado de lectura. El foco se
+    // mueve sin desplazarlo y el scroll vuelve al inicio de forma predecible.
+    window.requestAnimationFrame(() => {
+        // Asigna scrollTop directamente para evitar que scroll-behavior:smooth
+        // convierta el reinicio en una animación que compita con el cambio de vista.
+        document.documentElement.scrollTop = 0;
+        document.body.scrollTop = 0;
+        document.getElementById("novena-day-title")?.focus({ preventScroll: true });
+    });
 
     if (
         actualizarURL &&
@@ -1725,7 +1714,8 @@ function renderizar(html) {
     }
 
     window.requestAnimationFrame(() => {
-        view.focus();
+        // El foco del contenedor no debe desplazar la lectura ni la página.
+        view.focus({ preventScroll: true });
     });
 
 }
@@ -2046,6 +2036,11 @@ function manejarClicksPWA(evento) {
         if (tipo === "favorite-novena" && id) {
             alternarFavorita(id);
             mostrarPortadaNovena();
+            mostrarConfirmacionAccion(
+                esFavorita(id)
+                    ? "Novena agregada a favoritas."
+                    : "Novena retirada de favoritas."
+            );
             return;
         }
 

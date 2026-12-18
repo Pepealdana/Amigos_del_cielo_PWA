@@ -289,4 +289,94 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
         }
     });
 
+
+    test("cambiar de día lleva el foco al encabezado y comienza la lectura arriba", async ({ page }) => {
+        await page.goto("/?ruta=dia&novena=san-jose&dia=2");
+        const next = page.getByRole("button", { name: "Ir al día siguiente" });
+        await next.click();
+        await expect(page).toHaveURL(/[?&]dia=3(?:&|$)/);
+        const heading = page.locator("#novena-day-title");
+        await expect(heading).toBeFocused();
+        await expect.poll(() => page.evaluate(() => window.scrollY)).toBeLessThan(5);
+    });
+
+    test("el modo oración recupera la navegación al salir de la lectura", async ({ page }) => {
+        await page.addInitScript(() => {
+            localStorage.setItem("adc-reading-experience", JSON.stringify({ prayerMode: true }));
+        });
+        await page.goto("/?ruta=dia&novena=san-jose&dia=2");
+        await expect(page.locator("body")).toHaveClass(/adc-prayer-mode/);
+        await page.locator('[data-adc-prayer-exit]').click();
+        await expect(page.locator(".header")).toBeVisible();
+        await page.locator('.bottom-nav [data-route="inicio"]').click();
+        await expect(page.locator(".dashboard")).toBeVisible();
+        await expect(page.locator(".bottom-nav")).toBeVisible();
+        await expect(page.locator("body")).not.toHaveClass(/adc-prayer-mode/);
+    });
+
+    test("favoritos confirma el cambio y expone el estado del botón", async ({ page }) => {
+        await page.goto("/?ruta=portada&novena=san-jose");
+        const favorite = page.locator('[data-action="favorite-novena"]');
+        await expect(favorite).toBeVisible();
+        await favorite.click();
+        await expect(page.locator("#action-feedback")).toContainText("Novena agregada a favoritas.");
+        await expect(page.locator('[data-action="favorite-novena"]')).toHaveAttribute("aria-pressed", "true");
+        await page.locator('[data-action="favorite-novena"]').click();
+        await expect(page.locator("#action-feedback")).toContainText("Novena retirada de favoritas.");
+        await expect(page.locator('[data-action="favorite-novena"]')).toHaveAttribute("aria-pressed", "false");
+    });
+
+    test("confirma el uso de compartir nativo sin confundirlo con el estado de conexión", async ({ page }) => {
+        await page.addInitScript(() => {
+            Object.defineProperty(navigator, "share", {
+                configurable: true,
+                value: async () => {}
+            });
+        });
+        await page.goto("/?ruta=portada&novena=san-jose");
+        await page.locator('[data-action="share-novena"]').click();
+        await expect(page.locator("#action-feedback")).toContainText("Contenido compartido.");
+        await expect(page.locator("#connection-status")).toBeHidden();
+    });
+
+    test("confirma cuando compartir recurre al portapapeles", async ({ page }) => {
+        await page.addInitScript(() => {
+            Object.defineProperty(navigator, "share", {
+                configurable: true,
+                value: undefined
+            });
+            Object.defineProperty(navigator, "clipboard", {
+                configurable: true,
+                value: {
+                    writeText: async text => { window.__copiedShareText = text; }
+                }
+            });
+        });
+        await page.goto("/?ruta=portada&novena=san-jose");
+        await page.locator('[data-action="share-novena"]').click();
+        await expect(page.locator("#action-feedback")).toContainText("Enlace copiado al portapapeles.");
+        const copied = await page.evaluate(() => window.__copiedShareText);
+        expect(copied).toContain("Novena a San José");
+    });
+
+    test("los avisos de acción y conexión no se superponen", async ({ page }) => {
+        await page.goto("/");
+        const connection = page.locator("#connection-status");
+        const action = page.locator("#action-feedback");
+        await connection.evaluate(element => {
+            element.hidden = false;
+            element.textContent = "Sin conexión";
+            element.classList.add("offline", "show");
+        });
+        await action.evaluate(element => {
+            element.hidden = false;
+            element.textContent = "Novena agregada a favoritas.";
+            element.classList.add("show");
+        });
+        const connectionBox = await connection.boundingBox();
+        const actionBox = await action.boundingBox();
+        expect(connectionBox).not.toBeNull();
+        expect(actionBox).not.toBeNull();
+        expect(actionBox.y + actionBox.height).toBeLessThanOrEqual(connectionBox.y);
+    });
 });
