@@ -2,10 +2,6 @@
    V1.8 — EXPERIENCIA DE LECTURA Y ORACIÓN
 ========================================== */
 
-:root {
-    --adc-reading-scale: 1;
-}
-
 .adc-reader-toolbar {
     position: sticky;
     top: .5rem;
