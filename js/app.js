@@ -2617,6 +2617,7 @@ function continuarNovena(id) {
                 : (obtenerDiaInicialPorCalendario(state.novenaActual) || 1);
 
             if (!iniciarProgresoNovena(novenaId, dia)) {
+                mostrarConfirmacionAccion("No se pudo guardar el progreso. Revisa el espacio disponible en el dispositivo.");
                 return;
             }
 
