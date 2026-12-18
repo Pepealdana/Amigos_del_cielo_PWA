@@ -122,7 +122,7 @@ test.describe("Resiliencia del almacenamiento local", () => {
         });
 
         expect(result.opened).toBe(false);
-        expect(result.feedback).toContain("no se pudo reiniciar");
+        expect(result.feedback).toContain("No se pudo reiniciar");
         expect(result.feedback).toContain("conservado");
     });
 
