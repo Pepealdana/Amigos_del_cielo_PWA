@@ -1038,14 +1038,14 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
 
             const bloque = serviceWorker.slice(inicio, fin);
             const recursos = new Set(
-                [...bloque.matchAll(/["'](\\.\\/[^"']+)["']/g)]
+                [...bloque.matchAll(/["'](\.\/[^"']+)["']/g)]
                     .map(coincidencia => coincidencia[1].split("?")[0])
             );
 
             const publicados = respuestas.flatMap(catalogo =>
                 (catalogo.items || [])
                     .filter(item => item.status === "published" && item.sourceFile)
-                    .map(item => item.sourceFile.replace(/^\\.\\//, ""))
+                    .map(item => item.sourceFile.replace(/^\.\//, ""))
             );
 
             return {
