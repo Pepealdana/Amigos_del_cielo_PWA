@@ -1092,7 +1092,8 @@ function marcarDiaActualComoRezado() {
     renderizar(
         renderDia(
             state.novenaActual,
-            state.diaActual
+            state.diaActual,
+            { marcadoAhora: true }
         )
     );
 }
