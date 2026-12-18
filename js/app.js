@@ -2738,6 +2738,20 @@ document.addEventListener("DOMContentLoaded", () => {
 
             window.addEventListener("online", comprobarActualizacionPWA);
 
+            // Al terminar una lectura u oración, el router actualiza #view.
+            // Observamos ese cambio para activar una versión que haya quedado esperando.
+            const vistaPrincipal = document.getElementById("view");
+            if (vistaPrincipal && "MutationObserver" in window) {
+                const observadorDeNavegacion = new MutationObserver(() => {
+                    if (puedeAplicarActualizacionPWA()) {
+                        activarActualizacionPendientePWA();
+                    }
+                });
+                observadorDeNavegacion.observe(vistaPrincipal, {
+                    childList: true
+                });
+            }
+
             // Comprobación complementaria mientras la aplicación permanece abierta.
             window.setInterval(() => {
                 if (document.visibilityState === "visible") {
