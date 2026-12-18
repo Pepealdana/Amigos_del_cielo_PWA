@@ -91,7 +91,7 @@
         const id = params.get("novena");
         const day = Number(params.get("dia") || 1);
         if (!id || !Number.isInteger(day) || day < 1 || day > 9) return null;
-        return { id, day, key: id + ":" + day };
+        return { id, day };
     }
 
     function rememberReading(reading) {
@@ -104,18 +104,6 @@
             updatedAt: new Date().toISOString()
         };
         persist();
-    }
-
-    function createReaderButton(action, text, label, pressed) {
-        const button = document.createElement("button");
-        button.type = "button";
-        button.dataset.adcReader = action;
-        button.textContent = text;
-        button.setAttribute("aria-label", label);
-        if (typeof pressed === "boolean") {
-            button.setAttribute("aria-pressed", String(pressed));
-        }
-        return button;
     }
 
     function createSettingsRow(title, description, action, buttonText, pressed) {
