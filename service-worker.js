@@ -9,7 +9,7 @@ self.addEventListener("message", event => {
    SERVICE WORKER
 ========================================== */
 
-const CACHE_NAME = "amigos-del-cielo-v477";
+const CACHE_NAME = "amigos-del-cielo-v478";
 
 const APP_SHELL = [
     "./",
@@ -363,10 +363,11 @@ const APP_SHELL = [
 ];
 
 self.addEventListener("install", event => {
+    // La nueva versión queda en espera hasta que la aplicación
+    // confirme que es un momento seguro para activarla.
     event.waitUntil(
         caches.open(CACHE_NAME)
             .then(cache => cache.addAll(APP_SHELL))
-            .then(() => self.skipWaiting())
     );
 });
 

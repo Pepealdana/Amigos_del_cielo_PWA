@@ -2614,81 +2614,192 @@ function continuarNovena(id) {
         });
 }
 
-document.addEventListener(
-    "DOMContentLoaded",
-    () => {
+/* ==========================================
+   ACTUALIZACIONES SEGURAS DE LA PWA
+========================================== */
 
-        if (
-            "serviceWorker" in navigator
-        ) {
+let registroServiceWorkerActual = null;
+let comprobacionActualizacionEnCurso = false;
+let recargaPorActualizacionPendiente = false;
+let controladorInicialEstablecido = Boolean(navigator.serviceWorker?.controller);
+let cambioControladorPendientePWA = false;
 
-            const teniaControlador =
-                Boolean(
-                    navigator.serviceWorker.controller
-                );
+const INTERVALO_COMPROBACION_PWA = 15 * 60 * 1000;
 
-            if (teniaControlador) {
+function puedeAplicarActualizacionPWA() {
+    const ruta = window.router?.rutaActual || "inicio";
+    const rutasDeLecturaUOracion = new Set([
+        "portada",
+        "historia",
+        "dia",
+        "rosario"
+    ]);
 
-                let recargando =
-                    false;
+    if (rutasDeLecturaUOracion.has(ruta)) return false;
 
-                navigator.serviceWorker.addEventListener(
-                    "controllerchange",
-                    () => {
+    if (
+        document.body.classList.contains("menu-open") ||
+        document.querySelector(".modal.show, .modal.is-open, [role='dialog']:not([hidden])")
+    ) return false;
 
-                        if (recargando) {
-                            return;
-                        }
+    const elementoActivo = document.activeElement;
+    if (
+        elementoActivo &&
+        (
+            elementoActivo.matches("input, textarea, select") ||
+            elementoActivo.isContentEditable
+        )
+    ) return false;
 
-                        recargando = true;
-                        window.location.reload();
+    return true;
+}
 
-                    }
-                );
+function recargarTrasCambioControladorSiEsSeguroPWA() {
+    if (
+        !cambioControladorPendientePWA ||
+        !puedeAplicarActualizacionPWA() ||
+        recargaPorActualizacionPendiente
+    ) return false;
 
+    recargaPorActualizacionPendiente = true;
+    window.location.reload();
+    return true;
+}
+
+function activarActualizacionPendientePWA() {
+    const trabajadorEnEspera = registroServiceWorkerActual?.waiting;
+
+    if (
+        !trabajadorEnEspera ||
+        !navigator.serviceWorker.controller ||
+        !puedeAplicarActualizacionPWA() ||
+        recargaPorActualizacionPendiente
+    ) return false;
+
+    recargaPorActualizacionPendiente = true;
+    trabajadorEnEspera.postMessage({ type: "SKIP_WAITING" });
+    return true;
+}
+
+async function comprobarActualizacionPWA() {
+    if (
+        !registroServiceWorkerActual ||
+        !navigator.onLine ||
+        comprobacionActualizacionEnCurso
+    ) return;
+
+    comprobacionActualizacionEnCurso = true;
+    try {
+        await registroServiceWorkerActual.update();
+        activarActualizacionPendientePWA();
+    } catch (error) {
+        console.warn(
+            "No fue posible comprobar una actualización del Service Worker:",
+            error
+        );
+    } finally {
+        comprobacionActualizacionEnCurso = false;
+    }
+}
+
+function observarNuevaVersionPWA(registro) {
+    registro.addEventListener("updatefound", () => {
+        const nuevoTrabajador = registro.installing;
+        if (!nuevoTrabajador) return;
+
+        nuevoTrabajador.addEventListener("statechange", () => {
+            if (nuevoTrabajador.state === "installed") {
+                activarActualizacionPendientePWA();
+            }
+        });
+    });
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+    if (!("serviceWorker" in navigator)) return;
+
+    // Escuchar siempre: una página que empezó sin controlador también
+    // debe detectar cuando una actualización solicitada toma el control.
+    // La primera activación no recarga porque la bandera sigue en false.
+    navigator.serviceWorker.addEventListener("controllerchange", () => {
+        // La activación solicitada por esta pestaña ya marcó la recarga como segura.
+        if (recargaPorActualizacionPendiente) {
+            window.location.reload();
+            return;
+        }
+
+        // La primera toma de control no requiere recarga: la página ya cargó
+        // con el App Shell compatible con ese primer Service Worker.
+        if (!controladorInicialEstablecido) {
+            controladorInicialEstablecido = true;
+            return;
+        }
+
+        // Otra pestaña puede activar el trabajador mientras esta sigue leyendo.
+        // Conservamos el cambio y recargamos solo cuando esta pestaña esté segura.
+        cambioControladorPendientePWA = true;
+        recargarTrasCambioControladorSiEsSeguroPWA();
+    });
+
+    navigator.serviceWorker
+        .register("./service-worker.js", { updateViaCache: "none" })
+        .then(registro => {
+            registroServiceWorkerActual = registro;
+            observarNuevaVersionPWA(registro);
+
+            // Una versión anterior en espera se activa solo en un momento seguro.
+            activarActualizacionPendientePWA();
+            comprobarActualizacionPWA();
+
+            document.addEventListener("visibilitychange", () => {
+                if (document.visibilityState === "visible") {
+                    comprobarActualizacionPWA();
+                    activarActualizacionPendientePWA();
+                }
+            });
+
+            window.addEventListener("pageshow", () => {
+                comprobarActualizacionPWA();
+                activarActualizacionPendientePWA();
+            });
+
+            window.addEventListener("online", comprobarActualizacionPWA);
+
+            // Reintenta aplicar cambios cuando termina cualquier estado que
+            // bloqueaba la actualización: navegación, cierre de modal o pérdida
+            // de foco de un campo editable.
+            const procesarActualizacionPendientePWA = () => {
+                if (!puedeAplicarActualizacionPWA()) return;
+                recargarTrasCambioControladorSiEsSeguroPWA();
+                activarActualizacionPendientePWA();
+            };
+
+            document.addEventListener("focusout", procesarActualizacionPendientePWA);
+
+            // Observar el documento completo: los modales y menús pueden vivir
+            // fuera de #view y su cierre no siempre provoca una navegación.
+            if ("MutationObserver" in window) {
+                const observadorDeEstadosPWA = new MutationObserver(() => {
+                    procesarActualizacionPendientePWA();
+                });
+                observadorDeEstadosPWA.observe(document.body, {
+                    childList: true,
+                    subtree: true,
+                    attributes: true,
+                    attributeFilter: ["class", "hidden", "aria-hidden"]
+                });
             }
 
-            navigator.serviceWorker
-                .register(
-                    "./service-worker.js",
-                    {
-                        updateViaCache: "none"
-                    }
-                )
-                .then(registro => {
-
-                    /*
-                     * Comprueba la versión publicada al abrir la app.
-                     * updateViaCache: none evita que la caché HTTP oculte
-                     * cambios en el script del Service Worker.
-                     */
-                    if (navigator.onLine) {
-                        registro.update().catch(error =>
-                            console.warn(
-                                "No fue posible comprobar una actualización del Service Worker:",
-                                error
-                            )
-                        );
-                    }
-
-
-                    if (registro.waiting) {
-                        registro.waiting.postMessage({
-                            type: "SKIP_WAITING"
-                        });
-                    }
-
-                })
-                .catch(error =>
-                    console.error(
-                        "Service Worker:",
-                        error
-                    )
-                );
-
-        }
-    }
-);
+            // Comprobación complementaria mientras la aplicación permanece abierta.
+            window.setInterval(() => {
+                if (document.visibilityState === "visible") {
+                    comprobarActualizacionPWA();
+                    procesarActualizacionPendientePWA();
+                }
+            }, INTERVALO_COMPROBACION_PWA);
+        })
+        .catch(error => console.error("Service Worker:", error));
+});
 
 
 /* ==========================================

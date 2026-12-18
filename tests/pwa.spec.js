@@ -68,7 +68,171 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         expect(styles.some(style => style.endsWith("/" + libraryStylesheet))).toBe(true);
         expect(serviceWorker).toContain('"./' + libraryStylesheet + '"');
         expect(serviceWorker).toContain("./css/36-inspiracion-pulido-final.css?v=2");
-        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v477";');
+        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v478";');
+    });
+
+    test("registra controllerchange desde la primera visita sin recargar por la activación inicial", async ({ page }) => {
+        await page.addInitScript(() => {
+            const loads = Number(sessionStorage.getItem("adc-document-loads") || "0") + 1;
+            sessionStorage.setItem("adc-document-loads", String(loads));
+
+            const addEventListenerOriginal = EventTarget.prototype.addEventListener;
+            EventTarget.prototype.addEventListener = function (type, listener, options) {
+                if (
+                    this === navigator.serviceWorker &&
+                    type === "controllerchange"
+                ) {
+                    window.__adcControllerChangeRegistration = {
+                        registered: true,
+                        startedWithoutController: navigator.serviceWorker.controller === null
+                    };
+
+                    const listenerObserved = function (event) {
+                        window.__adcControllerChangeEventCount =
+                            (window.__adcControllerChangeEventCount || 0) + 1;
+                        return listener.call(this, event);
+                    };
+                    return addEventListenerOriginal.call(this, type, listenerObserved, options);
+                }
+                return addEventListenerOriginal.call(this, type, listener, options);
+            };
+        });
+
+        await page.goto("/");
+        await expect.poll(() => page.evaluate(
+            () => window.__adcControllerChangeRegistration?.registered === true
+        )).toBe(true);
+
+        const registration = await page.evaluate(
+            () => window.__adcControllerChangeRegistration
+        );
+        expect(registration).toEqual({
+            registered: true,
+            startedWithoutController: true
+        });
+
+        // La primera activación debe reclamar la página, pero no forzar una recarga.
+        await expect.poll(() => page.evaluate(
+            () => window.__adcControllerChangeEventCount || 0
+        )).toBeGreaterThan(0);
+        await expect.poll(() => page.evaluate(
+            () => Number(sessionStorage.getItem("adc-document-loads") || "0")
+        )).toBe(1);
+    });
+
+    test("las actualizaciones PWA esperan a que la persona salga de una lectura u oración", async ({ page }) => {
+        await page.goto("/");
+        const estado = await page.evaluate(() => {
+            const comprobar = ruta => {
+                window.router.rutaActual = ruta;
+                return window.puedeAplicarActualizacionPWA();
+            };
+            const inicio = comprobar("inicio");
+            const dia = comprobar("dia");
+            const portada = comprobar("portada");
+            const rosario = comprobar("rosario");
+            const biblioteca = comprobar("biblioteca");
+            document.body.classList.add("menu-open");
+            const menuAbierto = window.puedeAplicarActualizacionPWA();
+            document.body.classList.remove("menu-open");
+            return { inicio, dia, portada, rosario, biblioteca, menuAbierto };
+        });
+        expect(estado).toEqual({
+            inicio: true,
+            dia: false,
+            portada: false,
+            rosario: false,
+            biblioteca: true,
+            menuAbierto: false
+        });
+    });
+
+    test("una pestaña en lectura aplaza la recarga si otra pestaña activa el Service Worker", async ({ page }) => {
+        await page.addInitScript(() => {
+            const registrarCarga = () => {
+                const cargas = Number(sessionStorage.getItem("adc-controllerchange-loads") || "0") + 1;
+                sessionStorage.setItem("adc-controllerchange-loads", String(cargas));
+            };
+            registrarCarga();
+        });
+
+        await page.goto("/");
+        await esperarServiceWorker(page);
+
+        // Simula que otra pestaña activó una nueva versión mientras esta lee.
+        await page.evaluate(() => {
+            window.router.rutaActual = "dia";
+            navigator.serviceWorker.dispatchEvent(new Event("controllerchange"));
+        });
+
+        await expect.poll(() => page.evaluate(
+            () => Number(sessionStorage.getItem("adc-controllerchange-loads") || "0")
+        )).toBe(1);
+
+        // Al salir de la lectura, el cambio de controlador pendiente debe aplicarse.
+        const recarga = page.waitForNavigation({ waitUntil: "load" });
+        await page.evaluate(() => {
+            window.router.rutaActual = "inicio";
+            window.recargarTrasCambioControladorSiEsSeguroPWA();
+        });
+        await recarga;
+
+        await expect.poll(() => page.evaluate(
+            () => Number(sessionStorage.getItem("adc-controllerchange-loads") || "0")
+        )).toBe(2);
+    });
+
+    test("una actualización pendiente se aplica al cerrar un modal", async ({ page }) => {
+        await page.goto("/");
+        await esperarServiceWorker(page);
+
+        await page.evaluate(() => {
+            const modal = document.createElement("div");
+            modal.id = "adc-test-modal";
+            modal.setAttribute("role", "dialog");
+            document.body.appendChild(modal);
+            navigator.serviceWorker.dispatchEvent(new Event("controllerchange"));
+        });
+
+        const recarga = page.waitForNavigation({ waitUntil: "load" });
+        await page.evaluate(() => document.getElementById("adc-test-modal").remove());
+        await recarga;
+
+        await expect(page.locator("body")).toBeVisible();
+    });
+
+    test("una actualización pendiente se aplica al perder el foco de un campo", async ({ page }) => {
+        await page.goto("/");
+        await esperarServiceWorker(page);
+
+        await page.evaluate(() => {
+            const campo = document.createElement("input");
+            campo.id = "adc-test-input";
+            document.body.appendChild(campo);
+            campo.focus();
+            navigator.serviceWorker.dispatchEvent(new Event("controllerchange"));
+        });
+
+        const recarga = page.waitForNavigation({ waitUntil: "load" });
+        await page.locator("#adc-test-input").evaluate(element => element.blur());
+        await recarga;
+
+        await expect(page.locator("body")).toBeVisible();
+    });
+
+    test("el Service Worker nuevo no se activa por la fuerza durante su instalación", async ({ page }) => {
+        await page.goto("/");
+        const [serviceWorker, app] = await Promise.all([
+            page.evaluate(() => fetch("./service-worker.js").then(response => response.text())),
+            page.evaluate(() => fetch("./js/app.js").then(response => response.text()))
+        ]);
+        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v478";');
+        expect(serviceWorker).not.toContain('.then(() => self.skipWaiting())');
+        expect(app).toContain('document.addEventListener("visibilitychange"');
+        expect(app).toContain('window.addEventListener("pageshow"');
+        expect(app).toContain("INTERVALO_COMPROBACION_PWA");
+        expect(app).toContain("new MutationObserver");
+        expect(app).toContain("registroServiceWorkerActual?.waiting");
     });
 
     test("el header sincroniza el scroll restaurado sin animar la carga inicial", async ({ page }) => {
