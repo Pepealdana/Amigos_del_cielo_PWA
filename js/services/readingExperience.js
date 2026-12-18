@@ -146,49 +146,6 @@
         return button;
     }
 
-    function addReaderToolbar(reading) {
-        const home = document.querySelector("#view .home");
-        if (!home) return;
-
-        if (home.querySelector("[data-adc-reader-toolbar]")) return;
-
-        const wrapper = document.createElement("div");
-        wrapper.dataset.adcReaderToolbar = "true";
-
-        const toolbar = document.createElement("section");
-        toolbar.className = "adc-reader-toolbar";
-        toolbar.setAttribute("aria-label", "Herramientas de lectura");
-
-        const main = document.createElement("div");
-        main.className = "adc-reader-toolbar-main";
-
-        const label = document.createElement("span");
-        label.className = "adc-reader-toolbar-label";
-        label.textContent = "Lectura";
-
-        const actions = document.createElement("div");
-        actions.className = "adc-reader-toolbar-actions";
-        actions.append(
-            createReaderButton(
-                "focus",
-                preferences.prayerMode ? "Salir del modo oración" : "Modo oración",
-                preferences.prayerMode ? "Salir del modo oración" : "Activar modo oración",
-                preferences.prayerMode
-            ),
-            createReaderButton("smaller", "A−", "Reducir tamaño del texto"),
-            createReaderButton("larger", "A+", "Aumentar tamaño del texto")
-        );
-
-        main.append(label, actions);
-
-        toolbar.append(main);
-        wrapper.appendChild(toolbar);
-        home.insertBefore(wrapper, home.firstChild);
-
-        rememberReading(reading);
-        applyPreferences();
-    }
-
     function createSettingsRow(title, description, action, buttonText, pressed) {
         const row = document.createElement("div");
         row.className = "adc-settings-row";
@@ -218,9 +175,45 @@
 
         panel.dataset.adcReadingSettings = "true";
 
+        const scaleRow = document.createElement("div");
+        scaleRow.className = "adc-settings-row adc-reading-scale-row";
+
+        const scaleCopy = document.createElement("div");
+        const scaleHeading = document.createElement("strong");
+        scaleHeading.textContent = "Tamaño de letra de las novenas";
+        const scaleHelp = document.createElement("small");
+        scaleHelp.textContent = "Ajusta el texto de las lecturas y oraciones. Se guarda en este dispositivo.";
+        scaleCopy.append(scaleHeading, scaleHelp);
+
+        const scaleControls = document.createElement("div");
+        scaleControls.className = "adc-reading-scale-controls";
+        scaleControls.setAttribute("aria-label", "Tamaño de letra de las novenas");
+
+        const smaller = document.createElement("button");
+        smaller.type = "button";
+        smaller.dataset.adcSetting = "smaller";
+        smaller.setAttribute("aria-label", "Reducir tamaño de letra");
+        smaller.textContent = "A−";
+        smaller.disabled = preferences.scale <= 0.9;
+
+        const scaleValue = document.createElement("output");
+        scaleValue.className = "adc-reading-scale-value";
+        scaleValue.setAttribute("aria-live", "polite");
+        scaleValue.textContent = Math.round(preferences.scale * 100) + "%";
+
+        const larger = document.createElement("button");
+        larger.type = "button";
+        larger.dataset.adcSetting = "larger";
+        larger.setAttribute("aria-label", "Aumentar tamaño de letra");
+        larger.textContent = "A+";
+        larger.disabled = preferences.scale >= 1.25;
+
+        scaleControls.append(smaller, scaleValue, larger);
+        scaleRow.append(scaleCopy, scaleControls);
+
         const focusRow = createSettingsRow(
             "Modo oración",
-            "Reduce las distracciones mientras lees una novena.",
+            "Oculta los elementos de navegación durante la lectura para favorecer la concentración.",
             "focus",
             preferences.prayerMode ? "Activado" : "Desactivado",
             preferences.prayerMode
@@ -233,7 +226,7 @@
         reset.dataset.adcSetting = "reset";
         reset.textContent = "Restablecer preferencias de lectura";
 
-        panel.append(focusRow, reset);
+        panel.append(scaleRow, focusRow, reset);
     }
 
     function addRecentReading() {
@@ -277,10 +270,9 @@
     function refreshView() {
         const reading = routeReading();
         if (reading) {
-            addReaderToolbar(reading);
-            // La vista puede terminar de renderizarse o incorporar contenido
-            // después de crear la barra. Reaplicar preferencias garantiza
-            // que todo texto nuevo reciba el tamaño seleccionado.
+            rememberReading(reading);
+            // Las preferencias se administran desde Configuración; la novena
+            // queda libre de controles que interrumpan la lectura.
             applyPreferences();
         } else {
             addSettingsPanel();
@@ -307,8 +299,7 @@
         preferences.scale = Math.min(1.25, Math.max(0.9, Math.round((preferences.scale + delta) * 100) / 100));
         persist();
         applyPreferences();
-        const help = document.querySelector(".adc-reader-help");
-        if (help) help.textContent = "Tamaño de lectura: " + Math.round(preferences.scale * 100) + "% · Se guarda en este dispositivo.";
+        updateSettingsButtons();
     }
 
     function updateSettingsButtons() {
@@ -317,6 +308,12 @@
             focus.textContent = preferences.prayerMode ? "Activado" : "Desactivado";
             focus.setAttribute("aria-pressed", String(preferences.prayerMode));
         }
+        const value = document.querySelector(".adc-reading-scale-value");
+        if (value) value.textContent = Math.round(preferences.scale * 100) + "%";
+        const smaller = document.querySelector('[data-adc-setting="smaller"]');
+        const larger = document.querySelector('[data-adc-setting="larger"]');
+        if (smaller) smaller.disabled = preferences.scale <= 0.9;
+        if (larger) larger.disabled = preferences.scale >= 1.25;
     }
 
     document.addEventListener("click", event => {
@@ -333,6 +330,8 @@
         if (settingAction) {
             const action = settingAction.dataset.adcSetting;
             if (action === "focus") toggleFocus();
+            if (action === "smaller") changeScale(-0.05);
+            if (action === "larger") changeScale(0.05);
             if (action === "reset") {
                 preferences.scale = 1;
                 preferences.prayerMode = false;
