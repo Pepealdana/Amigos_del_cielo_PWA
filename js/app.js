@@ -2621,6 +2621,8 @@ function continuarNovena(id) {
 let registroServiceWorkerActual = null;
 let comprobacionActualizacionEnCurso = false;
 let recargaPorActualizacionPendiente = false;
+let controladorInicialEstablecido = Boolean(navigator.serviceWorker?.controller);
+let cambioControladorPendientePWA = false;
 
 const INTERVALO_COMPROBACION_PWA = 15 * 60 * 1000;
 
@@ -2649,6 +2651,18 @@ function puedeAplicarActualizacionPWA() {
         )
     ) return false;
 
+    return true;
+}
+
+function recargarTrasCambioControladorSiEsSeguroPWA() {
+    if (
+        !cambioControladorPendientePWA ||
+        !puedeAplicarActualizacionPWA() ||
+        recargaPorActualizacionPendiente
+    ) return false;
+
+    recargaPorActualizacionPendiente = true;
+    window.location.reload();
     return true;
 }
 
@@ -2708,9 +2722,17 @@ document.addEventListener("DOMContentLoaded", () => {
     // debe detectar cuando una actualización solicitada toma el control.
     // La primera activación no recarga porque la bandera sigue en false.
     navigator.serviceWorker.addEventListener("controllerchange", () => {
-        if (recargaPorActualizacionPendiente) {
-            window.location.reload();
+        // La primera toma de control no requiere recarga: la página ya cargó
+        // con el App Shell compatible con ese primer Service Worker.
+        if (!controladorInicialEstablecido) {
+            controladorInicialEstablecido = true;
+            return;
         }
+
+        // Otra pestaña puede activar el trabajador mientras esta sigue leyendo.
+        // Conservamos el cambio y recargamos solo cuando esta pestaña esté segura.
+        cambioControladorPendientePWA = true;
+        recargarTrasCambioControladorSiEsSeguroPWA();
     });
 
     navigator.serviceWorker
@@ -2743,6 +2765,7 @@ document.addEventListener("DOMContentLoaded", () => {
             if (vistaPrincipal && "MutationObserver" in window) {
                 const observadorDeNavegacion = new MutationObserver(() => {
                     if (puedeAplicarActualizacionPWA()) {
+                        recargarTrasCambioControladorSiEsSeguroPWA();
                         activarActualizacionPendientePWA();
                     }
                 });
