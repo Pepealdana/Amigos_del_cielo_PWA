@@ -14,8 +14,8 @@ function renderConfiguracion() {
                     <div><h3 id="settings-reading-title">Lectura</h3><p>Personaliza la comodidad con la que lees y haces oración.</p></div>
                 </div>
                 <div class="settings-control-group text-size-panel">
-                    <h4>Tamaño del texto</h4>
-                    <p>Ajusta el tamaño de los textos de la aplicación según tu comodidad de lectura.</p>
+                    <h4>Tamaño de la interfaz</h4>
+                    <p>Elige cómo se muestran los textos y controles generales de la aplicación.</p>
                     <div class="text-size-options" role="group" aria-label="Tamaño del texto">
                         <button class="btn btn-text-size ${state.configuracion?.tamanoTexto === "pequeno" ? "active" : ""}" type="button" data-action="text-size" data-size="pequeno" aria-pressed="${state.configuracion?.tamanoTexto === "pequeno" ? "true" : "false"}">Pequeño</button>
                         <button class="btn btn-text-size ${state.configuracion?.tamanoTexto === "normal" ? "active" : ""}" type="button" data-action="text-size" data-size="normal" aria-pressed="${state.configuracion?.tamanoTexto === "normal" ? "true" : "false"}">Normal</button>
