@@ -71,8 +71,11 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v478";');
     });
 
-    test("registra controllerchange aunque la página comience sin controlador", async ({ page }) => {
+    test("registra controllerchange desde la primera visita sin recargar por la activación inicial", async ({ page }) => {
         await page.addInitScript(() => {
+            const loads = Number(sessionStorage.getItem("adc-document-loads") || "0") + 1;
+            sessionStorage.setItem("adc-document-loads", String(loads));
+
             const addEventListenerOriginal = EventTarget.prototype.addEventListener;
             EventTarget.prototype.addEventListener = function (type, listener, options) {
                 if (
@@ -83,6 +86,13 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
                         registered: true,
                         startedWithoutController: navigator.serviceWorker.controller === null
                     };
+
+                    const listenerObserved = function (event) {
+                        window.__adcControllerChangeEventCount =
+                            (window.__adcControllerChangeEventCount || 0) + 1;
+                        return listener.call(this, event);
+                    };
+                    return addEventListenerOriginal.call(this, type, listenerObserved, options);
                 }
                 return addEventListenerOriginal.call(this, type, listener, options);
             };
@@ -100,6 +110,14 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
             registered: true,
             startedWithoutController: true
         });
+
+        // La primera activación debe reclamar la página, pero no forzar una recarga.
+        await expect.poll(() => page.evaluate(
+            () => window.__adcControllerChangeEventCount || 0
+        )).toBeGreaterThan(0);
+        await expect.poll(() => page.evaluate(
+            () => Number(sessionStorage.getItem("adc-document-loads") || "0")
+        )).toBe(1);
     });
 
     test("las actualizaciones PWA esperan a que la persona salga de una lectura u oración", async ({ page }) => {
