@@ -1196,7 +1196,7 @@ test.describe("Santo Rosario: recorrido único", () => {
         await page.goto("/?ruta=rosario");
         await expect(page.getByRole("heading", { name: "Santo Rosario" })).toBeVisible();
         await expect(page.locator(".rosario-hero-image")).toBeVisible();
-        await expect(page.locator(".rosario-hero-image")).toHaveAttribute("src", /amanecer-camino\.png/);
+        await expect(page.locator(".rosario-hero-image")).toHaveAttribute("src", /santo-rosario-banner\.png/);
         await expect(page.locator("[data-rosario-mode]")).toHaveCount(0);
         await page.locator('[data-group="gozosos"] summary').click();
         await page.locator('[data-open-mystery="gozosos"][data-index="0"]').click();
