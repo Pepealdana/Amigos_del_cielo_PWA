@@ -48,7 +48,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         for (const asset of [
             "js/render/novena/componentes.js?v=447",
             "js/render/novena/portada.js?v=447",
-            "js/render/novena/dia.js?v=393",
+            "js/render/novena/dia.js?v=394",
             "js/render/novena/historia.js?v=446"
         ]) {
             expect(scripts.some(script => script.endsWith("/" + asset))).toBe(true);
@@ -61,14 +61,14 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         const navigationStylesheet = "css/32-navegacion-inferior-editorial.css?v=1";
         expect(styles.some(style => style.endsWith("/" + navigationStylesheet))).toBe(true);
         expect(serviceWorker).toContain('"./' + navigationStylesheet + '"');
-        const readingStylesheet = "css/09-experiencia-oracion.css?v=6";
+        const readingStylesheet = "css/09-experiencia-oracion.css?v=7";
         expect(styles.some(style => style.endsWith("/" + readingStylesheet))).toBe(true);
         expect(serviceWorker).toContain('"./' + readingStylesheet + '"');
         const libraryStylesheet = "css/33-biblioteca-identidad-editorial.css?v=1";
         expect(styles.some(style => style.endsWith("/" + libraryStylesheet))).toBe(true);
         expect(serviceWorker).toContain('"./' + libraryStylesheet + '"');
         expect(serviceWorker).toContain("./css/36-inspiracion-pulido-final.css?v=2");
-        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v474";');
+        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v475";');
     });
 
     test("el header sincroniza el scroll restaurado sin animar la carga inicial", async ({ page }) => {
