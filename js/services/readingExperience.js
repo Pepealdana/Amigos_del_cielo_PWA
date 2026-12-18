@@ -63,7 +63,22 @@
     function applyPreferences() {
         const body = document.body;
         if (!body) return;
-        body.classList.toggle("adc-prayer-mode", Boolean(preferences.prayerMode && routeReading()));
+        const prayerActive = Boolean(preferences.prayerMode && routeReading());
+        body.classList.toggle("adc-prayer-mode", prayerActive);
+
+        // La navegación se oculta en modo oración, pero siempre debe existir
+        // una salida accesible aunque la preferencia haya quedado guardada.
+        let exitButton = document.querySelector("[data-adc-prayer-exit]");
+        if (prayerActive && !exitButton) {
+            exitButton = document.createElement("button");
+            exitButton.type = "button";
+            exitButton.dataset.adcPrayerExit = "true";
+            exitButton.textContent = "Salir del modo oración";
+            exitButton.setAttribute("aria-label", "Salir del modo oración y mostrar los menús");
+            document.body.append(exitButton);
+        } else if (!prayerActive && exitButton) {
+            exitButton.remove();
+        }
 
         // Escala todos los contenedores semánticos de cada texto, no solo
         // el nodo más profundo. En algunas novenas el párrafo contiene spans,
@@ -271,6 +286,14 @@
     }
 
     document.addEventListener("click", event => {
+        if (event.target.closest("[data-adc-prayer-exit]")) {
+            preferences.prayerMode = false;
+            persist();
+            applyPreferences();
+            updateSettingsButtons();
+            return;
+        }
+
         const readerAction = event.target.closest("[data-adc-reader]");
         if (readerAction) {
             const action = readerAction.dataset.adcReader;
