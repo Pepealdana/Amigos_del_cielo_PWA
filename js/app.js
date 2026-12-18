@@ -1021,6 +1021,7 @@ function iniciarNovena() {
         : obtenerDiaInicialPorCalendario(state.novenaActual) || 1;
 
     if (!iniciarProgresoNovena(novenaId, diaInicial)) {
+        mostrarConfirmacionAccion("No se pudo guardar el progreso. Revisa el espacio disponible en el dispositivo.");
         return;
     }
 
@@ -1039,6 +1040,7 @@ function marcarDiaActualComoRezado() {
     );
 
     if (!resultado.ok) {
+        mostrarConfirmacionAccion("No se pudo guardar este día. Tu progreso anterior se ha conservado.");
         return;
     }
 
@@ -1108,7 +1110,10 @@ function reiniciarYComenzarNovena(id) {
         return;
     }
 
-    reiniciarNovena(id);
+    if (!reiniciarNovena(id)) {
+        mostrarConfirmacionAccion("No se pudo reiniciar la novena. Tu progreso anterior se ha conservado.");
+        return;
+    }
 
     abrirNovena(id).then(() => {
 
@@ -1150,10 +1155,12 @@ function confirmarPausaNovena(id) {
     if (!id) return;
 
     const pausada = pausarNovena(id);
-    cerrarModal();
 
     if (pausada) {
+        cerrarModal();
         mostrarInicio();
+    } else {
+        mostrarConfirmacionAccion("No se pudo guardar la pausa. Inténtalo de nuevo.");
     }
 }
 
@@ -2018,8 +2025,11 @@ function manejarClicksPWA(evento) {
         }
 
         if (tipo === "resume-novena" && id) {
-            reanudarNovena(id);
-            continuarNovena(id);
+            if (reanudarNovena(id)) {
+                continuarNovena(id);
+            } else {
+                mostrarConfirmacionAccion("No se pudo guardar la reanudación. Inténtalo de nuevo.");
+            }
             return;
         }
 
@@ -2034,7 +2044,10 @@ function manejarClicksPWA(evento) {
         }
 
         if (tipo === "favorite-novena" && id) {
-            alternarFavorita(id);
+            if (!alternarFavorita(id)) {
+                mostrarConfirmacionAccion("No se pudo guardar el cambio de favoritos. Revisa el almacenamiento del dispositivo.");
+                return;
+            }
             mostrarPortadaNovena();
             mostrarConfirmacionAccion(
                 esFavorita(id)
@@ -2607,6 +2620,7 @@ function continuarNovena(id) {
                 : (obtenerDiaInicialPorCalendario(state.novenaActual) || 1);
 
             if (!iniciarProgresoNovena(novenaId, dia)) {
+                mostrarConfirmacionAccion("No se pudo guardar el progreso. Revisa el espacio disponible en el dispositivo.");
                 return;
             }
 
