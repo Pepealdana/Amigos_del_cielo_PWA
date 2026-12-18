@@ -52,6 +52,20 @@ test.describe("Navegación móvil modernizada", () => {
     await expect(santos).toHaveAttribute("aria-current", "page");
     await expect(page.locator("#menu-toggle-novenas")).toHaveAttribute("aria-expanded", "true");
     await expect(page.locator("#menu-santos")).toHaveClass(/is-current/);
+
+    await page.evaluate(() => router.ir("historia", {
+      novenaId: state.novenaActual.id
+    }));
+    await expect.poll(() => new URL(page.url()).searchParams.get("ruta")).toBe("historia");
+
+    await page.goBack();
+    await expect.poll(() => new URL(page.url()).searchParams.get("ruta")).toBe("portada");
+    await expect(santos).toHaveAttribute("aria-current", "page");
+
+    await page.goForward();
+    await expect.poll(() => new URL(page.url()).searchParams.get("ruta")).toBe("historia");
+    await expect(santos).toHaveAttribute("aria-current", "page");
+    await expect(page.locator("#menu-santos")).toHaveClass(/is-current/);
   });
 
   test("las vistas de novena usan Biblioteca como origen seguro cuando no hay contexto", async ({ page }) => {
