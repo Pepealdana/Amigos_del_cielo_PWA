@@ -281,7 +281,8 @@ test.describe("Inspiración — explorador sin parpadeo", () => {
             } else {
                 await expect(results.locator(".library-discover-empty")).toBeVisible();
             }
-            expect(await results.evaluate(node => ({
+            const resultsContainer = page.locator("#inspiracion-explorer-content .library-explorer-results");
+            expect(await resultsContainer.evaluate(node => ({
                 immediatelyAfterSelectedOption: node.previousElementSibling?.matches(".library-discover-option") &&
                     Boolean(node.previousElementSibling.querySelector('.library-discover-chip[aria-pressed="true"]')),
                 insideOptionsList: Boolean(node.parentElement?.matches(".library-discover-chips"))
