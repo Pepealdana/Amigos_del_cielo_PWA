@@ -13,7 +13,6 @@
     };
 
     let preferences = readPreferences();
-    let observer = null;
 
     function readPreferences() {
         try {
@@ -80,55 +79,10 @@
             exitButton.remove();
         }
 
-        // Escala todos los contenedores semánticos de cada texto, no solo
-        // el nodo más profundo. En algunas novenas el párrafo contiene spans,
-        // strong o enlaces con estilos propios; escalar únicamente esos hijos
-        // deja intacto el tamaño calculado del párrafo y rompe la lectura.
-        // Primero capturamos todos los tamaños base y después aplicamos el factor,
-        // evitando que los ancestros ya escalados alteren la medida de sus hijos.
-        const readingRoot = document.querySelector("#view .novena-day-page");
-        if (readingRoot) {
-            const walker = document.createTreeWalker(readingRoot, NodeFilter.SHOW_TEXT);
-            const textElements = new Set();
-            while (walker.nextNode()) {
-                const node = walker.currentNode;
-                if (!node.nodeValue.trim()) continue;
-                let element = node.parentElement;
-                if (!element || element.closest("button, nav, .adc-reader-toolbar, .novena-identity, script, style, svg")) continue;
-                while (element && element !== readingRoot) {
-                    // La identidad editorial (nombre, fecha y retrato) ya recibe
-                    // --text-scale desde los estilos globales. No debe recibir
-                    // una segunda escala del lector, pues alteraría la jerarquía
-                    // entre portada, historia y día.
-                    if (element.closest(".novena-identity")) break;
-                    textElements.add(element);
-                    element = element.parentElement;
-                }
-            }
-            const baseSizes = new Map();
-            textElements.forEach(element => {
-                if (!element.dataset.adcReadingBaseFontSize) {
-                    const baseSize = getComputedStyle(element).fontSize;
-                    if (baseSize) element.dataset.adcReadingBaseFontSize = baseSize;
-                }
-                const pixels = Number.parseFloat(element.dataset.adcReadingBaseFontSize || "");
-                if (Number.isFinite(pixels)) baseSizes.set(element, pixels);
-            });
-            const selectedScale = Number.parseFloat(
-                getComputedStyle(document.documentElement).getPropertyValue("--text-scale")
-            );
-            const readingScale = Number.isFinite(selectedScale) ? selectedScale : 1;
-            baseSizes.forEach((pixels, element) => {
-                // Varios estilos editoriales fijan tamaños con !important.
-                // Aplicamos la escala global a los textos del cuerpo que la
-                // necesitan, conservando el tamaño base de cada nodo.
-                element.style.setProperty(
-                    "font-size",
-                    (pixels * readingScale) + "px",
-                    "important"
-                );
-            });
-        }
+        // El tamaño del texto tiene una única fuente de verdad: --text-scale,
+        // aplicada en la raíz del documento. Las novenas usan unidades relativas
+        // (rem/em), por lo que no necesitan mutaciones ni estilos inline.
+
     }
 
     function routeReading() {
@@ -342,8 +296,8 @@
         refreshView();
         const view = document.getElementById("view");
         if (!view || !("MutationObserver" in window)) return;
-        observer = new MutationObserver(() => refreshView());
-        observer.observe(view, { childList: true, subtree: true });
+        const viewObserver = new MutationObserver(() => refreshView());
+        viewObserver.observe(view, { childList: true, subtree: true });
         window.addEventListener("popstate", refreshView);
     }
 
