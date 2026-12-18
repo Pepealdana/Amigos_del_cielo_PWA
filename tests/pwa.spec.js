@@ -65,7 +65,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         expect(styles.some(style => style.endsWith("/" + libraryStylesheet))).toBe(true);
         expect(serviceWorker).toContain('"./' + libraryStylesheet + '"');
         expect(serviceWorker).toContain("./css/36-inspiracion-pulido-final.css?v=2");
-        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v469";');
+        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v472";');
     });
 
     test("el header sincroniza el scroll restaurado sin animar la carga inicial", async ({ page }) => {
@@ -924,38 +924,29 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         await expect(page.locator(".novena-day-navigation")).toBeVisible();
     });
 
-    test("los controles de Configuración escalan títulos y texto de todos los apartados del día", async ({ page }) => {
+    test("Pequeño, Normal y Grande escalan títulos y texto de todos los apartados del día", async ({ page }) => {
         await page.goto("/?ruta=dia&novena=san-jose&dia=1");
         const title = page.locator(".novena-day-page h3").first();
         const paragraph = page.locator(".novena-day-page p").filter({ hasText: /.+/ }).first();
         await expect(title).toBeVisible();
         await expect(paragraph).toBeVisible();
-        const before = await page.evaluate(() => ({
-            title: getComputedStyle(document.querySelector(".novena-day-page h3")).fontSize,
-            paragraph: getComputedStyle([...document.querySelectorAll(".novena-day-page p")].find(el => el.textContent.trim())).fontSize
-        }));
 
         await page.goto("/?ruta=configuracion");
-        const settings = page.locator("[data-adc-reading-settings]");
-        await settings.getByRole("button", { name: "Aumentar tamaño de letra" }).click();
-        await expect(settings.locator(".adc-reading-scale-value")).toHaveText("105%");
+        const settings = page.locator(".settings-reading-panel");
+        await settings.locator('[data-action="text-size"][data-size="grande"]').click();
+        await expect(page.locator("html")).toHaveAttribute("data-text-size", "grande");
 
         await page.goto("/?ruta=dia&novena=san-jose&dia=1");
-        await expect.poll(() => title.evaluate(el => getComputedStyle(el).fontSize)).not.toBe(before.title);
-        await expect.poll(() => paragraph.evaluate(el => getComputedStyle(el).fontSize)).not.toBe(before.paragraph);
-        const larger = await page.evaluate(() => ({
-            title: parseFloat(getComputedStyle(document.querySelector(".novena-day-page h3")).fontSize),
-            paragraph: parseFloat(getComputedStyle([...document.querySelectorAll(".novena-day-page p")].find(el => el.textContent.trim())).fontSize)
-        }));
-        expect(larger.title).toBeGreaterThan(parseFloat(before.title));
-        expect(larger.paragraph).toBeGreaterThan(parseFloat(before.paragraph));
+        const largeSize = await paragraph.evaluate(node => parseFloat(getComputedStyle(node).fontSize));
+        await expect.poll(() => title.evaluate(node => parseFloat(getComputedStyle(node).fontSize))).toBeGreaterThan(0);
+        expect(largeSize).toBeGreaterThan(0);
 
         await page.goto("/?ruta=configuracion");
-        await page.locator('[data-adc-setting="smaller"]').click();
-        await expect(page.locator(".adc-reading-scale-value")).toHaveText("100%");
+        await page.locator('[data-action="text-size"][data-size="pequeno"]').click();
+        await expect(page.locator("html")).toHaveAttribute("data-text-size", "pequeno");
         await page.goto("/?ruta=dia&novena=san-jose&dia=1");
-        await expect.poll(() => title.evaluate(el => getComputedStyle(el).fontSize)).toBe(before.title);
-        await expect.poll(() => paragraph.evaluate(el => getComputedStyle(el).fontSize)).toBe(before.paragraph);
+        const smallSize = await paragraph.evaluate(node => parseFloat(getComputedStyle(node).fontSize));
+        expect(smallSize).toBeLessThan(largeSize);
     });
 
     test("la identidad de la novena mantiene la misma jerarquía en portada, historia y día", async ({ page }) => {

@@ -2,10 +2,6 @@
    V1.8 — EXPERIENCIA DE LECTURA Y ORACIÓN
 ========================================== */
 
-:root {
-    --adc-reading-scale: 1;
-}
-
 .adc-reader-toolbar {
     position: sticky;
     top: .5rem;
@@ -293,62 +289,29 @@ body.dark.adc-prayer-mode #view .home h3 {
     }
 }
 
-/* Controles de lectura administrados desde Configuración. */
-.adc-reading-scale-row {
-    align-items: center;
-}
 
-.adc-reading-scale-controls {
-    display: flex;
-    align-items: center;
-    gap: .55rem;
-    flex: 0 0 auto;
-}
-
-.adc-reading-scale-controls button {
-    min-width: 44px;
+/* Salida persistente: nunca bloquear la navegación si el modo oración
+   quedó activado al cerrar o actualizar la aplicación. */
+button[data-adc-prayer-exit] {
+    position: fixed;
+    right: max(1rem, env(safe-area-inset-right));
+    bottom: max(1rem, env(safe-area-inset-bottom));
+    z-index: 10000;
     min-height: 44px;
-    padding: .5rem .7rem;
-    border: 1px solid var(--border-subtle, #d8e0e8);
-    border-radius: 12px;
-    background: var(--color-surface, #fff);
-    color: var(--color-primary, #2C4A6B);
+    padding: .7rem 1rem;
+    border: 1px solid #2C4A6B;
+    border-radius: 999px;
+    background: #2C4A6B;
+    color: #fff;
+    box-shadow: 0 4px 18px rgba(20, 38, 58, .28);
     font: inherit;
-    font-weight: 800;
+    font-size: .88rem;
+    font-weight: 700;
     cursor: pointer;
+    touch-action: manipulation;
 }
-
-.adc-reading-scale-controls button:disabled {
-    opacity: .42;
-    cursor: not-allowed;
+body.dark button[data-adc-prayer-exit] {
+    border-color: #a9c9e1;
+    background: #a9c9e1;
+    color: #172b3d;
 }
-
-.adc-reading-scale-value {
-    min-width: 3.5rem;
-    color: var(--color-primary, #2C4A6B);
-    font-weight: 800;
-    text-align: center;
-    font-variant-numeric: tabular-nums;
-}
-
-body.dark .adc-reading-scale-controls button {
-    background: #263444;
-    color: #d9e8f5;
-    border-color: rgba(169, 201, 225, .28);
-}
-
-body.dark .adc-reading-scale-value {
-    color: #d9e8f5;
-}
-
-@media (max-width: 520px) {
-    .adc-reading-scale-row {
-        align-items: flex-start;
-        flex-direction: column;
-    }
-
-    .adc-reading-scale-controls {
-        align-self: flex-end;
-    }
-}
-

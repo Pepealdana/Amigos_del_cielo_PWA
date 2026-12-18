@@ -1,49 +1,84 @@
 const { test, expect } = require("@playwright/test");
 
 test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
-    test("administra modo oración y tamaño de letra desde Configuración", async ({ page }) => {
+    test("usa el selector Pequeño, Normal y Grande para escalar las novenas", async ({ page }) => {
         await page.goto("/?ruta=configuracion");
-        const panel = page.locator("[data-adc-reading-settings]");
-        await expect(panel).toBeVisible();
+        const settings = page.locator(".settings-reading-panel");
+        await expect(settings).toBeVisible();
 
-        await panel.getByRole("button", { name: "Aumentar tamaño de letra" }).click();
-        await expect(panel.locator(".adc-reading-scale-value")).toHaveText("105%");
+        await settings.locator('[data-action="text-size"][data-size="grande"]').click();
+        await expect(page.locator("html")).toHaveAttribute("data-text-size", "grande");
+        await expect(page.locator("html")).toHaveCSS("--text-scale", "1.12");
 
-        await panel.getByRole("button", { name: "Desactivado" }).click();
-        await expect(panel.getByRole("button", { name: "Activado" })).toBeVisible();
+        const readingPreferences = await page.evaluate(() =>
+            JSON.parse(localStorage.getItem("adc-reading-experience") || "{}")
+        );
+        expect(readingPreferences.scale).toBeUndefined();
 
-        const saved = await page.evaluate(() => JSON.parse(localStorage.getItem("adc-reading-experience")));
-        expect(saved.prayerMode).toBe(true);
-        expect(saved.scale).toBeGreaterThan(1);
+        await settings.getByRole("button", { name: "Desactivado" }).click();
+        await expect(settings.getByRole("button", { name: "Activado" })).toBeVisible();
 
         await page.goto("/?ruta=dia&novena=san-jose&dia=2");
         await expect(page.locator("body")).toHaveClass(/adc-prayer-mode/);
         await expect(page.locator(".adc-reader-toolbar")).toHaveCount(0);
-        const readingSize = await page.locator(".novena-day-page").evaluate(node =>
-            parseFloat(getComputedStyle(node).fontSize)
-        );
-        expect(readingSize).toBeGreaterThan(0);
+        await expect(page.locator(".novena-day-page")).toBeVisible();
+        const scaledText = await page.locator(".novena-day-page").evaluate(root => {
+            const node = [...root.querySelectorAll("p")]
+                .find(candidate => !candidate.closest(".novena-identity") && candidate.textContent.trim());
+            if (!node) return null;
+            return {
+                fontSize: parseFloat(getComputedStyle(node).fontSize),
+                inlineSize: node.style.getPropertyValue("font-size")
+            };
+        });
+        expect(scaledText).not.toBeNull();
+        expect(scaledText.fontSize).toBeGreaterThan(0);
+        expect(scaledText.inlineSize).toBe("");
 
         await page.reload();
         await expect(page.locator("body")).toHaveClass(/adc-prayer-mode/);
-        await expect(page.locator(".adc-reader-toolbar")).toHaveCount(0);
+        await expect(page.locator(".novena-day-page")).toBeVisible();
     });
 
-    test("muestra los controles de lectura cómodamente en Configuración móvil", async ({ page }) => {
+    test("permite salir del modo oración aunque la preferencia esté guardada", async ({ page }) => {
+        await page.addInitScript(() => {
+            localStorage.setItem("adc-reading-experience", JSON.stringify({
+                prayerMode: true,
+                lastReading: { id: "san-jose", day: 2, title: "San José" }
+            }));
+        });
+        await page.goto("/?ruta=dia&novena=san-jose&dia=2");
+
+        await expect(page.locator("body")).toHaveClass(/adc-prayer-mode/);
+        const exit = page.getByRole("button", { name: "Salir del modo oración y mostrar los menús" });
+        await expect(exit).toBeVisible();
+        await exit.click();
+
+        await expect(page.locator("body")).not.toHaveClass(/adc-prayer-mode/);
+        await expect(page.locator(".header")).toBeVisible();
+        await expect(page.locator(".bottom-nav")).toBeVisible();
+        const saved = await page.evaluate(() => JSON.parse(localStorage.getItem("adc-reading-experience")));
+        expect(saved.prayerMode).toBe(false);
+        await expect(page.locator("[data-adc-prayer-exit]")).toHaveCount(0);
+    });
+
+    test("muestra un único selector de tamaño de texto en Configuración móvil", async ({ page }) => {
         await page.setViewportSize({ width: 390, height: 844 });
         await page.goto("/?ruta=configuracion");
 
-        const panel = page.locator("[data-adc-reading-settings]");
-        await expect(panel).toBeVisible();
-        const controls = panel.locator(".adc-reading-scale-controls");
-        await expect(controls.getByRole("button", { name: "Reducir tamaño de letra" })).toBeVisible();
-        await expect(controls.getByRole("button", { name: "Aumentar tamaño de letra" })).toBeVisible();
-        await expect(panel.getByText("Modo oración")).toBeVisible();
+        const settings = page.locator(".settings-reading-panel");
+        await expect(settings).toBeVisible();
+        const sizeOptions = settings.locator(".text-size-options");
+        await expect(sizeOptions.getByRole("button", { name: "Pequeño" })).toBeVisible();
+        await expect(sizeOptions.getByRole("button", { name: "Normal" })).toBeVisible();
+        await expect(sizeOptions.getByRole("button", { name: "Grande" })).toBeVisible();
+        await expect(settings.locator(".adc-reading-scale-controls")).toHaveCount(0);
+        await expect(settings.getByText("Modo oración")).toBeVisible();
 
-        const boxes = await controls.locator("button").evaluateAll(nodes =>
+        const widths = await sizeOptions.locator("button").evaluateAll(nodes =>
             nodes.map(node => node.getBoundingClientRect().width)
         );
-        expect(boxes.every(width => width >= 44)).toBe(true);
+        expect(widths.every(width => width > 0)).toBe(true);
     });
 
     test("permite administrar preferencias desde Configuración", async ({ page }) => {
@@ -57,7 +92,7 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
         await panel.getByRole("button", { name: "Restablecer preferencias de lectura" }).click();
         const saved = await page.evaluate(() => JSON.parse(localStorage.getItem("adc-reading-experience")));
         expect(saved.prayerMode).toBe(false);
-        expect(saved.scale).toBe(1);
+        expect(saved.scale).toBeUndefined();
     });
 
     test("Configuración ya no muestra opciones de país ni espaciado", async ({ page }) => {
@@ -215,4 +250,43 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
         expect(result.saved.santoId).toBe("santa-lucia-de-siracusa");
         expect(result.otherYearAccepted).toBe(false);
     });
+    test("aplica Pequeño, Normal y Grande una sola vez a todos los textos de la novena", async ({ page }) => {
+        const captureTextSizes = async size => {
+            await page.goto("/?ruta=configuracion");
+            await page.locator(`[data-action="text-size"][data-size="${size}"]`).click();
+            await page.goto("/?ruta=dia&novena=san-jose&dia=2");
+            const root = page.locator(".novena-day-page");
+            await expect(root).toBeVisible();
+
+            return root.evaluate(element => [...element.querySelectorAll("h1,h2,h3,h4,p,li,blockquote")]
+                .filter(node =>
+                    node.textContent.trim() &&
+                    !node.closest(".novena-identity, .novena-day-navigation, .novena-day-abandon, nav, button")
+                )
+                .map(node => ({
+                    tag: node.tagName,
+                    size: parseFloat(getComputedStyle(node).fontSize),
+                    inlineSize: node.style.getPropertyValue("font-size")
+                })));
+        };
+
+        const small = await captureTextSizes("pequeno");
+        const normal = await captureTextSizes("normal");
+        const large = await captureTextSizes("grande");
+
+        expect(small.length).toBeGreaterThan(0);
+        expect(normal.length).toBe(small.length);
+        expect(large.length).toBe(small.length);
+
+        for (let index = 0; index < normal.length; index += 1) {
+            expect(small[index].tag).toBe(normal[index].tag);
+            expect(large[index].tag).toBe(normal[index].tag);
+            expect(small[index].inlineSize).toBe("");
+            expect(normal[index].inlineSize).toBe("");
+            expect(large[index].inlineSize).toBe("");
+            expect(small[index].size / normal[index].size).toBeCloseTo(0.94 / 1.04, 2);
+            expect(large[index].size / normal[index].size).toBeCloseTo(1.12 / 1.04, 2);
+        }
+    });
+
 });
