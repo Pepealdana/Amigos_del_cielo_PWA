@@ -9,7 +9,7 @@ self.addEventListener("message", event => {
    SERVICE WORKER
 ========================================== */
 
-const CACHE_NAME = "amigos-del-cielo-v476";
+const CACHE_NAME = "amigos-del-cielo-v477";
 
 const APP_SHELL = [
     "./",
@@ -233,7 +233,7 @@ const APP_SHELL = [
     "./js/render/home/participa.js",
     "./js/render/home/acerca.js",
     "./js/router.js",
-    "./js/app.js?v=344",
+    "./js/app.js?v=345",
     "./assets/branding/isotipo-amigos-del-cielo.webp?v=285",
     "./assets/images/santos/beata_clara_fey.webp",
     "./assets/images/santos/beata_chiara_luce_badano.webp",
