@@ -61,6 +61,9 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         const navigationStylesheet = "css/32-navegacion-inferior-editorial.css?v=1";
         expect(styles.some(style => style.endsWith("/" + navigationStylesheet))).toBe(true);
         expect(serviceWorker).toContain('"./' + navigationStylesheet + '"');
+        const readingStylesheet = "css/09-experiencia-oracion.css?v=6";
+        expect(styles.some(style => style.endsWith("/" + readingStylesheet))).toBe(true);
+        expect(serviceWorker).toContain('"./' + readingStylesheet + '"');
         const libraryStylesheet = "css/33-biblioteca-identidad-editorial.css?v=1";
         expect(styles.some(style => style.endsWith("/" + libraryStylesheet))).toBe(true);
         expect(serviceWorker).toContain('"./' + libraryStylesheet + '"');
@@ -1391,12 +1394,12 @@ test.describe("Biblioteca: seguimiento de novenas y próximas celebraciones", ()
 
         await page.getByRole("button", { name: "Marcar día como rezado" }).click();
 
-        await expect(page.getByRole("status")).toContainText("Día marcado como rezado.");
+        await expect(page.locator(".prayer-day-status[role=\"status\"]")).toContainText("Día marcado como rezado.");
         await expect(progress).toContainText("1 de 9 días rezados");
         await expect(meter).toHaveAttribute("value", "1");
 
         await page.reload();
-        await expect(page.getByRole("status")).toContainText("Este día ya está marcado como rezado.");
+        await expect(page.locator(".prayer-day-status[role=\"status\"]")).toContainText("Este día ya está marcado como rezado.");
         await expect(progress).toContainText("1 de 9 días rezados");
     });
 
