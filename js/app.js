@@ -657,7 +657,7 @@ function mantenerFocoEnContenedor(evento, contenedor, selector) {
     }
 }
 function mostrarConfirmacionAccion(mensaje) {
-    const indicador = document.getElementById("connection-status");
+    const indicador = document.getElementById("action-feedback");
     if (!indicador || !mensaje) return;
 
     indicador.textContent = mensaje;
