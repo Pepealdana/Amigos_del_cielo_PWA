@@ -317,6 +317,15 @@ body.dark button[data-adc-prayer-exit] {
 }
 
 
+/* Cambio breve entre días: discreto y sin animar cada bloque de oración. */
+#view .novena-day-page {
+    animation: novena-day-enter 140ms ease-out both;
+}
+@keyframes novena-day-enter {
+    from { opacity: .88; }
+    to { opacity: 1; }
+}
+
 /* Avance de oración: información compacta, sin gamificación ni movimiento. */
 #view .novena-reading-progress{
     display:grid;
