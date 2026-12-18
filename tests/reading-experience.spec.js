@@ -289,4 +289,42 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
         }
     });
 
+
+    test("cambiar de día lleva el foco al encabezado y comienza la lectura arriba", async ({ page }) => {
+        await page.goto("/?ruta=dia&novena=san-jose&dia=2");
+        const next = page.getByRole("button", { name: "Ir al día siguiente" });
+        await next.click();
+        await expect(page).toHaveURL(/[?&]dia=3(?:&|$)/);
+        const heading = page.locator("#novena-day-title");
+        await expect(heading).toBeFocused();
+        await expect(heading).toContainText(/Día|/);
+        const top = await heading.evaluate(element => element.getBoundingClientRect().top + window.scrollY);
+        expect(top).toBeLessThan(500);
+    });
+
+    test("el modo oración recupera la navegación al salir de la lectura", async ({ page }) => {
+        await page.addInitScript(() => {
+            localStorage.setItem("adc-reading-experience", JSON.stringify({ prayerMode: true }));
+        });
+        await page.goto("/?ruta=dia&novena=san-jose&dia=2");
+        await expect(page.locator("body")).toHaveClass(/adc-prayer-mode/);
+        await page.locator('[data-adc-prayer-exit]').click();
+        await expect(page.locator(".header")).toBeVisible();
+        await page.locator('.bottom-nav [data-route="inicio"]').click();
+        await expect(page.locator(".dashboard")).toBeVisible();
+        await expect(page.locator(".bottom-nav")).toBeVisible();
+        await expect(page.locator("body")).not.toHaveClass(/adc-prayer-mode/);
+    });
+
+    test("favoritos confirma el cambio y expone el estado del botón", async ({ page }) => {
+        await page.goto("/?ruta=portada&novena=san-jose");
+        const favorite = page.locator('[data-action="favorite-novena"]');
+        await expect(favorite).toBeVisible();
+        await favorite.click();
+        await expect(page.getByRole("status")).toContainText("Novena agregada a favoritas.");
+        await expect(page.locator('[data-action="favorite-novena"]')).toHaveAttribute("aria-pressed", "true");
+        await page.locator('[data-action="favorite-novena"]').click();
+        await expect(page.getByRole("status")).toContainText("Novena retirada de favoritas.");
+        await expect(page.locator('[data-action="favorite-novena"]')).toHaveAttribute("aria-pressed", "false");
+    });
 });
