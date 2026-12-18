@@ -2722,6 +2722,12 @@ document.addEventListener("DOMContentLoaded", () => {
     // debe detectar cuando una actualización solicitada toma el control.
     // La primera activación no recarga porque la bandera sigue en false.
     navigator.serviceWorker.addEventListener("controllerchange", () => {
+        // La activación solicitada por esta pestaña ya marcó la recarga como segura.
+        if (recargaPorActualizacionPendiente) {
+            window.location.reload();
+            return;
+        }
+
         // La primera toma de control no requiere recarga: la página ya cargó
         // con el App Shell compatible con ese primer Service Worker.
         if (!controladorInicialEstablecido) {
