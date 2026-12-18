@@ -28,12 +28,12 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
             if (!node) return null;
             return {
                 fontSize: parseFloat(getComputedStyle(node).fontSize),
-                inlineSize: parseFloat(node.style.getPropertyValue("font-size"))
+                inlineSize: node.style.getPropertyValue("font-size")
             };
         });
         expect(scaledText).not.toBeNull();
-        expect(scaledText.inlineSize).toBeGreaterThan(0);
-        expect(scaledText.fontSize).toBeCloseTo(scaledText.inlineSize, 1);
+        expect(scaledText.fontSize).toBeGreaterThan(0);
+        expect(scaledText.inlineSize).toBe("");
 
         await page.reload();
         await expect(page.locator("body")).toHaveClass(/adc-prayer-mode/);
@@ -250,4 +250,43 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
         expect(result.saved.santoId).toBe("santa-lucia-de-siracusa");
         expect(result.otherYearAccepted).toBe(false);
     });
+    test("aplica Pequeño, Normal y Grande una sola vez a todos los textos de la novena", async ({ page }) => {
+        const captureTextSizes = async size => {
+            await page.goto("/?ruta=configuracion");
+            await page.locator(`[data-action="text-size"][data-size="${size}"]`).click();
+            await page.goto("/?ruta=dia&novena=san-jose&dia=2");
+            const root = page.locator(".novena-day-page");
+            await expect(root).toBeVisible();
+
+            return root.evaluate(element => [...element.querySelectorAll("h1,h2,h3,h4,p,li,blockquote")]
+                .filter(node =>
+                    node.textContent.trim() &&
+                    !node.closest(".novena-identity, .novena-day-navigation, .novena-day-abandon, nav, button")
+                )
+                .map(node => ({
+                    tag: node.tagName,
+                    size: parseFloat(getComputedStyle(node).fontSize),
+                    inlineSize: node.style.getPropertyValue("font-size")
+                })));
+        };
+
+        const small = await captureTextSizes("pequeno");
+        const normal = await captureTextSizes("normal");
+        const large = await captureTextSizes("grande");
+
+        expect(small.length).toBeGreaterThan(0);
+        expect(normal.length).toBe(small.length);
+        expect(large.length).toBe(small.length);
+
+        for (let index = 0; index < normal.length; index += 1) {
+            expect(small[index].tag).toBe(normal[index].tag);
+            expect(large[index].tag).toBe(normal[index].tag);
+            expect(small[index].inlineSize).toBe("");
+            expect(normal[index].inlineSize).toBe("");
+            expect(large[index].inlineSize).toBe("");
+            expect(small[index].size / normal[index].size).toBeCloseTo(0.94 / 1.04, 2);
+            expect(large[index].size / normal[index].size).toBeCloseTo(1.12 / 1.04, 2);
+        }
+    });
+
 });
