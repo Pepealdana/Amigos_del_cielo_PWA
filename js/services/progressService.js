@@ -191,10 +191,24 @@ function guardarRegistroProgreso(novenaId, registro) {
         return false;
     }
 
+    const existia = Object.prototype.hasOwnProperty.call(state.progreso, novenaId);
+    const registroAnterior = state.progreso[novenaId];
+    const ultimaNovenaAnterior = state.ultimaNovenaId;
+
     state.progreso[novenaId] = registro;
     state.ultimaNovenaId = novenaId;
 
-    return guardarProgreso();
+    if (guardarProgreso()) return true;
+
+    // Revertir también el estado en memoria: un fallo de cuota o permisos
+    // no debe mostrar como guardado un progreso que se perderá al recargar.
+    if (existia) {
+        state.progreso[novenaId] = registroAnterior;
+    } else {
+        delete state.progreso[novenaId];
+    }
+    state.ultimaNovenaId = ultimaNovenaAnterior;
+    return false;
 }
 
 function iniciarProgresoNovena(novenaId, diaInicial = 1) {
