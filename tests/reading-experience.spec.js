@@ -115,7 +115,7 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
 
     test("guarda la última lectura y la muestra en Inicio", async ({ page }) => {
         await page.goto("/?ruta=dia&novena=san-jose&dia=3");
-        await expect(page.locator(".adc-reader-toolbar")).toBeVisible();
+        await expect(page.locator(".adc-reader-toolbar")).toHaveCount(0);
 
         const last = await page.evaluate(() => JSON.parse(localStorage.getItem("adc-reading-experience")).lastReading);
         expect(last).toMatchObject({ id: "san-jose", day: 3 });
@@ -178,7 +178,7 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
 
     test("mantiene la continuidad por novena y día sin depender del scroll", async ({ page }) => {
         await page.goto("/?ruta=dia&novena=san-jose&dia=4");
-        await expect(page.locator(".adc-reader-toolbar")).toBeVisible();
+        await expect(page.locator(".adc-reader-toolbar")).toHaveCount(0);
 
         await page.evaluate(() => navegar("inicio"));
         await expect(page.locator(".dashboard")).toBeVisible();
@@ -191,7 +191,7 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
         await expect(page).toHaveURL(/[?&]ruta=dia/);
         await expect(page).toHaveURL(/[?&]novena=san-jose/);
         await expect(page).toHaveURL(/[?&]dia=4/);
-        await expect(page.locator(".adc-reader-toolbar")).toBeVisible();
+        await expect(page.locator(".adc-reader-toolbar")).toHaveCount(0);
     });
 
     test("protege la elección del amigo del cielo contra sobrescrituras", async ({ page }) => {
