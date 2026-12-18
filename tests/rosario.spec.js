@@ -8,7 +8,7 @@ test.describe("Santo Rosario", () => {
   test("restaura la imagen de portada y conserva el título", async ({ page }) => {
     await expect(page.getByRole("heading", { name: "Santo Rosario" })).toBeVisible();
     const image = page.locator(".rosario-hero-image");
-    await expect(image).toHaveAttribute("src", /amanecer-camino\.png/);
+    await expect(image).toHaveAttribute("src", /santo-rosario-banner\.png/);
     await expect(image).toBeVisible();
   });
 

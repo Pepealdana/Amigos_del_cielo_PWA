@@ -29,7 +29,7 @@ function rosarioRunMarkup(g,m,p){
 }
 function renderRosario(){
  const view=document.getElementById("view");
- view.innerHTML='<section class="rosario-page"><header class="rosario-hero"><img class="rosario-hero-image" src="./assets/images/ambientes/amanecer-camino.png" alt="Amanecer sobre las montañas con una cruz de piedra" loading="eager"><h1>Santo Rosario</h1></header><div class="rosario-intro"><p>Selecciona los misterios correspondientes al día y comienza a rezar. Tu avance se guarda en este dispositivo.</p></div><div id="rosario-resume-slot"></div><div id="rosario-groups" class="rosario-groups"></div><div id="rosario-dialog"></div></section>';
+ view.innerHTML='<section class="rosario-page"><header class="rosario-hero"><img class="rosario-hero-image" src="./assets/images/santos/santo-rosario-banner.png" alt="Amanecer sobre las montañas con una cruz de piedra" loading="eager"><h1>Santo Rosario</h1></header><div class="rosario-intro"><p>Selecciona los misterios correspondientes al día y comienza a rezar. Tu avance se guarda en este dispositivo.</p></div><div id="rosario-resume-slot"></div><div id="rosario-groups" class="rosario-groups"></div><div id="rosario-dialog"></div></section>';
  cargarDatosRosario().then(data=>{
   const groups=document.getElementById("rosario-groups");if(!groups)return;
   const saved=RosarioService.get();
