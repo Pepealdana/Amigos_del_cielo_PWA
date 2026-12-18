@@ -2704,15 +2704,14 @@ function observarNuevaVersionPWA(registro) {
 document.addEventListener("DOMContentLoaded", () => {
     if (!("serviceWorker" in navigator)) return;
 
-    const teniaControlador = Boolean(navigator.serviceWorker.controller);
-
-    if (teniaControlador) {
-        navigator.serviceWorker.addEventListener("controllerchange", () => {
-            if (recargaPorActualizacionPendiente) {
-                window.location.reload();
-            }
-        });
-    }
+    // Escuchar siempre: una página que empezó sin controlador también
+    // debe detectar cuando una actualización solicitada toma el control.
+    // La primera activación no recarga porque la bandera sigue en false.
+    navigator.serviceWorker.addEventListener("controllerchange", () => {
+        if (recargaPorActualizacionPendiente) {
+            window.location.reload();
+        }
+    });
 
     navigator.serviceWorker
         .register("./service-worker.js", { updateViaCache: "none" })
