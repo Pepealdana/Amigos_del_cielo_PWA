@@ -57,7 +57,9 @@ function esFavorita(id) {
 }
 
 function alternarFavorita(id) {
-    if (!id) return;
+    if (!id) return false;
+
+    const favoritosAnteriores = [...state.favoritos];
 
     if (esFavorita(id)) {
         state.favoritos = state.favoritos.filter(item => item !== id);
@@ -67,11 +69,8 @@ function alternarFavorita(id) {
 
     if (guardarFavoritos()) return true;
 
-    // No reflejar en memoria un cambio que no pudo persistirse.
-    state.favoritos = state.favoritos.filter(item => item !== id);
-    if (esFavorita(id)) {
-        state.favoritos.push(id);
-    }
+    // Restaurar exactamente el estado anterior, incluido el orden.
+    state.favoritos = favoritosAnteriores;
     return false;
 }
 
