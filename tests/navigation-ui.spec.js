@@ -40,4 +40,54 @@ test.describe("Navegación móvil modernizada", () => {
     await page.evaluate(() => window.scrollTo(0, 110));
     await expect.poll(() => header.evaluate(el => el.classList.contains("is-hidden"))).toBe(false);
   });
+  test("las vistas de una novena conservan la sección desde la que se abrió", async ({ page }) => {
+    await page.goto("/?ruta=portada&novena=san-jose&origen=santos");
+
+    const santos = page.locator('.bottom-nav [data-route="santos"]');
+    await expect(santos).toHaveAttribute("aria-current", "page");
+    await expect(page.locator("#menu-toggle-novenas")).toHaveAttribute("aria-expanded", "true");
+
+    await page.reload();
+    await expect(santos).toHaveAttribute("aria-current", "page");
+    await expect(page.locator("#menu-toggle-novenas")).toHaveAttribute("aria-expanded", "true");
+  });
+
+  test("las vistas de novena usan Biblioteca como origen seguro cuando no hay contexto", async ({ page }) => {
+    await page.goto("/?ruta=portada&novena=san-jose");
+    await expect(page.locator('.bottom-nav [data-route="biblioteca"]')).toHaveAttribute("aria-current", "page");
+    await expect(page.locator("#menu-toggle-novenas")).toHaveAttribute("aria-expanded", "true");
+  });
+
+  test("el tema oscuro inicial se puede cambiar a claro sin conservar la precarga oscura", async ({ page }) => {
+    await page.addInitScript(() => {
+      localStorage.setItem("adc-settings", JSON.stringify({ tema: "oscuro" }));
+    });
+    await page.goto("/");
+
+    await expect(page.locator("html")).toHaveAttribute("data-theme", "oscuro");
+    await expect(page.locator("body")).toHaveClass(/dark/);
+    await expect(page.locator("html")).not.toHaveClass(/dark-preload/);
+    await expect.poll(() => page.locator("html").evaluate(el => getComputedStyle(el).colorScheme)).toBe("dark");
+
+    await page.evaluate(() => cambiarTema("claro"));
+
+    await expect(page.locator("html")).toHaveAttribute("data-theme", "claro");
+    await expect(page.locator("body")).not.toHaveClass(/dark/);
+    await expect(page.locator("html")).not.toHaveClass(/dark-preload/);
+    await expect.poll(() => page.locator("html").evaluate(el => getComputedStyle(el).colorScheme)).toBe("light");
+  });
+
+  test("el tema automático sigue la preferencia del sistema", async ({ page }) => {
+    await page.emulateMedia({ colorScheme: "dark" });
+    await page.addInitScript(() => {
+      localStorage.setItem("adc-settings", JSON.stringify({ tema: "automatico" }));
+    });
+    await page.goto("/");
+
+    await expect(page.locator("html")).toHaveAttribute("data-theme", "oscuro");
+    await page.emulateMedia({ colorScheme: "light" });
+    await expect.poll(() => page.locator("html").getAttribute("data-theme")).toBe("claro");
+    await expect(page.locator("html")).not.toHaveClass(/dark-preload/);
+  });
+
 });
