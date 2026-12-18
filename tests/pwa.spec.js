@@ -61,14 +61,14 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         const navigationStylesheet = "css/32-navegacion-inferior-editorial.css?v=1";
         expect(styles.some(style => style.endsWith("/" + navigationStylesheet))).toBe(true);
         expect(serviceWorker).toContain('"./' + navigationStylesheet + '"');
-        const readingStylesheet = "css/09-experiencia-oracion.css?v=7";
+        const readingStylesheet = "css/09-experiencia-oracion.css?v=8";
         expect(styles.some(style => style.endsWith("/" + readingStylesheet))).toBe(true);
         expect(serviceWorker).toContain('"./' + readingStylesheet + '"');
         const libraryStylesheet = "css/33-biblioteca-identidad-editorial.css?v=1";
         expect(styles.some(style => style.endsWith("/" + libraryStylesheet))).toBe(true);
         expect(serviceWorker).toContain('"./' + libraryStylesheet + '"');
         expect(serviceWorker).toContain("./css/36-inspiracion-pulido-final.css?v=2");
-        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v475";');
+        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v476";');
     });
 
     test("el header sincroniza el scroll restaurado sin animar la carga inicial", async ({ page }) => {
