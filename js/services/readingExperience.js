@@ -279,8 +279,6 @@
         if (settingAction) {
             const action = settingAction.dataset.adcSetting;
             if (action === "focus") toggleFocus();
-            if (action === "smaller") changeScale(-0.05);
-            if (action === "larger") changeScale(0.05);
             if (action === "reset") {
                 preferences.prayerMode = false;
                 persist();
