@@ -93,4 +93,37 @@ test.describe("Resiliencia del almacenamiento local", () => {
         expect(result.accepted).toBe(false);
         expect(result.despues).toEqual(result.antes);
     });
+
+    test("no abre el día 1 si falla el reinicio de una novena completada", async ({ page }) => {
+        await page.goto("/");
+        const result = await page.evaluate(() => {
+            let opened = false;
+            let feedback = "";
+            const reiniciarOriginal = reiniciarNovena;
+            const abrirOriginal = abrirNovena;
+            const feedbackOriginal = mostrarConfirmacionAccion;
+
+            reiniciarNovena = () => false;
+            abrirNovena = () => {
+                opened = true;
+                return Promise.resolve();
+            };
+            mostrarConfirmacionAccion = mensaje => {
+                feedback = mensaje;
+            };
+
+            reiniciarYComenzarNovena("san-jose");
+
+            reiniciarNovena = reiniciarOriginal;
+            abrirNovena = abrirOriginal;
+            mostrarConfirmacionAccion = feedbackOriginal;
+
+            return { opened, feedback };
+        });
+
+        expect(result.opened).toBe(false);
+        expect(result.feedback).toContain("no se pudo reiniciar");
+        expect(result.feedback).toContain("conservado");
+    });
+
 });
