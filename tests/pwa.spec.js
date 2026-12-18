@@ -71,6 +71,37 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v478";');
     });
 
+    test("registra controllerchange aunque la página comience sin controlador", async ({ page }) => {
+        await page.addInitScript(() => {
+            const addEventListenerOriginal = EventTarget.prototype.addEventListener;
+            EventTarget.prototype.addEventListener = function (type, listener, options) {
+                if (
+                    this === navigator.serviceWorker &&
+                    type === "controllerchange"
+                ) {
+                    window.__adcControllerChangeRegistration = {
+                        registered: true,
+                        startedWithoutController: navigator.serviceWorker.controller === null
+                    };
+                }
+                return addEventListenerOriginal.call(this, type, listener, options);
+            };
+        });
+
+        await page.goto("/");
+        await expect.poll(() => page.evaluate(
+            () => window.__adcControllerChangeRegistration?.registered === true
+        )).toBe(true);
+
+        const registration = await page.evaluate(
+            () => window.__adcControllerChangeRegistration
+        );
+        expect(registration).toEqual({
+            registered: true,
+            startedWithoutController: true
+        });
+    });
+
     test("las actualizaciones PWA esperan a que la persona salga de una lectura u oración", async ({ page }) => {
         await page.goto("/");
         const estado = await page.evaluate(() => {
