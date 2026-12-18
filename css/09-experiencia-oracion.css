@@ -315,3 +315,74 @@ body.dark button[data-adc-prayer-exit] {
     background: #a9c9e1;
     color: #172b3d;
 }
+
+
+/* Avance de oración: información compacta, sin gamificación ni movimiento. */
+#view .novena-reading-progress{
+    display:grid;
+    gap:.45rem;
+    width:min(100%,760px);
+    margin:.8rem auto 1.25rem;
+    padding:.7rem .9rem;
+    border:1px solid var(--border-subtle,rgba(44,74,107,.16));
+    border-radius:14px;
+    background:color-mix(in srgb,var(--color-surface,#fff) 92%,transparent);
+}
+#view .novena-reading-progress-label{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:.35rem .75rem;
+    color:var(--color-text-light,#687789);
+    font-size:.78rem;
+    line-height:1.4;
+}
+#view .novena-reading-progress-label strong{
+    color:var(--color-primary,#2C4A6B);
+    font-weight:700;
+}
+#view .novena-reading-progress-meter{
+    display:block;
+    width:100%;
+    height:6px;
+    overflow:hidden;
+    border:0;
+    border-radius:999px;
+    background:rgba(44,74,107,.12);
+    appearance:none;
+    -webkit-appearance:none;
+}
+#view .novena-reading-progress-meter::-webkit-progress-bar{
+    border-radius:999px;
+    background:rgba(44,74,107,.12);
+}
+#view .novena-reading-progress-meter::-webkit-progress-value{
+    border-radius:999px;
+    background:var(--color-primary,#2C4A6B);
+}
+#view .novena-reading-progress-meter::-moz-progress-bar{
+    border-radius:999px;
+    background:var(--color-primary,#2C4A6B);
+}
+body.dark #view .novena-reading-progress{
+    border-color:rgba(151,184,210,.22);
+    background:rgba(27,36,47,.72);
+}
+body.dark #view .novena-reading-progress-label strong{
+    color:#a9c9e1;
+}
+body.dark #view .novena-reading-progress-meter,
+body.dark #view .novena-reading-progress-meter::-webkit-progress-bar{
+    background:rgba(169,201,225,.16);
+}
+body.dark #view .novena-reading-progress-meter::-webkit-progress-value,
+body.dark #view .novena-reading-progress-meter::-moz-progress-bar{
+    background:#a9c9e1;
+}
+@media(max-width:420px){
+    #view .novena-reading-progress-label{
+        align-items:flex-start;
+        flex-direction:column;
+    }
+}
