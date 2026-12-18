@@ -11,7 +11,7 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
         await expect(page.locator("html")).toHaveCSS("--text-scale", "1.12");
 
         const readingPreferences = await page.evaluate(() =>
-            JSON.parse(localStorage.getItem("adc-reading-experience"))
+            JSON.parse(localStorage.getItem("adc-reading-experience") || "{}")
         );
         expect(readingPreferences.scale).toBeUndefined();
 
