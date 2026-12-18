@@ -65,7 +65,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         expect(styles.some(style => style.endsWith("/" + libraryStylesheet))).toBe(true);
         expect(serviceWorker).toContain('"./' + libraryStylesheet + '"');
         expect(serviceWorker).toContain("./css/36-inspiracion-pulido-final.css?v=2");
-        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v468";');
+        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v469";');
     });
 
     test("el header sincroniza el scroll restaurado sin animar la carga inicial", async ({ page }) => {
@@ -924,7 +924,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         await expect(page.locator(".novena-day-navigation")).toBeVisible();
     });
 
-    test("los controles de lectura escalan títulos y texto de todos los apartados del día", async ({ page }) => {
+    test("los controles de Configuración escalan títulos y texto de todos los apartados del día", async ({ page }) => {
         await page.goto("/?ruta=dia&novena=san-jose&dia=1");
         const title = page.locator(".novena-day-page h3").first();
         const paragraph = page.locator(".novena-day-page p").filter({ hasText: /.+/ }).first();
@@ -934,7 +934,13 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
             title: getComputedStyle(document.querySelector(".novena-day-page h3")).fontSize,
             paragraph: getComputedStyle([...document.querySelectorAll(".novena-day-page p")].find(el => el.textContent.trim())).fontSize
         }));
-        await page.locator('[data-adc-reader="larger"]').click();
+
+        await page.goto("/?ruta=configuracion");
+        const settings = page.locator("[data-adc-reading-settings]");
+        await settings.getByRole("button", { name: "Aumentar tamaño de letra" }).click();
+        await expect(settings.locator(".adc-reading-scale-value")).toHaveText("105%");
+
+        await page.goto("/?ruta=dia&novena=san-jose&dia=1");
         await expect.poll(() => title.evaluate(el => getComputedStyle(el).fontSize)).not.toBe(before.title);
         await expect.poll(() => paragraph.evaluate(el => getComputedStyle(el).fontSize)).not.toBe(before.paragraph);
         const larger = await page.evaluate(() => ({
@@ -943,7 +949,11 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         }));
         expect(larger.title).toBeGreaterThan(parseFloat(before.title));
         expect(larger.paragraph).toBeGreaterThan(parseFloat(before.paragraph));
-        await page.locator('[data-adc-reader="smaller"]').click();
+
+        await page.goto("/?ruta=configuracion");
+        await page.locator('[data-adc-setting="smaller"]').click();
+        await expect(page.locator(".adc-reading-scale-value")).toHaveText("100%");
+        await page.goto("/?ruta=dia&novena=san-jose&dia=1");
         await expect.poll(() => title.evaluate(el => getComputedStyle(el).fontSize)).toBe(before.title);
         await expect.poll(() => paragraph.evaluate(el => getComputedStyle(el).fontSize)).toBe(before.paragraph);
     });
