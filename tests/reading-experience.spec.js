@@ -22,10 +22,16 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
         await expect(page.locator("body")).toHaveClass(/adc-prayer-mode/);
         await expect(page.locator(".adc-reader-toolbar")).toHaveCount(0);
         await expect(page.locator(".novena-day-page")).toBeVisible();
-        const scaledText = await page.locator(".novena-day-page p").first().evaluate(node => ({
-            fontSize: parseFloat(getComputedStyle(node).fontSize),
-            inlineSize: parseFloat(node.style.getPropertyValue("font-size"))
-        }));
+        const scaledText = await page.locator(".novena-day-page").evaluate(root => {
+            const node = [...root.querySelectorAll("p")]
+                .find(candidate => !candidate.closest(".novena-identity") && candidate.textContent.trim());
+            if (!node) return null;
+            return {
+                fontSize: parseFloat(getComputedStyle(node).fontSize),
+                inlineSize: parseFloat(node.style.getPropertyValue("font-size"))
+            };
+        });
+        expect(scaledText).not.toBeNull();
         expect(scaledText.inlineSize).toBeGreaterThan(0);
         expect(scaledText.fontSize).toBeCloseTo(scaledText.inlineSize, 1);
 
