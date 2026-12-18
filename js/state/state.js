@@ -13,6 +13,7 @@ const state = {
         paises: []
     },
     novenaActual: null,
+    origenNovena: "biblioteca",
     diaActual: 1,
     ultimaNovenaId: null,
     favoritos: [],
