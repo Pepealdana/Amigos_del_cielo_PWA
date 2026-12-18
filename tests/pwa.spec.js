@@ -170,14 +170,54 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         )).toBe(1);
 
         // Al salir de la lectura, el cambio de controlador pendiente debe aplicarse.
+        const recarga = page.waitForNavigation({ waitUntil: "load" });
         await page.evaluate(() => {
             window.router.rutaActual = "inicio";
             window.recargarTrasCambioControladorSiEsSeguroPWA();
         });
+        await recarga;
 
         await expect.poll(() => page.evaluate(
             () => Number(sessionStorage.getItem("adc-controllerchange-loads") || "0")
         )).toBe(2);
+    });
+
+    test("una actualización pendiente se aplica al cerrar un modal", async ({ page }) => {
+        await page.goto("/");
+        await esperarServiceWorker(page);
+
+        await page.evaluate(() => {
+            const modal = document.createElement("div");
+            modal.id = "adc-test-modal";
+            modal.setAttribute("role", "dialog");
+            document.body.appendChild(modal);
+            navigator.serviceWorker.dispatchEvent(new Event("controllerchange"));
+        });
+
+        const recarga = page.waitForNavigation({ waitUntil: "load" });
+        await page.evaluate(() => document.getElementById("adc-test-modal").remove());
+        await recarga;
+
+        await expect(page.locator("body")).toBeVisible();
+    });
+
+    test("una actualización pendiente se aplica al perder el foco de un campo", async ({ page }) => {
+        await page.goto("/");
+        await esperarServiceWorker(page);
+
+        await page.evaluate(() => {
+            const campo = document.createElement("input");
+            campo.id = "adc-test-input";
+            document.body.appendChild(campo);
+            campo.focus();
+            navigator.serviceWorker.dispatchEvent(new Event("controllerchange"));
+        });
+
+        const recarga = page.waitForNavigation({ waitUntil: "load" });
+        await page.locator("#adc-test-input").evaluate(element => element.blur());
+        await recarga;
+
+        await expect(page.locator("body")).toBeVisible();
     });
 
     test("el Service Worker nuevo no se activa por la fuerza durante su instalación", async ({ page }) => {
