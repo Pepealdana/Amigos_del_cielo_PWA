@@ -587,7 +587,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
 
     test("el lector de novena no repite el aviso de preferencias guardadas", async ({ page }) => {
         await page.goto("/?ruta=dia&novena=san-jose&dia=1");
-        await expect(page.locator(".adc-reader-toolbar")).toBeVisible();
+        await expect(page.locator(".adc-reader-toolbar")).toHaveCount(0);
         await expect(page.locator(".adc-reader-help")).toHaveCount(0);
         await expect(page.getByText("Tus preferencias y tu última novena se guardan en este dispositivo.")).toHaveCount(0);
     });
@@ -755,7 +755,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         registro = await page.evaluate(() => JSON.parse(localStorage.getItem("adc-progress"))["santa-teresita-de-lisieux"]);
         expect(registro.diasVisitados).toEqual([1, 2, 3]);
         expect(registro.pausada).toBe(false);
-        await expect(page.locator(".adc-reader-toolbar")).toBeVisible();
+        await expect(page.locator(".adc-reader-toolbar")).toHaveCount(0);
     });
 
     test("oculta del inicio las novenas completadas y conserva las activas", async ({ page }) => {
