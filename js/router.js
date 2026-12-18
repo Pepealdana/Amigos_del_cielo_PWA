@@ -501,7 +501,7 @@ function actualizarNavegacionInferior(ruta) {
     });
 
     document.querySelectorAll("[data-menu-route]").forEach(boton => {
-        const activo = boton.dataset.menuRoute === ruta;
+        const activo = boton.dataset.menuRoute === rutaContextual;
 
         boton.classList.toggle("is-current", activo);
 
