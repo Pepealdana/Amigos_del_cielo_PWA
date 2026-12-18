@@ -8,7 +8,6 @@
 
     const STORAGE_KEY = "adc-reading-experience";
     const DEFAULTS = {
-        scale: 1,
         prayerMode: false,
         lastReading: null,
     };
@@ -19,7 +18,6 @@
     function readPreferences() {
         try {
             const stored = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
-            const scale = Number(stored.scale);
             const last = stored.lastReading && typeof stored.lastReading === "object"
                 ? stored.lastReading
                 : null;
@@ -37,7 +35,6 @@
             }
 
             return {
-                scale: Number.isFinite(scale) ? Math.min(1.25, Math.max(0.9, scale)) : DEFAULTS.scale,
                 prayerMode: stored.prayerMode === true,
                 lastReading: validLastReading
                     ? {
@@ -66,7 +63,6 @@
     function applyPreferences() {
         const body = document.body;
         if (!body) return;
-        body.style.setProperty("--adc-reading-scale", String(preferences.scale));
         body.classList.toggle("adc-prayer-mode", Boolean(preferences.prayerMode && routeReading()));
 
         // Escala todos los contenedores semánticos de cada texto, no solo
@@ -98,6 +94,10 @@
                 const pixels = Number.parseFloat(element.dataset.adcReadingBaseFontSize || "");
                 if (Number.isFinite(pixels)) baseSizes.set(element, pixels);
             });
+            const selectedScale = Number.parseFloat(
+                getComputedStyle(document.documentElement).getPropertyValue("--text-scale")
+            );
+            const readingScale = Number.isFinite(selectedScale) ? selectedScale : 1;
             baseSizes.forEach((pixels, element) => {
                 // Varios estilos editoriales fijan tamaños con !important.
                 // La asignación normal de style.fontSize no los supera;
@@ -106,7 +106,7 @@
                 // y conservamos el tamaño base de cada nodo.
                 element.style.setProperty(
                     "font-size",
-                    (pixels * preferences.scale) + "px",
+                    (pixels * readingScale) + "px",
                     "important"
                 );
             });
@@ -175,42 +175,6 @@
 
         panel.dataset.adcReadingSettings = "true";
 
-        const scaleRow = document.createElement("div");
-        scaleRow.className = "adc-settings-row adc-reading-scale-row";
-
-        const scaleCopy = document.createElement("div");
-        const scaleHeading = document.createElement("strong");
-        scaleHeading.textContent = "Tamaño de letra de las novenas";
-        const scaleHelp = document.createElement("small");
-        scaleHelp.textContent = "Ajusta el texto de las lecturas y oraciones. Se guarda en este dispositivo.";
-        scaleCopy.append(scaleHeading, scaleHelp);
-
-        const scaleControls = document.createElement("div");
-        scaleControls.className = "adc-reading-scale-controls";
-        scaleControls.setAttribute("aria-label", "Tamaño de letra de las novenas");
-
-        const smaller = document.createElement("button");
-        smaller.type = "button";
-        smaller.dataset.adcSetting = "smaller";
-        smaller.setAttribute("aria-label", "Reducir tamaño de letra");
-        smaller.textContent = "A−";
-        smaller.disabled = preferences.scale <= 0.9;
-
-        const scaleValue = document.createElement("output");
-        scaleValue.className = "adc-reading-scale-value";
-        scaleValue.setAttribute("aria-live", "polite");
-        scaleValue.textContent = Math.round(preferences.scale * 100) + "%";
-
-        const larger = document.createElement("button");
-        larger.type = "button";
-        larger.dataset.adcSetting = "larger";
-        larger.setAttribute("aria-label", "Aumentar tamaño de letra");
-        larger.textContent = "A+";
-        larger.disabled = preferences.scale >= 1.25;
-
-        scaleControls.append(smaller, scaleValue, larger);
-        scaleRow.append(scaleCopy, scaleControls);
-
         const focusRow = createSettingsRow(
             "Modo oración",
             "Oculta los elementos de navegación durante la lectura para favorecer la concentración.",
@@ -226,7 +190,7 @@
         reset.dataset.adcSetting = "reset";
         reset.textContent = "Restablecer preferencias de lectura";
 
-        panel.append(scaleRow, focusRow, reset);
+        panel.append(focusRow, reset);
     }
 
     function addRecentReading() {
@@ -295,25 +259,12 @@
         updateSettingsButtons();
     }
 
-    function changeScale(delta) {
-        preferences.scale = Math.min(1.25, Math.max(0.9, Math.round((preferences.scale + delta) * 100) / 100));
-        persist();
-        applyPreferences();
-        updateSettingsButtons();
-    }
-
     function updateSettingsButtons() {
         const focus = document.querySelector('[data-adc-setting="focus"]');
         if (focus) {
             focus.textContent = preferences.prayerMode ? "Activado" : "Desactivado";
             focus.setAttribute("aria-pressed", String(preferences.prayerMode));
         }
-        const value = document.querySelector(".adc-reading-scale-value");
-        if (value) value.textContent = Math.round(preferences.scale * 100) + "%";
-        const smaller = document.querySelector('[data-adc-setting="smaller"]');
-        const larger = document.querySelector('[data-adc-setting="larger"]');
-        if (smaller) smaller.disabled = preferences.scale <= 0.9;
-        if (larger) larger.disabled = preferences.scale >= 1.25;
     }
 
     document.addEventListener("click", event => {
@@ -321,8 +272,6 @@
         if (readerAction) {
             const action = readerAction.dataset.adcReader;
             if (action === "focus") toggleFocus();
-            if (action === "smaller") changeScale(-0.05);
-            if (action === "larger") changeScale(0.05);
             return;
         }
 
@@ -333,7 +282,6 @@
             if (action === "smaller") changeScale(-0.05);
             if (action === "larger") changeScale(0.05);
             if (action === "reset") {
-                preferences.scale = 1;
                 preferences.prayerMode = false;
                 persist();
                 applyPreferences();
