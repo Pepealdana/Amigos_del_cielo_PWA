@@ -46,10 +46,12 @@ test.describe("Navegación móvil modernizada", () => {
     const santos = page.locator('.bottom-nav [data-route="santos"]');
     await expect(santos).toHaveAttribute("aria-current", "page");
     await expect(page.locator("#menu-toggle-novenas")).toHaveAttribute("aria-expanded", "true");
+    await expect(page.locator("#menu-santos")).toHaveClass(/is-current/);
 
     await page.reload();
     await expect(santos).toHaveAttribute("aria-current", "page");
     await expect(page.locator("#menu-toggle-novenas")).toHaveAttribute("aria-expanded", "true");
+    await expect(page.locator("#menu-santos")).toHaveClass(/is-current/);
   });
 
   test("las vistas de novena usan Biblioteca como origen seguro cuando no hay contexto", async ({ page }) => {
