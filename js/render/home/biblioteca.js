@@ -424,24 +424,6 @@ function renderExploradorBiblioteca() {
         ? "Elige una virtud"
         : "¿Qué estás viviendo?";
 
-    const opciones = definiciones.map(item => {
-        const activa = item.id === explorador.seleccion;
-        return `
-            <div class="library-discover-option">
-                <button
-                    class="library-discover-chip ${activa ? "is-selected" : ""}"
-                    type="button"
-                    data-action="library-explorer-select"
-                    data-mode="${escaparHTML(explorador.modo)}"
-                    data-id="${escaparHTML(item.id)}"
-                    aria-pressed="${activa}"
-                    aria-expanded="${activa}">
-                    <span>${escaparHTML(item.label)}</span>
-                    <span class="library-discover-option-chevron" aria-hidden="true"></span>
-                </button>
-            </div>`;
-    }).join("");
-
     let resultados = "";
     if (explorador.seleccion && explorador.error) {
         resultados = `
@@ -467,6 +449,25 @@ function renderExploradorBiblioteca() {
             : "";
     }
 
+    const opciones = definiciones.map(item => {
+        const activa = item.id === explorador.seleccion;
+        return `
+            <div class="library-discover-option">
+                <button
+                    class="library-discover-chip ${activa ? "is-selected" : ""}"
+                    type="button"
+                    data-action="library-explorer-select"
+                    data-mode="${escaparHTML(explorador.modo)}"
+                    data-id="${escaparHTML(item.id)}"
+                    aria-pressed="${activa}"
+                    aria-expanded="${activa}">
+                    <span>${escaparHTML(item.label)}</span>
+                    <span class="library-discover-option-chevron" aria-hidden="true"></span>
+                </button>
+            </div>
+            ${activa && resultados ? `<div class="library-explorer-results" aria-live="polite">${resultados}</div>` : ""}`;
+    }).join("");
+
     return `
         <div class="library-discover-panel">
             <div class="library-discover-panel-heading">
@@ -479,9 +480,6 @@ function renderExploradorBiblioteca() {
             </div>
             <div class="library-discover-chips" aria-label="${escaparHTML(titulo)}">
                 ${opciones}
-            </div>
-            <div class="library-explorer-results" aria-live="polite">
-                ${resultados}
             </div>
         </div>
     `;
