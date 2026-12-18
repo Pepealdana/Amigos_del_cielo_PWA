@@ -320,10 +320,10 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
         const favorite = page.locator('[data-action="favorite-novena"]');
         await expect(favorite).toBeVisible();
         await favorite.click();
-        await expect(page.getByRole("status")).toContainText("Novena agregada a favoritas.");
+        await expect(page.locator("#action-feedback")).toContainText("Novena agregada a favoritas.");
         await expect(page.locator('[data-action="favorite-novena"]')).toHaveAttribute("aria-pressed", "true");
         await page.locator('[data-action="favorite-novena"]').click();
-        await expect(page.getByRole("status")).toContainText("Novena retirada de favoritas.");
+        await expect(page.locator("#action-feedback")).toContainText("Novena retirada de favoritas.");
         await expect(page.locator('[data-action="favorite-novena"]')).toHaveAttribute("aria-pressed", "false");
     });
 });
