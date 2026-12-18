@@ -4,7 +4,8 @@
 
 function renderDia(
     novena,
-    numeroDia
+    numeroDia,
+    opciones = {}
 ) {
 
     if (!novena) {
@@ -27,6 +28,9 @@ function renderDia(
     const total =
         Number(novena?.novena?.days) ||
         APP_CONFIG.diasNovena;
+
+    const estadoProgreso = obtenerEstadoProgresoNovena(novena.id);
+    const marcadoAhora = opciones?.marcadoAhora === true;
 
     const estadoCalendario =
         obtenerEstadoNovena(novena.feast);
@@ -66,11 +70,24 @@ function renderDia(
 
             ${renderCabeceraNovena(novena, mensajeCalendario)}
 
-            ${crearBadge(
+            \${crearBadge(
                 "Día " + dia.day + " de " + total
             )}
 
-            ${renderOracionAperturaNovena(novena, numeroDia)}
+            <section class="novena-reading-progress" aria-label="Avance de la novena">
+                <div class="novena-reading-progress-label">
+                    <span>Avance de la novena</span>
+                    <strong>\${estadoProgreso.cantidadRezada} de \${total} días rezados</strong>
+                </div>
+                <progress
+                    class="novena-reading-progress-meter"
+                    max="\${total}"
+                    value="\${estadoProgreso.cantidadRezada}"
+                    aria-label="Progreso de la novena">
+                </progress>
+            </section>
+
+            \${renderOracionAperturaNovena(novena, numeroDia)}
 
             <h3>
                 ${escaparHTML(dia.title)}
@@ -132,11 +149,11 @@ function renderDia(
 
             ${renderOracionCierreNovena(novena, numeroDia, total)}
 
-            <div class="prayer-day-status" aria-live="polite">
+            <div class="prayer-day-status" role="status" aria-live="polite" aria-atomic="true">
                 ${estaDiaRezado(novena.id, numeroDia)
                     ? `
                         <p class="text-muted">
-                            Este día ya está marcado como rezado.
+                            \${marcadoAhora ? "Día marcado como rezado." : "Este día ya está marcado como rezado."}
                         </p>
                     `
                     : `
