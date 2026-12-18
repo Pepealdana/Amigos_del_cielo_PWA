@@ -126,4 +126,55 @@ test.describe("Resiliencia del almacenamiento local", () => {
         expect(result.feedback).toContain("conservado");
     });
 
+
+    test("revierte el tema y restaura la interfaz si falla su persistencia", async ({ page }) => {
+        await page.goto("/");
+        const result = await page.evaluate(() => {
+            const originalSetItem = Storage.prototype.setItem;
+            const anterior = { ...state.configuracion, tema: "claro" };
+            state.configuracion = anterior;
+
+            Storage.prototype.setItem = function (key, value) {
+                if (key === STORAGE_KEYS.SETTINGS) throw new Error("Storage unavailable");
+                return originalSetItem.call(this, key, value);
+            };
+
+            cambiarTema("oscuro");
+            const snapshot = {
+                configuracion: state.configuracion,
+                temaAplicado: document.documentElement.dataset.theme || document.documentElement.getAttribute("data-theme")
+            };
+            Storage.prototype.setItem = originalSetItem;
+            return snapshot;
+        });
+
+        expect(result.configuracion.tema).toBe("claro");
+        expect(result.temaAplicado).not.toBe("oscuro");
+    });
+
+    test("revierte el tamaño de texto si falla su persistencia", async ({ page }) => {
+        await page.goto("/");
+        const result = await page.evaluate(() => {
+            const originalSetItem = Storage.prototype.setItem;
+            const anterior = { ...state.configuracion, tamanoTexto: "normal" };
+            state.configuracion = anterior;
+
+            Storage.prototype.setItem = function (key, value) {
+                if (key === STORAGE_KEYS.SETTINGS) throw new Error("Storage unavailable");
+                return originalSetItem.call(this, key, value);
+            };
+
+            cambiarTamanoTexto("grande");
+            const snapshot = {
+                configuracion: state.configuracion,
+                escala: getComputedStyle(document.documentElement).getPropertyValue("--text-scale").trim()
+            };
+            Storage.prototype.setItem = originalSetItem;
+            return snapshot;
+        });
+
+        expect(result.configuracion.tamanoTexto).toBe("normal");
+        expect(result.escala).toBe(obtenerEscalaTexto("normal"));
+    });
+
 });
