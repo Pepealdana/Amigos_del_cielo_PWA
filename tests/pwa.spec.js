@@ -68,7 +68,48 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         expect(styles.some(style => style.endsWith("/" + libraryStylesheet))).toBe(true);
         expect(serviceWorker).toContain('"./' + libraryStylesheet + '"');
         expect(serviceWorker).toContain("./css/36-inspiracion-pulido-final.css?v=2");
-        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v477";');
+        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v478";');
+    });
+
+    test("las actualizaciones PWA esperan a que la persona salga de una lectura u oración", async ({ page }) => {
+        await page.goto("/");
+        const estado = await page.evaluate(() => {
+            const comprobar = ruta => {
+                window.router.rutaActual = ruta;
+                return window.puedeAplicarActualizacionPWA();
+            };
+            const inicio = comprobar("inicio");
+            const dia = comprobar("dia");
+            const portada = comprobar("portada");
+            const rosario = comprobar("rosario");
+            const biblioteca = comprobar("biblioteca");
+            document.body.classList.add("menu-open");
+            const menuAbierto = window.puedeAplicarActualizacionPWA();
+            document.body.classList.remove("menu-open");
+            return { inicio, dia, portada, rosario, biblioteca, menuAbierto };
+        });
+        expect(estado).toEqual({
+            inicio: true,
+            dia: false,
+            portada: false,
+            rosario: false,
+            biblioteca: true,
+            menuAbierto: false
+        });
+    });
+
+    test("el Service Worker nuevo no se activa por la fuerza durante su instalación", async ({ page }) => {
+        await page.goto("/");
+        const [serviceWorker, app] = await Promise.all([
+            page.evaluate(() => fetch("./service-worker.js").then(response => response.text())),
+            page.evaluate(() => fetch("./js/app.js").then(response => response.text()))
+        ]);
+        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v478";');
+        expect(serviceWorker).not.toContain('.then(() => self.skipWaiting())');
+        expect(app).toContain('document.addEventListener("visibilitychange"');
+        expect(app).toContain('window.addEventListener("pageshow"');
+        expect(app).toContain("INTERVALO_COMPROBACION_PWA");
+        expect(app).toContain("registro.waiting");
     });
 
     test("el header sincroniza el scroll restaurado sin animar la carga inicial", async ({ page }) => {
