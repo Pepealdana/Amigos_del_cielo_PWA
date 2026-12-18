@@ -292,3 +292,30 @@ body.dark.adc-prayer-mode #view .home h3 {
         animation: none !important;
     }
 }
+
+
+/* Salida persistente: nunca bloquear la navegación si el modo oración
+   quedó activado al cerrar o actualizar la aplicación. */
+button[data-adc-prayer-exit] {
+    position: fixed;
+    right: max(1rem, env(safe-area-inset-right));
+    bottom: max(1rem, env(safe-area-inset-bottom));
+    z-index: 10000;
+    min-height: 44px;
+    padding: .7rem 1rem;
+    border: 1px solid #2C4A6B;
+    border-radius: 999px;
+    background: #2C4A6B;
+    color: #fff;
+    box-shadow: 0 4px 18px rgba(20, 38, 58, .28);
+    font: inherit;
+    font-size: .88rem;
+    font-weight: 700;
+    cursor: pointer;
+    touch-action: manipulation;
+}
+body.dark button[data-adc-prayer-exit] {
+    border-color: #a9c9e1;
+    background: #a9c9e1;
+    color: #172b3d;
+}
