@@ -68,7 +68,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         expect(styles.some(style => style.endsWith("/" + libraryStylesheet))).toBe(true);
         expect(serviceWorker).toContain('"./' + libraryStylesheet + '"');
         expect(serviceWorker).toContain("./css/36-inspiracion-pulido-final.css?v=2");
-        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v476";');
+        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v477";');
     });
 
     test("el header sincroniza el scroll restaurado sin animar la carga inicial", async ({ page }) => {
