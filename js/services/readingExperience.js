@@ -79,8 +79,13 @@
                 const node = walker.currentNode;
                 if (!node.nodeValue.trim()) continue;
                 let element = node.parentElement;
-                if (!element || element.closest("button, nav, .adc-reader-toolbar, script, style, svg")) continue;
+                if (!element || element.closest("button, nav, .adc-reader-toolbar, .novena-identity, script, style, svg")) continue;
                 while (element && element !== readingRoot) {
+                    // La identidad editorial (nombre, fecha y retrato) ya recibe
+                    // --text-scale desde los estilos globales. No debe recibir
+                    // una segunda escala del lector, pues alteraría la jerarquía
+                    // entre portada, historia y día.
+                    if (element.closest(".novena-identity")) break;
                     textElements.add(element);
                     element = element.parentElement;
                 }
@@ -100,10 +105,8 @@
             const readingScale = Number.isFinite(selectedScale) ? selectedScale : 1;
             baseSizes.forEach((pixels, element) => {
                 // Varios estilos editoriales fijan tamaños con !important.
-                // La asignación normal de style.fontSize no los supera;
-                // por eso A+ parecía funcionar en títulos, pero no en algunos
-                // párrafos y subtítulos. Aplicamos el mismo nivel de prioridad
-                // y conservamos el tamaño base de cada nodo.
+                // Aplicamos la escala global a los textos del cuerpo que la
+                // necesitan, conservando el tamaño base de cada nodo.
                 element.style.setProperty(
                     "font-size",
                     (pixels * readingScale) + "px",
