@@ -70,3 +70,13 @@ button.appearance-option > .appearance-option-description {
 #view .novena-page .saint-quote footer {
   color: #595959 !important;
 }
+
+
+/* Conserva la descripción clara cuando el tema oscuro está activo. */
+html.dark-preload button.appearance-option > .appearance-option-description,
+html[data-theme="oscuro"] button.appearance-option > .appearance-option-description,
+html[data-theme="dark"] button.appearance-option > .appearance-option-description,
+body.dark button.appearance-option > .appearance-option-description,
+body[data-theme="dark"] button.appearance-option > .appearance-option-description {
+  color: #b2c4d3 !important;
+}
