@@ -22,7 +22,9 @@
 #view .catalog-card.adc-reveal-pending {
     opacity: 0;
     transform: translate3d(0, 20px, 0);
-    pointer-events: none;
+    /* Mantener la tarjeta alcanzable mientras espera al observador.
+       El gesto/foco del usuario fuerza el revelado desde scrollReveal.js. */
+    pointer-events: auto;
 }
 
 #view .catalog-card.adc-reveal-visible {
