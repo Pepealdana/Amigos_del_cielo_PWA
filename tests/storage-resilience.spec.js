@@ -284,8 +284,6 @@ test.describe("Resiliencia del almacenamiento local", () => {
         expect(result.html).not.toContain("data-inyectado");
         expect(result.html).not.toContain("propiedadExtra");
     });
-});
-
 
     test("no modifica datos si falla la lectura previa de una copia de seguridad", async ({ page }) => {
         await page.goto("/");
@@ -332,3 +330,4 @@ test.describe("Resiliencia del almacenamiento local", () => {
         expect(result.after).toEqual(result.previous);
         expect(result.writes).toBe(0);
     });
+});
