@@ -32,6 +32,12 @@
     pointer-events: auto;
 }
 
+#view .catalog-card.adc-reveal-visible.adc-reveal-interacted {
+    animation: none;
+    opacity: 1;
+    transform: none;
+}
+
 @media (prefers-reduced-motion: reduce) {
     #view .catalog-card.adc-reveal-pending,
     #view .catalog-card.adc-reveal-visible {
