@@ -24,18 +24,6 @@ on:
       - ".github/workflows/lighthouse.yml"
   pull_request:
     branches: ["main"]
-    paths:
-      - "*.html"
-      - "*.js"
-      - "*.css"
-      - "js/**"
-      - "css/**"
-      - "data/**"
-      - "assets/**"
-      - "manifest.json"
-      - "service-worker.js"
-      - ".lighthouserc.js"
-      - ".github/workflows/lighthouse.yml"
   workflow_dispatch:
 
 jobs:
