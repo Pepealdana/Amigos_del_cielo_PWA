@@ -19,7 +19,8 @@ La aplicación está diseñada para:
 - permitir conocer la vida, celebración, patronazgos y virtudes de santos y beatos;
 - descubrir advocaciones marianas y devociones;
 - ayudar a encontrar testimonios relacionados con una situación o una virtud que el usuario quiera cultivar;
-- conservar favoritos y progreso de manera local;\n- exportar y restaurar copias de seguridad JSON desde Configuración;
+- conservar favoritos y progreso de manera local;
+- exportar y restaurar copias de seguridad JSON desde Configuración;
 - ofrecer una experiencia instalable como aplicación en dispositivos compatibles;
 - funcionar parcialmente sin conexión gracias a su arquitectura PWA y Service Worker.
 
@@ -290,7 +291,7 @@ En este proyecto se supervisan las Actions utilizadas por los workflows. No se a
 
 ### Lighthouse CI
 
-Lighthouse CI audita periódicamente la aplicación en:
+Lighthouse CI audita la aplicación en los eventos configurados (Pull Requests, cambios seleccionados en `main` y ejecución manual) en:
 
 - rendimiento;
 - accesibilidad;
@@ -437,7 +438,7 @@ La navegación interna mantiene el contexto en la URL y permite utilizar Atrás/
 
 **Catálogo:** 119 registros publicados (68 santos, 9 beatos, 35 advocaciones marianas y 7 devociones)
 
-**Service Worker:** caché v483
+**Service Worker:** caché v484
 
 **Tipo:** Progressive Web App
 
