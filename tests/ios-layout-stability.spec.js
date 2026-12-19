@@ -54,8 +54,7 @@ test.describe("Estabilidad de galerías y encabezado en móvil", () => {
       return new Promise(resolve => requestAnimationFrame(() => {
         const after = {
           ready: element.classList.contains("adc-header-ready"),
-          hidden: element.classList.contains("is-hidden"),
-          transform: getComputedStyle(element).transform
+          hidden: element.classList.contains("is-hidden")
         };
         resolve({ before, after });
       }));
