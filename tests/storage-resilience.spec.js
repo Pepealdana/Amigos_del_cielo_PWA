@@ -178,4 +178,74 @@ test.describe("Resiliencia del almacenamiento local", () => {
         expect(result.escala).toBe(result.escalaEsperada);
     });
 
+
+    test("restaura los cinco apartados anteriores si falla la tercera escritura de una copia", async ({ page }) => {
+        await page.goto("/");
+        const result = await page.evaluate(() => {
+            const keys = ["adc-progress", "adc-favorites", "adc-settings", "adc-intentions", "adc-annual-patron"];
+            const previous = keys.map((key, index) => JSON.stringify({ anterior: index }));
+            keys.forEach((key, index) => localStorage.setItem(key, previous[index]));
+            const originalSetItem = Storage.prototype.setItem;
+            let writes = 0;
+            Storage.prototype.setItem = function (key, value) {
+                if (keys.includes(key)) {
+                    writes += 1;
+                    if (key === "adc-settings" && writes === 3) throw new DOMException("Quota exceeded", "QuotaExceededError");
+                }
+                return originalSetItem.call(this, key, value);
+            };
+            const accepted = guardarRestauracionBackup({
+                progress: { nuevo: true }, favorites: ["nuevo"], settings: { tema: "oscuro" },
+                intentions: { nueva: true }, annualPatron: { "2026": { santoId: "nuevo" } }
+            });
+            const after = keys.map(key => localStorage.getItem(key));
+            Storage.prototype.setItem = originalSetItem;
+            return { accepted, previous, after, writes };
+        });
+        expect(result.accepted).toBe(false);
+        expect(result.after).toEqual(result.previous);
+        expect(result.writes).toBeGreaterThanOrEqual(5);
+    });
+
+    test("continúa revirtiendo los apartados restantes si falla una escritura de rollback", async ({ page }) => {
+        await page.goto("/");
+        const result = await page.evaluate(() => {
+            const keys = ["adc-progress", "adc-favorites", "adc-settings", "adc-intentions", "adc-annual-patron"];
+            const previous = keys.map((key, index) => JSON.stringify({ anterior: index }));
+            keys.forEach((key, index) => localStorage.setItem(key, previous[index]));
+            const originalSetItem = Storage.prototype.setItem;
+            const rollbackAttempts = [];
+            let failedRestore = false;
+            let failedRollback = false;
+            Storage.prototype.setItem = function (key, value) {
+                if (keys.includes(key) && failedRestore) rollbackAttempts.push(key);
+                if (key === "adc-settings" && !failedRestore) {
+                    failedRestore = true;
+                    throw new Error("Fallo de escritura principal");
+                }
+                if (key === "adc-progress" && failedRestore && !failedRollback && value === previous[0]) {
+                    failedRollback = true;
+                    throw new Error("Fallo de rollback");
+                }
+                return originalSetItem.call(this, key, value);
+            };
+            const accepted = guardarRestauracionBackup({
+                progress: { nuevo: true }, favorites: ["nuevo"], settings: { tema: "oscuro" },
+                intentions: { nueva: true }, annualPatron: { "2026": { santoId: "nuevo" } }
+            });
+            const after = keys.map(key => localStorage.getItem(key));
+            Storage.prototype.setItem = originalSetItem;
+            return { accepted, previous, after, rollbackAttempts };
+        });
+        expect(result.accepted).toBe(false);
+        expect(result.rollbackAttempts).toEqual(expect.arrayContaining([
+            "adc-progress", "adc-favorites", "adc-settings",
+            "adc-intentions", "adc-annual-patron"
+        ]));
+        expect(result.after[1]).toBe(result.previous[1]);
+        expect(result.after[2]).toBe(result.previous[2]);
+        expect(result.after[3]).toBe(result.previous[3]);
+        expect(result.after[4]).toBe(result.previous[4]);
+    });
+
 });
