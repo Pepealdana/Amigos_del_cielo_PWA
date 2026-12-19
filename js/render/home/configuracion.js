@@ -1,6 +1,8 @@
 /* CONFIGURACIÓN — Amigos del Cielo */
 function renderConfiguracion() {
-    const temaActual = state.configuracion?.tema || "claro";
+    const temaActual = ["claro", "oscuro", "automatico"].includes(state.configuracion?.tema)
+        ? state.configuracion.tema
+        : "claro";
     return `
         <section class="page-shell settings-page">
             <header class="page-header">

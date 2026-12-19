@@ -248,4 +248,40 @@ test.describe("Resiliencia del almacenamiento local", () => {
         expect(result.after[4]).toBe(result.previous[4]);
     });
 
+    test("rechaza respaldos con valores de configuración manipulados", async ({ page }) => {
+        await page.goto("/");
+        const result = await page.evaluate(() => {
+            const respaldo = crearRespaldo();
+            const valido = validarRespaldo(JSON.stringify(respaldo)).ok;
+            respaldo.data.settings.tema = 'claro" data-inyectado="si';
+            const manipulado = validarRespaldo(JSON.stringify(respaldo));
+            return { valido, manipulado };
+        });
+        expect(result.valido).toBe(true);
+        expect(result.manipulado.ok).toBe(false);
+    });
+
+    test("normaliza preferencias locales antes de renderizar Configuración", async ({ page }) => {
+        await page.goto("/");
+        const result = await page.evaluate(() => {
+            localStorage.setItem(STORAGE_KEYS.SETTINGS, JSON.stringify({
+                tema: 'claro" data-inyectado="si',
+                tamanoTexto: "normal",
+                idioma: "es",
+                region: "CO",
+                propiedadExtra: "<img src=x onerror=alert(1)>"
+            }));
+            cargarConfiguracion();
+            const html = renderConfiguracion();
+            return { configuracion: state.configuracion, html };
+        });
+        expect(result.configuracion).toEqual({
+            tema: "claro",
+            tamanoTexto: "normal",
+            idioma: "es",
+            region: "CO"
+        });
+        expect(result.html).not.toContain("data-inyectado");
+        expect(result.html).not.toContain("propiedadExtra");
+    });
 });
