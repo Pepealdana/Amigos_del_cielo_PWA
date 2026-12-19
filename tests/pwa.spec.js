@@ -68,7 +68,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         expect(styles.some(style => style.endsWith("/" + libraryStylesheet))).toBe(true);
         expect(serviceWorker).toContain('"./' + libraryStylesheet + '"');
         expect(serviceWorker).toContain("./css/36-inspiracion-pulido-final.css?v=2");
-        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v478";');
+        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v479";');
     });
 
     test("registra controllerchange desde la primera visita sin recargar por la activación inicial", async ({ page }) => {
@@ -226,7 +226,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
             page.evaluate(() => fetch("./service-worker.js").then(response => response.text())),
             page.evaluate(() => fetch("./js/app.js").then(response => response.text()))
         ]);
-        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v478";');
+        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v479";');
         expect(serviceWorker).not.toContain('.then(() => self.skipWaiting())');
         expect(app).toContain('document.addEventListener("visibilitychange"');
         expect(app).toContain('window.addEventListener("pageshow"');
@@ -435,7 +435,8 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         const grid = page.locator(".catalog-grid");
         await expect(grid).toBeVisible();
         const layout = await grid.evaluate(element => ({
-            columns: getComputedStyle(element).columnCount,
+            display: getComputedStyle(element).display,
+            columns: getComputedStyle(element).gridTemplateColumns.split(" ").length,
             cards: [...element.querySelectorAll(".catalog-card")].slice(0, 4).map(card => {
                 const image = card.querySelector(".catalog-card-image");
                 return {
@@ -446,7 +447,8 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
                 };
             })
         }));
-        expect(layout.columns).toBe("2");
+        expect(layout.display).toBe("grid");
+        expect(layout.columns).toBe(2);
         expect(layout.cards.length).toBeGreaterThan(0);
         expect(layout.cards.every(card => card.imageVisible && card.imageWidth > 0 && card.title && card.date)).toBe(true);
         await grid.locator(".catalog-card").first().click();
@@ -462,7 +464,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
             const cards = [...element.querySelectorAll(".catalog-card")].slice(0, 6);
             return {
                 display: getComputedStyle(element).display,
-                columns: Number(getComputedStyle(element).columnCount),
+                columns: getComputedStyle(element).gridTemplateColumns.split(" ").length,
                 cards: cards.map(card => {
                     const image = card.querySelector(".catalog-card-image");
                     const title = card.querySelector(".catalog-card-body strong");
@@ -476,7 +478,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
                 })
             };
         });
-        expect(layout.display).toBe("block");
+        expect(layout.display).toBe("grid");
         expect(layout.columns).toBe(2);
         expect(layout.cards.length).toBeGreaterThan(0);
         expect(layout.cards.every(card => card.image && card.imageHeight > 150 && card.title && card.date && card.cardHeight > 150)).toBe(true);
