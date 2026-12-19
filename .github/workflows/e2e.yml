@@ -48,8 +48,8 @@ jobs:
       - name: Instalar dependencias E2E
         run: npm install
 
-      - name: Instalar Chromium de Playwright
-        run: npx playwright install --with-deps chromium
+      - name: Instalar Chromium y WebKit de Playwright
+        run: npx playwright install --with-deps chromium webkit
 
       - name: Ejecutar pruebas E2E
         run: npm run test:e2e
