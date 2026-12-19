@@ -172,15 +172,33 @@ function guardarProgreso() {
    CONFIGURACIÓN
 ========================================== */
 
+function normalizarConfiguracionSegura(configuracion = {}, base = state.configuracion || {}) {
+    const entrada = configuracion && typeof configuracion === "object" && !Array.isArray(configuracion)
+        ? configuracion
+        : {};
+    const valoresBase = base && typeof base === "object" && !Array.isArray(base)
+        ? base
+        : {};
+
+    return {
+        tema: ["claro", "oscuro", "automatico"].includes(entrada.tema)
+            ? entrada.tema
+            : (["claro", "oscuro", "automatico"].includes(valoresBase.tema) ? valoresBase.tema : "claro"),
+        tamanoTexto: ["pequeno", "normal", "grande"].includes(entrada.tamanoTexto)
+            ? entrada.tamanoTexto
+            : (["pequeno", "normal", "grande"].includes(valoresBase.tamanoTexto) ? valoresBase.tamanoTexto : "normal"),
+        idioma: typeof entrada.idioma === "string" && /^[a-z]{2}$/i.test(entrada.idioma)
+            ? entrada.idioma.toLowerCase()
+            : (typeof valoresBase.idioma === "string" && /^[a-z]{2}$/i.test(valoresBase.idioma) ? valoresBase.idioma : "es"),
+        region: typeof entrada.region === "string" && /^[A-Z]{2}$/i.test(entrada.region)
+            ? entrada.region.toUpperCase()
+            : (typeof valoresBase.region === "string" && /^[A-Z]{2}$/i.test(valoresBase.region) ? valoresBase.region : "CO")
+    };
+}
+
 function cargarConfiguracion() {
     const configuracion = leerDeStorage(STORAGE_KEYS.SETTINGS, null);
-
-    if (configuracion && typeof configuracion === "object") {
-        state.configuracion = {
-            ...state.configuracion,
-            ...configuracion
-        };
-    }
+    state.configuracion = normalizarConfiguracionSegura(configuracion);
 }
 
 function guardarConfiguracion() {
