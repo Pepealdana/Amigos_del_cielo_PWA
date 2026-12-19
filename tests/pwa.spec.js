@@ -252,6 +252,48 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         await expect(page.locator("body")).toBeVisible();
     });
 
+    test("un fallo al solicitar SKIP_WAITING permite reintentar la actualización", async ({ page }) => {
+        await page.goto("/");
+        const resultado = await page.evaluate(() => {
+            const descriptor = Object.getOwnPropertyDescriptor(navigator.serviceWorker, "controller");
+            Object.defineProperty(navigator.serviceWorker, "controller", {
+                configurable: true,
+                value: {}
+            });
+
+            registroServiceWorkerActual = {
+                waiting: {
+                    postMessage() {
+                        throw new Error("trabajador dejó de aceptar mensajes");
+                    }
+                }
+            };
+            const primerIntento = activarActualizacionPendientePWA();
+
+            let mensajesEnReintento = 0;
+            registroServiceWorkerActual.waiting = {
+                postMessage() {
+                    mensajesEnReintento += 1;
+                }
+            };
+            const segundoIntento = activarActualizacionPendientePWA();
+
+            registroServiceWorkerActual = null;
+            if (descriptor) {
+                Object.defineProperty(navigator.serviceWorker, "controller", descriptor);
+            } else {
+                delete navigator.serviceWorker.controller;
+            }
+            return { primerIntento, segundoIntento, mensajesEnReintento };
+        });
+
+        expect(resultado).toEqual({
+            primerIntento: false,
+            segundoIntento: true,
+            mensajesEnReintento: 1
+        });
+    });
+
     test("el Service Worker nuevo no se activa por la fuerza durante su instalación", async ({ page }) => {
         await page.goto("/");
         const [serviceWorker, app] = await Promise.all([
