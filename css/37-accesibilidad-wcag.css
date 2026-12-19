@@ -54,3 +54,14 @@ body.dark #view .novena-page .saint-quote footer,
 body[data-theme="dark"] #view .novena-page .saint-quote footer {
   color: #b2c4d3 !important;
 }
+
+
+/* Contraste de los índices decorativos de relaciones entre novenas. */
+#view .novena-relations-index {
+  color: #365d7a !important;
+}
+
+/* Las descripciones de opciones pueden renderizarse en modales fuera de #view. */
+.appearance-option-description {
+  color: #666666 !important;
+}
