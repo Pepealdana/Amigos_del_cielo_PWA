@@ -37,4 +37,6 @@ jobs:
         run: go install github.com/rhysd/actionlint/cmd/actionlint@v1.7.7
 
       - name: Validate workflow syntax and expressions
-        run: "$HOME/go/bin/actionlint -color .github/workflows/*.yml"
+        run: |
+          files=(.github/workflows/*.yml)
+          "$HOME/go/bin/actionlint" -color "${files[@]}"
