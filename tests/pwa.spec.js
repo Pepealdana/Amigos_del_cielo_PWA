@@ -68,7 +68,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         expect(styles.some(style => style.endsWith("/" + libraryStylesheet))).toBe(true);
         expect(serviceWorker).toContain('"./' + libraryStylesheet + '"');
         expect(serviceWorker).toContain("./css/36-inspiracion-pulido-final.css?v=2");
-        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v484";');
+        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v485";');
         expect(serviceWorker).toContain('const CACHE_PREFIX = "amigos-del-cielo-";');
         expect(serviceWorker).toContain(".filter(key => key.startsWith(CACHE_PREFIX) && key !== CACHE_NAME)");
     });
@@ -257,7 +257,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
             page.evaluate(() => fetch("./service-worker.js").then(response => response.text())),
             page.evaluate(() => fetch("./js/app.js").then(response => response.text()))
         ]);
-        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v484";');
+        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v485";');
         expect(serviceWorker).not.toContain('.then(() => self.skipWaiting())');
         expect(app).toContain('document.addEventListener("visibilitychange"');
         expect(app).toContain('window.addEventListener("pageshow"');
