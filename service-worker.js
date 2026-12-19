@@ -450,10 +450,13 @@ self.addEventListener("fetch", event => {
                         if (response && response.ok) {
                             const clone = response.clone();
 
-                            caches.open(CACHE_NAME)
-                                .then(cache =>
-                                    cache.put(event.request, clone)
-                                );
+                            event.waitUntil(
+                                caches.open(CACHE_NAME)
+                                    .then(cache =>
+                                        cache.put(event.request, clone)
+                                    )
+                                    .catch(() => null)
+                            );
                         }
 
                         return response;
