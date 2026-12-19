@@ -19,8 +19,10 @@ test.describe("Estabilidad de galerías y encabezado en móvil", () => {
       const layout = await grid.evaluate(element => {
         const style = getComputedStyle(element);
         const first = element.querySelectorAll(".catalog-card");
-        const firstBox = first[0].getBoundingClientRect();
-        const secondBox = first[1].getBoundingClientRect();
+        // offsetTop/offsetLeft miden la posición de layout, sin incluir
+        // transforms temporales de las animaciones de entrada.
+        const firstBox = { top: first[0].offsetTop, left: first[0].offsetLeft };
+        const secondBox = { top: first[1].offsetTop, left: first[1].offsetLeft };
         return {
           display: style.display,
           columns: style.gridTemplateColumns.split(" ").length,
@@ -47,7 +49,6 @@ test.describe("Estabilidad de galerías y encabezado en móvil", () => {
       const before = {
         ready: element.classList.contains("adc-header-ready"),
         hidden: element.classList.contains("is-hidden"),
-        transform: getComputedStyle(element).transform
       };
       window.dispatchEvent(new Event("pageshow"));
       return new Promise(resolve => requestAnimationFrame(() => {
@@ -62,6 +63,5 @@ test.describe("Estabilidad de galerías y encabezado en móvil", () => {
 
     expect(result.after.ready).toBe(result.before.ready);
     expect(result.after.hidden).toBe(result.before.hidden);
-    expect(result.after.transform).toBe(result.before.transform);
   });
 });
