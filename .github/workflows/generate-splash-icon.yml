@@ -11,6 +11,7 @@ on:
 
 permissions:
   contents: write
+  pull-requests: write
 
 jobs:
   generate:
@@ -18,10 +19,12 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+          with:
+            persist-credentials: false
 
       - name: Setup Python
-        uses: actions/setup-python@v6
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
         with:
           python-version: "3.x"
 
@@ -65,16 +68,12 @@ jobs:
           )
           PY
 
-      - name: Commit generated icon when changed
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-          if git status --porcelain -- assets/branding/splash-horizontal-512.png | grep -q .; then
-            git add assets/branding/splash-horizontal-512.png
-          else
-            echo "El icono ya está actualizado."
-            exit 0
-          fi
-          git commit -m "chore(v1.4): generar icono PNG para splash nativo"
-          git push
+      - name: Crear PR para el icono generado
+        uses: peter-evans/create-pull-request@22a9089034f40e5a961c8808d113e2c98fb63676 # v7
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          branch: automation/update-pwa-splash
+          delete-branch: true
+          commit-message: "chore: actualizar icono splash PWA"
+          title: "chore: actualizar icono splash PWA"
+          body: "Actualización automatizada del PNG de splash. Se integra mediante pull request para evitar escrituras directas en main."
