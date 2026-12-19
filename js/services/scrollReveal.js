@@ -7,6 +7,25 @@
     "use strict";
 
     let observador = null;
+    let interaccionesRegistradas = false;
+
+    function revelarDesdeInteraccion(evento) {
+        const objetivo = evento.target instanceof Element
+            ? evento.target.closest('[data-reveal="stagger"]')
+            : null;
+
+        if (objetivo) revelar(objetivo);
+    }
+
+    function registrarInteracciones() {
+        if (interaccionesRegistradas) return;
+        interaccionesRegistradas = true;
+
+        // La animación nunca debe bloquear una acción real ni el foco por teclado.
+        document.addEventListener("pointerdown", revelarDesdeInteraccion, true);
+        document.addEventListener("focusin", revelarDesdeInteraccion, true);
+        document.addEventListener("click", revelarDesdeInteraccion, true);
+    }
 
     function movimientoReducido() {
         return window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches === true;
@@ -48,6 +67,8 @@
         const elementos = contenedor.querySelectorAll('[data-reveal="stagger"]');
         if (!elementos.length) return;
 
+        registrarInteracciones();
+
         if (movimientoReducido() || !("IntersectionObserver" in window)) {
             elementos.forEach(revelar);
             return;
@@ -65,7 +86,9 @@
             // Repite una secuencia corta para que las listas largas no acumulen esperas.
             const retraso = (indice % 6) * 85;
             elemento.style.setProperty("--adc-reveal-delay", retraso + "ms");
-            elemento.inert = true;
+            // No usar inert: una animación pendiente no debe retirar
+            // controles del árbol interactivo ni bloquear clics/foco.
+            elemento.inert = false;
             elemento.classList.add("adc-reveal-pending");
             instancia.observe(elemento);
         });
