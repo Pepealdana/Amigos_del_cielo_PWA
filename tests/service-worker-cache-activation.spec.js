@@ -48,7 +48,7 @@ test("la activación elimina solo cachés antiguas de Amigos del Cielo", async (
         console
     });
 
-    expect(listeners.activate).toBeTypeOf("function");
+    expect(typeof listeners.activate).toBe("function");
 
     let activation;
     listeners.activate({
