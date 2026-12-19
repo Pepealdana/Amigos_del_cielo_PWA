@@ -3,7 +3,7 @@ const fs = require("node:fs");
 const path = require("node:path");
 const vm = require("node:vm");
 
-test("la activación elimina solo cachés antiguas de Amigos del Cielo", async () => {
+test("la activación migra imágenes guardadas y elimina solo cachés antiguas de Amigos del Cielo", async () => {
     const source = fs.readFileSync(
         path.join(__dirname, "..", "service-worker.js"),
         "utf8"
@@ -15,51 +15,42 @@ test("la activación elimina solo cachés antiguas de Amigos del Cielo", async (
         "otra-aplicacion-v12",
         "workbox-runtime-cache"
     ];
+    const imageRequest = { url: "https://example.test/assets/images/santos/san-jose.webp" };
+    const htmlRequest = { url: "https://example.test/index.html" };
+    const imageResponse = { cached: "image" };
     const deleted = [];
+    const migrated = [];
     let claimed = false;
     const listeners = {};
+    const previousCache = {
+        async keys() { return [imageRequest, htmlRequest]; },
+        async match(request) { return request === imageRequest ? imageResponse : undefined; }
+    };
+    const currentCache = {
+        async put(request, response) { migrated.push({ request, response }); }
+    };
 
     const self = {
-        addEventListener(type, listener) {
-            listeners[type] = listener;
-        },
-        clients: {
-            async claim() {
-                claimed = true;
-            }
-        }
+        addEventListener(type, listener) { listeners[type] = listener; },
+        clients: { async claim() { claimed = true; } }
     };
 
     const caches = {
-        async keys() {
-            return [...cacheNames];
+        async keys() { return [...cacheNames]; },
+        async open(name) {
+            return name === "amigos-del-cielo-v485" ? currentCache : previousCache;
         },
-        async delete(name) {
-            deleted.push(name);
-            return true;
-        }
+        async delete(name) { deleted.push(name); return true; }
     };
 
-    vm.runInNewContext(source, {
-        self,
-        caches,
-        URL,
-        Promise,
-        console
-    });
-
-    expect(typeof listeners.activate).toBe("function");
+    vm.runInNewContext(source, { self, caches, URL, Promise, console });
 
     let activation;
-    listeners.activate({
-        waitUntil(promise) {
-            activation = promise;
-        }
-    });
-
+    listeners.activate({ waitUntil(promise) { activation = promise; } });
     await activation;
 
-    expect(deleted).toEqual(["amigos-del-cielo-v483"]);
+    expect(migrated).toEqual([{ request: imageRequest, response: imageResponse }]);
+    expect(deleted).toEqual(["amigos-del-cielo-v483", "amigos-del-cielo-v484"]);
     expect(claimed).toBe(true);
 });
 
