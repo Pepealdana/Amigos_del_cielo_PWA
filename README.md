@@ -25,7 +25,7 @@ La aplicación está diseñada para:
 
 ## Alcance actual
 
-**Versión actual: 1.7.1**
+**Versión actual: 1.8.0**
 
 La versión 1.5.0 consolida la experiencia de descubrimiento y continuidad: Mi Camino, exploración por virtudes e intenciones, descubrimiento variable del catálogo y adaptación responsive para pantallas móviles.
 
@@ -176,16 +176,16 @@ Esto permite separar:
 
 ### Catálogo actual
 
-La versión 1.5.0 contiene **112 registros publicados**:
+El catálogo actual contiene **119 registros publicados**:
 
-- 63 santos.
-- 8 beatos.
-- 34 advocaciones marianas.
+- 68 santos.
+- 9 beatos.
+- 35 advocaciones marianas.
 - 7 devociones.
 
-Los 112 registros cuentan con `sourceFile` y estructura de oración configurada.
+Los 119 registros están distribuidos en los cuatro catálogos canónicos de la aplicación.
 
-La distribución de estructuras de oración es:
+La distribución de estructuras de oración documentada en la matriz histórica v1.4 es:
 
 - 105 `standard-novena`.
 - 1 `divine-mercy`.
@@ -421,7 +421,7 @@ Esta versión incorpora:
 
 ## Calidad y estado de publicación
 
-La versión 1.5.0 consolida la experiencia de descubrimiento y continuidad, incorpora el primer modelo de camino personal y mantiene el sistema central de oraciones y la estabilidad de la PWA. Se han revisado la estructura de los 112 registros, las referencias de contenido, las estructuras de oración, el renderizado diario, el progreso de las novenas, la navegación, la instalación PWA, el funcionamiento offline y la experiencia de lectura.
+La versión 1.5.0 consolida la experiencia de descubrimiento y continuidad, incorpora el primer modelo de camino personal y mantiene el sistema central de oraciones y la estabilidad de la PWA. Se han revisado la estructura de los 112 registros de aquella etapa, las referencias de contenido, las estructuras de oración, el renderizado diario, el progreso de las novenas, la navegación, la instalación PWA, el funcionamiento offline y la experiencia de lectura.
 
 Las validaciones automáticas de integridad, CodeQL, Lighthouse CI y el despliegue de GitHub Pages se ejecutan mediante GitHub Actions. La revisión funcional manual complementa estas verificaciones.
 
@@ -431,13 +431,13 @@ La navegación interna mantiene el contexto en la URL y permite utilizar Atrás/
 
 ## Estado del proyecto
 
-**Versión de aplicación:** 1.5.0
+**Versión de aplicación:** 1.8.0
 
-**Estado:** V1.5.0 — experiencia de descubrimiento, Mi Camino y adaptación móvil
+**Estado:** V1.8.0 — evolución incremental de navegación, lectura y estabilidad de la PWA
 
-**Catálogo:** 112 registros publicados
+**Catálogo:** 119 registros publicados (68 santos, 9 beatos, 35 advocaciones marianas y 7 devociones)
 
-**Service Worker:** caché v336
+**Service Worker:** caché v483
 
 **Tipo:** Progressive Web App
 
