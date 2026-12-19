@@ -75,8 +75,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
     test("carga el tema guardado desde un archivo externo antes de las hojas de estilo", async ({ page }) => {
         await page.goto("/");
 
-        const scripts = page.locator("script");
-        await expect(scripts.filter({ has: page.locator('[src="js/services/themePreload.js"]') })).toHaveCount(1);
+        await expect(page.locator('script[src="js/services/themePreload.js"]')).toHaveCount(1);
         await expect(page.locator("script:not([src])")).toHaveCount(0);
 
         const order = await page.evaluate(() => {
