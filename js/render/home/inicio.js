@@ -614,8 +614,7 @@ function renderInicio(catalogo = [], progreso = {}) {
                         placeholder="Buscar una novena, santo o devoción..."
                         autocomplete="off"
                         aria-label="Buscar una novena, santo o devoción"
-                        aria-controls="home-search-results"
-                        aria-expanded="false">
+                        aria-controls="home-search-results">
 
                 </div>
 

@@ -1,0 +1,82 @@
+/* Ajustes puntuales derivados de la auditoría axe-core.
+   Mantiene la identidad azul y dorada y eleva el contraste a WCAG AA. */
+
+/* Inicio: texto oscuro sobre el azul secundario. */
+#view .btn-secondary[data-action="open-novena"] {
+  color: #1e3852 !important;
+}
+
+/* Navegación inferior: contraste mínimo AA sobre superficies claras. */
+.bottom-nav-item {
+  color: #5d7082 !important;
+}
+
+/* Catálogo: el chip seleccionado conserva texto blanco con fondo más profundo. */
+#view .catalog-section-chip.active {
+  color: #ffffff !important;
+  background-color: #4c6f96 !important;
+}
+
+/* Biblioteca: mejora las etiquetas y textos secundarios sobre blanco. */
+#view .library-new {
+  --library-muted: #5b6d80;
+}
+
+/* Conserva la paleta clara/oscura ya definida para la Biblioteca. */
+html[data-theme="oscuro"] #view .library-new,
+html.dark-preload #view .library-new,
+body.dark #view .library-new {
+  --library-muted: #b2c4d3;
+}
+
+
+/* Configuración: los textos descriptivos de las opciones de tema. */
+#view .appearance-option-description {
+  color: #707070 !important;
+}
+
+/* Portada de novena: referencia bíblica dentro de la cita. */
+#view .novena-page .saint-quote footer {
+  color: #6f6f6f !important;
+}
+
+
+/* El contraste claro no debe alterar la paleta del modo oscuro. */
+html.dark-preload #view .appearance-option-description,
+html[data-theme="oscuro"] #view .appearance-option-description,
+html[data-theme="dark"] #view .appearance-option-description,
+body.dark #view .appearance-option-description,
+body[data-theme="dark"] #view .appearance-option-description,
+html.dark-preload #view .novena-page .saint-quote footer,
+html[data-theme="oscuro"] #view .novena-page .saint-quote footer,
+html[data-theme="dark"] #view .novena-page .saint-quote footer,
+body.dark #view .novena-page .saint-quote footer,
+body[data-theme="dark"] #view .novena-page .saint-quote footer {
+  color: #b2c4d3 !important;
+}
+
+
+/* Contraste de los índices decorativos de relaciones entre novenas. */
+#view .novena-relations-index {
+  color: #365d7a !important;
+}
+
+/* Las descripciones de opciones pueden renderizarse en modales fuera de #view. */
+.appearance-option .appearance-option-description,
+button.appearance-option > .appearance-option-description {
+  color: #555555 !important;
+}
+
+#view .novena-page .saint-quote footer {
+  color: #595959 !important;
+}
+
+
+/* Conserva la descripción clara cuando el tema oscuro está activo. */
+html.dark-preload button.appearance-option > .appearance-option-description,
+html[data-theme="oscuro"] button.appearance-option > .appearance-option-description,
+html[data-theme="dark"] button.appearance-option > .appearance-option-description,
+body.dark button.appearance-option > .appearance-option-description,
+body[data-theme="dark"] button.appearance-option > .appearance-option-description {
+  color: #b2c4d3 !important;
+}
