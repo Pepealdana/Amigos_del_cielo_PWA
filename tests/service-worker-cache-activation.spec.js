@@ -106,14 +106,18 @@ test("las imágenes se almacenan bajo demanda y no bloquean la instalación del 
     expect(precached).toContain("./index.html");
 
     let responsePromise;
+    let backgroundPromise;
     listeners.fetch({
         request: {
             method: "GET",
             url: "https://example.test/assets/images/santos/ejemplo.webp"
         },
-        respondWith(promise) { responsePromise = promise; }
+        respondWith(promise) { responsePromise = promise; },
+        waitUntil(promise) { backgroundPromise = promise; }
     });
     const response = await responsePromise;
     expect(response.status).toBe(200);
+    expect(backgroundPromise).toBeInstanceOf(Promise);
+    await backgroundPromise;
     expect(stored).toContain("https://example.test/assets/images/santos/ejemplo.webp");
 });
