@@ -218,6 +218,7 @@ test.describe("Resiliencia del almacenamiento local", () => {
             let failedRestore = false;
             let failedRollback = false;
             Storage.prototype.setItem = function (key, value) {
+                if (keys.includes(key) && failedRestore) rollbackAttempts.push(key);
                 if (key === STORAGE_KEYS.SETTINGS && !failedRestore) {
                     failedRestore = true;
                     throw new Error("Fallo de escritura principal");
@@ -226,7 +227,6 @@ test.describe("Resiliencia del almacenamiento local", () => {
                     failedRollback = true;
                     throw new Error("Fallo de rollback");
                 }
-                if (keys.includes(key) && failedRestore) rollbackAttempts.push(key);
                 return originalSetItem.call(this, key, value);
             };
             const accepted = guardarRestauracionBackup({
