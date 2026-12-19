@@ -22,6 +22,10 @@ test("la activación migra imágenes guardadas y elimina solo cachés antiguas d
     const migrated = [];
     let claimed = false;
     const listeners = {};
+    const emptyPreviousCache = {
+        async keys() { return []; },
+        async match() { return undefined; }
+    };
     const previousCache = {
         async keys() { return [imageRequest, htmlRequest]; },
         async match(request) { return request === imageRequest ? imageResponse : undefined; }
@@ -38,7 +42,9 @@ test("la activación migra imágenes guardadas y elimina solo cachés antiguas d
     const caches = {
         async keys() { return [...cacheNames]; },
         async open(name) {
-            return name === "amigos-del-cielo-v485" ? currentCache : previousCache;
+            if (name === "amigos-del-cielo-v485") return currentCache;
+            if (name === "amigos-del-cielo-v484") return previousCache;
+            return emptyPreviousCache;
         },
         async delete(name) { deleted.push(name); return true; }
     };
