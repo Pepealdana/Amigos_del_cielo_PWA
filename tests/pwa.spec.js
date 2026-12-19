@@ -77,6 +77,8 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
 
         await expect(page.locator('script[src="js/services/themePreload.js"]')).toHaveCount(1);
         await expect(page.locator("script:not([src])")).toHaveCount(0);
+        const serviceWorker = await page.evaluate(() => fetch("./service-worker.js").then(response => response.text()));
+        expect(serviceWorker).toContain('"./js/services/themePreload.js"');
 
         const order = await page.evaluate(() => {
             const preload = document.querySelector('script[src="js/services/themePreload.js"]');
