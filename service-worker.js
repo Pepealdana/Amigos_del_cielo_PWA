@@ -255,11 +255,36 @@ self.addEventListener("install", event => {
 self.addEventListener("activate", event => {
     event.waitUntil(
         caches.keys()
-            .then(keys => Promise.all(
-                keys
-                    .filter(key => key.startsWith(CACHE_PREFIX) && key !== CACHE_NAME)
-                    .map(key => caches.delete(key))
-            ))
+            .then(keys => {
+                const previousCaches = keys.filter(
+                    key => key.startsWith(CACHE_PREFIX) && key !== CACHE_NAME
+                );
+
+                return caches.open(CACHE_NAME).then(async currentCache => {
+                    // Conserva las imágenes que el usuario ya había visitado
+                    // antes de retirar las cachés de versiones anteriores.
+                    for (const cacheName of previousCaches) {
+                        const previousCache = await caches.open(cacheName);
+                        const requests = await previousCache.keys();
+
+                        for (const request of requests) {
+                            const requestUrl = new URL(request.url);
+                            if (!requestUrl.pathname.includes("/assets/images/")) {
+                                continue;
+                            }
+
+                            const response = await previousCache.match(request);
+                            if (response) {
+                                await currentCache.put(request, response);
+                            }
+                        }
+                    }
+
+                    await Promise.all(
+                        previousCaches.map(cacheName => caches.delete(cacheName))
+                    );
+                });
+            })
             .then(() => self.clients.claim())
     );
 });
