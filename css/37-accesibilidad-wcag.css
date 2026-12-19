@@ -62,6 +62,11 @@ body[data-theme="dark"] #view .novena-page .saint-quote footer {
 }
 
 /* Las descripciones de opciones pueden renderizarse en modales fuera de #view. */
-.appearance-option-description {
-  color: #666666 !important;
+.appearance-option .appearance-option-description,
+button.appearance-option > .appearance-option-description {
+  color: #555555 !important;
+}
+
+#view .novena-page .saint-quote footer {
+  color: #595959 !important;
 }
