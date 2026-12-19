@@ -1,0 +1,57 @@
+# Mantenimiento de Amigos del Cielo
+
+## Propósito
+
+Este documento conserva los acuerdos operativos necesarios para mantener el proyecto aunque haya periodos de inactividad o cambie el equipo de trabajo. El repositorio es la fuente de verdad: las decisiones importantes deben quedar reflejadas aquí y en los documentos técnicos correspondientes.
+
+## Principios que no se deben romper
+
+1. La PWA es el producto principal y la fuente de verdad.
+2. No duplicar lógica de negocio para una futura distribución Android mediante TWA.
+3. Mantener la aplicación estática mientras cubra las necesidades; no introducir backend ni servicios externos sin una necesidad justificada.
+4. Preferir dependencias pequeñas, mantenidas y con licencia compatible.
+5. Mantener permisos mínimos en GitHub Actions y fijar las Actions a SHA completo.
+6. No fusionar PR con pruebas requeridas fallidas, pendientes, ausentes o canceladas.
+7. No desactivar controles para conseguir una fusión. Corregir la causa y volver a validar.
+
+## Rutina de mantenimiento
+
+| Frecuencia | Actividad | Mecanismo conocido |
+| --- | --- | --- |
+| Semanal | Revisar actualizaciones de npm y GitHub Actions | Dependabot |
+| Semanal | Analizar JavaScript con CodeQL | Workflow programado |
+| Semanal | Revisar vulnerabilidades npm y firmas del registro | Dependency Security |
+| Semanal | Generar y validar SBOM CycloneDX | Software Bill of Materials |
+| En cada PR a main | Ejecutar E2E, controles estáticos, CodeQL, Lighthouse, validaciones, auditoría npm, SBOM y lint de workflows | GitHub Actions |
+| En cambios relevantes de main | Ejecutar los workflows configurados para push; algunos están limitados por rutas | GitHub Actions |
+| Trimestral (recomendado) | Revisión manual de workflows, permisos, dependencias, documentación y reglas de rama | Responsable del repositorio |
+
+La revisión trimestral es una recomendación operativa, no una tarea automatizada configurada.
+
+## Cuando el proyecto ha estado inactivo
+
+Antes de reanudar cambios:
+
+1. Leer este documento, `docs/ci-cd-security.md`, `docs/release-checklist.md`, `SECURITY.md` y el README.
+2. Consultar el estado real de `main`, PR abiertos y workflows recientes.
+3. Revisar Dependabot y cambios pendientes de dependencias.
+4. Confirmar que los checks requeridos siguen configurados y se ejecutan.
+5. Ejecutar una PR pequeña de mantenimiento si hace falta comprobar el flujo completo.
+6. Revisar el Service Worker y su versión de caché cuando cambien recursos que se precargan o almacenan.
+
+No asumir que un control sigue activo solo porque aparece mencionado en documentación antigua: verificar su configuración y su última ejecución.
+
+## Gestión de actualizaciones
+
+- Evaluar cada PR de Dependabot por compatibilidad, cambios mayores y estado de mantenimiento de la dependencia.
+- No fusionar actualizaciones mayores automáticamente sin revisar notas de versión y regresiones.
+- Ejecutar la batería completa de checks requerida.
+- Evitar añadir una dependencia si una API nativa o una solución ya presente resuelve el problema de forma mantenible.
+
+## Datos y contenido
+
+Los cambios en catálogos, novenas, biografías, imágenes y referencias deben respetar las convenciones de `docs/convenciones.md`, `docs/json.md` y `docs/guia-nueva-novena.md` según corresponda. Validar referencias, rutas de imágenes y estructuras de oración antes de publicar.
+
+## Continuidad y decisiones
+
+Toda decisión arquitectónica que afecte al futuro debe registrarse en documentación del repositorio y, cuando corresponda, en el historial de cambios. No depender de conversaciones o memoria personal como único registro de decisiones.

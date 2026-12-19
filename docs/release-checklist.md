@@ -1,0 +1,49 @@
+# Lista de verificación para cambios y publicaciones
+
+## Antes de abrir un Pull Request
+
+- [ ] Confirmar que la rama parte del `main` actualizado.
+- [ ] Revisar arquitectura, dependencias y efectos secundarios de los archivos afectados.
+- [ ] Definir qué pruebas cubren el cambio y qué regresiones pueden aparecer.
+- [ ] Ejecutar las pruebas locales disponibles y registrar con precisión sus resultados.
+- [ ] Revisar accesibilidad, responsive y funcionamiento offline si el cambio afecta interfaz o PWA.
+- [ ] Si cambian recursos cacheados, revisar y actualizar la versión del Service Worker según corresponda.
+- [ ] Si cambian datos, validar JSON, identificadores, referencias, imágenes y estructuras de oración.
+- [ ] Revisar el diff para detectar archivos accidentales, secretos, duplicación o cambios fuera de alcance.
+- [ ] Actualizar documentación y CHANGELOG cuando el cambio altere comportamiento, arquitectura u operación.
+
+## Validación del Pull Request
+
+No fusionar hasta que:
+
+- [ ] Los nueve checks requeridos por el ruleset de main estén presentes y en estado `success`.
+- [ ] No haya checks pendientes, en cola, cancelados o fallidos.
+- [ ] El PR esté actualizado con la rama base.
+- [ ] El diff y los archivos modificados hayan sido revisados.
+- [ ] Los cambios de seguridad y permisos sean coherentes con mínimo privilegio.
+- [ ] Se hayan resuelto conflictos y comentarios relevantes.
+
+Un check ausente no equivale a éxito. Si un workflow no se ejecuta, investigar por qué antes de fusionar.
+
+## Después de fusionar
+
+- [ ] Confirmar que GitHub reporta el PR como merged y registrar el SHA de merge.
+- [ ] Consultar los workflows disparados por el push a main.
+- [ ] Esperar a que terminen y verificar que no haya fallos.
+- [ ] Comprobar el despliegue de GitHub Pages cuando aplique.
+- [ ] Revisar la PWA publicada en navegador y, cuando el cambio lo amerite, en Android.
+- [ ] Verificar instalación, navegación, actualización y modo offline si se tocaron manifest, Service Worker o recursos cacheados.
+- [ ] Si se detecta regresión, detener la siguiente etapa y corregir mediante un nuevo PR.
+
+## Recuperación ante una publicación defectuosa
+
+1. Identificar el commit o PR que introdujo la regresión.
+2. Evaluar si procede revertir el commit mediante un PR de reversión o preparar una corrección hacia adelante.
+3. No editar directamente main ni desactivar las protecciones.
+4. Repetir los checks requeridos antes de fusionar la reversión o corrección.
+5. Verificar el despliegue y el comportamiento de la PWA después de la recuperación.
+6. Si el problema involucra caché, comprobar la estrategia y versión del Service Worker; no borrar o cambiar cachés indiscriminadamente sin entender el impacto.
+
+## Criterio de cierre
+
+Un cambio no se considera terminado solo porque el PR se haya fusionado. Se considera cerrado cuando la validación posterior al merge y el despliegue aplicable han finalizado correctamente y la documentación quedó actualizada.
