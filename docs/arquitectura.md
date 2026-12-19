@@ -2,8 +2,8 @@
 
 ## Estado
 
-**Versión:** 1.4.1  
-**Service Worker:** v269
+**Versión:** 1.8.0  
+**Service Worker:** v483
 
 ## Capas
 
