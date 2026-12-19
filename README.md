@@ -461,3 +461,14 @@ El propósito de la aplicación es servir como apoyo para la vida de oración y 
 El proyecto mantiene una arquitectura estática sin cuentas ni contraseñas, y ya dispone de `SECURITY.md`, CodeQL y Dependabot. En esta fase se añade además un control estático automatizado que detecta patrones de alto riesgo como `eval()`, `new Function()`, URLs `javascript:` y scripts externos servidos por HTTP.
 
 El uso de `innerHTML` continúa permitido únicamente en los renderizadores que construyen HTML controlado por el propio proyecto y aplican `escaparHTML()` a los valores dinámicos. La validación de seguridad no sustituye la revisión de los renderizadores cuando se incorporen nuevas fuentes externas.
+
+
+## Mantenimiento, CI/CD y continuidad
+
+El mantenimiento del proyecto, la descripción de los controles de CI/CD y el procedimiento de publicación se conservan en documentos específicos:
+
+- [Mantenimiento y continuidad](docs/maintenance.md): rutina de mantenimiento, reanudación después de periodos de inactividad y principios que deben preservarse.
+- [CI/CD y seguridad](docs/ci-cd-security.md): workflows, checks obligatorios de main, permisos y alcance de los controles.
+- [Lista de verificación de cambios y publicaciones](docs/release-checklist.md): validación previa, criterios de fusión y comprobaciones posteriores al merge.
+
+La documentación describe la configuración conocida del repositorio; los workflows y el ruleset de GitHub son la referencia operativa y deben verificarse cuando se realicen cambios.
