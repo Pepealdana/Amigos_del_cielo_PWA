@@ -19,6 +19,11 @@ module.exports = defineConfig({
         {
             name: "chromium-android",
             use: { ...devices["Pixel 5"] }
+        },
+        {
+            name: "webkit-iphone",
+            testMatch: "**/ios-layout-stability.spec.js",
+            use: { ...devices["iPhone 13"] }
         }
     ],
     webServer: {
