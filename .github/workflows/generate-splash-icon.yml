@@ -12,10 +12,6 @@ on:
       - fix/v1.4-cache-and-native-splash
   workflow_dispatch:
 
-permissions:
-  contents: write
-  pull-requests: write
-
 jobs:
   generate:
     permissions:
