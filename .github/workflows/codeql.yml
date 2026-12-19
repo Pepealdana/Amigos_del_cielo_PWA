@@ -16,13 +16,6 @@ on:
       - ".github/workflows/codeql.yml"
   pull_request:
     branches: ["main"]
-    paths:
-      - "js/**"
-      - "scripts/**"
-      - "*.js"
-      - "*.html"
-      - "data/**"
-      - ".github/workflows/codeql.yml"
   schedule:
     - cron: "32 3 * * 1"
 
