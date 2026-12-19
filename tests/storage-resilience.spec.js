@@ -210,7 +210,7 @@ test.describe("Resiliencia del almacenamiento local", () => {
     test("continúa revirtiendo los apartados restantes si falla una escritura de rollback", async ({ page }) => {
         await page.goto("/");
         const result = await page.evaluate(() => {
-            const keys = [STORAGE_KEYS.PROGRESS, STORAGE_KEYS.FAVORITES, STORAGE_KEYS.SETTINGS, STORAGE_KEYS.INTENTIONS, STORAGE_KEYS.ANNUAL_PATRON];
+            const keys = ["adc-progress", "adc-favorites", "adc-settings", "adc-intentions", "adc-annual-patron"];
             const previous = keys.map((key, index) => JSON.stringify({ anterior: index }));
             keys.forEach((key, index) => localStorage.setItem(key, previous[index]));
             const originalSetItem = Storage.prototype.setItem;
