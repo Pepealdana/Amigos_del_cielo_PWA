@@ -1,0 +1,89 @@
+const { test, expect } = require("@playwright/test");
+const axe = require("axe-core");
+
+/*
+ * Auditoría inicial no bloqueante.
+ *
+ * Esta primera etapa registra la línea base WCAG 2.1 A/AA y 2.2 A/AA
+ * en las vistas principales. No se convierte todavía cada hallazgo en
+ * un fallo de CI: primero debemos conocer los problemas existentes,
+ * corregirlos y después establecer umbrales de bloqueo por impacto.
+ */
+const ROUTES = [
+  { name: "Inicio", path: "/" },
+  { name: "Santos", path: "/?ruta=santos" },
+  { name: "Biblioteca", path: "/?ruta=biblioteca" },
+  { name: "Rosario", path: "/?ruta=rosario" },
+  { name: "Inspiración", path: "/?ruta=camino" },
+  { name: "Configuración", path: "/?ruta=configuracion" },
+  { name: "Portada de novena", path: "/?ruta=portada&novena=san-jose" }
+];
+
+test.describe("Auditoría inicial de accesibilidad WCAG", () => {
+  test("registra hallazgos de las vistas principales en escritorio y Android", async ({ page }, testInfo) => {
+    test.setTimeout(120_000);
+
+    for (const route of ROUTES) {
+      await test.step(route.name, async () => {
+        await page.goto(route.path);
+        await expect(page.locator("#view")).toBeVisible();
+        await expect(page.locator("#view > *").first()).toBeVisible();
+
+        await page.addScriptTag({ content: axe.source });
+
+        const results = await page.evaluate(async () => {
+          return window.axe.run(document, {
+            runOnly: {
+              type: "tag",
+              values: ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22a", "wcag22aa"]
+            }
+          });
+        });
+
+        const report = {
+          route: route.name,
+          url: route.path,
+          scannedAt: new Date().toISOString(),
+          violationCount: results.violations.length,
+          violations: results.violations.map(item => ({
+            id: item.id,
+            impact: item.impact,
+            help: item.help,
+            helpUrl: item.helpUrl,
+            nodes: item.nodes.map(node => ({
+              target: node.target,
+              html: node.html,
+              summary: node.failureSummary
+            }))
+          })),
+          incomplete: results.incomplete.map(item => ({
+            id: item.id,
+            impact: item.impact,
+            help: item.help
+          }))
+        };
+
+        await testInfo.attach(
+          "accesibilidad-" + route.name.toLowerCase().replace(/[^a-z0-9]+/g, "-") + ".json",
+          {
+            body: JSON.stringify(report, null, 2),
+            contentType: "application/json"
+          }
+        );
+
+        console.log(
+          "[A11Y BASELINE] " + route.name +
+          ": " + report.violationCount + " reglas con hallazgos."
+        );
+        for (const violation of report.violations) {
+          console.log(
+            "[A11Y] " + violation.impact + " | " +
+            violation.id + " | " + violation.help
+          );
+        }
+
+        expect(results).toHaveProperty("violations");
+      });
+    }
+  });
+});
