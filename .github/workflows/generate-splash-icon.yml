@@ -1,5 +1,8 @@
 name: Generate PWA splash icon
 
+permissions:
+  contents: read
+
 # El PNG generado se conserva en el repositorio para que Pages y la PWA lo sirvan directamente.
 
 on:
@@ -15,6 +18,9 @@ permissions:
 
 jobs:
   generate:
+    permissions:
+      contents: write
+      pull-requests: write
     runs-on: ubuntu-latest
 
     steps:
