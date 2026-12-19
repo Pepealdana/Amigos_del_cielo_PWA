@@ -167,14 +167,15 @@ test.describe("Resiliencia del almacenamiento local", () => {
             cambiarTamanoTexto("grande");
             const snapshot = {
                 configuracion: state.configuracion,
-                escala: getComputedStyle(document.documentElement).getPropertyValue("--text-scale").trim()
+                escala: getComputedStyle(document.documentElement).getPropertyValue("--text-scale").trim(),
+                escalaEsperada: obtenerEscalaTexto("normal")
             };
             Storage.prototype.setItem = originalSetItem;
             return snapshot;
         });
 
         expect(result.configuracion.tamanoTexto).toBe("normal");
-        expect(result.escala).toBe(obtenerEscalaTexto("normal"));
+        expect(result.escala).toBe(result.escalaEsperada);
     });
 
 });
