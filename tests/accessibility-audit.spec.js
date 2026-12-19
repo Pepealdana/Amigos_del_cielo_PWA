@@ -27,7 +27,7 @@ test.describe("Auditoría inicial de accesibilidad WCAG", () => {
       await test.step(route.name, async () => {
         await page.goto(route.path);
         await expect(page.locator("#view")).toBeVisible();
-        await expect(page.locator("#view").locator("> *").first()).toBeVisible();
+        await expect(page.locator("#view > *").first()).toBeVisible();
 
         await page.addScriptTag({ content: axe.source });
 
@@ -83,7 +83,6 @@ test.describe("Auditoría inicial de accesibilidad WCAG", () => {
         }
 
         expect(results).toHaveProperty("violations");
-        await page.goto("/");
       });
     }
   });
