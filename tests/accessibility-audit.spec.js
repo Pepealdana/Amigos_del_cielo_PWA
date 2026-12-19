@@ -91,4 +91,36 @@ test.describe("Auditoría inicial de accesibilidad WCAG", () => {
       });
     }
   });
+
+  test("el enlace para saltar al contenido funciona con teclado", async ({ page }) => {
+    await page.goto("/");
+    await page.keyboard.press("Tab");
+
+    const skipLink = page.locator(".skip-link");
+    await expect(skipLink).toBeFocused();
+    await expect(skipLink).toHaveAttribute("href", "#view");
+
+    await page.keyboard.press("Enter");
+    await expect(page.locator("#view")).toBeFocused();
+  });
+
+  test("el menú lateral gestiona el foco y se cierra con Escape", async ({ page }) => {
+    await page.goto("/");
+    const menuButton = page.locator("#btn-menu");
+    const menu = page.locator("#side-menu");
+
+    await menuButton.focus();
+    await page.keyboard.press("Enter");
+
+    await expect(menuButton).toHaveAttribute("aria-expanded", "true");
+    await expect(menu).toHaveAttribute("aria-hidden", "false");
+    await expect(menu.locator("#menu-inicio")).toBeFocused();
+
+    await page.keyboard.press("Escape");
+
+    await expect(menuButton).toHaveAttribute("aria-expanded", "false");
+    await expect(menu).toHaveAttribute("aria-hidden", "true");
+    await expect(menuButton).toBeFocused();
+  });
+
 });
