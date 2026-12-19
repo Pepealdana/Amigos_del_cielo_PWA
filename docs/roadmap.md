@@ -34,6 +34,10 @@ La aplicación continuará desarrollándose como una **PWA multiplataforma**, pe
 
 **Versión funcional registrada en APP_CONFIG: 1.8.0**
 
+**Catálogo verificado en main:** 119 registros (68 santos, 9 beatos, 35 advocaciones marianas y 7 devociones).
+
+**Service Worker en main:** caché v483.
+
 La etapa V1.9 de navegación, accesibilidad y experiencia de lectura está integrada en main. El Bloque B se ejecuta conforme a docs/bloque-b-matriz.md.
 
 La versión 1.5.0 cierra una etapa centrada en descubrimiento, continuidad de oración, adaptación móvil y el primer modelo de camino personal.
@@ -127,7 +131,7 @@ La versión 1.5.0 cierra una etapa centrada en descubrimiento, continuidad de or
 
 La versión funcional se mantiene en APP_CONFIG.version.
 
-La aplicación está en **1.7.0**. El Service Worker utiliza **v349** como identificador de caché. La navegación interna utiliza ?ruta= y los enlaces directos de novenas mantienen compatibilidad con ?novena=.
+La aplicación está en **1.8.0**. El Service Worker utiliza **v483** como identificador de caché. La navegación interna utiliza ?ruta= y los enlaces directos de novenas mantienen compatibilidad con ?novena=.
 
 La versión funcional y la generación de caché son conceptos distintos: la primera identifica cambios de producto; la segunda invalida recursos del navegador.
 
