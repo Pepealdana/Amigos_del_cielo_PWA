@@ -25,7 +25,7 @@ function validarRespaldo(texto){
 function combinarProgresoBackup(a,b){const out={...a};for(const [id,n] of Object.entries(b)){const p=out[id];if(!p){out[id]=clonarBackup(n);continue;}const fa=Date.parse(p.fecha||p.fechaInicio||0)||0,fb=Date.parse(n.fecha||n.fechaInicio||0)||0,base=fb>=fa?n:p,dias=[...new Set([...(p.diasVisitados||p.completados||[]),...(n.diasVisitados||n.completados||[])])].filter(Number.isInteger).sort((x,y)=>x-y),hist=[...(p.historialCompletaciones||[]),...(n.historialCompletaciones||[])].filter(x=>x?.fechaFinalizacion);out[id]={...clonarBackup(base),diasVisitados:dias,historialCompletaciones:[...new Map(hist.map(x=>[x.fechaFinalizacion,x])).values()],fechaInicio:[p.fechaInicio,n.fechaInicio].filter(Boolean).sort()[0]||base.fechaInicio};}return out;}
 function prepararRestauracionBackup(b,modo){
  const d=b.data;
- if(modo==="reemplazar")return {...clonarBackup(d),settings:normalizarConfiguracionSegura(d.settings)};
+ if(modo==="reemplazar")return {...clonarBackup(d),settings:normalizarConfiguracionSegura(d.settings,{tema:"claro",tamanoTexto:"normal",idioma:"es",region:"CO"})};
  if(modo!=="combinar")throw new Error("Modo no válido.");
  return {
   progress:combinarProgresoBackup(state.progreso||{},d.progress),
