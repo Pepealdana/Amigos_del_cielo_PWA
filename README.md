@@ -185,7 +185,7 @@ El catálogo actual contiene **119 registros publicados**:
 
 Los 119 registros están distribuidos en los cuatro catálogos canónicos de la aplicación.
 
-La distribución de estructuras de oración es:
+La distribución de estructuras de oración documentada en la matriz histórica v1.4 es:
 
 - 105 `standard-novena`.
 - 1 `divine-mercy`.
@@ -421,7 +421,7 @@ Esta versión incorpora:
 
 ## Calidad y estado de publicación
 
-La versión 1.5.0 consolida la experiencia de descubrimiento y continuidad, incorpora el primer modelo de camino personal y mantiene el sistema central de oraciones y la estabilidad de la PWA. Se han revisado la estructura de los 119 registros, las referencias de contenido, las estructuras de oración, el renderizado diario, el progreso de las novenas, la navegación, la instalación PWA, el funcionamiento offline y la experiencia de lectura.
+La versión 1.5.0 consolida la experiencia de descubrimiento y continuidad, incorpora el primer modelo de camino personal y mantiene el sistema central de oraciones y la estabilidad de la PWA. Se han revisado la estructura de los 112 registros de aquella etapa, las referencias de contenido, las estructuras de oración, el renderizado diario, el progreso de las novenas, la navegación, la instalación PWA, el funcionamiento offline y la experiencia de lectura.
 
 Las validaciones automáticas de integridad, CodeQL, Lighthouse CI y el despliegue de GitHub Pages se ejecutan mediante GitHub Actions. La revisión funcional manual complementa estas verificaciones.
 
