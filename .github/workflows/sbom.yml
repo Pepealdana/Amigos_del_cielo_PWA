@@ -1,0 +1,61 @@
+name: Software Bill of Materials
+
+on:
+  push:
+    branches: ["main"]
+    paths:
+      - "package.json"
+      - "package-lock.json"
+      - ".github/workflows/sbom.yml"
+  pull_request:
+    branches: ["main"]
+    paths:
+      - "package.json"
+      - "package-lock.json"
+      - ".github/workflows/sbom.yml"
+  schedule:
+    - cron: "29 4 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  sbom:
+    name: Generate and validate npm SBOM
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v6
+
+      - name: Instalar Node.js
+        uses: actions/setup-node@v6
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Instalar dependencias bloqueadas
+        run: npm ci
+
+      - name: Generar SBOM CycloneDX
+        run: npm sbom --sbom-format=cyclonedx --sbom-type=application > sbom.cdx.json
+
+      - name: Validar estructura del SBOM
+        run: |
+          node --input-type=module -e '
+            import { readFileSync } from "node:fs";
+            const sbom = JSON.parse(readFileSync("sbom.cdx.json", "utf8"));
+            if (sbom.bomFormat !== "CycloneDX" || !Array.isArray(sbom.components)) {
+              throw new Error("El SBOM no cumple la estructura CycloneDX esperada");
+            }
+            console.log("SBOM válido:", sbom.components.length, "componentes");
+          '
+
+      - name: Publicar SBOM como artefacto
+        uses: actions/upload-artifact@v6
+        with:
+          name: amigos-del-cielo-sbom
+          path: sbom.cdx.json
+          if-no-files-found: error
+          retention-days: 30
