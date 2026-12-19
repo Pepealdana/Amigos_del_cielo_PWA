@@ -182,7 +182,7 @@ test.describe("Resiliencia del almacenamiento local", () => {
     test("restaura los cinco apartados anteriores si falla la tercera escritura de una copia", async ({ page }) => {
         await page.goto("/");
         const result = await page.evaluate(() => {
-            const keys = [STORAGE_KEYS.PROGRESS, STORAGE_KEYS.FAVORITES, STORAGE_KEYS.SETTINGS, STORAGE_KEYS.INTENTIONS, STORAGE_KEYS.ANNUAL_PATRON];
+            const keys = ["adc-progress", "adc-favorites", "adc-settings", "adc-intentions", "adc-annual-patron"];
             const previous = keys.map((key, index) => JSON.stringify({ anterior: index }));
             keys.forEach((key, index) => localStorage.setItem(key, previous[index]));
             const originalSetItem = Storage.prototype.setItem;
@@ -190,7 +190,7 @@ test.describe("Resiliencia del almacenamiento local", () => {
             Storage.prototype.setItem = function (key, value) {
                 if (keys.includes(key)) {
                     writes += 1;
-                    if (key === STORAGE_KEYS.SETTINGS && writes === 3) throw new DOMException("Quota exceeded", "QuotaExceededError");
+                    if (key === "adc-settings" && writes === 3) throw new DOMException("Quota exceeded", "QuotaExceededError");
                 }
                 return originalSetItem.call(this, key, value);
             };
@@ -219,11 +219,11 @@ test.describe("Resiliencia del almacenamiento local", () => {
             let failedRollback = false;
             Storage.prototype.setItem = function (key, value) {
                 if (keys.includes(key) && failedRestore) rollbackAttempts.push(key);
-                if (key === STORAGE_KEYS.SETTINGS && !failedRestore) {
+                if (key === "adc-settings" && !failedRestore) {
                     failedRestore = true;
                     throw new Error("Fallo de escritura principal");
                 }
-                if (key === STORAGE_KEYS.PROGRESS && failedRestore && !failedRollback && value === previous[0]) {
+                if (key === "adc-progress" && failedRestore && !failedRollback && value === previous[0]) {
                     failedRollback = true;
                     throw new Error("Fallo de rollback");
                 }
@@ -239,8 +239,8 @@ test.describe("Resiliencia del almacenamiento local", () => {
         });
         expect(result.accepted).toBe(false);
         expect(result.rollbackAttempts).toEqual(expect.arrayContaining([
-            STORAGE_KEYS.PROGRESS, STORAGE_KEYS.FAVORITES, STORAGE_KEYS.SETTINGS,
-            STORAGE_KEYS.INTENTIONS, STORAGE_KEYS.ANNUAL_PATRON
+            "adc-progress", "adc-favorites", "adc-settings",
+            "adc-intentions", "adc-annual-patron"
         ]));
         expect(result.after[1]).toBe(result.previous[1]);
         expect(result.after[2]).toBe(result.previous[2]);
