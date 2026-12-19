@@ -22,12 +22,20 @@
 #view .catalog-card.adc-reveal-pending {
     opacity: 0;
     transform: translate3d(0, 20px, 0);
-    pointer-events: none;
+    /* Mantener la tarjeta alcanzable mientras espera al observador.
+       El gesto/foco del usuario fuerza el revelado desde scrollReveal.js. */
+    pointer-events: auto;
 }
 
 #view .catalog-card.adc-reveal-visible {
     animation: adc-card-reveal 560ms cubic-bezier(.2,.72,.25,1) var(--adc-reveal-delay, 0ms) both;
     pointer-events: auto;
+}
+
+#view .catalog-card.adc-reveal-visible.adc-reveal-interacted {
+    animation: none;
+    opacity: 1;
+    transform: none;
 }
 
 @media (prefers-reduced-motion: reduce) {

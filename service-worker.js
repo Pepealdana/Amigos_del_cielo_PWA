@@ -9,7 +9,7 @@ self.addEventListener("message", event => {
    SERVICE WORKER
 ========================================== */
 
-const CACHE_NAME = "amigos-del-cielo-v482";
+const CACHE_NAME = "amigos-del-cielo-v483";
 
 const APP_SHELL = [
     "./",
@@ -40,7 +40,7 @@ const APP_SHELL = [
     "./css/22-dark-mode-refinement.css?v=427",
     "./css/23-configuracion-header-armonizados.css?v=7",
     "./css/24-pulido-microinteracciones.css?v=2",
-    "./css/25-scroll-reveal.css?v=2",
+    "./css/25-scroll-reveal.css?v=3",
     "./css/26-mi-camino-redesign.css?v=2",
     "./css/27-inicio-agenda-continuidad.css?v=1",
     "./css/28-biblioteca-mosaico.css?v=1",
@@ -55,7 +55,7 @@ const APP_SHELL = [
     "./css/37-accesibilidad-wcag.css?v=4",
     "./css/38-ios-layout-stability.css?v=1",
     "./js/services/headerMotion.js?v=428",
-    "./js/services/scrollReveal.js?v=2",
+    "./js/services/scrollReveal.js?v=3",
     "./assets/images/ambientes/amanecer-camino.png",
     "./assets/images/santos/santo-rosario-banner.png",
     "./assets/images/santos/nacimiento-jesus-navidad.png",
