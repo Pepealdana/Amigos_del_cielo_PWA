@@ -1,0 +1,30 @@
+/* Ajustes puntuales derivados de la auditoría axe-core.
+   Mantiene la identidad azul y dorada y eleva el contraste a WCAG AA. */
+
+/* Inicio: texto oscuro sobre el azul secundario. */
+#view .btn-secondary[data-action="open-novena"] {
+  color: #1e3852 !important;
+}
+
+/* Navegación inferior: contraste mínimo AA sobre superficies claras. */
+.bottom-nav-item {
+  color: #5d7082 !important;
+}
+
+/* Catálogo: el chip seleccionado conserva texto blanco con fondo más profundo. */
+#view .catalog-section-chip.active {
+  color: #ffffff !important;
+  background-color: #4c6f96 !important;
+}
+
+/* Biblioteca: mejora las etiquetas y textos secundarios sobre blanco. */
+#view .library-new {
+  --library-muted: #5b6d80;
+}
+
+/* Conserva la paleta clara/oscura ya definida para la Biblioteca. */
+html[data-theme="oscuro"] #view .library-new,
+html.dark-preload #view .library-new,
+body.dark #view .library-new {
+  --library-muted: #b2c4d3;
+}
