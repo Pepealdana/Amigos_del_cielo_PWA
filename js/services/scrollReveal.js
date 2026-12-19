@@ -14,7 +14,7 @@
             ? evento.target.closest('[data-reveal="stagger"]')
             : null;
 
-        if (objetivo) revelar(objetivo);
+        if (objetivo) revelar(objetivo, false);
     }
 
     function registrarInteracciones() {
@@ -31,8 +31,9 @@
         return window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches === true;
     }
 
-    function revelar(elemento) {
+    function revelar(elemento, animar = true) {
         elemento.inert = false;
+        elemento.classList.toggle("adc-reveal-interacted", !animar);
         elemento.classList.remove("adc-reveal-pending");
         elemento.classList.add("adc-reveal-visible");
         elemento.removeAttribute("data-reveal-index");
