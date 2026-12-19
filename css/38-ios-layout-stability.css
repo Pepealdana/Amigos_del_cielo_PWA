@@ -1,0 +1,47 @@
+/* iOS/WebKit: mantener las tarjetas en filas reales de dos columnas.
+   Las columnas CSS (masonry) repartían el contenido verticalmente y dejaban
+   huecos al comienzo de algunas filas en Safari. */
+#view .catalog-page .catalog-grid,
+#view .catalog-page--santos .catalog-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  align-items:start;
+  column-count:initial;
+  column-gap:.8rem;
+  row-gap:.85rem;
+  width:100%;
+  margin:0;
+}
+#view .catalog-page .catalog-card,
+#view .catalog-page--santos .catalog-card{
+  width:100%;
+  min-width:0;
+  margin:0;
+  break-inside:auto;
+  -webkit-column-break-inside:auto;
+}
+#view .catalog-page .catalog-empty,
+#view .catalog-page--santos .catalog-empty{
+  grid-column:1/-1;
+}
+@media(min-width:700px){
+  #view .catalog-page .catalog-grid,
+  #view .catalog-page--santos .catalog-grid{
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    column-gap:1rem;
+    row-gap:1rem;
+  }
+}
+@media(min-width:1100px){
+  #view .catalog-page .catalog-grid,
+  #view .catalog-page--santos .catalog-grid{
+    grid-template-columns:repeat(4,minmax(0,1fr));
+  }
+}
+@media(max-width:360px){
+  #view .catalog-page .catalog-grid,
+  #view .catalog-page--santos .catalog-grid{
+    column-gap:.55rem;
+    row-gap:.6rem;
+  }
+}

@@ -28,22 +28,29 @@
       ticking=false;
     }
 
-    /* Sincroniza el estado inicial sin animaciones. Se repite en pageshow
-       para cubrir recargas y restauraciones desde la caché de navegación. */
+    /* Inicializa una sola vez: pageshow también se dispara al volver desde
+       BFCache. Reiniciar clases y transiciones en ese evento producía un
+       destello visible en Safari/iOS. */
     function initializeHeader(){
-      header.classList.remove("adc-header-ready");
       const y=Math.max(0,window.scrollY||document.documentElement.scrollTop||0);
       header.classList.remove("is-hidden");
       header.classList.toggle("is-scrolled",y>12);
       lastY=y;
-      update();
-      window.requestAnimationFrame(()=>{
+
+      if(!initialized){
         window.requestAnimationFrame(()=>{
           initialized=true;
           header.classList.add("adc-header-ready");
           lastY=Math.max(0,window.scrollY||document.documentElement.scrollTop||0);
         });
-      });
+      }
+    }
+
+    function restoreHeaderPosition(){
+      const y=Math.max(0,window.scrollY||document.documentElement.scrollTop||0);
+      header.classList.toggle("is-scrolled",y>12);
+      lastY=y;
+      if(!initialized) initializeHeader();
     }
 
     initializeHeader();
@@ -55,7 +62,7 @@
       }
     },{passive:true});
 
-    window.addEventListener("pageshow",initializeHeader);
+    window.addEventListener("pageshow",restoreHeaderPosition);
 
     document.addEventListener("focusin",e=>{
       if(e.target.closest("input,textarea,select"))header.classList.remove("is-hidden");
