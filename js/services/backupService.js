@@ -35,4 +35,37 @@ function prepararRestauracionBackup(b,modo){
   annualPatron:{...(state.patronoAnual||{}),...d.annualPatron}
  };
 }
-function guardarRestauracionBackup(d){const pares=[[STORAGE_KEYS.PROGRESS,d.progress],[STORAGE_KEYS.FAVORITES,d.favorites],[STORAGE_KEYS.SETTINGS,normalizarConfiguracionSegura(d.settings)],[STORAGE_KEYS.INTENTIONS,d.intentions],[STORAGE_KEYS.ANNUAL_PATRON,d.annualPatron]],prev=pares.map(([k])=>[k,localStorage.getItem(k)]);try{for(const [k,v] of pares)localStorage.setItem(k,JSON.stringify(v));return true;}catch(e){for(const [k,v] of prev){try{if(v===null)localStorage.removeItem(k);else localStorage.setItem(k,v);}catch(re){console.error("Error revirtiendo almacenamiento:",re);}}console.error("Error restaurando respaldo:",e);return false;}}
+function guardarRestauracionBackup(d){
+ const pares=[
+  [STORAGE_KEYS.PROGRESS,d.progress],
+  [STORAGE_KEYS.FAVORITES,d.favorites],
+  [STORAGE_KEYS.SETTINGS,normalizarConfiguracionSegura(d.settings)],
+  [STORAGE_KEYS.INTENTIONS,d.intentions],
+  [STORAGE_KEYS.ANNUAL_PATRON,d.annualPatron]
+ ];
+ let prev;
+ try{
+  // Capturar los cinco valores antes de la primera escritura. Si el navegador
+  // bloquea getItem, no se modifica ningún apartado ni se intenta un rollback
+  // sin una instantánea fiable del estado anterior.
+  prev=pares.map(([k])=>[k,localStorage.getItem(k)]);
+ }catch(error){
+  console.error("No fue posible preparar la restauración del respaldo:",error);
+  return false;
+ }
+ try{
+  for(const [k,v] of pares)localStorage.setItem(k,JSON.stringify(v));
+  return true;
+ }catch(error){
+  for(const [k,v] of prev){
+   try{
+    if(v===null)localStorage.removeItem(k);
+    else localStorage.setItem(k,v);
+   }catch(rollbackError){
+    console.error("Error revirtiendo almacenamiento:",rollbackError);
+   }
+  }
+  console.error("Error restaurando respaldo:",error);
+  return false;
+ }
+}

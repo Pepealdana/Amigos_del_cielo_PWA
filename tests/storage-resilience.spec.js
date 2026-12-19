@@ -284,4 +284,50 @@ test.describe("Resiliencia del almacenamiento local", () => {
         expect(result.html).not.toContain("data-inyectado");
         expect(result.html).not.toContain("propiedadExtra");
     });
+
+    test("no modifica datos si falla la lectura previa de una copia de seguridad", async ({ page }) => {
+        await page.goto("/");
+        const result = await page.evaluate(() => {
+            const keys = [
+                STORAGE_KEYS.PROGRESS,
+                STORAGE_KEYS.FAVORITES,
+                STORAGE_KEYS.SETTINGS,
+                STORAGE_KEYS.INTENTIONS,
+                STORAGE_KEYS.ANNUAL_PATRON
+            ];
+            const previous = keys.map((key, index) => JSON.stringify({ anterior: index }));
+            keys.forEach((key, index) => localStorage.setItem(key, previous[index]));
+
+            const originalGetItem = Storage.prototype.getItem;
+            const originalSetItem = Storage.prototype.setItem;
+            let writes = 0;
+            Storage.prototype.getItem = function (key) {
+                if (key === STORAGE_KEYS.SETTINGS) {
+                    throw new DOMException("Storage unavailable", "SecurityError");
+                }
+                return originalGetItem.call(this, key);
+            };
+            Storage.prototype.setItem = function (key, value) {
+                if (keys.includes(key)) writes += 1;
+                return originalSetItem.call(this, key, value);
+            };
+
+            const accepted = guardarRestauracionBackup({
+                progress: { nuevo: true },
+                favorites: ["nuevo"],
+                settings: { tema: "oscuro" },
+                intentions: { nueva: true },
+                annualPatron: { "2026": { santoId: "nuevo" } }
+            });
+
+            Storage.prototype.getItem = originalGetItem;
+            Storage.prototype.setItem = originalSetItem;
+            const after = keys.map(key => localStorage.getItem(key));
+            return { accepted, previous, after, writes };
+        });
+
+        expect(result.accepted).toBe(false);
+        expect(result.after).toEqual(result.previous);
+        expect(result.writes).toBe(0);
+    });
 });
