@@ -39,3 +39,18 @@ body.dark #view .library-new {
 #view .novena-page .saint-quote footer {
   color: #6f6f6f !important;
 }
+
+
+/* El contraste claro no debe alterar la paleta del modo oscuro. */
+html.dark-preload #view .appearance-option-description,
+html[data-theme="oscuro"] #view .appearance-option-description,
+html[data-theme="dark"] #view .appearance-option-description,
+body.dark #view .appearance-option-description,
+body[data-theme="dark"] #view .appearance-option-description,
+html.dark-preload #view .novena-page .saint-quote footer,
+html[data-theme="oscuro"] #view .novena-page .saint-quote footer,
+html[data-theme="dark"] #view .novena-page .saint-quote footer,
+body.dark #view .novena-page .saint-quote footer,
+body[data-theme="dark"] #view .novena-page .saint-quote footer {
+  color: #b2c4d3 !important;
+}
