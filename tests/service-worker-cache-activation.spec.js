@@ -133,9 +133,10 @@ test("la caché runtime limita imágenes a 160 y conserva recursos ajenos a imá
         url: "https://example.test/assets/images/santos/imagen-" + String(index).padStart(3, "0") + ".webp"
     }));
     const unrelatedRequest = { url: "https://example.test/data/catalogo.json" };
+    requests.push(unrelatedRequest);
     const deleted = [];
     const cache = {
-        async keys() { return [...requests, unrelatedRequest]; },
+        async keys() { return [...requests]; },
         async put(request) { requests.push(request); },
         async delete(request) {
             deleted.push(request.url);
