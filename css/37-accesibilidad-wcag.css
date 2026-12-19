@@ -80,3 +80,18 @@ body.dark button.appearance-option > .appearance-option-description,
 body[data-theme="dark"] button.appearance-option > .appearance-option-description {
   color: #b2c4d3 !important;
 }
+
+
+/* Corrección de contraste validada en Configuración (WCAG 2.2 AA).
+   El selector específico evita que reglas de apariencia posteriores
+   vuelvan a imponer el gris anterior sobre las descripciones. */
+html:not([data-theme="oscuro"]):not([data-theme="dark"]) #view .settings-page .settings-appearance-panel .appearance-options button.appearance-option > .appearance-option-description {
+  color: #555555 !important;
+}
+
+html[data-theme="oscuro"] #view .settings-page .settings-appearance-panel .appearance-options button.appearance-option > .appearance-option-description,
+html[data-theme="dark"] #view .settings-page .settings-appearance-panel .appearance-options button.appearance-option > .appearance-option-description,
+body.dark #view .settings-page .settings-appearance-panel .appearance-options button.appearance-option > .appearance-option-description,
+body[data-theme="dark"] #view .settings-page .settings-appearance-panel .appearance-options button.appearance-option > .appearance-option-description {
+  color: #b2c4d3 !important;
+}
