@@ -9,7 +9,8 @@ self.addEventListener("message", event => {
    SERVICE WORKER
 ========================================== */
 
-const CACHE_NAME = "amigos-del-cielo-v483";
+const CACHE_PREFIX = "amigos-del-cielo-";
+const CACHE_NAME = "amigos-del-cielo-v484";
 
 const APP_SHELL = [
     "./",
@@ -379,7 +380,7 @@ self.addEventListener("activate", event => {
         caches.keys()
             .then(keys => Promise.all(
                 keys
-                    .filter(key => key !== CACHE_NAME)
+                    .filter(key => key.startsWith(CACHE_PREFIX) && key !== CACHE_NAME)
                     .map(key => caches.delete(key))
             ))
             .then(() => self.clients.claim())
