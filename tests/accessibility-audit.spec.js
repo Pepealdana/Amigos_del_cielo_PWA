@@ -2,12 +2,9 @@ const { test, expect } = require("@playwright/test");
 const axe = require("axe-core");
 
 /*
- * Auditoría inicial no bloqueante.
- *
- * Esta primera etapa registra la línea base WCAG 2.1 A/AA y 2.2 A/AA
- * en las vistas principales. No se convierte todavía cada hallazgo en
- * un fallo de CI: primero debemos conocer los problemas existentes,
- * corregirlos y después establecer umbrales de bloqueo por impacto.
+ * Auditoría WCAG 2.1 A/AA y 2.2 A/AA en las vistas principales.
+ * La línea base ya fue revisada: ahora bloqueamos regresiones críticas
+ * y fallos de contraste de texto detectados por axe-core.
  */
 const ROUTES = [
   { name: "Inicio", path: "/" },
@@ -83,6 +80,14 @@ test.describe("Auditoría inicial de accesibilidad WCAG", () => {
         }
 
         expect(results).toHaveProperty("violations");
+        expect(
+          results.violations.filter(item => item.impact === "critical"),
+          "No deben quedar infracciones críticas de accesibilidad"
+        ).toEqual([]);
+        expect(
+          results.violations.filter(item => item.id === "color-contrast"),
+          "Los textos y controles deben cumplir el contraste mínimo WCAG AA"
+        ).toEqual([]);
       });
     }
   });
