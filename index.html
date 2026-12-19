@@ -46,33 +46,7 @@
     <link
         rel="apple-touch-icon"
         href="assets/branding/isotipo-amigos-del-cielo.webp">
-    <script>
-        (function () {
-            try {
-                var raw = localStorage.getItem("adc-settings");
-                var settings = raw ? JSON.parse(raw) : null;
-                var tema = settings && settings.tema ? settings.tema : "claro";
-                var oscuro = tema === "oscuro" || (
-                    tema === "automatico" &&
-                    window.matchMedia &&
-                    window.matchMedia("(prefers-color-scheme: dark)").matches
-                );
-
-                if (oscuro) {
-                    document.documentElement.dataset.theme = "oscuro";
-                    document.documentElement.classList.add("dark-preload");
-                    document.documentElement.style.colorScheme = "dark";
-
-                    var metaThemeColor = document.querySelector('meta[name="theme-color"]');
-                    if (metaThemeColor) {
-                        metaThemeColor.setAttribute("content", "#111827");
-                    }
-                }
-            } catch (error) {
-                // La aplicación aplicará la preferencia cuando inicialice su estado.
-            }
-        }());
-    </script>
+    <script src="js/services/themePreload.js"></script>
 
     <link
         rel="stylesheet"
@@ -109,7 +83,7 @@
     <link rel="stylesheet" href="css/34-biblioteca-tarjetas-visuales.css?v=2">
     <link rel="stylesheet" href="css/35-inspiracion-identidad.css?v=1">
     <link rel="stylesheet" href="css/36-inspiracion-pulido-final.css?v=2">
-    <link rel="stylesheet" href="css/37-accesibilidad-wcag.css?v=3">
+    <link rel="stylesheet" href="css/37-accesibilidad-wcag.css?v=4">
     <link rel="stylesheet" href="css/38-ios-layout-stability.css?v=1">
 </head>
 

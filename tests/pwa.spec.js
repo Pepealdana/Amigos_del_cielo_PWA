@@ -68,7 +68,36 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         expect(styles.some(style => style.endsWith("/" + libraryStylesheet))).toBe(true);
         expect(serviceWorker).toContain('"./' + libraryStylesheet + '"');
         expect(serviceWorker).toContain("./css/36-inspiracion-pulido-final.css?v=2");
-        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v479";');
+        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v481";');
+    });
+
+
+    test("carga el tema guardado desde un archivo externo antes de las hojas de estilo", async ({ page }) => {
+        await page.goto("/");
+
+        await expect(page.locator('script[src="js/services/themePreload.js"]')).toHaveCount(1);
+        await expect(page.locator("script:not([src])")).toHaveCount(0);
+        const serviceWorker = await page.evaluate(() => fetch("./service-worker.js").then(response => response.text()));
+        expect(serviceWorker).toContain('"./js/services/themePreload.js"');
+
+        const order = await page.evaluate(() => {
+            const preload = document.querySelector('script[src="js/services/themePreload.js"]');
+            const stylesheet = document.querySelector('link[rel="stylesheet"]');
+            return {
+                preloadBeforeStyles: Boolean(preload && stylesheet &&
+                    (preload.compareDocumentPosition(stylesheet) & Node.DOCUMENT_POSITION_FOLLOWING)),
+                loaded: Boolean(preload && preload instanceof HTMLScriptElement)
+            };
+        });
+
+        expect(order.loaded).toBe(true);
+        expect(order.preloadBeforeStyles).toBe(true);
+
+        await page.addInitScript(() => {
+            localStorage.setItem("adc-settings", JSON.stringify({ tema: "oscuro" }));
+        });
+        await page.reload();
+        await expect(page.locator("html")).toHaveAttribute("data-theme", "oscuro");
     });
 
     test("registra controllerchange desde la primera visita sin recargar por la activación inicial", async ({ page }) => {
@@ -226,7 +255,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
             page.evaluate(() => fetch("./service-worker.js").then(response => response.text())),
             page.evaluate(() => fetch("./js/app.js").then(response => response.text()))
         ]);
-        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v479";');
+        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v481";');
         expect(serviceWorker).not.toContain('.then(() => self.skipWaiting())');
         expect(app).toContain('document.addEventListener("visibilitychange"');
         expect(app).toContain('window.addEventListener("pageshow"');
