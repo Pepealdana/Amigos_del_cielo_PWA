@@ -290,7 +290,7 @@ En este proyecto se supervisan las Actions utilizadas por los workflows. No se a
 
 ### Lighthouse CI
 
-Lighthouse CI audita periódicamente la aplicación en:
+Lighthouse CI audita la aplicación en los eventos configurados (Pull Requests, cambios seleccionados en `main` y ejecución manual) en:
 
 - rendimiento;
 - accesibilidad;
@@ -437,7 +437,7 @@ La navegación interna mantiene el contexto en la URL y permite utilizar Atrás/
 
 **Catálogo:** 119 registros publicados (68 santos, 9 beatos, 35 advocaciones marianas y 7 devociones)
 
-**Service Worker:** caché v483
+**Service Worker:** caché v484
 
 **Tipo:** Progressive Web App
 
