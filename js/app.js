@@ -2929,18 +2929,37 @@ function aplicarTema() {
     }
 }
 
+function actualizarConfiguracionConPersistencia(cambios, aplicar) {
+    const configuracionAnterior = state.configuracion;
+
+    state.configuracion = {
+        ...configuracionAnterior,
+        ...cambios
+    };
+
+    if (!guardarConfiguracion()) {
+        state.configuracion = configuracionAnterior;
+        aplicar();
+        mostrarConfirmacionAccion(
+            "No se pudo guardar la configuración. Tu preferencia anterior se ha conservado."
+        );
+        return false;
+    }
+
+    aplicar();
+    return true;
+}
+
 function cambiarTema(tema) {
     if (!["claro", "oscuro", "automatico"].includes(tema)) {
         return;
     }
 
-    state.configuracion = {
-        ...state.configuracion,
-        tema
-    };
+    if (!actualizarConfiguracionConPersistencia({ tema }, aplicarTema)) {
+        mostrarConfiguracion();
+        return;
+    }
 
-    guardarConfiguracion();
-    aplicarTema();
     mostrarConfiguracion();
 }
 
@@ -2949,13 +2968,11 @@ function cambiarTamanoTexto(tamano) {
         return;
     }
 
-    state.configuracion = {
-        ...state.configuracion,
-        tamanoTexto: tamano
-    };
+    if (!actualizarConfiguracionConPersistencia({ tamanoTexto: tamano }, aplicarPreferenciasVisuales)) {
+        mostrarConfiguracion();
+        return;
+    }
 
-    guardarConfiguracion();
-    aplicarPreferenciasVisuales();
     mostrarConfiguracion();
 }
 
