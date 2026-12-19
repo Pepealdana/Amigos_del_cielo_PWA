@@ -1,3 +1,27 @@
+async function limitarCacheImagenes(cache) {
+    const requests = await cache.keys();
+    const imageRequests = requests.filter(request =>
+        new URL(request.url).pathname.includes("/assets/images/")
+    );
+    const excess = imageRequests.length - MAX_RUNTIME_IMAGE_CACHE_ENTRIES;
+    if (excess <= 0) return;
+
+    // Cache.keys() mantiene el orden de las entradas: se retiran primero
+    // las imágenes más antiguas y se conservan recursos ajenos a imágenes.
+    await Promise.all(
+        imageRequests.slice(0, excess).map(request => cache.delete(request))
+    );
+}
+
+function guardarImagenEnCache(cache, request, response) {
+    const operation = runtimeImageCacheWriteQueue.then(async () => {
+        await cache.put(request, response);
+        await limitarCacheImagenes(cache);
+    });
+    // Un fallo no bloquea las escrituras posteriores.
+    runtimeImageCacheWriteQueue = operation.catch(() => undefined);
+    return operation;
+}
 self.addEventListener("message", event => {
     if (event.data?.type === "SKIP_WAITING") {
         self.skipWaiting();
@@ -10,7 +34,9 @@ self.addEventListener("message", event => {
 ========================================== */
 
 const CACHE_PREFIX = "amigos-del-cielo-";
-const CACHE_NAME = "amigos-del-cielo-v485";
+const CACHE_NAME = "amigos-del-cielo-v486";
+const MAX_RUNTIME_IMAGE_CACHE_ENTRIES = 160;
+let runtimeImageCacheWriteQueue = Promise.resolve();
 
 const APP_SHELL = [
     "./",
@@ -280,6 +306,8 @@ self.addEventListener("activate", event => {
                         }
                     }
 
+                    await limitarCacheImagenes(currentCache);
+
                     await Promise.all(
                         previousCaches.map(cacheName => caches.delete(cacheName))
                     );
@@ -453,7 +481,7 @@ self.addEventListener("fetch", event => {
                             event.waitUntil(
                                 caches.open(CACHE_NAME)
                                     .then(cache =>
-                                        cache.put(event.request, clone)
+                                        guardarImagenEnCache(cache, event.request, clone)
                                     )
                                     .catch(() => null)
                             );
