@@ -28,3 +28,14 @@ html.dark-preload #view .library-new,
 body.dark #view .library-new {
   --library-muted: #b2c4d3;
 }
+
+
+/* Configuración: los textos descriptivos de las opciones de tema. */
+#view .appearance-option-description {
+  color: #707070 !important;
+}
+
+/* Portada de novena: referencia bíblica dentro de la cita. */
+#view .novena-page .saint-quote footer {
+  color: #6f6f6f !important;
+}
