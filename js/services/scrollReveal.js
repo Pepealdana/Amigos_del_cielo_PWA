@@ -82,7 +82,7 @@
         }
 
         elementos.forEach(elemento => {
-            elemento.classList.remove("adc-reveal-visible", "adc-reveal-pending");
+            elemento.classList.remove("adc-reveal-visible", "adc-reveal-pending", "adc-reveal-interacted");
             const indice = Number(elemento.getAttribute("data-reveal-index")) || 0;
             // Repite una secuencia corta para que las listas largas no acumulen esperas.
             const retraso = (indice % 6) * 85;
