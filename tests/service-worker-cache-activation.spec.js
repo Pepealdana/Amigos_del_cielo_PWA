@@ -31,6 +31,8 @@ test("la activación migra imágenes guardadas y elimina solo cachés antiguas d
         async match(request) { return request === imageRequest ? imageResponse : undefined; }
     };
     const currentCache = {
+        async keys() { return []; },
+        async delete() { return true; },
         async put(request, response) { migrated.push({ request, response }); }
     };
 
@@ -42,7 +44,7 @@ test("la activación migra imágenes guardadas y elimina solo cachés antiguas d
     const caches = {
         async keys() { return [...cacheNames]; },
         async open(name) {
-            if (name === "amigos-del-cielo-v485") return currentCache;
+            if (name === "amigos-del-cielo-v486") return currentCache;
             if (name === "amigos-del-cielo-v484") return previousCache;
             return emptyPreviousCache;
         },
@@ -80,6 +82,8 @@ test("las imágenes se almacenan bajo demanda y no bloquean la instalación del 
         async open() {
             return {
                 async addAll(urls) { precached = [...urls]; },
+                async keys() { return []; },
+                async delete() { return true; },
                 async put(request) { stored.push(String(request.url || request)); }
             };
         },
@@ -120,4 +124,43 @@ test("las imágenes se almacenan bajo demanda y no bloquean la instalación del 
     expect(backgroundPromise).toBeInstanceOf(Promise);
     await backgroundPromise;
     expect(stored).toContain("https://example.test/assets/images/santos/ejemplo.webp");
+});
+
+test("la caché runtime limita imágenes a 160 y conserva recursos ajenos a imágenes", async () => {
+    const source = fs.readFileSync(path.join(__dirname, "..", "service-worker.js"), "utf8");
+    const listeners = {};
+    const requests = Array.from({ length: 162 }, (_, index) => ({
+        url: "https://example.test/assets/images/santos/imagen-" + String(index).padStart(3, "0") + ".webp"
+    }));
+    const unrelatedRequest = { url: "https://example.test/data/catalogo.json" };
+    const deleted = [];
+    const cache = {
+        async keys() { return [...requests, unrelatedRequest]; },
+        async put(request) { requests.push(request); },
+        async delete(request) {
+            deleted.push(request.url);
+            const index = requests.indexOf(request);
+            if (index >= 0) requests.splice(index, 1);
+            return true;
+        }
+    };
+    const self = { location: new URL("https://example.test/"), addEventListener(type, listener) { listeners[type] = listener; } };
+    const caches = { async open() { return cache; }, async match() { return undefined; } };
+
+    vm.runInNewContext(source, { self, caches, URL, Promise, fetch: async () => new Response("image", { status: 200 }), Response, console });
+    let responsePromise;
+    let backgroundPromise;
+    listeners.fetch({
+        request: { method: "GET", url: "https://example.test/assets/images/santos/nueva.webp" },
+        respondWith(promise) { responsePromise = promise; },
+        waitUntil(promise) { backgroundPromise = promise; }
+    });
+
+    expect((await responsePromise).status).toBe(200);
+    await backgroundPromise;
+    const remainingImages = requests.filter(request => new URL(request.url).pathname.includes("/assets/images/"));
+    expect(remainingImages).toHaveLength(160);
+    expect(deleted).toHaveLength(3);
+    expect(deleted[0]).toContain("imagen-000.webp");
+    expect(requests).toContain(unrelatedRequest);
 });
