@@ -94,6 +94,13 @@ test.describe("Auditoría inicial de accesibilidad WCAG", () => {
 
   test("el enlace para saltar al contenido funciona con teclado", async ({ page }) => {
     await page.goto("/");
+
+    // Establece un punto de partida neutro para que el primer Tab
+    // recorra el orden de foco del documento de forma determinista.
+    await page.locator("body").evaluate(element => {
+      element.setAttribute("tabindex", "-1");
+      element.focus();
+    });
     await page.keyboard.press("Tab");
 
     const skipLink = page.locator(".skip-link");
