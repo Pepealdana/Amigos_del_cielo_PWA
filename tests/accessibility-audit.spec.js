@@ -35,7 +35,7 @@ test.describe("Auditoría inicial de accesibilidad WCAG", () => {
           return window.axe.run(document, {
             runOnly: {
               type: "tag",
-              values: ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"]
+              values: ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22a", "wcag22aa"]
             }
           });
         });
