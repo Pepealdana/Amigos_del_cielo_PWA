@@ -14,7 +14,7 @@ function esConfiguracionBackupSegura(configuracion){
 function crearRespaldo(){return {app:"Amigos del Cielo",backupSchema:1,createdAt:new Date().toISOString(),appVersion:APP_CONFIG.version,data:{progress:clonarBackup(state.progreso||{}),favorites:clonarBackup(state.favoritos||[]),settings:clonarBackup(state.configuracion||{}),intentions:clonarBackup(state.intenciones||{}),annualPatron:clonarBackup(state.patronoAnual||{})}};}
 function validarArbolBackup(v,n=0){if(n>8)return false;if(v===null||typeof v==="boolean")return true;if(typeof v==="number")return Number.isFinite(v);if(typeof v==="string")return v.length<=10000;if(Array.isArray(v))return v.length<=5000&&v.every(x=>validarArbolBackup(x,n+1));if(!v||typeof v!=="object")return false;return Object.entries(v).every(([k,x])=>k.length>0&&k.length<=120&&!["__proto__","prototype","constructor"].includes(k)&&validarArbolBackup(x,n+1));}
 function validarRespaldo(texto){
- if(typeof texto!=="string"||texto.length>BACKUP_MAX_BYTES)return {ok:false,error:"El archivo supera el límite de 5 MB."};
+ if(typeof texto!=="string"||new TextEncoder().encode(texto).byteLength>BACKUP_MAX_BYTES)return {ok:false,error:"El archivo supera el límite de 5 MB."};
  let b;try{b=JSON.parse(texto);}catch{return {ok:false,error:"El archivo no contiene JSON válido."};}
  const d=b?.data;
  if(b?.app!=="Amigos del Cielo"||b?.backupSchema!==1||!Number.isFinite(Date.parse(b?.createdAt))||!d||typeof d!=="object"||Array.isArray(d)||!BACKUP_KEYS.every(k=>Object.prototype.hasOwnProperty.call(d,k))||!validarArbolBackup(d))return {ok:false,error:"El archivo no es una copia compatible o su estructura está incompleta."};
