@@ -26,9 +26,9 @@ test("la activación migra imágenes y JSON offline sin reemplazar catálogos nu
     const migrated = [];
     let claimed = false;
     const listeners = {};
-    const emptyPreviousCache = {
-        async keys() { return []; },
-        async match() { return undefined; }
+    const olderCache = {
+        async keys() { return [jsonRequest]; },
+        async match(request) { return request === jsonRequest ? { cached: "older-json" } : undefined; }
     };
     const previousCache = {
         async keys() { return [imageRequest, jsonRequest, refreshedJsonRequest, htmlRequest]; },
@@ -58,7 +58,8 @@ test("la activación migra imágenes y JSON offline sin reemplazar catálogos nu
         async open(name) {
             if (name === "amigos-del-cielo-v486") return currentCache;
             if (name === "amigos-del-cielo-v484") return previousCache;
-            return emptyPreviousCache;
+            if (name === "amigos-del-cielo-v483") return olderCache;
+            return { async keys() { return []; }, async match() { return undefined; } };
         },
         async delete(name) { deleted.push(name); return true; }
     };
