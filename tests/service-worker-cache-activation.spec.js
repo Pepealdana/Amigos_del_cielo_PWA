@@ -165,3 +165,126 @@ test("la caché runtime limita imágenes a 160 y conserva recursos ajenos a imá
     expect(deleted[0]).toContain("imagen-000.webp");
     expect(requests).toContain(unrelatedRequest);
 });
+
+
+test("los JSON entregan la copia disponible y actualizan la caché en segundo plano", async () => {
+    const source = fs.readFileSync(path.join(__dirname, "..", "service-worker.js"), "utf8");
+    const listeners = {};
+    const request = { method: "GET", url: "https://example.test/data/catalog/santos.json" };
+    const cachedResponse = new Response('{"version":"cached"}', { status: 200 });
+    let storedResponse = cachedResponse;
+    let networkCalls = 0;
+    let resolveNetwork;
+    const networkPending = new Promise(resolve => { resolveNetwork = resolve; });
+    const cache = {
+        async put(key, response) {
+            storedResponse = response;
+        }
+    };
+    const caches = {
+        async match(key) {
+            return key.url === request.url ? cachedResponse : undefined;
+        },
+        async open() { return cache; }
+    };
+    const self = {
+        location: new URL("https://example.test/"),
+        addEventListener(type, listener) { listeners[type] = listener; }
+    };
+
+    vm.runInNewContext(source, {
+        self,
+        caches,
+        URL,
+        Promise,
+        Response,
+        fetch: async () => {
+            networkCalls += 1;
+            return networkPending;
+        },
+        console
+    });
+
+    let responsePromise;
+    let backgroundPromise;
+    listeners.fetch({
+        request,
+        respondWith(promise) { responsePromise = promise; },
+        waitUntil(promise) { backgroundPromise = promise; }
+    });
+
+    const immediate = await responsePromise;
+    expect(await immediate.json()).toEqual({ version: "cached" });
+    expect(networkCalls).toBe(1);
+    resolveNetwork(new Response('{"version":"fresh"}', { status: 200 }));
+    await backgroundPromise;
+    expect(await storedResponse.clone().json()).toEqual({ version: "fresh" });
+});
+
+test("los JSON sin copia local responden desde la red y quedan disponibles offline", async () => {
+    const source = fs.readFileSync(path.join(__dirname, "..", "service-worker.js"), "utf8");
+    const listeners = {};
+    const request = { method: "GET", url: "https://example.test/data/catalog/beatos.json" };
+    let storedResponse = null;
+    const cache = {
+        async put(key, response) {
+            storedResponse = response.clone();
+            cacheHasResponse = true;
+        }
+    };
+    let cacheHasResponse = false;
+    const caches = {
+        async match() { return cacheHasResponse ? storedResponse.clone() : undefined; },
+        async open() { return cache; }
+    };
+    const self = {
+        location: new URL("https://example.test/"),
+        addEventListener(type, listener) { listeners[type] = listener; }
+    };
+
+    vm.runInNewContext(source, {
+        self,
+        caches,
+        URL,
+        Promise,
+        Response,
+        fetch: async () => new Response('{"items":[]}', { status: 200 }),
+        console
+    });
+
+    let responsePromise;
+    listeners.fetch({
+        request,
+        respondWith(promise) { responsePromise = promise; },
+        waitUntil() {}
+    });
+
+    const response = await responsePromise;
+    expect(await response.json()).toEqual({ items: [] });
+    // The JSON branch stores a successful network response before returning it.
+    // A subsequent cache lookup can therefore serve it without connectivity.
+    expect(storedResponse).not.toBeNull();
+    expect(await storedResponse.clone().json()).toEqual({ items: [] });
+
+    const offlineListeners = {};
+    vm.runInNewContext(source, {
+        self: {
+            location: new URL("https://example.test/"),
+            addEventListener(type, listener) { offlineListeners[type] = listener; }
+        },
+        caches,
+        URL,
+        Promise,
+        Response,
+        fetch: async () => { throw new Error("offline"); },
+        console
+    });
+    let offlineResponsePromise;
+    offlineListeners.fetch({
+        request,
+        respondWith(promise) { offlineResponsePromise = promise; },
+        waitUntil() {}
+    });
+    const offlineResponse = await offlineResponsePromise;
+    expect(await offlineResponse.json()).toEqual({ items: [] });
+});
