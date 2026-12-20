@@ -291,6 +291,7 @@ self.addEventListener("activate", event => {
                     // Las entradas migradas no deben confundirse con recursos precargados.
                     const currentRequests = await currentCache.keys();
                     const currentRequestUrls = new Set(currentRequests.map(request => request.url));
+                    const migratedJsonUrls = new Set();
 
                     // Las cachés más recientes se consultan primero para conservar
                     // la última copia offline cuando un JSON aparece en varias versiones.
@@ -308,13 +309,17 @@ self.addEventListener("activate", event => {
 
                             // Conserva datos JSON descargados dinámicamente para uso offline.
                             // Si la nueva versión ya precargó ese JSON, prevalece la copia nueva.
-                            if (isJson && currentRequestUrls.has(request.url)) {
+                            if (
+                                isJson &&
+                                (currentRequestUrls.has(request.url) || migratedJsonUrls.has(request.url))
+                            ) {
                                 continue;
                             }
 
                             const response = await previousCache.match(request);
                             if (response) {
                                 await currentCache.put(request, response);
+                                if (isJson) migratedJsonUrls.add(request.url);
                             }
                         }
                     }
