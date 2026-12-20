@@ -500,3 +500,36 @@ test("las imágenes usan la red cuando falla la lectura de Cache Storage", async
     expect(await response.text()).toBe("network image");
     await backgroundPromise;
 });
+
+
+test("la navegación conserva la respuesta de red cuando falla la lectura del App Shell", async () => {
+    const source = fs.readFileSync(path.join(__dirname, "..", "service-worker.js"), "utf8");
+    const listeners = {};
+    const caches = {
+        async match() { throw new Error("cache storage unavailable"); }
+    };
+    const self = {
+        location: new URL("https://example.test/"),
+        addEventListener(type, listener) { listeners[type] = listener; }
+    };
+
+    vm.runInNewContext(source, {
+        self, caches, URL, Promise, Response,
+        fetch: async () => new Response("online navigation", { status: 200 }),
+        console
+    });
+
+    let responsePromise;
+    listeners.fetch({
+        request: {
+            method: "GET",
+            mode: "navigate",
+            url: "https://example.test/novenas"
+        },
+        respondWith(promise) { responsePromise = promise; }
+    });
+
+    const response = await responsePromise;
+    expect(response.status).toBe(200);
+    expect(await response.text()).toBe("online navigation");
+});
