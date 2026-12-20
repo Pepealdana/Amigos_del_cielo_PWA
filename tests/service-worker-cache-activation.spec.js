@@ -536,3 +536,87 @@ test("la navegación conserva la respuesta de red cuando falla la lectura del Ap
     expect(response.status).toBe(200);
     expect(await response.text()).toBe("online navigation");
 });
+
+
+test("la activación continúa si Cache Storage falla al enumerar cachés", async () => {
+    const source = fs.readFileSync(path.join(__dirname, "..", "service-worker.js"), "utf8");
+    const listeners = {};
+    let claimed = false;
+    const self = {
+        addEventListener(type, listener) { listeners[type] = listener; },
+        clients: { async claim() { claimed = true; } }
+    };
+    const caches = {
+        async keys() { throw new Error("cache storage unavailable"); }
+    };
+
+    vm.runInNewContext(source, { self, caches, URL, Promise, console });
+
+    let activation;
+    listeners.activate({ waitUntil(promise) { activation = promise; } });
+    await expect(activation).resolves.toBeUndefined();
+    expect(claimed).toBe(true);
+});
+
+test("la activación conserva cachés anteriores si falla la migración", async () => {
+    const source = fs.readFileSync(path.join(__dirname, "..", "service-worker.js"), "utf8");
+    const listeners = {};
+    const deleted = [];
+    let claimed = false;
+    const request = { url: "https://example.test/data/catalog/offline.json" };
+    const currentCache = { async keys() { return []; }, async put() {} };
+    const previousCache = {
+        async keys() { return [request]; },
+        async match() { throw new Error("cache read failed"); }
+    };
+    const self = {
+        addEventListener(type, listener) { listeners[type] = listener; },
+        clients: { async claim() { claimed = true; } }
+    };
+    const caches = {
+        async keys() { return ["amigos-del-cielo-v485", "amigos-del-cielo-v486"]; },
+        async open(name) {
+            return name === "amigos-del-cielo-v486" ? currentCache : previousCache;
+        },
+        async delete(name) { deleted.push(name); return true; }
+    };
+
+    vm.runInNewContext(source, { self, caches, URL, Promise, console });
+
+    let activation;
+    listeners.activate({ waitUntil(promise) { activation = promise; } });
+    await expect(activation).resolves.toBeUndefined();
+    expect(deleted).toEqual([]);
+    expect(claimed).toBe(true);
+});
+
+test("un fallo al eliminar una caché anterior no bloquea la activación", async () => {
+    const source = fs.readFileSync(path.join(__dirname, "..", "service-worker.js"), "utf8");
+    const listeners = {};
+    const deleted = [];
+    let claimed = false;
+    const self = {
+        addEventListener(type, listener) { listeners[type] = listener; },
+        clients: { async claim() { claimed = true; } }
+    };
+    const currentCache = { async keys() { return []; } };
+    const previousCache = { async keys() { return []; } };
+    const caches = {
+        async keys() { return ["amigos-del-cielo-v485", "amigos-del-cielo-v486"]; },
+        async open(name) {
+            return name === "amigos-del-cielo-v486" ? currentCache : previousCache;
+        },
+        async delete(name) {
+            deleted.push(name);
+            throw new Error("cache deletion failed");
+        }
+    };
+
+    vm.runInNewContext(source, { self, caches, URL, Promise, console });
+
+    let activation;
+    listeners.activate({ waitUntil(promise) { activation = promise; } });
+    await expect(activation).resolves.toBeUndefined();
+    expect(deleted).toEqual(["amigos-del-cielo-v485"]);
+    expect(claimed).toBe(true);
+});
