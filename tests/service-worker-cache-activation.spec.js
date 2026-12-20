@@ -172,9 +172,10 @@ test("los JSON entregan la copia disponible y actualizan la caché en segundo pl
     const listeners = {};
     const request = { method: "GET", url: "https://example.test/data/catalog/santos.json" };
     const cachedResponse = new Response('{"version":"cached"}', { status: 200 });
-    const freshResponse = new Response('{"version":"fresh"}', { status: 200 });
     let storedResponse = cachedResponse;
     let networkCalls = 0;
+    let resolveNetwork;
+    const networkPending = new Promise(resolve => { resolveNetwork = resolve; });
     const cache = {
         async put(key, response) {
             storedResponse = response;
@@ -199,7 +200,7 @@ test("los JSON entregan la copia disponible y actualizan la caché en segundo pl
         Response,
         fetch: async () => {
             networkCalls += 1;
-            return freshResponse.clone();
+            return networkPending;
         },
         console
     });
@@ -215,6 +216,7 @@ test("los JSON entregan la copia disponible y actualizan la caché en segundo pl
     const immediate = await responsePromise;
     expect(await immediate.json()).toEqual({ version: "cached" });
     expect(networkCalls).toBe(1);
+    resolveNetwork(new Response('{"version":"fresh"}', { status: 200 }));
     await backgroundPromise;
     expect(await storedResponse.clone().json()).toEqual({ version: "fresh" });
 });
@@ -226,11 +228,13 @@ test("los JSON sin copia local responden desde la red y quedan disponibles offli
     let storedResponse = null;
     const cache = {
         async put(key, response) {
-            storedResponse = response;
+            storedResponse = response.clone();
+            cacheHasResponse = true;
         }
     };
+    let cacheHasResponse = false;
     const caches = {
-        async match() { return undefined; },
+        async match() { return cacheHasResponse ? storedResponse.clone() : undefined; },
         async open() { return cache; }
     };
     const self = {
@@ -261,4 +265,26 @@ test("los JSON sin copia local responden desde la red y quedan disponibles offli
     // A subsequent cache lookup can therefore serve it without connectivity.
     expect(storedResponse).not.toBeNull();
     expect(await storedResponse.clone().json()).toEqual({ items: [] });
+
+    const offlineListeners = {};
+    vm.runInNewContext(source, {
+        self: {
+            location: new URL("https://example.test/"),
+            addEventListener(type, listener) { offlineListeners[type] = listener; }
+        },
+        caches,
+        URL,
+        Promise,
+        Response,
+        fetch: async () => { throw new Error("offline"); },
+        console
+    });
+    let offlineResponsePromise;
+    offlineListeners.fetch({
+        request,
+        respondWith(promise) { offlineResponsePromise = promise; },
+        waitUntil() {}
+    });
+    const offlineResponse = await offlineResponsePromise;
+    expect(await offlineResponse.json()).toEqual({ items: [] });
 });
