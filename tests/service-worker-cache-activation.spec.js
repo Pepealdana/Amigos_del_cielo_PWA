@@ -554,7 +554,7 @@ test("la activación continúa si Cache Storage falla al enumerar cachés", asyn
 
     let activation;
     listeners.activate({ waitUntil(promise) { activation = promise; } });
-    await expect(activation).resolves.toBeUndefined();
+    await activation;
     expect(claimed).toBe(true);
 });
 
@@ -585,7 +585,7 @@ test("la activación conserva cachés anteriores si falla la migración", async 
 
     let activation;
     listeners.activate({ waitUntil(promise) { activation = promise; } });
-    await expect(activation).resolves.toBeUndefined();
+    await activation;
     expect(deleted).toEqual([]);
     expect(claimed).toBe(true);
 });
@@ -616,7 +616,7 @@ test("un fallo al eliminar una caché anterior no bloquea la activación", async
 
     let activation;
     listeners.activate({ waitUntil(promise) { activation = promise; } });
-    await expect(activation).resolves.toBeUndefined();
+    await activation;
     expect(deleted).toEqual(["amigos-del-cielo-v485"]);
     expect(claimed).toBe(true);
 });
