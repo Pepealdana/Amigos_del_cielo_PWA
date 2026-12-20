@@ -2735,6 +2735,16 @@ function observarNuevaVersionPWA(registro) {
         nuevoTrabajador.addEventListener("statechange", () => {
             if (nuevoTrabajador.state === "installed") {
                 activarActualizacionPendientePWA();
+                return;
+            }
+
+            // Si la activación falla y el navegador descarta el trabajador,
+            // liberamos el bloqueo para que una versión posterior pueda intentarlo.
+            if (
+                nuevoTrabajador.state === "redundant" &&
+                recargaPorActualizacionPendiente
+            ) {
+                recargaPorActualizacionPendiente = false;
             }
         });
     });
