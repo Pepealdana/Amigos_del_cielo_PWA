@@ -295,7 +295,15 @@ self.addEventListener("activate", event => {
 
                         for (const request of requests) {
                             const requestUrl = new URL(request.url);
-                            if (!requestUrl.pathname.includes("/assets/images/")) {
+                            const isImage = requestUrl.pathname.includes("/assets/images/");
+                            const isJson = requestUrl.pathname.endsWith(".json");
+                            if (!isImage && !isJson) {
+                                continue;
+                            }
+
+                            // Conserva datos JSON descargados dinámicamente para uso offline.
+                            // Si la nueva versión ya precargó ese JSON, prevalece la copia nueva.
+                            if (isJson && await currentCache.match(request)) {
                                 continue;
                             }
 
