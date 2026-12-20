@@ -40,7 +40,7 @@ test("la activación migra imágenes y JSON offline sin reemplazar catálogos nu
         }
     };
     const currentCache = {
-        async keys() { return []; },
+        async keys() { return [refreshedJsonRequest]; },
         async match(request) {
             return request === refreshedJsonRequest ? refreshedJsonResponse : undefined;
         },
