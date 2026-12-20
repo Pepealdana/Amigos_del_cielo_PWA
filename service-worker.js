@@ -22,6 +22,12 @@ function guardarImagenEnCache(cache, request, response) {
     runtimeImageCacheWriteQueue = operation.catch(() => undefined);
     return operation;
 }
+
+// Un fallo de lectura de Cache Storage debe tratarse como cache miss:
+// la petición todavía puede resolverse correctamente desde la red.
+function buscarEnCache(request) {
+    return caches.match(request).catch(() => undefined);
+}
 self.addEventListener("message", event => {
     if (event.data?.type === "SKIP_WAITING") {
         self.skipWaiting();
@@ -349,7 +355,7 @@ self.addEventListener("fetch", event => {
      */
     if (event.request.mode === "navigate") {
 
-        const appShell = caches.match(
+        const appShell = buscarEnCache(
             new URL("./index.html", self.location).href
         );
 
@@ -397,7 +403,7 @@ self.addEventListener("fetch", event => {
      */
     if (url.pathname.endsWith(".json")) {
 
-        const cachedPromise = caches.match(event.request);
+        const cachedPromise = buscarEnCache(event.request);
 
         const networkPromise = fetch(event.request)
             .then(response => {
@@ -429,7 +435,7 @@ self.addEventListener("fetch", event => {
                 }
 
                 return networkPromise.catch(() =>
-                    caches.match(event.request)
+                    buscarEnCache(event.request)
                 );
 
             })
@@ -486,7 +492,7 @@ self.addEventListener("fetch", event => {
      * Imágenes y demás recursos binarios mantienen cache-first.
      */
     event.respondWith(
-        caches.match(event.request)
+        buscarEnCache(event.request)
             .then(cached => {
 
                 if (cached) {
@@ -514,7 +520,7 @@ self.addEventListener("fetch", event => {
 
             })
             .catch(() =>
-                caches.match(event.request)
+                buscarEnCache(event.request)
             )
     );
 });
