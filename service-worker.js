@@ -285,57 +285,71 @@ self.addEventListener("install", event => {
 });
 
 self.addEventListener("activate", event => {
+    const migrarCachesAnteriores = async () => {
+        const keys = await caches.keys();
+        const previousCaches = keys.filter(
+            key => key.startsWith(CACHE_PREFIX) && key !== CACHE_NAME
+        );
+
+        const currentCache = await caches.open(CACHE_NAME);
+        // Identifica lo que ya estaba en la caché nueva antes de migrar.
+        // Las entradas migradas no deben confundirse con recursos precargados.
+        const currentRequests = await currentCache.keys();
+        const currentRequestUrls = new Set(currentRequests.map(request => request.url));
+        const migratedJsonUrls = new Set();
+
+        // Las cachés más recientes se consultan primero para conservar
+        // la última copia offline cuando un JSON aparece en varias versiones.
+        for (const cacheName of [...previousCaches].reverse()) {
+            const previousCache = await caches.open(cacheName);
+            const requests = await previousCache.keys();
+
+            for (const request of requests) {
+                const requestUrl = new URL(request.url);
+                const isImage = requestUrl.pathname.includes("/assets/images/");
+                const isJson = requestUrl.pathname.endsWith(".json");
+                if (!isImage && !isJson) {
+                    continue;
+                }
+
+                // Conserva datos JSON descargados dinámicamente para uso offline.
+                // Si la nueva versión ya precargó ese JSON, prevalece la copia nueva.
+                if (
+                    isJson &&
+                    (currentRequestUrls.has(request.url) || migratedJsonUrls.has(request.url))
+                ) {
+                    continue;
+                }
+
+                const response = await previousCache.match(request);
+                if (response) {
+                    await currentCache.put(request, response);
+                    if (isJson) migratedJsonUrls.add(request.url);
+                }
+            }
+        }
+
+        await limitarCacheImagenes(currentCache);
+
+        // Solo se eliminan versiones anteriores después de completar la migración.
+        // Un fallo individual de limpieza no debe impedir que el worker se active.
+        await Promise.all(
+            previousCaches.map(async cacheName => {
+                try {
+                    await caches.delete(cacheName);
+                } catch (error) {
+                    console.warn("No se pudo eliminar una caché anterior:", cacheName, error);
+                }
+            })
+        );
+    };
+
     event.waitUntil(
-        caches.keys()
-            .then(keys => {
-                const previousCaches = keys.filter(
-                    key => key.startsWith(CACHE_PREFIX) && key !== CACHE_NAME
-                );
-
-                return caches.open(CACHE_NAME).then(async currentCache => {
-                    // Identifica lo que ya estaba en la caché nueva antes de migrar.
-                    // Las entradas migradas no deben confundirse con recursos precargados.
-                    const currentRequests = await currentCache.keys();
-                    const currentRequestUrls = new Set(currentRequests.map(request => request.url));
-                    const migratedJsonUrls = new Set();
-
-                    // Las cachés más recientes se consultan primero para conservar
-                    // la última copia offline cuando un JSON aparece en varias versiones.
-                    for (const cacheName of [...previousCaches].reverse()) {
-                        const previousCache = await caches.open(cacheName);
-                        const requests = await previousCache.keys();
-
-                        for (const request of requests) {
-                            const requestUrl = new URL(request.url);
-                            const isImage = requestUrl.pathname.includes("/assets/images/");
-                            const isJson = requestUrl.pathname.endsWith(".json");
-                            if (!isImage && !isJson) {
-                                continue;
-                            }
-
-                            // Conserva datos JSON descargados dinámicamente para uso offline.
-                            // Si la nueva versión ya precargó ese JSON, prevalece la copia nueva.
-                            if (
-                                isJson &&
-                                (currentRequestUrls.has(request.url) || migratedJsonUrls.has(request.url))
-                            ) {
-                                continue;
-                            }
-
-                            const response = await previousCache.match(request);
-                            if (response) {
-                                await currentCache.put(request, response);
-                                if (isJson) migratedJsonUrls.add(request.url);
-                            }
-                        }
-                    }
-
-                    await limitarCacheImagenes(currentCache);
-
-                    await Promise.all(
-                        previousCaches.map(cacheName => caches.delete(cacheName))
-                    );
-                });
+        migrarCachesAnteriores()
+            .catch(error => {
+                // La migración es una optimización: ante un fallo se conservan
+                // las cachés anteriores y se permite activar el nuevo worker.
+                console.warn("No se pudo completar la migración de cachés:", error);
             })
             .then(() => self.clients.claim())
     );
