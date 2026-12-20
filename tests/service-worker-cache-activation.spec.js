@@ -520,13 +520,15 @@ test("la navegación conserva la respuesta de red cuando falla la lectura del Ap
     });
 
     let responsePromise;
+    let backgroundPromise;
     listeners.fetch({
         request: {
             method: "GET",
             mode: "navigate",
             url: "https://example.test/novenas"
         },
-        respondWith(promise) { responsePromise = promise; }
+        respondWith(promise) { responsePromise = promise; },
+        waitUntil(promise) { backgroundPromise = promise; }
     });
 
     const response = await responsePromise;
