@@ -408,3 +408,131 @@ test("un fallo al guardar el App Shell no rechaza la tarea en segundo plano ni l
     await expect(backgroundPromise).resolves.toBeNull();
 });
 
+
+
+test("los JSON usan la red cuando falla la lectura de Cache Storage", async () => {
+    const source = fs.readFileSync(path.join(__dirname, "..", "service-worker.js"), "utf8");
+    const listeners = {};
+    const request = { method: "GET", url: "https://example.test/data/catalog/cache-read.json" };
+    const cache = { async put() {} };
+    const caches = {
+        async match() { throw new Error("cache storage unavailable"); },
+        async open() { return cache; }
+    };
+    const self = {
+        location: new URL("https://example.test/"),
+        addEventListener(type, listener) { listeners[type] = listener; }
+    };
+
+    vm.runInNewContext(source, {
+        self, caches, URL, Promise, Response,
+        fetch: async () => new Response('{"source":"network"}', { status: 200 }),
+        console
+    });
+
+    let responsePromise;
+    listeners.fetch({ request, respondWith(promise) { responsePromise = promise; } });
+    const response = await responsePromise;
+    expect(response.status).toBe(200);
+    expect(await response.json()).toEqual({ source: "network" });
+});
+
+test("los recursos de interfaz usan la red cuando falla la lectura de Cache Storage", async () => {
+    const source = fs.readFileSync(path.join(__dirname, "..", "service-worker.js"), "utf8");
+    const listeners = {};
+    const request = { method: "GET", url: "https://example.test/css/cache-read.css" };
+    const caches = {
+        async match() { throw new Error("cache storage unavailable"); },
+        async open() { return { async put() {} }; }
+    };
+    const self = {
+        location: new URL("https://example.test/"),
+        addEventListener(type, listener) { listeners[type] = listener; }
+    };
+
+    vm.runInNewContext(source, {
+        self, caches, URL, Promise, Response,
+        fetch: async () => new Response("/* network css */", { status: 200 }),
+        console
+    });
+
+    let responsePromise;
+    listeners.fetch({ request, respondWith(promise) { responsePromise = promise; } });
+    const response = await responsePromise;
+    expect(response.status).toBe(200);
+    expect(await response.text()).toBe("/* network css */");
+});
+
+test("las imágenes usan la red cuando falla la lectura de Cache Storage", async () => {
+    const source = fs.readFileSync(path.join(__dirname, "..", "service-worker.js"), "utf8");
+    const listeners = {};
+    const request = { method: "GET", url: "https://example.test/assets/images/santos/cache-read.webp" };
+    const caches = {
+        async match() { throw new Error("cache storage unavailable"); },
+        async open() {
+            return {
+                async put() {},
+                async keys() { return [request]; },
+                async delete() { return true; }
+            };
+        }
+    };
+    const self = {
+        location: new URL("https://example.test/"),
+        addEventListener(type, listener) { listeners[type] = listener; }
+    };
+
+    vm.runInNewContext(source, {
+        self, caches, URL, Promise, Response,
+        fetch: async () => new Response("network image", { status: 200 }),
+        console
+    });
+
+    let responsePromise;
+    let backgroundPromise;
+    listeners.fetch({
+        request,
+        respondWith(promise) { responsePromise = promise; },
+        waitUntil(promise) { backgroundPromise = promise; }
+    });
+    const response = await responsePromise;
+    expect(response.status).toBe(200);
+    expect(await response.text()).toBe("network image");
+    await backgroundPromise;
+});
+
+
+test("la navegación conserva la respuesta de red cuando falla la lectura del App Shell", async () => {
+    const source = fs.readFileSync(path.join(__dirname, "..", "service-worker.js"), "utf8");
+    const listeners = {};
+    const caches = {
+        async match() { throw new Error("cache storage unavailable"); },
+        async open() { return { async put() {} }; }
+    };
+    const self = {
+        location: new URL("https://example.test/"),
+        addEventListener(type, listener) { listeners[type] = listener; }
+    };
+
+    vm.runInNewContext(source, {
+        self, caches, URL, Promise, Response,
+        fetch: async () => new Response("online navigation", { status: 200 }),
+        console
+    });
+
+    let responsePromise;
+    let backgroundPromise;
+    listeners.fetch({
+        request: {
+            method: "GET",
+            mode: "navigate",
+            url: "https://example.test/novenas"
+        },
+        respondWith(promise) { responsePromise = promise; },
+        waitUntil(promise) { backgroundPromise = promise; }
+    });
+
+    const response = await responsePromise;
+    expect(response.status).toBe(200);
+    expect(await response.text()).toBe("online navigation");
+});
