@@ -16,8 +16,12 @@ test("la activación migra imágenes guardadas y elimina solo cachés antiguas d
         "workbox-runtime-cache"
     ];
     const imageRequest = { url: "https://example.test/assets/images/santos/san-jose.webp" };
+    const jsonRequest = { url: "https://example.test/data/san-jose.json" };
+    const refreshedJsonRequest = { url: "https://example.test/data/catalog/santos.json" };
     const htmlRequest = { url: "https://example.test/index.html" };
     const imageResponse = { cached: "image" };
+    const jsonResponse = { cached: "offline-json" };
+    const refreshedJsonResponse = { cached: "new-json" };
     const deleted = [];
     const migrated = [];
     let claimed = false;
@@ -27,11 +31,19 @@ test("la activación migra imágenes guardadas y elimina solo cachés antiguas d
         async match() { return undefined; }
     };
     const previousCache = {
-        async keys() { return [imageRequest, htmlRequest]; },
-        async match(request) { return request === imageRequest ? imageResponse : undefined; }
+        async keys() { return [imageRequest, jsonRequest, refreshedJsonRequest, htmlRequest]; },
+        async match(request) {
+            if (request === imageRequest) return imageResponse;
+            if (request === jsonRequest) return jsonResponse;
+            if (request === refreshedJsonRequest) return { cached: "old-json" };
+            return undefined;
+        }
     };
     const currentCache = {
         async keys() { return []; },
+        async match(request) {
+            return request === refreshedJsonRequest ? refreshedJsonResponse : undefined;
+        },
         async delete() { return true; },
         async put(request, response) { migrated.push({ request, response }); }
     };
@@ -57,7 +69,10 @@ test("la activación migra imágenes guardadas y elimina solo cachés antiguas d
     listeners.activate({ waitUntil(promise) { activation = promise; } });
     await activation;
 
-    expect(migrated).toEqual([{ request: imageRequest, response: imageResponse }]);
+    expect(migrated).toEqual([
+        { request: imageRequest, response: imageResponse },
+        { request: jsonRequest, response: jsonResponse }
+    ]);
     expect(deleted).toEqual(["amigos-del-cielo-v483", "amigos-del-cielo-v484"]);
     expect(claimed).toBe(true);
 });
