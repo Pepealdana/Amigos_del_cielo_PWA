@@ -294,6 +294,59 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         });
     });
 
+    test("un Service Worker descartado libera el bloqueo y permite una nueva activación", async ({ page }) => {
+        await page.goto("/");
+        const resultado = await page.evaluate(() => {
+            const descriptor = Object.getOwnPropertyDescriptor(navigator.serviceWorker, "controller");
+            Object.defineProperty(navigator.serviceWorker, "controller", {
+                configurable: true,
+                value: {}
+            });
+
+            let listenerStatechange;
+            const trabajadorDescartado = {
+                state: "installing",
+                addEventListener(tipo, listener) {
+                    if (tipo === "statechange") listenerStatechange = listener;
+                }
+            };
+            const registro = {
+                installing: trabajadorDescartado,
+                waiting: null,
+                addEventListener(tipo, listener) {
+                    if (tipo === "updatefound") this.listenerUpdatefound = listener;
+                }
+            };
+
+            recargaPorActualizacionPendiente = true;
+            observarNuevaVersionPWA(registro);
+            registro.listenerUpdatefound();
+            trabajadorDescartado.state = "redundant";
+            listenerStatechange();
+
+            let mensajes = 0;
+            registro.waiting = {
+                postMessage() {
+                    mensajes += 1;
+                }
+            };
+            registroServiceWorkerActual = registro;
+            const reintento = activarActualizacionPendientePWA();
+
+            registroServiceWorkerActual = null;
+            recargaPorActualizacionPendiente = false;
+            if (descriptor) {
+                Object.defineProperty(navigator.serviceWorker, "controller", descriptor);
+            } else {
+                delete navigator.serviceWorker.controller;
+            }
+
+            return { reintento, mensajes };
+        });
+
+        expect(resultado).toEqual({ reintento: true, mensajes: 1 });
+    });
+
     test("el Service Worker nuevo no se activa por la fuerza durante su instalación", async ({ page }) => {
         await page.goto("/");
         const [serviceWorker, app] = await Promise.all([
