@@ -25,8 +25,24 @@ function guardarImagenEnCache(cache, request, response) {
 
 // Un fallo de lectura de Cache Storage debe tratarse como cache miss:
 // la petición todavía puede resolverse correctamente desde la red.
-function buscarEnCache(request) {
-    return caches.match(request).catch(() => undefined);
+async function buscarEnCache(request) {
+    try {
+        // Prioriza siempre la caché de la versión activa. Las cachés antiguas
+        // pueden permanecer si su eliminación falla y nunca deben ocultar
+        // una respuesta más reciente guardada por este Service Worker.
+        const currentCache = await caches.open(CACHE_NAME);
+        const currentResponse = await currentCache.match(request);
+        if (currentResponse) {
+            return currentResponse;
+        }
+
+        // Solo se consulta el conjunto de cachés como respaldo cuando la
+        // versión activa no contiene el recurso (por ejemplo, datos offline
+        // que aún no se han podido migrar).
+        return await caches.match(request);
+    } catch {
+        return undefined;
+    }
 }
 self.addEventListener("message", event => {
     if (event.data?.type === "SKIP_WAITING") {
