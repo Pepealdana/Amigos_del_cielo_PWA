@@ -3,7 +3,7 @@ const fs = require("node:fs");
 const path = require("node:path");
 const vm = require("node:vm");
 
-test("la activación migra imágenes guardadas y elimina solo cachés antiguas de Amigos del Cielo", async () => {
+test("la activación migra imágenes y JSON offline sin reemplazar catálogos nuevos", async () => {
     const source = fs.readFileSync(
         path.join(__dirname, "..", "service-worker.js"),
         "utf8"
@@ -16,22 +16,34 @@ test("la activación migra imágenes guardadas y elimina solo cachés antiguas d
         "workbox-runtime-cache"
     ];
     const imageRequest = { url: "https://example.test/assets/images/santos/san-jose.webp" };
+    const jsonRequest = { url: "https://example.test/data/san-jose.json" };
+    const refreshedJsonRequest = { url: "https://example.test/data/catalog/santos.json" };
     const htmlRequest = { url: "https://example.test/index.html" };
     const imageResponse = { cached: "image" };
+    const jsonResponse = { cached: "offline-json" };
+    const refreshedJsonResponse = { cached: "new-json" };
     const deleted = [];
     const migrated = [];
     let claimed = false;
     const listeners = {};
-    const emptyPreviousCache = {
-        async keys() { return []; },
-        async match() { return undefined; }
+    const olderCache = {
+        async keys() { return [jsonRequest]; },
+        async match(request) { return request === jsonRequest ? { cached: "older-json" } : undefined; }
     };
     const previousCache = {
-        async keys() { return [imageRequest, htmlRequest]; },
-        async match(request) { return request === imageRequest ? imageResponse : undefined; }
+        async keys() { return [imageRequest, jsonRequest, refreshedJsonRequest, htmlRequest]; },
+        async match(request) {
+            if (request === imageRequest) return imageResponse;
+            if (request === jsonRequest) return jsonResponse;
+            if (request === refreshedJsonRequest) return { cached: "old-json" };
+            return undefined;
+        }
     };
     const currentCache = {
-        async keys() { return []; },
+        async keys() { return [refreshedJsonRequest]; },
+        async match(request) {
+            return request === refreshedJsonRequest ? refreshedJsonResponse : undefined;
+        },
         async delete() { return true; },
         async put(request, response) { migrated.push({ request, response }); }
     };
@@ -46,7 +58,8 @@ test("la activación migra imágenes guardadas y elimina solo cachés antiguas d
         async open(name) {
             if (name === "amigos-del-cielo-v486") return currentCache;
             if (name === "amigos-del-cielo-v484") return previousCache;
-            return emptyPreviousCache;
+            if (name === "amigos-del-cielo-v483") return olderCache;
+            return { async keys() { return []; }, async match() { return undefined; } };
         },
         async delete(name) { deleted.push(name); return true; }
     };
@@ -57,7 +70,10 @@ test("la activación migra imágenes guardadas y elimina solo cachés antiguas d
     listeners.activate({ waitUntil(promise) { activation = promise; } });
     await activation;
 
-    expect(migrated).toEqual([{ request: imageRequest, response: imageResponse }]);
+    expect(migrated).toEqual([
+        { request: imageRequest, response: imageResponse },
+        { request: jsonRequest, response: jsonResponse }
+    ]);
     expect(deleted).toEqual(["amigos-del-cielo-v483", "amigos-del-cielo-v484"]);
     expect(claimed).toBe(true);
 });

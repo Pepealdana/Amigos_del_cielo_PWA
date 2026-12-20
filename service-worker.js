@@ -287,21 +287,39 @@ self.addEventListener("activate", event => {
                 );
 
                 return caches.open(CACHE_NAME).then(async currentCache => {
-                    // Conserva las imágenes que el usuario ya había visitado
-                    // antes de retirar las cachés de versiones anteriores.
-                    for (const cacheName of previousCaches) {
+                    // Identifica lo que ya estaba en la caché nueva antes de migrar.
+                    // Las entradas migradas no deben confundirse con recursos precargados.
+                    const currentRequests = await currentCache.keys();
+                    const currentRequestUrls = new Set(currentRequests.map(request => request.url));
+                    const migratedJsonUrls = new Set();
+
+                    // Las cachés más recientes se consultan primero para conservar
+                    // la última copia offline cuando un JSON aparece en varias versiones.
+                    for (const cacheName of [...previousCaches].reverse()) {
                         const previousCache = await caches.open(cacheName);
                         const requests = await previousCache.keys();
 
                         for (const request of requests) {
                             const requestUrl = new URL(request.url);
-                            if (!requestUrl.pathname.includes("/assets/images/")) {
+                            const isImage = requestUrl.pathname.includes("/assets/images/");
+                            const isJson = requestUrl.pathname.endsWith(".json");
+                            if (!isImage && !isJson) {
+                                continue;
+                            }
+
+                            // Conserva datos JSON descargados dinámicamente para uso offline.
+                            // Si la nueva versión ya precargó ese JSON, prevalece la copia nueva.
+                            if (
+                                isJson &&
+                                (currentRequestUrls.has(request.url) || migratedJsonUrls.has(request.url))
+                            ) {
                                 continue;
                             }
 
                             const response = await previousCache.match(request);
                             if (response) {
                                 await currentCache.put(request, response);
+                                if (isJson) migratedJsonUrls.add(request.url);
                             }
                         }
                     }
