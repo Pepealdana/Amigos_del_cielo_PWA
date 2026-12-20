@@ -459,7 +459,7 @@ self.addEventListener("fetch", event => {
 
     if (esRecursoDeInterfaz) {
 
-        const cachedPromise = caches.match(event.request);
+        const cachedPromise = buscarEnCache(event.request);
 
         const networkPromise = fetch(event.request)
             .then(response => {
