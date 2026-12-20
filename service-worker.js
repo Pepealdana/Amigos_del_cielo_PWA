@@ -371,6 +371,7 @@ self.addEventListener("fetch", event => {
                                         clone
                                     )
                                 )
+                                .catch(() => null)
                         );
                     }
 
@@ -408,7 +409,8 @@ self.addEventListener("fetch", event => {
                         .then(cache =>
                             cache.put(event.request, clone)
                         )
-                        .then(() => response);
+                        .then(() => response)
+                        .catch(() => response);
                 }
 
                 return response;
@@ -463,7 +465,8 @@ self.addEventListener("fetch", event => {
                         .then(cache =>
                             cache.put(event.request, clone)
                         )
-                        .then(() => response);
+                        .then(() => response)
+                        .catch(() => response);
                 }
 
                 return response;
