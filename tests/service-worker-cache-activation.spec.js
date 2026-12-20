@@ -506,7 +506,8 @@ test("la navegación conserva la respuesta de red cuando falla la lectura del Ap
     const source = fs.readFileSync(path.join(__dirname, "..", "service-worker.js"), "utf8");
     const listeners = {};
     const caches = {
-        async match() { throw new Error("cache storage unavailable"); }
+        async match() { throw new Error("cache storage unavailable"); },
+        async open() { return { async put() {} }; }
     };
     const self = {
         location: new URL("https://example.test/"),
