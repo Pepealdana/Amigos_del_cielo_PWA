@@ -546,10 +546,12 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
 
         await page.locator("#catalog-search-input").fill("noviembre");
         await page.locator("#catalog-search-form button[type=submit]").click();
-        await expect.poll(() => results.count()).toBeGreaterThan(0);
-        const meses = await results.evaluateAll(cards => cards.map(card => card.dataset.searchMonth));
-        expect(meses.length).toBeGreaterThan(0);
-        expect(meses.every(mes => mes === "noviembre")).toBe(true);
+        await expect.poll(async () => {
+            const meses = await results.evaluateAll(cards =>
+                cards.map(card => card.dataset.searchMonth)
+            );
+            return meses.length > 0 && meses.every(mes => mes === "noviembre");
+        }).toBe(true);
 
         await page.locator('.catalog-section-nav [data-route="santos"]').click();
         await expect(page.locator("#catalog-search-input")).toHaveValue("noviembre");
