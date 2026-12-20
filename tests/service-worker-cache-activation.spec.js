@@ -304,3 +304,107 @@ test("los JSON sin copia local responden desde la red y quedan disponibles offli
     const offlineResponse = await offlineResponsePromise;
     expect(await offlineResponse.json()).toEqual({ items: [] });
 });
+
+test("los JSON conservan la respuesta de red si falla su escritura en caché", async () => {
+    const source = fs.readFileSync(path.join(__dirname, "..", "service-worker.js"), "utf8");
+    const listeners = {};
+    const request = { method: "GET", url: "https://example.test/data/catalog/nuevo.json" };
+    const caches = {
+        async match() { return undefined; },
+        async open() {
+            return { async put() { throw new Error("quota exceeded"); } };
+        }
+    };
+    const self = {
+        location: new URL("https://example.test/"),
+        addEventListener(type, listener) { listeners[type] = listener; }
+    };
+
+    vm.runInNewContext(source, {
+        self, caches, URL, Promise, Response,
+        fetch: async () => new Response('{"items":["nuevo"]}', { status: 200 }),
+        console
+    });
+
+    let responsePromise;
+    listeners.fetch({
+        request,
+        respondWith(promise) { responsePromise = promise; }
+    });
+
+    const response = await responsePromise;
+    expect(response.status).toBe(200);
+    expect(await response.json()).toEqual({ items: ["nuevo"] });
+});
+
+test("los recursos de interfaz conservan la respuesta de red si falla su escritura en caché", async () => {
+    const source = fs.readFileSync(path.join(__dirname, "..", "service-worker.js"), "utf8");
+    const listeners = {};
+    const request = { method: "GET", url: "https://example.test/css/style.css" };
+    const caches = {
+        async match() { return undefined; },
+        async open() {
+            return { async put() { throw new Error("storage unavailable"); } };
+        }
+    };
+    const self = {
+        location: new URL("https://example.test/"),
+        addEventListener(type, listener) { listeners[type] = listener; }
+    };
+
+    vm.runInNewContext(source, {
+        self, caches, URL, Promise, Response,
+        fetch: async () => new Response("body { color: navy; }", { status: 200 }),
+        console
+    });
+
+    let responsePromise;
+    listeners.fetch({
+        request,
+        respondWith(promise) { responsePromise = promise; }
+    });
+
+    const response = await responsePromise;
+    expect(response.status).toBe(200);
+    expect(await response.text()).toBe("body { color: navy; }");
+});
+
+test("un fallo al guardar el App Shell no rechaza la tarea en segundo plano ni la navegación", async () => {
+    const source = fs.readFileSync(path.join(__dirname, "..", "service-worker.js"), "utf8");
+    const listeners = {};
+    const cachedShell = new Response("offline-shell", { status: 200 });
+    const caches = {
+        async match() { return cachedShell.clone(); },
+        async open() {
+            return { async put() { throw new Error("quota exceeded"); } };
+        }
+    };
+    const self = {
+        location: new URL("https://example.test/"),
+        addEventListener(type, listener) { listeners[type] = listener; }
+    };
+
+    vm.runInNewContext(source, {
+        self, caches, URL, Promise, Response,
+        fetch: async () => new Response("online-shell", { status: 200 }),
+        console
+    });
+
+    let responsePromise;
+    let backgroundPromise;
+    listeners.fetch({
+        request: {
+            method: "GET",
+            mode: "navigate",
+            url: "https://example.test/novenas"
+        },
+        respondWith(promise) { responsePromise = promise; },
+        waitUntil(promise) { backgroundPromise = promise; }
+    });
+
+    const response = await responsePromise;
+    expect(response.status).toBe(200);
+    expect(await response.text()).toBe("online-shell");
+    await expect(backgroundPromise).resolves.toBeNull();
+});
+
