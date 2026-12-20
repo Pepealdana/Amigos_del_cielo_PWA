@@ -2691,8 +2691,19 @@ function activarActualizacionPendientePWA() {
     ) return false;
 
     recargaPorActualizacionPendiente = true;
-    trabajadorEnEspera.postMessage({ type: "SKIP_WAITING" });
-    return true;
+    try {
+        trabajadorEnEspera.postMessage({ type: "SKIP_WAITING" });
+        return true;
+    } catch (error) {
+        // Si el trabajador deja de aceptar mensajes, no bloqueamos futuros
+        // intentos de actualización: el siguiente ciclo podrá reintentarlo.
+        recargaPorActualizacionPendiente = false;
+        console.warn(
+            "No fue posible solicitar la activación de la actualización PWA:",
+            error
+        );
+        return false;
+    }
 }
 
 async function comprobarActualizacionPWA() {
