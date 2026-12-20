@@ -3,7 +3,7 @@ const fs = require("node:fs");
 const path = require("node:path");
 const vm = require("node:vm");
 
-test("la activación migra imágenes guardadas y elimina solo cachés antiguas de Amigos del Cielo", async () => {
+test("la activación migra imágenes y JSON offline sin reemplazar catálogos nuevos", async () => {
     const source = fs.readFileSync(
         path.join(__dirname, "..", "service-worker.js"),
         "utf8"
