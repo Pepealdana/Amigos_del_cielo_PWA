@@ -538,6 +538,37 @@ test("la navegación conserva la respuesta de red cuando falla la lectura del Ap
 });
 
 
+test("la caché activa tiene prioridad sobre una caché anterior que no pudo eliminarse", async () => {
+    const source = fs.readFileSync(path.join(__dirname, "..", "service-worker.js"), "utf8");
+    const listeners = {};
+    const request = { method: "GET", url: "https://example.test/data/catalog/actualizado.json" };
+    const currentResponse = new Response('{"version":"current"}', { status: 200 });
+    const previousResponse = new Response('{"version":"stale"}', { status: 200 });
+    const currentCache = {
+        async match(key) { return key.url === request.url ? currentResponse.clone() : undefined; },
+        async put() {}
+    };
+    const caches = {
+        async open() { return currentCache; },
+        async match() { return previousResponse.clone(); }
+    };
+    const self = {
+        location: new URL("https://example.test/"),
+        addEventListener(type, listener) { listeners[type] = listener; }
+    };
+
+    vm.runInNewContext(source, {
+        self, caches, URL, Promise, Response,
+        fetch: async () => new Response('{"version":"network"}', { status: 200 }),
+        console
+    });
+
+    let responsePromise;
+    listeners.fetch({ request, respondWith(promise) { responsePromise = promise; }, waitUntil() {} });
+    const response = await responsePromise;
+    expect(await response.json()).toEqual({ version: "current" });
+});
+
 test("la activación continúa si Cache Storage falla al enumerar cachés", async () => {
     const source = fs.readFileSync(path.join(__dirname, "..", "service-worker.js"), "utf8");
     const listeners = {};
