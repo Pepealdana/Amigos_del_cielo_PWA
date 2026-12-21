@@ -145,25 +145,33 @@ function obtenerNovenaEnProgresoActiva(catalogo = [], progreso = {}) {
  * La agenda conserva las coincidencias entre categorías.
  */
 function obtenerCelebracionesDelDia(catalogo = [], fecha = obtenerFechaActual()) {
-    if (!Array.isArray(catalogo)) {
+    if (!Array.isArray(catalogo) || !(fecha instanceof Date) || Number.isNaN(fecha.getTime())) {
         return [];
     }
 
     return catalogo
-        .filter(item => {
-            const eventosVisibles = normalizarEventosCalendario(item)
-                .filter(evento => evento.displayInCalendar === true);
-            return eventosVisibles.some(evento => {
+        .flatMap(item => normalizarEventosCalendario(item)
+            .filter(evento => evento.displayInCalendar === true)
+            .flatMap(evento => {
                 const fechaEvento = obtenerFechaEventoCalendario(
                     evento,
                     fecha.getFullYear()
                 );
-                return fechaEvento instanceof Date &&
-                    fechaEvento.getFullYear() === fecha.getFullYear() &&
-                    fechaEvento.getMonth() === fecha.getMonth() &&
-                    fechaEvento.getDate() === fecha.getDate();
-            });
-        })
+                if (!(fechaEvento instanceof Date) ||
+                    fechaEvento.getFullYear() !== fecha.getFullYear() ||
+                    fechaEvento.getMonth() !== fecha.getMonth() ||
+                    fechaEvento.getDate() !== fecha.getDate()) {
+                    return [];
+                }
+
+                return [{
+                    ...item,
+                    calendarEventId: evento.id,
+                    calendarEvent: evento,
+                    name: evento.label || evento.name || item.name,
+                    category: evento.category || item.category
+                }];
+            }))
         .sort((a, b) => {
             const prioridadA = obtenerPrioridadLiturgica(a);
             const prioridadB = obtenerPrioridadLiturgica(b);
@@ -175,8 +183,6 @@ function obtenerCelebracionesDelDia(catalogo = [], fecha = obtenerFechaActual())
             return String(a.name || "")
                 .localeCompare(String(b.name || ""), "es");
         });
-
-    return [];
 }
 
 function obtenerSantoDelDia(catalogo = []) {
