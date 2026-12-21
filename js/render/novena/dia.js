@@ -33,7 +33,7 @@ function renderDia(
     const marcadoAhora = opciones?.marcadoAhora === true;
 
     const estadoCalendario =
-        obtenerEstadoNovena(novena.feast);
+        obtenerEstadoProgramacionNovena(novena);
 
     const mensajeCalendario =
         estadoCalendario?.estado === "en-curso"

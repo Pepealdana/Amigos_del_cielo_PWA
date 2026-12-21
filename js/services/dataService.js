@@ -263,6 +263,16 @@ async function cargarNovena(id) {
         novena.feast = resumen?.feast || resumenV2?.feast || null;
     }
 
+    // Los eventos pertenecen a los metadatos del catálogo y deben
+    // acompañar al contenido cargado para que portada, día y progreso
+    // puedan resolver el evento que programa la novena.
+    if (!Array.isArray(novena.calendarEvents)) {
+        const eventosCatalogo = resumen?.calendarEvents || resumenV2?.calendarEvents;
+        if (Array.isArray(eventosCatalogo)) {
+            novena.calendarEvents = eventosCatalogo.map(copiarDatoCalendario);
+        }
+    }
+
     if (!novena.image) {
         novena.image = resumen?.image || resumenV2?.image || "";
     }
@@ -445,11 +455,7 @@ function cambiarDia(numeroDia) {
 
 function obtenerDiaInicialPorCalendario(novena) {
 
-    if (!novena?.feast) {
-        return 1;
-    }
-
-    const estado = obtenerEstadoNovena(novena.feast);
+    const estado = obtenerEstadoProgramacionNovena(novena);
 
     if (
         estado?.estado === "en-curso" &&
