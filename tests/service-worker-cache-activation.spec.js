@@ -246,6 +246,11 @@ test("los JSON sin copia local responden desde la red y quedan disponibles offli
     const request = { method: "GET", url: "https://example.test/data/catalog/beatos.json" };
     let storedResponse = null;
     const cache = {
+        async match(key) {
+            return key.url === request.url && cacheHasResponse
+                ? storedResponse.clone()
+                : undefined;
+        },
         async put(key, response) {
             storedResponse = response.clone();
             cacheHasResponse = true;
