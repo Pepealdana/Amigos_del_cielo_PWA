@@ -100,6 +100,7 @@ El registro `beata-guadalupe-ortiz-de-landazuri` en `data/catalog/beatos.json` q
 - Opus Dei, categoría de Guadalupe Ortiz de Landázuri (menciona expresamente el 18 de mayo como memoria litúrgica): https://opusdei.org/es-es/category/causas-de-canonizacion/guadalupe-ortiz-de-landazuri/
 - Movimiento de los Focolares, «29 de octubre: fiesta litúrgica de la Beata Chiara Badano»: https://www.focolare.org/es/29-de-octubre-fiesta-liturgica-de-la-beata-chiara-badano/
 - Conferencia Episcopal de Chile, «Causas de los Santos — Beata Laura Vicuña»: https://www.iglesia.cl/santidad/beata_laura_vicuna.php
+- Conferencia Episcopal de Chile, «Laura Vicuña es ejemplo de misericordia» (menciona expresamente su fiesta litúrgica el 22 de enero): https://www.iglesia.cl/30026-laura-vicuna-es-ejemplo-de-misericordia.html
 - Conferencia Episcopal de Estados Unidos (USCCB), «U.S. Saints and Blesseds»: https://www.usccb.org/committees/evangelization-catechesis/us-saints-and-blesseds
 - Hermanas del Niño Jesús Pobre, propio litúrgico de la Beata Clara Fey: https://clara-fey.de/export/sites/clara-fey/.galleries/downloads/Clara-vom-Armen-Kinde-Jesus.pdf
 - Orden de Predicadores, «Beata Ana de los Ángeles Monteagudo»: https://www.dominicos.org/predicacion/evangelio-del-dia/10-1-2018/beata-ana-de-los-angeles-monteagudo/
