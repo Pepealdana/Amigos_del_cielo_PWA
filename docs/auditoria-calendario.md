@@ -108,5 +108,40 @@ El registro `beata-guadalupe-ortiz-de-landazuri` en `data/catalog/beatos.json` q
 ### Pendiente de esta auditoría
 
 - Los 17 registros que carecen de `liturgicalRank` siguen sin rango asignado. Las fuentes consultadas aquí confirman fechas y ámbitos, no una clasificación universal para todos ellos.
-- Continúa pendiente la verificación documental de San Expedito, Beato Padre Marianito, Beato Ceferino Namuncurá, Beata Guadalupe Ortiz (fecha ya corregida; falta determinar si se debe modelar su calendario propio), Nuestra Señora de los Desamparados, Nuestra Señora del Rocío, Divina Misericordia, Espíritu Santo, Sagrado Corazón de Jesús, Divino Niño Jesús y Señor de los Milagros de Buga.
+- La verificación documental de San Expedito, Beato Padre Marianito y Beato Ceferino Namuncurá se completó en la sección siguiente. Beata Guadalupe Ortiz tiene la fecha corregida; queda pendiente determinar si se debe modelar su calendario propio. Siguen pendientes Nuestra Señora de los Desamparados, Nuestra Señora del Rocío, Divina Misericordia, Espíritu Santo, Sagrado Corazón de Jesús, Divino Niño Jesús y Señor de los Milagros de Buga.
 - No se cambia el rango litúrgico ni se universaliza una celebración propia sin aprobación o fuente competente.
+
+## Verificación complementaria — San Expedito, Padre Marianito y Ceferino Namuncurá
+
+**Fecha de revisión:** 21 de diciembre de 2026.
+
+| Registro | Fecha del catálogo | Evidencia consultada | Dictamen |
+|---|---|---|---|
+| San Expedito | 19 de abril | La Parroquia San Bartolomé Apóstol, de la Arquidiócesis de Bogotá, lo presenta el 19 de abril, pero advierte expresamente que no aparece en el calendario litúrgico actual. | Se conserva el 19 de abril únicamente como fecha tradicional/devocional asociada a su veneración. No se registra como memoria, fiesta ni solemnidad del calendario litúrgico vigente; no se asigna rango. |
+| Beato Padre Marianito (Mariano de Jesús Euse Hoyos) | 13 de julio | Las Ayudas Litúrgicas 2026 de la Arquidiócesis de Medellín incluyen expresamente la «Memoria del Beato Mariano de Jesús Eusse Hoyos» el lunes 13 de julio de 2026. La Diócesis de Santa Rosa de Osos también identifica el 13 de julio como día festivo en su página institucional. | Fecha de 13 de julio confirmada para el ámbito eclesial colombiano/local documentado. No se infiere un rango universal ni se cambia el dato del catálogo. |
+| Beato Ceferino Namuncurá | 26 de agosto | La Congregación Salesiana (SDB) indica expresamente «Celebración litúrgica el 26 de agosto»; la Familia Salesiana también publica su festividad en esa fecha. | Fecha confirmada en el ámbito salesiano. No se asigna rango universal sin fuente del calendario particular competente. |
+
+### Discrepancia que debe permanecer visible: Padre Marianito
+
+La página institucional de la Diócesis de Santa Rosa de Osos presenta en su encabezado biográfico las fechas «14 OCT 1845 — 27 ENE 1926» y más abajo señala expresamente «Fiesta litúrgica: 27 de enero»; sin embargo, también identifica el 13 de julio como día festivo. Por tanto, la fuente diocesana contiene una discrepancia tanto biográfica como litúrgica. Las Ayudas Litúrgicas 2026 de la Arquidiócesis de Medellín sitúan la memoria del Beato Mariano de Jesús Eusse Hoyos el 13 de julio. Se conserva esa fecha en el catálogo por el respaldo del material litúrgico de 2026, pero se deja constancia explícita de que la página diocesana también afirma el 27 de enero como fiesta litúrgica. Esta contradicción requiere aclaración de la autoridad eclesiástica competente; no debe ocultarse ni resolverse por inferencia.
+
+### Criterio aplicado a San Expedito
+
+La fuente parroquial de la Arquidiócesis de Bogotá sirve para documentar la veneración y la fecha tradicional del 19 de abril, pero también advierte que no figura en el calendario litúrgico actual. Por ello, la aplicación no debe presentar esa fecha como celebración litúrgica oficial ni asignarle un rango. La fecha se conserva como referencia devocional mientras se completa la normalización del modelo de eventos.
+
+### Fuentes consultadas
+
+- Arquidiócesis de Bogotá, Parroquia San Bartolomé Apóstol, «Santo 19 de abril de 2021 — San Expedito Mártir»: https://pmadreadmirable.arquibogota.org.co/centro-de-informacion/articulos/santo-19-de-abril-de-2021
+- Arquidiócesis de Medellín, «Ayudas Litúrgicas — Ciclo A 2026», sección «Memoria del Beato Mariano de Jesús Eusse Hoyos», lunes 13 de julio de 2026: https://arqmedellin.co/wp-content/uploads/2025/11/Ayudas-Liturgicas-2026.pdf
+- Diócesis de Santa Rosa de Osos, «Beato Padre Marianito»: https://dsro.org/beato-padre-marianito/
+- Congregación Salesiana (SDB), «C. Namuncurà»: https://www.sdb.org/es/Santidad_Salesiana/Beatos/C__Namuncur%C3%A0
+- Salesianos SMX, «La Familia Salesiana celebra la festividad del Beato Ceferino Namuncurá»: https://www.salesianos.edu/la-familia-salesiana-celebra-la-festividad-del-beato-ceferino-namuncur/
+
+### Resultado de esta pasada
+
+- Las tres fechas del catálogo se conservan: no se detectó motivo suficiente para modificar día o mes.
+- San Expedito queda expresamente diferenciado como fecha devocional, no como celebración del calendario litúrgico vigente.
+- La fecha de Padre Marianito queda respaldada para el ámbito local documentado, pero se registra la inconsistencia biográfica de la página diocesana.
+- Ceferino Namuncurá queda confirmado en el calendario salesiano.
+- No se asignan rangos litúrgicos nuevos.
+
