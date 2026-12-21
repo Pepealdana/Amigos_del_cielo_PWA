@@ -438,7 +438,7 @@ La navegación interna mantiene el contexto en la URL y permite utilizar Atrás/
 
 **Catálogo:** 119 registros publicados (68 santos, 9 beatos, 35 advocaciones marianas y 7 devociones)
 
-**Service Worker:** caché v486
+**Service Worker:** caché v487
 
 **Tipo:** Progressive Web App
 
