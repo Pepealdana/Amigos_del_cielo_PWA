@@ -193,6 +193,9 @@ test("los JSON entregan la copia disponible y actualizan la caché en segundo pl
     let resolveNetwork;
     const networkPending = new Promise(resolve => { resolveNetwork = resolve; });
     const cache = {
+        async match(key) {
+            return key.url === request.url ? cachedResponse : undefined;
+        },
         async put(key, response) {
             storedResponse = response;
         }
@@ -243,6 +246,11 @@ test("los JSON sin copia local responden desde la red y quedan disponibles offli
     const request = { method: "GET", url: "https://example.test/data/catalog/beatos.json" };
     let storedResponse = null;
     const cache = {
+        async match(key) {
+            return key.url === request.url && cacheHasResponse
+                ? storedResponse.clone()
+                : undefined;
+        },
         async put(key, response) {
             storedResponse = response.clone();
             cacheHasResponse = true;
@@ -535,4 +543,119 @@ test("la navegación conserva la respuesta de red cuando falla la lectura del Ap
     const response = await responsePromise;
     expect(response.status).toBe(200);
     expect(await response.text()).toBe("online navigation");
+});
+
+
+test("la caché activa tiene prioridad sobre una caché anterior que no pudo eliminarse", async () => {
+    const source = fs.readFileSync(path.join(__dirname, "..", "service-worker.js"), "utf8");
+    const listeners = {};
+    const request = { method: "GET", url: "https://example.test/data/catalog/actualizado.json" };
+    const currentResponse = new Response('{"version":"current"}', { status: 200 });
+    const previousResponse = new Response('{"version":"stale"}', { status: 200 });
+    const currentCache = {
+        async match(key) { return key.url === request.url ? currentResponse.clone() : undefined; },
+        async put() {}
+    };
+    const caches = {
+        async open() { return currentCache; },
+        async match() { return previousResponse.clone(); }
+    };
+    const self = {
+        location: new URL("https://example.test/"),
+        addEventListener(type, listener) { listeners[type] = listener; }
+    };
+
+    vm.runInNewContext(source, {
+        self, caches, URL, Promise, Response,
+        fetch: async () => new Response('{"version":"network"}', { status: 200 }),
+        console
+    });
+
+    let responsePromise;
+    listeners.fetch({ request, respondWith(promise) { responsePromise = promise; }, waitUntil() {} });
+    const response = await responsePromise;
+    expect(await response.json()).toEqual({ version: "current" });
+});
+
+test("la activación continúa si Cache Storage falla al enumerar cachés", async () => {
+    const source = fs.readFileSync(path.join(__dirname, "..", "service-worker.js"), "utf8");
+    const listeners = {};
+    let claimed = false;
+    const self = {
+        addEventListener(type, listener) { listeners[type] = listener; },
+        clients: { async claim() { claimed = true; } }
+    };
+    const caches = {
+        async keys() { throw new Error("cache storage unavailable"); }
+    };
+
+    vm.runInNewContext(source, { self, caches, URL, Promise, console });
+
+    let activation;
+    listeners.activate({ waitUntil(promise) { activation = promise; } });
+    await activation;
+    expect(claimed).toBe(true);
+});
+
+test("la activación conserva cachés anteriores si falla la migración", async () => {
+    const source = fs.readFileSync(path.join(__dirname, "..", "service-worker.js"), "utf8");
+    const listeners = {};
+    const deleted = [];
+    let claimed = false;
+    const request = { url: "https://example.test/data/catalog/offline.json" };
+    const currentCache = { async keys() { return []; }, async put() {} };
+    const previousCache = {
+        async keys() { return [request]; },
+        async match() { throw new Error("cache read failed"); }
+    };
+    const self = {
+        addEventListener(type, listener) { listeners[type] = listener; },
+        clients: { async claim() { claimed = true; } }
+    };
+    const caches = {
+        async keys() { return ["amigos-del-cielo-v485", "amigos-del-cielo-v486"]; },
+        async open(name) {
+            return name === "amigos-del-cielo-v486" ? currentCache : previousCache;
+        },
+        async delete(name) { deleted.push(name); return true; }
+    };
+
+    vm.runInNewContext(source, { self, caches, URL, Promise, console });
+
+    let activation;
+    listeners.activate({ waitUntil(promise) { activation = promise; } });
+    await activation;
+    expect(deleted).toEqual([]);
+    expect(claimed).toBe(true);
+});
+
+test("un fallo al eliminar una caché anterior no bloquea la activación", async () => {
+    const source = fs.readFileSync(path.join(__dirname, "..", "service-worker.js"), "utf8");
+    const listeners = {};
+    const deleted = [];
+    let claimed = false;
+    const self = {
+        addEventListener(type, listener) { listeners[type] = listener; },
+        clients: { async claim() { claimed = true; } }
+    };
+    const currentCache = { async keys() { return []; } };
+    const previousCache = { async keys() { return []; } };
+    const caches = {
+        async keys() { return ["amigos-del-cielo-v485", "amigos-del-cielo-v486"]; },
+        async open(name) {
+            return name === "amigos-del-cielo-v486" ? currentCache : previousCache;
+        },
+        async delete(name) {
+            deleted.push(name);
+            throw new Error("cache deletion failed");
+        }
+    };
+
+    vm.runInNewContext(source, { self, caches, URL, Promise, console });
+
+    let activation;
+    listeners.activate({ waitUntil(promise) { activation = promise; } });
+    await activation;
+    expect(deleted).toEqual(["amigos-del-cielo-v485"]);
+    expect(claimed).toBe(true);
 });
