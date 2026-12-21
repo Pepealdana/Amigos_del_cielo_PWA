@@ -445,11 +445,7 @@ function cambiarDia(numeroDia) {
 
 function obtenerDiaInicialPorCalendario(novena) {
 
-    if (!novena?.feast) {
-        return 1;
-    }
-
-    const estado = obtenerEstadoNovena(novena.feast);
+    const estado = obtenerEstadoProgramacionNovena(novena);
 
     if (
         estado?.estado === "en-curso" &&
