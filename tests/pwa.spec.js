@@ -1775,7 +1775,7 @@ test.describe("Adaptador de eventos de calendario", () => {
         await page.goto("/");
         const result = await page.evaluate(() => {
             const feast = { movable: true, type: "lunes-pentecostes", text: "Lunes de Pentecostés" };
-            const contenido = { id: "rocio", name: "Nuestra Señora del Rocío", feast };
+            const contenido = { id: "rocio", name: "Nuestra Señora del Rocío", sourceFile: "data/rocio.json", feast };
             const eventos = normalizarEventosCalendario(contenido);
             eventos[0].legacyFeast.text = "texto modificado";
             return {
@@ -1830,7 +1830,7 @@ test.describe("Adaptador de eventos de calendario", () => {
     test("solo permite un evento programador de novena y mantiene la fecha heredada", async ({ page }) => {
         await page.goto("/");
         const result = await page.evaluate(() => {
-            const legacy = { id: "rocio", feast: { movable: true, text: "Lunes de Pentecostés" } };
+            const legacy = { id: "rocio", sourceFile: "data/rocio.json", feast: { movable: true, text: "Lunes de Pentecostés" } };
             const explicit = {
                 id: "desamparados",
                 calendarEvents: [
@@ -1838,6 +1838,7 @@ test.describe("Adaptador de eventos de calendario", () => {
                     { id: "publica", type: "public", dateRule: { type: "fixed", day: 10, month: 5 }, schedulesNovena: true }
                 ]
             };
+            const sinNovena = { id: "perfil-sin-novena", feast: { day: 1, month: 1 } };
             const duplicado = {
                 calendarEvents: [
                     { id: "uno", schedulesNovena: true },
@@ -1847,12 +1848,14 @@ test.describe("Adaptador de eventos de calendario", () => {
             return {
                 legacy: formatearFechaISO(obtenerFechaProgramacionNovena(legacy, 2026)),
                 explicit: formatearFechaISO(obtenerFechaProgramacionNovena(explicit, 2026)),
+                sinNovena: normalizarEventosCalendario(sinNovena)[0].schedulesNovena,
                 duplicado: obtenerEventoProgramadorNovena(duplicado)
             };
         });
         expect(result).toEqual({
             legacy: "2026-05-25",
             explicit: "2026-05-10",
+            sinNovena: false,
             duplicado: null
         });
     });
