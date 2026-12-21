@@ -193,6 +193,9 @@ test("los JSON entregan la copia disponible y actualizan la caché en segundo pl
     let resolveNetwork;
     const networkPending = new Promise(resolve => { resolveNetwork = resolve; });
     const cache = {
+        async match(key) {
+            return key.url === request.url ? cachedResponse : undefined;
+        },
         async put(key, response) {
             storedResponse = response;
         }
