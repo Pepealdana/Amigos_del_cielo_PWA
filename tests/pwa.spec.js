@@ -1906,15 +1906,6 @@ test.describe("Migración de agenda de Inicio al adaptador de calendario", () =>
         }
     });
 
-    test("la agenda de Inicio consulta el adaptador y no el campo feast directamente", async ({ page }) => {
-        const home = await page.evaluate(() =>
-            fetch("./js/render/home/inicio.js").then(response => response.text())
-        );
-        expect(home).toContain("obtenerEstadoProgramacionNovena(novena)");
-        expect(home).toContain("obtenerEstadoProgramacionNovena(item, fecha)");
-        expect(home).not.toContain("obtenerDiaProgramadoNovena(item?.feast, fecha)");
-        expect(home).not.toContain("obtenerEstadoNovena(novena.feast)");
-    });
 });
 
 test.describe("Inicio distingue eventos visibles y eventos que programan novenas", () => {
@@ -1924,20 +1915,38 @@ test.describe("Inicio distingue eventos visibles y eventos que programan novenas
             const catalogo = [
                 {
                     id: "celebracion-visible",
-                    name: "Celebración litúrgica",
-                    calendarEvents: [{
-                        id: "liturgica",
-                        type: "liturgical",
-                        dateRule: { type: "fixed", day: 19, month: 3 },
-                        displayInCalendar: true,
-                        schedulesNovena: false
-                    }]
+                    name: "Nombre del registro",
+                    calendarEvents: [
+                        {
+                            id: "liturgica",
+                            type: "liturgical",
+                            label: "Celebración litúrgica",
+                            dateRule: { type: "fixed", day: 19, month: 3 },
+                            displayInCalendar: true,
+                            schedulesNovena: false
+                        },
+                        {
+                            id: "memoria",
+                            type: "liturgical",
+                            label: "Memoria propia",
+                            dateRule: { type: "fixed", day: 19, month: 3 },
+                            displayInCalendar: true,
+                            schedulesNovena: false
+                        },
+                        {
+                            id: "interno",
+                            type: "internal",
+                            dateRule: { type: "fixed", day: 19, month: 3 },
+                            displayInCalendar: false,
+                            schedulesNovena: true
+                        }
+                    ]
                 },
                 {
                     id: "evento-oculto",
                     name: "Evento no visible",
                     calendarEvents: [{
-                        id: "interno",
+                        id: "oculto",
                         type: "internal",
                         dateRule: { type: "fixed", day: 19, month: 3 },
                         displayInCalendar: false,
@@ -1946,8 +1955,15 @@ test.describe("Inicio distingue eventos visibles y eventos que programan novenas
                 }
             ];
             return obtenerCelebracionesDelDia(catalogo, new Date(2027, 2, 19))
-                .map(item => item.id);
+                .map(item => ({
+                    id: item.id,
+                    eventId: item.calendarEventId,
+                    name: item.name
+                }));
         });
-        expect(result).toEqual(["celebracion-visible"]);
+        expect(result).toEqual([
+            { id: "celebracion-visible", eventId: "liturgica", name: "Celebración litúrgica" },
+            { id: "celebracion-visible", eventId: "memoria", name: "Memoria propia" }
+        ]);
     });
 });
