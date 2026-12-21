@@ -54,6 +54,10 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
             expect(scripts.some(script => script.endsWith("/" + asset))).toBe(true);
             expect(serviceWorker).toContain('"./' + asset + '"');
         }
+        const calendarAdapter = "js/utils/calendarEvents.js";
+        expect(scripts.some(script => script.endsWith("/" + calendarAdapter))).toBe(true);
+        expect(serviceWorker).toContain('"./' + calendarAdapter + '"');
+
         const editorialStylesheet = "css/30-patronazgos-virtudes.css?v=5";
         expect(styles.some(style => style.endsWith("/" + editorialStylesheet))).toBe(true);
         expect(serviceWorker).toContain('"./' + editorialStylesheet + '"');
