@@ -1864,3 +1864,106 @@ test.describe("Adaptador de eventos de calendario", () => {
         });
     });
 });
+
+test.describe("Migración de agenda de Inicio al adaptador de calendario", () => {
+    test("conserva el estado y las fechas de novena heredadas en fechas representativas", async ({ page }) => {
+        await page.goto("/");
+        const resultados = await page.evaluate(() => {
+            const contenidos = [
+                { id: "lunes-pentecostes", sourceFile: "data/rocio.json", feast: { movable: true, type: "lunes-pentecostes", text: "Lunes de Pentecostés" } },
+                { id: "fecha-fija", sourceFile: "data/san-jose.json", feast: { day: 19, month: 3 } },
+                { id: "domingo-ordinal", sourceFile: "data/divino-nino.json", feast: { movable: true, text: "Primer domingo de septiembre" } }
+            ];
+            const fechas = [
+                new Date(2026, 4, 16),
+                new Date(2026, 4, 25),
+                new Date(2026, 4, 26),
+                new Date(2026, 2, 11),
+                new Date(2026, 8, 1),
+                new Date(2026, 11, 30)
+            ];
+
+            return contenidos.flatMap(contenido => fechas.map(fecha => {
+                const anterior = obtenerDiaProgramadoNovena(contenido.feast, fecha);
+                const nuevo = obtenerEstadoProgramacionNovena(contenido, fecha);
+                const serializar = estado => estado ? {
+                    estado: estado.estado,
+                    dia: estado.dia,
+                    inicio: formatearFechaISO(estado.inicio),
+                    fin: formatearFechaISO(estado.fin)
+                } : null;
+                return {
+                    id: contenido.id,
+                    fecha: formatearFechaISO(fecha),
+                    anterior: serializar(anterior),
+                    nuevo: serializar(nuevo)
+                };
+            }));
+        });
+
+        for (const resultado of resultados) {
+            expect(resultado.nuevo, resultado.id + " · " + resultado.fecha).toEqual(resultado.anterior);
+        }
+    });
+
+});
+
+test.describe("Inicio distingue eventos visibles y eventos que programan novenas", () => {
+    test("muestra celebraciones visibles aunque no programen la novena", async ({ page }) => {
+        await page.goto("/");
+        const result = await page.evaluate(() => {
+            const catalogo = [
+                {
+                    id: "celebracion-visible",
+                    name: "Nombre del registro",
+                    calendarEvents: [
+                        {
+                            id: "liturgica",
+                            type: "liturgical",
+                            label: "Celebración litúrgica",
+                            dateRule: { type: "fixed", day: 19, month: 3 },
+                            displayInCalendar: true,
+                            schedulesNovena: false
+                        },
+                        {
+                            id: "memoria",
+                            type: "liturgical",
+                            label: "Memoria propia",
+                            dateRule: { type: "fixed", day: 19, month: 3 },
+                            displayInCalendar: true,
+                            schedulesNovena: false
+                        },
+                        {
+                            id: "interno",
+                            type: "internal",
+                            dateRule: { type: "fixed", day: 19, month: 3 },
+                            displayInCalendar: false,
+                            schedulesNovena: true
+                        }
+                    ]
+                },
+                {
+                    id: "evento-oculto",
+                    name: "Evento no visible",
+                    calendarEvents: [{
+                        id: "oculto",
+                        type: "internal",
+                        dateRule: { type: "fixed", day: 19, month: 3 },
+                        displayInCalendar: false,
+                        schedulesNovena: true
+                    }]
+                }
+            ];
+            return obtenerCelebracionesDelDia(catalogo, new Date(2027, 2, 19))
+                .map(item => ({
+                    id: item.id,
+                    eventId: item.calendarEventId,
+                    name: item.name
+                }));
+        });
+        expect(result).toEqual([
+            { id: "celebracion-visible", eventId: "liturgica", name: "Celebración litúrgica" },
+            { id: "celebracion-visible", eventId: "memoria", name: "Memoria propia" }
+        ]);
+    });
+});
