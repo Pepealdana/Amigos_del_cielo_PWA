@@ -12,6 +12,7 @@ test("la activación migra imágenes y JSON offline sin reemplazar catálogos nu
     const cacheNames = [
         "amigos-del-cielo-v483",
         "amigos-del-cielo-v487",
+        "amigos-del-cielo-v488",
         "otra-aplicacion-v12",
         "workbox-runtime-cache"
     ];
