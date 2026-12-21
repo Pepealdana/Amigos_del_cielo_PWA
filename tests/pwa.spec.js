@@ -68,7 +68,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         expect(styles.some(style => style.endsWith("/" + libraryStylesheet))).toBe(true);
         expect(serviceWorker).toContain('"./' + libraryStylesheet + '"');
         expect(serviceWorker).toContain("./css/36-inspiracion-pulido-final.css?v=2");
-        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v487";');
+        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v488";');
         expect(serviceWorker).toContain('const CACHE_PREFIX = "amigos-del-cielo-";');
         expect(serviceWorker).toContain(".filter(");
         expect(serviceWorker).toContain("key.startsWith(CACHE_PREFIX) && key !== CACHE_NAME");
@@ -353,7 +353,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
             page.evaluate(() => fetch("./service-worker.js").then(response => response.text())),
             page.evaluate(() => fetch("./js/app.js").then(response => response.text()))
         ]);
-        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v487";');
+        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v488";');
         expect(serviceWorker).not.toContain('.then(() => self.skipWaiting())');
         expect(app).toContain('document.addEventListener("visibilitychange"');
         expect(app).toContain('window.addEventListener("pageshow"');
@@ -1763,4 +1763,93 @@ test.describe("Biblioteca: seguimiento de novenas y próximas celebraciones", ()
         await expect(progress).toContainText("1 de 9 días rezados");
     });
 
+});
+
+
+test.describe("Adaptador de eventos de calendario", () => {
+    test("normaliza feast heredado sin inferir tipo ni ámbito y conserva el objeto original", async ({ page }) => {
+        await page.goto("/");
+        const result = await page.evaluate(() => {
+            const feast = { movable: true, type: "lunes-pentecostes", text: "Lunes de Pentecostés" };
+            const contenido = { id: "rocio", name: "Nuestra Señora del Rocío", feast };
+            const eventos = normalizarEventosCalendario(contenido);
+            eventos[0].legacyFeast.text = "texto modificado";
+            return {
+                type: eventos[0].type,
+                scope: eventos[0].scope,
+                dateRule: eventos[0].dateRule ?? null,
+                legacyText: eventos[0].legacyFeast.text,
+                originalText: contenido.feast.text,
+                schedulesNovena: eventos[0].schedulesNovena
+            };
+        });
+        expect(result).toEqual({
+            type: "legacy-unknown",
+            scope: { type: "unknown" },
+            dateRule: null,
+            legacyText: "texto modificado",
+            originalText: "Lunes de Pentecostés",
+            schedulesNovena: true
+        });
+    });
+
+    test("resuelve una regla fija y rechaza fechas imposibles", async ({ page }) => {
+        await page.goto("/");
+        const result = await page.evaluate(() => ({
+            valida: formatearFechaISO(obtenerFechaEventoCalendario({
+                type: "liturgical",
+                dateRule: { type: "fixed", day: 19, month: 3 }
+            }, 2027)),
+            invalida: obtenerFechaEventoCalendario({
+                type: "liturgical",
+                dateRule: { type: "fixed", day: 31, month: 2 }
+            }, 2027)
+        }));
+        expect(result).toEqual({ valida: "2027-03-19", invalida: null });
+    });
+
+    test("resuelve reglas relativas a Pascua y ordinales de día de semana", async ({ page }) => {
+        await page.goto("/");
+        const result = await page.evaluate(() => ({
+            pascua: formatearFechaISO(obtenerFechaEventoCalendario({
+                type: "liturgical",
+                dateRule: { type: "easter-relative", offsetDays: 49 }
+            }, 2026)),
+            ordinal: formatearFechaISO(obtenerFechaEventoCalendario({
+                type: "public",
+                dateRule: { type: "nth-weekday", month: 5, weekday: 0, occurrence: 2, offsetDays: -1 }
+            }, 2026))
+        }));
+        expect(result).toEqual({ pascua: "2026-05-24", ordinal: "2026-05-09" });
+    });
+
+    test("solo permite un evento programador de novena y mantiene la fecha heredada", async ({ page }) => {
+        await page.goto("/");
+        const result = await page.evaluate(() => {
+            const legacy = { id: "rocio", feast: { movable: true, text: "Lunes de Pentecostés" } };
+            const explicit = {
+                id: "desamparados",
+                calendarEvents: [
+                    { id: "liturgica", type: "liturgical", dateRule: { type: "fixed", day: 9, month: 5 }, schedulesNovena: false },
+                    { id: "publica", type: "public", dateRule: { type: "fixed", day: 10, month: 5 }, schedulesNovena: true }
+                ]
+            };
+            const duplicado = {
+                calendarEvents: [
+                    { id: "uno", schedulesNovena: true },
+                    { id: "dos", schedulesNovena: true }
+                ]
+            };
+            return {
+                legacy: formatearFechaISO(obtenerFechaProgramacionNovena(legacy, 2026)),
+                explicit: formatearFechaISO(obtenerFechaProgramacionNovena(explicit, 2026)),
+                duplicado: obtenerEventoProgramadorNovena(duplicado)
+            };
+        });
+        expect(result).toEqual({
+            legacy: "2026-05-25",
+            explicit: "2026-05-10",
+            duplicado: null
+        });
+    });
 });
