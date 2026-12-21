@@ -25,7 +25,7 @@ function obtenerCandidatosCalendario(catalogo = []) {
 
     return publicados
         .map(novena => {
-            const estado = obtenerEstadoNovena(novena.feast);
+            const estado = obtenerEstadoProgramacionNovena(novena);
 
             if (!estado) {
                 return null;
@@ -117,7 +117,7 @@ function obtenerNovenaEnProgresoActiva(catalogo = [], progreso = {}) {
         .map(([id, datos]) => {
             const novena = buscarNovenaPorId(catalogo, id);
             const estado = novena
-                ? obtenerEstadoNovena(novena.feast)
+                ? obtenerEstadoProgramacionNovena(novena)
                 : null;
 
             if (
@@ -151,7 +151,7 @@ function obtenerCelebracionesDelDia(catalogo = [], fecha = obtenerFechaActual())
 
     return catalogo
         .filter(item => {
-            const estado = obtenerDiaProgramadoNovena(item?.feast, fecha);
+            const estado = obtenerEstadoProgramacionNovena(item, fecha);
             return estado?.fin instanceof Date &&
                 estado.fin.getFullYear() === fecha.getFullYear() &&
                 estado.fin.getMonth() === fecha.getMonth() &&
@@ -183,7 +183,7 @@ function obtenerNovenasCalendarioProximas(catalogo = [], fecha = obtenerFechaAct
 
     return catalogo
         .map(novena => {
-            const estado = obtenerDiaProgramadoNovena(novena?.feast, fecha);
+            const estado = obtenerEstadoProgramacionNovena(novena, fecha);
             if (!estado) return null;
 
             const diasParaInicio = diferenciaDiasCalendario(fecha, estado.inicio);
@@ -271,7 +271,7 @@ function obtenerProgresoPrincipal(catalogo = [], progreso = {}) {
 
 function obtenerMensajeCalendario(novena) {
     const estado =
-        obtenerEstadoNovena(novena?.feast);
+        obtenerEstadoProgramacionNovena(novena);
 
     if (!estado) {
         return "";
