@@ -1,7 +1,7 @@
 # Bloque B — Matriz de trabajo y auditoría inicial
 
 **Proyecto:** Amigos del Cielo PWA  
-**Rama de trabajo:** `main` exclusivamente  
+**Rama de integración:** `main` (los cambios se proponen mediante Pull Request)  
 **Punto de partida:** commit `6059c2ca84921cb8ef3bd1da64036a8786fac450`  
 **Service Worker de partida:** `amigos-del-cielo-v359`
 
@@ -88,7 +88,7 @@ Esta primera revisión es estructural y de comportamiento del código. No certif
 
 ## Principios técnicos obligatorios
 
-- Todo cambio se realiza directamente en `main`; no se crean ramas de trabajo ni se dejan mejoras fuera de `main`.
+- Todo cambio se desarrolla en una rama de trabajo y se integra mediante Pull Request a `main`, respetando los checks requeridos y la revisión del diff.
 - Cada modificación de recursos de la aplicación actualiza el identificador de caché del Service Worker.
 - El App Shell debe incluir los nuevos archivos que deban estar disponibles offline.
 - La versión funcional de la aplicación y la versión de caché son identificadores distintos.
