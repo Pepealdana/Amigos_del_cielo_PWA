@@ -27,6 +27,7 @@ Fortalecer el calendario de celebraciones y enriquecer el contenido espiritual d
 2. Seis celebraciones están marcadas como móviles: Nuestra Señora de los Desamparados, Nuestra Señora del Rocío, Divina Misericordia, Espíritu Santo, Sagrado Corazón de Jesús y Divino Niño Jesús.
 3. El resolver de fechas de `js/utils/dateUtils.js` reconoce:
    - Domingo de la Divina Misericordia.
+   - Lunes de Pentecostés (Nuestra Señora del Rocío).
    - Pentecostés.
    - Sagrado Corazón de Jesús.
    - Divino Niño Jesús (primer domingo de septiembre).
