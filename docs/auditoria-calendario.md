@@ -154,15 +154,15 @@ La fuente parroquial de la Arquidiócesis de Bogotá sirve para documentar la ve
 | Elemento | Dato encontrado | Fuente / alcance | Dictamen |
 |---|---|---|---|
 | Fecha litúrgica propia de Valencia | Sábado anterior al segundo domingo de mayo | Síntesis histórica publicada por el Arzobispado de Valencia. La misma fuente identifica a la Virgen de los Desamparados como patrona principal de la ciudad y de la región valenciana, e indica que los textos litúrgicos propios fueron aprobados por la Santa Sede el 4 de mayo de 1983. | Esta es la fecha descrita expresamente como fiesta litúrgica en la fuente eclesiástica consultada. |
-| Fiesta pública / celebración diocesana | Segundo domingo de mayo, con variaciones cuando coincide con otra solemnidad | El Boletín Oficial del Arzobispado de Valencia del 12 de mayo de 2024 indica que la Archidiócesis celebró ese domingo la fiesta de su patrona, coincidiendo con la Solemnidad de la Ascensión. El programa oficial de actos de 2024 también distribuye celebraciones entre el sábado 11 y el domingo 12 de mayo. | El segundo domingo corresponde a la celebración pública y pastoral documentada, pero no debe confundirse sin más con la fecha litúrgica propia descrita por la síntesis diocesana. |
+| Fiesta pública / celebración diocesana | Segundo domingo de mayo | El Boletín Oficial del Arzobispado de Valencia del 12 de mayo de 2024 indica que la Archidiócesis celebró ese domingo la fiesta de su patrona, coincidiendo con la Solemnidad de la Ascensión. El programa oficial de actos de 2024 también distribuye celebraciones entre el sábado 11 y el domingo 12 de mayo. | El segundo domingo corresponde a la celebración pública y pastoral documentada. En 2024, el boletín diocesano confirma que se celebró el domingo 12 de mayo, coincidiendo con la Solemnidad de la Ascensión; no se afirma aquí que la fecha pública se traslade o varíe por esa coincidencia. |
 | Rango litúrgico | La ficha JSON declara `liturgicalRank: "Solemnidad"`; el catálogo maestro no declara rango. | La síntesis diocesana consultada confirma la existencia de una fiesta litúrgica propia, pero no identifica explícitamente su grado como solemnidad. | No queda acreditado el grado «Solemnidad» con las fuentes reunidas en esta pasada. No universalizar ni replicar ese rango hasta verificar el calendario particular aprobado y sus normas. |
 
 ### Impacto en los datos actuales
 
 - `data/nuestra-senora-de-los-desamparados.json` registra `text: "Segundo domingo de mayo"`, `movable: true` y `liturgicalRank: "Solemnidad"`.
 - `data/catalog/maria.json` conserva «Segundo domingo de mayo» como fecha móvil, pero no declara un rango litúrgico.
-- El motor de fechas resuelve reglas como «segundo domingo de [mes]», por lo que el cálculo actual es técnicamente consistente con el texto almacenado. El problema detectado es semántico: una sola propiedad `feast` está representando tanto la fiesta pública como la fecha litúrgica propia.
-- No se modifica la fecha ni el rango en esta pasada. Antes de cambiar el comportamiento de la agenda debe determinarse cuál de las dos celebraciones pretende mostrar la aplicación y si el esquema debe admitir eventos distintos (fecha litúrgica propia y celebración pública/devocional).
+- El motor de fechas resuelve reglas como «segundo domingo de [mes]», por lo que el cálculo actual es técnicamente consistente con el texto almacenado. El problema detectado es de cobertura del modelo: la propiedad `feast` contiene únicamente la fecha dominical de la celebración pública; la fecha litúrgica propia del sábado no está representada ni puede programarse como evento separado mediante el modelo actual.
+- No se modifica la fecha ni el rango en esta pasada. Antes de cambiar el comportamiento de la agenda debe definirse cómo añadir un evento separado para la fecha litúrgica propia, conservando la celebración pública dominical que actualmente programa `feast`.
 
 ### Fuentes consultadas
 
@@ -172,7 +172,7 @@ La fuente parroquial de la Arquidiócesis de Bogotá sirve para documentar la ve
 
 ### Resultado de esta pasada
 
-- Se identifica una diferencia real entre la fecha litúrgica propia publicada por la Archidiócesis (sábado anterior al segundo domingo de mayo) y la celebración pública documentada en domingo.
+- Se identifica una diferencia entre la fecha litúrgica propia publicada por la Archidiócesis (sábado anterior al segundo domingo de mayo) y la celebración pública documentada en domingo. El boletín de 2024 confirma que la celebración pública tuvo lugar el domingo pese a coincidir con la Ascensión; no documenta una regla general de traslado.
 - No se cambia el dato actual por inferencia, porque el modelo de datos no separa todavía ambos eventos.
 - El rango «Solemnidad» de la ficha requiere una fuente explícita del calendario particular antes de considerarse validado.
 - La próxima etapa debe revisar el esquema de eventos y la representación de celebraciones con más de una fecha, sin romper el cálculo de novenas ni el calendario offline.
