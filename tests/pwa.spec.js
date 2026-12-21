@@ -1967,3 +1967,38 @@ test.describe("Inicio distingue eventos visibles y eventos que programan novenas
         ]);
     });
 });
+
+
+test.describe("Consumidores de novena con eventos de calendario", () => {
+    test("resuelve el día inicial desde calendarEvents sin depender de feast", async ({ page }) => {
+        await page.goto("/");
+        const dia = await page.evaluate(() => {
+            const hoy = new Date();
+            const contenido = {
+                id: "novena-evento-moderno",
+                calendarEvents: [{
+                    id: "inicio-novena",
+                    type: "devotional",
+                    dateRule: {
+                        type: "fixed",
+                        day: hoy.getDate(),
+                        month: hoy.getMonth() + 1
+                    },
+                    displayInCalendar: false,
+                    schedulesNovena: true
+                }]
+            };
+
+            state.novenaActual = {
+                novena: { days: 9 },
+                days: Array.from({ length: 9 }, (_, index) => ({
+                    day: index + 1
+                }))
+            };
+
+            return obtenerDiaInicialPorCalendario(contenido);
+        });
+
+        expect(dia).toBe(9);
+    });
+});
