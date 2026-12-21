@@ -187,13 +187,12 @@ Extender `scripts/validate-data.js` para verificar:
 4. Un registro legado sin `calendarEvents` conserva el comportamiento de `feast` sin inferir tipo ni ámbito.
 5. Un registro con `calendarEvents` que requiere programación de novena falla la validación si no tiene exactamente un evento programador.
 6. El sábado litúrgico no desplaza por accidente la novena que usa la fecha pública.
-5. Una fecha móvil se calcula correctamente en años consecutivos.
-6. Un evento fuera del ámbito activo no aparece en una agenda filtrada por ámbito.
-7. Fechas o reglas inválidas no generan celebraciones falsas.
-8. Registros sin `calendarEvents` siguen funcionando.
-9. Eventos `legacy-unknown` no se asignan a un ámbito por inferencia.
-10. La búsqueda y las vistas muestran el texto de fecha correcto.
-11. Los catálogos y los datos continúan disponibles offline tras una actualización del Service Worker.
+7. Una fecha móvil se calcula correctamente en años consecutivos.
+8. Un evento fuera del ámbito activo no aparece en una agenda filtrada por ámbito.
+9. Fechas o reglas inválidas no generan celebraciones falsas.
+10. Eventos `legacy-unknown` no se asignan a un ámbito por inferencia.
+11. La búsqueda y las vistas muestran el texto de fecha correcto.
+12. Los catálogos y los datos continúan disponibles offline tras una actualización del Service Worker.
 
 ## 9. Secuencia de implementación propuesta
 
