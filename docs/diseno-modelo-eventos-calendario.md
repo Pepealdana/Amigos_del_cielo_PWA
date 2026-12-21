@@ -100,10 +100,10 @@ El ejemplo es ilustrativo del esquema, no una propuesta para publicar ya esos va
 | Campo | Requisito | Significado |
 |---|---|---|
 | `id` | Obligatorio, único por registro | Identificador estable del evento. |
-| `type` | Obligatorio | `liturgical`, `public`, `devotional` o `pastoral`. |
+| `type` | Obligatorio | `liturgical`, `public`, `devotional`, `pastoral` o `legacy-unknown` (solo compatibilidad). |
 | `label` | Obligatorio | Nombre visible y comprensible. |
 | `dateRule` | Obligatorio | Regla estructurada para calcular la fecha. |
-| `scope` | Obligatorio | Ámbito universal, particular, diocesano, local o devocional. |
+| `scope` | Obligatorio | Ámbito universal, particular, diocesano, local, devocional o `unknown` (solo compatibilidad). |
 | `rank` | Opcional | Rango solo si se ha verificado para ese ámbito. |
 | `sourceIds` | Obligatorio para eventos litúrgicos | Referencias a fuentes documentales mantenidas en el registro. |
 | `displayInCalendar` | Obligatorio | Indica si el evento aparece en la agenda. |
@@ -130,8 +130,10 @@ Convención propuesta para `nth-weekday`: domingo = 0, lunes = 1, ..., sábado =
 
 - Mantener `feast` intacto.
 - Añadir un adaptador que obtenga eventos desde `calendarEvents` cuando exista.
-- Para registros sin `calendarEvents`, crear en memoria un evento heredado a partir de `feast`.
-- El evento heredado conserva el comportamiento actual y se marca como el que programa la novena.
+- Para registros sin `calendarEvents`, crear en memoria un evento heredado a partir de `feast`, preservando el objeto `feast` original como dato de fecha heredado; no forzarlo a una regla tipada que no pueda representarlo sin pérdida.
+- El evento heredado utiliza `type: "legacy-unknown"` y `scope: { "type": "unknown" }`. No se infieren tipo litúrgico ni ámbito a partir de país, categoría, nombre o metadatos territoriales del contenido.
+- Si el `feast` heredado es el que actualmente programa una novena, el adaptador conserva esa función y lo marca `schedulesNovena: true`; si no programaba una novena, no se le atribuye esa función.
+- Los eventos `legacy-unknown` se pueden mostrar en la vista general para conservar el comportamiento, pero no se deben incluir ni excluir de vistas filtradas por ámbito como si su jurisdicción fuera conocida. La interfaz debe identificarlos como ámbito no determinado o aplicar una política explícita de inclusión neutral.
 - No escribir datos migrados en tiempo de ejecución.
 
 ### Fase B — consumidores explícitos
@@ -171,7 +173,9 @@ Extender `scripts/validate-data.js` para verificar:
 - Tipos, ámbitos y reglas de fecha pertenecientes a enumeraciones admitidas.
 - Campos numéricos dentro de rango; por ejemplo, mes 1–12, weekday 0–6 y occurrence 1–5.
 - `sourceIds` no vacío para eventos litúrgicos y referencias resueltas a un registro de fuentes.
-- Como máximo un evento `schedulesNovena: true` por contenido, salvo que una futura necesidad justifique una selección explícita.
+- Como máximo un evento `schedulesNovena: true` por contenido.
+- Si el contenido tiene una novena cuya programación depende de `feast` o de un evento del calendario, debe existir exactamente un evento con `schedulesNovena: true`. Si el contenido no tiene programación de novena, debe haber cero. No basta con validar únicamente el máximo de uno.
+- Un registro con `calendarEvents` explícito no puede perder silenciosamente la fecha programadora: si aún se conserva `feast` como fallback temporal, la prioridad y la condición de fallback deben quedar explícitas y probadas; la opción preferida es exigir el evento programador en el propio array.
 - `rank` ausente o nulo cuando no esté acreditado; nunca inferirlo.
 - Coherencia entre el evento de programación y la fecha heredada durante la fase de compatibilidad.
 
@@ -180,13 +184,16 @@ Extender `scripts/validate-data.js` para verificar:
 1. Un registro legado con `feast` conserva exactamente sus fechas calculadas.
 2. Un registro con dos eventos produce dos celebraciones independientes.
 3. Solo el evento marcado `schedulesNovena` programa los nueve días.
-4. El sábado litúrgico no desplaza por accidente la novena que usa la fecha pública.
+4. Un registro legado sin `calendarEvents` conserva el comportamiento de `feast` sin inferir tipo ni ámbito.
+5. Un registro con `calendarEvents` que requiere programación de novena falla la validación si no tiene exactamente un evento programador.
+6. El sábado litúrgico no desplaza por accidente la novena que usa la fecha pública.
 5. Una fecha móvil se calcula correctamente en años consecutivos.
 6. Un evento fuera del ámbito activo no aparece en una agenda filtrada por ámbito.
 7. Fechas o reglas inválidas no generan celebraciones falsas.
 8. Registros sin `calendarEvents` siguen funcionando.
-9. La búsqueda y las vistas muestran el texto de fecha correcto.
-10. Los catálogos y los datos continúan disponibles offline tras una actualización del Service Worker.
+9. Eventos `legacy-unknown` no se asignan a un ámbito por inferencia.
+10. La búsqueda y las vistas muestran el texto de fecha correcto.
+11. Los catálogos y los datos continúan disponibles offline tras una actualización del Service Worker.
 
 ## 9. Secuencia de implementación propuesta
 
