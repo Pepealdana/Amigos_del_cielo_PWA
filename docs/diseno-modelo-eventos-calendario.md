@@ -102,7 +102,8 @@ El ejemplo es ilustrativo del esquema, no una propuesta para publicar ya esos va
 | `id` | Obligatorio, único por registro | Identificador estable del evento. |
 | `type` | Obligatorio | `liturgical`, `public`, `devotional`, `pastoral` o `legacy-unknown` (solo compatibilidad). |
 | `label` | Obligatorio | Nombre visible y comprensible. |
-| `dateRule` | Obligatorio | Regla estructurada para calcular la fecha. |
+| `dateRule` | Obligatorio para eventos tipados; se omite en `legacy-unknown` | Regla estructurada para calcular la fecha. Los eventos `legacy-unknown` conservan la fecha original en `legacyFeast`. |
+| `legacyFeast` | Obligatorio solo para `legacy-unknown` | Copia íntegra del objeto `feast` heredado; no se interpreta ni transforma en una regla tipada. |
 | `scope` | Obligatorio | Ámbito universal, particular, diocesano, local, devocional o `unknown` (solo compatibilidad). |
 | `rank` | Opcional | Rango solo si se ha verificado para ese ámbito. |
 | `sourceIds` | Obligatorio para eventos litúrgicos | Referencias a fuentes documentales mantenidas en el registro. |
@@ -130,8 +131,8 @@ Convención propuesta para `nth-weekday`: domingo = 0, lunes = 1, ..., sábado =
 
 - Mantener `feast` intacto.
 - Añadir un adaptador que obtenga eventos desde `calendarEvents` cuando exista.
-- Para registros sin `calendarEvents`, crear en memoria un evento heredado a partir de `feast`, preservando el objeto `feast` original como dato de fecha heredado; no forzarlo a una regla tipada que no pueda representarlo sin pérdida.
-- El evento heredado utiliza `type: "legacy-unknown"` y `scope: { "type": "unknown" }`. No se infieren tipo litúrgico ni ámbito a partir de país, categoría, nombre o metadatos territoriales del contenido.
+- Para registros sin `calendarEvents`, crear en memoria un evento heredado a partir de `feast`, preservando el objeto completo en `legacyFeast`; el evento `legacy-unknown` omite `dateRule`, que solo es obligatorio para eventos tipados. No forzar una conversión a una regla tipada que no pueda representarlo sin pérdida.
+- El evento heredado utiliza `type: "legacy-unknown"`, `scope: { "type": "unknown" }` y `legacyFeast` con el objeto `feast` original; no incluye `dateRule`. No se infieren tipo litúrgico ni ámbito a partir de país, categoría, nombre o metadatos territoriales del contenido.
 - Si el `feast` heredado es el que actualmente programa una novena, el adaptador conserva esa función y lo marca `schedulesNovena: true`; si no programaba una novena, no se le atribuye esa función.
 - Los eventos `legacy-unknown` se pueden mostrar en la vista general para conservar el comportamiento, pero no se deben incluir ni excluir de vistas filtradas por ámbito como si su jurisdicción fuera conocida. La interfaz debe identificarlos como ámbito no determinado o aplicar una política explícita de inclusión neutral.
 - No escribir datos migrados en tiempo de ejecución.
