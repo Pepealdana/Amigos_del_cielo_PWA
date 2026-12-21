@@ -32,7 +32,7 @@ function renderIdentidadNovena(novena, mensajeCalendario) {
 function renderPortadaNovena(novena) {
 
     const estado =
-        obtenerEstadoNovena(novena?.feast);
+        obtenerEstadoProgramacionNovena(novena);
 
     const total =
         Number(novena?.novena?.days) ||
