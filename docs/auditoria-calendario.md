@@ -108,7 +108,7 @@ El registro `beata-guadalupe-ortiz-de-landazuri` en `data/catalog/beatos.json` q
 ### Pendiente de esta auditoría
 
 - Los 17 registros que carecen de `liturgicalRank` siguen sin rango asignado. Las fuentes consultadas aquí confirman fechas y ámbitos, no una clasificación universal para todos ellos.
-- Continúa pendiente la verificación documental de San Expedito, Beato Padre Marianito, Beato Ceferino Namuncurá, Beata Guadalupe Ortiz (fecha ya corregida; falta determinar si se debe modelar su calendario propio), Nuestra Señora de los Desamparados, Nuestra Señora del Rocío, Divina Misericordia, Espíritu Santo, Sagrado Corazón de Jesús, Divino Niño Jesús y Señor de los Milagros de Buga.
+- La verificación documental de San Expedito, Beato Padre Marianito y Beato Ceferino Namuncurá se completó en la sección siguiente. Beata Guadalupe Ortiz tiene la fecha corregida; queda pendiente determinar si se debe modelar su calendario propio. Siguen pendientes Nuestra Señora de los Desamparados, Nuestra Señora del Rocío, Divina Misericordia, Espíritu Santo, Sagrado Corazón de Jesús, Divino Niño Jesús y Señor de los Milagros de Buga.
 - No se cambia el rango litúrgico ni se universaliza una celebración propia sin aprobación o fuente competente.
 
 ## Verificación complementaria — San Expedito, Padre Marianito y Ceferino Namuncurá
@@ -123,7 +123,7 @@ El registro `beata-guadalupe-ortiz-de-landazuri` en `data/catalog/beatos.json` q
 
 ### Discrepancia que debe permanecer visible: Padre Marianito
 
-La página institucional de la Diócesis de Santa Rosa de Osos presenta en su encabezado biográfico las fechas «14 OCT 1845 — 27 ENE 1926», pero en la misma página identifica el 13 de julio como día festivo. Además, las Ayudas Litúrgicas 2026 de la Arquidiócesis de Medellín sitúan su memoria el 13 de julio. Para el dato de celebración se conserva el 13 de julio, que coincide con el catálogo actual y con el material litúrgico diocesano de 2026. No se corrige la discrepancia biográfica sin una fuente histórica primaria o una aclaración oficial de la diócesis.
+La página institucional de la Diócesis de Santa Rosa de Osos presenta en su encabezado biográfico las fechas «14 OCT 1845 — 27 ENE 1926» y más abajo señala expresamente «Fiesta litúrgica: 27 de enero»; sin embargo, también identifica el 13 de julio como día festivo. Por tanto, la fuente diocesana contiene una discrepancia tanto biográfica como litúrgica. Las Ayudas Litúrgicas 2026 de la Arquidiócesis de Medellín sitúan la memoria del Beato Mariano de Jesús Eusse Hoyos el 13 de julio. Se conserva esa fecha en el catálogo por el respaldo del material litúrgico de 2026, pero se deja constancia explícita de que la página diocesana también afirma el 27 de enero como fiesta litúrgica. Esta contradicción requiere aclaración de la autoridad eclesiástica competente; no debe ocultarse ni resolverse por inferencia.
 
 ### Criterio aplicado a San Expedito
 
