@@ -1,8 +1,8 @@
 # Auditoría de fechas y calendario — Bloque B
 
 **Rama de integración:** main  
-**Service Worker:** amigos-del-cielo-v362  
-**Última revisión técnica:** 4 de diciembre de 2026
+**Service Worker:** amigos-del-cielo-v487  
+**Última revisión técnica:** 21 de diciembre de 2026
 
 ## Criterio de verificación
 
@@ -74,3 +74,38 @@ No debe confundirse la celebración devocional del Rocío con la memoria litúrg
 ## Alcance pendiente
 
 Esta revisión no equivale a una certificación individual de los 119 registros del catálogo. Las fechas devocionales, fiestas patronales y calendarios de otros países deben contrastarse con fuentes oficiales propias antes de normalizar sus grados o mover celebraciones. La aplicación debe conservar el ámbito territorial y la fuente de cada dato.
+
+
+## Verificación complementaria de fechas — 21 de diciembre de 2026
+
+Esta pasada contrasta fechas de celebración con fuentes de las Iglesias locales, órdenes religiosas y entidades eclesiales correspondientes. Una fecha documentada en un calendario particular no se convierte automáticamente en fecha universal ni autoriza a asignar un rango litúrgico fuera de ese ámbito.
+
+| Registro | Fecha contrastada | Alcance de la fuente | Resultado |
+|---|---|---|---|
+| Beata Guadalupe Ortiz de Landázuri | 18 de mayo | Opus Dei: memoria litúrgica propia, aniversario de su primera comunión | **Corregido el catálogo maestro:** estaba en 16 de mayo, mientras que su ficha de novena y la fuente eclesial indican 18 de mayo. |
+| Beata Chiara Luce Badano | 29 de octubre | Movimiento de los Focolares: fecha litúrgica establecida para su memoria | Fecha confirmada; no se asigna rango en el catálogo. |
+| Beata Laura Vicuña | 22 de enero | Iglesia de Chile: celebración de la beata y fiesta litúrgica local | Fecha confirmada; no se asigna rango universal. |
+| Beato Michael J. McGivney | 13 de agosto | USCCB: calendario de santos y beatos de Estados Unidos | Fecha confirmada para el calendario estadounidense; no se extrapola a Colombia. |
+| Beato Fulton J. Sheen | 9 de diciembre | USCCB: calendario de santos y beatos de Estados Unidos | Fecha confirmada para el calendario estadounidense; no se extrapola a Colombia. |
+| Beata Clara Fey | 8 de mayo | Congregación de las Hermanas del Niño Jesús Pobre: propio litúrgico de la congregación | Fecha confirmada en su ámbito congregacional; no se asigna rango universal. |
+| Beata Ana de los Ángeles Monteagudo | 10 de enero | Orden de Predicadores: propio dominicano | Fecha confirmada en el calendario dominicano; no se asigna rango universal. |
+
+### Corrección aplicada
+
+El registro `beata-guadalupe-ortiz-de-landazuri` en `data/catalog/beatos.json` queda con `day: 18`, `month: 5` y `text: "18 de mayo"`, en concordancia con `data/beata-guadalupe-ortiz-de-landazuri.json`. La fuente del Opus Dei identifica el 18 de mayo como su memoria litúrgica.
+
+### Fuentes de esta pasada
+
+- Opus Dei, dossier informativo de Guadalupe Ortiz de Landázuri: https://opusdei.org/es-sv/article/dossier-informativo-prensa-guadalupe-ortiz-landazuri
+- Opus Dei, categoría de Guadalupe Ortiz de Landázuri (menciona expresamente el 18 de mayo como memoria litúrgica): https://opusdei.org/es-es/category/causas-de-canonizacion/guadalupe-ortiz-de-landazuri/
+- Movimiento de los Focolares, «29 de octubre: fiesta litúrgica de la Beata Chiara Badano»: https://www.focolare.org/es/29-de-octubre-fiesta-liturgica-de-la-beata-chiara-badano/
+- Conferencia Episcopal de Chile, «Causas de los Santos — Beata Laura Vicuña»: https://www.iglesia.cl/santidad/beata_laura_vicuna.php
+- Conferencia Episcopal de Estados Unidos (USCCB), «U.S. Saints and Blesseds»: https://www.usccb.org/committees/evangelization-catechesis/us-saints-and-blesseds
+- Hermanas del Niño Jesús Pobre, propio litúrgico de la Beata Clara Fey: https://clara-fey.de/export/sites/clara-fey/.galleries/downloads/Clara-vom-Armen-Kinde-Jesus.pdf
+- Orden de Predicadores, «Beata Ana de los Ángeles Monteagudo»: https://www.dominicos.org/predicacion/evangelio-del-dia/10-1-2018/beata-ana-de-los-angeles-monteagudo/
+
+### Pendiente de esta auditoría
+
+- Los 17 registros que carecen de `liturgicalRank` siguen sin rango asignado. Las fuentes consultadas aquí confirman fechas y ámbitos, no una clasificación universal para todos ellos.
+- Continúa pendiente la verificación documental de San Expedito, Beato Padre Marianito, Beato Ceferino Namuncurá, Beata Guadalupe Ortiz (fecha ya corregida; falta determinar si se debe modelar su calendario propio), Nuestra Señora de los Desamparados, Nuestra Señora del Rocío, Divina Misericordia, Espíritu Santo, Sagrado Corazón de Jesús, Divino Niño Jesús y Señor de los Milagros de Buga.
+- No se cambia el rango litúrgico ni se universaliza una celebración propia sin aprobación o fuente competente.
