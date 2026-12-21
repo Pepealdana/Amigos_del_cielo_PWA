@@ -1822,9 +1822,13 @@ test.describe("Adaptador de eventos de calendario", () => {
             ordinal: formatearFechaISO(obtenerFechaEventoCalendario({
                 type: "public",
                 dateRule: { type: "nth-weekday", month: 5, weekday: 0, occurrence: 2, offsetDays: -1 }
-            }, 2026))
+            }, 2026)),
+            cruceAnio: formatearFechaISO(obtenerFechaEventoCalendario({
+                type: "public",
+                dateRule: { type: "nth-weekday", month: 1, weekday: 0, occurrence: 1, offsetDays: -3 }
+            }, 2027))
         }));
-        expect(result).toEqual({ pascua: "2026-05-24", ordinal: "2026-05-09" });
+        expect(result).toEqual({ pascua: "2026-05-24", ordinal: "2026-05-09", cruceAnio: "2026-12-31" });
     });
 
     test("solo permite un evento programador de novena y mantiene la fecha heredada", async ({ page }) => {
