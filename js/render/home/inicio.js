@@ -151,11 +151,18 @@ function obtenerCelebracionesDelDia(catalogo = [], fecha = obtenerFechaActual())
 
     return catalogo
         .filter(item => {
-            const estado = obtenerEstadoProgramacionNovena(item, fecha);
-            return estado?.fin instanceof Date &&
-                estado.fin.getFullYear() === fecha.getFullYear() &&
-                estado.fin.getMonth() === fecha.getMonth() &&
-                estado.fin.getDate() === fecha.getDate();
+            const eventosVisibles = normalizarEventosCalendario(item)
+                .filter(evento => evento.displayInCalendar === true);
+            return eventosVisibles.some(evento => {
+                const fechaEvento = obtenerFechaEventoCalendario(
+                    evento,
+                    fecha.getFullYear()
+                );
+                return fechaEvento instanceof Date &&
+                    fechaEvento.getFullYear() === fecha.getFullYear() &&
+                    fechaEvento.getMonth() === fecha.getMonth() &&
+                    fechaEvento.getDate() === fecha.getDate();
+            });
         })
         .sort((a, b) => {
             const prioridadA = obtenerPrioridadLiturgica(a);
