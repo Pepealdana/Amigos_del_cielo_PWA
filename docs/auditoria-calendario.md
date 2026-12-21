@@ -108,7 +108,7 @@ El registro `beata-guadalupe-ortiz-de-landazuri` en `data/catalog/beatos.json` q
 ### Pendiente de esta auditoría
 
 - Los 17 registros que carecen de `liturgicalRank` siguen sin rango asignado. Las fuentes consultadas aquí confirman fechas y ámbitos, no una clasificación universal para todos ellos.
-- La verificación documental de San Expedito, Beato Padre Marianito y Beato Ceferino Namuncurá se completó en la sección siguiente. Beata Guadalupe Ortiz tiene la fecha corregida; queda pendiente determinar si se debe modelar su calendario propio. Siguen pendientes Nuestra Señora de los Desamparados, Nuestra Señora del Rocío, Divina Misericordia, Espíritu Santo, Sagrado Corazón de Jesús, Divino Niño Jesús y Señor de los Milagros de Buga.
+- La verificación documental de San Expedito, Beato Padre Marianito, Beato Ceferino Namuncurá y Nuestra Señora de los Desamparados se completó en las secciones siguientes. Beata Guadalupe Ortiz tiene la fecha corregida; queda pendiente determinar si se debe modelar su calendario propio. Siguen pendientes Nuestra Señora del Rocío, Divina Misericordia, Espíritu Santo, Sagrado Corazón de Jesús, Divino Niño Jesús y Señor de los Milagros de Buga.
 - No se cambia el rango litúrgico ni se universaliza una celebración propia sin aprobación o fuente competente.
 
 ## Verificación complementaria — San Expedito, Padre Marianito y Ceferino Namuncurá
@@ -145,3 +145,34 @@ La fuente parroquial de la Arquidiócesis de Bogotá sirve para documentar la ve
 - Ceferino Namuncurá queda confirmado en el calendario salesiano.
 - No se asignan rangos litúrgicos nuevos.
 
+
+
+## Verificación complementaria — Nuestra Señora de los Desamparados
+
+**Fecha de revisión:** 21 de diciembre de 2026.
+
+| Elemento | Dato encontrado | Fuente / alcance | Dictamen |
+|---|---|---|---|
+| Fecha litúrgica propia de Valencia | Sábado anterior al segundo domingo de mayo | Síntesis histórica publicada por el Arzobispado de Valencia. La misma fuente identifica a la Virgen de los Desamparados como patrona principal de la ciudad y de la región valenciana, e indica que los textos litúrgicos propios fueron aprobados por la Santa Sede el 4 de mayo de 1983. | Esta es la fecha descrita expresamente como fiesta litúrgica en la fuente eclesiástica consultada. |
+| Fiesta pública / celebración diocesana | Segundo domingo de mayo | El Boletín Oficial del Arzobispado de Valencia del 12 de mayo de 2024 indica que la Archidiócesis celebró ese domingo la fiesta de su patrona, coincidiendo con la Solemnidad de la Ascensión. El programa oficial de actos de 2024 también distribuye celebraciones entre el sábado 11 y el domingo 12 de mayo. | El segundo domingo corresponde a la celebración pública y pastoral documentada. En 2024, el boletín diocesano confirma que se celebró el domingo 12 de mayo, coincidiendo con la Solemnidad de la Ascensión; no se afirma aquí que la fecha pública se traslade o varíe por esa coincidencia. |
+| Rango litúrgico | La ficha JSON declara `liturgicalRank: "Solemnidad"`; el catálogo maestro no declara rango. | La síntesis diocesana consultada confirma la existencia de una fiesta litúrgica propia, pero no identifica explícitamente su grado como solemnidad. | No queda acreditado el grado «Solemnidad» con las fuentes reunidas en esta pasada. No universalizar ni replicar ese rango hasta verificar el calendario particular aprobado y sus normas. |
+
+### Impacto en los datos actuales
+
+- `data/nuestra-senora-de-los-desamparados.json` registra `text: "Segundo domingo de mayo"`, `movable: true` y `liturgicalRank: "Solemnidad"`.
+- `data/catalog/maria.json` conserva «Segundo domingo de mayo» como fecha móvil, pero no declara un rango litúrgico.
+- El motor de fechas resuelve reglas como «segundo domingo de [mes]», por lo que el cálculo actual es técnicamente consistente con el texto almacenado. El problema detectado es de cobertura del modelo: la propiedad `feast` contiene únicamente la fecha dominical de la celebración pública; la fecha litúrgica propia del sábado no está representada ni puede programarse como evento separado mediante el modelo actual.
+- No se modifica la fecha ni el rango en esta pasada. Antes de cambiar el comportamiento de la agenda debe definirse cómo añadir un evento separado para la fecha litúrgica propia, conservando la celebración pública dominical que actualmente programa `feast`.
+
+### Fuentes consultadas
+
+- Arzobispado de Valencia, *La Iglesia en Valencia. Síntesis histórica*, sección de calendario propio: https://www.archivalencia.org/wp-content/uploads/2021/09/Libro-LaIglesiaenValencia.pdf
+- Boletín Oficial del Arzobispado de Valencia, mayo de 2024, carta del arzobispo con motivo de la fiesta de la Virgen de los Desamparados (12 de mayo de 2024): https://www.archivalencia.org/wp-content/uploads/2024/07/05-MAYO-2024-_-BOA-_-3495-_-CONSULTA_compressed.pdf
+- Arzobispado de Valencia, programa oficial de actos de la fiesta de la Virgen de los Desamparados 2024: https://www.archivalencia.org/wp-content/uploads/2024/05/PROGRAMA-ACTOS-FIESTA-VIRGEN-2024.pdf
+
+### Resultado de esta pasada
+
+- Se identifica una diferencia entre la fecha litúrgica propia publicada por la Archidiócesis (sábado anterior al segundo domingo de mayo) y la celebración pública documentada en domingo. El boletín de 2024 confirma que la celebración pública tuvo lugar el domingo pese a coincidir con la Ascensión; no documenta una regla general de traslado.
+- No se cambia el dato actual por inferencia, porque el modelo de datos no separa todavía ambos eventos.
+- El rango «Solemnidad» de la ficha requiere una fuente explícita del calendario particular antes de considerarse validado.
+- La próxima etapa debe revisar el esquema de eventos y la representación de celebraciones con más de una fecha, sin romper el cálculo de novenas ni el calendario offline.
