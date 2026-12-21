@@ -40,6 +40,9 @@ function normalizarEventosCalendario(contenido) {
         return [];
     }
 
+    const tieneProgramacionNovena =
+        Boolean(contenido.sourceFile) || Array.isArray(contenido.days);
+
     return [{
         id: String(contenido.id || "contenido") + "-legacy-feast",
         type: "legacy-unknown",
@@ -53,7 +56,7 @@ function normalizarEventosCalendario(contenido) {
         rank: null,
         sourceIds: [],
         displayInCalendar: true,
-        schedulesNovena: true
+        schedulesNovena: tieneProgramacionNovena
     }];
 }
 
@@ -67,7 +70,8 @@ function obtenerEventoProgramadorNovena(contenido) {
 }
 
 function obtenerFechaEventoCalendario(evento, anio) {
-    if (!evento || typeof evento !== "object") {
+    if (!evento || typeof evento !== "object" ||
+        !Number.isInteger(anio) || anio < 1 || anio > 9999) {
         return null;
     }
 
