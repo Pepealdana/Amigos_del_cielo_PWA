@@ -147,3 +147,48 @@ function obtenerFechaProgramacionNovena(contenido, anio) {
         ? obtenerFechaEventoCalendario(evento, anio)
         : null;
 }
+
+/*
+ * Resuelve el periodo de novena a partir del evento que declara
+ * schedulesNovena, sin cambiar la regla heredada de nueve días.
+ */
+function obtenerEstadoProgramacionNovena(contenido, fechaActual = obtenerFechaActual()) {
+    if (!(fechaActual instanceof Date) || Number.isNaN(fechaActual.getTime())) {
+        return null;
+    }
+
+    const anioActual = fechaActual.getFullYear();
+    const fechaSoloDia = crearFechaLocal(
+        anioActual,
+        fechaActual.getMonth() + 1,
+        fechaActual.getDate()
+    );
+
+    let fin = obtenerFechaProgramacionNovena(contenido, anioActual);
+    if (!(fin instanceof Date)) {
+        return null;
+    }
+
+    let inicio = sumarDias(fin, -8);
+
+    if (fechaSoloDia < inicio) {
+        return { estado: "proxima", dia: 0, inicio, fin };
+    }
+
+    if (fechaSoloDia > fin) {
+        fin = obtenerFechaProgramacionNovena(contenido, anioActual + 1);
+        if (!(fin instanceof Date)) {
+            return null;
+        }
+        inicio = sumarDias(fin, -8);
+        return { estado: "proxima", dia: 0, inicio, fin };
+    }
+
+    const diferencia = diferenciaDiasCalendario(inicio, fechaSoloDia);
+    return {
+        estado: "en-curso",
+        dia: Math.min(9, diferencia + 1),
+        inicio,
+        fin
+    };
+}
