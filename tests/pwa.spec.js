@@ -1916,3 +1916,38 @@ test.describe("Migración de agenda de Inicio al adaptador de calendario", () =>
         expect(home).not.toContain("obtenerEstadoNovena(novena.feast)");
     });
 });
+
+test.describe("Inicio distingue eventos visibles y eventos que programan novenas", () => {
+    test("muestra celebraciones visibles aunque no programen la novena", async ({ page }) => {
+        await page.goto("/");
+        const result = await page.evaluate(() => {
+            const catalogo = [
+                {
+                    id: "celebracion-visible",
+                    name: "Celebración litúrgica",
+                    calendarEvents: [{
+                        id: "liturgica",
+                        type: "liturgical",
+                        dateRule: { type: "fixed", day: 19, month: 3 },
+                        displayInCalendar: true,
+                        schedulesNovena: false
+                    }]
+                },
+                {
+                    id: "evento-oculto",
+                    name: "Evento no visible",
+                    calendarEvents: [{
+                        id: "interno",
+                        type: "internal",
+                        dateRule: { type: "fixed", day: 19, month: 3 },
+                        displayInCalendar: false,
+                        schedulesNovena: true
+                    }]
+                }
+            ];
+            return obtenerCelebracionesDelDia(catalogo, new Date(2027, 2, 19))
+                .map(item => item.id);
+        });
+        expect(result).toEqual(["celebracion-visible"]);
+    });
+});
