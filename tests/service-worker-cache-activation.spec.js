@@ -11,7 +11,8 @@ test("la activación migra imágenes y JSON offline sin reemplazar catálogos nu
 
     const cacheNames = [
         "amigos-del-cielo-v483",
-        "amigos-del-cielo-v484",
+        "amigos-del-cielo-v487",
+        "amigos-del-cielo-v488",
         "otra-aplicacion-v12",
         "workbox-runtime-cache"
     ];
@@ -56,8 +57,8 @@ test("la activación migra imágenes y JSON offline sin reemplazar catálogos nu
     const caches = {
         async keys() { return [...cacheNames]; },
         async open(name) {
-            if (name === "amigos-del-cielo-v487") return currentCache;
-            if (name === "amigos-del-cielo-v484") return previousCache;
+            if (name === "amigos-del-cielo-v488") return currentCache;
+            if (name === "amigos-del-cielo-v487") return previousCache;
             if (name === "amigos-del-cielo-v483") return olderCache;
             return { async keys() { return []; }, async match() { return undefined; } };
         },
@@ -74,7 +75,7 @@ test("la activación migra imágenes y JSON offline sin reemplazar catálogos nu
         { request: imageRequest, response: imageResponse },
         { request: jsonRequest, response: jsonResponse }
     ]);
-    expect(deleted).toEqual(["amigos-del-cielo-v483", "amigos-del-cielo-v484"]);
+    expect(deleted).toEqual(["amigos-del-cielo-v483", "amigos-del-cielo-v487"]);
     expect(claimed).toBe(true);
 });
 
@@ -613,9 +614,9 @@ test("la activación conserva cachés anteriores si falla la migración", async 
         clients: { async claim() { claimed = true; } }
     };
     const caches = {
-        async keys() { return ["amigos-del-cielo-v485", "amigos-del-cielo-v487"]; },
+        async keys() { return ["amigos-del-cielo-v485", "amigos-del-cielo-v488"]; },
         async open(name) {
-            return name === "amigos-del-cielo-v487" ? currentCache : previousCache;
+            return name === "amigos-del-cielo-v488" ? currentCache : previousCache;
         },
         async delete(name) { deleted.push(name); return true; }
     };
@@ -641,9 +642,9 @@ test("un fallo al eliminar una caché anterior no bloquea la activación", async
     const currentCache = { async keys() { return []; } };
     const previousCache = { async keys() { return []; } };
     const caches = {
-        async keys() { return ["amigos-del-cielo-v485", "amigos-del-cielo-v487"]; },
+        async keys() { return ["amigos-del-cielo-v485", "amigos-del-cielo-v488"]; },
         async open(name) {
-            return name === "amigos-del-cielo-v487" ? currentCache : previousCache;
+            return name === "amigos-del-cielo-v488" ? currentCache : previousCache;
         },
         async delete(name) {
             deleted.push(name);

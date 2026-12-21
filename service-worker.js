@@ -56,7 +56,7 @@ self.addEventListener("message", event => {
 ========================================== */
 
 const CACHE_PREFIX = "amigos-del-cielo-";
-const CACHE_NAME = "amigos-del-cielo-v487";
+const CACHE_NAME = "amigos-del-cielo-v488";
 const MAX_RUNTIME_IMAGE_CACHE_ENTRIES = 160;
 let runtimeImageCacheWriteQueue = Promise.resolve();
 
@@ -248,6 +248,7 @@ const APP_SHELL = [
     "./js/services/searchService.js",
     "./js/utils/constants.js",
     "./js/utils/dateUtils.js",
+    "./js/utils/calendarEvents.js",
     "./js/utils/domUtils.js",
     "./js/utils/formatUtils.js",
     "./js/utils/searchUtils.js",
