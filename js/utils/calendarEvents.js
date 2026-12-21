@@ -125,12 +125,17 @@ function obtenerFechaEventoCalendario(evento, anio) {
 
         const primerDia = crearFechaLocal(anio, mes, 1);
         const diferencia = (diaSemana - primerDia.getDay() + 7) % 7;
-        const fecha = sumarDias(
+        const fechaBase = sumarDias(
             primerDia,
-            diferencia + ((ocurrencia - 1) * 7) + desplazamiento
+            diferencia + ((ocurrencia - 1) * 7)
         );
 
-        return fecha.getMonth() === mes - 1 ? fecha : null;
+        if (fechaBase.getMonth() !== mes - 1) {
+            return null;
+        }
+
+        // El desplazamiento puede cruzar el límite de mes o de año.
+        return sumarDias(fechaBase, desplazamiento);
     }
 
     return null;
