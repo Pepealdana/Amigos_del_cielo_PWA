@@ -73,4 +73,4 @@ No debe confundirse la celebración devocional del Rocío con la memoria litúrg
 
 ## Alcance pendiente
 
-Esta revisión no equivale a una certificación individual de las 118 fechas del catálogo. Las fechas devocionales, fiestas patronales y calendarios de otros países deben contrastarse con fuentes oficiales propias antes de normalizar sus grados o mover celebraciones. La aplicación debe conservar el ámbito territorial y la fuente de cada dato.
+Esta revisión no equivale a una certificación individual de los 119 registros del catálogo. Las fechas devocionales, fiestas patronales y calendarios de otros países deben contrastarse con fuentes oficiales propias antes de normalizar sus grados o mover celebraciones. La aplicación debe conservar el ámbito territorial y la fuente de cada dato.

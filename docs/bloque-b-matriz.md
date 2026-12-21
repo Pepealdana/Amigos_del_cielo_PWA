@@ -1,7 +1,7 @@
 # Bloque B — Matriz de trabajo y auditoría inicial
 
 **Proyecto:** Amigos del Cielo PWA  
-**Rama de trabajo:** `main` exclusivamente  
+**Rama de integración:** `main` (los cambios se proponen mediante Pull Request)  
 **Punto de partida:** commit `6059c2ca84921cb8ef3bd1da64036a8786fac450`  
 **Service Worker de partida:** `amigos-del-cielo-v359`
 
@@ -17,28 +17,29 @@ Fortalecer el calendario de celebraciones y enriquecer el contenido espiritual d
 |---|---:|
 | Santos | 68 |
 | Beatos | 9 |
-| Advocaciones marianas | 34 |
+| Advocaciones marianas | 35 |
 | Devociones | 7 |
-| **Total** | **118** |
+| **Total** | **119** |
 
 ### Hallazgos
 
-1. Los 118 registros tienen un objeto `feast`; no se encontraron registros sin fecha o regla de celebración.
-2. Seis celebraciones están marcadas como móviles.
+1. Los 119 registros tienen un objeto `feast`; no se encontraron registros sin fecha o regla de celebración.
+2. Seis celebraciones están marcadas como móviles: Nuestra Señora de los Desamparados, Nuestra Señora del Rocío, Divina Misericordia, Espíritu Santo, Sagrado Corazón de Jesús y Divino Niño Jesús.
 3. El resolver de fechas de `js/utils/dateUtils.js` reconoce:
    - Domingo de la Divina Misericordia.
+   - Lunes de Pentecostés (Nuestra Señora del Rocío).
    - Pentecostés.
    - Sagrado Corazón de Jesús.
    - Divino Niño Jesús (primer domingo de septiembre).
    - Fechas expresadas como primer, segundo, tercer o cuarto domingo de un mes.
-4. **Hallazgo funcional:** Nuestra Señora del Rocío está definida como «Lunes de Pentecostés», pero el resolver actual no contempla esa regla. Su fecha móvil no se puede calcular con la implementación actual.
+4. **Hallazgo corregido:** Nuestra Señora del Rocío está definida como «Lunes de Pentecostés» y `js/utils/dateUtils.js` ya resuelve esa regla mediante `type: "lunes-pentecostes"`. La fecha se calcula como Pascua + 50 días; la prueba de 2026 espera el 25 de mayo.
 5. Diecisiete registros no declaran `liturgicalRank`. Esto no significa que deban recibir automáticamente una categoría; requiere verificación según el calendario aplicable.
 6. Se detectaron coincidencias de fecha entre dos o más registros en trece fechas. No se consideran errores automáticamente: algunas pueden ser celebraciones concurrentes, memorias, advocaciones o celebraciones propias de un territorio. Deben revisarse con fuentes y contexto territorial antes de cambiar datos.
 7. La aplicación ya presenta un «Santo del día» en Inicio, pero la selección actual considera la categoría santos y la fecha exacta. No constituye todavía un calendario completo de celebraciones por país ni una vista de próximas celebraciones.
 
 ### Limitaciones de esta auditoría
 
-Esta primera revisión es estructural y de comportamiento del código. No certifica la exactitud histórica o litúrgica de las 118 fechas, rangos ni precedencias. Esos datos se contrastarán con fuentes eclesiales oficiales y calendarios particulares antes de corregirlos. No se deben inferir rangos litúrgicos ausentes.
+Esta primera revisión es estructural y de comportamiento del código. No certifica la exactitud histórica o litúrgica de los 119 registros, rangos ni precedencias. Esos datos se contrastarán con fuentes eclesiales oficiales y calendarios particulares antes de corregirlos. No se deben inferir rangos litúrgicos ausentes.
 
 ## Matriz de ejecución del Bloque B
 
@@ -87,7 +88,7 @@ Esta primera revisión es estructural y de comportamiento del código. No certif
 
 ## Principios técnicos obligatorios
 
-- Todo cambio se realiza directamente en `main`; no se crean ramas de trabajo ni se dejan mejoras fuera de `main`.
+- Todo cambio se desarrolla en una rama de trabajo y se integra mediante Pull Request a `main`, respetando los checks requeridos y la revisión del diff.
 - Cada modificación de recursos de la aplicación actualiza el identificador de caché del Service Worker.
 - El App Shell debe incluir los nuevos archivos que deban estar disponibles offline.
 - La versión funcional de la aplicación y la versión de caché son identificadores distintos.

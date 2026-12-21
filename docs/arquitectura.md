@@ -3,7 +3,7 @@
 ## Estado
 
 **Versión:** 1.8.0  
-**Service Worker:** v483
+**Service Worker:** v486
 
 ## Capas
 
