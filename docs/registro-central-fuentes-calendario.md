@@ -74,3 +74,8 @@ Se separan dos eventos que no deben confundirse:
 La novena sigue programándose con el evento público dominical (`schedulesNovena: true`); la fiesta litúrgica del sábado se muestra en el calendario, pero no desplaza la fecha de programación existente. Se elimina el valor heredado `liturgicalRank: "Solemnidad"` del contenido porque no estaba respaldado por la fuente asociada en este caso.
 
 La regla técnica usa `nth-weekday` con domingo = 0, segunda ocurrencia de mayo y desplazamiento de -1 día para el sábado litúrgico. El evento público usa la misma ocurrencia sin desplazamiento.
+
+
+## Auditoría B2.7
+
+La revisión de cinco advocaciones marianas se documenta en `docs/auditoria-mariana-b27.md`. Se incorporan las fuentes en `data/calendar-sources.json`, manteniendo explícitos sus ámbitos y los límites de lo que respaldan.
