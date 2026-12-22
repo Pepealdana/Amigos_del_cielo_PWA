@@ -474,8 +474,8 @@ function validateCalendarSourceRegistry() {
       return;
     }
     const eventIds = new Set();
-    const linkedSources = new Map();
     for (const [eventIndex, event] of events.entries()) {
+      const linkedSources = new Map();
       const eventLabel = label + '.calendarEvents[' + eventIndex + ']';
       if (!event || typeof event !== 'object' || Array.isArray(event)) {
         report(eventLabel, 'el evento debe ser un objeto.');
