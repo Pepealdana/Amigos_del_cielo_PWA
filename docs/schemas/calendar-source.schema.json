@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://pepealdana.github.io/Amigos_del_cielo_PWA/docs/schemas/calendar-source.schema.json",
+  "title": "Calendar source registry entry",
+  "description": "A traceable documentary source used to support a calendar event. This schema records evidence; it does not determine liturgical truth.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "title", "publisher", "authorityType", "scope", "url", "language", "accessedAt", "evidenceType", "status"],
+  "properties": {
+    "id": {"type":"string","pattern":"^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+    "title": {"type":"string","minLength":1},
+    "publisher": {"type":"string","minLength":1},
+    "authorityType": {"type":"string","enum":["holy-see","bishops-conference","diocese","religious-order","parish","civil-authority","academic","other"]},
+    "scope": {
+      "type":"object","additionalProperties":false,"required":["type","jurisdiction"],
+      "properties":{
+        "type":{"type":"string","enum":["universal","national","particular","diocesan","local","devotional","civil","unknown"]},
+        "jurisdiction":{"type":"string","minLength":1},
+        "countryCode":{"type":"string","pattern":"^[A-Z]{2}$"}
+      }
+    },
+    "url":{"type":"string","format":"uri"},
+    "language":{"type":"string","pattern":"^[a-z]{2,3}(?:-[A-Z]{2})?$"},
+    "publishedAt":{"type":["string","null"],"format":"date"},
+    "accessedAt":{"type":"string","format":"date"},
+    "evidenceType":{"type":"string","enum":["liturgical-calendar","official-decree","official-commemoration","official-publication","pastoral-document","devotional-reference","historical-reference","other"]},
+    "supports":{"type":"array","uniqueItems":true,"items":{"type":"string","enum":["event-date","event-rule","liturgical-rank","event-scope","event-name","devotional-practice"]}},
+    "status":{"type":"string","enum":["verified","needs-review","superseded","unavailable"]},
+    "supersedes":{"type":["string","null"],"pattern":"^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+    "notes":{"type":"string"}
+  },
+  "allOf":[{"if":{"properties":{"status":{"const":"verified"}},"required":["status"]},"then":{"required":["supports"],"properties":{"supports":{"minItems":1}}}}]
+}

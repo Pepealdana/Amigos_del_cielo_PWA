@@ -1,0 +1,41 @@
+# Registro central de fuentes del calendario — B2.4
+
+## Objetivo
+Crear una referencia documental única para las fuentes que sustentan fechas, reglas móviles, ámbitos y rangos de los eventos de calendario. El registro separa la evidencia de los datos que consume la interfaz.
+
+## Modelo propuesto
+El esquema `docs/schemas/calendar-source.schema.json` define cada fuente con:
+- **Identidad estable:** `id` independiente del título de la página.
+- **Descripción:** título y entidad editora/publicadora.
+- **Autoridad:** Santa Sede, conferencia episcopal, diócesis, orden religiosa, autoridad civil u otras.
+- **Ámbito:** universal, nacional, particular, diocesano, local, devocional, civil o desconocido, con jurisdicción explícita.
+- **Localización:** URL, idioma, fecha de publicación cuando esté disponible y fecha de consulta.
+- **Evidencia:** tipo de documento y qué respalda (fecha, regla, rango, ámbito, nombre o práctica devocional).
+- **Estado:** verificada, requiere revisión, sustituida o no disponible.
+- **Trazabilidad:** `supersedes` permite registrar reemplazos sin borrar historial.
+
+## Reglas editoriales
+1. Una fuente no es universal solo por ser una página de una institución católica.
+2. Autoridad y ámbito se describen por separado: una diócesis puede publicar una fuente local, no universal.
+3. Una fuente puede respaldar una fecha sin respaldar el rango.
+4. No asignar estado `verified` sin indicar qué afirmación concreta respalda.
+5. Fecha de consulta no equivale a fecha de publicación.
+6. Fuentes inaccesibles se conservan como `unavailable`; no se reemplazan silenciosamente.
+7. Los IDs de fuentes son estables aunque cambie la URL o el título.
+8. No convertir automáticamente textos libres `sources` en evidencia verificada.
+
+## Relación futura con calendarEvents
+Los `sourceIds` de un evento deben apuntar a IDs existentes. La validación futura debe comprobar existencia, atributo respaldado, compatibilidad de ámbito y que un rango solo se acepte cuando la fuente respalde explícitamente `liturgical-rank`. Fuentes devocionales no prueban por sí solas un grado litúrgico.
+
+Una fuente puede respaldar varios eventos y un evento puede tener varias fuentes.
+
+## Migración gradual
+1. Crear el registro y validar estructura.
+2. Incorporar solo fuentes identificadas y revisadas.
+3. Resolver primero Guadalupe y las reglas móviles de Desamparados y Rocío.
+4. Añadir `sourceIds` a eventos piloto sin eliminar `sources` heredado.
+5. Validar referencias y compatibilidad de ámbito.
+6. Retirar textos libres solo tras migrar consumidores y registros.
+
+## Límites
+Este PR define el modelo y el esquema. No declara fuentes verificadas, no adjudica rangos, no modifica fechas ni novenas, y no altera runtime, catálogo o Service Worker.
