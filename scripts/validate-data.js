@@ -320,9 +320,19 @@ function validateCalendarMetadata(item, file) {
       report(label, 'scope.type debe declarar un ámbito admitido.');
     }
 
-    if (event.rank !== undefined && event.rank !== null &&
-        (typeof event.rank !== 'string' || !event.rank.trim())) {
-      report(label, 'rank debe ser texto no vacío o null.');
+    if (event.rank !== undefined && event.rank !== null) {
+      if (typeof event.rank !== 'string' || !event.rank.trim()) {
+        report(label, 'rank debe ser texto no vacío o null.');
+      } else if (event.type !== 'liturgical') {
+        report(label, 'solo un evento de tipo liturgical puede declarar un rango litúrgico.');
+      } else if (!event.scope || !['universal', 'particular', 'diocesan', 'local'].includes(event.scope.type)) {
+        report(label, 'un evento litúrgico con rango requiere un ámbito eclesiástico explícito.');
+      }
+    }
+
+    if (event.type === 'liturgical' && event.scope &&
+        ['devotional', 'unknown'].includes(event.scope.type)) {
+      report(label, 'un evento litúrgico no puede usar ámbito devotional o unknown.');
     }
 
     if (!Array.isArray(event.sourceIds)) {
