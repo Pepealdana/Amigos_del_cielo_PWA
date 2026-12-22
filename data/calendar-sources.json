@@ -243,6 +243,49 @@
       ],
       "status": "verified",
       "notes": "Publicación de Comunicaciones de la Arquidiócesis de La Serena. El programa publicado identifica el 26 de diciembre como 'Solemnidad Nuestra Señora del Rosario' y la describe como fiesta patronal de la Arquidiócesis. Respalda el uso local del título y rango en ese programa; no es por sí mismo un decreto de promulgación de calendario particular ni evidencia del calendario universal."
+    },
+    {
+      "id": "diocese-ipiales-las-lajas-parish-listing",
+      "title": "Parroquias — Santuario Nuestra Señora del Rosario de Las Lajas",
+      "publisher": "Diócesis de Ipiales",
+      "authorityType": "diocese",
+      "scope": {
+        "type": "diocesan",
+        "jurisdiction": "Diócesis de Ipiales, Nariño, Colombia"
+      },
+      "url": "https://diocesisdeipiales.org/parroquias",
+      "language": "es",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "evidenceType": "official-publication",
+      "supports": [
+        "event-scope"
+      ],
+      "status": "verified",
+      "notes": "El directorio oficial diocesano lista el Santuario de Nuestra Señora del Rosario de Las Lajas dentro de la Vicaría Nuestra Señora de Las Lajas y proporciona los contactos del santuario. Respalda la relación institucional con la Diócesis, no una fecha o rango litúrgico."
+    },
+    {
+      "id": "radio-ipiales-las-lajas-solemnity-2026-programme",
+      "title": "Con pregón, peregrinaciones y eventos culturales comenzarán las fiestas de Las Lajas",
+      "publisher": "Radio Ipiales",
+      "authorityType": "parish",
+      "scope": {
+        "type": "diocesan",
+        "jurisdiction": "Santuario de Nuestra Señora del Rosario de Las Lajas, Diócesis de Ipiales, Colombia"
+      },
+      "url": "https://www.radioipiales.co/2026/08/con-pregon-peregrinaciones-y-eventos-culturales-comenzaran-las-fiestas-de-las-lajas/",
+      "language": "es",
+      "publishedAt": "2026-08-27",
+      "accessedAt": "2026-12-22",
+      "evidenceType": "official-publication",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "liturgical-rank",
+        "event-name"
+      ],
+      "status": "verified",
+      "notes": "La noticia informa que el párroco del Santuario, P. Luis Carlos Gavilanes, dio a conocer la programación patronal de 2026: 15 de septiembre, vísperas; 16 de septiembre, día central y solemnidad de Nuestra Señora de Las Lajas. Es una fuente periodística local que atribuye el dato al rector del Santuario y documenta el programa de 2026; no equivale a un decreto de promulgación del calendario propio."
     }
   ],
   "notes": "Fuentes piloto incorporadas por evidencia documental. 'verified' significa que el documento y los atributos indicados se han comprobado; no significa que todos los usos o ámbitos de una fecha estén automáticamente aprobados."
