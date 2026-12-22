@@ -114,6 +114,7 @@ function buscarNovenas(catalogo, texto) {
                             : "";
                         return [
                             evento.label,
+                            evento.fechaTexto,
                             evento.legacyFeast?.text,
                             dia,
                             mes,
