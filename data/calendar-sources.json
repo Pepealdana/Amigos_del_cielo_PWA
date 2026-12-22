@@ -67,6 +67,29 @@
       ],
       "status": "verified",
       "notes": "La Diócesis de Huelva recoge que la fiesta, antes celebrada el 17 de septiembre, se trasladó al lunes de Pentecostés en 1670. Esta fuente documenta tradición histórica/devocional; no establece por sí sola un grado litúrgico universal ni el ámbito de una obligación litúrgica."
+    },
+    {
+      "id": "valencia-city-desamparados-second-sunday-may",
+      "title": "La Virgen de los Desamparados",
+      "publisher": "Ajuntament de València",
+      "authorityType": "civil-authority",
+      "scope": {
+        "type": "local",
+        "jurisdiction": "Municipio de València, España",
+        "countryCode": "ES"
+      },
+      "url": "https://www.valencia.es/es/-/fiestas-virgen-desamparados",
+      "language": "es",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "evidenceType": "official-publication",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "event-name"
+      ],
+      "status": "verified",
+      "notes": "La página municipal indica que la fiesta pública de la Virgen de los Desamparados se celebra el segundo domingo de mayo. Se usa únicamente para respaldar la fecha y el ámbito público local; no se usa como fuente de rango litúrgico."
     }
   ],
   "notes": "Fuentes piloto incorporadas por evidencia documental. 'verified' significa que el documento y los atributos indicados se han comprobado; no significa que todos los usos o ámbitos de una fecha estén automáticamente aprobados."

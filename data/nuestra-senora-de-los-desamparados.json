@@ -11,7 +11,6 @@
     "movable": true,
     "note": "La fiesta de Nuestra Señora de los Desamparados se celebra en Valencia el segundo domingo de mayo."
   },
-  "liturgicalRank": "Solemnidad",
   "quote": null,
   "patronages": [
     "Valencia",
@@ -289,5 +288,54 @@
     "Real Basílica de Nuestra Señora de los Desamparados, historia de la advocación y del santuario."
   ],
   "status": "published",
-  "category": "María"
+  "category": "María",
+  "calendarEvents": [
+    {
+      "id": "desamparados-valencia-liturgical-saturday",
+      "type": "liturgical",
+      "label": "Fiesta litúrgica de Nuestra Señora de los Desamparados",
+      "dateRule": {
+        "type": "nth-weekday",
+        "month": 5,
+        "weekday": 0,
+        "occurrence": 2,
+        "offsetDays": -1
+      },
+      "scope": {
+        "type": "diocesan",
+        "country": "ES",
+        "region": "Archidiócesis de Valencia",
+        "authority": "Archidiócesis de Valencia"
+      },
+      "rank": null,
+      "sourceIds": [
+        "archdiocese-valencia-desamparados-liturgical-date"
+      ],
+      "displayInCalendar": true,
+      "schedulesNovena": false
+    },
+    {
+      "id": "desamparados-valencia-public-sunday",
+      "type": "public",
+      "label": "Celebración pública de Nuestra Señora de los Desamparados",
+      "dateRule": {
+        "type": "nth-weekday",
+        "month": 5,
+        "weekday": 0,
+        "occurrence": 2
+      },
+      "scope": {
+        "type": "local",
+        "country": "ES",
+        "region": "València",
+        "authority": "Ajuntament de València"
+      },
+      "rank": null,
+      "sourceIds": [
+        "valencia-city-desamparados-second-sunday-may"
+      ],
+      "displayInCalendar": true,
+      "schedulesNovena": true
+    }
+  ]
 }
