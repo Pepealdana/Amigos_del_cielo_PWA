@@ -112,9 +112,12 @@ function buscarNovenas(catalogo, texto) {
                         const mesDos = Number.isInteger(mes)
                             ? String(mes).padStart(2, "0")
                             : "";
+                        const fechaTexto = Number.isInteger(dia) && Number.isInteger(mes)
+                            ? formatearFechaLiturgica({ day: dia, month: mes })
+                            : "";
                         return [
                             evento.label,
-                            evento.fechaTexto,
+                            fechaTexto,
                             evento.legacyFeast?.text,
                             dia,
                             mes,
