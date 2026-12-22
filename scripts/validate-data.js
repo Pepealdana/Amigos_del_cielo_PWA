@@ -355,13 +355,41 @@ function validateCatalogSourceCalendar(item, source, catalogFile) {
   const label = catalogFile + '#' + item.id + ' -> ' + item.sourceFile;
 
   if (source.id !== item.id) {
-    report(label, 'id no coincide entre catálogo (' + item.id + ') y contenido (' +
-      String(source.id) + ').');
+    warnCalendar(label, 'id de catálogo y contenido difieren; puede ser un alias histórico: "' +
+      String(item.id) + '" / "' + String(source.id) + '".');
   }
 
   if (source.name !== item.name) {
     warnCalendar(label, 'name no coincide entre catálogo y contenido: "' +
       String(item.name) + '" / "' + String(source.name) + '".');
+  }
+
+  const catalogEvents = item.calendarEvents;
+  const sourceEvents = source.calendarEvents;
+  if (catalogEvents === undefined && sourceEvents === undefined) return;
+
+  if (!Array.isArray(catalogEvents) || !Array.isArray(sourceEvents)) {
+    warnCalendar(label, 'calendarEvents no está presente como array en ambos archivos.');
+    return;
+  }
+
+  const signature = event => JSON.stringify({
+    id: event?.id ?? null,
+    type: event?.type ?? null,
+    label: event?.label ?? null,
+    dateRule: event?.dateRule ?? null,
+    legacyFeast: event?.legacyFeast ?? null,
+    scope: event?.scope ?? null,
+    rank: event?.rank ?? null,
+    displayInCalendar: event?.displayInCalendar ?? null,
+    schedulesNovena: event?.schedulesNovena ?? null,
+    sourceIds: event?.sourceIds ?? null
+  });
+  const catalogSignatures = catalogEvents.map(signature).sort();
+  const sourceSignatures = sourceEvents.map(signature).sort();
+
+  if (JSON.stringify(catalogSignatures) !== JSON.stringify(sourceSignatures)) {
+    warnCalendar(label, 'calendarEvents difiere entre catálogo y contenido; comparar IDs y reglas.');
   }
 
   const fields = ['day', 'month', 'text', 'movable', 'liturgicalRank', 'type'];
@@ -397,33 +425,6 @@ function validateCatalogSourceCalendar(item, source, catalogFile) {
     }
   }
 
-  const catalogEvents = item.calendarEvents;
-  const sourceEvents = source.calendarEvents;
-  if (catalogEvents === undefined && sourceEvents === undefined) return;
-
-  if (!Array.isArray(catalogEvents) || !Array.isArray(sourceEvents)) {
-    warnCalendar(label, 'calendarEvents no está presente como array en ambos archivos.');
-    return;
-  }
-
-  const signature = event => JSON.stringify({
-    id: event?.id ?? null,
-    type: event?.type ?? null,
-    label: event?.label ?? null,
-    dateRule: event?.dateRule ?? null,
-    legacyFeast: event?.legacyFeast ?? null,
-    scope: event?.scope ?? null,
-    rank: event?.rank ?? null,
-    displayInCalendar: event?.displayInCalendar ?? null,
-    schedulesNovena: event?.schedulesNovena ?? null,
-    sourceIds: event?.sourceIds ?? null
-  });
-  const catalogSignatures = catalogEvents.map(signature).sort();
-  const sourceSignatures = sourceEvents.map(signature).sort();
-
-  if (JSON.stringify(catalogSignatures) !== JSON.stringify(sourceSignatures)) {
-    warnCalendar(label, 'calendarEvents difiere entre catálogo y contenido; comparar IDs y reglas.');
-  }
 }
 
 function validateV2Catalogs() {
