@@ -1,0 +1,73 @@
+{
+  "$schema": "../docs/schemas/calendar-source-registry.schema.json",
+  "version": 1,
+  "sources": [
+    {
+      "id": "holy-see-guadalupe-americas-1999-decree",
+      "title": "Decreto concerniente a la celebración de la Fiesta de la Bienaventurada Virgen María de Guadalupe en todo el continente americano",
+      "publisher": "Dicasterio para el Culto Divino y la Disciplina de los Sacramentos",
+      "authorityType": "holy-see",
+      "scope": {
+        "type": "particular",
+        "jurisdiction": "Diócesis y territorios del continente americano; verificar concesiones particulares de solemnidad para cada territorio"
+      },
+      "url": "https://press.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20000628_guadalupe_sp.html",
+      "language": "es",
+      "publishedAt": "1999-03-25",
+      "accessedAt": "2026-12-22",
+      "evidenceType": "official-decree",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "liturgical-rank"
+      ],
+      "status": "verified",
+      "notes": "El decreto dispone el 12 de diciembre y grado de fiesta en los calendarios de cada nación y territorio de América. Mantiene concesiones de solemnidad otorgadas por la Santa Sede para determinados territorios e iglesias; no extrapolar ese grado sin identificar la concesión aplicable."
+    },
+    {
+      "id": "archdiocese-valencia-desamparados-liturgical-date",
+      "title": "La Iglesia en Valencia. Síntesis histórica",
+      "publisher": "Archidiócesis de Valencia",
+      "authorityType": "diocese",
+      "scope": {
+        "type": "diocesan",
+        "jurisdiction": "Archidiócesis de Valencia, España"
+      },
+      "url": "https://www.archivalencia.org/wp-content/uploads/2021/09/Libro-LaIglesiaenValencia.pdf#page=14",
+      "language": "es",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "evidenceType": "official-publication",
+      "supports": [
+        "event-rule",
+        "event-scope",
+        "event-name"
+      ],
+      "status": "verified",
+      "notes": "La publicación diocesana indica que la fiesta litúrgica se celebra el sábado anterior al segundo domingo de mayo y que los textos propios fueron aprobados por la Santa Sede el 4 de mayo de 1983. Esta fuente no se usa para inferir un rango que no explicite."
+    },
+    {
+      "id": "diocese-huelva-rocio-pentecost-monday-history",
+      "title": "Un libro para ahondar en la advocación de Virgen del Rocío",
+      "publisher": "Diócesis de Huelva",
+      "authorityType": "diocese",
+      "scope": {
+        "type": "devotional",
+        "jurisdiction": "Devoción del Rocío; referencia histórica vinculada a la tradición de Almonte y Huelva, España"
+      },
+      "url": "https://diocesisdehuelva.es/2021/04/un-libro-para-ahondar-en-la-advocacion-de-virgen-del-rocio/",
+      "language": "es",
+      "publishedAt": "2021-04-29",
+      "accessedAt": "2026-12-22",
+      "evidenceType": "historical-reference",
+      "supports": [
+        "event-date",
+        "event-rule",
+        "devotional-practice"
+      ],
+      "status": "verified",
+      "notes": "La Diócesis de Huelva recoge que la fiesta, antes celebrada el 17 de septiembre, se trasladó al lunes de Pentecostés en 1670. Esta fuente documenta tradición histórica/devocional; no establece por sí sola un grado litúrgico universal ni el ámbito de una obligación litúrgica."
+    }
+  ],
+  "notes": "Fuentes piloto incorporadas por evidencia documental. 'verified' significa que el documento y los atributos indicados se han comprobado; no significa que todos los usos o ámbitos de una fecha estén automáticamente aprobados."
+}

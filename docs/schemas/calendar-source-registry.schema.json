@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://pepealdana.github.io/Amigos_del_cielo_PWA/docs/schemas/calendar-source-registry.schema.json",
+  "title": "Calendar source registry",
+  "description": "Versioned registry of traceable sources. Each source entry is validated by calendar-source.schema.json.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "sources"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "version": {
+      "const": 1
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "$ref": "./calendar-source.schema.json"
+      }
+    },
+    "notes": {
+      "type": "string"
+    }
+  }
+}
