@@ -20,8 +20,7 @@
       "type": "array",
       "items": {
         "$ref": "./calendar-source.schema.json"
-      },
-      "uniqueItems": true
+      }
     },
     "notes": {
       "type": "string"
