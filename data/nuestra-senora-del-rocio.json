@@ -281,5 +281,28 @@
     "San Juan Pablo II, oración y encuentro con los fieles en El Rocío, 14 de junio de 1993."
   ],
   "status": "published",
-  "category": "María"
+  "category": "María",
+  "calendarEvents": [
+    {
+      "id": "rocio-pentecost-monday",
+      "type": "devotional",
+      "label": "Celebración de Nuestra Señora del Rocío",
+      "dateRule": {
+        "type": "easter-relative",
+        "offsetDays": 50
+      },
+      "scope": {
+        "type": "devotional",
+        "country": "ES",
+        "region": "Almonte y Huelva",
+        "authority": "Tradición devocional rociera"
+      },
+      "rank": null,
+      "sourceIds": [
+        "diocese-huelva-rocio-pentecost-monday-history"
+      ],
+      "displayInCalendar": true,
+      "schedulesNovena": true
+    }
+  ]
 }
