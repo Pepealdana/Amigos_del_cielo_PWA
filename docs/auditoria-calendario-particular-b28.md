@@ -2,7 +2,7 @@
 # Auditoría B2.8 — Calendarios particulares de Colombia y Chile
 
 **Corte de revisión:** 22 de diciembre de 2026  
-**Base:** fuentes de la Conferencia Episcopal de Colombia, comunicaciones de la Arquidiócesis de La Serena y publicaciones oficiales de la Diócesis de Ipiales.  
+**Base:** fuentes de la Conferencia Episcopal de Colombia, comunicaciones de la Arquidiócesis de La Serena, directorio oficial de la Diócesis de Ipiales y programación patronal de 2026 comunicada por el rector del Santuario de Las Lajas.  
 **Alcance:** precisar qué puede afirmarse sobre rangos particulares y qué continúa sin evidencia directa. Esta entrega no cambia el catálogo ni programa novenas.
 
 ## 1. Colombia: Virgen del Carmen
@@ -32,11 +32,11 @@ La fuente de 2017 respalda el uso del rango «Solemnidad» en el ámbito particu
 
 ## 3. Colombia: Nuestra Señora del Rosario de Las Lajas
 
-La Diócesis de Ipiales identifica oficialmente al Santuario de Nuestra Señora del Rosario de Las Lajas como parte de su estructura pastoral y mantiene canales oficiales de noticias. Sin embargo, en la documentación pública localizada no se encontró un calendario particular vigente ni una disposición diocesana que resuelva la discrepancia entre el 15 y el 16 de septiembre descrita por la Conferencia Episcopal de Colombia.
+El directorio oficial de la Diócesis de Ipiales incluye el Santuario de Nuestra Señora del Rosario de Las Lajas en la Vicaría Nuestra Señora de Las Lajas, confirmando su ámbito diocesano.
 
-La publicación de la CEC de 2022 sigue siendo evidencia de una discrepancia interna en la descripción de la tradición; no permite decidir por sí sola cuál de las dos fechas es el evento litúrgico propio ni qué rango corresponde.
+La discrepancia de la publicación de la CEC de 2022 se puede precisar con la programación patronal de 2026: Radio Ipiales informó el 27 de agosto de 2026 que el párroco del Santuario, P. Luis Carlos Gavilanes, comunicó que el **15 de septiembre se celebran las vísperas** y el **16 de septiembre es el día central y solemnidad de Nuestra Señora de Las Lajas**. La noticia atribuye el dato al rector del Santuario; es evidencia de la programación local de 2026, aunque no sustituye un decreto de promulgación del calendario propio.
 
-**Decisión:** no elegir 15 o 16 de septiembre, no asignar rango y no programar un evento nuevo hasta obtener confirmación directa de la Diócesis de Ipiales o del Santuario con autoridad delegada.
+**Decisión:** distinguir la fecha histórica/tradicional del 15 de septiembre, asociada a la peregrinación de 1754, de la solemnidad patronal anual del 16 de septiembre. Para un evento litúrgico programable en el ámbito del Santuario/Diócesis de Ipiales, la evidencia actual favorece el 16 de septiembre. Mantener explícito que el 15 corresponde a vísperas y no confundir ambas fechas.
 
 ## 4. Fátima y el calendario propio colombiano
 
