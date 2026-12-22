@@ -91,7 +91,16 @@ function buscarNovenas(catalogo, texto) {
             novena.subtitle,
             novena.description,
             novena.category,
-            novena.feast?.text,
+            ...(Array.isArray(novena.calendarEvents)
+                ? novena.calendarEvents
+                    .filter(evento => evento?.displayInCalendar === true)
+                    .flatMap(evento => [
+                        evento.label,
+                        evento.legacyFeast?.text,
+                        evento.dateRule?.day,
+                        evento.dateRule?.month
+                    ])
+                : [novena.feast?.text]),
             ...(Array.isArray(novena.search)
                 ? novena.search
                 : []),
