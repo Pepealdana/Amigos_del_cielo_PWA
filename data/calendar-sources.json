@@ -199,6 +199,50 @@
       ],
       "status": "verified",
       "notes": "La noticia publicada el 14 de diciembre de 2026, que presenta el programa del Santuario, identifica el 26 de diciembre como aniversario de la coronación de 1901 y día central de la Fiesta Grande. Respalda una celebración local/devocional, no un rango litúrgico universal."
+    },
+    {
+      "id": "cec-colombia-own-liturgical-calendar-marian-inclusion-2023",
+      "title": "Nueva edición del Calendario Litúrgico Propio de Colombia",
+      "publisher": "Conferencia Episcopal de Colombia",
+      "authorityType": "bishops-conference",
+      "scope": {
+        "type": "national",
+        "jurisdiction": "Calendario Litúrgico Propio de Colombia"
+      },
+      "url": "https://www.cec.org.co/index.php/sistema-informativo/mar-adentro-blog/nueva-edicion-del-calendario-liturgico-propio-de-colombia",
+      "language": "es",
+      "publishedAt": "2023-11-30",
+      "accessedAt": "2026-12-22",
+      "evidenceType": "pastoral-document",
+      "supports": [
+        "event-scope",
+        "liturgical-rank"
+      ],
+      "status": "verified",
+      "notes": "El artículo explica que la solicitud de incluir a la Bienaventurada Virgen María del Carmen (16 de julio) en el Calendario Propio nacional fue denegada. Aclara que puede celebrarse con formularios de la Collectio Missarum de Beata Maria Virgine y que calendarios particulares diocesanos pueden conceder mayor solemnidad conforme a las normas. No niega ni sustituye celebraciones locales concretas."
+    },
+    {
+      "id": "archdiocese-la-serena-andacollo-solemnity-2017",
+      "title": "Arquidiócesis de La Serena se prepara para vivir Fiesta Grande de Andacollo",
+      "publisher": "Comunicaciones Arquidiócesis de La Serena",
+      "authorityType": "diocese",
+      "scope": {
+        "type": "diocesan",
+        "jurisdiction": "Arquidiócesis de La Serena, Chile"
+      },
+      "url": "https://www.iglesia.cl/34994-arquidiocesis-de-la-serena-se-prepara-para-vivir-fiesta-grande-de-andacollo.html",
+      "language": "es",
+      "publishedAt": "2017-12-06",
+      "accessedAt": "2026-12-22",
+      "evidenceType": "liturgical-calendar",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "liturgical-rank",
+        "event-name"
+      ],
+      "status": "verified",
+      "notes": "La publicación de Comunicaciones La Serena identifica explícitamente el 26 de diciembre como 'Solemnidad Nuestra Señora del Rosario', y la describe como fiesta patronal de la Arquidiócesis. Es evidencia del rango en el calendario/celebración particular de La Serena, no del calendario universal. La programación de 2025 y 2026 confirma continuidad de la Fiesta Grande local, pero no reemplaza el calendario particular aprobado."
     }
   ],
   "notes": "Fuentes piloto incorporadas por evidencia documental. 'verified' significa que el documento y los atributos indicados se han comprobado; no significa que todos los usos o ámbitos de una fecha estén automáticamente aprobados."
