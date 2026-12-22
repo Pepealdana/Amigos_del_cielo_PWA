@@ -497,7 +497,7 @@ function renderInicio(catalogo = [], progreso = {}) {
                 </p>
 
                 <p class="saint-of-day-feast">
-                    ${escaparHTML(formatearFechaLiturgica(santo.feast))}
+                    ${escaparHTML((Array.isArray(santo.calendarEvents) ? obtenerTextoCelebracionesCalendario(santo) : (obtenerTextoCelebracionesCalendario(santo) || formatearFechaLiturgica(santo.feast))))}
                 </p>
 
                 ${mensajeCalendario ? `
@@ -547,7 +547,7 @@ function renderInicio(catalogo = [], progreso = {}) {
                                 day: estado.inicio.getDate(),
                                 month: estado.inicio.getMonth() + 1
                             });
-                            const fechaFin = formatearFechaLiturgica(novena.feast);
+                            const fechaFin = formatearFechaLiturgica({ day: estado.fin.getDate(), month: estado.fin.getMonth() + 1 });
                             const imagen = novena.image
                                 ? `<img class="calendar-agenda-image" src="${escaparHTML(novena.image)}" alt="" loading="lazy">`
                                 : `<span class="calendar-agenda-image calendar-agenda-image-placeholder" aria-hidden="true">✦</span>`;

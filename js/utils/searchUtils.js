@@ -91,7 +91,43 @@ function buscarNovenas(catalogo, texto) {
             novena.subtitle,
             novena.description,
             novena.category,
-            novena.feast?.text,
+            ...(Array.isArray(novena.calendarEvents)
+                ? novena.calendarEvents
+                    .filter(evento => evento?.displayInCalendar === true)
+                    .flatMap(evento => {
+                        const fecha = obtenerFechaEventoCalendario(
+                            evento,
+                            new Date().getFullYear()
+                        );
+                        const dia = fecha?.getDate();
+                        const mes = fecha?.getMonth() + 1;
+                        const meses = [
+                            "", "enero", "febrero", "marzo", "abril", "mayo",
+                            "junio", "julio", "agosto", "septiembre",
+                            "octubre", "noviembre", "diciembre"
+                        ];
+                        const diaDos = Number.isInteger(dia)
+                            ? String(dia).padStart(2, "0")
+                            : "";
+                        const mesDos = Number.isInteger(mes)
+                            ? String(mes).padStart(2, "0")
+                            : "";
+                        const fechaTexto = Number.isInteger(dia) && Number.isInteger(mes)
+                            ? formatearFechaLiturgica({ day: dia, month: mes })
+                            : "";
+                        return [
+                            evento.label,
+                            fechaTexto,
+                            evento.legacyFeast?.text,
+                            dia,
+                            mes,
+                            Number.isInteger(mes) ? meses[mes] : "",
+                            Number.isInteger(dia) && Number.isInteger(mes)
+                                ? `${dia}/${mesDos} ${diaDos}/${mesDos}`
+                                : ""
+                        ];
+                    })
+                : [novena.feast?.text]),
             ...(Array.isArray(novena.search)
                 ? novena.search
                 : []),

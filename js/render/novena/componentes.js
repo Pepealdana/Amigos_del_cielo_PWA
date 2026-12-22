@@ -51,7 +51,7 @@ function renderFestividad(novena) {
     return `
         <p class="novena-identity-feast">
             <span class="novena-identity-meta-label">Celebración</span>
-            <time>${escaparHTML(formatearFechaLiturgica(novena.feast))}</time>
+            <time>${escaparHTML((Array.isArray(novena.calendarEvents) ? obtenerTextoCelebracionesCalendario(novena) : (obtenerTextoCelebracionesCalendario(novena) || formatearFechaLiturgica(novena.feast))))}</time>
         </p>
     `;
 }

@@ -13,12 +13,9 @@
 function renderCard(novena) {
 
     const festividad =
-
-        novena.feast?.text ||
-
-        novena.feast ||
-
-        "";
+        (Array.isArray(novena.calendarEvents)
+            ? obtenerTextoCelebracionesCalendario(novena)
+            : (obtenerTextoCelebracionesCalendario(novena) || novena.feast?.text || novena.feast || ""));
 
     return `
 

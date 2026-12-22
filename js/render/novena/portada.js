@@ -16,7 +16,7 @@ function renderIdentidadNovena(novena, mensajeCalendario) {
             <div class="novena-identity-meta">
                 <p class="novena-identity-feast" data-reveal="stagger">
                     <span class="novena-identity-meta-label">Celebración</span>
-                    <time>${escaparHTML(formatearFechaLiturgica(novena.feast))}</time>
+                    <time>${escaparHTML((Array.isArray(novena.calendarEvents) ? obtenerTextoCelebracionesCalendario(novena) : (obtenerTextoCelebracionesCalendario(novena) || formatearFechaLiturgica(novena.feast))))}</time>
                 </p>
                 ${mensajeCalendario ? `
                     <p class="novena-identity-status" data-reveal="stagger">

@@ -2002,3 +2002,202 @@ test.describe("Consumidores de novena con eventos de calendario", () => {
         expect(dia).toBe(9);
     });
 });
+
+
+test.describe("Presentación de eventos múltiples de calendario", () => {
+    test("presenta todas las celebraciones visibles sin confundir el evento programador", async ({ page }) => {
+        await page.goto("/");
+        const resultado = await page.evaluate(() => {
+            const contenido = {
+                id: "desamparados",
+                name: "Nuestra Señora de los Desamparados",
+                calendarEvents: [
+                    {
+                        id: "fecha-liturgica",
+                        type: "liturgical",
+                        label: "Fiesta litúrgica propia",
+                        dateRule: { type: "fixed", day: 9, month: 5 },
+                        scope: { type: "particular", region: "Valencia" },
+                        displayInCalendar: true,
+                        schedulesNovena: false
+                    },
+                    {
+                        id: "celebracion-publica",
+                        type: "public",
+                        label: "Celebración pública",
+                        dateRule: { type: "fixed", day: 10, month: 5 },
+                        scope: { type: "local", region: "Valencia" },
+                        displayInCalendar: true,
+                        schedulesNovena: true
+                    },
+                    {
+                        id: "nota-interna",
+                        type: "pastoral",
+                        label: "Nota interna",
+                        dateRule: { type: "fixed", day: 11, month: 5 },
+                        displayInCalendar: false,
+                        schedulesNovena: false
+                    }
+                ]
+            };
+
+            return {
+                resumen: obtenerResumenEventosCalendario(contenido, 2027)
+                    .map(evento => ({ id: evento.id, texto: evento.texto })),
+                texto: obtenerTextoCelebracionesCalendario(contenido, 2027),
+                programador: obtenerEventoProgramadorNovena(contenido)?.id
+            };
+        });
+
+        expect(resultado.resumen).toEqual([
+            { id: "fecha-liturgica", texto: "Fiesta litúrgica propia · 9 de mayo" },
+            { id: "celebracion-publica", texto: "Celebración pública · 10 de mayo" }
+        ]);
+        expect(resultado.texto).toContain("Fiesta litúrgica propia · 9 de mayo");
+        expect(resultado.texto).toContain("Celebración pública · 10 de mayo");
+        expect(resultado.programador).toBe("celebracion-publica");
+    });
+
+    test("mantiene el texto de celebración de registros heredados", async ({ page }) => {
+        await page.goto("/");
+        const texto = await page.evaluate(() => obtenerTextoCelebracionesCalendario({
+            id: "registro-heredado",
+            name: "Registro heredado",
+            feast: { day: 13, month: 5, text: "13 de mayo" }
+        }, 2027));
+
+        expect(texto).toBe("13 de mayo");
+    });
+});
+
+
+test.describe("Regresiones de visibilidad y búsqueda de eventos", () => {
+    test("no recupera feast heredado cuando el calendario explícito oculta sus eventos", async ({ page }) => {
+        await page.goto("/");
+        const resultado = await page.evaluate(() => {
+            const item = {
+                id: "evento-oculto",
+                feast: { day: 13, month: 5, text: "13 de mayo" },
+                calendarEvents: [{
+                    id: "oculto",
+                    type: "public",
+                    label: "Celebración privada",
+                    dateRule: { type: "fixed", day: 13, month: 5 },
+                    displayInCalendar: false,
+                    schedulesNovena: false
+                }]
+            };
+            return {
+                texto: obtenerTextoCelebracionesCalendario(item, 2027),
+                busqueda: obtenerTextoBusquedaCatalogo(item)
+            };
+        });
+        expect(resultado.texto).toBe("");
+        expect(resultado.busqueda).not.toContain("13 de mayo");
+        expect(resultado.busqueda).not.toContain("celebración privada");
+    });
+
+    test("encuentra fechas visibles con formato numérico DD/MM", async ({ page }) => {
+        await page.goto("/");
+        const coincide = await page.evaluate(() => {
+            const item = {
+                id: "evento-numerico",
+                calendarEvents: [{
+                    id: "fecha-visible",
+                    type: "public",
+                    label: "Celebración",
+                    dateRule: { type: "fixed", day: 9, month: 5 },
+                    displayInCalendar: true,
+                    schedulesNovena: false
+                }]
+            };
+            return obtenerTextoBusquedaCatalogo(item).includes("09/05");
+        });
+        expect(coincide).toBe(true);
+    });
+
+    test("calcula la fecha del resumen en el año solicitado", async ({ page }) => {
+        await page.goto("/");
+        const resultado = await page.evaluate(() => {
+            const item = {
+                id: "evento-movil",
+                calendarEvents: [{
+                    id: "segundo-domingo",
+                    type: "public",
+                    label: "Celebración móvil",
+                    dateRule: { type: "nth-weekday", month: 5, weekday: 0, occurrence: 2 },
+                    displayInCalendar: true,
+                    schedulesNovena: true
+                }]
+            };
+            return obtenerResumenEventosCalendario(item, 2028)[0].fecha.toISOString().slice(0, 10);
+        });
+        expect(resultado).toBe("2028-05-14");
+    });
+});
+
+
+test.describe("Búsqueda global respeta visibilidad de calendario", () => {
+    test("no indexa fecha ni texto heredado cuando los eventos explícitos están ocultos", async ({ page }) => {
+        await page.goto("/");
+        const resultado = await page.evaluate(() => {
+            const item = {
+                id: "evento-oculto-global",
+                name: "Registro de prueba",
+                feast: { day: 13, month: 5, text: "13 de mayo" },
+                calendarEvents: [{
+                    id: "oculto",
+                    label: "Celebración privada",
+                    dateRule: { type: "fixed", day: 13, month: 5 },
+                    displayInCalendar: false,
+                    schedulesNovena: false
+                }]
+            };
+            return {
+                mes: buscarNovenas([item], "mayo").length,
+                fecha: buscarNovenas([item], "13/05").length,
+                texto: buscarNovenas([item], "celebración privada").length,
+                indiceMes: obtenerTextoBusquedaCatalogo(item).includes("mayo"),
+                indiceFecha: obtenerTextoBusquedaCatalogo(item).includes("13/05")
+            };
+        });
+        expect(resultado).toEqual({
+            mes: 0,
+            fecha: 0,
+            texto: 0,
+            indiceMes: false,
+            indiceFecha: false
+        });
+    });
+
+    test("mantiene búsquedas por mes y fecha de eventos visibles", async ({ page }) => {
+        await page.goto("/");
+        const resultado = await page.evaluate(() => {
+            const item = {
+                id: "evento-visible-global",
+                name: "Registro visible",
+                calendarEvents: [{
+                    id: "visible",
+                    label: "Celebración pública",
+                    dateRule: { type: "fixed", day: 9, month: 5 },
+                    displayInCalendar: true,
+                    schedulesNovena: false
+                }]
+            };
+            return {
+                mes: buscarNovenas([item], "mayo").length,
+                fecha: obtenerTextoBusquedaCatalogo(item).includes("09/05"),
+                fechaGlobal: buscarNovenas([item], "09/05").length,
+                fechaNatural: buscarNovenas([item], "9 de mayo").length,
+                texto: buscarNovenas([item], "celebración pública").length
+            };
+        });
+        expect(resultado).toEqual({
+            mes: 1,
+            fecha: true,
+            fechaGlobal: 1,
+            fechaNatural: 1,
+            texto: 1
+        });
+    });
+});
