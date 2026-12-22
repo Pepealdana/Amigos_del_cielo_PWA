@@ -26,13 +26,24 @@ function obtenerTextoBusquedaCatalogo(item) {
         item?.subtitle,
         item?.description,
         item?.category,
-        item?.feast?.text,
-        ...obtenerResumenEventosCalendario(item).flatMap(evento => [
-            evento.label,
-            evento.fechaTexto,
-            evento.texto,
-            evento.fecha ? MESES_BUSQUEDA_CATALOGO[evento.fecha.getMonth() + 1] : ""
-        ]),
+        ...(Array.isArray(item?.calendarEvents)
+            ? []
+            : [item?.feast?.text]),
+        ...obtenerResumenEventosCalendario(item).flatMap(evento => {
+            if (!evento.fecha) return [evento.label, evento.texto];
+            const dia = evento.fecha.getDate();
+            const mes = evento.fecha.getMonth() + 1;
+            const diaDos = String(dia).padStart(2, "0");
+            const mesDos = String(mes).padStart(2, "0");
+            return [
+                evento.label,
+                evento.fechaTexto,
+                evento.texto,
+                MESES_BUSQUEDA_CATALOGO[mes],
+                `${dia}/${mesDos}`,
+                `${diaDos}/${mesDos}`
+            ];
+        }),
         mesTexto,
         fechaNumerica,
         ...(Array.isArray(item?.tags) ? item.tags : []),
@@ -621,11 +632,13 @@ function obtenerFiestaCatalogo(item) {
     const registro = (state.catalogo || [])
         .find(novena => novena.id === item?.id);
 
-    return obtenerTextoCelebracionesCalendario(item) ||
-        obtenerTextoCelebracionesCalendario(registro) ||
-        item?.feast?.text ||
-        registro?.feast?.text ||
-        "";
+    if (Array.isArray(item?.calendarEvents)) {
+        return obtenerTextoCelebracionesCalendario(item);
+    }
+    if (Array.isArray(registro?.calendarEvents)) {
+        return obtenerTextoCelebracionesCalendario(registro);
+    }
+    return item?.feast?.text || registro?.feast?.text || "";
 }
 
 function obtenerPaisesEtiquetaCatalogo(item) {
@@ -1161,8 +1174,10 @@ function mostrarPerfilCatalogo(id) {
         (item.description
             ? "<p>" + escaparHTML(item.description) + "</p>"
             : "") +
-        (obtenerTextoCelebracionesCalendario(item)
-            ? "<p><strong>Celebraciones:</strong> " + escaparHTML(obtenerTextoCelebracionesCalendario(item)) + "</p>"
+        (Array.isArray(item.calendarEvents)
+            ? (obtenerTextoCelebracionesCalendario(item)
+                ? "<p><strong>Celebraciones:</strong> " + escaparHTML(obtenerTextoCelebracionesCalendario(item)) + "</p>"
+                : "")
             : (item.feast?.text
                 ? "<p><strong>Celebración:</strong> " + escaparHTML(item.feast.text) + "</p>"
                 : "")) +
