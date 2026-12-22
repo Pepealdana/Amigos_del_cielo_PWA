@@ -426,6 +426,45 @@ function validateCatalogSourceCalendar(item, source, catalogFile) {
 
 }
 
+
+function validateCalendarSourceRegistry() {
+  const registryPath = path.join(DATA_DIR, 'calendar-sources.json');
+  const registry = readJson(registryPath, 'data/calendar-sources.json');
+  if (!registry) return;
+
+  if (registry.version !== 1) {
+    report('data/calendar-sources.json', 'version debe ser 1.');
+  }
+  if (!Array.isArray(registry.sources)) {
+    report('data/calendar-sources.json', 'sources debe ser un array.');
+    return;
+  }
+
+  const seenIds = new Set();
+  for (const [index, source] of registry.sources.entries()) {
+    const label = 'data/calendar-sources.json#sources[' + index + ']';
+    if (!source || typeof source !== 'object' || Array.isArray(source)) {
+      report(label, 'la fuente debe ser un objeto.');
+      continue;
+    }
+    if (typeof source.id !== 'string' || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(source.id)) {
+      report(label, 'id ausente o con formato inválido.');
+    } else if (seenIds.has(source.id)) {
+      report(label, 'id de fuente duplicado: ' + source.id + '.');
+    } else {
+      seenIds.add(source.id);
+    }
+    for (const field of ['title', 'publisher', 'authorityType', 'scope', 'url', 'language', 'accessedAt', 'evidenceType', 'status']) {
+      if (source[field] === undefined || source[field] === null || source[field] === '') {
+        report(label, 'falta el campo obligatorio ' + field + '.');
+      }
+    }
+    if (source.status === 'verified' && (!Array.isArray(source.supports) || source.supports.length === 0)) {
+      report(label, 'una fuente verified debe declarar al menos un atributo en supports.');
+    }
+  }
+}
+
 function validateV2Catalogs() {
   const catalogos = {};
   const allIds = new Map();
@@ -669,6 +708,7 @@ function validatePrayerBank() {
 
 validatePrayerBank();
 validateLegacyRootFiles();
+validateCalendarSourceRegistry();
 validateV2Catalogs();
 
 if (errors > 0) {
