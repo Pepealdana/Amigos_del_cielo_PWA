@@ -104,7 +104,7 @@
       "language": "es",
       "publishedAt": "1974-02-02",
       "accessedAt": "2026-12-22",
-      "evidenceType": "apostolic-exhortation",
+      "evidenceType": "pastoral-document",
       "supports": [
         "event-date",
         "event-scope",
@@ -117,7 +117,7 @@
       "id": "shrine-fatima-may-13-anniversary",
       "title": "International Anniversary Pilgrimage of May 12/13, 2013",
       "publisher": "Santuario de Fátima",
-      "authorityType": "shrine",
+      "authorityType": "other",
       "scope": {
         "type": "devotional",
         "jurisdiction": "Santuario de Fátima, Portugal"
@@ -126,7 +126,7 @@
       "language": "en",
       "publishedAt": "2013-05-01",
       "accessedAt": "2026-12-22",
-      "evidenceType": "official-shrine-publication",
+      "evidenceType": "official-publication",
       "supports": [
         "event-date",
         "devotional-practice"
@@ -147,7 +147,7 @@
       "language": "pt",
       "publishedAt": "2021-05-07",
       "accessedAt": "2026-12-22",
-      "evidenceType": "diocesan-liturgical-calendar",
+      "evidenceType": "liturgical-calendar",
       "supports": [
         "event-date",
         "event-scope",
@@ -160,7 +160,7 @@
       "id": "cec-las-lajas-patronal-feast-2022",
       "title": "Ipiales: Fiesta Patronal en honor a Nuestra Señora del Rosario de Las Lajas",
       "publisher": "Conferencia Episcopal de Colombia",
-      "authorityType": "episcopal-conference",
+      "authorityType": "bishops-conference",
       "scope": {
         "type": "diocesan",
         "jurisdiction": "Diócesis de Ipiales, Nariño, Colombia"
@@ -169,7 +169,7 @@
       "language": "es",
       "publishedAt": "2022-08-29",
       "accessedAt": "2026-12-22",
-      "evidenceType": "official-ecclesial-news",
+      "evidenceType": "official-publication",
       "supports": [
         "event-date",
         "event-scope",
@@ -182,7 +182,7 @@
       "id": "iglesia-cl-andacollo-fiesta-grande-2026",
       "title": "Andacollo presentó el programa de la Fiesta Grande 2026",
       "publisher": "Iglesia.cl / Iglesia en Chile",
-      "authorityType": "episcopal-conference-media",
+      "authorityType": "other",
       "scope": {
         "type": "local",
         "jurisdiction": "Santuario de Nuestra Señora del Rosario de Andacollo, Región de Coquimbo, Chile"
@@ -191,7 +191,7 @@
       "language": "es",
       "publishedAt": "2026-12-14",
       "accessedAt": "2026-12-22",
-      "evidenceType": "official-church-news",
+      "evidenceType": "official-publication",
       "supports": [
         "event-date",
         "event-scope",
