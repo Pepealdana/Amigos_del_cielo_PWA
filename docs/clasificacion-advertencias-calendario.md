@@ -19,7 +19,7 @@ Las categorías pueden solaparse; un mismo registro puede generar varias adverte
 | Día/mes presente solo en un archivo | 2 | Confirmar representación móvil frente a fija. |
 | Objeto feast presente solo en un archivo | 1 | Revisar la estructura de la celebración móvil. |
 
-*Las cantidades por categoría no se suman para obtener 67: algunas advertencias se refieren al mismo registro.*
+**Conciliación:** los ocho conteos suman exactamente 67 advertencias (17 + 3 + 7 + 7 + 29 + 1 + 2 + 1). Un mismo registro puede generar más de una advertencia; aquí se cuentan mensajes de advertencia, no registros únicos.
 
 ## 2. Prioridad alta: rango distinto
 
