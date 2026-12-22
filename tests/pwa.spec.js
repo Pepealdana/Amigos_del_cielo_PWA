@@ -2002,3 +2002,70 @@ test.describe("Consumidores de novena con eventos de calendario", () => {
         expect(dia).toBe(9);
     });
 });
+
+
+test.describe("Presentación de eventos múltiples de calendario", () => {
+    test("presenta todas las celebraciones visibles sin confundir el evento programador", async ({ page }) => {
+        await page.goto("/");
+        const resultado = await page.evaluate(() => {
+            const contenido = {
+                id: "desamparados",
+                name: "Nuestra Señora de los Desamparados",
+                calendarEvents: [
+                    {
+                        id: "fecha-liturgica",
+                        type: "liturgical",
+                        label: "Fiesta litúrgica propia",
+                        dateRule: { type: "fixed", day: 9, month: 5 },
+                        scope: { type: "particular", region: "Valencia" },
+                        displayInCalendar: true,
+                        schedulesNovena: false
+                    },
+                    {
+                        id: "celebracion-publica",
+                        type: "public",
+                        label: "Celebración pública",
+                        dateRule: { type: "fixed", day: 10, month: 5 },
+                        scope: { type: "local", region: "Valencia" },
+                        displayInCalendar: true,
+                        schedulesNovena: true
+                    },
+                    {
+                        id: "nota-interna",
+                        type: "pastoral",
+                        label: "Nota interna",
+                        dateRule: { type: "fixed", day: 11, month: 5 },
+                        displayInCalendar: false,
+                        schedulesNovena: false
+                    }
+                ]
+            };
+
+            return {
+                resumen: obtenerResumenEventosCalendario(contenido, 2027)
+                    .map(evento => ({ id: evento.id, texto: evento.texto })),
+                texto: obtenerTextoCelebracionesCalendario(contenido, 2027),
+                programador: obtenerEventoProgramadorNovena(contenido)?.id
+            };
+        });
+
+        expect(resultado.resumen).toEqual([
+            { id: "fecha-liturgica", texto: "Fiesta litúrgica propia · 9 de mayo" },
+            { id: "celebracion-publica", texto: "Celebración pública · 10 de mayo" }
+        ]);
+        expect(resultado.texto).toContain("Fiesta litúrgica propia · 9 de mayo");
+        expect(resultado.texto).toContain("Celebración pública · 10 de mayo");
+        expect(resultado.programador).toBe("celebracion-publica");
+    });
+
+    test("mantiene el texto de celebración de registros heredados", async ({ page }) => {
+        await page.goto("/");
+        const texto = await page.evaluate(() => obtenerTextoCelebracionesCalendario({
+            id: "registro-heredado",
+            name: "Registro heredado",
+            feast: { day: 13, month: 5, text: "13 de mayo" }
+        }, 2027));
+
+        expect(texto).toBe("13 de mayo");
+    });
+});
