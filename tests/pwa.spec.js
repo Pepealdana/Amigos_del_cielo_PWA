@@ -2069,3 +2069,69 @@ test.describe("Presentación de eventos múltiples de calendario", () => {
         expect(texto).toBe("13 de mayo");
     });
 });
+
+
+test.describe("Regresiones de visibilidad y búsqueda de eventos", () => {
+    test("no recupera feast heredado cuando el calendario explícito oculta sus eventos", async ({ page }) => {
+        await page.goto("/");
+        const resultado = await page.evaluate(() => {
+            const item = {
+                id: "evento-oculto",
+                feast: { day: 13, month: 5, text: "13 de mayo" },
+                calendarEvents: [{
+                    id: "oculto",
+                    type: "public",
+                    label: "Celebración privada",
+                    dateRule: { type: "fixed", day: 13, month: 5 },
+                    displayInCalendar: false,
+                    schedulesNovena: false
+                }]
+            };
+            return {
+                texto: obtenerTextoCelebracionesCalendario(item, 2027),
+                busqueda: obtenerTextoBusquedaCatalogo(item)
+            };
+        });
+        expect(resultado.texto).toBe("");
+        expect(resultado.busqueda).not.toContain("13 de mayo");
+        expect(resultado.busqueda).not.toContain("celebración privada");
+    });
+
+    test("encuentra fechas visibles con formato numérico DD/MM", async ({ page }) => {
+        await page.goto("/");
+        const coincide = await page.evaluate(() => {
+            const item = {
+                id: "evento-numerico",
+                calendarEvents: [{
+                    id: "fecha-visible",
+                    type: "public",
+                    label: "Celebración",
+                    dateRule: { type: "fixed", day: 9, month: 5 },
+                    displayInCalendar: true,
+                    schedulesNovena: false
+                }]
+            };
+            return obtenerTextoBusquedaCatalogo(item).includes("09/05");
+        });
+        expect(coincide).toBe(true);
+    });
+
+    test("calcula la fecha del resumen en el año solicitado", async ({ page }) => {
+        await page.goto("/");
+        const resultado = await page.evaluate(() => {
+            const item = {
+                id: "evento-movil",
+                calendarEvents: [{
+                    id: "segundo-domingo",
+                    type: "public",
+                    label: "Celebración móvil",
+                    dateRule: { type: "nth-weekday", month: 5, weekday: 0, occurrence: 2 },
+                    displayInCalendar: true,
+                    schedulesNovena: true
+                }]
+            };
+            return obtenerResumenEventosCalendario(item, 2028)[0].fecha.toISOString().slice(0, 10);
+        });
+        expect(resultado).toBe("2028-05-14");
+    });
+});
