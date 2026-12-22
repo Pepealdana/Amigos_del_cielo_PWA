@@ -395,7 +395,9 @@ function validateV2Catalogs() {
         }
       }
 
-      validateCalendarMetadata(item, label);\n\n      if (allIds.has(item.id)) {
+      validateCalendarMetadata(item, label);
+
+      if (allIds.has(item.id)) {
         report(label, 'id duplicado también en ' + allIds.get(item.id) + '.');
       } else if (item.id) {
         allIds.set(item.id, label);
@@ -587,6 +589,9 @@ if (errors > 0) {
   process.exit(1);
 }
 
-console.log('✓ Validación correcta: catálogo legado, catálogos v2.1 y contenidos publicados.');\nif (calendarWarnings > 0) {\n  console.warn('Auditoría de calendario: ' + calendarWarnings + ' advertencia(s) editorial(es) pendientes; no se han inferido ni modificado rangos.');\n}
+console.log('✓ Validación correcta: catálogo legado, catálogos v2.1 y contenidos publicados.');
+if (calendarWarnings > 0) {
+  console.warn('Auditoría de calendario: ' + calendarWarnings + ' advertencia(s) editorial(es) pendientes; no se han inferido ni modificado rangos.');
+}
 
 // Validación CI solicitada: mantener este script ejecutable desde GitHub Actions.
