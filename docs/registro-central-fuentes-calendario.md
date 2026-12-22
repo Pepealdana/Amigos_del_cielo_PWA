@@ -52,3 +52,13 @@ El estado `verified` acredita el documento y los atributos enumerados en `suppor
 
 
 La unicidad de `sources[].id` se comprueba en el validador de datos de la aplicación. JSON Schema Draft 2020-12 `uniqueItems` compara objetos completos y no garantiza unicidad de una propiedad concreta; por eso no se usa como sustituto de esa comprobación.
+
+
+## Primeras referencias desde eventos de calendario
+
+La primera vinculación de fuentes se limita a dos casos:
+
+- **Guadalupe:** el evento litúrgico del 12 de diciembre referencia el decreto de la Santa Sede. El rango del catálogo se alinea con el valor `Fiesta` que ya contiene el archivo de novena y que respalda el decreto. Se conserva el alcance particular continental y no se extrapolan concesiones de solemnidad.
+- **Rocío:** el evento devocional del lunes de Pentecostés referencia la fuente histórica de la Diócesis de Huelva. No se atribuye rango litúrgico (`rank: null`).
+
+Cada evento mantiene `schedulesNovena: true` para conservar la programación existente. Los metadatos se duplican en catálogo y contenido para que los consumidores que leen cualquiera de las dos representaciones mantengan la misma información.

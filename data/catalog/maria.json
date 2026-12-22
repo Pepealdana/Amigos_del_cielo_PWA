@@ -29,7 +29,7 @@
         "day": 12,
         "month": 12,
         "movable": false,
-        "liturgicalRank": "Memoria"
+        "liturgicalRank": "Fiesta"
       },
       "image": "assets/images/santos/virgen_de_guadalupe.webp",
       "prayerStructure": {
@@ -42,7 +42,30 @@
           "ave-maria",
           "gloria"
         ]
-      }
+      },
+      "calendarEvents": [
+        {
+          "id": "guadalupe-americas-december-12",
+          "type": "liturgical",
+          "label": "Fiesta de Nuestra Señora de Guadalupe",
+          "dateRule": {
+            "type": "fixed",
+            "day": 12,
+            "month": 12
+          },
+          "scope": {
+            "type": "particular",
+            "region": "Continente americano",
+            "authority": "Santa Sede"
+          },
+          "rank": "Fiesta",
+          "sourceIds": [
+            "holy-see-guadalupe-americas-1999-decree"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": true
+        }
+      ]
     },
     {
       "id": "virgen-del-carmen",
@@ -1297,7 +1320,30 @@
           "ave-maria",
           "gloria"
         ]
-      }
+      },
+      "calendarEvents": [
+        {
+          "id": "rocio-pentecost-monday",
+          "type": "devotional",
+          "label": "Celebración de Nuestra Señora del Rocío",
+          "dateRule": {
+            "type": "easter-relative",
+            "offsetDays": 50
+          },
+          "scope": {
+            "type": "devotional",
+            "country": "ES",
+            "region": "Almonte y Huelva",
+            "authority": "Tradición devocional rociera"
+          },
+          "rank": null,
+          "sourceIds": [
+            "diocese-huelva-rocio-pentecost-monday-history"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": true
+        }
+      ]
     },
     {
       "id": "nuestra-senora-del-perpetuo-socorro",

@@ -441,6 +441,7 @@ function validateCalendarSourceRegistry() {
   }
 
   const seenIds = new Set();
+  const sourcesById = new Map();
   for (const [index, source] of registry.sources.entries()) {
     const label = 'data/calendar-sources.json#sources[' + index + ']';
     if (!source || typeof source !== 'object' || Array.isArray(source)) {
@@ -454,6 +455,9 @@ function validateCalendarSourceRegistry() {
     } else {
       seenIds.add(source.id);
     }
+    if (typeof source.id === 'string' && !sourcesById.has(source.id)) {
+      sourcesById.set(source.id, source);
+    }
     for (const field of ['title', 'publisher', 'authorityType', 'scope', 'url', 'language', 'accessedAt', 'evidenceType', 'status']) {
       if (source[field] === undefined || source[field] === null || source[field] === '') {
         report(label, 'falta el campo obligatorio ' + field + '.');
@@ -461,6 +465,86 @@ function validateCalendarSourceRegistry() {
     }
     if (source.status === 'verified' && (!Array.isArray(source.supports) || source.supports.length === 0)) {
       report(label, 'una fuente verified debe declarar al menos un atributo en supports.');
+    }
+  }
+
+  function validateEvents(events, label) {
+    if (!Array.isArray(events)) {
+      report(label, 'calendarEvents debe ser un array.');
+      return;
+    }
+    const eventIds = new Set();
+    for (const [eventIndex, event] of events.entries()) {
+      const linkedSources = new Map();
+      const eventLabel = label + '.calendarEvents[' + eventIndex + ']';
+      if (!event || typeof event !== 'object' || Array.isArray(event)) {
+        report(eventLabel, 'el evento debe ser un objeto.');
+        continue;
+      }
+      if (typeof event.id !== 'string' || !event.id.trim() || eventIds.has(event.id)) {
+        report(eventLabel, 'id de evento ausente o duplicado.');
+      } else {
+        eventIds.add(event.id);
+      }
+      if (!['liturgical', 'public', 'devotional', 'pastoral', 'legacy-unknown'].includes(event.type)) {
+        report(eventLabel, 'type de evento inválido.');
+      }
+      if (event.type !== 'legacy-unknown' &&
+          (!event.dateRule || typeof event.dateRule !== 'object')) {
+        report(eventLabel, 'un evento tipado debe declarar dateRule.');
+      }
+      if (!event.scope || typeof event.scope !== 'object' || !event.scope.type) {
+        report(eventLabel, 'el evento debe declarar scope.type.');
+      }
+      if (typeof event.displayInCalendar !== 'boolean' ||
+          typeof event.schedulesNovena !== 'boolean') {
+        report(eventLabel, 'displayInCalendar y schedulesNovena deben ser booleanos.');
+      }
+      if (!Array.isArray(event.sourceIds)) {
+        report(eventLabel, 'sourceIds debe ser un array.');
+        continue;
+      }
+      for (const sourceId of event.sourceIds) {
+        const source = sourcesById.get(sourceId);
+        if (!source) {
+          report(eventLabel, 'sourceId inexistente: ' + sourceId + '.');
+          continue;
+        }
+        if (source.status !== 'verified') {
+          report(eventLabel, 'sourceId no verificado: ' + sourceId + '.');
+          continue;
+        }
+        linkedSources.set(sourceId, source);
+      }
+      const sources = [...linkedSources.values()];
+      const supports = capability => sources.some(source =>
+        Array.isArray(source.supports) && source.supports.includes(capability)
+      );
+      const requiredSupport = event.type === 'liturgical' ? 'event-date' :
+        (event.type === 'devotional' ? 'event-rule' : null);
+      if (requiredSupport && !supports(requiredSupport) &&
+          !(requiredSupport === 'event-rule' && supports('event-date'))) {
+        report(eventLabel, 'las fuentes vinculadas no respaldan ' + requiredSupport + '.');
+      }
+      if (event.type === 'liturgical' && event.rank && !supports('liturgical-rank')) {
+        report(eventLabel, 'las fuentes vinculadas no respaldan el rango litúrgico.');
+      }
+    }
+  }
+
+  for (const catalogName of V2_CATALOGS.filter(name => name !== 'paises')) {
+    const catalogPath = path.join(DATA_DIR, 'catalog', catalogName + '.json');
+    const catalog = readJson(catalogPath, 'data/catalog/' + catalogName + '.json');
+    for (const item of catalog?.items || []) {
+      if (!Array.isArray(item.calendarEvents)) continue;
+      const label = 'data/catalog/' + catalogName + '.json#' + item.id;
+      validateEvents(item.calendarEvents, label);
+      if (typeof item.sourceFile !== 'string') continue;
+      const contentPath = path.resolve(process.cwd(), item.sourceFile);
+      const content = readJson(contentPath, item.sourceFile);
+      if (Array.isArray(content?.calendarEvents)) {
+        validateEvents(content.calendarEvents, item.sourceFile + '#' + item.id);
+      }
     }
   }
 }
