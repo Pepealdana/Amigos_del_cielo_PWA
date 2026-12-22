@@ -1831,6 +1831,31 @@ test.describe("Adaptador de eventos de calendario", () => {
         expect(result).toEqual({ pascua: "2026-05-24", ordinal: "2026-05-09", cruceAnio: "2026-12-31" });
     });
 
+    test("separa la fiesta litúrgica y la celebración pública de Desamparados", async ({ page }) => {
+        await page.goto("/");
+        const result = await page.evaluate(async () => {
+            const response = await fetch("./data/nuestra-senora-de-los-desamparados.json");
+            const contenido = await response.json();
+            const eventos = normalizarEventosCalendario(contenido);
+            return {
+                fechas: eventos.map(evento => formatearFechaISO(
+                    obtenerFechaEventoCalendario(evento, 2026)
+                )),
+                tipos: eventos.map(evento => evento.type),
+                rangos: eventos.map(evento => evento.rank),
+                programadores: eventos.filter(evento => evento.schedulesNovena).map(evento => evento.id),
+                cantidadVisibles: eventos.filter(evento => evento.displayInCalendar).length
+            };
+        });
+        expect(result).toEqual({
+            fechas: ["2026-05-09", "2026-05-10"],
+            tipos: ["liturgical", "public"],
+            rangos: [null, null],
+            programadores: ["desamparados-valencia-public-sunday"],
+            cantidadVisibles: 2
+        });
+    });
+
     test("solo permite un evento programador de novena y mantiene la fecha heredada", async ({ page }) => {
         await page.goto("/");
         const result = await page.evaluate(() => {
