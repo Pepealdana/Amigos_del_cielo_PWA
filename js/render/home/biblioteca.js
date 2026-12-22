@@ -299,7 +299,7 @@ function renderBiblioteca(catalogo = []) {
                                             <span class="library-card-label">Próxima novena</span>
                                             <strong>${escaparHTML(novena.name)}</strong>
                                             <span class="library-upcoming-start">${inicioLabel} · ${escaparHTML(formatearFechaLiturgica({ day: estado.inicio.getDate(), month: estado.inicio.getMonth() + 1 }))}</span>
-                                            <span class="library-upcoming-feast">Celebración: ${escaparHTML(obtenerTextoCelebracionesCalendario(novena) || formatearFechaLiturgica(novena.feast))}</span>
+                                            <span class="library-upcoming-feast">Celebración: ${escaparHTML(obtenerTextoCelebracionesCalendario(novena, estado.fin.getFullYear()) || (Array.isArray(novena.calendarEvents) ? "" : formatearFechaLiturgica(novena.feast)))}</span>
                                         </div>
                                     </div>
                                     <button class="btn btn-outline library-upcoming-button" type="button" data-action="open-novena" data-id="${escaparHTML(novena.id)}">Iniciar contenido</button>
