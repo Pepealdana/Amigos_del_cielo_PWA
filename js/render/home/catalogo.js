@@ -9,7 +9,7 @@ const MESES_BUSQUEDA_CATALOGO = [
 ];
 
 function obtenerTextoBusquedaCatalogo(item) {
-    const feast = item?.feast || {};
+    const feast = Array.isArray(item?.calendarEvents) ? {} : (item?.feast || {});
     const mes = Number(feast.month);
     const mesTexto = Number.isInteger(mes) && mes >= 1 && mes <= 12
         ? MESES_BUSQUEDA_CATALOGO[mes]
