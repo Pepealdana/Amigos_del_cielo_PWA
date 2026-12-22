@@ -71,6 +71,6 @@ Se separan dos eventos que no deben confundirse:
 - **Fiesta litúrgica propia:** sábado anterior al segundo domingo de mayo, en el ámbito de la Archidiócesis de Valencia. Se vincula a la publicación oficial diocesana `archdiocese-valencia-desamparados-liturgical-date`. No se asigna rango en este registro porque la fuente incorporada documenta la regla y el ámbito, pero no se usa aquí como prueba suficiente de rango.
 - **Celebración pública:** segundo domingo de mayo en el municipio de València. Se vincula a la página municipal `valencia-city-desamparados-second-sunday-may`, que respalda la fecha pública local.
 
-La novena sigue programándose con el evento público dominical (`schedulesNovena: true)); la fiesta litúrgica del sábado se muestra en el calendario, pero no desplaza la fecha de programación existente. Se elimina el valor heredado `liturgicalRank: "Solemnidad"` del contenido porque no estaba respaldado por la fuente asociada en este caso.
+La novena sigue programándose con el evento público dominical (`schedulesNovena: true`); la fiesta litúrgica del sábado se muestra en el calendario, pero no desplaza la fecha de programación existente. Se elimina el valor heredado `liturgicalRank: "Solemnidad"` del contenido porque no estaba respaldado por la fuente asociada en este caso.
 
 La regla técnica usa `nth-weekday` con domingo = 0, segunda ocurrencia de mayo y desplazamiento de -1 día para el sábado litúrgico. El evento público usa la misma ocurrencia sin desplazamiento.
