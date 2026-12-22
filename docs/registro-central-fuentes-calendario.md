@@ -49,3 +49,6 @@ El archivo `data/calendar-sources.json` contiene tres fuentes iniciales:
 - Referencia histórica publicada por la Diócesis de Huelva para el lunes de Pentecostés en la tradición del Rocío.
 
 El estado `verified` acredita el documento y los atributos enumerados en `supports`; no certifica afirmaciones que la fuente no contiene ni amplía automáticamente su jurisdicción. En particular, la fuente del Rocío se clasifica como referencia devocional/histórica y no como prueba de rango litúrgico universal.
+
+
+La unicidad de `sources[].id` se comprueba en el validador de datos de la aplicación. JSON Schema Draft 2020-12 `uniqueItems` compara objetos completos y no garantiza unicidad de una propiedad concreta; por eso no se usa como sustituto de esa comprobación.
