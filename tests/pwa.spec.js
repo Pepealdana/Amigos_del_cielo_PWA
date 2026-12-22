@@ -2135,3 +2135,61 @@ test.describe("Regresiones de visibilidad y búsqueda de eventos", () => {
         expect(resultado).toBe("2028-05-14");
     });
 });
+
+
+test.describe("Búsqueda global respeta visibilidad de calendario", () => {
+    test("no indexa fecha ni texto heredado cuando los eventos explícitos están ocultos", async ({ page }) => {
+        await page.goto("/");
+        const resultado = await page.evaluate(() => {
+            const item = {
+                id: "evento-oculto-global",
+                name: "Registro de prueba",
+                feast: { day: 13, month: 5, text: "13 de mayo" },
+                calendarEvents: [{
+                    id: "oculto",
+                    label: "Celebración privada",
+                    dateRule: { type: "fixed", day: 13, month: 5 },
+                    displayInCalendar: false,
+                    schedulesNovena: false
+                }]
+            };
+            return {
+                mes: buscarNovenas([item], "mayo").length,
+                fecha: buscarNovenas([item], "13/05").length,
+                texto: buscarNovenas([item], "celebración privada").length,
+                indiceMes: obtenerTextoBusquedaCatalogo(item).includes("mayo"),
+                indiceFecha: obtenerTextoBusquedaCatalogo(item).includes("13/05")
+            };
+        });
+        expect(resultado).toEqual({
+            mes: 0,
+            fecha: 0,
+            texto: 0,
+            indiceMes: false,
+            indiceFecha: false
+        });
+    });
+
+    test("mantiene búsquedas por mes y fecha de eventos visibles", async ({ page }) => {
+        await page.goto("/");
+        const resultado = await page.evaluate(() => {
+            const item = {
+                id: "evento-visible-global",
+                name: "Registro visible",
+                calendarEvents: [{
+                    id: "visible",
+                    label: "Celebración pública",
+                    dateRule: { type: "fixed", day: 9, month: 5 },
+                    displayInCalendar: true,
+                    schedulesNovena: false
+                }]
+            };
+            return {
+                mes: buscarNovenas([item], "mayo").length,
+                fecha: obtenerTextoBusquedaCatalogo(item).includes("09/05"),
+                texto: buscarNovenas([item], "celebración pública").length
+            };
+        });
+        expect(resultado).toEqual({ mes: 1, fecha: true, texto: 1 });
+    });
+});
