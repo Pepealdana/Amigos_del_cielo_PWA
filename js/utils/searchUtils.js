@@ -122,7 +122,7 @@ function buscarNovenas(catalogo, texto) {
                                 ? `${dia}/${mesDos} ${diaDos}/${mesDos}`
                                 : ""
                         ];
-                    }))
+                    })
                 : [novena.feast?.text]),
             ...(Array.isArray(novena.search)
                 ? novena.search
