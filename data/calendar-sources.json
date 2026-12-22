@@ -1,5 +1,5 @@
 {
-  "$schema": "../docs/schemas/calendar-source.schema.json",
+  "$schema": "../docs/schemas/calendar-source-registry.schema.json",
   "version": 1,
   "sources": [
     {
