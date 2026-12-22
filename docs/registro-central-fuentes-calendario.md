@@ -38,7 +38,7 @@ Una fuente puede respaldar varios eventos y un evento puede tener varias fuentes
 6. Retirar textos libres solo tras migrar consumidores y registros.
 
 ## Límites
-Este PR define el modelo y el esquema. No declara fuentes verificadas, no adjudica rangos, no modifica fechas ni novenas, y no altera runtime, catálogo o Service Worker.
+Este PR incorpora tres fuentes con estado `verified` limitado a los atributos enumerados en `supports`. No adjudica rangos adicionales ni modifica fechas del catálogo o novenas, y no altera runtime ni Service Worker.
 
 
 ## Registro piloto incorporado
