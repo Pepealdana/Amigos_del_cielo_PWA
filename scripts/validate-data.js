@@ -350,6 +350,82 @@ function validateCalendarMetadata(item, file) {
   }
 }
 
+
+function validateCatalogSourceCalendar(item, source, catalogFile) {
+  const label = catalogFile + '#' + item.id + ' -> ' + item.sourceFile;
+
+  if (source.id !== item.id) {
+    warnCalendar(label, 'id de catálogo y contenido difieren; puede ser un alias histórico: "' +
+      String(item.id) + '" / "' + String(source.id) + '".');
+  }
+
+  if (source.name !== item.name) {
+    warnCalendar(label, 'name no coincide entre catálogo y contenido: "' +
+      String(item.name) + '" / "' + String(source.name) + '".');
+  }
+
+  const catalogEvents = item.calendarEvents;
+  const sourceEvents = source.calendarEvents;
+  if (catalogEvents !== undefined || sourceEvents !== undefined) {
+    if (!Array.isArray(catalogEvents) || !Array.isArray(sourceEvents)) {
+      warnCalendar(label, 'calendarEvents no está presente como array en ambos archivos.');
+    } else {
+      const signature = event => JSON.stringify({
+        id: event?.id ?? null,
+        type: event?.type ?? null,
+        label: event?.label ?? null,
+        dateRule: event?.dateRule ?? null,
+        legacyFeast: event?.legacyFeast ?? null,
+        scope: event?.scope ?? null,
+        rank: event?.rank ?? null,
+        displayInCalendar: event?.displayInCalendar ?? null,
+        schedulesNovena: event?.schedulesNovena ?? null,
+        sourceIds: event?.sourceIds ?? null
+      });
+      const catalogSignatures = catalogEvents.map(signature).sort();
+      const sourceSignatures = sourceEvents.map(signature).sort();
+
+      if (JSON.stringify(catalogSignatures) !== JSON.stringify(sourceSignatures)) {
+        warnCalendar(label, 'calendarEvents difiere entre catálogo y contenido; comparar IDs y reglas.');
+      }
+    }
+  }
+
+  const fields = ['day', 'month', 'text', 'movable', 'liturgicalRank', 'type'];
+  const catalogFeast = item.feast && typeof item.feast === 'object' ? item.feast : null;
+  const sourceFeast = source.feast && typeof source.feast === 'object' ? source.feast : null;
+
+  if (!catalogFeast && !sourceFeast) {
+    return;
+  }
+
+  if (!catalogFeast || !sourceFeast) {
+    warnCalendar(label, 'feast existe solo en ' +
+      (catalogFeast ? 'catálogo' : 'contenido') + '; revisar si la diferencia es intencional.');
+    return;
+  }
+
+  for (const field of fields) {
+    const catalogHas = Object.prototype.hasOwnProperty.call(catalogFeast, field);
+    const sourceHas = Object.prototype.hasOwnProperty.call(sourceFeast, field);
+
+    if (!catalogHas && !sourceHas) continue;
+
+    if (catalogHas !== sourceHas) {
+      warnCalendar(label, 'feast.' + field + ' está presente solo en ' +
+        (catalogHas ? 'catálogo' : 'contenido') + '.');
+      continue;
+    }
+
+    if (catalogFeast[field] !== sourceFeast[field]) {
+      warnCalendar(label, 'feast.' + field + ' difiere: catálogo=' +
+        JSON.stringify(catalogFeast[field]) + ', contenido=' +
+        JSON.stringify(sourceFeast[field]) + '.');
+    }
+  }
+
+}
+
 function validateV2Catalogs() {
   const catalogos = {};
   const allIds = new Map();
@@ -427,6 +503,7 @@ function validateV2Catalogs() {
             if (source) {
               validateDays(source, item.sourceFile);
               validatePrayerStructure(item, source, item.sourceFile);
+              validateCatalogSourceCalendar(item, source, label);
 
               const rawSource = fs.readFileSync(sourcePath, 'utf8');
               if (rawSource.includes('\\\\n')) {
