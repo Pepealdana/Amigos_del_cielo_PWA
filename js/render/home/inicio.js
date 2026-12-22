@@ -497,7 +497,7 @@ function renderInicio(catalogo = [], progreso = {}) {
                 </p>
 
                 <p class="saint-of-day-feast">
-                    ${escaparHTML(obtenerTextoCelebracionesCalendario(santo) || formatearFechaLiturgica(santo.feast))}
+                    ${escaparHTML((Array.isArray(santo.calendarEvents) ? obtenerTextoCelebracionesCalendario(santo) : (obtenerTextoCelebracionesCalendario(santo) || formatearFechaLiturgica(santo.feast))))}
                 </p>
 
                 ${mensajeCalendario ? `
