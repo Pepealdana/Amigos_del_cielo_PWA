@@ -50,7 +50,7 @@ La fuente de la CEC sobre la edición del calendario nacional consultada permite
 |---|---|---|
 | Carmen — Colombia | No incluida en el calendario propio nacional; posibles rangos particulares diocesanos | Sin cambio automático |
 | Andacollo — La Serena | 26 de diciembre documentado como solemnidad patronal arquidiocesana | Mantener, especificando ámbito |
-| Las Lajas — Ipiales | Fecha 15/16 sin resolver en fuente oficial diocesana | Sin cambio |
+| Las Lajas — Ipiales | 15 de septiembre: vísperas; 16 de septiembre: solemnidad patronal según programación 2026 comunicada por el rector del Santuario | Sin cambio automático; documentar 16 de septiembre como fecha patronal local |
 | Fátima — Colombia | Fecha devocional 13 de mayo; rango nacional no demostrado | Sin cambio |
 
 No se modifican `feast`, `liturgicalRank`, `calendarEvents`, fechas de novena ni Service Worker en esta entrega. Se amplía el registro central de fuentes y se corrige la clasificación documental de Andacollo y Carmen.
