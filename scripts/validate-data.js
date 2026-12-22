@@ -540,7 +540,7 @@ function validateCalendarSourceRegistry() {
       const label = 'data/catalog/' + catalogName + '.json#' + item.id;
       validateEvents(item.calendarEvents, label);
       if (typeof item.sourceFile !== 'string') continue;
-      const contentPath = path.join(DATA_DIR, item.sourceFile);
+      const contentPath = path.resolve(process.cwd(), item.sourceFile);
       const content = readJson(contentPath, item.sourceFile);
       if (Array.isArray(content?.calendarEvents)) {
         validateEvents(content.calendarEvents, item.sourceFile + '#' + item.id);
