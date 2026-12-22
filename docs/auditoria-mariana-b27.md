@@ -37,3 +37,7 @@ El estado verified significa que la fuente respalda únicamente los atributos in
 ## Límites de esta entrega
 
 No se modifican feast, liturgicalRank, calendarEvents, fechas de novena ni Service Worker. La entrega amplía trazabilidad documental y evita convertir evidencia local/devocional en rango universal.
+
+## Actualización B2.8
+
+Los resultados posteriores sobre los calendarios particulares de Colombia y Chile están documentados en `docs/auditoria-calendario-particular-b28.md`. La evidencia diocesana de La Serena permite respaldar el rango de Andacollo en ese ámbito; la CEC aclara que el Carmen no fue incluido en el calendario nacional colombiano, sin excluir rangos diocesanos propios.
