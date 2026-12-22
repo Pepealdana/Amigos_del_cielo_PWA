@@ -192,3 +192,51 @@ function obtenerEstadoProgramacionNovena(contenido, fechaActual = obtenerFechaAc
         fin
     };
 }
+
+
+/*
+ * Devuelve los eventos visibles listos para presentación.
+ * No elige un evento principal por posición: cada evento visible
+ * conserva su identidad, ámbito y fecha calculada.
+ */
+function obtenerResumenEventosCalendario(contenido, anio = obtenerFechaActual().getFullYear()) {
+    return normalizarEventosCalendario(contenido)
+        .filter(evento => evento.displayInCalendar === true)
+        .map(evento => {
+            const fecha = obtenerFechaEventoCalendario(evento, anio);
+            const fechaTexto = evento.type === "legacy-unknown"
+                ? formatearFechaLiturgica(evento.legacyFeast)
+                : (fecha
+                    ? formatearFechaLiturgica({
+                        day: fecha.getDate(),
+                        month: fecha.getMonth() + 1
+                    })
+                    : "");
+
+            const etiqueta = String(
+                evento.label ||
+                evento.legacyFeast?.text ||
+                contenido?.name ||
+                "Celebración"
+            ).trim();
+
+            return {
+                id: String(evento.id || ""),
+                type: evento.type || "legacy-unknown",
+                label: etiqueta,
+                fecha,
+                fechaTexto,
+                scope: copiarDatoCalendario(evento.scope || { type: "unknown" }),
+                texto: evento.type === "legacy-unknown"
+                    ? (fechaTexto || etiqueta)
+                    : [etiqueta, fechaTexto].filter(Boolean).join(" · ")
+            };
+        });
+}
+
+function obtenerTextoCelebracionesCalendario(contenido, anio) {
+    return obtenerResumenEventosCalendario(contenido, anio)
+        .map(evento => evento.texto)
+        .filter(Boolean)
+        .join(" · ");
+}
