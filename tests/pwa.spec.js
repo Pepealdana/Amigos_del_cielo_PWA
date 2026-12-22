@@ -2187,9 +2187,10 @@ test.describe("Búsqueda global respeta visibilidad de calendario", () => {
             return {
                 mes: buscarNovenas([item], "mayo").length,
                 fecha: obtenerTextoBusquedaCatalogo(item).includes("09/05"),
+                fechaGlobal: buscarNovenas([item], "09/05").length,
                 texto: buscarNovenas([item], "celebración pública").length
             };
         });
-        expect(resultado).toEqual({ mes: 1, fecha: true, texto: 1 });
+        expect(resultado).toEqual({ mes: 1, fecha: true, fechaGlobal: 1, texto: 1 });
     });
 });
