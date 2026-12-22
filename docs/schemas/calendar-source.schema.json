@@ -29,5 +29,5 @@
     "supersedes":{"type":["string","null"],"pattern":"^[a-z0-9]+(?:-[a-z0-9]+)*$"},
     "notes":{"type":"string"}
   },
-  "allOf":[{"if":{"properties":{"status":{"const":"verified"}},"required":["status"]},"then":{"required":["supports"]}}]
+  "allOf":[{"if":{"properties":{"status":{"const":"verified"}},"required":["status"]},"then":{"required":["supports"],"properties":{"supports":{"minItems":1}}}}]
 }
