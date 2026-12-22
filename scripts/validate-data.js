@@ -147,6 +147,199 @@ function validateLegacyRootFiles() {
   }
 }
 
+
+const CALENDAR_EVENT_TYPES = [
+  'liturgical',
+  'public',
+  'devotional',
+  'pastoral',
+  'legacy-unknown'
+];
+const CALENDAR_DATE_RULE_TYPES = ['fixed', 'easter-relative', 'nth-weekday'];
+const CALENDAR_SCOPE_TYPES = [
+  'universal',
+  'particular',
+  'diocesan',
+  'local',
+  'devotional',
+  'unknown'
+];
+const STANDARD_LITURGICAL_RANKS = [
+  'Solemnidad',
+  'Fiesta',
+  'Memoria',
+  'Memoria obligatoria',
+  'Memoria opcional',
+  'Memoria facultativa'
+];
+let calendarWarnings = 0;
+
+function warnCalendar(file, message) {
+  calendarWarnings++;
+  console.warn('⚠ ' + file + ': ' + message);
+}
+
+function validateDateRule(rule, file) {
+  if (!rule || typeof rule !== 'object' || Array.isArray(rule)) {
+    report(file, 'dateRule debe ser un objeto.');
+    return;
+  }
+
+  if (!CALENDAR_DATE_RULE_TYPES.includes(rule.type)) {
+    report(file, 'dateRule.type no está admitido: ' + String(rule.type) + '.');
+    return;
+  }
+
+  if (rule.type === 'fixed') {
+    const day = Number(rule.day);
+    const month = Number(rule.month);
+    const date = new Date(2000, month - 1, day);
+    if (!Number.isInteger(day) || !Number.isInteger(month) ||
+        month < 1 || month > 12 || day < 1 || day > 31 ||
+        date.getFullYear() !== 2000 ||
+        date.getMonth() !== month - 1 ||
+        date.getDate() !== day) {
+      report(file, 'dateRule fixed contiene una fecha inválida.');
+    }
+  }
+
+  if (rule.type === 'easter-relative') {
+    if (!Number.isInteger(rule.offsetDays) || Math.abs(rule.offsetDays) > 366) {
+      report(file, 'easter-relative requiere offsetDays entero entre -366 y 366.');
+    }
+  }
+
+  if (rule.type === 'nth-weekday') {
+    if (!Number.isInteger(rule.month) || rule.month < 1 || rule.month > 12 ||
+        !Number.isInteger(rule.weekday) || rule.weekday < 0 || rule.weekday > 6 ||
+        !Number.isInteger(rule.occurrence) || rule.occurrence < 1 || rule.occurrence > 5 ||
+        (rule.offsetDays !== undefined &&
+          (!Number.isInteger(rule.offsetDays) || Math.abs(rule.offsetDays) > 31))) {
+      report(file, 'nth-weekday contiene month, weekday, occurrence u offsetDays fuera de rango.');
+    }
+  }
+}
+
+function validateCalendarMetadata(item, file) {
+  const feast = item?.feast;
+  if (!feast || typeof feast !== 'object' || Array.isArray(feast)) {
+    report(file, 'feast debe ser un objeto.');
+    return;
+  }
+
+  if (typeof feast.movable !== 'boolean') {
+    report(file, 'feast.movable debe ser booleano.');
+  }
+
+  if (feast.movable === true) {
+    if (typeof feast.text !== 'string' || !feast.text.trim()) {
+      report(file, 'una celebración móvil debe tener feast.text descriptivo.');
+    }
+    if (feast.month !== undefined && feast.month !== null &&
+        (!Number.isInteger(feast.month) || feast.month < 1 || feast.month > 12)) {
+      report(file, 'feast.month de una celebración móvil debe estar entre 1 y 12.');
+    }
+    if (feast.day !== undefined && feast.day !== null &&
+        (!Number.isInteger(feast.day) || feast.day < 1 || feast.day > 31)) {
+      report(file, 'feast.day de una celebración móvil debe estar entre 1 y 31.');
+    }
+  } else if (feast.movable === false) {
+    const day = Number(feast.day);
+    const month = Number(feast.month);
+    const date = new Date(2000, month - 1, day);
+    if (!Number.isInteger(day) || !Number.isInteger(month) ||
+        month < 1 || month > 12 || day < 1 || day > 31 ||
+        date.getFullYear() !== 2000 ||
+        date.getMonth() !== month - 1 ||
+        date.getDate() !== day) {
+      report(file, 'una celebración fija requiere día y mes válidos.');
+    }
+  }
+
+  if (feast.liturgicalRank !== undefined && feast.liturgicalRank !== null) {
+    if (typeof feast.liturgicalRank !== 'string' || !feast.liturgicalRank.trim()) {
+      report(file, 'feast.liturgicalRank debe ser texto no vacío o null.');
+    } else if (!STANDARD_LITURGICAL_RANKS.includes(feast.liturgicalRank)) {
+      warnCalendar(file, 'rango o etiqueta no normalizada: "' + feast.liturgicalRank +
+        '". No se modifica automáticamente.');
+    }
+  } else {
+    warnCalendar(file, 'sin liturgicalRank; requiere revisión de fuente y ámbito, no inferir rango.');
+  }
+
+  if (item.calendarEvents === undefined) return;
+  if (!Array.isArray(item.calendarEvents) || item.calendarEvents.length === 0) {
+    report(file, 'calendarEvents, cuando existe, debe ser un array no vacío.');
+    return;
+  }
+
+  const ids = new Set();
+  let schedulers = 0;
+
+  item.calendarEvents.forEach((event, index) => {
+    const label = file + '.calendarEvents[' + index + ']';
+    if (!event || typeof event !== 'object' || Array.isArray(event)) {
+      report(label, 'el evento debe ser un objeto.');
+      return;
+    }
+
+    if (typeof event.id !== 'string' || !event.id.trim()) {
+      report(label, 'id debe ser texto no vacío.');
+    } else if (ids.has(event.id)) {
+      report(label, 'id de evento duplicado: ' + event.id + '.');
+    } else {
+      ids.add(event.id);
+    }
+
+    if (!CALENDAR_EVENT_TYPES.includes(event.type)) {
+      report(label, 'type no está admitido: ' + String(event.type) + '.');
+    }
+    if (typeof event.label !== 'string' || !event.label.trim()) {
+      report(label, 'label debe ser texto no vacío.');
+    }
+    if (typeof event.displayInCalendar !== 'boolean') {
+      report(label, 'displayInCalendar debe ser booleano.');
+    }
+    if (typeof event.schedulesNovena !== 'boolean') {
+      report(label, 'schedulesNovena debe ser booleano.');
+    }
+    if (event.schedulesNovena === true) schedulers++;
+
+    if (event.type === 'legacy-unknown') {
+      if (!event.legacyFeast || typeof event.legacyFeast !== 'object' ||
+          Array.isArray(event.legacyFeast)) {
+        report(label, 'legacy-unknown requiere legacyFeast como objeto.');
+      }
+    } else {
+      validateDateRule(event.dateRule, label);
+    }
+
+    if (!event.scope || typeof event.scope !== 'object' ||
+        Array.isArray(event.scope) ||
+        !CALENDAR_SCOPE_TYPES.includes(event.scope.type)) {
+      report(label, 'scope.type debe declarar un ámbito admitido.');
+    }
+
+    if (event.rank !== undefined && event.rank !== null &&
+        (typeof event.rank !== 'string' || !event.rank.trim())) {
+      report(label, 'rank debe ser texto no vacío o null.');
+    }
+
+    if (!Array.isArray(event.sourceIds)) {
+      report(label, 'sourceIds debe ser un array.');
+    } else if (event.type === 'liturgical' && event.sourceIds.length === 0) {
+      report(label, 'un evento litúrgico requiere al menos un sourceId.');
+    }
+  });
+
+  if (schedulers > 1) {
+    report(file, 'calendarEvents no puede tener más de un evento schedulesNovena=true.');
+  }
+  if (item.status === 'published' && item.sourceFile && schedulers !== 1) {
+    report(file, 'un contenido publicado con novena debe tener exactamente un evento programador.');
+  }
+}
+
 function validateV2Catalogs() {
   const catalogos = {};
   const allIds = new Map();
@@ -202,7 +395,7 @@ function validateV2Catalogs() {
         }
       }
 
-      if (allIds.has(item.id)) {
+      validateCalendarMetadata(item, label);\n\n      if (allIds.has(item.id)) {
         report(label, 'id duplicado también en ' + allIds.get(item.id) + '.');
       } else if (item.id) {
         allIds.set(item.id, label);
@@ -394,6 +587,6 @@ if (errors > 0) {
   process.exit(1);
 }
 
-console.log('✓ Validación correcta: catálogo legado, catálogos v2.1 y contenidos publicados.');
+console.log('✓ Validación correcta: catálogo legado, catálogos v2.1 y contenidos publicados.');\nif (calendarWarnings > 0) {\n  console.warn('Auditoría de calendario: ' + calendarWarnings + ' advertencia(s) editorial(es) pendientes; no se han inferido ni modificado rangos.');\n}
 
 // Validación CI solicitada: mantener este script ejecutable desde GitHub Actions.
