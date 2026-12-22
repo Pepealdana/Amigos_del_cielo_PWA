@@ -27,6 +27,12 @@ function obtenerTextoBusquedaCatalogo(item) {
         item?.description,
         item?.category,
         item?.feast?.text,
+        ...obtenerResumenEventosCalendario(item).flatMap(evento => [
+            evento.label,
+            evento.fechaTexto,
+            evento.texto,
+            evento.fecha ? MESES_BUSQUEDA_CATALOGO[evento.fecha.getMonth() + 1] : ""
+        ]),
         mesTexto,
         fechaNumerica,
         ...(Array.isArray(item?.tags) ? item.tags : []),
@@ -615,7 +621,11 @@ function obtenerFiestaCatalogo(item) {
     const registro = (state.catalogo || [])
         .find(novena => novena.id === item?.id);
 
-    return item?.feast?.text || registro?.feast?.text || "";
+    return obtenerTextoCelebracionesCalendario(item) ||
+        obtenerTextoCelebracionesCalendario(registro) ||
+        item?.feast?.text ||
+        registro?.feast?.text ||
+        "";
 }
 
 function obtenerPaisesEtiquetaCatalogo(item) {
@@ -1151,9 +1161,11 @@ function mostrarPerfilCatalogo(id) {
         (item.description
             ? "<p>" + escaparHTML(item.description) + "</p>"
             : "") +
-        (item.feast?.text
-            ? "<p><strong>Celebración:</strong> " + escaparHTML(item.feast.text) + "</p>"
-            : "") +
+        (obtenerTextoCelebracionesCalendario(item)
+            ? "<p><strong>Celebraciones:</strong> " + escaparHTML(obtenerTextoCelebracionesCalendario(item)) + "</p>"
+            : (item.feast?.text
+                ? "<p><strong>Celebración:</strong> " + escaparHTML(item.feast.text) + "</p>"
+                : "")) +
         (paises
             ? "<p><strong>Vínculos territoriales:</strong> " + escaparHTML(paises) + "</p>"
             : "") +
