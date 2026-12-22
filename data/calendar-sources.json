@@ -90,6 +90,115 @@
       ],
       "status": "verified",
       "notes": "La página municipal indica que la fiesta pública de la Virgen de los Desamparados se celebra el segundo domingo de mayo. Se usa únicamente para respaldar la fecha y el ámbito público local; no se usa como fuente de rango litúrgico."
+    },
+    {
+      "id": "holy-see-marian-calendar-marialis-cultus-1974",
+      "title": "Exhortación apostólica Marialis Cultus",
+      "publisher": "Santa Sede",
+      "authorityType": "holy-see",
+      "scope": {
+        "type": "universal",
+        "jurisdiction": "Iglesia católica, rito romano"
+      },
+      "url": "https://www.vatican.va/content/paul-vi/es/apost_exhortations/documents/hf_p-vi_exh_19740202_marialis-cultus.html",
+      "language": "es",
+      "publishedAt": "1974-02-02",
+      "accessedAt": "2026-12-22",
+      "evidenceType": "apostolic-exhortation",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "devotional-practice"
+      ],
+      "status": "verified",
+      "notes": "El n. 8 menciona el 11 de febrero (Nuestra Señora de Lourdes) y el 16 de julio (Nuestra Señora del Carmen) como conmemoraciones vinculadas a devociones locales que alcanzaron difusión eclesial. No asigna en ese párrafo un rango técnico a cada fecha; no usar esta fuente por sí sola para validar el valor Memoria del catálogo."
+    },
+    {
+      "id": "shrine-fatima-may-13-anniversary",
+      "title": "International Anniversary Pilgrimage of May 12/13, 2013",
+      "publisher": "Santuario de Fátima",
+      "authorityType": "shrine",
+      "scope": {
+        "type": "devotional",
+        "jurisdiction": "Santuario de Fátima, Portugal"
+      },
+      "url": "https://www.fatima.pt/en/news/topdf/international-anniversary-pilgrimage-of-may-12-13-2013-to-god-nothing-is-impossible",
+      "language": "en",
+      "publishedAt": "2013-05-01",
+      "accessedAt": "2026-12-22",
+      "evidenceType": "official-shrine-publication",
+      "supports": [
+        "event-date",
+        "devotional-practice"
+      ],
+      "status": "verified",
+      "notes": "La publicación del Santuario documenta la peregrinación anual del 12/13 de mayo por el aniversario de las apariciones. Es evidencia de fecha conmemorativa/devocional en Fátima, no de rango universal del Calendario Romano."
+    },
+    {
+      "id": "archdiocese-braga-fatima-liturgical-calendar-2021",
+      "title": "VI Domingo da Páscoa — Liturgia",
+      "publisher": "Arquidiocese de Braga",
+      "authorityType": "diocese",
+      "scope": {
+        "type": "diocesan",
+        "jurisdiction": "Arquidiocese de Braga, Portugal"
+      },
+      "url": "https://diocese-braga.pt/noticia/2021-05-07-vi-domingo-da-pascoa-28886",
+      "language": "pt",
+      "publishedAt": "2021-05-07",
+      "accessedAt": "2026-12-22",
+      "evidenceType": "diocesan-liturgical-calendar",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "liturgical-rank"
+      ],
+      "status": "verified",
+      "notes": "El calendario diocesano publicado para 2021 indica el 13 de mayo como Virgem Santa Maria do Rosário de Fátima [FESTA]. Es un dato del calendario particular de Braga para ese año; no generalizar el rango a otros países o calendarios."
+    },
+    {
+      "id": "cec-las-lajas-patronal-feast-2022",
+      "title": "Ipiales: Fiesta Patronal en honor a Nuestra Señora del Rosario de Las Lajas",
+      "publisher": "Conferencia Episcopal de Colombia",
+      "authorityType": "episcopal-conference",
+      "scope": {
+        "type": "diocesan",
+        "jurisdiction": "Diócesis de Ipiales, Nariño, Colombia"
+      },
+      "url": "https://cec.org.co/sistema-informativo/actualidad/ipiales-fiesta-patronal-en-honor-nuestra-senora-del-rosario-de-las",
+      "language": "es",
+      "publishedAt": "2022-08-29",
+      "accessedAt": "2026-12-22",
+      "evidenceType": "official-ecclesial-news",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "devotional-practice"
+      ],
+      "status": "verified",
+      "notes": "La publicación reproduce la tradición de celebrar la fiesta el 15 de septiembre, pero también indica en otra sección que millares de peregrinos acuden cada 16 de septiembre, fecha que llama de aparición. Se registra la discrepancia interna y no se valida un día definitivo ni rango litúrgico hasta confirmación directa de la Diócesis de Ipiales."
+    },
+    {
+      "id": "iglesia-cl-andacollo-fiesta-grande-2026",
+      "title": "Andacollo presentó el programa de la Fiesta Grande 2026",
+      "publisher": "Iglesia.cl / Iglesia en Chile",
+      "authorityType": "episcopal-conference-media",
+      "scope": {
+        "type": "local",
+        "jurisdiction": "Santuario de Nuestra Señora del Rosario de Andacollo, Región de Coquimbo, Chile"
+      },
+      "url": "https://www.iglesia.cl/51456-andacollo-presento-el-programa-de-la-fiesta-grande-2026-que-conmemorara-los-125-anos-de-la-coronacion-canonica-de-la-virgen.html",
+      "language": "es",
+      "publishedAt": "2026-12-14",
+      "accessedAt": "2026-12-22",
+      "evidenceType": "official-church-news",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "devotional-practice"
+      ],
+      "status": "verified",
+      "notes": "La noticia publicada el 14 de diciembre de 2026, que presenta el programa del Santuario, identifica el 26 de diciembre como aniversario de la coronación de 1901 y día central de la Fiesta Grande. Respalda una celebración local/devocional, no un rango litúrgico universal."
     }
   ],
   "notes": "Fuentes piloto incorporadas por evidencia documental. 'verified' significa que el documento y los atributos indicados se han comprobado; no significa que todos los usos o ámbitos de una fecha estén automáticamente aprobados."
