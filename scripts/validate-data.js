@@ -366,30 +366,29 @@ function validateCatalogSourceCalendar(item, source, catalogFile) {
 
   const catalogEvents = item.calendarEvents;
   const sourceEvents = source.calendarEvents;
-  if (catalogEvents === undefined && sourceEvents === undefined) return;
+  if (catalogEvents !== undefined || sourceEvents !== undefined) {
+    if (!Array.isArray(catalogEvents) || !Array.isArray(sourceEvents)) {
+      warnCalendar(label, 'calendarEvents no está presente como array en ambos archivos.');
+    } else {
+      const signature = event => JSON.stringify({
+        id: event?.id ?? null,
+        type: event?.type ?? null,
+        label: event?.label ?? null,
+        dateRule: event?.dateRule ?? null,
+        legacyFeast: event?.legacyFeast ?? null,
+        scope: event?.scope ?? null,
+        rank: event?.rank ?? null,
+        displayInCalendar: event?.displayInCalendar ?? null,
+        schedulesNovena: event?.schedulesNovena ?? null,
+        sourceIds: event?.sourceIds ?? null
+      });
+      const catalogSignatures = catalogEvents.map(signature).sort();
+      const sourceSignatures = sourceEvents.map(signature).sort();
 
-  if (!Array.isArray(catalogEvents) || !Array.isArray(sourceEvents)) {
-    warnCalendar(label, 'calendarEvents no está presente como array en ambos archivos.');
-    return;
-  }
-
-  const signature = event => JSON.stringify({
-    id: event?.id ?? null,
-    type: event?.type ?? null,
-    label: event?.label ?? null,
-    dateRule: event?.dateRule ?? null,
-    legacyFeast: event?.legacyFeast ?? null,
-    scope: event?.scope ?? null,
-    rank: event?.rank ?? null,
-    displayInCalendar: event?.displayInCalendar ?? null,
-    schedulesNovena: event?.schedulesNovena ?? null,
-    sourceIds: event?.sourceIds ?? null
-  });
-  const catalogSignatures = catalogEvents.map(signature).sort();
-  const sourceSignatures = sourceEvents.map(signature).sort();
-
-  if (JSON.stringify(catalogSignatures) !== JSON.stringify(sourceSignatures)) {
-    warnCalendar(label, 'calendarEvents difiere entre catálogo y contenido; comparar IDs y reglas.');
+      if (JSON.stringify(catalogSignatures) !== JSON.stringify(sourceSignatures)) {
+        warnCalendar(label, 'calendarEvents difiere entre catálogo y contenido; comparar IDs y reglas.');
+      }
+    }
   }
 
   const fields = ['day', 'month', 'text', 'movable', 'liturgicalRank', 'type'];
