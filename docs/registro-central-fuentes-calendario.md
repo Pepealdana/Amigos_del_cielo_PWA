@@ -39,3 +39,13 @@ Una fuente puede respaldar varios eventos y un evento puede tener varias fuentes
 
 ## Límites
 Este PR define el modelo y el esquema. No declara fuentes verificadas, no adjudica rangos, no modifica fechas ni novenas, y no altera runtime, catálogo o Service Worker.
+
+
+## Registro piloto incorporado
+
+El archivo `data/calendar-sources.json` contiene tres fuentes iniciales:
+- Decreto de la Santa Sede para Guadalupe en América (12 de diciembre y grado de fiesta, con excepciones particulares).
+- Publicación oficial de la Archidiócesis de Valencia para la fecha litúrgica de Desamparados.
+- Referencia histórica publicada por la Diócesis de Huelva para el lunes de Pentecostés en la tradición del Rocío.
+
+El estado `verified` acredita el documento y los atributos enumerados en `supports`; no certifica afirmaciones que la fuente no contiene ni amplía automáticamente su jurisdicción. En particular, la fuente del Rocío se clasifica como referencia devocional/histórica y no como prueba de rango litúrgico universal.
