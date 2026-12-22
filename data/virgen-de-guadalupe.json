@@ -356,5 +356,28 @@
     "license": "CC BY-NC-SA 4.0",
     "updated": "2026-09-24",
     "textNote": "Las reflexiones, oraciones, intenciones y compromisos son textos originales de Amigos del Cielo. La información histórica y devocional se fundamenta en fuentes oficiales de la Iglesia y en fuentes documentales de la Basílica de Guadalupe. No se reproducen literalmente novenas externas."
-  }
+  },
+  "calendarEvents": [
+    {
+      "id": "guadalupe-americas-december-12",
+      "type": "liturgical",
+      "label": "Fiesta de Nuestra Señora de Guadalupe",
+      "dateRule": {
+        "type": "fixed",
+        "day": 12,
+        "month": 12
+      },
+      "scope": {
+        "type": "particular",
+        "region": "Continente americano",
+        "authority": "Santa Sede"
+      },
+      "rank": "Fiesta",
+      "sourceIds": [
+        "holy-see-guadalupe-americas-1999-decree"
+      ],
+      "displayInCalendar": true,
+      "schedulesNovena": true
+    }
+  ]
 }
