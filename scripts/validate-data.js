@@ -520,11 +520,9 @@ function validateCalendarSourceRegistry() {
       const supports = capability => sources.some(source =>
         Array.isArray(source.supports) && source.supports.includes(capability)
       );
-      const requiredSupport = event.type === 'liturgical' ? 'event-date' :
-        (event.type === 'devotional' ? 'event-rule' : null);
-      if (requiredSupport && !supports(requiredSupport) &&
-          !(requiredSupport === 'event-rule' && supports('event-date'))) {
-        report(eventLabel, 'las fuentes vinculadas no respaldan ' + requiredSupport + '.');
+      const requiresDateEvidence = event.type !== 'legacy-unknown';
+      if (requiresDateEvidence && !supports('event-date') && !supports('event-rule')) {
+        report(eventLabel, 'las fuentes vinculadas no respaldan la fecha o regla del evento.');
       }
       if (event.type === 'liturgical' && event.rank && !supports('liturgical-rank')) {
         report(eventLabel, 'las fuentes vinculadas no respaldan el rango litúrgico.');
