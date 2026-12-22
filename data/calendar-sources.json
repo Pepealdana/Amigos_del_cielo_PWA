@@ -234,7 +234,7 @@
       "language": "es",
       "publishedAt": "2017-12-06",
       "accessedAt": "2026-12-22",
-      "evidenceType": "liturgical-calendar",
+      "evidenceType": "official-publication",
       "supports": [
         "event-date",
         "event-scope",
@@ -242,7 +242,7 @@
         "event-name"
       ],
       "status": "verified",
-      "notes": "La publicación de Comunicaciones La Serena identifica explícitamente el 26 de diciembre como 'Solemnidad Nuestra Señora del Rosario', y la describe como fiesta patronal de la Arquidiócesis. Es evidencia del rango en el calendario/celebración particular de La Serena, no del calendario universal. La programación de 2025 y 2026 confirma continuidad de la Fiesta Grande local, pero no reemplaza el calendario particular aprobado."
+      "notes": "Publicación de Comunicaciones de la Arquidiócesis de La Serena. El programa publicado identifica el 26 de diciembre como 'Solemnidad Nuestra Señora del Rosario' y la describe como fiesta patronal de la Arquidiócesis. Respalda el uso local del título y rango en ese programa; no es por sí mismo un decreto de promulgación de calendario particular ni evidencia del calendario universal."
     }
   ],
   "notes": "Fuentes piloto incorporadas por evidencia documental. 'verified' significa que el documento y los atributos indicados se han comprobado; no significa que todos los usos o ámbitos de una fecha estén automáticamente aprobados."
