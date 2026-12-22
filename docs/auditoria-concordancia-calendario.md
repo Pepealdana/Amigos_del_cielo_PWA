@@ -13,7 +13,7 @@ El validador compara, para cada registro publicado:
 
 ## Tratamiento de discrepancias
 
-- Un `id` distinto es un error estructural.
+- Un `id` distinto se registra como advertencia: puede ser un alias histórico y debe comprobarse antes de cambiar referencias.
 - Diferencias de nombre, campos ausentes o valores distintos en `feast` son advertencias editoriales.
 - Diferencias de `calendarEvents` son advertencias editoriales.
 - No se sincronizan archivos automáticamente ni se elige un lado como correcto.
