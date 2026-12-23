@@ -118,8 +118,9 @@ La evidencia consultada no permite inferir que el rango de Lima rija automática
 ## Auditoría territorial B2.9.5 — Chile (grupo 1, 2026-12-23)
 
 - **Beata Laura Vicuña:** 22 de enero, memoria libre en el Calendario Litúrgico propio de Chile.
+- **Santa Teresa de Jesús de los Andes:** 13 de julio, fiesta propia de Chile.
 - **San Alberto Hurtado:** 18 de agosto, memoria obligatoria en Chile. Se elimina el rango global del campo heredado y se conserva en el evento de ámbito particular chileno.
 - **Nuestra Señora del Carmen:** 16 de julio, solemnidad en todo Chile, respaldada por el decreto de la Santa Sede Prot. 454/08/L, de 6 de mayo de 2008, y por la edición 2024 del Calendario Litúrgico propio de Chile.
 - Se detectó una ficha institucional antigua de iglesia.cl que todavía presenta el 16 de julio como memoria y traslada la solemnidad al último domingo de septiembre. Se registra como fuente en revisión, no se vincula al calendario activo y no prevalece frente al decreto de 2008 y la edición 2024 aprobada por la CECh y confirmada por la Santa Sede.
-- Los tres eventos se limitan a Chile mediante scope particular; no se propagan sus rangos al calendario universal. Catálogo y contenido replican los mismos eventos y cada novena conserva un único selector programador.
+- Los cuatro eventos (incluido el registro previo de Nuestra Señora de Andacollo, de ámbito diocesano) se limitan a Chile mediante scope particular o diocesano; no se propagan sus rangos al calendario universal. Catálogo y contenido replican los mismos eventos y cada novena conserva un único selector programador.
 
