@@ -114,3 +114,12 @@ La evidencia consultada no permite inferir que el rango de Lima rija automática
 - **Señor de los Milagros de Buga:** se registra el evento devocional local del 14 de septiembre, sin rango litúrgico propio. La fecha coincide con la Exaltación de la Santa Cruz, celebración universal distinta; no se duplica ni se atribuye su rango a la devoción de Buga.
 - La documentación de las rogativas extraordinarias que se realizan cada siete años no se modela como recurrencia anual. La devoción mensual del día 14 tampoco se incorpora en esta fase porque el modelo actual no tiene una regla de recurrencia mensual.
 - Ambos eventos conservan exactamente un selector `schedulesNovena: true` y se replican sin diferencias entre catálogo y contenido.
+
+## Auditoría territorial B2.9.5 — Chile (grupo 1, 2026-12-23)
+
+- **Beata Laura Vicuña:** 22 de enero, memoria libre en el Calendario Litúrgico propio de Chile.
+- **San Alberto Hurtado:** 18 de agosto, memoria obligatoria en Chile. Se elimina el rango global del campo heredado y se conserva en el evento de ámbito particular chileno.
+- **Nuestra Señora del Carmen:** 16 de julio, solemnidad en todo Chile, respaldada por el decreto de la Santa Sede Prot. 454/08/L, de 6 de mayo de 2008, y por la edición 2024 del Calendario Litúrgico propio de Chile.
+- Se detectó una ficha institucional antigua de iglesia.cl que todavía presenta el 16 de julio como memoria y traslada la solemnidad al último domingo de septiembre. Se registra como fuente en revisión, no se vincula al calendario activo y no prevalece frente al decreto de 2008 y la edición 2024 aprobada por la CECh y confirmada por la Santa Sede.
+- Los tres eventos se limitan a Chile mediante scope particular; no se propagan sus rangos al calendario universal. Catálogo y contenido replican los mismos eventos y cada novena conserva un único selector programador.
+
