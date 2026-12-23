@@ -20,7 +20,7 @@ Comprobaciones directas sobre los cuatro catálogos:
 - No se encontraron fechas fijas imposibles en los campos numéricos del catálogo.
 - Seis registros usan una fecha móvil.
 - Tres registros declaran `calendarEvents`, con cuatro eventos en total.
-- Los rangos declarados se distribuyen así: Solemnidad 6; Fiesta 6; Memoria 75; Memoria obligatoria 3; Memoria opcional 3; Memoria facultativa 6; sin rango 17; y cuatro etiquetas que no son grados normalizados (`Memoria (Francia)`, `Memoria libre según calendario local`, `Devoción popular` y otra etiqueta contextual si se documenta en el registro).
+- Los rangos declarados se distribuyen así: Solemnidad 6; Fiesta 6; Memoria 75; Memoria obligatoria 3; Memoria opcional 3; Memoria facultativa 6; sin rango 17; y tres etiquetas no normalizadas (una aparición de `Memoria (Francia)`, una de `Memoria libre según calendario local` y una de `Devoción popular`).
 
 La integridad de la fecha no certifica su exactitud litúrgica. La ausencia de rango tampoco es un error técnico.
 
