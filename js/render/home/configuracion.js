@@ -3,6 +3,12 @@ function renderConfiguracion() {
     const temaActual = ["claro", "oscuro", "automatico"].includes(state.configuracion?.tema)
         ? state.configuracion.tema
         : "claro";
+    const paisesDisponibles = Array.isArray(state.catalogosV2?.paises)
+        ? state.catalogosV2.paises.slice().sort((a, b) => a.name.localeCompare(b.name, "es"))
+        : [];
+    const regionActual = paisesDisponibles.some(pais => pais.id === state.configuracion?.region)
+        ? state.configuracion.region
+        : (paisesDisponibles[0]?.id || "CO");
     return `
         <section class="page-shell settings-page">
             <header class="page-header">
@@ -41,6 +47,22 @@ function renderConfiguracion() {
                     <button class="appearance-option ${temaActual === "automatico" ? "active" : ""}" type="button" data-action="theme" data-theme="automatico" role="radio" aria-checked="${temaActual === "automatico" ? "true" : "false"}">
                         <span class="appearance-option-title">Automático</span><span class="appearance-option-description">Sigue la configuración del dispositivo.</span>
                     </button>
+                </div>
+            </section>
+
+            <section class="simple-panel settings-section settings-calendar-panel" aria-labelledby="settings-calendar-title">
+                <div class="settings-section-heading">
+                    <span class="settings-section-symbol" aria-hidden="true">⌖</span>
+                    <div><h3 id="settings-calendar-title">Calendario</h3><p>Adapta las celebraciones al país que deseas consultar.</p></div>
+                </div>
+                <div class="settings-control-group settings-region-group">
+                    <h4>País de referencia</h4>
+                    <p>Se priorizan los eventos con ámbito territorial documentado para este país. Las celebraciones universales y las que no especifican país se mantienen visibles.</p>
+                    <label for="settings-region">País</label>
+                    <select id="settings-region" class="settings-region-select" data-action="region" aria-describedby="settings-region-help">
+                        ${paisesDisponibles.map(pais => `<option value="${escaparHTML(pais.id)}" ${pais.id === regionActual ? "selected" : ""}>${escaparHTML(pais.bandera || "")} ${escaparHTML(pais.name)}</option>`).join("")}
+                    </select>
+                    <p class="settings-help" id="settings-region-help">Esta preferencia se guarda en este dispositivo y puedes cambiarla cuando quieras.</p>
                 </div>
             </section>
 
