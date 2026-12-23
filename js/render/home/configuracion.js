@@ -57,7 +57,7 @@ function renderConfiguracion() {
                 </div>
                 <div class="settings-control-group settings-region-group">
                     <h4>País de referencia</h4>
-                    <p>Se priorizan los eventos con ámbito territorial documentado para este país. Las celebraciones universales y las que no especifican país se mantienen visibles.</p>
+                    <p>Se muestran los eventos con ámbito territorial documentado para este país. Las celebraciones universales y las que no especifican país se mantienen visibles.</p>
                     <label for="settings-region">País</label>
                     <select id="settings-region" class="settings-region-select" data-action="region" aria-describedby="settings-region-help">
                         ${paisesDisponibles.map(pais => `<option value="${escaparHTML(pais.id)}" ${pais.id === regionActual ? "selected" : ""}>${escaparHTML(pais.bandera || "")} ${escaparHTML(pais.name)}</option>`).join("")}
