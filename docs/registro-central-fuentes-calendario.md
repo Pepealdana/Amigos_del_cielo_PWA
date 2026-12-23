@@ -140,3 +140,8 @@ La evidencia consultada no permite inferir que el rango de Lima rija automática
 - El rango se limita al ámbito particular de la Arquidiócesis de Guadalajara (MX); no se generaliza como rango nacional mexicano.
 - Se retira el rango heredado del campo global `feast.liturgicalRank` y se asocia exclusivamente al evento diocesano.
 - Catálogo y contenido replican exactamente el evento y mantienen un único selector `schedulesNovena: true`.
+
+
+### Nota de alcance — San José Sánchez del Río
+
+La revisión comparada de las agendas de Guadalajara detectó una precisión histórica que se conserva para evitar extrapolaciones: la edición 2021-2022 indicaba que la Memoria se celebraba únicamente donde se conservaban reliquias de su cuerpo; las ediciones 2023-2024 y 2025-2026 incluyen el 10 de febrero como Memoria alternativa a Santa Escolástica. Por ello, el registro de esta auditoría se basa en las ediciones posteriores y queda limitado al calendario particular de la Arquidiócesis de Guadalajara. No se presenta como rango nacional mexicano ni como celebración universal.
