@@ -11,9 +11,7 @@
     "day": 18,
     "month": 8,
     "text": "18 de agosto",
-    "liturgicalRank": "Memoria",
-    "movable": false,
-    "note": "La Iglesia celebra la memoria litúrgica de San Alberto Hurtado el 18 de agosto, aniversario de su muerte."
+    "movable": false
   },
   "novena": {
     "days": 9
@@ -433,6 +431,30 @@
         "confianza",
         "esperanza"
       ]
+    }
+  ],
+  "calendarEvents": [
+    {
+      "id": "san-alberto-hurtado-chile-august-18",
+      "type": "liturgical",
+      "label": "San Alberto Hurtado — celebración propia de Chile",
+      "dateRule": {
+        "type": "fixed",
+        "day": 18,
+        "month": 8
+      },
+      "scope": {
+        "type": "particular",
+        "country": "CL",
+        "region": "Chile",
+        "authority": "Conferencia Episcopal de Chile — Calendario Litúrgico propio"
+      },
+      "rank": "Memoria obligatoria",
+      "sourceIds": [
+        "cec-chile-own-calendar-2024"
+      ],
+      "displayInCalendar": true,
+      "schedulesNovena": true
     }
   ]
 }
