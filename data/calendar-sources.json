@@ -374,6 +374,50 @@
       ],
       "status": "verified",
       "notes": "El Arzobispado de Lima denomina expresamente solemnidad a la celebración del 28 de octubre en su jurisdicción. La fuente respalda ese uso particular y no permite extender el rango a todo el territorio peruano."
+    },
+    {
+      "id": "visit-bogota-divino-nino-santuario-patronal",
+      "title": "El Divino Niño del 20 de Julio: información sobre la fiesta patronal",
+      "publisher": "Visit Bogotá",
+      "authorityType": "civil-authority",
+      "scope": {
+        "type": "local",
+        "jurisdiction": "Santuario del Divino Niño Jesús del 20 de Julio, Bogotá, Colombia"
+      },
+      "url": "https://visitbogota.co/es/que-hacer-en-bogota/cultura/santuario-del-divino-nino-jesus-del-20-de-julio",
+      "language": "es",
+      "publishedAt": null,
+      "accessedAt": "2026-12-23",
+      "evidenceType": "official-publication",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "devotional-practice"
+      ],
+      "status": "verified",
+      "notes": "La fuente turística institucional de Bogotá identifica la fiesta patronal del Santuario del Divino Niño Jesús del 20 de Julio con el primer domingo de septiembre y distingue esa celebración del 20 de julio, nombre del barrio. Se usa solo para documentar la práctica devocional local; no acredita rango litúrgico."
+    },
+    {
+      "id": "cec-buga-devotion-september-14",
+      "title": "Historia de la advocación del Señor de los Milagros de Buga",
+      "publisher": "Conferencia Episcopal de Colombia",
+      "authorityType": "bishops-conference",
+      "scope": {
+        "type": "devotional",
+        "jurisdiction": "Devoción del Señor de los Milagros de Buga, Valle del Cauca, Colombia"
+      },
+      "url": "https://www.cec.org.co/sites/default/files/Notas-ACTUALIDAD-LIT%C3%9ARGICA-74.pdf",
+      "language": "es",
+      "publishedAt": null,
+      "accessedAt": "2026-12-23",
+      "evidenceType": "official-publication",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "devotional-practice"
+      ],
+      "status": "verified",
+      "notes": "La publicación de la Conferencia Episcopal documenta la advocación y su celebración vinculada al 14 de septiembre. El evento se registra como devocional local, sin rango litúrgico propio; no se confunde con la fiesta universal de la Exaltación de la Santa Cruz ni se extrapolan aquí las rogativas extraordinarias septenales."
     }
   ],
   "notes": "Fuentes piloto incorporadas por evidencia documental. 'verified' significa que el documento y los atributos indicados se han comprobado; no significa que todos los usos o ámbitos de una fecha estén automáticamente aprobados."
