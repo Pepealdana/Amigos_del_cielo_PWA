@@ -265,7 +265,16 @@ function validateCalendarMetadata(item, file) {
         '". No se modifica automáticamente.');
     }
   } else {
-    warnCalendar(file, 'sin liturgicalRank; requiere revisión de fuente y ámbito, no inferir rango.');
+    // El rango puede estar correctamente definido en un evento territorial
+    // aunque no exista un rango universal en el campo heredado feast.
+    const hasScopedLiturgicalRank = Array.isArray(item.calendarEvents) &&
+      item.calendarEvents.some(event =>
+        event && event.type === 'liturgical' &&
+        typeof event.rank === 'string' && event.rank.trim()
+      );
+    if (!hasScopedLiturgicalRank) {
+      warnCalendar(file, 'sin liturgicalRank; requiere revisión de fuente y ámbito, no inferir rango.');
+    }
   }
 
   if (item.calendarEvents === undefined) return;
