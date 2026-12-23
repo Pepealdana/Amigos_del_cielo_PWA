@@ -488,9 +488,9 @@
     },
     {
       "id": "holy-see-chile-carmen-solemnity-2008",
-      "title": "Decreto Prot. N.º 454/08/L: solemnidad de Nuestra Señora del Carmen en Chile",
-      "publisher": "Congregación para el Culto Divino y la Disciplina de los Sacramentos (decreto reproducido por el Obispado Castrense de Chile)",
-      "authorityType": "holy-see",
+      "title": "Historia y devoción a la Virgen del Carmen (referencia al decreto Prot. N.º 454/08/L)",
+      "publisher": "Obispado Castrense de Chile",
+      "authorityType": "diocese",
       "scope": {
         "type": "national",
         "jurisdiction": "Iglesia católica en Chile",
@@ -500,14 +500,14 @@
       "language": "es",
       "publishedAt": "2008-05-06",
       "accessedAt": "2026-12-23",
-      "evidenceType": "official-decree",
+      "evidenceType": "official-publication",
       "supports": [
         "event-date",
         "event-scope",
         "liturgical-rank"
       ],
       "status": "verified",
-      "notes": "El documento identifica el decreto Prot. 454/08/L, de 6 de mayo de 2008, por el que la Santa Sede concedió la solemnidad de Nuestra Señora del Carmen el 16 de julio en Chile. Corrobora el rango nacional."
+      "notes": "Publicación oficial del Obispado Castrense de Chile que identifica el decreto Prot. 454/08/L, de 6 de mayo de 2008, por el que la Santa Sede concedió la solemnidad de Nuestra Señora del Carmen el 16 de julio en Chile. Se usa como corroboración documental; el Calendario propio 2024 aprobado por la CECh y confirmado por la Santa Sede constituye la referencia principal del evento."
     },
     {
       "id": "cec-chile-own-calendar-legacy-entry-795",
