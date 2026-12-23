@@ -567,3 +567,37 @@ body[data-theme="dark"] .bottom-nav .bottom-nav-item[aria-current="page"]::befor
 .header:not(.adc-header-ready) #btn-menu.icon-button {
   transition:none!important;
 }
+
+
+/* Selector de país: control compacto, legible y coherente con ambos temas. */
+#view .settings-region-group>label{
+  display:block;
+  margin:0 0 .4rem;
+  color:#526b7f;
+  font-size:.88rem;
+  font-weight:650;
+}
+#view .settings-region-select{
+  display:block;
+  width:100%;
+  min-height:46px;
+  padding:.65rem .85rem;
+  border:1px solid rgba(73,112,143,.24);
+  border-radius:13px;
+  background:#f7fafc;
+  color:#2e4e68;
+  font:inherit;
+  line-height:1.35;
+}
+#view .settings-region-select:focus-visible{
+  outline:3px solid rgba(111,165,202,.55);
+  outline-offset:2px;
+}
+html[data-theme="oscuro"] #view .settings-region-group>label,
+body.dark #view .settings-region-group>label{color:#bfd0dd}
+html[data-theme="oscuro"] #view .settings-region-select,
+body.dark #view .settings-region-select{
+  background:#243c52;
+  border-color:#49647c;
+  color:#e0edf6;
+}
