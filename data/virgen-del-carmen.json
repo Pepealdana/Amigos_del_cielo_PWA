@@ -24,7 +24,6 @@
     "day": 16,
     "month": 7,
     "text": "16 de julio",
-    "liturgicalRank": "Memoria",
     "movable": false
   },
   "patronages": [
@@ -363,5 +362,30 @@
     "license": "CC BY-NC-SA 4.0",
     "updated": "2026-09-24",
     "textNote": "Las reflexiones, oraciones, intenciones y compromisos son textos originales de Amigos del Cielo. La información histórica y devocional se fundamenta en fuentes oficiales de la Iglesia. No se reproducen literalmente novenas externas."
-  }
+  },
+  "calendarEvents": [
+    {
+      "id": "virgen-del-carmen-chile-july-16",
+      "type": "liturgical",
+      "label": "Nuestra Señora del Carmen — solemnidad en Chile",
+      "dateRule": {
+        "type": "fixed",
+        "day": 16,
+        "month": 7
+      },
+      "scope": {
+        "type": "particular",
+        "country": "CL",
+        "region": "Chile",
+        "authority": "Conferencia Episcopal de Chile — Calendario Litúrgico propio"
+      },
+      "rank": "Solemnidad",
+      "sourceIds": [
+        "cec-chile-own-calendar-2024",
+        "holy-see-chile-carmen-solemnity-2008"
+      ],
+      "displayInCalendar": true,
+      "schedulesNovena": true
+    }
+  ]
 }
