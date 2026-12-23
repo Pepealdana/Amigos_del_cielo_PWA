@@ -1553,7 +1553,6 @@
         "day": 26,
         "month": 5,
         "text": "26 de mayo",
-        "liturgicalRank": "Memoria",
         "movable": false
       },
       "prayerStructure": {
@@ -1566,7 +1565,31 @@
           "ave-maria",
           "gloria"
         ]
-      }
+      },
+      "calendarEvents": [
+        {
+          "id": "santa-mariana-quito-may-26",
+          "type": "liturgical",
+          "label": "Santa Mariana de Jesús — fiesta en la Arquidiócesis de Quito",
+          "dateRule": {
+            "type": "fixed",
+            "day": 26,
+            "month": 5
+          },
+          "scope": {
+            "type": "diocesan",
+            "country": "EC",
+            "region": "Arquidiócesis de Quito",
+            "authority": "Arquidiócesis de Quito"
+          },
+          "rank": "Fiesta",
+          "sourceIds": [
+            "archdiocese-quito-santa-mariana-feast-2020"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": true
+        }
+      ]
     },
     {
       "id": "santo-toribio-de-mogrovejo",
