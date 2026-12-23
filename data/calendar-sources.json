@@ -577,6 +577,29 @@
       ],
       "status": "verified",
       "notes": "Las normas complementarias de la CEM, promulgadas por decreto fechado el 4 de julio de 1994, establecen en la norma sobre el canon 1246 §2 que el 12 de diciembre, Nuestra Señora de Guadalupe, es solemnidad de precepto en México."
+    },
+    {
+      "id": "archdiocese-quito-santa-mariana-feast-2020",
+      "title": "Comunicado arquidiocesano: fiesta de Santa Mariana de Jesús, 26 de mayo",
+      "publisher": "Arquidiócesis de Quito",
+      "authorityType": "diocese",
+      "scope": {
+        "type": "diocesan",
+        "jurisdiction": "Arquidiócesis de Quito",
+        "countryCode": "EC"
+      },
+      "url": "https://www.arquidiocesisdequito.com.ec/comunicacion/noticias/item/la-arquidiocesis-de-quito-esta-lista-para-volver-a-casa-con-responsabilidad.html",
+      "language": "es",
+      "publishedAt": null,
+      "accessedAt": "2026-12-23",
+      "evidenceType": "official-commemoration",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "liturgical-rank"
+      ],
+      "status": "verified",
+      "notes": "La Arquidiócesis de Quito identifica expresamente el 26 de mayo como la fiesta de Santa Mariana de Jesús, Azucena de Quito. La evidencia respalda el uso de Fiesta en el ámbito de Quito; no se extrapola al calendario nacional de Ecuador."
     }
   ],
   "notes": "Fuentes piloto incorporadas por evidencia documental. 'verified' significa que el documento y los atributos indicados se han comprobado; no significa que todos los usos o ámbitos de una fecha estén automáticamente aprobados."
