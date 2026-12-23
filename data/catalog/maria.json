@@ -1085,8 +1085,7 @@
         "text": "15 de septiembre",
         "day": 15,
         "month": 9,
-        "movable": false,
-        "liturgicalRank": "Memoria"
+        "movable": false
       },
       "prayerStructure": {
         "type": "standard-novena",
@@ -1098,7 +1097,53 @@
           "ave-maria",
           "gloria"
         ]
-      }
+      },
+      "calendarEvents": [
+        {
+          "id": "lajas-vigil-sep-15",
+          "type": "pastoral",
+          "label": "Vísperas de la solemnidad de Nuestra Señora del Rosario de Las Lajas",
+          "dateRule": {
+            "type": "fixed",
+            "day": 15,
+            "month": 9
+          },
+          "scope": {
+            "type": "local",
+            "country": "CO",
+            "region": "Santuario de Las Lajas",
+            "authority": "Santuario de Nuestra Señora del Rosario de Las Lajas"
+          },
+          "rank": null,
+          "sourceIds": [
+            "radio-ipiales-las-lajas-solemnity-2026-programme"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": true
+        },
+        {
+          "id": "lajas-patronal-solemnity-sep-16",
+          "type": "liturgical",
+          "label": "Solemnidad patronal de Nuestra Señora del Rosario de Las Lajas",
+          "dateRule": {
+            "type": "fixed",
+            "day": 16,
+            "month": 9
+          },
+          "scope": {
+            "type": "local",
+            "country": "CO",
+            "region": "Santuario de Las Lajas",
+            "authority": "Santuario de Nuestra Señora del Rosario de Las Lajas"
+          },
+          "rank": "Solemnidad",
+          "sourceIds": [
+            "radio-ipiales-las-lajas-solemnity-2026-programme"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": false
+        }
+      ]
     },
     {
       "id": "virgen-del-valle",
@@ -1241,8 +1286,7 @@
         "text": "26 de diciembre",
         "day": 26,
         "month": 12,
-        "movable": false,
-        "liturgicalRank": "Memoria"
+        "movable": false
       },
       "prayerStructure": {
         "type": "standard-novena",
@@ -1254,7 +1298,31 @@
           "ave-maria",
           "gloria"
         ]
-      }
+      },
+      "calendarEvents": [
+        {
+          "id": "andacollo-archdiocese-solemnity-dec-26",
+          "type": "liturgical",
+          "label": "Solemnidad de Nuestra Señora del Rosario de Andacollo",
+          "dateRule": {
+            "type": "fixed",
+            "day": 26,
+            "month": 12
+          },
+          "scope": {
+            "type": "diocesan",
+            "country": "CL",
+            "region": "Arquidiócesis de La Serena",
+            "authority": "Arquidiócesis de La Serena"
+          },
+          "rank": "Solemnidad",
+          "sourceIds": [
+            "archdiocese-la-serena-andacollo-solemnity-2017"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": true
+        }
+      ]
     },
     {
       "id": "nuestra-senora-de-covadonga",
