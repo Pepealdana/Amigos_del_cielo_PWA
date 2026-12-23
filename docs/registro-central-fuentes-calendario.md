@@ -79,3 +79,12 @@ La regla técnica usa `nth-weekday` con domingo = 0, segunda ocurrencia de mayo 
 ## Auditoría B2.7
 
 La revisión de cinco advocaciones marianas se documenta en `docs/auditoria-mariana-b27.md`. Se incorporan las fuentes en `data/calendar-sources.json`, manteniendo explícitos sus ámbitos y los límites de lo que respaldan.
+
+
+## Normalización B2.9.4 — rango, ámbito y devoción (2026-12-23)
+
+- **Santa Bernardita Soubirous:** se elimina `Memoria (Francia)` de `liturgicalRank`. La página institucional de la Iglesia en Francia respalda la conmemoración del 18 de febrero, pero no declara el grado litúrgico. Se registra como evento devocional de ámbito particular francés, con rango nulo. El Santuario de Lourdes documenta además el 16 de abril como aniversario de su muerte; esa fecha no sustituye la programación de la novena.
+- **San Roque:** se elimina `Memoria libre según calendario local` de `liturgicalRank`. La etiqueta mezclaba un grado con un ámbito indeterminado y no se dispone aquí de una fuente que permita adjudicar un rango concreto. Se conserva el 16 de agosto y la información territorial existente; la ausencia de rango queda deliberadamente explícita.
+- **La Purísima:** se elimina `Devoción popular` de `liturgicalRank` y se registra la celebración nicaragüense del 8 de diciembre como evento `devotional`, con rango nulo. La carta del Santo Padre de 2 de diciembre de 2024 respalda la práctica devocional y su contexto nicaragüense, no un grado litúrgico independiente. La solemnidad universal de la Inmaculada Concepción permanece en su ficha propia.
+
+Los eventos y sus `sourceIds` se replican en catálogo y contenido para conservar la paridad. Se mantiene exactamente un evento programador de novena por contenido publicado. No se asignan rangos a los 17 registros que carecen de ellos.
