@@ -623,6 +623,120 @@
       ],
       "status": "verified",
       "notes": "La agenda litúrgica diocesana registra el 10 de febrero a San José Sánchez del Río como Memoria, con celebración alternativa de Santa Escolástica. La clasificación se limita a la Arquidiócesis de Guadalajara y no se extrapola a todo México."
+    },
+    {
+      "id": "archdiocese-quito-el-quinche-november-21-2021",
+      "title": "Así se celebraron las fiestas en honor a la Virgen de El Quinche",
+      "publisher": "Arquidiócesis de Quito",
+      "authorityType": "diocese",
+      "scope": {
+        "type": "diocesan",
+        "jurisdiction": "Arquidiócesis de Quito",
+        "countryCode": "EC"
+      },
+      "url": "https://www.arquidiocesisdequito.com.ec/comunicacion/noticias/item/asi-se-celebraron-las-fiestas-en-honor-a-la-virgen-de-el-quinche.html",
+      "language": "es",
+      "publishedAt": "2021-11-22",
+      "accessedAt": "2026-12-23",
+      "evidenceType": "official-commemoration",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "devotional-practice"
+      ],
+      "status": "verified",
+      "notes": "La Arquidiócesis de Quito documenta la Misa de fiesta del 21 de noviembre en honor a Nuestra Señora de la Presentación de El Quinche y la identifica como patrona de la Arquidiócesis. Respalda fecha, ámbito y práctica celebrativa; no declara un rango litúrgico técnico."
+    },
+    {
+      "id": "archdiocese-quito-el-quinche-homily-2023",
+      "title": "Homilía en la Fiesta de Nuestra Señora de la Presentación de El Quinche",
+      "publisher": "Arquidiócesis de Quito",
+      "authorityType": "diocese",
+      "scope": {
+        "type": "diocesan",
+        "jurisdiction": "Arquidiócesis de Quito",
+        "countryCode": "EC"
+      },
+      "url": "https://www.arquidiocesisdequito.com.ec/images/BOLET%C3%8DN_ECLESI%C3%81STICO_2023_-_ARQUIDI%C3%93CESIS_DE_QUITO_-.pdf#page=248",
+      "language": "es",
+      "publishedAt": "2023-11-21",
+      "accessedAt": "2026-12-23",
+      "evidenceType": "official-publication",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "devotional-practice"
+      ],
+      "status": "verified",
+      "notes": "El Boletín Eclesiástico 2023 de la Arquidiócesis publica la homilía titulada 'Fiesta de Nuestra Señora de la Presentación de El Quinche', fechada en El Quinche el 21 de noviembre de 2023. Confirma el uso celebrativo y la fecha en Quito, sin asignar rango técnico."
+    },
+    {
+      "id": "diocese-loja-el-cisne-august-15-devotional-practice",
+      "title": "Romería de la Virgen de El Cisne",
+      "publisher": "Diócesis de Loja",
+      "authorityType": "diocese",
+      "scope": {
+        "type": "devotional",
+        "jurisdiction": "Devoción a Nuestra Señora de El Cisne, provincia de Loja, Ecuador",
+        "countryCode": "EC"
+      },
+      "url": "https://diocesisdeloja.org/romeria-de-la-virgen-de-el-cisne-se-desarrollara-del-23-al-26-de-agosto/",
+      "language": "es",
+      "publishedAt": "2023-11-28",
+      "accessedAt": "2026-12-23",
+      "evidenceType": "devotional-reference",
+      "supports": [
+        "event-date",
+        "devotional-practice"
+      ],
+      "status": "verified",
+      "notes": "La Diócesis documenta que un devoto concreto espera cada 15 de agosto para venerar a la Virgen. Esto respalda la existencia de práctica devocional en esa fecha, no una fiesta litúrgica general ni un rango."
+    },
+    {
+      "id": "diocese-loja-el-cisne-annual-pilgrimage-august-17",
+      "title": "Romería de la Virgen de El Cisne",
+      "publisher": "Diócesis de Loja",
+      "authorityType": "diocese",
+      "scope": {
+        "type": "diocesan",
+        "jurisdiction": "Diócesis de Loja, Ecuador",
+        "countryCode": "EC"
+      },
+      "url": "https://diocesisdeloja.org/romeria-de-la-virgen-de-el-cisne-se-desarrollara-del-23-al-26-de-agosto/",
+      "language": "es",
+      "publishedAt": "2023-11-28",
+      "accessedAt": "2026-12-23",
+      "evidenceType": "official-publication",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "devotional-practice"
+      ],
+      "status": "verified",
+      "notes": "La Diócesis de Loja afirma que cada 17 de agosto comienza la peregrinación de la imagen desde El Cisne hacia Loja. Se registra como evento devocional diocesano, sin rango litúrgico."
+    },
+    {
+      "id": "diocese-loja-el-cisne-anniversary-october-12-2024",
+      "title": "430 años bajo la protección de la Virgen de El Cisne",
+      "publisher": "Diócesis de Loja",
+      "authorityType": "diocese",
+      "scope": {
+        "type": "diocesan",
+        "jurisdiction": "Diócesis de Loja, Ecuador",
+        "countryCode": "EC"
+      },
+      "url": "https://diocesisdeloja.org/430-anos-bajo-la-proteccion-de-la-virgen-de-el-cisne/",
+      "language": "es",
+      "publishedAt": "2024-10-14",
+      "accessedAt": "2026-12-23",
+      "evidenceType": "official-commemoration",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "devotional-practice"
+      ],
+      "status": "verified",
+      "notes": "La Diócesis de Loja documenta la celebración diocesana del aniversario de la aparición el 12 de octubre, indicando que ocurrió en 1594. Respalda la conmemoración histórica y devocional, no un rango litúrgico técnico."
     }
   ],
   "notes": "Fuentes piloto incorporadas por evidencia documental. 'verified' significa que el documento y los atributos indicados se han comprobado; no significa que todos los usos o ámbitos de una fecha estén automáticamente aprobados."

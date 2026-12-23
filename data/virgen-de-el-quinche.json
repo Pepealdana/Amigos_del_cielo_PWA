@@ -336,5 +336,30 @@
     "Ministerio de Relaciones Exteriores y Movilidad Humana del Ecuador, celebración de la fiesta de Nuestra Señora de la Presentación del Quinche, 3 de diciembre de 2015."
   ],
   "status": "published",
-  "category": "María"
+  "category": "María",
+  "calendarEvents": [
+    {
+      "id": "el-quinche-quito-november-21",
+      "type": "devotional",
+      "label": "Celebración de Nuestra Señora de la Presentación de El Quinche",
+      "dateRule": {
+        "type": "fixed",
+        "day": 21,
+        "month": 11
+      },
+      "scope": {
+        "type": "diocesan",
+        "country": "EC",
+        "region": "Arquidiócesis de Quito",
+        "authority": "Arquidiócesis de Quito"
+      },
+      "rank": null,
+      "sourceIds": [
+        "archdiocese-quito-el-quinche-november-21-2021",
+        "archdiocese-quito-el-quinche-homily-2023"
+      ],
+      "displayInCalendar": true,
+      "schedulesNovena": true
+    }
+  ]
 }

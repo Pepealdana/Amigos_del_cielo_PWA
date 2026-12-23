@@ -478,8 +478,7 @@
         "text": "21 de noviembre",
         "day": 21,
         "month": 11,
-        "movable": false,
-        "liturgicalRank": "Memoria"
+        "movable": false
       },
       "prayerStructure": {
         "type": "standard-novena",
@@ -491,7 +490,32 @@
           "ave-maria",
           "gloria"
         ]
-      }
+      },
+      "calendarEvents": [
+        {
+          "id": "el-quinche-quito-november-21",
+          "type": "devotional",
+          "label": "Celebración de Nuestra Señora de la Presentación de El Quinche",
+          "dateRule": {
+            "type": "fixed",
+            "day": 21,
+            "month": 11
+          },
+          "scope": {
+            "type": "diocesan",
+            "country": "EC",
+            "region": "Arquidiócesis de Quito",
+            "authority": "Arquidiócesis de Quito"
+          },
+          "rank": null,
+          "sourceIds": [
+            "archdiocese-quito-el-quinche-november-21-2021",
+            "archdiocese-quito-el-quinche-homily-2023"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": true
+        }
+      ]
     },
     {
       "id": "virgen-de-caacupe",
@@ -1339,8 +1363,7 @@
         "text": "15 de agosto",
         "day": 15,
         "month": 8,
-        "movable": false,
-        "liturgicalRank": "Memoria"
+        "movable": false
       },
       "prayerStructure": {
         "type": "standard-novena",
@@ -1352,7 +1375,75 @@
           "ave-maria",
           "gloria"
         ]
-      }
+      },
+      "calendarEvents": [
+        {
+          "id": "el-cisne-devotional-august-15",
+          "type": "devotional",
+          "label": "Práctica devocional de Nuestra Señora de El Cisne",
+          "dateRule": {
+            "type": "fixed",
+            "day": 15,
+            "month": 8
+          },
+          "scope": {
+            "type": "devotional",
+            "country": "EC",
+            "region": "Provincia de Loja",
+            "authority": "Tradición devocional documentada por la Diócesis de Loja"
+          },
+          "rank": null,
+          "sourceIds": [
+            "diocese-loja-el-cisne-august-15-devotional-practice"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": true
+        },
+        {
+          "id": "el-cisne-pilgrimage-august-17",
+          "type": "devotional",
+          "label": "Inicio de la romería de Nuestra Señora de El Cisne",
+          "dateRule": {
+            "type": "fixed",
+            "day": 17,
+            "month": 8
+          },
+          "scope": {
+            "type": "diocesan",
+            "country": "EC",
+            "region": "Diócesis de Loja",
+            "authority": "Diócesis de Loja"
+          },
+          "rank": null,
+          "sourceIds": [
+            "diocese-loja-el-cisne-annual-pilgrimage-august-17"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": false
+        },
+        {
+          "id": "el-cisne-apparition-anniversary-october-12",
+          "type": "devotional",
+          "label": "Aniversario de la aparición de Nuestra Señora de El Cisne",
+          "dateRule": {
+            "type": "fixed",
+            "day": 12,
+            "month": 10
+          },
+          "scope": {
+            "type": "diocesan",
+            "country": "EC",
+            "region": "Diócesis de Loja",
+            "authority": "Diócesis de Loja"
+          },
+          "rank": null,
+          "sourceIds": [
+            "diocese-loja-el-cisne-anniversary-october-12-2024"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": false
+        }
+      ]
     },
     {
       "id": "virgen-de-andacollo",
