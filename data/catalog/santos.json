@@ -1654,8 +1654,7 @@
         "day": 13,
         "month": 7,
         "text": "13 de julio",
-        "movable": false,
-        "liturgicalRank": "Fiesta"
+        "movable": false
       },
       "prayerStructure": {
         "type": "standard-novena",
@@ -1667,7 +1666,31 @@
           "ave-maria",
           "gloria"
         ]
-      }
+      },
+      "calendarEvents": [
+        {
+          "id": "santa-teresa-de-los-andes-chile-july-13",
+          "type": "liturgical",
+          "label": "Santa Teresa de Jesús de los Andes — fiesta en Chile",
+          "dateRule": {
+            "type": "fixed",
+            "day": 13,
+            "month": 7
+          },
+          "scope": {
+            "type": "particular",
+            "country": "CL",
+            "region": "Chile",
+            "authority": "Conferencia Episcopal de Chile — Calendario Litúrgico propio"
+          },
+          "rank": "Fiesta",
+          "sourceIds": [
+            "cec-chile-own-calendar-2024"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": true
+        }
+      ]
     },
     {
       "id": "san-alberto-hurtado",
