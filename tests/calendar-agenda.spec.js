@@ -89,6 +89,7 @@ test("Biblioteca presenta la celebración del día desde cualquier categoría y 
 test("el país configurado filtra eventos de otros territorios y conserva los universales", async ({ page }) => {
     await page.goto("/?ruta=biblioteca");
     const result = await page.evaluate(() => {
+        state.configuracion.region = "CO";
         const catalogo = [
             { id: "evento-co", name: "Evento Colombia", status: "published", calendarEvents: [{ id: "evento-co-25", type: "liturgical", label: "Celebración Colombia", dateRule: { type: "fixed", day: 25, month: 12 }, scope: { type: "diocesan", country: "CO", region: "Diócesis de Colombia" }, rank: "Fiesta", displayInCalendar: true }] },
             { id: "evento-mx", name: "Evento México", status: "published", calendarEvents: [{ id: "evento-mx-25", type: "liturgical", label: "Celebración México", dateRule: { type: "fixed", day: 25, month: 12 }, scope: { type: "diocesan", country: "MX", region: "Diócesis de México" }, rank: "Solemnidad", displayInCalendar: true }] },
@@ -111,6 +112,15 @@ test("Configuración guarda el país de referencia y lo recupera al recargar", a
     await expect(selector).toHaveValue("CO");
     await selector.selectOption("MX");
     await expect.poll(() => page.evaluate(() => state.configuracion.region)).toBe("MX");
+    const visibles = await page.evaluate(() => {
+        const catalogo = [
+            { id: "co", name: "Evento Colombia", status: "published", calendarEvents: [{ id: "co-25", type: "liturgical", label: "Celebración Colombia", dateRule: { type: "fixed", day: 25, month: 12 }, scope: { type: "diocesan", country: "CO", region: "Diócesis de Colombia" }, rank: "Fiesta", displayInCalendar: true }] },
+            { id: "mx", name: "Evento México", status: "published", calendarEvents: [{ id: "mx-25", type: "liturgical", label: "Celebración México", dateRule: { type: "fixed", day: 25, month: 12 }, scope: { type: "diocesan", country: "MX", region: "Diócesis de México" }, rank: "Solemnidad", displayInCalendar: true }] },
+            { id: "universal", name: "Evento universal", status: "published", calendarEvents: [{ id: "universal-25", type: "liturgical", label: "Celebración universal", dateRule: { type: "fixed", day: 25, month: 12 }, scope: { type: "universal" }, rank: "Solemnidad", displayInCalendar: true }] }
+        ];
+        return obtenerCelebracionesDelDia(catalogo, new Date(2026, 11, 25)).map(item => item.id);
+    });
+    expect(visibles).toEqual(["mx", "universal"]);
     await page.reload();
     await expect(page.locator("#settings-region")).toHaveValue("MX");
 });
