@@ -253,8 +253,7 @@
         "text": "9 de julio",
         "day": 9,
         "month": 7,
-        "movable": false,
-        "liturgicalRank": "Fiesta"
+        "movable": false
       },
       "prayerStructure": {
         "type": "standard-novena",
@@ -266,7 +265,31 @@
           "ave-maria",
           "gloria"
         ]
-      }
+      },
+      "calendarEvents": [
+        {
+          "id": "chiquinquira-colombia-july-9",
+          "type": "liturgical",
+          "label": "Fiesta de Nuestra Señora del Rosario de Chiquinquirá, patrona de Colombia",
+          "dateRule": {
+            "type": "fixed",
+            "day": 9,
+            "month": 7
+          },
+          "scope": {
+            "type": "particular",
+            "country": "CO",
+            "region": "Colombia",
+            "authority": "Conferencia Episcopal de Colombia"
+          },
+          "rank": "Fiesta",
+          "sourceIds": [
+            "cec-colombia-own-calendar-2023"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": true
+        }
+      ]
     },
     {
       "id": "virgen-de-coromoto",

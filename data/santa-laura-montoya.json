@@ -24,7 +24,6 @@
     "day": 21,
     "month": 10,
     "text": "21 de octubre",
-    "liturgicalRank": "Memoria obligatoria",
     "movable": false
   },
   "patronages": [
@@ -463,5 +462,28 @@
     "license": "CC BY-NC-SA 4.0",
     "updated": "2026-09-24"
   },
-  "liturgicalRank": "Memoria obligatoria"
+  "calendarEvents": [
+    {
+      "id": "santa-laura-montoya-colombia-october-21",
+      "type": "liturgical",
+      "label": "Memoria obligatoria de Santa Laura Montoya en Colombia",
+      "dateRule": {
+        "type": "fixed",
+        "day": 21,
+        "month": 10
+      },
+      "scope": {
+        "type": "particular",
+        "country": "CO",
+        "region": "Colombia",
+        "authority": "Conferencia Episcopal de Colombia"
+      },
+      "rank": "Memoria obligatoria",
+      "sourceIds": [
+        "cec-colombia-own-calendar-2023"
+      ],
+      "displayInCalendar": true,
+      "schedulesNovena": true
+    }
+  ]
 }

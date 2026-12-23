@@ -374,6 +374,28 @@
       ],
       "status": "verified",
       "notes": "El Arzobispado de Lima denomina expresamente solemnidad a la celebración del 28 de octubre en su jurisdicción. La fuente respalda ese uso particular y no permite extender el rango a todo el territorio peruano."
+    },
+    {
+      "id": "cec-colombia-own-calendar-2023",
+      "title": "Nueva edición del Calendario Litúrgico Propio de Colombia",
+      "publisher": "Conferencia Episcopal de Colombia",
+      "authorityType": "bishops-conference",
+      "scope": {
+        "type": "national",
+        "jurisdiction": "Calendario Litúrgico Propio de Colombia"
+      },
+      "url": "https://www.cec.org.co/index.php/sistema-informativo/mar-adentro-blog/nueva-edicion-del-calendario-liturgico-propio-de-colombia",
+      "language": "es",
+      "publishedAt": "2023-11-30",
+      "accessedAt": "2026-12-23",
+      "evidenceType": "pastoral-document",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "liturgical-rank"
+      ],
+      "status": "verified",
+      "notes": "La Conferencia Episcopal de Colombia describe la segunda edición del Calendario Propio, aprobada por el Episcopado y confirmada por la Santa Sede. Enumera la fiesta de Nuestra Señora del Rosario de Chiquinquirá el 9 de julio, la memoria obligatoria de San Pedro Claver el 9 de septiembre y la memoria obligatoria de Santa Laura Montoya el 21 de octubre. Respalda fecha, ámbito nacional y rango de estas tres celebraciones."
     }
   ],
   "notes": "Fuentes piloto incorporadas por evidencia documental. 'verified' significa que el documento y los atributos indicados se han comprobado; no significa que todos los usos o ámbitos de una fecha estén automáticamente aprobados."

@@ -98,3 +98,12 @@ Los eventos y sus `sourceIds` se replican en catálogo y contenido para conserva
 - Se replica exactamente el mismo arreglo `calendarEvents` en catálogo y contenido.
 
 La evidencia consultada no permite inferir que el rango de Lima rija automáticamente en todas las diócesis del Perú. Las celebraciones de otras jurisdicciones quedan pendientes de documentación particular.
+
+
+## Auditoría territorial B2.9.5 — Colombia (grupo 1, 2026-12-23)
+
+- **San Pedro Claver:** 9 de septiembre, memoria obligatoria en el Calendario Litúrgico Propio de Colombia.
+- **Santa Laura Montoya:** 21 de octubre, memoria obligatoria en Colombia. No se eleva a fiesta nacional: la fuente explica que la solicitud de ese grado no fue aprobada.
+- **Nuestra Señora del Rosario de Chiquinquirá:** 9 de julio, fiesta y patrona de Colombia.
+- Se registra una fuente primaria de la Conferencia Episcopal de Colombia, cuyo artículo explica la aprobación del calendario propio por el Episcopado y su confirmación por la Santa Sede.
+- Los rangos se retiran de `feast` global y quedan asociados exclusivamente a eventos `particular` de Colombia. Catálogo y contenido replican los mismos eventos; cada uno conserva un único evento programador de novena.
