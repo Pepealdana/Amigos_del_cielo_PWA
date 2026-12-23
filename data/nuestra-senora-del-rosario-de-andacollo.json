@@ -289,5 +289,29 @@
     "Iglesia de La Serena, Fiesta Grande de Andacollo 2025 y conmemoración de los 350 años de la llegada de la imagen en 2026."
   ],
   "status": "published",
-  "category": "María"
+  "category": "María",
+  "calendarEvents": [
+    {
+      "id": "andacollo-archdiocese-solemnity-dec-26",
+      "type": "liturgical",
+      "label": "Solemnidad de Nuestra Señora del Rosario de Andacollo",
+      "dateRule": {
+        "type": "fixed",
+        "day": 26,
+        "month": 12
+      },
+      "scope": {
+        "type": "diocesan",
+        "country": "CL",
+        "region": "Arquidiócesis de La Serena",
+        "authority": "Arquidiócesis de La Serena"
+      },
+      "rank": "Solemnidad",
+      "sourceIds": [
+        "archdiocese-la-serena-andacollo-solemnity-2017"
+      ],
+      "displayInCalendar": true,
+      "schedulesNovena": true
+    }
+  ]
 }
