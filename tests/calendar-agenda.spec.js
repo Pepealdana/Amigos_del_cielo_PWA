@@ -35,3 +35,53 @@ test("las celebraciones abren una novena solo cuando el contenido tiene una disp
         { action: "open-novena", label: "Ver novena" }
     ]);
 });
+
+test("Biblioteca presenta la celebración del día desde cualquier categoría y muestra su ámbito", async ({ page }) => {
+    await page.clock.install({ time: new Date("2026-12-25T12:00:00") });
+    await page.goto("/?ruta=biblioteca");
+    await page.evaluate(() => {
+        state.catalogo = [
+            {
+                id: "devocion-dia-prueba",
+                name: "Devoción de prueba",
+                category: "devociones",
+                status: "published",
+                calendarEvents: [{
+                    id: "devocion-prueba-25-diciembre",
+                    type: "devotional",
+                    label: "Devoción del día de prueba",
+                    dateRule: { type: "fixed", day: 25, month: 12 },
+                    scope: { type: "universal" },
+                    rank: null,
+                    displayInCalendar: true,
+                    schedulesNovena: false
+                }]
+            },
+            {
+                id: "advocacion-dia-prueba",
+                name: "Advocación de prueba",
+                category: "maria",
+                status: "published",
+                calendarEvents: [{
+                    id: "advocacion-prueba-25-diciembre",
+                    type: "liturgical",
+                    label: "Solemnidad de prueba",
+                    dateRule: { type: "fixed", day: 25, month: 12 },
+                    scope: { type: "diocesan", country: "CO", region: "Diócesis de Prueba" },
+                    rank: "Solemnidad",
+                    displayInCalendar: true,
+                    schedulesNovena: false
+                }]
+            }
+        ];
+        document.getElementById("view").innerHTML = renderBiblioteca();
+    });
+    const card = page.locator(".library-today-card");
+    await expect(page.locator("#library-today-title")).toHaveText("La celebración de hoy");
+    await expect(card).toContainText("Celebración del día · Celebración litúrgica");
+    await expect(card.locator("h4")).toHaveText("Solemnidad de prueba");
+    await expect(card).toContainText("Rango: Solemnidad");
+    await expect(card).toContainText("Ámbito: Diócesis de Prueba");
+    await expect(card.locator("button")).toHaveAttribute("data-action", "open-profile");
+    await expect(card.locator("button")).toHaveText("Conocer");
+});
