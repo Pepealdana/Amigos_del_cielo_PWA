@@ -124,3 +124,11 @@ La evidencia consultada no permite inferir que el rango de Lima rija automática
 - Se detectó una ficha institucional de iglesia.cl consultada que todavía presenta el 16 de julio como memoria y traslada la solemnidad al último domingo de septiembre. Se registra como fuente en revisión, no se vincula al calendario activo y no prevalece frente al decreto de 2008 y la edición 2024 aprobada por la CECh y confirmada por la Santa Sede.
 - Los cuatro nuevos eventos se limitan a Chile mediante scope particular y no propagan sus rangos al calendario universal. Además, se conserva el evento diocesano ya existente de Nuestra Señora de Andacollo. Catálogo y contenido replican los mismos eventos y cada novena conserva un único selector programador.
 
+
+## Auditoría territorial B2.9.5 — México (grupo 1, 2026-12-23)
+
+- **Nuestra Señora de Guadalupe:** 12 de diciembre, solemnidad de precepto en México según las normas complementarias de la CEM sobre el canon 1246 §2. Se conserva el evento americano de rango Fiesta, pero se desactiva su selector de novena para que el evento nacional mexicano sea el único que programe la novena.
+- **San Juan Diego:** 9 de diciembre, Memoria en el Calendario Litúrgico-Pastoral 2023-2024 elaborado, revisado y aprobado por la Comisión Episcopal para la Pastoral Litúrgica de México.
+- Los rangos se retiran de los campos globales heredados y se asocian a eventos particulares de México (MX), sin propagarlos al calendario universal.
+- Catálogo y contenido replican exactamente los eventos; cada novena conserva un único selector `schedulesNovena: true`.
+- No se modifica todavía el rango de San José Sánchez del Río: la edición nacional consultada no contiene una entrada para él y la evidencia encontrada no basta para adjudicar un rango nacional.

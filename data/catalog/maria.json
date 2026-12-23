@@ -28,8 +28,7 @@
         "text": "12 de diciembre",
         "day": 12,
         "month": 12,
-        "movable": false,
-        "liturgicalRank": "Fiesta"
+        "movable": false
       },
       "image": "assets/images/santos/virgen_de_guadalupe.webp",
       "prayerStructure": {
@@ -61,6 +60,29 @@
           "rank": "Fiesta",
           "sourceIds": [
             "holy-see-guadalupe-americas-1999-decree"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": false
+        },
+        {
+          "id": "virgen-de-guadalupe-mexico-december-12",
+          "type": "liturgical",
+          "label": "Nuestra Señora de Guadalupe — solemnidad en México",
+          "dateRule": {
+            "type": "fixed",
+            "day": 12,
+            "month": 12
+          },
+          "scope": {
+            "type": "particular",
+            "country": "MX",
+            "region": "México",
+            "authority": "Conferencia del Episcopado Mexicano"
+          },
+          "rank": "Solemnidad",
+          "sourceIds": [
+            "cem-mexico-liturgical-pastoral-calendar-2023-2024",
+            "cem-mexico-complementary-norms-1246-1994"
           ],
           "displayInCalendar": true,
           "schedulesNovena": true
