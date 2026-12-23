@@ -59,7 +59,7 @@ Esta primera revisión es estructural y de comportamiento del código. No certif
 - [ ] Validar fechas duplicadas sin eliminar celebraciones legítimas.
 
 ### B3. Calendario en la aplicación
-- [ ] Mejorar «Santo del día».
+- [x] Mejorar «Santo del día».
 - [x] Incorporar próximas celebraciones.
 - [x] Permitir abrir la ficha del santo, beato, advocación o devoción.
 - [ ] Considerar el país configurado por el usuario cuando existan datos fiables.
@@ -144,7 +144,7 @@ Este horizonte es una propuesta de planificación; las versiones posteriores se 
 - La ventana inicial es de 30 días; las fechas móviles se resuelven mediante el adaptador común de eventos.
 - La implementación queda pendiente de validación E2E y revisión visual antes de integrar.
 
-### Avance B3 — celebración del día
+### Avance B3 — celebración del día (4/5 entregables, 80%)
 - Biblioteca resuelve la celebración del día sobre los cuatro catálogos, no solo sobre santos.
 - La prioridad litúrgica utiliza el rango del evento normalizado cuando existe.
 - La ficha muestra tipo de celebración, rango documentado y ámbito disponible.
