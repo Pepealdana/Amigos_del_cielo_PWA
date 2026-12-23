@@ -132,3 +132,11 @@ La evidencia consultada no permite inferir que el rango de Lima rija automática
 - Los rangos se retiran de los campos globales heredados y se asocian a eventos particulares de México (MX), sin propagarlos al calendario universal.
 - Catálogo y contenido replican exactamente los eventos; cada novena conserva un único selector `schedulesNovena: true`.
 - No se modifica todavía el rango de San José Sánchez del Río: la edición nacional consultada no contiene una entrada para él y la evidencia encontrada no basta para adjudicar un rango nacional.
+
+## Auditoría territorial B2.9.5 — Ecuador (grupo 1, 2026-12-23)
+
+- **Santa Mariana de Jesús:** 26 de mayo, Fiesta según comunicado oficial de la Arquidiócesis de Quito. El evento se limita al ámbito diocesano de Quito; no se atribuye rango nacional sin calendario propio ecuatoriano oficial que lo confirme.
+- Se retira el rango heredado de `feast.liturgicalRank` y se conserva como rango del evento particular diocesano, respaldado por la fuente registrada.
+- Catálogo y contenido replican el mismo evento y conservan un único selector `schedulesNovena: true`.
+- **Nuestra Señora de El Quinche:** se conserva en revisión. La fecha del 21 de noviembre aparece en fuentes devocionales, pero falta una fuente eclesiástica primaria consultada que determine el rango y el alcance litúrgico; no se crea evento tipado todavía.
+- **Nuestra Señora de El Cisne:** se conserva en revisión. La Diócesis de Loja documenta la devoción y la romería de agosto, pero no se atribuye un rango litúrgico ni se confunde la fecha devocional con la solemnidad universal de la Asunción.
