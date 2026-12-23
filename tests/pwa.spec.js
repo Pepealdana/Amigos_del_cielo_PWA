@@ -1721,7 +1721,7 @@ test.describe("Biblioteca: seguimiento de novenas y próximas celebraciones", ()
         await expect(upcoming.first()).toBeVisible();
         await expect(page.locator("#library-next-title")).toHaveText("Próximas celebraciones");
         await expect(upcoming.filter({ hasText: "Nuestra Señora de Andacollo" })).toContainText("La novena comienza mañana");
-        await expect(upcoming.filter({ hasText: "Nuestra Señora de Andacollo" })).toContainText("Celebración: 26 de diciembre");
+        await expect(upcoming.filter({ hasText: "Nuestra Señora de Andacollo" })).toContainText("Celebración: Solemnidad de Nuestra Señora del Rosario de Andacollo · 26 de diciembre");
         await expect(upcoming.filter({ hasText: "Nuestra Señora de Andacollo" }).locator(".library-upcoming-button")).toHaveText("Iniciar contenido");
         await expect(upcoming.filter({ hasText: "Nuestra Señora de Andacollo" }).locator(".library-upcoming-image")).toBeVisible();
         await expect(upcoming.filter({ hasText: "Nuestra Señora de Andacollo" }).locator(".library-upcoming-image")).toHaveAttribute("src", /assets/);
