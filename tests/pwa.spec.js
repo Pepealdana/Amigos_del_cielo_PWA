@@ -2280,3 +2280,88 @@ test.describe("Búsqueda global respeta visibilidad de calendario", () => {
         });
     });
 });
+
+test.describe("Calendario móvil — matriz multianual B2.9.3", () => {
+    test("resuelve las seis reglas móviles de 2024 a 2030 sin desplazamientos", async ({ page }) => {
+        await page.goto("/");
+        const result = await page.evaluate(() => {
+            const casos = {
+                desamparados: { movable: true, text: "Segundo domingo de mayo" },
+                rocio: { movable: true, type: "lunes-pentecostes", text: "Lunes de Pentecostés" },
+                divinaMisericordia: { movable: true, text: "II Domingo de Pascua — Domingo de la Divina Misericordia" },
+                espirituSanto: { movable: true, text: "Domingo de Pentecostés" },
+                sagradoCorazon: { movable: true, text: "Solemnidad del Sagrado Corazón de Jesús — viernes después de la Solemnidad del Corpus Christi" },
+                divinoNino: { movable: true, text: "Fiesta del Divino Niño Jesús en el Santuario del 20 de Julio — primer domingo de septiembre" }
+            };
+            const resultado = {};
+            for (let anio = 2024; anio <= 2030; anio += 1) {
+                resultado[anio] = Object.fromEntries(
+                    Object.entries(casos).map(([id, feast]) => [
+                        id,
+                        formatearFechaISO(obtenerFechaFestividad(feast, anio))
+                    ])
+                );
+            }
+            return resultado;
+        });
+
+        expect(result).toEqual({
+            "2024": {
+                desamparados: "2024-05-12",
+                rocio: "2024-05-20",
+                divinaMisericordia: "2024-04-07",
+                espirituSanto: "2024-05-19",
+                sagradoCorazon: "2024-06-07",
+                divinoNino: "2024-09-01"
+            },
+            "2025": {
+                desamparados: "2025-05-11",
+                rocio: "2025-06-09",
+                divinaMisericordia: "2025-04-27",
+                espirituSanto: "2025-06-08",
+                sagradoCorazon: "2025-06-27",
+                divinoNino: "2025-09-07"
+            },
+            "2026": {
+                desamparados: "2026-05-10",
+                rocio: "2026-05-25",
+                divinaMisericordia: "2026-04-12",
+                espirituSanto: "2026-05-24",
+                sagradoCorazon: "2026-06-12",
+                divinoNino: "2026-09-06"
+            },
+            "2027": {
+                desamparados: "2027-05-09",
+                rocio: "2027-05-17",
+                divinaMisericordia: "2027-04-04",
+                espirituSanto: "2027-05-16",
+                sagradoCorazon: "2027-06-04",
+                divinoNino: "2027-09-05"
+            },
+            "2028": {
+                desamparados: "2028-05-14",
+                rocio: "2028-06-05",
+                divinaMisericordia: "2028-04-23",
+                espirituSanto: "2028-06-04",
+                sagradoCorazon: "2028-06-23",
+                divinoNino: "2028-09-03"
+            },
+            "2029": {
+                desamparados: "2029-05-13",
+                rocio: "2029-05-21",
+                divinaMisericordia: "2029-04-08",
+                espirituSanto: "2029-05-20",
+                sagradoCorazon: "2029-06-08",
+                divinoNino: "2029-09-02"
+            },
+            "2030": {
+                desamparados: "2030-05-12",
+                rocio: "2030-06-10",
+                divinaMisericordia: "2030-04-28",
+                espirituSanto: "2030-06-09",
+                sagradoCorazon: "2030-06-28",
+                divinoNino: "2030-09-01"
+            }
+        });
+    });
+});
