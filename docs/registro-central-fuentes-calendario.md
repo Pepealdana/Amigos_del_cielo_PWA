@@ -107,3 +107,10 @@ La evidencia consultada no permite inferir que el rango de Lima rija automática
 - **Nuestra Señora del Rosario de Chiquinquirá:** 9 de julio, fiesta y patrona de Colombia.
 - Se registra una fuente primaria de la Conferencia Episcopal de Colombia, cuyo artículo explica la aprobación del calendario propio por el Episcopado y su confirmación por la Santa Sede.
 - Los rangos se retiran de `feast` global y quedan asociados exclusivamente a eventos `particular` de Colombia. Catálogo y contenido replican los mismos eventos; cada uno conserva un único evento programador de novena.
+
+## Auditoría territorial B2.9.5 — Colombia (devociones, grupo 2, 2026-12-23)
+
+- **Divino Niño Jesús:** se tipifica la fiesta patronal del Santuario del 20 de Julio como evento devocional local, el primer domingo de septiembre. Se usa la regla `nth-weekday` (primer domingo); no se le atribuye rango litúrgico ni se convierte el 20 de julio en fecha de la fiesta patronal.
+- **Señor de los Milagros de Buga:** se registra el evento devocional local del 14 de septiembre, sin rango litúrgico propio. La fecha coincide con la Exaltación de la Santa Cruz, celebración universal distinta; no se duplica ni se atribuye su rango a la devoción de Buga.
+- La documentación de las rogativas extraordinarias que se realizan cada siete años no se modela como recurrencia anual. La devoción mensual del día 14 tampoco se incorpora en esta fase porque el modelo actual no tiene una regla de recurrencia mensual.
+- Ambos eventos conservan exactamente un selector `schedulesNovena: true` y se replican sin diferencias entre catálogo y contenido.
