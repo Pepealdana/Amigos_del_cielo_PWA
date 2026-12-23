@@ -2314,7 +2314,8 @@ function manejarCambiosPWA(evento) {
         return;
     }
 
-    if (evento.target.matches?.('[data-action="region"]')) {
+    const tipo = evento.target?.dataset?.action;
+    if (tipo === "region") {
         cambiarRegion(evento.target.value);
         return;
     }
