@@ -97,12 +97,12 @@ test("el país configurado filtra eventos de otros territorios y conserva los un
         ];
         const fecha = new Date(2026, 11, 25, 12);
         return {
-            proximas: obtenerProximasCelebracionesCalendario(catalogo, fecha, 10, 10, "CO").map(item => item.contenido.id),
-            delDia: obtenerCelebracionesDelDia(catalogo, fecha, "CO").map(item => item.id)
+            proximas: obtenerProximasCelebracionesCalendario(catalogo, fecha, 10, 10).map(item => item.contenido.id),
+            delDia: obtenerCelebracionesDelDia(catalogo, fecha).map(item => item.id)
         };
     });
-    expect(result.proximas).toEqual(["evento-co", "evento-universal", "evento-sin-pais"]);
-    expect(result.delDia).toEqual(["evento-co", "evento-universal", "evento-sin-pais"]);
+    expect(result.proximas).toEqual(["evento-universal", "evento-co", "evento-sin-pais"]);
+    expect(result.delDia).toEqual(["evento-universal", "evento-co", "evento-sin-pais"]);
 });
 
 test("Configuración guarda el país de referencia y lo recupera al recargar", async ({ page }) => {
