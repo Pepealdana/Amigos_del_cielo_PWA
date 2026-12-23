@@ -24,7 +24,6 @@
     "day": 9,
     "month": 12,
     "text": "9 de diciembre",
-    "liturgicalRank": "Memoria facultativa",
     "movable": false
   },
   "quote": {
@@ -470,5 +469,29 @@
     "specialDevotion": [
       "MX"
     ]
-  }
+  },
+  "calendarEvents": [
+    {
+      "id": "san-juan-diego-mexico-december-9",
+      "type": "liturgical",
+      "label": "San Juan Diego — memoria en México",
+      "dateRule": {
+        "type": "fixed",
+        "day": 9,
+        "month": 12
+      },
+      "scope": {
+        "type": "particular",
+        "country": "MX",
+        "region": "México",
+        "authority": "Comisión Episcopal para la Pastoral Litúrgica de México"
+      },
+      "rank": "Memoria",
+      "sourceIds": [
+        "cem-mexico-liturgical-pastoral-calendar-2023-2024"
+      ],
+      "displayInCalendar": true,
+      "schedulesNovena": true
+    }
+  ]
 }
