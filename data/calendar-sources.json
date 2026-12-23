@@ -330,6 +330,50 @@
       ],
       "status": "verified",
       "notes": "El Ángelus del 8 de diciembre de 2024 identifica expresamente la solemnidad de la Inmaculada Concepción y señala que el pueblo de Nicaragua celebra la Purísima como Madre y Patrona. Respalda la fecha y la práctica devocional; no establece un grado litúrgico independiente para La Purísima."
+    },
+    {
+      "id": "cep-senor-milagros-peru-devotion-2022",
+      "title": "Señor de los Milagros: una historia de fe y devoción",
+      "publisher": "Conferencia Episcopal Peruana",
+      "authorityType": "bishops-conference",
+      "scope": {
+        "type": "devotional",
+        "jurisdiction": "Devoción del Señor de los Milagros en el Perú"
+      },
+      "url": "https://noticias.iglesia.org.pe/senor-de-los-milagros-una-historia-de-fe-y-devocion/",
+      "language": "es",
+      "publishedAt": null,
+      "accessedAt": "2026-12-23",
+      "evidenceType": "official-publication",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "devotional-practice"
+      ],
+      "status": "verified",
+      "notes": "La publicación de la Conferencia Episcopal Peruana documenta la devoción extendida en el Perú y la asociación tradicional del 28 de octubre con la procesión. No atribuye por sí sola un grado litúrgico nacional."
+    },
+    {
+      "id": "archdiocese-lima-senor-milagros-solemnity",
+      "title": "Mes Morado: recorridos y acciones significativas en octubre",
+      "publisher": "Arzobispado de Lima",
+      "authorityType": "diocese",
+      "scope": {
+        "type": "diocesan",
+        "jurisdiction": "Arquidiócesis de Lima, Perú"
+      },
+      "url": "https://www.arzobispadodelima.org/actividades/mes-morado-recorridos-y-acciones-significativas-en-octubre/",
+      "language": "es",
+      "publishedAt": null,
+      "accessedAt": "2026-12-23",
+      "evidenceType": "official-publication",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "liturgical-rank"
+      ],
+      "status": "verified",
+      "notes": "El Arzobispado de Lima denomina expresamente solemnidad a la celebración del 28 de octubre en su jurisdicción. La fuente respalda ese uso particular y no permite extender el rango a todo el territorio peruano."
     }
   ],
   "notes": "Fuentes piloto incorporadas por evidencia documental. 'verified' significa que el documento y los atributos indicados se han comprobado; no significa que todos los usos o ámbitos de una fecha estén automáticamente aprobados."
