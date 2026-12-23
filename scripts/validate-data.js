@@ -170,7 +170,8 @@ const STANDARD_LITURGICAL_RANKS = [
   'Memoria',
   'Memoria obligatoria',
   'Memoria opcional',
-  'Memoria facultativa'
+  'Memoria facultativa',
+  'Memoria libre'
 ];
 let calendarWarnings = 0;
 
@@ -264,7 +265,16 @@ function validateCalendarMetadata(item, file) {
         '". No se modifica automáticamente.');
     }
   } else {
-    warnCalendar(file, 'sin liturgicalRank; requiere revisión de fuente y ámbito, no inferir rango.');
+    // El rango puede estar correctamente definido en un evento territorial
+    // aunque no exista un rango universal en el campo heredado feast.
+    const hasScopedLiturgicalRank = Array.isArray(item.calendarEvents) &&
+      item.calendarEvents.some(event =>
+        event && event.type === 'liturgical' &&
+        typeof event.rank === 'string' && event.rank.trim()
+      );
+    if (!hasScopedLiturgicalRank) {
+      warnCalendar(file, 'sin liturgicalRank; requiere revisión de fuente y ámbito, no inferir rango.');
+    }
   }
 
   if (item.calendarEvents === undefined) return;
@@ -323,6 +333,8 @@ function validateCalendarMetadata(item, file) {
     if (event.rank !== undefined && event.rank !== null) {
       if (typeof event.rank !== 'string' || !event.rank.trim()) {
         report(label, 'rank debe ser texto no vacío o null.');
+      } else if (!STANDARD_LITURGICAL_RANKS.includes(event.rank)) {
+        report(label, 'rank no pertenece al vocabulario litúrgico normalizado: ' + event.rank + '.');
       } else if (event.type !== 'liturgical') {
         report(label, 'solo un evento de tipo liturgical puede declarar un rango litúrgico.');
       } else if (!event.scope || !['universal', 'particular', 'diocesan', 'local'].includes(event.scope.type)) {

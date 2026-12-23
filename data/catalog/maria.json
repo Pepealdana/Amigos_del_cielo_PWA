@@ -94,8 +94,7 @@
         "text": "16 de julio",
         "day": 16,
         "month": 7,
-        "movable": false,
-        "liturgicalRank": "Memoria"
+        "movable": false
       },
       "image": "assets/images/santos/virgen_del_carmen.webp",
       "prayerStructure": {
@@ -108,7 +107,32 @@
           "ave-maria",
           "gloria"
         ]
-      }
+      },
+      "calendarEvents": [
+        {
+          "id": "virgen-del-carmen-chile-july-16",
+          "type": "liturgical",
+          "label": "Nuestra Señora del Carmen — solemnidad en Chile",
+          "dateRule": {
+            "type": "fixed",
+            "day": 16,
+            "month": 7
+          },
+          "scope": {
+            "type": "particular",
+            "country": "CL",
+            "region": "Chile",
+            "authority": "Conferencia Episcopal de Chile — Calendario Litúrgico propio"
+          },
+          "rank": "Solemnidad",
+          "sourceIds": [
+            "cec-chile-own-calendar-2024",
+            "holy-see-chile-carmen-solemnity-2008"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": true
+        }
+      ]
     },
     {
       "id": "virgen-de-fatima",

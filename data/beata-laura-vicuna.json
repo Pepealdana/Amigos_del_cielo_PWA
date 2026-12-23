@@ -437,5 +437,29 @@
       },
       "action": "Renueva hoy una decisión buena que hayas dejado de lado y llévala a cabo con constancia."
     }
+  ],
+  "calendarEvents": [
+    {
+      "id": "beata-laura-vicuna-chile-january-22",
+      "type": "liturgical",
+      "label": "Beata Laura Vicuña — memoria libre en Chile",
+      "dateRule": {
+        "type": "fixed",
+        "day": 22,
+        "month": 1
+      },
+      "scope": {
+        "type": "particular",
+        "country": "CL",
+        "region": "Chile",
+        "authority": "Conferencia Episcopal de Chile — Calendario Litúrgico propio"
+      },
+      "rank": "Memoria libre",
+      "sourceIds": [
+        "cec-chile-own-calendar-2024"
+      ],
+      "displayInCalendar": true,
+      "schedulesNovena": true
+    }
   ]
 }

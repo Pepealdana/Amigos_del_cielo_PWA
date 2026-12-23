@@ -462,6 +462,75 @@
       ],
       "status": "verified",
       "notes": "La Basílica documenta que las Rogativas extraordinarias se celebran cada siete años y que la edición de 2025 concluyó el 14 de septiembre. Esta recurrencia septenal no se representa como una celebración anual distinta."
+    },
+    {
+      "id": "cec-chile-own-calendar-2024",
+      "title": "Calendario Litúrgico propio de Chile (aprobado por la CECh y confirmado por la Santa Sede)",
+      "publisher": "Conferencia Episcopal de Chile / Comisión Nacional de Liturgia (edición 2024 de Ediciones Obispado de San Bernardo)",
+      "authorityType": "bishops-conference",
+      "scope": {
+        "type": "national",
+        "jurisdiction": "Calendario Litúrgico propio de Chile",
+        "countryCode": "CL"
+      },
+      "url": "https://www.obispadodesanbernardo.cl/wp-content/uploads/2024/10/oremusconlink.pdf",
+      "language": "es",
+      "publishedAt": null,
+      "accessedAt": "2026-12-23",
+      "evidenceType": "liturgical-calendar",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "liturgical-rank"
+      ],
+      "status": "verified",
+      "notes": "La edición digital 2024 reproduce el Calendario Litúrgico propio de Chile, expresamente identificado como aprobado por la CECh y confirmado por la Santa Sede. Enumera el 22 de enero, Beata Laura Vicuña (memoria libre); 13 de julio, Santa Teresa de Jesús de los Andes (fiesta); 16 de julio, Nuestra Señora del Carmen (solemnidad); y 18 de agosto, San Alberto Hurtado (memoria obligatoria)."
+    },
+    {
+      "id": "holy-see-chile-carmen-solemnity-2008",
+      "title": "Historia y devoción a la Virgen del Carmen (referencia al decreto Prot. N.º 454/08/L)",
+      "publisher": "Obispado Castrense de Chile",
+      "authorityType": "diocese",
+      "scope": {
+        "type": "national",
+        "jurisdiction": "Iglesia católica en Chile",
+        "countryCode": "CL"
+      },
+      "url": "https://www.obispadocastrensechile.cl/docs/Escrito_Historia_y_Devocion.pdf#page=18",
+      "language": "es",
+      "publishedAt": null,
+      "accessedAt": "2026-12-23",
+      "evidenceType": "official-publication",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "liturgical-rank"
+      ],
+      "status": "verified",
+      "notes": "Publicación oficial del Obispado Castrense de Chile que identifica el decreto Prot. 454/08/L, fechado el 6 de mayo de 2008, por el que la Santa Sede concedió la solemnidad de Nuestra Señora del Carmen el 16 de julio en Chile. La fecha del decreto no se atribuye como fecha de publicación de este documento. Se usa como corroboración documental; el Calendario propio 2024 aprobado por la CECh y confirmado por la Santa Sede constituye la referencia principal del evento."
+    },
+    {
+      "id": "cec-chile-own-calendar-legacy-entry-795",
+      "title": "Calendario propio de Chile — ficha institucional con discrepancia de rango",
+      "publisher": "Conferencia Episcopal de Chile / Comisión Nacional de Liturgia",
+      "authorityType": "bishops-conference",
+      "scope": {
+        "type": "national",
+        "jurisdiction": "Calendario Litúrgico propio de Chile",
+        "countryCode": "CL"
+      },
+      "url": "https://www.iglesia.cl/detalle_documento.php?id=795",
+      "language": "es",
+      "publishedAt": null,
+      "accessedAt": "2026-12-23",
+      "evidenceType": "liturgical-calendar",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "liturgical-rank"
+      ],
+      "status": "needs-review",
+      "notes": "La ficha institucional consultada presenta el 16 de julio como Memoria y el último domingo de septiembre como solemnidad. Esa presentación contradice el decreto Prot. 454/08/L de 2008 y la edición 2024 del Calendario propio, que ubican la solemnidad nacional el 16 de julio. Se conserva como evidencia de discrepancia pendiente de revisión editorial, pero no se vincula a eventos activos."
     }
   ],
   "notes": "Fuentes piloto incorporadas por evidencia documental. 'verified' significa que el documento y los atributos indicados se han comprobado; no significa que todos los usos o ámbitos de una fecha estén automáticamente aprobados."
