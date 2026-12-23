@@ -76,7 +76,7 @@ test("la activación migra imágenes y JSON offline sin reemplazar catálogos nu
         { request: imageRequest, response: imageResponse },
         { request: jsonRequest, response: jsonResponse }
     ]);
-    expect(deleted).toEqual(["amigos-del-cielo-v483", "amigos-del-cielo-v487", "amigos-del-cielo-v488"]);
+    expect(deleted).toEqual(["amigos-del-cielo-v483", "amigos-del-cielo-v487", "amigos-del-cielo-v488", "amigos-del-cielo-v489"]);
     expect(claimed).toBe(true);
 });
 
@@ -658,6 +658,6 @@ test("un fallo al eliminar una caché anterior no bloquea la activación", async
     let activation;
     listeners.activate({ waitUntil(promise) { activation = promise; } });
     await activation;
-    expect(deleted).toEqual(["amigos-del-cielo-v485", "amigos-del-cielo-v488"]);
+    expect(deleted).toEqual(["amigos-del-cielo-v485", "amigos-del-cielo-v488", "amigos-del-cielo-v489"]);
     expect(claimed).toBe(true);
 });
