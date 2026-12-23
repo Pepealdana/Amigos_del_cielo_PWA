@@ -372,5 +372,30 @@
     "license": "CC BY-NC-SA 4.0",
     "updated": "2026-09-24",
     "textNote": "Las reflexiones, oraciones, intenciones y compromisos son textos originales de Amigos del Cielo. La base bíblica, doctrinal e histórica se fundamenta en la Sagrada Escritura, el Catecismo de la Iglesia Católica y fuentes oficiales e institucionales sobre la devoción del Divino Niño Jesús en Colombia. No se reproduce literalmente una novena particular de otra fuente."
-  }
+  },
+  "calendarEvents": [
+    {
+      "id": "divino-nino-jesus-santuario-september-first-sunday",
+      "type": "devotional",
+      "label": "Fiesta patronal del Divino Niño Jesús en el Santuario del 20 de Julio",
+      "dateRule": {
+        "type": "nth-weekday",
+        "month": 9,
+        "weekday": 0,
+        "occurrence": 1
+      },
+      "scope": {
+        "type": "local",
+        "country": "CO",
+        "region": "Bogotá D.C., Santuario del 20 de Julio",
+        "authority": "Santuario del Divino Niño Jesús del 20 de Julio"
+      },
+      "rank": null,
+      "sourceIds": [
+        "visit-bogota-divino-nino-santuario-patronal"
+      ],
+      "displayInCalendar": true,
+      "schedulesNovena": true
+    }
+  ]
 }
