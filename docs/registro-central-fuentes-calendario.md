@@ -88,3 +88,13 @@ La revisión de cinco advocaciones marianas se documenta en `docs/auditoria-mari
 - **La Purísima:** se elimina `Devoción popular` de `liturgicalRank` y se registra la celebración nicaragüense del 8 de diciembre como evento `devotional`, con rango nulo. El Ángelus de la Santa Sede del 8 de diciembre de 2024 respalda la práctica devocional y su contexto nicaragüense, no un grado litúrgico independiente. La solemnidad universal de la Inmaculada Concepción permanece en su ficha propia.
 
 Los eventos y sus `sourceIds` se replican en catálogo y contenido para conservar la paridad. Se mantiene exactamente un evento programador de novena por contenido publicado. No se asignan rangos a los 17 registros que carecen de ellos.
+
+
+## Auditoría territorial B2.9.5 — Señor de los Milagros del Perú (2026-12-23)
+
+- Se separa la conmemoración devocional del 28 de octubre, documentada por la Conferencia Episcopal Peruana en el ámbito nacional, del rango litúrgico utilizado por la Arquidiócesis de Lima.
+- La fuente del Arzobispado de Lima denomina solemnidad a la celebración en su jurisdicción. El rango `Solemnidad` queda asociado únicamente al evento diocesano de Lima; no se conserva como rango global del registro nacional.
+- El evento devocional nacional conserva `schedulesNovena: true`. El evento litúrgico de Lima se muestra en calendario, pero no programa una segunda novena.
+- Se replica exactamente el mismo arreglo `calendarEvents` en catálogo y contenido.
+
+La evidencia consultada no permite inferir que el rango de Lima rija automáticamente en todas las diócesis del Perú. Las celebraciones de otras jurisdicciones quedan pendientes de documentación particular.
