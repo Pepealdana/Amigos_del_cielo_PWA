@@ -99,3 +99,8 @@ Los rangos ausentes o con etiquetas no normalizadas se notifican como **adverten
 La validación técnica debe impedir fechas fijas imposibles y eventos explícitos mal formados, pero no convertir incertidumbres editoriales en errores de ejecución ni asignar rangos automáticamente. La migración editorial debe ser auditable, reversible y respaldada por fuentes competentes.
 
 **Resultado de esta pasada:** inventario de 119 registros y reglas de integridad añadidas. No se han cambiado fechas, rangos, contenidos de novenas ni el Service Worker.
+
+
+## Ampliación B2.9
+
+La línea base de consistencia del catálogo completo de 119 registros, con los hallazgos prioritarios de Andacollo, Las Lajas, Guadalupe y Rocío, se documenta en `docs/auditoria-consistencia-catalogo-b29.md`.
