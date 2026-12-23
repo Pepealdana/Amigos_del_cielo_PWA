@@ -310,25 +310,26 @@
       "notes": "La página institucional presenta a Santa Bernardita como santa del día 18 de febrero. Respalda la conmemoración en Francia, pero no declara un grado litúrgico; por ello el evento se registra como devocional y sin rango. El Santuario de Lourdes documenta además el 16 de abril como aniversario de su muerte."
     },
     {
-      "id": "holy-see-nicaragua-purisima-devotion-2024",
-      "title": "Carta al Pueblo de Dios que peregrina en Nicaragua con motivo de la Novena de la Inmaculada Concepción",
+      "id": "holy-see-angelus-purisima-nicaragua-2024",
+      "title": "Ángelus del 8 de diciembre de 2024 — Solemnidad de la Inmaculada Concepción",
       "publisher": "Santa Sede",
       "authorityType": "holy-see",
       "scope": {
         "type": "devotional",
         "jurisdiction": "Devoción de La Purísima en Nicaragua"
       },
-      "url": "https://www.vatican.va/content/francesco/es/letters/2024/documents/20241202-lettera-popolo-nicaragua.html",
+      "url": "https://www.vatican.va/content/francesco/es/angelus/2024/documents/20241208-angelus.html",
       "language": "es",
-      "publishedAt": "2024-12-02",
+      "publishedAt": "2024-12-08",
       "accessedAt": "2026-12-23",
-      "evidenceType": "pastoral-document",
+      "evidenceType": "official-publication",
       "supports": [
-        "devotional-practice",
-        "event-scope"
+        "event-date",
+        "event-scope",
+        "devotional-practice"
       ],
       "status": "verified",
-      "notes": "La carta reconoce expresamente la novena de la Inmaculada y la expresión devocional «¿Quién causa tanta alegría? ¡La Concepción de María!». No asigna un rango litúrgico distinto de la solemnidad universal de la Inmaculada Concepción."
+      "notes": "El Ángelus del 8 de diciembre de 2024 identifica expresamente la solemnidad de la Inmaculada Concepción y señala que el pueblo de Nicaragua celebra la Purísima como Madre y Patrona. Respalda la fecha y la práctica devocional; no establece un grado litúrgico independiente para La Purísima."
     }
   ],
   "notes": "Fuentes piloto incorporadas por evidencia documental. 'verified' significa que el documento y los atributos indicados se han comprobado; no significa que todos los usos o ámbitos de una fecha estén automáticamente aprobados."
