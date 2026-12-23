@@ -333,6 +333,8 @@ function validateCalendarMetadata(item, file) {
     if (event.rank !== undefined && event.rank !== null) {
       if (typeof event.rank !== 'string' || !event.rank.trim()) {
         report(label, 'rank debe ser texto no vacío o null.');
+      } else if (!STANDARD_LITURGICAL_RANKS.includes(event.rank)) {
+        report(label, 'rank no pertenece al vocabulario litúrgico normalizado: ' + event.rank + '.');
       } else if (event.type !== 'liturgical') {
         report(label, 'solo un evento de tipo liturgical puede declarar un rango litúrgico.');
       } else if (!event.scope || !['universal', 'particular', 'diocesan', 'local'].includes(event.scope.type)) {
