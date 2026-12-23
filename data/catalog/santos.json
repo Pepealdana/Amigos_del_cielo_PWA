@@ -1695,8 +1695,7 @@
         "day": 18,
         "month": 8,
         "text": "18 de agosto",
-        "movable": false,
-        "liturgicalRank": "Memoria"
+        "movable": false
       },
       "prayerStructure": {
         "type": "standard-novena",
@@ -1708,7 +1707,31 @@
           "ave-maria",
           "gloria"
         ]
-      }
+      },
+      "calendarEvents": [
+        {
+          "id": "san-alberto-hurtado-chile-august-18",
+          "type": "liturgical",
+          "label": "San Alberto Hurtado — celebración propia de Chile",
+          "dateRule": {
+            "type": "fixed",
+            "day": 18,
+            "month": 8
+          },
+          "scope": {
+            "type": "particular",
+            "country": "CL",
+            "region": "Chile",
+            "authority": "Conferencia Episcopal de Chile — Calendario Litúrgico propio"
+          },
+          "rank": "Memoria obligatoria",
+          "sourceIds": [
+            "cec-chile-own-calendar-2024"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": true
+        }
+      ]
     },
     {
       "id": "san-jose-gabriel-del-rosario-brochero",
