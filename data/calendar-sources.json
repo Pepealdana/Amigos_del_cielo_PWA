@@ -399,16 +399,16 @@
     },
     {
       "id": "cec-buga-devotion-september-14",
-      "title": "Historia de la advocación del Señor de los Milagros de Buga",
-      "publisher": "Conferencia Episcopal de Colombia",
-      "authorityType": "bishops-conference",
+      "title": "Programación Novena y Fiesta en Honor al Señor de los Milagros 2021",
+      "publisher": "Basílica Menor del Señor de los Milagros de Buga",
+      "authorityType": "religious-order",
       "scope": {
-        "type": "devotional",
-        "jurisdiction": "Devoción del Señor de los Milagros de Buga, Valle del Cauca, Colombia"
+        "type": "local",
+        "jurisdiction": "Basílica Menor del Señor de los Milagros de Buga, Valle del Cauca, Colombia"
       },
-      "url": "https://www.cec.org.co/sites/default/files/Notas-ACTUALIDAD-LIT%C3%9ARGICA-74.pdf",
+      "url": "https://www.milagrosodebuga.com/programacion-novena-y-fiesta-en-honor-al-senor-de-los-milagros-2021/",
       "language": "es",
-      "publishedAt": null,
+      "publishedAt": "2021-09-04",
       "accessedAt": "2026-12-23",
       "evidenceType": "official-publication",
       "supports": [
@@ -417,7 +417,29 @@
         "devotional-practice"
       ],
       "status": "verified",
-      "notes": "La publicación de la Conferencia Episcopal documenta la advocación y su celebración vinculada al 14 de septiembre. El evento se registra como devocional local, sin rango litúrgico propio; no se confunde con la fiesta universal de la Exaltación de la Santa Cruz ni se extrapolan aquí las rogativas extraordinarias septenales."
+      "notes": "La propia Basílica publicó la programación de la novena y fiesta en honor al Señor de los Milagros del 5 al 14 de septiembre de 2021. Respalda el 14 de septiembre como cierre de la celebración anual; se registra como evento devocional local y no se le atribuye rango litúrgico."
+    },
+    {
+      "id": "basilica-buga-rogativas-septennial-2025",
+      "title": "Plegable informativo Rogativas 2025",
+      "publisher": "Basílica Menor del Señor de los Milagros de Buga",
+      "authorityType": "religious-order",
+      "scope": {
+        "type": "local",
+        "jurisdiction": "Basílica Menor del Señor de los Milagros de Buga, Valle del Cauca, Colombia"
+      },
+      "url": "https://www.milagrosodebuga.com/wp-content/uploads/2025/07/PLEGABLE-INFORMATIVO-ROGATIVAS-2025-DIGITAL.pdf",
+      "language": "es",
+      "publishedAt": "2025-07-01",
+      "accessedAt": "2026-12-23",
+      "evidenceType": "official-publication",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "devotional-practice"
+      ],
+      "status": "verified",
+      "notes": "La Basílica documenta que las Rogativas extraordinarias se celebran cada siete años y que la edición de 2025 concluyó el 14 de septiembre. Esta recurrencia septenal no se representa como una celebración anual distinta."
     }
   ],
   "notes": "Fuentes piloto incorporadas por evidencia documental. 'verified' significa que el documento y los atributos indicados se han comprobado; no significa que todos los usos o ámbitos de una fecha estén automáticamente aprobados."
