@@ -156,3 +156,13 @@ La revisión comparada de las agendas de Guadalajara detectó una precisión his
 ### Registro revisado sin nuevo evento — Beata Guadalupe Ortiz de Landázuri
 
 La ficha mantiene el 18 de mayo como fecha de celebración y documenta su vínculo histórico y devocional con México. No se crea un evento litúrgico territorial mexicano: las fuentes de la Santa Sede disponibles documentan la beatificación celebrada el 18 de mayo de 2019, pero no acreditan un rango propio nacional o diocesano mexicano. El vínculo biográfico con México, por sí solo, no justifica alterar el calendario.
+
+
+## Revisión documental — Nuestra Señora de El Quinche y Nuestra Señora de El Cisne (2026-12-23)
+
+- **Nuestra Señora de la Presentación de El Quinche:** se registra el 21 de noviembre como celebración devocional del ámbito de la Arquidiócesis de Quito, respaldada por publicaciones oficiales de 2021 y 2023. No se asigna rango litúrgico técnico porque las fuentes documentan la fiesta y su fecha, pero no un grado del calendario.
+- **Nuestra Señora de El Cisne:** se elimina el rango global heredado `Memoria`. El 15 de agosto se conserva como fecha actual de la ficha de novena, limitada a la práctica devocional que menciona la fuente diocesana; no se presenta como fiesta litúrgica general.
+- Se añaden dos conmemoraciones devocionales diocesanas de El Cisne: inicio de la romería el 17 de agosto y aniversario de la aparición el 12 de octubre. Ninguna recibe rango litúrgico.
+- El evento del 15 de agosto conserva `schedulesNovena: true` para no desplazar la programación existente. Los eventos del 17 de agosto y 12 de octubre son informativos y no programan una segunda novena.
+- Catálogo y contenido replican exactamente los mismos arreglos `calendarEvents`; cada advocación mantiene un único selector `schedulesNovena: true`.
+- Las fuentes de Quito se limitan a la Arquidiócesis de Quito; las fuentes de El Cisne se limitan a la práctica devocional de Loja o a la Diócesis de Loja. No se extrapolan rangos al calendario nacional de Ecuador.
