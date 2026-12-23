@@ -36,7 +36,7 @@ La aplicación continuará desarrollándose como una **PWA multiplataforma**, pe
 
 **Catálogo verificado en main:** 119 registros (68 santos, 9 beatos, 35 advocaciones marianas y 7 devociones).
 
-**Service Worker en main:** caché v489.
+**Service Worker en main:** caché v490.
 
 La etapa V1.9 de navegación, accesibilidad y experiencia de lectura está integrada en main. El Bloque B se ejecuta conforme a docs/bloque-b-matriz.md.
 
