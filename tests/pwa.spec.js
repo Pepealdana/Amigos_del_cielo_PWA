@@ -72,7 +72,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         expect(styles.some(style => style.endsWith("/" + libraryStylesheet))).toBe(true);
         expect(serviceWorker).toContain('"./' + libraryStylesheet + '"');
         expect(serviceWorker).toContain("./css/36-inspiracion-pulido-final.css?v=2");
-        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v488";');
+        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v489";');
         expect(serviceWorker).toContain('const CACHE_PREFIX = "amigos-del-cielo-";');
         expect(serviceWorker).toContain(".filter(");
         expect(serviceWorker).toContain("key.startsWith(CACHE_PREFIX) && key !== CACHE_NAME");
@@ -357,7 +357,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
             page.evaluate(() => fetch("./service-worker.js").then(response => response.text())),
             page.evaluate(() => fetch("./js/app.js").then(response => response.text()))
         ]);
-        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v488";');
+        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v489";');
         expect(serviceWorker).not.toContain('.then(() => self.skipWaiting())');
         expect(app).toContain('document.addEventListener("visibilitychange"');
         expect(app).toContain('window.addEventListener("pageshow"');
@@ -1712,19 +1712,22 @@ test.describe("Biblioteca: seguimiento de novenas y próximas celebraciones", ()
         expect(overflow).toBe(false);
     });
 
-    test("separa el inicio de la novena de la fecha de celebración", async ({ page }) => {
+    test("muestra la celebración próxima con su fecha y ámbito documentado", async ({ page }) => {
         await page.clock.install({ time: new Date("2026-12-17T12:00:00") });
         await page.setViewportSize({ width: 390, height: 844 });
         await page.goto("/?ruta=biblioteca");
 
         const upcoming = page.locator(".library-upcoming-item");
-        await expect(upcoming.first()).toBeVisible();
+        const andacollo = upcoming.filter({ hasText: "Nuestra Señora del Rosario de Andacollo" });
+        await expect(andacollo).toBeVisible();
         await expect(page.locator("#library-next-title")).toHaveText("Próximas celebraciones");
-        await expect(upcoming.filter({ hasText: "Nuestra Señora de Andacollo" })).toContainText("La novena comienza mañana");
-        await expect(upcoming.filter({ hasText: "Nuestra Señora de Andacollo" })).toContainText("Celebración: Solemnidad de Nuestra Señora del Rosario de Andacollo · 26 de diciembre");
-        await expect(upcoming.filter({ hasText: "Nuestra Señora de Andacollo" }).locator(".library-upcoming-button")).toHaveText("Iniciar contenido");
-        await expect(upcoming.filter({ hasText: "Nuestra Señora de Andacollo" }).locator(".library-upcoming-image")).toBeVisible();
-        await expect(upcoming.filter({ hasText: "Nuestra Señora de Andacollo" }).locator(".library-upcoming-image")).toHaveAttribute("src", /assets/);
+        await expect(andacollo).toContainText("Celebración litúrgica · Solemnidad");
+        await expect(andacollo).toContainText("En 9 días · 26 de diciembre");
+        await expect(andacollo).toContainText("Ámbito: Arquidiócesis de La Serena");
+        await expect(andacollo.locator(".library-upcoming-button")).toHaveText("Ver novena");
+        await expect(andacollo.locator(".library-upcoming-button")).toHaveAttribute("data-action", "open-novena");
+        await expect(andacollo.locator(".library-upcoming-image")).toBeVisible();
+        await expect(andacollo.locator(".library-upcoming-image")).toHaveAttribute("src", /assets/);
     });
 
     test("dejar de rezar desde Biblioteca pide confirmación y actualiza el listado", async ({ page }) => {

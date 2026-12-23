@@ -136,3 +136,10 @@ Esta primera revisión es estructural y de comportamiento del código. No certif
 - Validar seguridad, rendimiento, accesibilidad y operación a largo plazo.
 
 Este horizonte es una propuesta de planificación; las versiones posteriores se definirán con auditorías y criterios de aceptación propios. No se deben adelantar funcionalidades fuera del alcance aprobado de cada etapa.
+
+
+### Avance B3 — agenda de próximas celebraciones
+- La agenda de Biblioteca incluye eventos litúrgicos y devocionales aunque no programen una novena.
+- Se conserva el ámbito territorial o universal y el rango únicamente cuando el evento lo declara.
+- La ventana inicial es de 30 días; las fechas móviles se resuelven mediante el adaptador común de eventos.
+- La implementación queda pendiente de validación E2E y revisión visual antes de integrar.
