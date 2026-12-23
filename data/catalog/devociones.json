@@ -247,9 +247,54 @@
         "day": 28,
         "month": 10,
         "text": "28 de octubre",
-        "movable": false,
-        "liturgicalRank": "Solemnidad"
-      }
+        "movable": false
+      },
+      "calendarEvents": [
+        {
+          "id": "senor-milagros-peru-national-devotion-october-28",
+          "type": "devotional",
+          "label": "Conmemoración nacional del Señor de los Milagros",
+          "dateRule": {
+            "type": "fixed",
+            "day": 28,
+            "month": 10
+          },
+          "scope": {
+            "type": "national",
+            "country": "PE",
+            "region": "Perú",
+            "authority": "Tradición devocional del Señor de los Milagros"
+          },
+          "rank": null,
+          "sourceIds": [
+            "cep-senor-milagros-peru-devotion-2022"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": true
+        },
+        {
+          "id": "senor-milagros-lima-solemnity-october-28",
+          "type": "liturgical",
+          "label": "Solemnidad del Señor de los Milagros en Lima",
+          "dateRule": {
+            "type": "fixed",
+            "day": 28,
+            "month": 10
+          },
+          "scope": {
+            "type": "diocesan",
+            "country": "PE",
+            "region": "Arquidiócesis de Lima",
+            "authority": "Arzobispado de Lima"
+          },
+          "rank": "Solemnidad",
+          "sourceIds": [
+            "archdiocese-lima-senor-milagros-solemnity"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": false
+        }
+      ]
     }
   ]
 }
