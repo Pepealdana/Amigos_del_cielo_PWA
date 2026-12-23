@@ -170,7 +170,8 @@ const STANDARD_LITURGICAL_RANKS = [
   'Memoria',
   'Memoria obligatoria',
   'Memoria opcional',
-  'Memoria facultativa'
+  'Memoria facultativa',
+  'Memoria libre'
 ];
 let calendarWarnings = 0;
 
