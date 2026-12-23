@@ -261,7 +261,14 @@ function obtenerTipoEtiquetaCalendario(tipo) {
     return etiquetas[String(tipo || "").toLowerCase()] || (tipo === "legacy-unknown" ? "Celebración sin clasificar" : "Celebración");
 }
 
-function obtenerProximasCelebracionesCalendario(catalogo = [], fechaActual = obtenerFechaActual(), ventanaDias = 30, limite = 8) {
+function coincideAmbitoCalendarioConPais(evento, pais = state.configuracion?.region || "CO") {
+    const codigoPais = String(pais || "").trim().toUpperCase();
+    const codigoEvento = String(evento?.scope?.country || "").trim().toUpperCase();
+    if (!codigoPais || !codigoEvento || evento?.scope?.type === "universal") return true;
+    return codigoEvento === codigoPais;
+}
+
+function obtenerProximasCelebracionesCalendario(catalogo = [], fechaActual = obtenerFechaActual(), ventanaDias = 30, limite = 8, pais = state.configuracion?.region || "CO") {
     if (!Array.isArray(catalogo) || !(fechaActual instanceof Date) ||
         Number.isNaN(fechaActual.getTime()) || !Number.isInteger(ventanaDias) ||
         ventanaDias < 0 || ventanaDias > 366 || !Number.isInteger(limite) ||
@@ -271,7 +278,7 @@ function obtenerProximasCelebracionesCalendario(catalogo = [], fechaActual = obt
     return catalogo
         .filter(item => item && (item.status === "published" || !item.status))
         .flatMap(item => normalizarEventosCalendario(item)
-            .filter(evento => evento.displayInCalendar === true)
+            .filter(evento => evento.displayInCalendar === true && coincideAmbitoCalendarioConPais(evento, pais))
             .flatMap(evento => {
                 let fecha = null;
                 for (let desplazamientoAnio = 0; desplazamientoAnio <= 8; desplazamientoAnio++) {
