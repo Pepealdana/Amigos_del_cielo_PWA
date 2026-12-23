@@ -31,3 +31,8 @@ Después de que CI ejecute el validador sobre todos los registros, se debe clasi
 3. dato insuficiente que requiere fuente adicional.
 
 No se modifica el catálogo ni los contenidos de novenas en este PR.
+
+
+## Priorización B2.9
+
+La auditoría B2.9 prioriza Andacollo y Las Lajas para modelar eventos particulares sin perder la compatibilidad heredada; Guadalupe y Rocío quedan clasificados como diferencias de nombre/migración que requieren decisión editorial y técnica.
