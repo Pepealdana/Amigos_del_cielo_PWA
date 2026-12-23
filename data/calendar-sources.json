@@ -531,6 +531,52 @@
       ],
       "status": "needs-review",
       "notes": "La ficha institucional consultada presenta el 16 de julio como Memoria y el último domingo de septiembre como solemnidad. Esa presentación contradice el decreto Prot. 454/08/L de 2008 y la edición 2024 del Calendario propio, que ubican la solemnidad nacional el 16 de julio. Se conserva como evidencia de discrepancia pendiente de revisión editorial, pero no se vincula a eventos activos."
+    },
+    {
+      "id": "cem-mexico-liturgical-pastoral-calendar-2023-2024",
+      "title": "Calendario Litúrgico-Pastoral 2023-2024 de México",
+      "publisher": "Comisión Episcopal para la Pastoral Litúrgica de la Conferencia del Episcopado Mexicano (CEPALl)",
+      "authorityType": "bishops-conference",
+      "scope": {
+        "type": "national",
+        "jurisdiction": "Calendario Litúrgico-Pastoral de México",
+        "countryCode": "MX"
+      },
+      "url": "https://ellugarcomun.com/bp/calendario-liturgico-pastoral-24.pdf",
+      "language": "es",
+      "publishedAt": null,
+      "accessedAt": "2026-12-23",
+      "evidenceType": "liturgical-calendar",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "liturgical-rank"
+      ],
+      "status": "verified",
+      "notes": "La edición 2023-2024 declara que sus contenidos fueron elaborados, revisados y aprobados por la Comisión Episcopal para la Pastoral Litúrgica de México. Registra a San Juan Diego el 9 de diciembre como Memoria y a Nuestra Señora de Guadalupe el 12 de diciembre como Solemnidad de precepto. La URL disponible es una copia digital del calendario institucional; el editor y la aprobación constan en la portada."
+    },
+    {
+      "id": "cem-mexico-complementary-norms-1246-1994",
+      "title": "Normas complementarias de la CEM — canon 1246 §2, celebraciones de fiestas litúrgicas",
+      "publisher": "Conferencia del Episcopado Mexicano",
+      "authorityType": "bishops-conference",
+      "scope": {
+        "type": "national",
+        "jurisdiction": "Iglesia católica en México",
+        "countryCode": "MX"
+      },
+      "url": "https://cem.org.mx/wp-content/uploads/2022/04/Normas-CEM-a-luz-del-Nuevo-CDC-2.docx.pdf",
+      "language": "es",
+      "publishedAt": "1994-07-04",
+      "accessedAt": "2026-12-23",
+      "evidenceType": "official-decree",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "liturgical-rank"
+      ],
+      "status": "verified",
+      "notes": "Las normas complementarias de la CEM, promulgadas por decreto fechado el 4 de julio de 1994, establecen en la norma sobre el canon 1246 §2 que el 12 de diciembre, Nuestra Señora de Guadalupe, es solemnidad de precepto en México."
     }
   ],
   "notes": "Fuentes piloto incorporadas por evidencia documental. 'verified' significa que el documento y los atributos indicados se han comprobado; no significa que todos los usos o ámbitos de una fecha estén automáticamente aprobados."
