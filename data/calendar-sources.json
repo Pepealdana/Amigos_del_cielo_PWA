@@ -396,6 +396,72 @@
       ],
       "status": "verified",
       "notes": "La Conferencia Episcopal de Colombia describe la segunda edición del Calendario Propio, aprobada por el Episcopado y confirmada por la Santa Sede. Enumera la fiesta de Nuestra Señora del Rosario de Chiquinquirá el 9 de julio, la memoria obligatoria de San Pedro Claver el 9 de septiembre y la memoria obligatoria de Santa Laura Montoya el 21 de octubre. Respalda fecha, ámbito nacional y rango de estas tres celebraciones."
+    },
+    {
+      "id": "visit-bogota-divino-nino-santuario-patronal",
+      "title": "El Divino Niño del 20 de Julio: información sobre la fiesta patronal",
+      "publisher": "Visit Bogotá",
+      "authorityType": "civil-authority",
+      "scope": {
+        "type": "local",
+        "jurisdiction": "Santuario del Divino Niño Jesús del 20 de Julio, Bogotá, Colombia"
+      },
+      "url": "https://visitbogota.co/es/que-hacer-en-bogota/cultura/santuario-del-divino-nino-jesus-del-20-de-julio",
+      "language": "es",
+      "publishedAt": null,
+      "accessedAt": "2026-12-23",
+      "evidenceType": "official-publication",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "devotional-practice"
+      ],
+      "status": "verified",
+      "notes": "La fuente turística institucional de Bogotá identifica la fiesta patronal del Santuario del Divino Niño Jesús del 20 de Julio con el primer domingo de septiembre y distingue esa celebración del 20 de julio, nombre del barrio. Se usa solo para documentar la práctica devocional local; no acredita rango litúrgico."
+    },
+    {
+      "id": "basilica-buga-annual-novena-feast-2021",
+      "title": "Programación Novena y Fiesta en Honor al Señor de los Milagros 2021",
+      "publisher": "Basílica Menor del Señor de los Milagros de Buga",
+      "authorityType": "religious-order",
+      "scope": {
+        "type": "local",
+        "jurisdiction": "Basílica Menor del Señor de los Milagros de Buga, Valle del Cauca, Colombia"
+      },
+      "url": "https://www.milagrosodebuga.com/programacion-novena-y-fiesta-en-honor-al-senor-de-los-milagros-2021/",
+      "language": "es",
+      "publishedAt": "2021-09-04",
+      "accessedAt": "2026-12-23",
+      "evidenceType": "official-publication",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "devotional-practice"
+      ],
+      "status": "verified",
+      "notes": "La propia Basílica publicó la programación de la novena y fiesta en honor al Señor de los Milagros del 5 al 14 de septiembre de 2021. Respalda el 14 de septiembre como cierre de la celebración anual; se registra como evento devocional local y no se le atribuye rango litúrgico."
+    },
+    {
+      "id": "basilica-buga-rogativas-septennial-2025",
+      "title": "Plegable informativo Rogativas 2025",
+      "publisher": "Basílica Menor del Señor de los Milagros de Buga",
+      "authorityType": "religious-order",
+      "scope": {
+        "type": "local",
+        "jurisdiction": "Basílica Menor del Señor de los Milagros de Buga, Valle del Cauca, Colombia"
+      },
+      "url": "https://www.milagrosodebuga.com/wp-content/uploads/2025/07/PLEGABLE-INFORMATIVO-ROGATIVAS-2025-DIGITAL.pdf",
+      "language": "es",
+      "publishedAt": null,
+      "accessedAt": "2026-12-23",
+      "evidenceType": "official-publication",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "devotional-practice"
+      ],
+      "status": "verified",
+      "notes": "La Basílica documenta que las Rogativas extraordinarias se celebran cada siete años y que la edición de 2025 concluyó el 14 de septiembre. Esta recurrencia septenal no se representa como una celebración anual distinta."
     }
   ],
   "notes": "Fuentes piloto incorporadas por evidencia documental. 'verified' significa que el documento y los atributos indicados se han comprobado; no significa que todos los usos o ámbitos de una fecha estén automáticamente aprobados."

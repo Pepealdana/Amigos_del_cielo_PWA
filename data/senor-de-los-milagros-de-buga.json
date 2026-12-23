@@ -360,5 +360,30 @@
     "license": "CC BY-NC-SA 4.0",
     "updated": "2026-09-24",
     "textNote": "Las reflexiones, oraciones, intenciones y compromisos son textos originales de Amigos del Cielo. La información histórica distingue entre tradición devocional y datos documentados por fuentes eclesiales. No se reproducen literalmente textos de novenas externas."
-  }
+  },
+  "calendarEvents": [
+    {
+      "id": "senor-milagros-buga-september-14-devotion",
+      "type": "devotional",
+      "label": "Celebración devocional del Señor de los Milagros de Buga",
+      "dateRule": {
+        "type": "fixed",
+        "day": 14,
+        "month": 9
+      },
+      "scope": {
+        "type": "local",
+        "country": "CO",
+        "region": "Buga, Valle del Cauca",
+        "authority": "Santuario del Señor de los Milagros de Buga"
+      },
+      "rank": null,
+      "sourceIds": [
+        "basilica-buga-annual-novena-feast-2021",
+        "basilica-buga-rogativas-septennial-2025"
+      ],
+      "displayInCalendar": true,
+      "schedulesNovena": true
+    }
+  ]
 }
