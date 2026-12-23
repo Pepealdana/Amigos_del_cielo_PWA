@@ -577,6 +577,29 @@
       ],
       "status": "verified",
       "notes": "Las normas complementarias de la CEM, promulgadas por decreto fechado el 4 de julio de 1994, establecen en la norma sobre el canon 1246 §2 que el 12 de diciembre, Nuestra Señora de Guadalupe, es solemnidad de precepto en México."
+    },
+    {
+      "id": "archdiocese-guadalajara-liturgical-agenda-2023-2024",
+      "title": "Agenda litúrgica 2023-2024 de la Arquidiócesis de Guadalajara",
+      "publisher": "Arquidiócesis de Guadalajara",
+      "authorityType": "diocese",
+      "scope": {
+        "type": "diocesan",
+        "jurisdiction": "Arquidiócesis de Guadalajara",
+        "countryCode": "MX"
+      },
+      "url": "https://arquidiocesisgdl.org/AGENDA%202023-2024.pdf",
+      "language": "es",
+      "publishedAt": null,
+      "accessedAt": "2026-12-23",
+      "evidenceType": "diocesan-liturgical-calendar",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "liturgical-rank"
+      ],
+      "status": "verified",
+      "notes": "La agenda litúrgica diocesana registra el 10 de febrero a San José Sánchez del Río como Memoria, con celebración alternativa de Santa Escolástica. La clasificación se limita a la Arquidiócesis de Guadalajara y no se extrapola a todo México."
     }
   ],
   "notes": "Fuentes piloto incorporadas por evidencia documental. 'verified' significa que el documento y los atributos indicados se han comprobado; no significa que todos los usos o ámbitos de una fecha estén automáticamente aprobados."
