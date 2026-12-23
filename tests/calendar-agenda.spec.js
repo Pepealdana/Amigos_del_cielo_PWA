@@ -85,3 +85,32 @@ test("Biblioteca presenta la celebración del día desde cualquier categoría y 
     await expect(card.locator("button")).toHaveAttribute("data-action", "open-profile");
     await expect(card.locator("button")).toHaveText("Conocer");
 });
+
+test("el país configurado filtra eventos de otros territorios y conserva los universales", async ({ page }) => {
+    await page.goto("/?ruta=biblioteca");
+    const result = await page.evaluate(() => {
+        const catalogo = [
+            { id: "evento-co", name: "Evento Colombia", status: "published", calendarEvents: [{ id: "evento-co-25", type: "liturgical", label: "Celebración Colombia", dateRule: { type: "fixed", day: 25, month: 12 }, scope: { type: "diocesan", country: "CO", region: "Diócesis de Colombia" }, rank: "Fiesta", displayInCalendar: true }] },
+            { id: "evento-mx", name: "Evento México", status: "published", calendarEvents: [{ id: "evento-mx-25", type: "liturgical", label: "Celebración México", dateRule: { type: "fixed", day: 25, month: 12 }, scope: { type: "diocesan", country: "MX", region: "Diócesis de México" }, rank: "Solemnidad", displayInCalendar: true }] },
+            { id: "evento-universal", name: "Evento universal", status: "published", calendarEvents: [{ id: "evento-universal-25", type: "liturgical", label: "Celebración universal", dateRule: { type: "fixed", day: 25, month: 12 }, scope: { type: "universal" }, rank: "Solemnidad", displayInCalendar: true }] },
+            { id: "evento-sin-pais", name: "Evento sin país", status: "published", calendarEvents: [{ id: "evento-sin-pais-25", type: "devotional", label: "Devoción sin país definido", dateRule: { type: "fixed", day: 25, month: 12 }, scope: { type: "unknown" }, rank: null, displayInCalendar: true }] }
+        ];
+        const fecha = new Date(2026, 11, 25, 12);
+        return {
+            proximas: obtenerProximasCelebracionesCalendario(catalogo, fecha, 10, 10, "CO").map(item => item.contenido.id),
+            delDia: obtenerCelebracionesDelDia(catalogo, fecha, "CO").map(item => item.id)
+        };
+    });
+    expect(result.proximas).toEqual(["evento-co", "evento-universal", "evento-sin-pais"]);
+    expect(result.delDia).toEqual(["evento-co", "evento-universal", "evento-sin-pais"]);
+});
+
+test("Configuración guarda el país de referencia y lo recupera al recargar", async ({ page }) => {
+    await page.goto("/?ruta=configuracion");
+    const selector = page.locator("#settings-region");
+    await expect(selector).toHaveValue("CO");
+    await selector.selectOption("MX");
+    await expect.poll(() => page.evaluate(() => state.configuracion.region)).toBe("MX");
+    await page.reload();
+    await expect(page.locator("#settings-region")).toHaveValue("MX");
+});
