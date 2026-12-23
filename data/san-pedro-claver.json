@@ -24,7 +24,6 @@
     "day": 9,
     "month": 9,
     "text": "9 de septiembre",
-    "liturgicalRank": "Memoria obligatoria",
     "movable": false
   },
   "quote": {
@@ -457,6 +456,30 @@
         "text": "San Pedro Claver, ayúdame a vivir una caridad concreta, humilde y perseverante. Que mi vida pueda ser para otros un lugar de acogida, respeto y esperanza. Amén."
       },
       "action": "Elige una obra de servicio que puedas mantener durante las próximas semanas y conviértela en un compromiso real."
+    }
+  ],
+  "calendarEvents": [
+    {
+      "id": "san-pedro-claver-colombia-september-9",
+      "type": "liturgical",
+      "label": "Memoria obligatoria de San Pedro Claver en Colombia",
+      "dateRule": {
+        "type": "fixed",
+        "day": 9,
+        "month": 9
+      },
+      "scope": {
+        "type": "particular",
+        "country": "CO",
+        "region": "Colombia",
+        "authority": "Conferencia Episcopal de Colombia"
+      },
+      "rank": "Memoria obligatoria",
+      "sourceIds": [
+        "cec-colombia-own-calendar-2023"
+      ],
+      "displayInCalendar": true,
+      "schedulesNovena": true
     }
   ]
 }
