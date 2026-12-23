@@ -1426,8 +1426,7 @@
         "day": 10,
         "month": 2,
         "text": "10 de febrero",
-        "movable": false,
-        "liturgicalRank": "Memoria facultativa"
+        "movable": false
       },
       "image": "assets/images/santos/san_jose_sanchez_del_rio.webp",
       "prayerStructure": {
@@ -1440,7 +1439,31 @@
           "ave-maria",
           "gloria"
         ]
-      }
+      },
+      "calendarEvents": [
+        {
+          "id": "san-jose-sanchez-del-rio-guadalajara-february-10",
+          "type": "liturgical",
+          "label": "San José Sánchez del Río — memoria en la Arquidiócesis de Guadalajara",
+          "dateRule": {
+            "type": "fixed",
+            "day": 10,
+            "month": 2
+          },
+          "scope": {
+            "type": "particular",
+            "country": "MX",
+            "region": "Arquidiócesis de Guadalajara",
+            "authority": "Arquidiócesis de Guadalajara"
+          },
+          "rank": "Memoria",
+          "sourceIds": [
+            "archdiocese-guadalajara-liturgical-agenda-2023-2024"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": true
+        }
+      ]
     },
     {
       "id": "san-pedro-de-san-jose-de-betancur",
