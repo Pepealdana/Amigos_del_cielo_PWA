@@ -1856,6 +1856,60 @@ test.describe("Adaptador de eventos de calendario", () => {
         });
     });
 
+
+    test("migra Andacollo y Las Lajas a eventos particulares sin perder la programación heredada", async ({ page }) => {
+        await page.goto("/");
+        const result = await page.evaluate(async () => {
+            const [andacolloResponse, lajasResponse] = await Promise.all([
+                fetch("./data/nuestra-senora-del-rosario-de-andacollo.json"),
+                fetch("./data/nuestra-senora-del-rosario-de-las-lajas.json")
+            ]);
+            const andacollo = await andacolloResponse.json();
+            const lajas = await lajasResponse.json();
+            const andacolloEvents = normalizarEventosCalendario(andacollo);
+            const lajasEvents = normalizarEventosCalendario(lajas);
+            return {
+                andacollo: {
+                    dates: andacolloEvents.map(evento => formatearFechaISO(obtenerFechaEventoCalendario(evento, 2027))),
+                    scope: andacolloEvents[0].scope.type,
+                    rank: andacolloEvents[0].rank,
+                    sourceIds: andacolloEvents[0].sourceIds,
+                    scheduler: obtenerEventoProgramadorNovena(andacollo)?.id
+                },
+                lajas: {
+                    dates: lajasEvents.map(evento => formatearFechaISO(obtenerFechaEventoCalendario(evento, 2027))),
+                    types: lajasEvents.map(evento => evento.type),
+                    scopes: lajasEvents.map(evento => evento.scope.type),
+                    ranks: lajasEvents.map(evento => evento.rank),
+                    scheduler: obtenerEventoProgramadorNovena(lajas)?.id,
+                    visibleCount: lajasEvents.filter(evento => evento.displayInCalendar).length
+                },
+                legacyFeastDates: {
+                    andacollo: formatearFechaISO(obtenerFechaEventoCalendario({ type: "legacy-unknown", legacyFeast: andacollo.feast }, 2027)),
+                    lajas: formatearFechaISO(obtenerFechaEventoCalendario({ type: "legacy-unknown", legacyFeast: lajas.feast }, 2027))
+                }
+            };
+        });
+        expect(result).toEqual({
+            andacollo: {
+                dates: ["2027-12-26"],
+                scope: "diocesan",
+                rank: "Solemnidad",
+                sourceIds: ["archdiocese-la-serena-andacollo-solemnity-2017"],
+                scheduler: "andacollo-archdiocese-solemnity-dec-26"
+            },
+            lajas: {
+                dates: ["2027-09-15", "2027-09-16"],
+                types: ["pastoral", "liturgical"],
+                scopes: ["local", "local"],
+                ranks: [null, "Solemnidad"],
+                scheduler: "lajas-vigil-sep-15",
+                visibleCount: 2
+            },
+            legacyFeastDates: { andacollo: "2027-12-26", lajas: "2027-09-15" }
+        });
+    });
+
     test("solo permite un evento programador de novena y mantiene la fecha heredada", async ({ page }) => {
         await page.goto("/");
         const result = await page.evaluate(() => {
