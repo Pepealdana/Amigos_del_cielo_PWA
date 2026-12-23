@@ -62,7 +62,7 @@ Esta primera revisión es estructural y de comportamiento del código. No certif
 - [x] Mejorar «Santo del día».
 - [x] Incorporar próximas celebraciones.
 - [x] Permitir abrir la ficha del santo, beato, advocación o devoción.
-- [ ] Considerar el país configurado por el usuario cuando existan datos fiables.
+- [x] Considerar el país configurado por el usuario cuando existan datos fiables.
 - [x] Mantener funcionamiento offline y adaptación móvil.
 
 ### B4. Auditoría de novenas
@@ -150,3 +150,6 @@ Este horizonte es una propuesta de planificación; las versiones posteriores se 
 - La ficha muestra tipo de celebración, rango documentado y ámbito disponible.
 - Los eventos sin novena abren la ficha del contenido y no una ruta de oración inexistente.
 - La caché del Service Worker se actualiza a v490 y la cobertura E2E incluye eventos de distintas categorías.
+- El país de referencia se elige en Configuración y se guarda localmente.
+- Los eventos con país documentado se filtran por el código configurado; los universales y los de ámbito no especificado se conservan.
+- La selección puede cambiarse sin conexión y no modifica fechas ni rangos litúrgicos.
