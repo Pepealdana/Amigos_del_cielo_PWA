@@ -6,8 +6,7 @@
     "day": 16,
     "month": 8,
     "text": "16 de agosto",
-    "movable": false,
-    "liturgicalRank": "Memoria libre según calendario local"
+    "movable": false
   },
   "image": "assets/images/santos/san_roque.webp",
   "groups": [
