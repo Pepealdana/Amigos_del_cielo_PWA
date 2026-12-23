@@ -144,14 +144,14 @@ function obtenerNovenaEnProgresoActiva(catalogo = [], progreso = {}) {
  * fechas de cada registro publicado, sin limitarse a santos.
  * La agenda conserva las coincidencias entre categorías.
  */
-function obtenerCelebracionesDelDia(catalogo = [], fecha = obtenerFechaActual()) {
+function obtenerCelebracionesDelDia(catalogo = [], fecha = obtenerFechaActual(), pais = state.configuracion?.region || "CO") {
     if (!Array.isArray(catalogo) || !(fecha instanceof Date) || Number.isNaN(fecha.getTime())) {
         return [];
     }
 
     return catalogo
         .flatMap(item => normalizarEventosCalendario(item)
-            .filter(evento => evento.displayInCalendar === true)
+            .filter(evento => evento.displayInCalendar === true && coincideAmbitoCalendarioConPais(evento, pais))
             .flatMap(evento => {
                 const fechaEvento = obtenerFechaEventoCalendario(
                     evento,
