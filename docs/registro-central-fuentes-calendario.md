@@ -132,3 +132,19 @@ La evidencia consultada no permite inferir que el rango de Lima rija automática
 - Los rangos se retiran de los campos globales heredados y se asocian a eventos particulares de México (MX), sin propagarlos al calendario universal.
 - Catálogo y contenido replican exactamente los eventos; cada novena conserva un único selector `schedulesNovena: true`.
 - No se modifica todavía el rango de San José Sánchez del Río: la edición nacional consultada no contiene una entrada para él y la evidencia encontrada no basta para adjudicar un rango nacional.
+
+## Auditoría territorial B2.9.5 — México (grupo 2, 2026-12-23)
+
+- **San José Sánchez del Río:** 10 de febrero, Memoria según la Agenda Litúrgica 2023-2024 de la Arquidiócesis de Guadalajara, con celebración alternativa de Santa Escolástica.
+- El rango se limita al ámbito particular de la Arquidiócesis de Guadalajara (MX); no se generaliza como rango nacional mexicano.
+- Se retira el rango heredado del campo global `feast.liturgicalRank` y se asocia exclusivamente al evento diocesano.
+- Catálogo y contenido replican exactamente el evento y mantienen un único selector `schedulesNovena: true`.
+
+
+### Nota de alcance — San José Sánchez del Río
+
+La revisión comparada de las agendas de Guadalajara detectó una precisión histórica que se conserva para evitar extrapolaciones: la edición 2021-2022 indicaba que la Memoria se celebraba únicamente donde se conservaban reliquias de su cuerpo; las ediciones 2023-2024 y 2025-2026 incluyen el 10 de febrero como Memoria alternativa a Santa Escolástica. Por ello, el registro de esta auditoría se basa en las ediciones posteriores y queda limitado al calendario particular de la Arquidiócesis de Guadalajara. No se presenta como rango nacional mexicano ni como celebración universal.
+
+### Registro revisado sin nuevo evento — Beata Guadalupe Ortiz de Landázuri
+
+La ficha mantiene el 18 de mayo como fecha de celebración y documenta su vínculo histórico y devocional con México. No se crea un evento litúrgico territorial mexicano: las fuentes de la Santa Sede disponibles documentan la beatificación celebrada el 18 de mayo de 2019, pero no acreditan un rango propio nacional o diocesano mexicano. El vínculo biográfico con México, por sí solo, no justifica alterar el calendario.
