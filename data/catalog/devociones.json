@@ -137,7 +137,32 @@
       "feast": {
         "movable": true,
         "text": "Fiesta del Divino Niño Jesús en el Santuario del 20 de Julio — primer domingo de septiembre"
-      }
+      },
+      "calendarEvents": [
+        {
+          "id": "divino-nino-jesus-santuario-september-first-sunday",
+          "type": "devotional",
+          "label": "Fiesta patronal del Divino Niño Jesús en el Santuario del 20 de Julio",
+          "dateRule": {
+            "type": "nth-weekday",
+            "month": 9,
+            "weekday": 0,
+            "occurrence": 1
+          },
+          "scope": {
+            "type": "local",
+            "country": "CO",
+            "region": "Bogotá D.C., Santuario del 20 de Julio",
+            "authority": "Santuario del Divino Niño Jesús del 20 de Julio"
+          },
+          "rank": null,
+          "sourceIds": [
+            "visit-bogota-divino-nino-santuario-patronal"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": true
+        }
+      ]
     },
     {
       "id": "santos-arcangeles",
@@ -210,7 +235,32 @@
         "month": 9,
         "text": "14 de septiembre — Exaltación de la Santa Cruz y celebración del Señor de los Milagros de Buga",
         "movable": false
-      }
+      },
+      "calendarEvents": [
+        {
+          "id": "senor-milagros-buga-september-14-devotion",
+          "type": "devotional",
+          "label": "Celebración devocional del Señor de los Milagros de Buga",
+          "dateRule": {
+            "type": "fixed",
+            "day": 14,
+            "month": 9
+          },
+          "scope": {
+            "type": "local",
+            "country": "CO",
+            "region": "Buga, Valle del Cauca",
+            "authority": "Santuario del Señor de los Milagros de Buga"
+          },
+          "rank": null,
+          "sourceIds": [
+            "basilica-buga-annual-novena-feast-2021",
+            "basilica-buga-rogativas-septennial-2025"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": true
+        }
+      ]
     },
     {
       "id": "senor-de-los-milagros-peru",
