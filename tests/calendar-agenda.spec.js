@@ -1,0 +1,37 @@
+const { test, expect } = require("@playwright/test");
+
+test("Biblioteca incluye eventos que no programan novena y conserva su ámbito", async ({ page }) => {
+    await page.goto("/?ruta=biblioteca");
+    const result = await page.evaluate(() => {
+        const fecha = new Date(2026, 11, 23);
+        const catalogo = [
+            { id: "evento-liturgico", name: "Contenido litúrgico", status: "published", calendarEvents: [{ id: "liturgico-25-diciembre", type: "liturgical", label: "Celebración litúrgica de prueba", dateRule: { type: "fixed", day: 25, month: 12 }, scope: { type: "particular", country: "CO", region: "Colombia" }, rank: "Fiesta", displayInCalendar: true, schedulesNovena: false }] },
+            { id: "evento-devocional", name: "Contenido devocional", status: "published", calendarEvents: [{ id: "devocional-28-diciembre", type: "devotional", label: "Memoria devocional de prueba", dateRule: { type: "fixed", day: 28, month: 12 }, scope: { type: "universal" }, rank: null, displayInCalendar: true, schedulesNovena: false }] },
+            { id: "evento-anio-siguiente", name: "Contenido de enero", status: "published", calendarEvents: [{ id: "enero-1", type: "liturgical", label: "Celebración del primer día del año", dateRule: { type: "fixed", day: 1, month: 1 }, scope: { type: "universal" }, rank: null, displayInCalendar: true, schedulesNovena: false }] },
+            { id: "evento-oculto", name: "No debe aparecer", status: "published", calendarEvents: [{ id: "oculto", type: "devotional", dateRule: { type: "fixed", day: 26, month: 12 }, displayInCalendar: false, schedulesNovena: false }] }
+        ];
+        return obtenerProximasCelebracionesCalendario(catalogo, fecha, 10, 8).map(item => ({ id: item.contenido.id, date: item.fecha.toISOString().slice(0, 10), days: item.diasRestantes, scope: item.ambito, type: item.tipoEtiqueta }));
+    });
+    expect(result).toEqual([
+        { id: "evento-liturgico", date: "2026-12-25", days: 2, scope: "Colombia", type: "Celebración litúrgica" },
+        { id: "evento-devocional", date: "2026-12-28", days: 5, scope: "Universal", type: "Celebración devocional" },
+        { id: "evento-anio-siguiente", date: "2027-01-01", days: 9, scope: "Universal", type: "Celebración litúrgica" }
+    ]);
+    await expect(page.locator(".library-new")).toBeVisible();
+});
+
+test("las celebraciones abren una novena solo cuando el contenido tiene una disponible", async ({ page }) => {
+    await page.goto("/?ruta=biblioteca");
+    const actions = await page.evaluate(() => {
+        const soloEvento = { id: "evento-sin-novena", name: "Celebración sin novena", calendarEvents: [] };
+        const conNovena = { id: "contenido-con-novena", name: "Contenido con novena", days: [{ day: 1 }] };
+        return [soloEvento, conNovena].map(item => ({
+            action: obtenerAccionCelebracionBiblioteca(item),
+            label: obtenerTextoAccionCelebracionBiblioteca(item)
+        }));
+    });
+    expect(actions).toEqual([
+        { action: "open-profile", label: "Conocer" },
+        { action: "open-novena", label: "Ver novena" }
+    ]);
+});

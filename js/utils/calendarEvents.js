@@ -234,6 +234,78 @@ function obtenerResumenEventosCalendario(contenido, anio = obtenerFechaActual().
         });
 }
 
+/*
+ * Agenda de celebraciones futuras: incluye eventos litúrgicos,
+ * devocionales y conmemorativos, aunque no programen una novena.
+ * Las fechas se resuelven con el modelo de eventos y su ámbito se conserva.
+ */
+function obtenerEtiquetaAmbitoCalendario(scope) {
+    if (!scope || typeof scope !== "object") return "Ámbito no especificado";
+    if (scope.type === "universal") return "Universal";
+    const region = String(scope.region || scope.countryName || "").trim();
+    if (region) return region;
+    if (scope.country) return String(scope.country).trim();
+    return scope.type === "unknown" ? "Ámbito no especificado" : "Ámbito particular";
+}
+
+function obtenerTipoEtiquetaCalendario(tipo) {
+    const etiquetas = {
+        liturgical: "Celebración litúrgica",
+        devotional: "Celebración devocional",
+        devotion: "Celebración devocional",
+        anniversary: "Aniversario",
+        commemorative: "Conmemoración",
+        public: "Celebración pública",
+        pastoral: "Jornada pastoral"
+    };
+    return etiquetas[String(tipo || "").toLowerCase()] || (tipo === "legacy-unknown" ? "Celebración sin clasificar" : "Celebración");
+}
+
+function obtenerProximasCelebracionesCalendario(catalogo = [], fechaActual = obtenerFechaActual(), ventanaDias = 30, limite = 8) {
+    if (!Array.isArray(catalogo) || !(fechaActual instanceof Date) ||
+        Number.isNaN(fechaActual.getTime()) || !Number.isInteger(ventanaDias) ||
+        ventanaDias < 0 || ventanaDias > 366 || !Number.isInteger(limite) ||
+        limite < 1 || limite > 50) return [];
+
+    const hoy = crearFechaLocal(fechaActual.getFullYear(), fechaActual.getMonth() + 1, fechaActual.getDate());
+    return catalogo
+        .filter(item => item && (item.status === "published" || !item.status))
+        .flatMap(item => normalizarEventosCalendario(item)
+            .filter(evento => evento.displayInCalendar === true)
+            .flatMap(evento => {
+                let fecha = null;
+                for (let desplazamientoAnio = 0; desplazamientoAnio <= 8; desplazamientoAnio++) {
+                    const candidata = obtenerFechaEventoCalendario(evento, hoy.getFullYear() + desplazamientoAnio);
+                    if (candidata instanceof Date && candidata >= hoy) {
+                        fecha = candidata;
+                        break;
+                    }
+                }
+                if (!(fecha instanceof Date)) return [];
+                const diasRestantes = diferenciaDiasCalendario(hoy, fecha);
+                if (diasRestantes < 0 || diasRestantes > ventanaDias) return [];
+                return [{
+                    contenido: item, evento, fecha, diasRestantes,
+                    ambito: obtenerEtiquetaAmbitoCalendario(evento.scope),
+                    tipoEtiqueta: obtenerTipoEtiquetaCalendario(evento.type)
+                }];
+            }))
+        .sort((a, b) => {
+            if (a.diasRestantes !== b.diasRestantes) return a.diasRestantes - b.diasRestantes;
+            const prioridad = valor => {
+                const rango = String(valor || "").toLowerCase();
+                if (rango.includes("solemnidad")) return 4;
+                if (rango.includes("fiesta")) return 3;
+                if (rango.includes("memoria")) return 2;
+                return 0;
+            };
+            const diferenciaPrioridad = prioridad(b.evento.rank) - prioridad(a.evento.rank);
+            if (diferenciaPrioridad) return diferenciaPrioridad;
+            return String(a.evento.label || a.contenido.name || "").localeCompare(String(b.evento.label || b.contenido.name || ""), "es");
+        })
+        .slice(0, limite);
+}
+
 function obtenerTextoCelebracionesCalendario(contenido, anio) {
     return obtenerResumenEventosCalendario(contenido, anio)
         .map(evento => evento.texto)

@@ -52,41 +52,8 @@ function obtenerNovenasSeguimientoBiblioteca() {
 }
 
 function obtenerProximasCelebracionesBiblioteca() {
-    if (typeof obtenerCandidatosCalendario !== "function") {
-        return [];
-    }
-
-    return obtenerCandidatosCalendario(obtenerContenidoBiblioteca())
-        .filter(item => item.estado?.estado === "proxima")
-        .sort((a, b) => a.estado.inicio.getTime() - b.estado.inicio.getTime())
-        .slice(0, 4);
-}
-
-function calcularDiasHastaBiblioteca(fecha) {
-    if (!(fecha instanceof Date)) {
-        return null;
-    }
-
-    const hoy = new Date();
-    const inicioHoy = new Date(
-        hoy.getFullYear(),
-        hoy.getMonth(),
-        hoy.getDate()
-    );
-
-    const inicioFecha = new Date(
-        fecha.getFullYear(),
-        fecha.getMonth(),
-        fecha.getDate()
-    );
-
-    return Math.max(
-        0,
-        Math.round(
-            (inicioFecha.getTime() - inicioHoy.getTime()) /
-            86400000
-        )
-    );
+    if (typeof obtenerProximasCelebracionesCalendario !== "function") return [];
+    return obtenerProximasCelebracionesCalendario(obtenerContenidoBiblioteca(), obtenerFechaActual(), 30, 8);
 }
 
 function obtenerImagenBiblioteca(item) {
@@ -277,32 +244,29 @@ function renderBiblioteca(catalogo = []) {
                 <section class="library-next" aria-labelledby="library-next-title">
                     <div class="library-section-heading">
                         <div>
-                            <p class="library-kicker">Calendario</p>
+                            <p class="library-kicker">Calendario · próximos 30 días</p>
                             <h3 id="library-next-title">Próximas celebraciones</h3>
-                            <p class="library-section-description">Conoce cuándo comienza cada novena y cuándo se celebra su festividad.</p>
+                            <p class="library-section-description">Celebraciones registradas en el calendario, con el ámbito disponible.</p>
                         </div>
                     </div>
 
                     <div class="library-upcoming-list">
-                        ${proximas.map(({ novena, estado }) => {
-                            const diasInicio = calcularDiasHastaBiblioteca(estado.inicio);
-                            const inicioLabel = diasInicio === 0
-                                ? "La novena comienza hoy"
-                                : diasInicio === 1
-                                    ? "La novena comienza mañana"
-                                    : `La novena comienza en ${diasInicio} días`;
+                        ${proximas.map(({ contenido, evento, fecha, diasRestantes, ambito, tipoEtiqueta }) => {
+                            const fechaLabel = diasRestantes === 0 ? "Hoy" : diasRestantes === 1 ? "Mañana" : "En " + diasRestantes + " días";
+                            const fechaTexto = formatearFechaLiturgica({ day: fecha.getDate(), month: fecha.getMonth() + 1 });
+                            const detalle = evento.rank ? tipoEtiqueta + " · " + evento.rank : tipoEtiqueta;
                             return `
                                 <article class="library-upcoming-item">
                                     <div class="library-upcoming-visual">
-                                        ${obtenerImagenBiblioteca(novena) ? `<img class="library-upcoming-image" src="${escaparHTML(obtenerImagenBiblioteca(novena))}" alt="${escaparHTML(novena.name)}" loading="lazy" decoding="async">` : `<span class="library-upcoming-image library-visual-placeholder" aria-hidden="true">✦</span>`}
+                                        ${obtenerImagenBiblioteca(contenido) ? `<img class="library-upcoming-image" src="${escaparHTML(obtenerImagenBiblioteca(contenido))}" alt="" loading="lazy" decoding="async">` : `<span class="library-upcoming-image library-visual-placeholder" aria-hidden="true">✦</span>`}
                                         <div class="library-upcoming-copy">
-                                            <span class="library-card-label">Próxima novena</span>
-                                            <strong>${escaparHTML(novena.name)}</strong>
-                                            <span class="library-upcoming-start">${inicioLabel} · ${escaparHTML(formatearFechaLiturgica({ day: estado.inicio.getDate(), month: estado.inicio.getMonth() + 1 }))}</span>
-                                            <span class="library-upcoming-feast">Celebración: ${escaparHTML(obtenerTextoCelebracionesCalendario(novena, estado.fin.getFullYear()) || (Array.isArray(novena.calendarEvents) ? "" : formatearFechaLiturgica(novena.feast)))}</span>
+                                            <span class="library-card-label">${escaparHTML(detalle)}</span>
+                                            <strong>${escaparHTML(evento.label || contenido.name)}</strong>
+                                            <span class="library-upcoming-start">${fechaLabel} · ${escaparHTML(fechaTexto)}</span>
+                                            <span class="library-upcoming-feast">${escaparHTML(contenido.name)} · Ámbito: ${escaparHTML(ambito)}</span>
                                         </div>
                                     </div>
-                                    <button class="btn btn-outline library-upcoming-button" type="button" data-action="open-novena" data-id="${escaparHTML(novena.id)}">Iniciar contenido</button>
+                                    <button class="btn btn-outline library-upcoming-button" type="button" data-action="${obtenerAccionCelebracionBiblioteca(contenido)}" data-id="${escaparHTML(contenido.id)}">${obtenerTextoAccionCelebracionBiblioteca(contenido)}</button>
                                 </article>
                             `;
                         }).join("")}
@@ -360,6 +324,14 @@ function tieneNovenaDisponibleBiblioteca(item) {
 
     return Array.isArray(state.catalogo) &&
         state.catalogo.some(novena => novena?.id === item.id);
+}
+
+function obtenerAccionCelebracionBiblioteca(item) {
+    return tieneNovenaDisponibleBiblioteca(item) ? "open-novena" : "open-profile";
+}
+
+function obtenerTextoAccionCelebracionBiblioteca(item) {
+    return tieneNovenaDisponibleBiblioteca(item) ? "Ver novena" : "Conocer";
 }
 
 function renderResultadosBiblioteca(texto = "") {

@@ -36,7 +36,7 @@ La aplicación continuará desarrollándose como una **PWA multiplataforma**, pe
 
 **Catálogo verificado en main:** 119 registros (68 santos, 9 beatos, 35 advocaciones marianas y 7 devociones).
 
-**Service Worker en main:** caché v487.
+**Service Worker en main:** caché v489.
 
 La etapa V1.9 de navegación, accesibilidad y experiencia de lectura está integrada en main. El Bloque B se ejecuta conforme a docs/bloque-b-matriz.md.
 
@@ -146,7 +146,7 @@ La matriz de trabajo, auditoría estructural inicial, hallazgos y criterios de a
 - [x] B1: inventario estructural de calendarios y celebraciones.
 - [ ] B1: verificación litúrgica con fuentes oficiales.
 - [ ] B2: normalización de fechas y reglas móviles.
-- [ ] B3: mejoras funcionales del calendario.
+- [ ] B3: mejoras funcionales del calendario (en curso: agenda de celebraciones litúrgicas y devocionales, con ámbito y fechas próximas).
 - [ ] B4–B5: auditoría y enriquecimiento editorial de novenas.
 - [ ] B6: validación integral.
 
