@@ -286,6 +286,49 @@
       ],
       "status": "verified",
       "notes": "La noticia informa que el párroco del Santuario, P. Luis Carlos Gavilanes, dio a conocer la programación patronal de 2026: 15 de septiembre, vísperas; 16 de septiembre, día central y solemnidad de Nuestra Señora de Las Lajas. Es una fuente periodística local que atribuye el dato al rector del Santuario y documenta el programa de 2026; no equivale a un decreto de promulgación del calendario propio."
+    },
+    {
+      "id": "eglise-catholique-fr-bernadette-february-18",
+      "title": "Sainte Bernadette — saint du jour, 18 février",
+      "publisher": "Église catholique en France",
+      "authorityType": "bishops-conference",
+      "scope": {
+        "type": "particular",
+        "jurisdiction": "Francia"
+      },
+      "url": "https://eglise.catholique.fr/saint-du-jour/18/02/sainte-bernadette/",
+      "language": "fr",
+      "publishedAt": null,
+      "accessedAt": "2026-12-23",
+      "evidenceType": "official-publication",
+      "supports": [
+        "event-date",
+        "devotional-practice",
+        "event-scope"
+      ],
+      "status": "verified",
+      "notes": "La página institucional presenta a Santa Bernardita como santa del día 18 de febrero. Respalda la conmemoración en Francia, pero no declara un grado litúrgico; por ello el evento se registra como devocional y sin rango. El Santuario de Lourdes documenta además el 16 de abril como aniversario de su muerte."
+    },
+    {
+      "id": "holy-see-nicaragua-purisima-devotion-2024",
+      "title": "Carta al Pueblo de Dios que peregrina en Nicaragua con motivo de la Novena de la Inmaculada Concepción",
+      "publisher": "Santa Sede",
+      "authorityType": "holy-see",
+      "scope": {
+        "type": "devotional",
+        "jurisdiction": "Devoción de La Purísima en Nicaragua"
+      },
+      "url": "https://www.vatican.va/content/francesco/es/letters/2024/documents/20241202-lettera-popolo-nicaragua.html",
+      "language": "es",
+      "publishedAt": "2024-12-02",
+      "accessedAt": "2026-12-23",
+      "evidenceType": "pastoral-document",
+      "supports": [
+        "devotional-practice",
+        "event-scope"
+      ],
+      "status": "verified",
+      "notes": "La carta reconoce expresamente la novena de la Inmaculada y la expresión devocional «¿Quién causa tanta alegría? ¡La Concepción de María!». No asigna un rango litúrgico distinto de la solemnidad universal de la Inmaculada Concepción."
     }
   ],
   "notes": "Fuentes piloto incorporadas por evidencia documental. 'verified' significa que el documento y los atributos indicados se han comprobado; no significa que todos los usos o ámbitos de una fecha estén automáticamente aprobados."
