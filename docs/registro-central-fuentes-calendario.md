@@ -124,3 +124,12 @@ La evidencia consultada no permite inferir que el rango de Lima rija automática
 - Se detectó una ficha institucional de iglesia.cl consultada que todavía presenta el 16 de julio como memoria y traslada la solemnidad al último domingo de septiembre. Se registra como fuente en revisión, no se vincula al calendario activo y no prevalece frente al decreto de 2008 y la edición 2024 aprobada por la CECh y confirmada por la Santa Sede.
 - Los cuatro nuevos eventos se limitan a Chile mediante scope particular y no propagan sus rangos al calendario universal. Además, se conserva el evento diocesano ya existente de Nuestra Señora de Andacollo. Catálogo y contenido replican los mismos eventos y cada novena conserva un único selector programador.
 
+
+
+## Auditoría territorial B2.9.5 — Ecuador (grupo 1, 2026-12-23)
+
+- **Santa Mariana de Jesús:** 26 de mayo, Fiesta según comunicado oficial de la Arquidiócesis de Quito. El evento se limita al ámbito diocesano de Quito; no se atribuye rango nacional sin calendario propio ecuatoriano oficial que lo confirme.
+- Se retira el rango heredado de `feast.liturgicalRank` y se conserva como rango del evento particular diocesano, respaldado por la fuente registrada.
+- Catálogo y contenido replican el mismo evento y conservan un único selector `schedulesNovena: true`.
+- **Nuestra Señora de El Quinche:** se conserva en revisión. La fecha del 21 de noviembre aparece en fuentes devocionales, pero falta una fuente eclesiástica primaria consultada que determine el rango y el alcance litúrgico; no se crea evento tipado todavía.
+- **Nuestra Señora de El Cisne:** se conserva en revisión. La Diócesis de Loja documenta la devoción y la romería de agosto, pero no se atribuye un rango litúrgico ni se confunde la fecha devocional con la solemnidad universal de la Asunción.
