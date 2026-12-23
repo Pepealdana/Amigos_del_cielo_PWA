@@ -146,7 +146,7 @@ La matriz de trabajo, auditoría estructural inicial, hallazgos y criterios de a
 - [x] B1: inventario estructural de calendarios y celebraciones.
 - [ ] B1: verificación litúrgica con fuentes oficiales.
 - [ ] B2: normalización de fechas y reglas móviles.
-- [ ] B3: mejoras funcionales del calendario (en curso: agenda de celebraciones litúrgicas y devocionales, con ámbito y fechas próximas).
+- [ ] B3: mejoras funcionales del calendario (4/5 entregables; agenda de próximas celebraciones, ficha de contenido y celebración del día integradas; falta contexto por país configurado).
 - [ ] B4–B5: auditoría y enriquecimiento editorial de novenas.
 - [ ] B6: validación integral.
 
