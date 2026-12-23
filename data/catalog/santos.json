@@ -1905,8 +1905,7 @@
         "month": 2,
         "text": "18 de febrero",
         "movable": false,
-        "liturgicalRank": "Memoria (Francia)",
-        "note": "En Francia y en el Santuario de Lourdes se celebra a Santa Bernardita el 18 de febrero, en relación con la tercera aparición. Su conmemoración también aparece el 16 de abril, fecha de su muerte."
+        "note": "En Francia y en el Santuario de Lourdes se conmemora a Santa Bernardita el 18 de febrero, fecha de la tercera aparición. También se recuerda el 16 de abril, aniversario de su muerte."
       },
       "search": [
         "santa bernardita",
@@ -2038,7 +2037,31 @@
           "ave-maria",
           "gloria"
         ]
-      }
+      },
+      "calendarEvents": [
+        {
+          "id": "bernadette-france-february-18",
+          "type": "devotional",
+          "label": "Conmemoración de Santa Bernardita en Francia",
+          "dateRule": {
+            "type": "fixed",
+            "day": 18,
+            "month": 2
+          },
+          "scope": {
+            "type": "particular",
+            "country": "FR",
+            "region": "Francia",
+            "authority": "Église catholique en France"
+          },
+          "rank": null,
+          "sourceIds": [
+            "eglise-catholique-fr-bernadette-february-18"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": true
+        }
+      ]
     },
     {
       "id": "santa-clara-de-asis",
@@ -2439,8 +2462,7 @@
         "day": 16,
         "month": 8,
         "text": "16 de agosto",
-        "movable": false,
-        "liturgicalRank": "Memoria libre según calendario local"
+        "movable": false
       },
       "image": "assets/images/santos/san_roque.webp",
       "prayerStructure": {

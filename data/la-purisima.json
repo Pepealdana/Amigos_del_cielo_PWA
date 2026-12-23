@@ -11,7 +11,6 @@
     "movable": false,
     "note": "La Purísima es la expresión devocional nicaragüense vinculada a la solemnidad de la Inmaculada Concepción, que la Iglesia celebra el 8 de diciembre. No constituye una segunda solemnidad litúrgica."
   },
-  "liturgicalRank": "Devoción popular",
   "quote": {
     "text": "«¿Quién causa tanta alegría? ¡La Concepción de María!»",
     "reference": "Grito tradicional de la devoción a la Inmaculada Concepción en Nicaragua. El papa Francisco lo recogió expresamente en su carta al pueblo nicaragüense con motivo de la novena de 2024; no se presenta como una frase pronunciada por la Virgen."
@@ -292,5 +291,29 @@
     "Código de Derecho Canónico, canon 1246, sobre la solemnidad de la Inmaculada Concepción."
   ],
   "status": "published",
-  "category": "María"
+  "category": "María",
+  "calendarEvents": [
+    {
+      "id": "la-purisima-nicaragua-december-8",
+      "type": "devotional",
+      "label": "Celebración de La Purísima en Nicaragua",
+      "dateRule": {
+        "type": "fixed",
+        "day": 8,
+        "month": 12
+      },
+      "scope": {
+        "type": "devotional",
+        "country": "NI",
+        "region": "Nicaragua",
+        "authority": "Tradición devocional del pueblo nicaragüense"
+      },
+      "rank": null,
+      "sourceIds": [
+        "holy-see-angelus-purisima-nicaragua-2024"
+      ],
+      "displayInCalendar": true,
+      "schedulesNovena": true
+    }
+  ]
 }
