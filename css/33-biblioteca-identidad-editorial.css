@@ -699,3 +699,12 @@ body.dark #view .library-new .library-follow-status.is-paused {
     align-self: flex-start;
   }
 }
+
+
+/* Metadatos del evento diario: lectura en líneas independientes y sin saturar la tarjeta. */
+#view .library-new .library-today-content .library-card-meta {
+  display: block;
+  margin-top: .28rem;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}

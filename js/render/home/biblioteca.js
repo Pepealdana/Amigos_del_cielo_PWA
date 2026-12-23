@@ -21,12 +21,8 @@ function obtenerContenidoBiblioteca() {
 }
 
 function obtenerSantoDelDiaBiblioteca() {
-    const santos = Array.isArray(state.catalogosV2?.santos)
-        ? state.catalogosV2.santos
-        : [];
-
     return typeof obtenerSantoDelDia === "function"
-        ? obtenerSantoDelDia(santos)
+        ? obtenerSantoDelDia(obtenerContenidoBiblioteca())
         : null;
 }
 
@@ -64,6 +60,9 @@ function obtenerImagenBiblioteca(item) {
 function renderBiblioteca(catalogo = []) {
     const contenido = obtenerContenidoBiblioteca();
     const santoDelDia = obtenerSantoDelDiaBiblioteca();
+    const tipoCelebracionHoy = obtenerTipoEtiquetaCalendario(santoDelDia?.calendarEvent?.type);
+    const ambitoCelebracionHoy = obtenerEtiquetaAmbitoCalendario(santoDelDia?.calendarEvent?.scope);
+    const rangoCelebracionHoy = String(santoDelDia?.calendarEvent?.rank || "").trim();
     const novenasSeguimiento = obtenerNovenasSeguimientoBiblioteca();
     const proximas = obtenerProximasCelebracionesBiblioteca();
 
@@ -113,7 +112,7 @@ function renderBiblioteca(catalogo = []) {
                 <div class="library-section-heading">
                     <div>
                         <p class="library-kicker">Para hoy</p>
-                        <h3 id="library-today-title">Un momento para acercarte a Dios</h3>
+                        <h3 id="library-today-title">La celebración de hoy</h3>
                     </div>
                     
                 </div>
@@ -131,22 +130,19 @@ function renderBiblioteca(catalogo = []) {
                         `}
 
                         <div class="library-today-content">
-                            <span class="library-card-label">Santo del día</span>
+                            <span class="library-card-label">Celebración del día · ${escaparHTML(tipoCelebracionHoy)}</span>
                             <h4>${escaparHTML(santoDelDia.name)}</h4>
                             ${santoDelDia.title ? `
                                 <p>${escaparHTML(santoDelDia.title)}</p>
                             ` : ""}
-                            ${santoDelDia.feast?.text ? `
-                                <span class="library-card-meta">
-                                    ${escaparHTML(santoDelDia.feast.text)}
-                                </span>
-                            ` : ""}
+                            ${rangoCelebracionHoy ? `<span class="library-card-meta">Rango: ${escaparHTML(rangoCelebracionHoy)}</span>` : ""}
+                            <span class="library-card-meta">Ámbito: ${escaparHTML(ambitoCelebracionHoy)}</span>
                             <button
                                 class="btn btn-primary"
                                 type="button"
-                                data-action="${(state.catalogo || []).some(novena => novena.id === santoDelDia.id) ? "open-novena" : "open-profile"}"
+                                data-action="open-profile"
                                 data-id="${escaparHTML(santoDelDia.id)}">
-                                ${(state.catalogo || []).some(novena => novena.id === santoDelDia.id) ? "Abrir novena" : "Conocerlo"}
+                                Conocer
                             </button>
                         </div>
                     </article>
