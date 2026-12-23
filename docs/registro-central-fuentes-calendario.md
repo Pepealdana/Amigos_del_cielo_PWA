@@ -132,3 +132,11 @@ La evidencia consultada no permite inferir que el rango de Lima rija automática
 - Los rangos se retiran de los campos globales heredados y se asocian a eventos particulares de México (MX), sin propagarlos al calendario universal.
 - Catálogo y contenido replican exactamente los eventos; cada novena conserva un único selector `schedulesNovena: true`.
 - No se modifica todavía el rango de San José Sánchez del Río: la edición nacional consultada no contiene una entrada para él y la evidencia encontrada no basta para adjudicar un rango nacional.
+
+
+## Auditoría territorial B2.9.5 — México (grupo 2, 2026-12-23)
+
+- **San José Sánchez del Río:** 10 de febrero, Memoria según la Agenda Litúrgica 2023-2024 de la Arquidiócesis de Guadalajara, con celebración alternativa de Santa Escolástica.
+- El rango se limita al ámbito particular de la Arquidiócesis de Guadalajara (MX); no se generaliza como rango nacional mexicano.
+- Se retira el rango heredado del campo global `feast.liturgicalRank` y se asocia exclusivamente al evento diocesano.
+- Catálogo y contenido replican exactamente el evento y mantienen un único selector `schedulesNovena: true`.
