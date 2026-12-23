@@ -725,8 +725,7 @@
         "text": "8 de diciembre",
         "day": 8,
         "month": 12,
-        "movable": false,
-        "liturgicalRank": "Devoción popular"
+        "movable": false
       },
       "prayerStructure": {
         "type": "standard-novena",
@@ -738,7 +737,31 @@
           "ave-maria",
           "gloria"
         ]
-      }
+      },
+      "calendarEvents": [
+        {
+          "id": "la-purisima-nicaragua-december-8",
+          "type": "devotional",
+          "label": "Celebración de La Purísima en Nicaragua",
+          "dateRule": {
+            "type": "fixed",
+            "day": 8,
+            "month": 12
+          },
+          "scope": {
+            "type": "devotional",
+            "country": "NI",
+            "region": "Nicaragua",
+            "authority": "Tradición devocional del pueblo nicaragüense"
+          },
+          "rank": null,
+          "sourceIds": [
+            "holy-see-nicaragua-purisima-devotion-2024"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": true
+        }
+      ]
     },
     {
       "id": "inmaculada-concepcion",
