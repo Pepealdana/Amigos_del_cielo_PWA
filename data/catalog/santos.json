@@ -420,8 +420,7 @@
         "day": 9,
         "month": 9,
         "text": "9 de septiembre",
-        "movable": false,
-        "liturgicalRank": "Memoria obligatoria"
+        "movable": false
       },
       "image": "assets/images/santos/san_pedro_claver.webp",
       "prayerStructure": {
@@ -434,7 +433,31 @@
           "ave-maria",
           "gloria"
         ]
-      }
+      },
+      "calendarEvents": [
+        {
+          "id": "san-pedro-claver-colombia-september-9",
+          "type": "liturgical",
+          "label": "Memoria obligatoria de San Pedro Claver en Colombia",
+          "dateRule": {
+            "type": "fixed",
+            "day": 9,
+            "month": 9
+          },
+          "scope": {
+            "type": "particular",
+            "country": "CO",
+            "region": "Colombia",
+            "authority": "Conferencia Episcopal de Colombia"
+          },
+          "rank": "Memoria obligatoria",
+          "sourceIds": [
+            "cec-colombia-own-calendar-2023"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": true
+        }
+      ]
     },
     {
       "id": "san-camilo-de-lelis",
@@ -1154,8 +1177,7 @@
         "day": 21,
         "month": 10,
         "text": "21 de octubre",
-        "movable": false,
-        "liturgicalRank": "Memoria obligatoria"
+        "movable": false
       },
       "image": "assets/images/santos/santa_laura_montoya.webp",
       "prayerStructure": {
@@ -1168,7 +1190,31 @@
           "ave-maria",
           "gloria"
         ]
-      }
+      },
+      "calendarEvents": [
+        {
+          "id": "santa-laura-montoya-colombia-october-21",
+          "type": "liturgical",
+          "label": "Memoria obligatoria de Santa Laura Montoya en Colombia",
+          "dateRule": {
+            "type": "fixed",
+            "day": 21,
+            "month": 10
+          },
+          "scope": {
+            "type": "particular",
+            "country": "CO",
+            "region": "Colombia",
+            "authority": "Conferencia Episcopal de Colombia"
+          },
+          "rank": "Memoria obligatoria",
+          "sourceIds": [
+            "cec-colombia-own-calendar-2023"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": true
+        }
+      ]
     },
     {
       "id": "santa-margarita-maria-alacoque",
