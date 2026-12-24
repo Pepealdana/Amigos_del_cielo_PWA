@@ -125,3 +125,23 @@ function renderOracionesComunesDelDia(novena) {
         </section>
     `;
 }
+
+
+function renderLecturaBiblicaDelDia(dia) {
+    const lectura = dia?.bible;
+    if (!lectura || typeof lectura.reference !== "string" || typeof lectura.text !== "string") {
+        return "";
+    }
+
+    return `
+        <section class="novena-bible-reading" aria-label="Lectura bíblica del día">
+            <h3>Lectura bíblica</h3>
+            <p class="novena-bible-reference">${escaparHTML(lectura.reference)}</p>
+            <blockquote>${escaparHTML(lectura.text)}</blockquote>
+            <p class="novena-bible-translation">Reina-Valera 1909</p>
+            ${lectura.note
+                ? `<p class="novena-bible-note">${escaparHTML(lectura.note)}</p>`
+                : ""}
+        </section>
+    `;
+}
