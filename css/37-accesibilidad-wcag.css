@@ -95,3 +95,13 @@ body.dark #view .settings-page .settings-appearance-panel .appearance-options bu
 body[data-theme="dark"] #view .settings-page .settings-appearance-panel .appearance-options button.appearance-option > .appearance-option-description {
   color: #b2c4d3 !important;
 }
+
+
+/* B4 follow-up: WCAG AA for agenda metadata and secondary agenda actions. */
+#view .calendar-agenda-content > span,
+#view .calendar-agenda-content .calendar-agenda-category {
+  color: #52677b !important;
+}
+#view .calendar-agenda-list li.calendar-agenda-item > .btn-secondary {
+  color: #263d55 !important;
+}
