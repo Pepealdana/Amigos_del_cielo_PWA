@@ -39,6 +39,11 @@ test("las celebraciones abren una novena solo cuando el contenido tiene una disp
 test("Biblioteca presenta la celebración del día desde cualquier categoría y muestra su ámbito", async ({ page }) => {
     await page.clock.install({ time: new Date("2026-12-25T12:00:00") });
     await page.goto("/?ruta=biblioteca");
+
+    // Esperar a que termine la carga real del catálogo antes de sustituirlo por datos aislados.
+    await page.waitForFunction(() =>
+        Array.isArray(state.catalogo) && state.catalogo.length >= 119
+    );
     await page.evaluate(() => {
         state.configuracion.region = "CO";
         state.catalogo = [
