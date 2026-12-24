@@ -110,6 +110,12 @@
       "organization": "Arzobispado de San Salvador",
       "url": "https://arzobispadosansalvador.org/sobre-nosotros/resena-historica/",
       "type": "official"
+    },
+    {
+      "title": "Óscar Arnolfo Romero Galdámez — biografía oficial",
+      "organization": "Dicasterio para las Causas de los Santos",
+      "url": "https://www.causesanti.va/it/santi-e-beati/oscar-romero.html",
+      "type": "official"
     }
   ],
   "interventions": [
@@ -216,7 +222,7 @@
       "title": "Permanecer en Cristo",
       "life": {
         "title": "Conozcamos su vida",
-        "text": "Contemplemos el testimonio de San Óscar Romero desde su ministerio pastoral, su fidelidad a Cristo y el contexto histórico de El Salvador."
+        "text": "Óscar Arnulfo Romero nació en Ciudad Barrios, El Salvador, el 15 de agosto de 1917. A los doce años ingresó en el Seminario Menor de San Miguel, donde comenzó una formación que orientaría su vida al sacerdocio."
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
@@ -226,7 +232,7 @@
       "reflection": "¿Qué me ayuda a permanecer cerca de Cristo?",
       "intention": {
         "title": "Intención del día",
-        "text": "Por quienes necesitan vivir esta virtud en sus circunstancias concretas."
+        "text": "Por los niños, adolescentes y jóvenes que descubren su vocación y necesitan acompañamiento para crecer en la fe."
       },
       "prayer": {
         "title": "Oración del día",
@@ -240,7 +246,7 @@
       "title": "Acompañar al que sufre",
       "life": {
         "title": "Conozcamos su vida",
-        "text": "Contemplemos el testimonio de San Óscar Romero desde su ministerio pastoral, su fidelidad a Cristo y el contexto histórico de El Salvador."
+        "text": "En 1937 fue enviado a Roma para continuar sus estudios. Allí recibió la ordenación sacerdotal el 4 de abril de 1942; debido a la situación de guerra en Europa regresó a El Salvador en 1943 antes de concluir el doctorado."
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
@@ -250,7 +256,7 @@
       "reflection": "¿Quién necesita hoy mi presencia?",
       "intention": {
         "title": "Intención del día",
-        "text": "Por quienes necesitan vivir esta virtud en sus circunstancias concretas."
+        "text": "Por los seminaristas, estudiantes y quienes se preparan para servir a la Iglesia en contextos difíciles."
       },
       "prayer": {
         "title": "Oración del día",
@@ -264,7 +270,7 @@
       "title": "Encontrar a Cristo en la Eucaristía",
       "life": {
         "title": "Conozcamos su vida",
-        "text": "Contemplemos el testimonio de San Óscar Romero desde su ministerio pastoral, su fidelidad a Cristo y el contexto histórico de El Salvador."
+        "text": "Durante más de veinte años ejerció el ministerio sacerdotal en la diócesis de San Miguel. Su trabajo pastoral incluyó la atención a las comunidades y el acompañamiento de la vida de la Iglesia local."
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
@@ -274,7 +280,7 @@
       "reflection": "¿Cómo puedo vivir la Eucaristía como entrega?",
       "intention": {
         "title": "Intención del día",
-        "text": "Por quienes necesitan vivir esta virtud en sus circunstancias concretas."
+        "text": "Por los sacerdotes y agentes pastorales que acompañan comunidades, especialmente en lugares apartados."
       },
       "prayer": {
         "title": "Oración del día",
@@ -288,7 +294,7 @@
       "title": "Reconocer el valor de cada persona",
       "life": {
         "title": "Conozcamos su vida",
-        "text": "Contemplemos el testimonio de San Óscar Romero desde su ministerio pastoral, su fidelidad a Cristo y el contexto histórico de El Salvador."
+        "text": "En 1967 fue llamado a desempeñar responsabilidades en la Conferencia Episcopal de El Salvador. En 1970 fue nombrado obispo auxiliar de San Salvador, etapa en la que continuó su servicio episcopal."
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
@@ -298,7 +304,7 @@
       "reflection": "¿A quién me cuesta tratar con dignidad?",
       "intention": {
         "title": "Intención del día",
-        "text": "Por quienes necesitan vivir esta virtud en sus circunstancias concretas."
+        "text": "Por quienes ejercen responsabilidades en la Iglesia y necesitan sabiduría, escucha y espíritu de comunión."
       },
       "prayer": {
         "title": "Oración del día",
@@ -312,7 +318,7 @@
       "title": "Vivir con integridad",
       "life": {
         "title": "Conozcamos su vida",
-        "text": "Contemplemos el testimonio de San Óscar Romero desde su ministerio pastoral, su fidelidad a Cristo y el contexto histórico de El Salvador."
+        "text": "El 14 de diciembre de 1974 tomó posesión como obispo de Santiago de María. En esa diócesis impulsó la labor pastoral y social; la violencia que afectó a comunidades rurales, incluida la masacre de Tres Calles en 1975, marcó profundamente su ministerio."
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
@@ -322,7 +328,7 @@
       "reflection": "¿En qué situación necesito mayor honestidad?",
       "intention": {
         "title": "Intención del día",
-        "text": "Por quienes necesitan vivir esta virtud en sus circunstancias concretas."
+        "text": "Por las comunidades rurales y las familias afectadas por la violencia, la pobreza o la pérdida de sus seres queridos."
       },
       "prayer": {
         "title": "Oración del día",
@@ -336,7 +342,7 @@
       "title": "Responder al conflicto sin odio",
       "life": {
         "title": "Conozcamos su vida",
-        "text": "Contemplemos el testimonio de San Óscar Romero desde su ministerio pastoral, su fidelidad a Cristo y el contexto histórico de El Salvador."
+        "text": "En febrero de 1977 asumió como arzobispo de San Salvador. Su ministerio se desarrolló en un contexto de represión, violencia y división social, ante el cual insistió en la misión pastoral de anunciar el Evangelio y acompañar al pueblo."
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
@@ -346,7 +352,7 @@
       "reflection": "¿Qué conflicto necesito entregar a Dios?",
       "intention": {
         "title": "Intención del día",
-        "text": "Por quienes necesitan vivir esta virtud en sus circunstancias concretas."
+        "text": "Por los obispos, sacerdotes y comunidades que anuncian el Evangelio en medio de conflictos sociales."
       },
       "prayer": {
         "title": "Oración del día",
@@ -360,7 +366,7 @@
       "title": "Servir sin buscar protagonismo",
       "life": {
         "title": "Conozcamos su vida",
-        "text": "Contemplemos el testimonio de San Óscar Romero desde su ministerio pastoral, su fidelidad a Cristo y el contexto histórico de El Salvador."
+        "text": "El asesinato del sacerdote jesuita Rutilio Grande en marzo de 1977 fue un acontecimiento decisivo para Romero. Desde su responsabilidad pastoral, acompañó a las comunidades golpeadas por la violencia y pidió que la Iglesia permaneciera cerca de quienes sufrían."
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
@@ -370,7 +376,7 @@
       "reflection": "¿Qué puedo hacer sin buscar reconocimiento?",
       "intention": {
         "title": "Intención del día",
-        "text": "Por quienes necesitan vivir esta virtud en sus circunstancias concretas."
+        "text": "Por las víctimas de la violencia y por quienes acompañan a sus familias en el dolor."
       },
       "prayer": {
         "title": "Oración del día",
@@ -384,7 +390,7 @@
       "title": "Permanecer firmes en el bien",
       "life": {
         "title": "Conozcamos su vida",
-        "text": "Contemplemos el testimonio de San Óscar Romero desde su ministerio pastoral, su fidelidad a Cristo y el contexto histórico de El Salvador."
+        "text": "Como arzobispo, sus homilías y mensajes pastorales abordaron la dignidad humana, la justicia, la paz y la responsabilidad de proteger a los más vulnerables. Su palabra buscó iluminar la realidad del país desde el Evangelio."
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
@@ -394,7 +400,7 @@
       "reflection": "¿Qué bien debo hacer aunque resulte incómodo?",
       "intention": {
         "title": "Intención del día",
-        "text": "Por quienes necesitan vivir esta virtud en sus circunstancias concretas."
+        "text": "Por quienes trabajan por la dignidad humana, la justicia y la paz sin recurrir al odio ni a la violencia."
       },
       "prayer": {
         "title": "Oración del día",
@@ -408,7 +414,7 @@
       "title": "Ser constructores de paz",
       "life": {
         "title": "Conozcamos su vida",
-        "text": "Contemplemos el testimonio de San Óscar Romero desde su ministerio pastoral, su fidelidad a Cristo y el contexto histórico de El Salvador."
+        "text": "El 24 de marzo de 1980 fue asesinado mientras celebraba la Eucaristía en la capilla del Hospital de la Divina Providencia. Fue canonizado por el papa Francisco el 14 de octubre de 2018; su memoria litúrgica se celebra el 24 de marzo."
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
@@ -418,7 +424,7 @@
       "reflection": "¿Qué compromiso concreto puedo asumir para construir paz?",
       "intention": {
         "title": "Intención del día",
-        "text": "Por quienes necesitan vivir esta virtud en sus circunstancias concretas."
+        "text": "Por El Salvador, por las víctimas de la violencia y por todas las intenciones que hemos presentado durante esta novena."
       },
       "prayer": {
         "title": "Oración del día",
