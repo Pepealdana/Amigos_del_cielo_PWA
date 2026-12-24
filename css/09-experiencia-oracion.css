@@ -432,3 +432,33 @@ body.dark #view .novena-reading-progress-meter::-moz-progress-bar{
 .novena-prayer-flow > .prayer {
     margin-block: 0;
 }
+
+
+/* B4.2: lectura bíblica integrada y diferenciada de la meditación editorial. */
+.novena-bible-reading {
+    padding: 1rem 1.1rem;
+    border-inline-start: 3px solid var(--color-gold, #D9B66B);
+    border-radius: .65rem;
+    background: var(--surface-soft, rgba(44, 74, 107, .055));
+}
+.novena-bible-reading h3 {
+    margin: 0 0 .35rem;
+}
+.novena-bible-reference {
+    margin: 0 0 .5rem;
+    font-weight: 700;
+    color: var(--text-secondary, inherit);
+}
+.novena-bible-reading blockquote {
+    margin: 0;
+    line-height: 1.7;
+}
+.novena-bible-translation,
+.novena-bible-note {
+    margin: .55rem 0 0;
+    font-size: .88em;
+    color: var(--text-secondary, inherit);
+}
+.novena-bible-note {
+    font-style: italic;
+}
