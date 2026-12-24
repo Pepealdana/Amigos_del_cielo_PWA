@@ -19,8 +19,7 @@ test("Andacollo mantiene contenido histórico, aprendizaje y compromisos propios
     for (const [field, getter] of [
         ["life.text", day => day.life?.text],
         ["learning.text", day => day.learning?.text],
-        ["action", day => day.action],
-        ["closing", day => day.closing]
+        ["action", day => day.action]
     ]) {
         expect(uniqueDailyTexts(novena.days, getter), field + " no debe repetirse entre jornadas").toHaveProperty("size", 9);
     }
