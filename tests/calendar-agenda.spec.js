@@ -40,9 +40,10 @@ test("Biblioteca presenta la celebración del día desde cualquier categoría y 
     await page.clock.install({ time: new Date("2026-12-25T12:00:00") });
     await page.goto("/?ruta=biblioteca");
     await page.evaluate(() => {
+        state.configuracion.region = "CO";
         state.catalogo = [
             {
-                id: "devocion-dia-prueba",
+                id: "devocion-dia-prueba"
                 name: "Devoción de prueba",
                 category: "devociones",
                 status: "published",
@@ -123,4 +124,17 @@ test("Configuración guarda el país de referencia y lo recupera al recargar", a
     expect(visibles).toEqual(["mx", "universal"]);
     await page.reload();
     await expect(page.locator("#settings-region")).toHaveValue("MX");
+});
+
+test("Configuración usa Colombia como país predeterminado cuando aún no hay preferencia", async ({ page }) => {
+    await page.goto("/?ruta=configuracion");
+    await page.waitForFunction(() =>
+        Array.isArray(state.catalogosV2?.paises) &&
+        state.catalogosV2.paises.some(pais => pais.id === "CO")
+    );
+    await page.evaluate(() => {
+        delete state.configuracion.region;
+        document.getElementById("view").innerHTML = renderConfiguracion();
+    });
+    await expect(page.locator("#settings-region")).toHaveValue("CO");
 });
