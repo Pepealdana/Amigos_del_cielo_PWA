@@ -414,6 +414,16 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
         await expect(mark).toBeVisible();
     });
 
+    test("espera el banco de oraciones antes de renderizar el día aunque su descarga sea lenta", async ({ page }) => {
+        await page.route("**/data/oraciones.json", async route => {
+            await new Promise(resolve => setTimeout(resolve, 500));
+            await route.continue();
+        });
+        await page.goto("/?ruta=dia&novena=san-jose&dia=2");
+        await expect(page.locator(".common-prayers")).toBeVisible();
+        await expect(page.locator(".common-prayers")).toContainText("Padre Nuestro");
+    });
+
     test("Divina Misericordia conserva su estructura especial sin la introducción general", async ({ page }) => {
         await page.goto("/?ruta=dia&novena=divina-misericordia&dia=2");
         await expect(page.locator(".novena-opening-sequence")).toHaveCount(0);
