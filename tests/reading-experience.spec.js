@@ -436,7 +436,7 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
         const flow = page.locator(".novena-traditional-christmas");
         await expect(flow).toBeVisible();
         await expect(page.locator(".novena-opening-sequence")).toHaveCount(0);
-        const headings = await flow.locator(".prayer-title").allTextContents();
+        const headings = (await flow.locator(".prayer-title").allTextContents()).map(title => title.replace(/\\s+/g, " ").trim());
         expect(headings).toEqual([
             "Consideración del día",
             "Oración para todos los días",
