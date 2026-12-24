@@ -22,8 +22,8 @@ Una novena no se considera aprobada por tener nueve objetos JSON o textos distin
 | Novena de Aguinaldos | **+1 (n.º 120)** |
 
 - [x] Inventario de catálogos confirmado: 119.
-- [x] Primera pasada estructural de 40 contenidos de Santos.
-- [ ] Auditoría estructural de los 79 contenidos restantes.
+- [x] Primera pasada estructural de 50 contenidos de Santos.
+- [ ] Auditoría estructural de los 69 contenidos restantes.
 - [ ] Revisión editorial y doctrinal profunda de las 119 novenas.
 - [ ] Incorporación y validación de la Novena de Aguinaldos n.º 120.
 - [ ] Establecer revisión recurrente para cada nueva novena.
@@ -109,6 +109,23 @@ El cribado automatizado verificó presencia de nueve jornadas, oración inicial,
 
 **Santo Tomás de Aquino**
 - Declara dos fuentes, ambas oficiales (Santa Sede y USCCB). La cantidad no constituye por sí misma una deficiencia; se revisará que cubran los hitos biográficos y las atribuciones intelectuales que se utilicen.
+
+## Tercera pasada estructural: contenidos 41–50
+
+| N.º | Contenido | Jornadas | Apertura | Fuentes | Resultado del cribado |
+|---:|---|---:|---|---:|---|
+| 41 | San Alberto Hurtado | 9 | Sí | 4 | Sin repetición exacta en los campos diarios medidos |
+| 42 | San José Gabriel del Rosario Brochero | 9 | Sí | 5 | Sin repetición exacta en los campos diarios medidos |
+| 43 | Santa Carmen Rendiles Martínez | 9 | Sí | 4 | Sin repetición exacta en los campos diarios medidos |
+| 44 | San Juan Pablo II | 9 | Sí | 6 | Sin repetición exacta en los campos diarios medidos |
+| 45 | San Maximiliano María Kolbe | 9 | Sí | 5 | Sin repetición exacta en los campos diarios medidos |
+| 46 | Santa Mónica | 9 | Sí | 3 | Sin repetición exacta en los campos diarios medidos |
+| 47 | Santa Bernardita Soubirous | 9 | Sí | 4 | Sin repetición exacta en los campos diarios medidos |
+| 48 | Santa Clara de Asís | 9 | Sí | 3 | Sin repetición exacta en los campos diarios medidos |
+| 49 | San Chárbel Makhlouf | 9 | Sí | 3 | Sin repetición exacta en los campos diarios medidos |
+| 50 | Santa Marta de Betania | 9 | Sí | 2 | Sin repetición exacta; revisar suficiencia de fuentes para distinguir los datos evangélicos de la tradición |
+
+En este lote, los nueve días y los campos medidos presentan contenido diferenciado. Esto no equivale a aprobación doctrinal: se mantiene pendiente contrastar las afirmaciones con las fuentes declaradas, especialmente en los contenidos con dos o tres referencias.
 
 ## Novena de Aguinaldos — n.º 120
 
