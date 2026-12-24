@@ -147,7 +147,8 @@ La matriz de trabajo, auditoría estructural inicial, hallazgos y criterios de a
 - [ ] B1: verificación litúrgica con fuentes oficiales.
 - [ ] B2: normalización de fechas y reglas móviles.
 - [x] B3: mejoras funcionales del calendario (5/5 entregables, 100%; selección de país y filtrado por ámbito documentado integrados).
-- [ ] B4–B5: auditoría y enriquecimiento editorial de novenas.
+- [ ] B4: auditoría editorial y nueva secuencia guiada de oración (en ejecución; criterios y primera corrección técnica en PR).
+- [ ] B5: enriquecimiento y verificación de contenidos por novena.
 - [ ] B6: validación integral.
 
 **Regla de integración:** el desarrollo del Bloque B se realiza directamente en main. Cada cambio de recursos de la PWA debe incrementar la caché del Service Worker y revisar el App Shell para conservar disponibilidad offline.

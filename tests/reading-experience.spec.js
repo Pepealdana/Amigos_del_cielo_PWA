@@ -379,4 +379,54 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
         expect(actionBox).not.toBeNull();
         expect(actionBox.y + actionBox.height).toBeLessThanOrEqual(connectionBox.y);
     });
+
+
+    test("la oración para todos los días aparece también en los días intermedios y finales", async ({ page }) => {
+        for (const day of [2, 5, 9]) {
+            await page.goto(`/?ruta=dia&novena=san-jose&dia=${day}`);
+            const opening = page.locator(".novena-opening-sequence");
+            await expect(opening).toBeVisible();
+            await expect(opening.getByRole("heading", { name: "Señal de la cruz" })).toBeVisible();
+            await expect(opening.getByRole("heading", { name: "Oración para todos los días" })).toBeVisible();
+            await expect(opening).toContainText("En el nombre del Padre");
+        }
+    });
+
+    test("las oraciones comunes están disponibles antes de marcar el día como rezado", async ({ page }) => {
+        await page.goto("/?ruta=dia&novena=san-jose&dia=2");
+        const common = page.locator(".common-prayers");
+        const mark = page.locator('[data-action="mark-day-prayed"]');
+        await expect(common).toBeVisible();
+        await expect(common.getByRole("heading", { name: "Padre Nuestro" })).toBeVisible();
+        await expect(common.getByRole("heading", { name: "Ave María" })).toBeVisible();
+        await expect(common.getByRole("heading", { name: "Gloria" })).toBeVisible();
+        const order = await page.evaluate(() => {
+            const prayer = document.querySelector(".novena-prayer-flow .prayer:not(.common-prayers)");
+            const commonPrayers = document.querySelector(".common-prayers");
+            const markButton = document.querySelector('[data-action="mark-day-prayed"]');
+            return {
+                prayerBeforeCommon: Boolean(prayer && commonPrayers && prayer.compareDocumentPosition(commonPrayers) & Node.DOCUMENT_POSITION_FOLLOWING),
+                commonBeforeMark: Boolean(commonPrayers && markButton && commonPrayers.compareDocumentPosition(markButton) & Node.DOCUMENT_POSITION_FOLLOWING)
+            };
+        });
+        expect(order.prayerBeforeCommon).toBe(true);
+        expect(order.commonBeforeMark).toBe(true);
+        await expect(mark).toBeVisible();
+    });
+
+    test("espera el banco de oraciones antes de renderizar el día aunque su descarga sea lenta", async ({ page }) => {
+        await page.route("**/data/oraciones.json", async route => {
+            await new Promise(resolve => setTimeout(resolve, 500));
+            await route.continue();
+        });
+        await page.goto("/?ruta=dia&novena=san-jose&dia=2");
+        await expect(page.locator(".common-prayers")).toBeVisible();
+        await expect(page.locator(".common-prayers")).toContainText("Padre Nuestro");
+    });
+
+    test("Divina Misericordia conserva su estructura especial sin la introducción general", async ({ page }) => {
+        await page.goto("/?ruta=dia&novena=divina-misericordia&dia=2");
+        await expect(page.locator(".novena-opening-sequence")).toHaveCount(0);
+        await expect(page.locator(".novena-day-page")).toBeVisible();
+    });
 });

@@ -37,15 +37,44 @@ function renderOracionesDelDia(novena, dia) {
     }).join("");
 }
 
-function renderOracionAperturaNovena(novena, numeroDia) {
+function esNovenaConEstructuraIntacta(novena) {
+    const tipo = novena?.prayerStructure?.type;
+    return tipo === "divine-mercy" ||
+        tipo === "traditional-christmas" ||
+        novena?.id === "divina-misericordia" ||
+        novena?.id === "novena-de-aguinaldos";
+}
 
-    if (Number(numeroDia) !== 1) {
+function renderSenalDeLaCruz() {
+    return renderOracion(
+        "Señal de la cruz",
+        "En el nombre del Padre, del Hijo y del Espíritu Santo. Amén."
+    );
+}
+
+function renderTransicionNovena(texto) {
+    if (!texto) return "";
+    return `<p class="novena-prayer-transition">${escaparHTML(texto)}</p>`;
+}
+
+function renderOracionAperturaNovena(novena) {
+    if (!novena || esNovenaConEstructuraIntacta(novena)) {
         return "";
     }
 
-    const texto = novena?.openingPrayer?.text || novena?.openingPrayer;
+    const valor = novena?.openingPrayer?.text || novena?.openingPrayer;
+    const texto = typeof valor === "string" ? valor : "";
+    const textoSinSenal = texto.replace(
+        /^\s*En el nombre del Padre, del Hijo y del Espíritu Santo\. Amén\.?\s*/i,
+        ""
+    ).trim();
 
-    return texto ? renderOracion("Oración inicial", texto) : "";
+    return `
+        <section class="novena-opening-sequence" aria-label="Inicio de la oración diaria">
+            ${renderSenalDeLaCruz()}
+            ${textoSinSenal ? renderOracion("Oración para todos los días", textoSinSenal) : ""}
+        </section>
+    `;
 }
 
 function renderOracionCierreNovena(novena, numeroDia, total) {

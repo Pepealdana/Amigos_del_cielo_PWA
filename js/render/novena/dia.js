@@ -87,67 +87,67 @@ function renderDia(
                 </progress>
             </section>
 
-            ${renderOracionAperturaNovena(novena, numeroDia)}
+            ${esNovenaConEstructuraIntacta(novena) ? `
+                <h3 id="novena-day-title" tabindex="-1">
+                    ${escaparHTML(dia.title)}
+                </h3>
 
-            <h3 id="novena-day-title" tabindex="-1">
-                ${escaparHTML(dia.title)}
-            </h3>
+                ${crearChip(escaparHTML(dia.virtue || ""))}
+                <div class="divider"></div>
 
-            ${crearChip(
-                escaparHTML(dia.virtue || "")
-            )}
+                ${dia.life?.text ? renderOracion(dia.life.title || "Conozcamos su vida", dia.life.text) : ""}
+                ${renderAcompanamientoEspiritual(novena, dia)}
+                ${dia.learning?.text ? renderOracion(dia.learning.title || "¿Qué podemos aprender?", dia.learning.text) : ""}
+                ${dia.reflection ? renderOracion("Reflexión", dia.reflection) : ""}
+                ${dia.intention?.text ? renderOracion("Intención del día", dia.intention.text) : ""}
+                ${renderOracionesDelDia(novena, dia)}
+                ${dia.action ? renderListaSeccion("Compromiso del día", [dia.action]) : ""}
+                ${novena.id === "beata-clara-fey" && novena.intercessionPrayer?.text
+                    ? renderOracion(novena.intercessionPrayer.title, novena.intercessionPrayer.text)
+                    : ""}
+                ${renderOracionesComunesDelDia(novena)}
+                ${renderOracionCierreNovena(novena, numeroDia, total)}
+            ` : `
+                ${renderOracionAperturaNovena(novena)}
 
-            <div class="divider"></div>
+                <h3 id="novena-day-title" tabindex="-1">
+                    ${escaparHTML(dia.title)}
+                </h3>
 
-            ${dia.life?.text
-                ? renderOracion(
-                    "Conozcamos su vida",
-                    dia.life.text
-                )
-                : ""}
+                ${crearChip(escaparHTML(dia.virtue || ""))}
+                <div class="divider"></div>
 
-            ${renderAcompanamientoEspiritual(novena, dia)}
-
-            ${dia.learning?.text
-                ? renderOracion(
-                    "¿Qué podemos aprender?",
-                    dia.learning.text
-                )
-                : ""}
-
-            ${dia.reflection
-                ? renderOracion(
-                    "Reflexión",
-                    dia.reflection
-                )
-                : ""}
-
-            ${dia.intention?.text
-                ? renderOracion(
-                    "Intención del día",
-                    dia.intention.text
-                )
-                : ""}
-
-            ${renderOracionesDelDia(novena, dia)}
-
-            ${dia.action
-                ? renderListaSeccion(
-                    "Compromiso del día",
-                    [dia.action]
-                )
-                : ""}
-
-            ${novena.id === "beata-clara-fey" && novena.intercessionPrayer?.text
-                ? renderOracion(
-                    novena.intercessionPrayer.title,
-                    novena.intercessionPrayer.text
-                )
-                : ""}
-
-            ${renderOracionesComunesDelDia(novena)}
-
-            ${renderOracionCierreNovena(novena, numeroDia, total)}
+                <div class="novena-prayer-flow">
+                    ${dia.life?.text
+                        ? renderOracion(dia.life.title || "Consideración del día", dia.life.text)
+                        : ""}
+                    ${dia.life?.text
+                        ? renderTransicionNovena("A la luz de este camino, detengámonos a reconocer qué nos enseña hoy este testimonio.")
+                        : ""}
+                    ${renderAcompanamientoEspiritual(novena, dia)}
+                    ${dia.learning?.text
+                        ? renderOracion(dia.learning.title || "¿Qué podemos aprender?", dia.learning.text)
+                        : ""}
+                    ${dia.learning?.text || dia.life?.text
+                        ? renderTransicionNovena("Llevemos ahora esta enseñanza a nuestra propia vida y presentemos al Señor aquello que necesita crecer, sanar o fortalecerse en nosotros.")
+                        : ""}
+                    ${dia.reflection ? renderOracion("Para meditar", dia.reflection) : ""}
+                    ${dia.intention?.text
+                        ? `
+                            ${renderTransicionNovena("Con esta reflexión en el corazón, unamos nuestra oración a la siguiente intención.")}
+                            ${renderOracion("Intención del día", dia.intention.text)}
+                        `
+                        : ""}
+                    ${dia.action ? renderListaSeccion("Compromiso del día", [dia.action]) : ""}
+                    ${novena.id === "beata-clara-fey" && novena.intercessionPrayer?.text
+                        ? renderOracion(novena.intercessionPrayer.title, novena.intercessionPrayer.text)
+                        : ""}
+                    ${renderTransicionNovena("Presentemos ahora nuestra súplica, confiando en la intercesión y el ejemplo que hemos contemplado.")}
+                    ${renderOracionesDelDia(novena, dia)}
+                    ${renderOracionesComunesDelDia(novena)}
+                    ${renderOracionCierreNovena(novena, numeroDia, total)}
+                </div>
+            `}
 
             <div class="prayer-day-status" role="status" aria-live="polite" aria-atomic="true">
                 ${estaDiaRezado(novena.id, numeroDia)

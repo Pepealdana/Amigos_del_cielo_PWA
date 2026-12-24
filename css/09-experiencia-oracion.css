@@ -411,3 +411,24 @@ body.dark #view .novena-reading-progress-meter::-moz-progress-bar{
         flex-direction:column;
     }
 }
+
+
+/* B4: continuidad narrativa y visual de la oración diaria. */
+.novena-opening-sequence,
+.novena-prayer-flow {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(.65rem, 2vw, 1rem);
+}
+.novena-prayer-transition {
+    margin: .15rem 0;
+    padding: .15rem .25rem;
+    color: var(--text-secondary, inherit);
+    font-size: .96em;
+    line-height: 1.65;
+    font-style: italic;
+}
+.novena-opening-sequence > .prayer,
+.novena-prayer-flow > .prayer {
+    margin-block: 0;
+}

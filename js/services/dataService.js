@@ -240,7 +240,7 @@ async function cargarNovena(id) {
         novenasCargadas.set(id, novena);
     }
 
-    void oracionesPromise;
+    await oracionesPromise;
     await escritosPromise;
 
     if (!novena || typeof novena !== "object" || Array.isArray(novena)) {
