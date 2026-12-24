@@ -37,6 +37,29 @@ function renderOracionesDelDia(novena, dia) {
     }).join("");
 }
 
+function renderNovenaAguinaldosDay(novena, dia) {
+    const sequence = novena?.traditionalSequence || {};
+    const renderPrayer = prayer => {
+        if (!prayer?.text) return "";
+        const text = [prayer.text, prayer.rubric].filter(Boolean).join("\n\n");
+        return renderOracion(prayer.title || "Oración", text);
+    };
+
+    return `
+        <div class="novena-prayer-flow novena-traditional-christmas">
+            ${renderOracion("Consideración del día", dia?.consideration?.text || "")}
+            ${dia?.rubric
+                ? `<p class="novena-traditional-rubric">${escaparHTML(dia.rubric)}</p>`
+                : ""}
+            ${renderPrayer(sequence.dailyPrayer)}
+            ${renderPrayer(sequence.virginPrayer)}
+            ${renderPrayer(sequence.josephPrayer)}
+            ${renderPrayer(sequence.gozos)}
+            ${renderPrayer(sequence.childPrayer)}
+        </div>
+    `;
+}
+
 function esNovenaConEstructuraIntacta(novena) {
     const tipo = novena?.prayerStructure?.type;
     return tipo === "divine-mercy" ||
