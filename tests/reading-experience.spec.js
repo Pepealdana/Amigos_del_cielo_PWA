@@ -435,7 +435,7 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
         await expect(reading).toBeVisible();
         await expect(reading).toContainText("Mateo 13,55");
         await expect(reading).toContainText("hijo del artesano ó carpintero");
-        await expect(reading).toContainText("Reina-Valera 1909");
+        await expect(reading).toContainText("Torres Amat (edición de 1836)");
     });
 
     test("Divina Misericordia conserva su estructura especial sin la introducción general", async ({ page }) => {
