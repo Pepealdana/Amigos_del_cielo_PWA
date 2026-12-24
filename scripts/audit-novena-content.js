@@ -101,11 +101,15 @@ function analyzeNovena(item, catalogName) {
   }
 
   if (repetitions.length) issues.push('repeated-day-content:' + repetitions.length);
-  const shortContent = Object.entries(lengths).flatMap(([field, entries]) =>
-    entries.filter(entry => entry.words > 0 && entry.words < 25)
+  // Only substantial narrative/prayer fields receive a minimum-length heuristic.
+  // Reflections, intentions and actions are intentionally concise and are not
+  // penalized merely for being short.
+  const shortContent = ['life.text', 'learning.text', 'prayer.text'].flatMap(field =>
+    (lengths[field] || [])
+      .filter(entry => entry.words > 0 && entry.words < 35)
       .map(entry => ({ field, day: entry.day, words: entry.words }))
   );
-  if (shortContent.length) issues.push('short-content:' + shortContent.length);
+  if (shortContent.length) issues.push('short-narrative-content:' + shortContent.length);
 
   const dayNumbers = days.map(day => Number(day?.day));
   if (new Set(dayNumbers).size !== dayNumbers.length) issues.push('duplicate-day-number');
@@ -124,7 +128,6 @@ function analyzeNovena(item, catalogName) {
     commonPrayers: item.prayerStructure?.closingPrayers || [],
     sourceCount: Array.isArray(source.sources) ? source.sources.length : 0,
     repetitions,
-    lengths,
     shortContent,
     issues,
     status: issues.length ? 'editorial-review-required' : 'structurally-clear'
@@ -158,7 +161,26 @@ function main() {
     novenas: records
   };
 
-  console.log(JSON.stringify(report, null, 2));
+  console.log(JSON.stringify({
+    generatedAt: report.generatedAt,
+    scope: report.scope,
+    totalPublished: report.totalPublished,
+    structurallyClear: report.structurallyClear,
+    editorialReviewRequired: report.editorialReviewRequired,
+    blocked: report.blocked,
+    catalogErrors: report.catalogErrors,
+    novenas: records.map(item => ({
+      id: item.id,
+      name: item.name,
+      catalog: item.catalog,
+      sourceFile: item.sourceFile,
+      days: item.days,
+      status: item.status,
+      issues: item.issues,
+      repetitions: item.repetitions,
+      shortContent: item.shortContent
+    }))
+  }, null, 2));
   if (catalogErrors.length || report.blocked) process.exitCode = 1;
 }
 
