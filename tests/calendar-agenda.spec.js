@@ -43,7 +43,7 @@ test("Biblioteca presenta la celebración del día desde cualquier categoría y 
         state.configuracion.region = "CO";
         state.catalogo = [
             {
-                id: "devocion-dia-prueba"
+                id: "devocion-dia-prueba",
                 name: "Devoción de prueba",
                 category: "devociones",
                 status: "published",
