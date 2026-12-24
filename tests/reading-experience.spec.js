@@ -213,6 +213,11 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
 
     test("mantiene la continuidad por novena y día sin depender del scroll", async ({ page }) => {
         await page.goto("/?ruta=dia&novena=san-jose&dia=4");
+
+        await page.waitForFunction(() => {
+            const saved = JSON.parse(localStorage.getItem("adc-reading-experience") || "{}");
+            return saved.lastReading?.id === "san-jose" && saved.lastReading?.day === 4;
+        });
         await expect(page.locator(".adc-reader-toolbar")).toHaveCount(0);
 
         await page.evaluate(() => navegar("inicio"));
@@ -429,7 +434,7 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
         const reading = page.locator(".novena-bible-reading");
         await expect(reading).toBeVisible();
         await expect(reading).toContainText("Mateo 13,55");
-        await expect(reading).toContainText("hijo del carpintero");
+        await expect(reading).toContainText("hijo del artesano ó carpintero");
         await expect(reading).toContainText("Reina-Valera 1909");
     });
 
