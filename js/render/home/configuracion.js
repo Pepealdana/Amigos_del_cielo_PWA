@@ -6,9 +6,12 @@ function renderConfiguracion() {
     const paisesDisponibles = Array.isArray(state.catalogosV2?.paises)
         ? state.catalogosV2.paises.slice().sort((a, b) => a.name.localeCompare(b.name, "es"))
         : [];
+    const regionPredeterminada = paisesDisponibles.some(pais => pais.id === "CO")
+        ? "CO"
+        : (paisesDisponibles[0]?.id || "CO");
     const regionActual = paisesDisponibles.some(pais => pais.id === state.configuracion?.region)
         ? state.configuracion.region
-        : (paisesDisponibles[0]?.id || "CO");
+        : regionPredeterminada;
     return `
         <section class="page-shell settings-page">
             <header class="page-header">
