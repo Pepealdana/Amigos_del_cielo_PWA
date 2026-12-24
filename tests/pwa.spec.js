@@ -73,6 +73,8 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         expect(serviceWorker).toContain('"./' + libraryStylesheet + '"');
         expect(serviceWorker).toContain("./css/36-inspiracion-pulido-final.css?v=2");
         expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v494";');
+        expect(serviceWorker).toContain('"./data/novena-de-aguinaldos.json"');
+        expect(serviceWorker).toContain('"./data/calendar-sources.json"');
         expect(serviceWorker).toContain('const CACHE_PREFIX = "amigos-del-cielo-";');
         expect(serviceWorker).toContain(".filter(");
         expect(serviceWorker).toContain("key.startsWith(CACHE_PREFIX) && key !== CACHE_NAME");
