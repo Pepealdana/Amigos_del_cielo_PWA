@@ -105,3 +105,15 @@ body[data-theme="dark"] #view .settings-page .settings-appearance-panel .appeara
 #view .calendar-agenda-list li.calendar-agenda-item > .btn-secondary {
   color: #263d55 !important;
 }
+
+
+/* El contenedor de agenda también aporta texto propio y debe superar AA. */
+html:not([data-theme="oscuro"]):not([data-theme="dark"]) #view .calendar-agenda {
+  color: #52677b !important;
+}
+body.dark #view .calendar-agenda,
+body[data-theme="dark"] #view .calendar-agenda,
+html[data-theme="oscuro"] #view .calendar-agenda,
+html[data-theme="dark"] #view .calendar-agenda {
+  color: #dce9f5 !important;
+}
