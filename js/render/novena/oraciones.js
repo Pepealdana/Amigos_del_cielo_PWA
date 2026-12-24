@@ -41,7 +41,7 @@ function renderNovenaAguinaldosDay(novena, dia) {
     const sequence = novena?.traditionalSequence || {};
     const renderPrayer = prayer => {
         if (!prayer?.text) return "";
-        const text = [prayer.text, prayer.rubric].filter(Boolean).join("\\n\\n");
+        const text = [prayer.text, prayer.rubric].filter(Boolean).join("\n\n");
         return renderOracion(prayer.title || "Oración", text);
     };
 
