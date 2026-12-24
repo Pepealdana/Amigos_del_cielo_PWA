@@ -40,6 +40,7 @@ test("Biblioteca presenta la celebración del día desde cualquier categoría y 
     await page.clock.install({ time: new Date("2026-12-25T12:00:00") });
     await page.goto("/?ruta=biblioteca");
     await page.evaluate(() => {
+        state.configuracion.region = "CO";
         state.catalogo = [
             {
                 id: "devocion-dia-prueba",
@@ -84,4 +85,56 @@ test("Biblioteca presenta la celebración del día desde cualquier categoría y 
     await expect(card).toContainText("Ámbito: Diócesis de Prueba");
     await expect(card.locator("button")).toHaveAttribute("data-action", "open-profile");
     await expect(card.locator("button")).toHaveText("Conocer");
+});
+
+test("el país configurado filtra eventos de otros territorios y conserva los universales", async ({ page }) => {
+    await page.goto("/?ruta=biblioteca");
+    const result = await page.evaluate(() => {
+        state.configuracion.region = "CO";
+        const catalogo = [
+            { id: "evento-co", name: "Evento Colombia", status: "published", calendarEvents: [{ id: "evento-co-25", type: "liturgical", label: "Celebración Colombia", dateRule: { type: "fixed", day: 25, month: 12 }, scope: { type: "diocesan", country: "CO", region: "Diócesis de Colombia" }, rank: "Fiesta", displayInCalendar: true }] },
+            { id: "evento-mx", name: "Evento México", status: "published", calendarEvents: [{ id: "evento-mx-25", type: "liturgical", label: "Celebración México", dateRule: { type: "fixed", day: 25, month: 12 }, scope: { type: "diocesan", country: "MX", region: "Diócesis de México" }, rank: "Solemnidad", displayInCalendar: true }] },
+            { id: "evento-universal", name: "Evento universal", status: "published", calendarEvents: [{ id: "evento-universal-25", type: "liturgical", label: "Celebración universal", dateRule: { type: "fixed", day: 25, month: 12 }, scope: { type: "universal" }, rank: "Solemnidad", displayInCalendar: true }] },
+            { id: "evento-sin-pais", name: "Evento sin país", status: "published", calendarEvents: [{ id: "evento-sin-pais-25", type: "devotional", label: "Devoción sin país definido", dateRule: { type: "fixed", day: 25, month: 12 }, scope: { type: "unknown" }, rank: null, displayInCalendar: true }] }
+        ];
+        const fecha = new Date(2026, 11, 25, 12);
+        return {
+            proximas: obtenerProximasCelebracionesCalendario(catalogo, fecha, 10, 10).map(item => item.contenido.id),
+            delDia: obtenerCelebracionesDelDia(catalogo, fecha).map(item => item.id)
+        };
+    });
+    expect(result.proximas).toEqual(["evento-universal", "evento-co", "evento-sin-pais"]);
+    expect(result.delDia).toEqual(["evento-universal", "evento-co", "evento-sin-pais"]);
+});
+
+test("Configuración guarda el país de referencia y lo recupera al recargar", async ({ page }) => {
+    await page.goto("/?ruta=configuracion");
+    const selector = page.locator("#settings-region");
+    await expect(selector).toHaveValue("CO");
+    await selector.selectOption("MX");
+    await expect.poll(() => page.evaluate(() => state.configuracion.region)).toBe("MX");
+    const visibles = await page.evaluate(() => {
+        const catalogo = [
+            { id: "co", name: "Evento Colombia", status: "published", calendarEvents: [{ id: "co-25", type: "liturgical", label: "Celebración Colombia", dateRule: { type: "fixed", day: 25, month: 12 }, scope: { type: "diocesan", country: "CO", region: "Diócesis de Colombia" }, rank: "Fiesta", displayInCalendar: true }] },
+            { id: "mx", name: "Evento México", status: "published", calendarEvents: [{ id: "mx-25", type: "liturgical", label: "Celebración México", dateRule: { type: "fixed", day: 25, month: 12 }, scope: { type: "diocesan", country: "MX", region: "Diócesis de México" }, rank: "Solemnidad", displayInCalendar: true }] },
+            { id: "universal", name: "Evento universal", status: "published", calendarEvents: [{ id: "universal-25", type: "liturgical", label: "Celebración universal", dateRule: { type: "fixed", day: 25, month: 12 }, scope: { type: "universal" }, rank: "Solemnidad", displayInCalendar: true }] }
+        ];
+        return obtenerCelebracionesDelDia(catalogo, new Date(2026, 11, 25)).map(item => item.id);
+    });
+    expect(visibles).toEqual(["mx", "universal"]);
+    await page.reload();
+    await expect(page.locator("#settings-region")).toHaveValue("MX");
+});
+
+test("Configuración usa Colombia como país predeterminado cuando aún no hay preferencia", async ({ page }) => {
+    await page.goto("/?ruta=configuracion");
+    await page.waitForFunction(() =>
+        Array.isArray(state.catalogosV2?.paises) &&
+        state.catalogosV2.paises.some(pais => pais.id === "CO")
+    );
+    await page.evaluate(() => {
+        delete state.configuracion.region;
+        document.getElementById("view").innerHTML = renderConfiguracion();
+    });
+    await expect(page.locator("#settings-region")).toHaveValue("CO");
 });

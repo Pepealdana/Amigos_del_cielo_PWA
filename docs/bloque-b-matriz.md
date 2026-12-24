@@ -62,7 +62,7 @@ Esta primera revisión es estructural y de comportamiento del código. No certif
 - [x] Mejorar «Santo del día».
 - [x] Incorporar próximas celebraciones.
 - [x] Permitir abrir la ficha del santo, beato, advocación o devoción.
-- [ ] Considerar el país configurado por el usuario cuando existan datos fiables.
+- [x] Considerar el país configurado por el usuario cuando existan datos fiables.
 - [x] Mantener funcionamiento offline y adaptación móvil.
 
 ### B4. Auditoría de novenas
@@ -142,11 +142,14 @@ Este horizonte es una propuesta de planificación; las versiones posteriores se 
 - La agenda de Biblioteca incluye eventos litúrgicos y devocionales aunque no programen una novena.
 - Se conserva el ámbito territorial o universal y el rango únicamente cuando el evento lo declara.
 - La ventana inicial es de 30 días; las fechas móviles se resuelven mediante el adaptador común de eventos.
-- La implementación queda pendiente de validación E2E y revisión visual antes de integrar.
+- La implementación de agenda, celebración diaria y ámbito territorial está integrada y validada en `main`.
 
-### Avance B3 — celebración del día (4/5 entregables, 80%)
+### Avance B3 — contexto territorial (5/5 entregables, 100%)
 - Biblioteca resuelve la celebración del día sobre los cuatro catálogos, no solo sobre santos.
 - La prioridad litúrgica utiliza el rango del evento normalizado cuando existe.
 - La ficha muestra tipo de celebración, rango documentado y ámbito disponible.
 - Los eventos sin novena abren la ficha del contenido y no una ruta de oración inexistente.
-- La caché del Service Worker se actualiza a v490 y la cobertura E2E incluye eventos de distintas categorías.
+- La caché del Service Worker se actualiza a v491 y la cobertura E2E incluye eventos de distintas categorías.
+- El país de referencia se elige en Configuración y se guarda localmente.
+- Los eventos con país documentado se filtran por el código configurado; los universales y los de ámbito no especificado se conservan.
+- La selección puede cambiarse sin conexión y no modifica fechas ni rangos litúrgicos.

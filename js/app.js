@@ -2314,6 +2314,11 @@ function manejarCambiosPWA(evento) {
         return;
     }
 
+    const tipo = evento.target?.dataset?.action;
+    if (tipo === "region") {
+        cambiarRegion(evento.target.value);
+        return;
+    }
 }
 
 function actualizarExploradorInspiracion() {
@@ -2995,6 +3000,23 @@ function cambiarTamanoTexto(tamano) {
     }
 
     mostrarConfiguracion();
+}
+
+function cambiarRegion(region) {
+    const codigo = String(region || "").trim().toUpperCase();
+    const pais = (state.catalogosV2?.paises || []).find(item => item.id === codigo);
+    if (!pais) {
+        mostrarConfiguracion();
+        return;
+    }
+
+    if (!actualizarConfiguracionConPersistencia({ region: codigo }, () => {})) {
+        mostrarConfiguracion();
+        return;
+    }
+
+    mostrarConfiguracion();
+    mostrarConfirmacionAccion(`País de referencia actualizado: ${pais.name}.`);
 }
 
 function escucharPreferenciaSistema() {

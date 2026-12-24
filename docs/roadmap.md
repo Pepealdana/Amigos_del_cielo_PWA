@@ -36,7 +36,7 @@ La aplicación continuará desarrollándose como una **PWA multiplataforma**, pe
 
 **Catálogo verificado en main:** 119 registros (68 santos, 9 beatos, 35 advocaciones marianas y 7 devociones).
 
-**Service Worker en main:** caché v490.
+**Service Worker en main:** caché v492.
 
 La etapa V1.9 de navegación, accesibilidad y experiencia de lectura está integrada en main. El Bloque B se ejecuta conforme a docs/bloque-b-matriz.md.
 
@@ -131,7 +131,7 @@ La versión 1.5.0 cierra una etapa centrada en descubrimiento, continuidad de or
 
 La versión funcional se mantiene en APP_CONFIG.version.
 
-La aplicación está en **1.8.0**. El Service Worker utiliza **v490** como identificador de caché. La navegación interna utiliza ?ruta= y los enlaces directos de novenas mantienen compatibilidad con ?novena=.
+La aplicación está en **1.8.0**. El Service Worker utiliza **v492** como identificador de caché. La navegación interna utiliza ?ruta= y los enlaces directos de novenas mantienen compatibilidad con ?novena=.
 
 La versión funcional y la generación de caché son conceptos distintos: la primera identifica cambios de producto; la segunda invalida recursos del navegador.
 
@@ -146,7 +146,7 @@ La matriz de trabajo, auditoría estructural inicial, hallazgos y criterios de a
 - [x] B1: inventario estructural de calendarios y celebraciones.
 - [ ] B1: verificación litúrgica con fuentes oficiales.
 - [ ] B2: normalización de fechas y reglas móviles.
-- [ ] B3: mejoras funcionales del calendario (4/5 entregables; agenda de próximas celebraciones, ficha de contenido y celebración del día integradas; falta contexto por país configurado).
+- [x] B3: mejoras funcionales del calendario (5/5 entregables, 100%; selección de país y filtrado por ámbito documentado integrados).
 - [ ] B4–B5: auditoría y enriquecimiento editorial de novenas.
 - [ ] B6: validación integral.
 

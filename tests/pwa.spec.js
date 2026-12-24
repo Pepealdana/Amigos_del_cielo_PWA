@@ -72,7 +72,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         expect(styles.some(style => style.endsWith("/" + libraryStylesheet))).toBe(true);
         expect(serviceWorker).toContain('"./' + libraryStylesheet + '"');
         expect(serviceWorker).toContain("./css/36-inspiracion-pulido-final.css?v=2");
-        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v490";');
+        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v492";');
         expect(serviceWorker).toContain('const CACHE_PREFIX = "amigos-del-cielo-";');
         expect(serviceWorker).toContain(".filter(");
         expect(serviceWorker).toContain("key.startsWith(CACHE_PREFIX) && key !== CACHE_NAME");
@@ -357,7 +357,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
             page.evaluate(() => fetch("./service-worker.js").then(response => response.text())),
             page.evaluate(() => fetch("./js/app.js").then(response => response.text()))
         ]);
-        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v490";');
+        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v492";');
         expect(serviceWorker).not.toContain('.then(() => self.skipWaiting())');
         expect(app).toContain('document.addEventListener("visibilitychange"');
         expect(app).toContain('window.addEventListener("pageshow"');
@@ -1716,6 +1716,10 @@ test.describe("Biblioteca: seguimiento de novenas y próximas celebraciones", ()
         await page.clock.install({ time: new Date("2026-12-17T12:00:00") });
         await page.setViewportSize({ width: 390, height: 844 });
         await page.goto("/?ruta=biblioteca");
+        await page.evaluate(() => {
+            state.configuracion.region = "CL";
+            document.getElementById("view").innerHTML = renderBiblioteca();
+        });
 
         const upcoming = page.locator(".library-upcoming-item");
         const andacollo = upcoming.filter({ hasText: "Nuestra Señora del Rosario de Andacollo" });
