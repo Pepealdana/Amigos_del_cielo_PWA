@@ -95,3 +95,11 @@ body.dark #view .settings-page .settings-appearance-panel .appearance-options bu
 body[data-theme="dark"] #view .settings-page .settings-appearance-panel .appearance-options button.appearance-option > .appearance-option-description {
   color: #b2c4d3 !important;
 }
+
+
+/* B4: contraste AA para metadatos de celebración detectados por axe-core. */
+#view .library-new .library-card-label,
+#view .library-new .library-upcoming-start,
+#view .library-new .library-upcoming-feast {
+  color: #52677b !important;
+}
