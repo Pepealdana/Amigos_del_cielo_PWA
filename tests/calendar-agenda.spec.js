@@ -83,7 +83,7 @@ test("Biblioteca presenta la celebración del día desde cualquier categoría y 
     expect(html).toContain("Rango: Solemnidad");
     expect(html).toContain("Ámbito: Diócesis de Prueba");
     expect(html).toContain('data-action="open-profile"');
-    expect(html).toContain(">Conocer</button>");
+    expect(html).toMatch(/>\\s*Conocer\\s*<\\/button>/);
 });
 
 test("el país configurado filtra eventos de otros territorios y conserva los universales", async ({ page }) => {
