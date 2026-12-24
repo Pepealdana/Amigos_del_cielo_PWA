@@ -23,7 +23,11 @@ function readJson(filePath, label) {
   }
 }
 
-function validateDays(data, file) {
+function validateDays(data, file, prayerStructure) {
+  const traditionalChristmas = prayerStructure?.type === 'traditional-christmas';
+  const requiredDayFields = traditionalChristmas
+    ? ['theme', 'title', 'consideration']
+    : DAY_FIELDS;
   if (!Array.isArray(data.days) || data.days.length !== 9) {
     report(file, 'days debe contener exactamente 9 días.');
     return;
@@ -50,7 +54,7 @@ function validateDays(data, file) {
 
     seenDays.add(Number(day.day));
 
-    for (const field of DAY_FIELDS) {
+    for (const field of requiredDayFields) {
       const value = day[field];
       const valido =
         typeof value === 'string'
@@ -67,7 +71,7 @@ function validateDays(data, file) {
       }
     }
 
-    const tieneOracion =
+    const tieneOracion = traditionalChristmas ||
       ['prayer', 'prayerAdapted', 'eternalFather'].some(field => {
         const value = day[field];
 
@@ -634,7 +638,7 @@ function validateV2Catalogs() {
             const source = readJson(sourcePath, item.sourceFile);
 
             if (source) {
-              validateDays(source, item.sourceFile);
+              validateDays(source, item.sourceFile, item.prayerStructure);
               validatePrayerStructure(item, source, item.sourceFile);
               validateCatalogSourceCalendar(item, source, label);
 
