@@ -196,6 +196,12 @@
       "organization": "Santa Sede",
       "url": "https://www.vatican.va/content/john-paul-ii/it/audiences/1987/documents/hf_jp-ii_aud_19870506.html",
       "type": "official"
+    },
+    {
+      "title": "Exhortación apostólica postsinodal Christus vivit",
+      "organization": "Santa Sede",
+      "url": "https://www.vatican.va/content/francesco/es/apost_exhortations/documents/papa-francesco_esortazione-ap_20190325_christus-vivit.html",
+      "type": "official"
     }
   ],
   "audio": {
@@ -218,7 +224,7 @@
       "reflection": "¿Qué hábito sencillo puedo incorporar para cuidar mi vida espiritual?",
       "intention": {
         "title": "Intención del día",
-        "text": "Por los jóvenes, las familias, los educadores y quienes necesitan crecer en este aspecto de la vida cristiana."
+        "text": "Por los niños y jóvenes, para que encuentren en sus familias y comunidades adultos que acompañen su crecimiento en la fe."
       },
       "prayer": {
         "title": "Oración del día",
@@ -242,7 +248,7 @@
       "reflection": "¿Quién me ayuda a crecer humana y espiritualmente?",
       "intention": {
         "title": "Intención del día",
-        "text": "Por los jóvenes, las familias, los educadores y quienes necesitan crecer en este aspecto de la vida cristiana."
+        "text": "Por los educadores, catequistas y formadores, para que acompañen a cada joven con paciencia, confianza y alegría."
       },
       "prayer": {
         "title": "Oración del día",
@@ -266,7 +272,7 @@
       "reflection": "¿Qué actitud puedo cambiar para llevar más paz y alegría a los demás?",
       "intention": {
         "title": "Intención del día",
-        "text": "Por los jóvenes, las familias, los educadores y quienes necesitan crecer en este aspecto de la vida cristiana."
+        "text": "Por los jóvenes que atraviesan tristeza, soledad o desánimo, para que encuentren amistades que los sostengan y los acerquen a Dios."
       },
       "prayer": {
         "title": "Oración del día",
@@ -290,7 +296,7 @@
       "reflection": "¿Hay alguien cercano a quien pueda escuchar mejor?",
       "intention": {
         "title": "Intención del día",
-        "text": "Por los jóvenes, las familias, los educadores y quienes necesitan crecer en este aspecto de la vida cristiana."
+        "text": "Por quienes se sienten marginados, enfermos o excluidos en sus grupos, para que reciban compañía y respeto."
       },
       "prayer": {
         "title": "Oración del día",
@@ -314,7 +320,7 @@
       "reflection": "¿Qué responsabilidad puedo asumir hoy con mayor cuidado?",
       "intention": {
         "title": "Intención del día",
-        "text": "Por los jóvenes, las familias, los educadores y quienes necesitan crecer en este aspecto de la vida cristiana."
+        "text": "Por los estudiantes y docentes, para que el estudio se viva con responsabilidad, honestidad y deseo de servir."
       },
       "prayer": {
         "title": "Oración del día",
@@ -338,7 +344,7 @@
       "reflection": "¿Qué hábito necesito revisar para cuidar mejor mi vida interior?",
       "intention": {
         "title": "Intención del día",
-        "text": "Por los jóvenes, las familias, los educadores y quienes necesitan crecer en este aspecto de la vida cristiana."
+        "text": "Por los jóvenes que desean vivir la pureza y la amistad con Cristo, para que reciban acompañamiento y fortaleza."
       },
       "prayer": {
         "title": "Oración del día",
@@ -362,7 +368,7 @@
       "reflection": "¿Qué espacio real estoy dando a la oración cada día?",
       "intention": {
         "title": "Intención del día",
-        "text": "Por los jóvenes, las familias, los educadores y quienes necesitan crecer en este aspecto de la vida cristiana."
+        "text": "Por quienes encuentran dificultades para orar o participar en la vida sacramental, para que descubran caminos de encuentro con Jesús."
       },
       "prayer": {
         "title": "Oración del día",
@@ -386,7 +392,7 @@
       "reflection": "¿Qué bien concreto siento que Dios me invita a realizar?",
       "intention": {
         "title": "Intención del día",
-        "text": "Por los jóvenes, las familias, los educadores y quienes necesitan crecer en este aspecto de la vida cristiana."
+        "text": "Por los jóvenes que disciernen su vocación y su futuro, para que cuenten con orientación, libertad y generosidad."
       },
       "prayer": {
         "title": "Oración del día",
