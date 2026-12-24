@@ -30,5 +30,5 @@ test("Santa Eduviges presenta una enseñanza específica para cada uno de los nu
     const novena = await loadNovena(request, "santa-eduviges.json");
     expect(novena.days).toHaveLength(9);
     expect(uniqueDailyTexts(novena.days, day => day.learning?.text).size).toBe(9);
-    expect(novena.sources.some(source => /vaticannews\.va/.test(source))).toBe(true);
+    expect(novena.sources.some(source => /vaticannews\.va/.test(source?.url || ""))).toBe(true);
 });
