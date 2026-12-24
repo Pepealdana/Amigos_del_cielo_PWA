@@ -345,6 +345,66 @@
           "schedulesNovena": false
         }
       ]
+    },
+    {
+      "id": "novena-de-aguinaldos",
+      "name": "Novena de Aguinaldos",
+      "category": "devociones",
+      "status": "published",
+      "sourceFile": "data/novena-de-aguinaldos.json",
+      "territorial": {
+        "origin": [
+          "CO"
+        ],
+        "historicalLinks": [
+          "CO"
+        ],
+        "specialDevotion": [
+          "CO"
+        ]
+      },
+      "groups": [
+        "devociones-cristocentricas",
+        "devocion-extendida"
+      ],
+      "image": "assets/images/santos/nino_jesus.webp",
+      "prayerStructure": {
+        "type": "traditional-christmas",
+        "dailyPrayerFields": [
+          "consideration"
+        ],
+        "closingPrayers": []
+      },
+      "feast": {
+        "day": 24,
+        "month": 12,
+        "text": "24 de diciembre — culminación tradicional de la Novena de Aguinaldos",
+        "movable": false
+      },
+      "calendarEvents": [
+        {
+          "id": "novena-aguinaldos-colombia-december-24",
+          "type": "devotional",
+          "label": "Culminación de la Novena de Aguinaldos",
+          "dateRule": {
+            "type": "fixed",
+            "day": 24,
+            "month": 12
+          },
+          "scope": {
+            "type": "devotional",
+            "country": "CO",
+            "region": "Colombia",
+            "authority": "Tradición devocional colombiana de la Novena de Aguinaldos"
+          },
+          "rank": null,
+          "sourceIds": [
+            "novena-aguinaldos-pdf-reference"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": true
+        }
+      ]
     }
   ]
 }
