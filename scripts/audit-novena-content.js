@@ -56,14 +56,16 @@ function analyzeNovena(item, catalogName) {
 
   const days = Array.isArray(source.days) ? source.days : [];
   if (days.length !== 9) issues.push('days-count:' + days.length);
-  if (!source.openingPrayer) issues.push('missing-opening-prayer');
-  if (!source.closingPrayer) issues.push('missing-closing-prayer');
+  const traditionalChristmas = item.prayerStructure?.type === 'traditional-christmas';
+  if (!source.openingPrayer && !traditionalChristmas) issues.push('missing-opening-prayer');
+  if (!source.closingPrayer && !traditionalChristmas) issues.push('missing-closing-prayer');
   if (!Array.isArray(item.prayerStructure?.dailyPrayerFields) ||
       item.prayerStructure.dailyPrayerFields.length === 0) {
     issues.push('missing-daily-prayer-fields');
   }
-  if (!Array.isArray(item.prayerStructure?.closingPrayers) ||
-      item.prayerStructure.closingPrayers.length === 0) {
+  if (!traditionalChristmas &&
+      (!Array.isArray(item.prayerStructure?.closingPrayers) ||
+       item.prayerStructure.closingPrayers.length === 0)) {
     issues.push('missing-common-closing-prayers');
   }
   if (!Array.isArray(source.sources) || source.sources.length === 0) {
