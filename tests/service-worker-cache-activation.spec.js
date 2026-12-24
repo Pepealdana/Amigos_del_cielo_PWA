@@ -15,6 +15,7 @@ test("la activación migra imágenes y JSON offline sin reemplazar catálogos nu
         "amigos-del-cielo-v488",
         "amigos-del-cielo-v489",
         "amigos-del-cielo-v490",
+        "amigos-del-cielo-v493",
         "otra-aplicacion-v12",
         "workbox-runtime-cache"
     ];
@@ -60,7 +61,7 @@ test("la activación migra imágenes y JSON offline sin reemplazar catálogos nu
         async keys() { return [...cacheNames]; },
         async open(name) {
             if (name === "amigos-del-cielo-v494") return currentCache;
-            if (name === "amigos-del-cielo-v490") return previousCache;
+            if (name === "amigos-del-cielo-v493" || name === "amigos-del-cielo-v490") return previousCache;
             if (name === "amigos-del-cielo-v489" || name === "amigos-del-cielo-v488" || name === "amigos-del-cielo-v487" || name === "amigos-del-cielo-v483") return olderCache;
             return { async keys() { return []; }, async match() { return undefined; } };
         },
@@ -77,7 +78,7 @@ test("la activación migra imágenes y JSON offline sin reemplazar catálogos nu
         { request: imageRequest, response: imageResponse },
         { request: jsonRequest, response: jsonResponse }
     ]);
-    expect(deleted).toEqual(["amigos-del-cielo-v483", "amigos-del-cielo-v487", "amigos-del-cielo-v488", "amigos-del-cielo-v489", "amigos-del-cielo-v490"]);
+    expect(deleted).toEqual(["amigos-del-cielo-v483", "amigos-del-cielo-v487", "amigos-del-cielo-v488", "amigos-del-cielo-v489", "amigos-del-cielo-v490", "amigos-del-cielo-v493"]);
     expect(claimed).toBe(true);
 });
 
@@ -616,7 +617,7 @@ test("la activación conserva cachés anteriores si falla la migración", async 
         clients: { async claim() { claimed = true; } }
     };
     const caches = {
-        async keys() { return ["amigos-del-cielo-v485", "amigos-del-cielo-v488", "amigos-del-cielo-v489", "amigos-del-cielo-v490", "amigos-del-cielo-v494"]; },
+        async keys() { return ["amigos-del-cielo-v485", "amigos-del-cielo-v488", "amigos-del-cielo-v489", "amigos-del-cielo-v490", "amigos-del-cielo-v493", "amigos-del-cielo-v494"]; },
         async open(name) {
             return name === "amigos-del-cielo-v494" ? currentCache : previousCache;
         },
@@ -659,6 +660,6 @@ test("un fallo al eliminar una caché anterior no bloquea la activación", async
     let activation;
     listeners.activate({ waitUntil(promise) { activation = promise; } });
     await activation;
-    expect(deleted).toEqual(["amigos-del-cielo-v485", "amigos-del-cielo-v488", "amigos-del-cielo-v489", "amigos-del-cielo-v490"]);
+    expect(deleted).toEqual(["amigos-del-cielo-v485", "amigos-del-cielo-v488", "amigos-del-cielo-v489", "amigos-del-cielo-v490", "amigos-del-cielo-v493"]);
     expect(claimed).toBe(true);
 });
