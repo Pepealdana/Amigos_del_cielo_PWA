@@ -58,7 +58,7 @@ El cribado automatizado verificó presencia de nueve jornadas, oración inicial,
 | 22 | Santa Teresa de Ávila | 9 | Sí | 4 | Sin repetición exacta en los campos diarios medidos |
 | 23 | Santa Teresita de Lisieux | 9 | Sí | 5 | Sin repetición exacta en los campos diarios medidos |
 | 24 | Santa Catalina de Siena | 9 | Sí | 5 | Sin repetición exacta en los campos diarios medidos |
-| 25 | Santa Eduviges de Silesia | 9 | Sí | 3 | **Hallazgo:** aprendizaje repetido exactamente en los nueve días |
+| 25 | Santa Eduviges de Silesia | 9 | Sí | 3 | **Corregido en el primer lote:** aprendizaje diferenciado; revisión doctrinal pendiente |
 | 26 | Santa Faustina Kowalska | 9 | Sí | 4 | Sin repetición exacta en los campos diarios medidos |
 | 27 | Santa Filomena | 9 | Sí | 2 | Sin repetición exacta; verificar cuidadosamente la base histórica y las fuentes |
 | 28 | Santa Gemma Galgani | 9 | Sí | 4 | Sin repetición exacta en los campos diarios medidos |
