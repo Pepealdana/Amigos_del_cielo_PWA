@@ -96,6 +96,7 @@ function renderDia(
                 <div class="divider"></div>
 
                 ${dia.life?.text ? renderOracion(dia.life.title || "Conozcamos su vida", dia.life.text) : ""}
+                ${renderLecturaBiblicaDelDia(dia)}
                 ${renderAcompanamientoEspiritual(novena, dia)}
                 ${dia.learning?.text ? renderOracion(dia.learning.title || "¿Qué podemos aprender?", dia.learning.text) : ""}
                 ${dia.reflection ? renderOracion("Reflexión", dia.reflection) : ""}
@@ -121,6 +122,7 @@ function renderDia(
                     ${dia.life?.text
                         ? renderOracion(dia.life.title || "Consideración del día", dia.life.text)
                         : ""}
+                    ${renderLecturaBiblicaDelDia(dia)}
                     ${dia.life?.text
                         ? renderTransicionNovena("A la luz de este camino, detengámonos a reconocer qué nos enseña hoy este testimonio.")
                         : ""}
