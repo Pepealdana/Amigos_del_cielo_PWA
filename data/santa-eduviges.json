@@ -181,7 +181,12 @@
       "url": "https://www.vatican.va/content/john-paul-ii/es/speeches/1998/october/documents/hf_jp-ii_spe_19981016_xx-pontificate.html",
       "type": "official"
     },
-    "Vatican News, Santa Eduviges, duquesa de Polonia, religiosa (biografía y memoria litúrgica del 16 de octubre). https://www.vaticannews.va/es/santos/10/16/s--eduviges--duquesa-de-polonia--religiosa.html"
+    {
+      "title": "Santa Eduviges, duquesa de Polonia, religiosa",
+      "organization": "Vatican News",
+      "url": "https://www.vaticannews.va/es/santos/10/16/s--eduviges--duquesa-de-polonia--religiosa.html",
+      "type": "official"
+    }
   ],
   "audio": {
     "opening": "",
