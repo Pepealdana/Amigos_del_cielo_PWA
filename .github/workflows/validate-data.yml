@@ -35,6 +35,9 @@ jobs:
       - name: Validar datos
         run: node scripts/validate-data.js
 
+      - name: Auditar estructura editorial de novenas
+        run: npm run audit:novena-content
+
       - name: Validar integridad de la aplicación
         run: node scripts/validate-app.js
   build:
