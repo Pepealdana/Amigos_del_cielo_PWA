@@ -32,3 +32,11 @@ test("Santa Eduviges presenta una enseñanza específica para cada uno de los nu
     expect(uniqueDailyTexts(novena.days, day => day.learning?.text).size).toBe(9);
     expect(novena.sources.some(source => /vaticannews\.va/.test(source?.url || ""))).toBe(true);
 });
+
+test("San Óscar Romero presenta etapas históricas e intenciones diferenciadas", async ({ request }) => {
+    const novena = await loadNovena(request, "san-oscar-romero.json");
+    expect(novena.days).toHaveLength(9);
+    expect(uniqueDailyTexts(novena.days, day => day.life?.text).size).toBe(9);
+    expect(uniqueDailyTexts(novena.days, day => day.intention?.text).size).toBe(9);
+    expect(novena.sources.some(source => /causesanti\.va/.test(source?.url || ""))).toBe(true);
+});
