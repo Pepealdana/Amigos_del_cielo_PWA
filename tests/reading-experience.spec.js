@@ -433,6 +433,22 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
         await expect(reading).toContainText("Reina-Valera 1909");
     });
 
+    test("San Antonio integra la lectura bíblica del día en su jornada de caridad", async ({ page }) => {
+        await page.goto("/?ruta=dia&novena=san-antonio-de-padua&dia=8");
+        const reading = page.locator(".novena-bible-reading");
+        await expect(reading).toBeVisible();
+        await expect(reading).toContainText("Mateo 25,40");
+        await expect(reading).toContainText("mis hermanos pequeñitos");
+    });
+
+    test("San Agustín integra la lectura bíblica y su referencia en la última jornada", async ({ page }) => {
+        await page.goto("/?ruta=dia&novena=san-agustin-de-hipona&dia=9");
+        const reading = page.locator(".novena-bible-reading");
+        await expect(reading).toBeVisible();
+        await expect(reading).toContainText("Salmo 51,17");
+        await expect(reading).toContainText("corazón contrito y humillado");
+    });
+
     test("Divina Misericordia conserva su estructura especial sin la introducción general", async ({ page }) => {
         await page.goto("/?ruta=dia&novena=divina-misericordia&dia=2");
         await expect(page.locator(".novena-opening-sequence")).toHaveCount(0);
