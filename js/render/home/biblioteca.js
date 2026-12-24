@@ -539,6 +539,20 @@ function renderResultadosRelacionBiblioteca(definicion, resultados) {
         `;
     }).join("");
 
+    const tieneGruposVisibles = grupos.some(grupo =>
+        resultados.some(resultado =>
+            String(resultado.item?.category || "").toLowerCase() === grupo.clave
+        )
+    );
+    if (!tieneGruposVisibles) {
+        return `
+            <div class="library-discover-empty">
+                <strong>Aún no hay testimonios suficientemente relacionados.</strong>
+                <p>Preferimos mostrar pocos vínculos bien sustentados antes que convertir esta sección en un ranking de santos.</p>
+            </div>
+        `;
+    }
+
     return `
         <div class="library-related-results">
             <div class="library-related-heading">
