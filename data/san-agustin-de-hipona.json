@@ -164,13 +164,40 @@
   "resources": {
     "bible": [
       {
-        "reference": "Lucas 15,11-32"
+        "reference": "Salmo 42,1-2",
+        "title": "El deseo profundo de encontrar a Dios."
       },
       {
-        "reference": "Romanos 13,11-14"
+        "reference": "Salmo 139,23-24",
+        "title": "La sinceridad para reconocer aquello que necesita cambiar."
       },
       {
-        "reference": "Salmo 42,2-3"
+        "reference": "Juan 8,32",
+        "title": "La búsqueda de la verdad que conduce a la libertad."
+      },
+      {
+        "reference": "Romanos 13,14",
+        "title": "La llamada de san Pablo que acompañó la conversión de Agustín."
+      },
+      {
+        "reference": "2 Timoteo 1,5",
+        "title": "La transmisión de la fe y el testimonio de quienes nos acompañan."
+      },
+      {
+        "reference": "1 Pedro 5,2-3",
+        "title": "El servicio pastoral como responsabilidad recibida."
+      },
+      {
+        "reference": "Mateo 25,40",
+        "title": "El encuentro con Cristo en el servicio a los demás."
+      },
+      {
+        "reference": "Salmo 62,1-2",
+        "title": "El descanso del corazón en Dios."
+      },
+      {
+        "reference": "Salmo 51,17",
+        "title": "La penitencia y la esperanza hasta el final de la vida."
       }
     ],
     "documents": [
@@ -220,6 +247,12 @@
       "organization": "Orden de San Agustín",
       "url": "https://www.augustinianorder.org/post/in-illo-uno-unum-detailed-explanation-of-the-papal-coat-of-arms-and-motto-chosen-by-leo-xiv-for-h?lang=es",
       "type": "official"
+    },
+    {
+      "title": "Audiencia general del 16 de enero de 2008: San Agustín. 2 — Los últimos años y la muerte",
+      "organization": "Santa Sede",
+      "url": "https://www.vatican.va/content/benedict-xvi/es/audiences/2008/documents/hf_ben-xvi_aud_20080116.html",
+      "type": "official"
     }
   ],
   "audio": {
@@ -249,7 +282,12 @@
         "title": "Oración del día",
         "text": "San Agustín, acompaña mi búsqueda y enséñame a no conformarme con respuestas superficiales. Guíame hacia la verdad y hacia Dios. Amén."
       },
-      "action": "Escribe una pregunta importante que llevas dentro y dedica unos minutos a presentársela a Dios."
+      "action": "Escribe una pregunta importante que llevas dentro y dedica unos minutos a presentársela a Dios.",
+      "bible": {
+        "reference": "Salmo 42,1-2",
+        "text": "Como el ciervo brama por las corrientes de las aguas, así clama por ti, oh Dios, el alma mía. Mi alma tiene sed de Dios, del Dios vivo.",
+        "note": "El deseo profundo de encontrar a Dios."
+      }
     },
     {
       "day": 2,
@@ -273,7 +311,12 @@
         "title": "Oración del día",
         "text": "San Agustín, ayúdame a mirar mi vida con sinceridad. Dame humildad para reconocer mis errores y valentía para comenzar a cambiar. Amén."
       },
-      "action": "Identifica un hábito que quieras mejorar y da hoy un primer paso concreto."
+      "action": "Identifica un hábito que quieras mejorar y da hoy un primer paso concreto.",
+      "bible": {
+        "reference": "Salmo 139,23-24",
+        "text": "Examíname, oh Dios, y conoce mi corazón: pruébame y reconoce mis pensamientos; y ve si hay en mí camino de perversidad, y guíame en el camino eterno.",
+        "note": "La sinceridad para reconocer aquello que necesita cambiar."
+      }
     },
     {
       "day": 3,
@@ -297,7 +340,12 @@
         "title": "Oración del día",
         "text": "San Agustín, enséñame a estudiar con humildad y a buscar la verdad sin orgullo. Que mis conocimientos estén al servicio del bien. Amén."
       },
-      "action": "Dedica hoy tiempo a estudiar algo importante y termina agradeciendo a Dios por la capacidad de aprender."
+      "action": "Dedica hoy tiempo a estudiar algo importante y termina agradeciendo a Dios por la capacidad de aprender.",
+      "bible": {
+        "reference": "Juan 8,32",
+        "text": "Y conoceréis la verdad, y la verdad os libertará.",
+        "note": "La búsqueda de la verdad que conduce a la libertad."
+      }
     },
     {
       "day": 4,
@@ -321,7 +369,12 @@
         "title": "Oración del día",
         "text": "San Agustín, acompaña mis decisiones de cambio. Ayúdame a escuchar la Palabra de Dios y a responder con generosidad cuando me invita a una vida nueva. Amén."
       },
-      "action": "Lee hoy un pasaje breve del Evangelio y elige una enseñanza para poner en práctica."
+      "action": "Lee hoy un pasaje breve del Evangelio y elige una enseñanza para poner en práctica.",
+      "bible": {
+        "reference": "Romanos 13,14",
+        "text": "Mas vestíos del Señor Jesucristo, y no hagáis caso de la carne en sus deseos.",
+        "note": "La llamada de san Pablo que acompañó la conversión de Agustín."
+      }
     },
     {
       "day": 5,
@@ -345,7 +398,12 @@
         "title": "Oración del día",
         "text": "San Agustín, intercede por nuestras familias. Que quienes acompañan a otros con paciencia no pierdan la esperanza y que quienes hemos recibido ayuda sepamos agradecerla. Amén."
       },
-      "action": "Agradece hoy de manera concreta a una persona que haya contribuido a tu crecimiento."
+      "action": "Agradece hoy de manera concreta a una persona que haya contribuido a tu crecimiento.",
+      "bible": {
+        "reference": "2 Timoteo 1,5",
+        "text": "Trayendo á la memoria la fe no fingida que hay en ti, la cual residió primero en tu abuela Loida, y en tu madre Eunice.",
+        "note": "La transmisión de la fe y el testimonio de quienes nos acompañan."
+      }
     },
     {
       "day": 6,
@@ -369,7 +427,12 @@
         "title": "Oración del día",
         "text": "San Agustín, enséñame a reconocer cuándo una responsabilidad puede convertirse en servicio. Dame generosidad para responder sin buscar solamente mi comodidad. Amén."
       },
-      "action": "Asume hoy una responsabilidad que hayas estado evitando y realízala con espíritu de servicio."
+      "action": "Asume hoy una responsabilidad que hayas estado evitando y realízala con espíritu de servicio.",
+      "bible": {
+        "reference": "1 Pedro 5,2-3",
+        "text": "Apacentad la grey de Dios que está entre vosotros, teniendo cuidado de ella, no por fuerza, sino voluntariamente; no por ganancia deshonesta, sino de un ánimo pronto.",
+        "note": "El servicio pastoral como responsabilidad recibida."
+      }
     },
     {
       "day": 7,
@@ -393,7 +456,12 @@
         "title": "Oración del día",
         "text": "San Agustín, ayúdame a no guardar mis dones solamente para mí. Enséñame a ponerlos al servicio de quienes necesitan una palabra, una orientación o una ayuda concreta. Amén."
       },
-      "action": "Usa hoy una habilidad tuya para resolver una necesidad real de otra persona."
+      "action": "Usa hoy una habilidad tuya para resolver una necesidad real de otra persona.",
+      "bible": {
+        "reference": "Mateo 25,40",
+        "text": "De cierto os digo que en cuanto lo hicisteis á uno de estos mis hermanos pequeñitos, á mí lo hicisteis.",
+        "note": "El encuentro con Cristo en el servicio a los demás."
+      }
     },
     {
       "day": 8,
@@ -417,7 +485,12 @@
         "title": "Oración del día",
         "text": "San Agustín, acompaña nuestros corazones inquietos. Enséñanos a buscar en Dios la paz que ninguna cosa creada puede darnos por completo. Amén."
       },
-      "action": "Guarda diez minutos de silencio para orar sin teléfono ni otras distracciones."
+      "action": "Guarda diez minutos de silencio para orar sin teléfono ni otras distracciones.",
+      "bible": {
+        "reference": "Salmo 62,1-2",
+        "text": "En Dios solamente está acallada mi alma: de él viene mi salud. Él solamente es mi fuerte, y mi salud; es mi refugio, no resbalaré mucho.",
+        "note": "El descanso del corazón en Dios."
+      }
     },
     {
       "day": 9,
@@ -441,7 +514,12 @@
         "title": "Oración del día",
         "text": "San Agustín de Hipona, intercede por nosotros. Ayúdanos a perseverar en la búsqueda de Dios, a reconocer nuestros errores con humildad y a poner nuestros dones al servicio de los demás. Que nuestro corazón encuentre en Dios la verdad, la paz y la esperanza. Amén."
       },
-      "action": "Elige una práctica concreta de oración, estudio o servicio que quieras mantener durante las próximas semanas."
+      "action": "Elige una práctica concreta de oración, estudio o servicio que quieras mantener durante las próximas semanas.",
+      "bible": {
+        "reference": "Salmo 51,17",
+        "text": "Los sacrificios de Dios son el espíritu quebrantado: al corazón contrito y humillado no despreciarás tú, oh Dios.",
+        "note": "La penitencia y la esperanza hasta el final de la vida."
+      }
     }
   ],
   "metadata": {
@@ -449,6 +527,7 @@
     "language": "es",
     "author": "Amigos del Cielo",
     "license": "CC BY-NC-SA 4.0",
-    "updated": "2026-09-23"
+    "updated": "2026-12-24",
+    "bibleTranslation": "Reina-Valera 1909"
   }
 }
