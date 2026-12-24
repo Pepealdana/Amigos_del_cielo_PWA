@@ -95,3 +95,15 @@ body.dark #view .settings-page .settings-appearance-panel .appearance-options bu
 body[data-theme="dark"] #view .settings-page .settings-appearance-panel .appearance-options button.appearance-option > .appearance-option-description {
   color: #b2c4d3 !important;
 }
+
+
+/* WCAG AA: contraste en portada, acciones y agenda de novenas. */
+#view .home-search .section-kicker {
+  color: #40566c !important;
+}
+#view button.btn.btn-secondary[data-action="open-novena"] {
+  color: #20384f !important;
+}
+#view .calendar-agenda .calendar-agenda-content > span {
+  color: #536477 !important;
+}
