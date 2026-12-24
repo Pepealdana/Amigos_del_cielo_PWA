@@ -432,3 +432,21 @@ body.dark #view .novena-reading-progress-meter::-moz-progress-bar{
 .novena-prayer-flow > .prayer {
     margin-block: 0;
 }
+
+
+/* Novena de Aguinaldos: identidad de su secuencia tradicional. */
+#view .novena-traditional-christmas {
+    gap: clamp(.85rem, 2.5vw, 1.25rem);
+}
+#view .novena-traditional-christmas .prayer-title {
+    line-height: 1.35;
+}
+#view .novena-traditional-rubric {
+    margin: 0;
+    padding: .65rem .85rem;
+    border-inline-start: 3px solid var(--accent-gold, #d9b66b);
+    color: var(--text-secondary, inherit);
+    font-size: .92rem;
+    line-height: 1.6;
+    font-style: italic;
+}
