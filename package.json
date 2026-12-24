@@ -2,7 +2,8 @@
   "name": "amigos-del-cielo-pwa",
   "private": true,
   "scripts": {
-    "test:e2e": "playwright test"
+    "test:e2e": "playwright test",
+    "audit:novena-content": "node scripts/audit-novena-content.js"
   },
   "devDependencies": {
     "@playwright/test": "1.66.1",
