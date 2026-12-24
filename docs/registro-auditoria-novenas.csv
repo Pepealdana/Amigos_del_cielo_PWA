@@ -34,7 +34,7 @@ number,id,name,catalog,sourceFile,status,sourcesReviewed,daysReviewed,prayersRev
 "33","san-juan-diego","San Juan Diego","santos","data/san-juan-diego.json","pendiente","no","0/9","no",""
 "34","san-jose-sanchez-del-rio","San José Sánchez del Río","santos","data/san-jose-sanchez-del-rio.json","pendiente","no","0/9","no",""
 "35","san-pedro-de-san-jose-de-betancur","San Pedro de San José de Betancur","santos","data/san-pedro-de-san-jose-de-betancur.json","pendiente","no","0/9","no",""
-"36","san-oscar-romero","San Óscar Arnulfo Romero","santos","data/san-oscar-romero.json","hallazgo automático","no","0/9","no","Repetición exacta detectada en uno o más campos diarios; cotejo editorial pendiente."
+"36","san-oscar-romero","San Óscar Arnulfo Romero","santos","data/san-oscar-romero.json","corrección aplicada; revisión parcial","parcial: fuentes oficiales de la Santa Sede verificadas","9/9: biografía e intenciones diferenciadas","pendiente","Se sustituyeron la biografía genérica repetida y las intenciones idénticas; se corrigió la referencia de 1980 mal titulada y se añadieron fuentes oficiales de 1981, 1983 y canonización. Pendiente cotejo de oraciones y revisión integral."
 "37","santa-mariana-de-jesus","Santa Mariana de Jesús","santos","data/santa-mariana-de-jesus.json","pendiente","no","0/9","no",""
 "38","santo-toribio-de-mogrovejo","Santo Toribio de Mogrovejo","santos","data/santo-toribio-de-mogrovejo.json","pendiente","no","0/9","no",""
 "39","san-juan-macias","San Juan Macías","santos","data/san-juan-macias.json","pendiente","no","0/9","no",""
