@@ -151,3 +151,16 @@
         transition: none !important;
     }
 }
+
+
+/* WCAG AA: contraste suficiente en la agenda de novenas próximas. */
+#view .calendar-agenda h2 {
+    color: #3d5d7d;
+}
+#view .calendar-agenda-content span,
+#view .calendar-agenda-category {
+    color: #52677b;
+}
+#view .calendar-agenda .btn-secondary {
+    color: #253f59;
+}
