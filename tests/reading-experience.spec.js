@@ -429,4 +429,34 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
         await expect(page.locator(".novena-opening-sequence")).toHaveCount(0);
         await expect(page.locator(".novena-day-page")).toBeVisible();
     });
+
+
+    test("Novena de Aguinaldos conserva su secuencia tradicional y el orden solicitado", async ({ page }) => {
+        await page.goto("/?ruta=dia&novena=novena-de-aguinaldos&dia=1");
+        const flow = page.locator(".novena-traditional-christmas");
+        await expect(flow).toBeVisible();
+        await expect(page.locator(".novena-opening-sequence")).toHaveCount(0);
+        const headings = await flow.locator(".prayer-title").allTextContents();
+        expect(headings).toEqual([
+            "Consideración del día",
+            "Oración para todos los días",
+            "Oración a la Santísima Virgen María",
+            "Oración a San José",
+            "Gozos al Niño Jesús",
+            "Oración al Niño Jesús"
+        ]);
+        await expect(flow).toContainText("Se reza tres veces el Gloria al Padre.");
+        await expect(flow).toContainText("Se reza nueve veces el Avemaría y tres veces el Gloria al Padre.");
+        await expect(flow).toContainText("Se reza un Padrenuestro, un Avemaría y un Gloria.");
+    });
+
+    test("el día nueve de Aguinaldos conserva la indicación de repetir lo demás como el día primero", async ({ page }) => {
+        await page.goto("/?ruta=dia&novena=novena-de-aguinaldos&dia=9");
+        const flow = page.locator(".novena-traditional-christmas");
+        await expect(flow).toBeVisible();
+        await expect(flow).toContainText("Todo lo demás se reza como en el día primero.");
+        await expect(flow.locator(".prayer-title")).toHaveCount(6);
+        await expect(flow.locator(".prayer-title").nth(0)).toHaveText("Consideración del día");
+        await expect(flow.locator(".prayer-title").nth(5)).toHaveText("Oración al Niño Jesús");
+    });
 });
