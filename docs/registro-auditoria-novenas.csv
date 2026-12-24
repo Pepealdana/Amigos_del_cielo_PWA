@@ -61,7 +61,7 @@ number,id,name,catalog,sourceFile,status,sourcesReviewed,daysReviewed,prayersRev
 "60","san-pedro-apostol","San Pedro Apóstol","santos","data/san-pedro-apostol.json","pendiente","no","0/9","no",""
 "61","san-pablo-apostol","San Pablo Apóstol","santos","data/san-pablo-apostol.json","pendiente","no","0/9","no",""
 "62","santiago-apostol","Santiago Apóstol","santos","data/santiago-apostol.json","pendiente","no","0/9","no",""
-"63","santo-domingo-savio","Santo Domingo Savio","santos","data/santo-domingo-savio.json","hallazgo automático","no","0/9","no","Repetición exacta detectada en uno o más campos diarios; cotejo editorial pendiente."
+"63","santo-domingo-savio","Santo Domingo Savio","santos","data/santo-domingo-savio.json","corrección aplicada; revisión parcial","fuentes oficiales salesianas verificadas","9/9: biografía, intención y oración diferenciadas","pendiente","Se sustituyeron las intenciones repetidas y las oraciones con plantilla común; se amplió la progresión biográfica con datos históricos contrastados. Pendiente revisión integral de citas, reflexión, compromisos y contenido doctrinal."
 "64","san-alfonso-maria-de-ligorio","San Alfonso María de Ligorio","santos","data/san-alfonso-maria-de-ligorio.json","hallazgo automático","no","0/9","no","Repetición exacta detectada en uno o más campos diarios; cotejo editorial pendiente."
 "65","san-jeronimo","San Jerónimo","santos","data/san-jeronimo.json","hallazgo automático","no","0/9","no","Repetición exacta detectada en uno o más campos diarios; cotejo editorial pendiente."
 "66","san-john-henry-newman","San John Henry Newman","santos","data/san-john-henry-newman.json","hallazgo automático","no","0/9","no","Repetición exacta detectada en uno o más campos diarios; cotejo editorial pendiente."
