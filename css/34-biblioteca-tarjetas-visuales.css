@@ -240,3 +240,10 @@ body.dark #view .library-new .library-follow-progress { background: #354b5f; }
   margin: 0;
   padding: 0;
 }
+
+
+/* WCAG AA: metadatos pequeños con contraste suficiente sobre superficies claras. */
+#view .library-new .library-card-label,
+#view .library-new .library-upcoming-feast {
+  color: #52677b;
+}
