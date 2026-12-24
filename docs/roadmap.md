@@ -149,7 +149,7 @@ La matriz de trabajo, auditoría estructural inicial, hallazgos y criterios de a
 - [x] B3: mejoras funcionales del calendario (5/5 entregables, 100%; selección de país y filtrado por ámbito documentado integrados).
 - [x] B4.1: secuencia guiada de oración y carga fiable del banco común (PR #156 integrado; 8/8 grupos de CI aprobados).
 - [ ] B4.2: auditoría individual de las 119 novenas publicadas y registro de hallazgos (protocolo y auditor automático en PR).
-- [ ] B4.3: incorporación de la Novena de Aguinaldos como número 120, fiel al PDF de referencia.
+- [ ] B4.3: incorporación de la Novena de Aguinaldos como número 120 (contenido y secuencia tradicional implementados; pendiente validación y fusión).
 - [ ] B5: enriquecimiento, verificación de fuentes y progresión editorial de cada novena.
 - [ ] B6: validación integral.
 
