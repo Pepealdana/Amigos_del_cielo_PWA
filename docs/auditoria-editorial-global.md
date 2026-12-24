@@ -1,0 +1,62 @@
+# Auditoría editorial global de novenas
+
+## Alcance
+
+El catálogo actual contiene 119 registros publicados. Esta intervención comprende las novenas estándar, excluyendo expresamente:
+
+- **Divina Misericordia:** conservar literalmente el texto y la secuencia del Diario de Santa Faustina. No aplicar reescritura, normalización ni ampliación editorial.
+- **Novena de Navidad / Aguinaldos:** se incorporará como contenido tradicional colombiano independiente, con su orden y oraciones propias; no se someterá al esquema estándar de nueve días.
+
+El universo de revisión estándar se calcula desde los catálogos maestros publicados, no desde una cifra codificada manualmente. El resultado del auditor debe indicar cuántos registros elegibles encontró y qué archivos pudo analizar.
+
+## Secuencia diaria objetivo
+
+Para cada novena estándar, salvo particularidades legítimas documentadas:
+
+1. Señal de la cruz: «En el nombre del Padre, del Hijo y del Espíritu Santo. Amén».
+2. Oración inicial o «todos los días», común a los nueve días y adecuada a la advocación, santo o devoción.
+3. Consideración propia del día: relato histórico, episodio biográfico, contexto bíblico o desarrollo espiritual, con mayor amplitud y progresión real entre días.
+4. Puente narrativo breve que conecte la consideración con la enseñanza y la reflexión.
+5. Reflexión espiritual y propósito concreto, sin fragmentos inconexos ni frases de relleno.
+6. Intención del día y oración propia del día, relacionadas con el contenido y sin repetir plantillas.
+7. Oraciones complementarias tradicionales (Padre Nuestro, Ave María, Gloria, Salve u otras) en el lugar que corresponda según la tradición de esa novena.
+8. Acción para marcar el día como rezado, después de que el usuario haya podido recorrer toda la secuencia.
+
+No se debe inventar una oración tradicional ni atribuirla a una fuente sin evidencia. Cuando la novena tenga una estructura histórica distinta, se documenta y se respeta.
+
+## Criterios de auditoría por novena
+
+- Integridad: archivo JSON válido, identificador coherente y duración declarada.
+- Secuencia: oración inicial, nueve consideraciones y oración final cuando corresponda.
+- Progresión: cada día aporta un episodio, enseñanza o aspecto diferente; no se acepta copiar y pegar para completar longitud.
+- Continuidad: transiciones que permitan una oración guiada fluida de principio a fin.
+- Profundidad: consideración suficientemente desarrollada y reflexión conectada con ella.
+- Oración: texto diario propio y adecuado; no confundir la oración del día con oraciones complementarias.
+- Tradición: orden y ubicación de oraciones adicionales documentados para cada novena.
+- Fuentes: citas, referencias bíblicas, historia y documentos eclesiales verificables, con atribución precisa.
+- Fidelidad doctrinal: no atribuir a santos palabras, episodios o enseñanzas no sustentadas.
+- Experiencia: comprobar visualización, navegación, accesibilidad, modo oscuro y persistencia del marcado.
+
+## Niveles de estado
+
+- **Inventariada:** archivo localizado y asociado a un registro publicado.
+- **Diagnóstico estructural:** el auditor automático ha comprobado estructura, campos, numeración, repeticiones exactas y longitudes orientativas.
+- **Intervención editorial:** se han corregido los hallazgos de contenido y secuencia.
+- **Verificación de fuentes:** las afirmaciones y citas tienen respaldo comprobable.
+- **Validación funcional:** pruebas de la experiencia de oración superadas.
+- **Cerrada:** todos los criterios aplicables aprobados y cambio integrado en main.
+
+Un resultado automático «sin incidencias estructurales» no equivale a auditoría doctrinal o editorial cerrada. Las métricas deben informar cada nivel por separado.
+
+## Eficiencia y control de cambios
+
+- Ejecutar primero el diagnóstico automático sobre el catálogo completo.
+- Priorizar por gravedad: archivos ausentes/JSON inválido, secuencia incompleta, repeticiones, fuentes y calidad narrativa.
+- Trabajar lotes de hasta diez novenas, agrupando cambios coherentes en PRs.
+- Ejecutar validación rápida por lote y regresión funcional por grupo; ejecutar la batería completa antes de integrar.
+- Mantener un registro por novena con hallazgos, cambios, fuentes, nivel alcanzado y commit/PR.
+- No actualizar contadores de cierre por cambios parciales ni por la mera apertura de un PR.
+
+## Exclusiones protegidas
+
+La automatización debe omitir el id divina-misericordia y cualquier registro con prayerStructure.type igual a divine-mercy. La Navidad se gestiona en su propia estructura tradicional y no se cuenta como novena estándar de nueve días.
