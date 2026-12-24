@@ -737,6 +737,30 @@
       ],
       "status": "verified",
       "notes": "La Diócesis de Loja documenta la celebración diocesana del aniversario de la aparición el 12 de octubre, indicando que ocurrió en 1594. Respalda la conmemoración histórica y devocional, no un rango litúrgico técnico."
+    },
+    {
+      "id": "novena-aguinaldos-pdf-reference",
+      "title": "Novena de Aguinaldos — PDF de referencia compartido en el proyecto",
+      "publisher": "Señal Colombia",
+      "authorityType": "other",
+      "scope": {
+        "type": "devotional",
+        "jurisdiction": "Tradición devocional colombiana de la Novena de Aguinaldos",
+        "countryCode": "CO"
+      },
+      "url": "https://raw.githubusercontent.com/Pepealdana/Amigos_del_cielo_PWA/main/docs/sources/novena-aguinaldos-reference.md",
+      "language": "es",
+      "publishedAt": null,
+      "accessedAt": "2026-12-24",
+      "evidenceType": "devotional-reference",
+      "supports": [
+        "event-date",
+        "event-rule",
+        "event-name",
+        "devotional-practice"
+      ],
+      "status": "verified",
+      "notes": "Referencia cotejada contra el PDF compartido por el usuario. El documento indica que la novena se reza del 16 al 24 de diciembre. Esta fuente respalda la práctica devocional y su fecha; no atribuye rango litúrgico ni aprobación eclesial."
     }
   ],
   "notes": "Fuentes piloto incorporadas por evidencia documental. 'verified' significa que el documento y los atributos indicados se han comprobado; no significa que todos los usos o ámbitos de una fecha estén automáticamente aprobados."
