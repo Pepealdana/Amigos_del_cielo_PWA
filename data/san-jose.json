@@ -143,6 +143,34 @@
       "organization": "Santa Sede",
       "url": "https://www.vatican.va/content/francesco/es/audiences/2022/documents/20220216-udienza-generale.html",
       "type": "official"
+    },
+    {
+      "title": "La Sagrada Biblia (Tomo XIII): los cuatro santos Evangelios",
+      "organization": "Wikisource — transcripción colaborativa de edición histórica",
+      "url": "https://es.wikisource.org/wiki/La_Sagrada_Biblia_(XIII)",
+      "type": "public-domain-text",
+      "license": "CC BY-SA 4.0",
+      "note": "Edición de 1836 de la traducción de Félix Torres Amat; texto cotejado en Mateo y Lucas. Se conserva su ortografía histórica."
+    },
+    {
+      "title": "La Sagrada Biblia (Tomo XIII): Evangelio según san Mateo",
+      "organization": "Wikisource",
+      "url": "https://es.wikisource.org/wiki/La_Sagrada_Biblia_(XIII)/Mateo",
+      "type": "public-domain-text",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "title": "La Sagrada Biblia (Tomo XIII): Evangelio según san Lucas",
+      "organization": "Wikisource",
+      "url": "https://es.wikisource.org/wiki/La_Sagrada_Biblia_(XIII)/Lucas",
+      "type": "public-domain-text",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "title": "Registro bibliográfico de La Sagrada Biblia, traducción de Félix Torres Amat (1823–1825)",
+      "organization": "Biblioteca Digital de la Comunidad de Madrid",
+      "url": "https://bibliotecavirtualmadrid.comunidad.madrid/bvmadrid_publicacion/es/bib/record.do?control=BDCM20210316999",
+      "type": "bibliographic-record"
     }
   ],
   "audio": {
@@ -176,8 +204,9 @@
       "closing": "San José, ruega por nosotros.",
       "bible": {
         "reference": "Mateo 1,19",
-        "text": "Y José su marido, como era justo, y no quisiese infamarla, quiso dejarla secretamente.",
-        "note": "La decisión de José antes de recibir la explicación del ángel."
+        "text": "Mas Joseph su esposo, siendo, como era, justo, y no queriendo infamarla, deliberó dejarla secretamente.",
+        "note": "La decisión de José antes de recibir la explicación del ángel.",
+        "translation": "Torres Amat (edición de 1836)"
       }
     },
     {
@@ -206,8 +235,9 @@
       "closing": "San José, ruega por nosotros.",
       "bible": {
         "reference": "Mateo 1,20",
-        "text": "José, hijo de David, no temas de recibir á María tu mujer, porque lo que en ella es engendrado, del Espíritu Santo es.",
-        "note": "El llamado de Dios a asumir una misión concreta."
+        "text": "Estando él en este pensamiento, hé aquí que un ángel del Señor le apareció en sueños, diciendo: Joseph hijo de David, no tengas recelo en recibir á María tu esposa en tu casa; porque lo que se ha engendrado en su vientre, es obra del Espíritu santo.",
+        "note": "El llamado de Dios a asumir una misión concreta.",
+        "translation": "Torres Amat (edición de 1836)"
       }
     },
     {
@@ -236,8 +266,9 @@
       "closing": "San José, ruega por nosotros.",
       "bible": {
         "reference": "Mateo 1,24",
-        "text": "Y despertando José del sueño, hizo como el ángel del Señor le había mandado, y recibió á su mujer.",
-        "note": "La respuesta obediente de José."
+        "text": "Con eso Joseph, al despertarse, hizo lo que le mandó el ángel del Señor, y recibió á su esposa.",
+        "note": "La respuesta obediente de José.",
+        "translation": "Torres Amat (edición de 1836)"
       }
     },
     {
@@ -266,8 +297,9 @@
       "closing": "San José, ruega por nosotros.",
       "bible": {
         "reference": "Lucas 2,7",
-        "text": "Y parió á su hijo primogénito, y le envolvió en pañales, y acostóle en un pesebre, porque no había lugar para ellos en el mesón.",
-        "note": "El nacimiento de Jesús en la pobreza de Belén."
+        "text": "Y parió á su hijo primogénito, y envolvióle en pañales, y recostóle en un pesebre; porque no hubo lugar para ellos en el meson.",
+        "note": "El nacimiento de Jesús en la pobreza de Belén.",
+        "translation": "Torres Amat (edición de 1836)"
       }
     },
     {
@@ -296,8 +328,9 @@
       "closing": "San José, ruega por nosotros.",
       "bible": {
         "reference": "Mateo 2,14",
-        "text": "Y él despertando, tomó al niño y á su madre de noche, y se fué á Egipto.",
-        "note": "La protección de Jesús y María durante la huida."
+        "text": "Levantándose Joseph tomó al niño y á su madre de noche; y se retiró á Egypto.",
+        "note": "La protección de Jesús y María durante la huida.",
+        "translation": "Torres Amat (edición de 1836)"
       }
     },
     {
@@ -326,8 +359,9 @@
       "closing": "San José, ruega por nosotros.",
       "bible": {
         "reference": "Lucas 2,51-52",
-        "text": "Y descendió con ellos, y vino á Nazaret, y estaba sujeto á ellos. Y Jesús crecía en sabiduría, y en edad, y en gracia para con Dios y los hombres.",
-        "note": "La vida cotidiana de la Sagrada Familia en Nazaret."
+        "text": "En seguida se fue con ellos, y vino a Nazareth; y les estaba sujeto. Y su madre conservaba todas estas cosas en su corazon. Jesus entre tanto crecia en sabiduría, en edad, y en gracia delante de Dios y de los hombres.",
+        "note": "La vida cotidiana de la Sagrada Familia en Nazaret.",
+        "translation": "Torres Amat (edición de 1836)"
       }
     },
     {
@@ -356,8 +390,9 @@
       "closing": "San José, ruega por nosotros.",
       "bible": {
         "reference": "Mateo 13,55",
-        "text": "¿No es éste el hijo del carpintero? ¿No se llama su madre María?",
-        "note": "Los vecinos de Nazaret reconocen a Jesús como hijo del carpintero."
+        "text": "Por ventura ¿no es el hijo del artesano ó carpintero? ¿Su madre no es la que se llama María? ¿No son sus primos hermanos Santiago, Joseph, Simon y Júdas? ¿y sus primas hermanas no viven todas entre nosotros? Pues ¿de donde le vendrán á este todas estas cosas?",
+        "note": "Los vecinos de Nazaret reconocen a Jesús como hijo del artesano.",
+        "translation": "Torres Amat (edición de 1836)"
       }
     },
     {
@@ -386,8 +421,9 @@
       "closing": "San José, ruega por nosotros.",
       "bible": {
         "reference": "Lucas 2,19",
-        "text": "Mas María guardaba todas estas cosas, confiriéndolas en su corazón.",
-        "note": "Este versículo se refiere a María. Se ofrece como marco de contemplación de la vida familiar, no como una palabra o acción atribuida a José."
+        "text": "Maria empero conservaba todas estas cosas dentro de sí, ponderándolas en su corazon.",
+        "note": "Este versículo se refiere a María. Se ofrece como marco de contemplación de la vida familiar, no como una palabra o acción atribuida a José.",
+        "translation": "Torres Amat (edición de 1836)"
       }
     },
     {
@@ -416,8 +452,9 @@
       "closing": "San José, ruega por nosotros.",
       "bible": {
         "reference": "Lucas 2,16",
-        "text": "Y vinieron apriesa, y hallaron á María, y á José, y al niño acostado en el pesebre.",
-        "note": "La Sagrada Familia recibe a los pastores en Belén."
+        "text": "Vinieron pues a toda priesa; y hallaron á Maria y á Joseph, y al niño reclinado en el pesebre.",
+        "note": "La Sagrada Familia recibe a los pastores en Belén.",
+        "translation": "Torres Amat (edición de 1836)"
       }
     }
   ],
