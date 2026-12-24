@@ -22,8 +22,8 @@ Una novena no se considera aprobada por tener nueve objetos JSON o textos distin
 | Novena de Aguinaldos | **+1 (n.º 120)** |
 
 - [x] Inventario de catálogos confirmado: 119.
-- [x] Primera pasada estructural de 30 contenidos de Santos.
-- [ ] Auditoría estructural de los 89 contenidos restantes.
+- [x] Primera pasada estructural de 40 contenidos de Santos.
+- [ ] Auditoría estructural de los 79 contenidos restantes.
 - [ ] Revisión editorial y doctrinal profunda de las 119 novenas.
 - [ ] Incorporación y validación de la Novena de Aguinaldos n.º 120.
 - [ ] Establecer revisión recurrente para cada nueva novena.
@@ -80,6 +80,35 @@ El cribado automatizado verificó presencia de nueve jornadas, oración inicial,
 
 **Santa Filomena y San Expedito**
 - La cantidad de fuentes declaradas es reducida (dos y tres, respectivamente). No implica por sí sola que el contenido sea incorrecto, pero exige revisar con especial rigor qué se puede afirmar históricamente, qué pertenece a la tradición y qué no está documentado.
+
+## Segunda pasada estructural: contenidos 31–40
+
+| N.º | Contenido | Jornadas | Apertura | Fuentes | Resultado del cribado |
+|---:|---|---:|---|---:|---|
+| 31 | Santo Tomás de Aquino | 9 | Sí | 2 | Campos diarios diferenciados; ambas fuentes declaradas son oficiales, revisar suficiencia temática |
+| 32 | Santos Cosme y Damián | 9 | Sí | 5 | Usa estructura alternativa con citas bíblicas, intención y oración en texto simple; no exigir bloques `life`/`learning` |
+| 33 | San Juan Diego | 9 | Sí | 5 | Sin repetición exacta en los campos diarios medidos |
+| 34 | San José Sánchez del Río | 9 | Sí | 5 | Sin repetición exacta en los campos diarios medidos |
+| 35 | San Pedro de San José de Betancur | 9 | Sí | 4 | Sin repetición exacta en los campos diarios medidos |
+| 36 | San Óscar Arnulfo Romero | 9 | Sí | 5 | **Corregido en esta rama:** biografía e intenciones repetidas sustituidas por etapas y peticiones diferenciadas |
+| 37 | Santa Mariana de Jesús | 9 | Sí | 3 | Sin repetición exacta en los campos diarios medidos |
+| 38 | Santo Toribio de Mogrovejo | 9 | Sí | 4 | Sin repetición exacta en los campos diarios medidos |
+| 39 | San Juan Macías | 9 | Sí | 4 | Sin repetición exacta en los campos diarios medidos |
+| 40 | Santa Teresa de Jesús de los Andes | 9 | Sí | 4 | Sin repetición exacta en los campos diarios medidos |
+
+### Hallazgos del segundo lote
+
+**San Óscar Arnulfo Romero**
+- La biografía de los nueve días y la intención genérica estaban repetidas.
+- Corrección aplicada: se distribuyeron etapas documentadas de su vida —formación, ministerio sacerdotal, servicio episcopal, Santiago de María, arzobispado, acompañamiento en la violencia, homilías y martirio— y se diferenciaron las intenciones.
+- Se añadió la biografía del Dicasterio para las Causas de los Santos como fuente oficial. La revisión doctrinal completa de cada jornada permanece pendiente.
+
+**Santos Cosme y Damián**
+- El contenido utiliza una estructura distinta: cada día contiene cita bíblica, virtud, reflexión, intención, oración y compromiso.
+- No tiene campos `life` y `learning`; esto no se clasifica como error porque la estructura es coherente con el enfoque de la novena. La revisión deberá comprobar la selección bíblica y la fidelidad de la tradición sobre los santos médicos.
+
+**Santo Tomás de Aquino**
+- Declara dos fuentes, ambas oficiales (Santa Sede y USCCB). La cantidad no constituye por sí misma una deficiencia; se revisará que cubran los hitos biográficos y las atribuciones intelectuales que se utilicen.
 
 ## Novena de Aguinaldos — n.º 120
 
