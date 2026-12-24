@@ -48,20 +48,11 @@
       "day": 1,
       "theme": "La oración y la vida interior",
       "title": "La oración y la vida interior",
-      "life": {
-        "title": "Conozcamos su vida",
-        "text": "Nicolás nació hacia 1245 en Sant'Angelo in Pontano, Italia. Ingresó en la Orden de San Agustín y fue ordenado sacerdote alrededor de 1273. Desarrolló su ministerio en Tolentino durante cerca de treinta años, dedicándose a la predicación, la confesión, el cuidado de los enfermos y la ayuda a los pobres. Murió el 10 de septiembre de 1305."
-      },
-      "learning": {
-        "title": "¿Qué podemos aprender?",
-        "text": "La búsqueda sincera puede convertirse en el comienzo de un camino nuevo cuando dejamos espacio a Dios."
-      },
+      "life": "Nicolás nació en 1245 en Sant'Angelo in Pontano, Italia. Su vida comenzó en una comunidad cristiana de la región de las Marcas, donde creció antes de ingresar en la Orden de San Agustín.",
+      "learning": "La vida contemplativa no significa apartarse de las personas: la oración puede convertirse en la fuente de un servicio más atento y generoso.",
       "virtue": "Oración",
       "reflection": "¿Qué pregunta o inquietud necesito presentar hoy a Dios?",
-      "intention": {
-        "title": "Intención del día",
-        "text": "Por quienes buscan a Dios y desean comprender el sentido de su vida."
-      },
+      "intention": "Por quienes buscan silencio interior y necesitan recuperar el hábito de la oración.",
       "prayer": {
         "title": "Oración del día",
         "text": "San Nicolás de Tolentino, acompaña a quienes buscan el sentido de su vida y desean acercarse a Dios. Ayúdales a caminar con sinceridad y esperanza. Amén."
@@ -72,20 +63,11 @@
       "day": 2,
       "theme": "La caridad con los necesitados",
       "title": "La caridad con los necesitados",
-      "life": {
-        "title": "Conozcamos su vida",
-        "text": "Nicolás nació hacia 1245 en Sant'Angelo in Pontano, Italia. Ingresó en la Orden de San Agustín y fue ordenado sacerdote alrededor de 1273. Desarrolló su ministerio en Tolentino durante cerca de treinta años, dedicándose a la predicación, la confesión, el cuidado de los enfermos y la ayuda a los pobres. Murió el 10 de septiembre de 1305."
-      },
-      "learning": {
-        "title": "¿Qué podemos aprender?",
-        "text": "La conversión no borra nuestra historia: la transforma y nos invita a vivir de otra manera."
-      },
+      "life": "Al entrar en la Orden agustiniana, Nicolás abrazó una vida que unía la oración, la vida fraterna y el servicio pastoral. Su espiritualidad no separaba el recogimiento interior de la atención a las necesidades de las personas.",
+      "learning": "La vida fraterna enseña a compartir los dones y a reconocer que la santidad se construye también en la convivencia diaria.",
       "virtue": "Caridad",
       "reflection": "¿Qué cambio concreto me está invitando a realizar el Evangelio?",
-      "intention": {
-        "title": "Intención del día",
-        "text": "Por quienes atraviesan procesos de conversión y necesitan fortaleza."
-      },
+      "intention": "Por las comunidades religiosas y por quienes viven dificultades en la fraternidad.",
       "prayer": {
         "title": "Oración del día",
         "text": "San Nicolás de Tolentino, intercede por quienes necesitan cambiar de rumbo. Enséñanos a reconocer nuestros errores y a responder con generosidad. Amén."
@@ -96,20 +78,11 @@
       "day": 3,
       "theme": "Cuidar a los enfermos",
       "title": "Cuidar a los enfermos",
-      "life": {
-        "title": "Conozcamos su vida",
-        "text": "Nicolás nació hacia 1245 en Sant'Angelo in Pontano, Italia. Ingresó en la Orden de San Agustín y fue ordenado sacerdote alrededor de 1273. Desarrolló su ministerio en Tolentino durante cerca de treinta años, dedicándose a la predicación, la confesión, el cuidado de los enfermos y la ayuda a los pobres. Murió el 10 de septiembre de 1305."
-      },
-      "learning": {
-        "title": "¿Qué podemos aprender?",
-        "text": "La Palabra de Dios ilumina nuestras decisiones y nos enseña a reconocer lo esencial."
-      },
+      "life": "Durante los primeros años como religioso fue enviado a predicar en distintas casas de su provincia. Este servicio le permitió anunciar el Evangelio en varias comunidades y desarrollar una cercanía pastoral que más tarde caracterizaría su ministerio en Tolentino.",
+      "learning": "Anunciar el Evangelio exige salir al encuentro de comunidades distintas y adaptar la palabra a las necesidades de quienes escuchan.",
       "virtue": "Compasión",
       "reflection": "¿Qué lugar ocupa la Palabra de Dios en mis decisiones?",
-      "intention": {
-        "title": "Intención del día",
-        "text": "Por estudiantes, docentes y personas que buscan la verdad."
-      },
+      "intention": "Por los predicadores, catequistas y misioneros que anuncian el Evangelio en distintas comunidades.",
       "prayer": {
         "title": "Oración del día",
         "text": "San Nicolás de Tolentino, despierta en nosotros el amor por la Palabra y el deseo de buscar la verdad con humildad. Amén."
@@ -120,20 +93,11 @@
       "day": 4,
       "theme": "La compasión",
       "title": "La compasión",
-      "life": {
-        "title": "Conozcamos su vida",
-        "text": "Nicolás nació hacia 1245 en Sant'Angelo in Pontano, Italia. Ingresó en la Orden de San Agustín y fue ordenado sacerdote alrededor de 1273. Desarrolló su ministerio en Tolentino durante cerca de treinta años, dedicándose a la predicación, la confesión, el cuidado de los enfermos y la ayuda a los pobres. Murió el 10 de septiembre de 1305."
-      },
-      "learning": {
-        "title": "¿Qué podemos aprender?",
-        "text": "Los dones y conocimientos adquieren sentido cuando se ponen al servicio de los demás."
-      },
+      "life": "Los últimos treinta años de su vida transcurrieron en Tolentino. Allí se dedicó de manera estable a la predicación y al acompañamiento espiritual de la población, convirtiéndose en una presencia reconocida en la vida de la ciudad.",
+      "learning": "La fidelidad en un mismo lugar puede dar frutos profundos cuando se vive con constancia, paciencia y disponibilidad.",
       "virtue": "Misericordia",
       "reflection": "¿Qué talento puedo poner hoy al servicio de alguien?",
-      "intention": {
-        "title": "Intención del día",
-        "text": "Por quienes ponen sus capacidades al servicio de los demás."
-      },
+      "intention": "Por los párrocos y agentes pastorales que sirven con constancia a sus comunidades.",
       "prayer": {
         "title": "Oración del día",
         "text": "San Nicolás de Tolentino, ayúdanos a poner nuestras capacidades y conocimientos al servicio del bien común. Amén."
@@ -144,20 +108,11 @@
       "day": 5,
       "theme": "La vida comunitaria",
       "title": "La vida comunitaria",
-      "life": {
-        "title": "Conozcamos su vida",
-        "text": "Nicolás nació hacia 1245 en Sant'Angelo in Pontano, Italia. Ingresó en la Orden de San Agustín y fue ordenado sacerdote alrededor de 1273. Desarrolló su ministerio en Tolentino durante cerca de treinta años, dedicándose a la predicación, la confesión, el cuidado de los enfermos y la ayuda a los pobres. Murió el 10 de septiembre de 1305."
-      },
-      "learning": {
-        "title": "¿Qué podemos aprender?",
-        "text": "La humildad nos permite reconocer límites, aprender y pedir ayuda."
-      },
+      "life": "En Tolentino ejerció con especial dedicación el ministerio de la confesión. Escuchaba a las personas y las acompañaba en su camino de conversión, procurando que la reconciliación con Dios se tradujera en una vida renovada.",
+      "learning": "Escuchar con respeto y ofrecer el perdón ayuda a reconstruir la esperanza y a comenzar de nuevo.",
       "virtue": "Hospitalidad",
       "reflection": "¿Qué hábito debo ordenar para vivir con mayor libertad?",
-      "intention": {
-        "title": "Intención del día",
-        "text": "Por quienes necesitan ordenar su vida y encontrar paz interior."
-      },
+      "intention": "Por quienes se acercan al sacramento de la reconciliación y necesitan experimentar la misericordia de Dios.",
       "prayer": {
         "title": "Oración del día",
         "text": "San Nicolás de Tolentino, enséñanos a vivir con sencillez, prudencia y libertad interior. Amén."
@@ -168,20 +123,11 @@
       "day": 6,
       "theme": "La fidelidad cotidiana",
       "title": "La fidelidad cotidiana",
-      "life": {
-        "title": "Conozcamos su vida",
-        "text": "Nicolás nació hacia 1245 en Sant'Angelo in Pontano, Italia. Ingresó en la Orden de San Agustín y fue ordenado sacerdote alrededor de 1273. Desarrolló su ministerio en Tolentino durante cerca de treinta años, dedicándose a la predicación, la confesión, el cuidado de los enfermos y la ayuda a los pobres. Murió el 10 de septiembre de 1305."
-      },
-      "learning": {
-        "title": "¿Qué podemos aprender?",
-        "text": "La oración sostiene nuestras decisiones y nos ayuda a vivir con mayor libertad interior."
-      },
+      "life": "La Orden de San Agustín recuerda a Nicolás como benefactor de los pobres. Su caridad se expresó en la atención concreta a quienes carecían de recursos y en la generosidad con que recibía a quienes acudían a él.",
+      "learning": "La caridad cristiana se mide por la atención concreta a quienes tienen menos, no por la intención que permanece solo en palabras.",
       "virtue": "Fidelidad",
       "reflection": "¿En qué situación necesito actuar con humildad?",
-      "intention": {
-        "title": "Intención del día",
-        "text": "Por quienes viven dificultades y necesitan humildad para pedir ayuda."
-      },
+      "intention": "Por las personas pobres y por quienes trabajan para aliviar sus necesidades.",
       "prayer": {
         "title": "Oración del día",
         "text": "San Nicolás de Tolentino, acompaña a quienes atraviesan dificultades y necesitan fortaleza para perseverar. Amén."
@@ -192,20 +138,11 @@
       "day": 7,
       "theme": "Orar por los difuntos",
       "title": "Orar por los difuntos",
-      "life": {
-        "title": "Conozcamos su vida",
-        "text": "Nicolás nació hacia 1245 en Sant'Angelo in Pontano, Italia. Ingresó en la Orden de San Agustín y fue ordenado sacerdote alrededor de 1273. Desarrolló su ministerio en Tolentino durante cerca de treinta años, dedicándose a la predicación, la confesión, el cuidado de los enfermos y la ayuda a los pobres. Murió el 10 de septiembre de 1305."
-      },
-      "learning": {
-        "title": "¿Qué podemos aprender?",
-        "text": "La fe se hace concreta en el acompañamiento, el servicio y la misericordia."
-      },
+      "life": "Su servicio incluyó una atención diligente a los enfermos. La compasión de Nicolás no se limitó a palabras: se hizo presencia, escucha y ayuda a quienes atravesaban la fragilidad de la enfermedad.",
+      "learning": "Acompañar a una persona enferma es reconocer en ella una dignidad que no disminuye con la fragilidad y el sufrimiento.",
       "virtue": "Servicio",
       "reflection": "¿A quién puedo acompañar con misericordia y respeto?",
-      "intention": {
-        "title": "Intención del día",
-        "text": "Por enfermos, pobres y personas que necesitan acompañamiento."
-      },
+      "intention": "Por los enfermos, sus cuidadores y el personal que los acompaña.",
       "prayer": {
         "title": "Oración del día",
         "text": "San Nicolás de Tolentino, intercede por enfermos, pobres y personas que necesitan compañía y misericordia. Amén."
@@ -216,20 +153,11 @@
       "day": 8,
       "theme": "Acompañar con esperanza",
       "title": "Acompañar con esperanza",
-      "life": {
-        "title": "Conozcamos su vida",
-        "text": "Nicolás nació hacia 1245 en Sant'Angelo in Pontano, Italia. Ingresó en la Orden de San Agustín y fue ordenado sacerdote alrededor de 1273. Desarrolló su ministerio en Tolentino durante cerca de treinta años, dedicándose a la predicación, la confesión, el cuidado de los enfermos y la ayuda a los pobres. Murió el 10 de septiembre de 1305."
-      },
-      "learning": {
-        "title": "¿Qué podemos aprender?",
-        "text": "La perseverancia se construye con pequeños actos de fidelidad cotidiana."
-      },
+      "life": "Nicolás cultivó una profunda devoción por los fieles difuntos y oraba por su salvación. Esta tradición explica que sea invocado como patrono de las almas del purgatorio y recuerda la dimensión comunitaria de la oración por quienes han muerto.",
+      "learning": "La oración por los difuntos expresa la comunión de la Iglesia y la esperanza cristiana en la misericordia de Dios.",
       "virtue": "Solidaridad",
       "reflection": "¿En qué aspecto de mi vida necesito perseverar?",
-      "intention": {
-        "title": "Intención del día",
-        "text": "Por quienes perseveran en una vocación o servicio difícil."
-      },
+      "intention": "Por nuestros familiares y amigos difuntos y por todos los que han muerto en la esperanza de Cristo.",
       "prayer": {
         "title": "Oración del día",
         "text": "San Nicolás de Tolentino, ayúdanos a permanecer fieles en las pequeñas decisiones y responsabilidades cotidianas. Amén."
@@ -240,20 +168,11 @@
       "day": 9,
       "theme": "Unir oración y obras",
       "title": "Unir oración y obras",
-      "life": {
-        "title": "Conozcamos su vida",
-        "text": "Nicolás nació hacia 1245 en Sant'Angelo in Pontano, Italia. Ingresó en la Orden de San Agustín y fue ordenado sacerdote alrededor de 1273. Desarrolló su ministerio en Tolentino durante cerca de treinta años, dedicándose a la predicación, la confesión, el cuidado de los enfermos y la ayuda a los pobres. Murió el 10 de septiembre de 1305."
-      },
-      "learning": {
-        "title": "¿Qué podemos aprender?",
-        "text": "La santidad no consiste en no haber tenido dificultades, sino en dejar que Dios transforme la vida."
-      },
+      "life": "Nicolás murió el 10 de septiembre de 1305 en Tolentino. Fue canonizado por el papa Eugenio IV en 1446 y es recordado como el primer miembro de la Orden de San Agustín que fue canonizado.",
+      "learning": "El testimonio de Nicolás une oración y obras: la fe madura cuando el amor a Dios se hace servicio al prójimo.",
       "virtue": "Esperanza",
       "reflection": "¿Qué paso concreto puedo dar para vivir mi fe con mayor fidelidad?",
-      "intention": {
-        "title": "Intención del día",
-        "text": "Por la intención particular con la que realizo esta novena."
-      },
+      "intention": "Por quienes desean unir su vida de oración con obras concretas de caridad.",
       "prayer": {
         "title": "Oración del día",
         "text": "San Nicolás de Tolentino, acompáñanos en la intención que presentamos a Dios y enséñanos a traducir la oración en obras de amor. Amén."
