@@ -55,14 +55,41 @@ function obtenerTextoBusquedaCatalogo(item) {
     ].filter(Boolean).join(" "));
 }
 
+function obtenerMesesBusquedaCatalogo(item) {
+    const meses = new Set();
+    const mesFestividad = Number(item?.feast?.month);
+    if (Number.isInteger(mesFestividad) && mesFestividad >= 1 && mesFestividad <= 12) {
+        meses.add(mesFestividad);
+    }
+
+    for (const evento of obtenerResumenEventosCalendario(item)) {
+        if (evento.fecha instanceof Date && !Number.isNaN(evento.fecha.getTime())) {
+            meses.add(evento.fecha.getMonth() + 1);
+        }
+    }
+
+    return meses;
+}
+
 function coincideBusquedaCatalogo(item, consulta) {
     const tokens = normalizarTextoBusqueda(consulta)
         .split(/\s+/)
         .filter(Boolean);
     if (!tokens.length) return true;
 
+    // Un mes es un filtro de fecha, no una coincidencia accidental dentro de una biografía.
+    const tokensMes = tokens.filter(token => MESES_BUSQUEDA_CATALOGO.includes(token));
+    const tokensTexto = tokens.filter(token => !MESES_BUSQUEDA_CATALOGO.includes(token));
+    if (tokensMes.length) {
+        const mesesDisponibles = obtenerMesesBusquedaCatalogo(item);
+        const mesesSolicitados = tokensMes.map(token => MESES_BUSQUEDA_CATALOGO.indexOf(token));
+        if (!mesesSolicitados.every(mes => mesesDisponibles.has(mes))) {
+            return false;
+        }
+    }
+
     const texto = obtenerTextoBusquedaCatalogo(item);
-    return tokens.every(token => texto.includes(token));
+    return tokensTexto.every(token => texto.includes(token));
 }
 
 function renderCatalogoV2(
