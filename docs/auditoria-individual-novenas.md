@@ -32,7 +32,7 @@
 |---:|---|---|---|---|---|
 | 1 | San José | Santos | `san-jose` | data/san-jose.json | Corregida; pendiente CI |
 | 2 | San Antonio de Padua | Santos | `san-antonio-de-padua` | data/san-antonio-de-padua.json | Corregida; pendiente CI |
-| 3 | San Agustín de Hipona | Santos | `san-agustin-de-hipona` | data/san-agustin-de-hipona.json | Pendiente |
+| 3 | San Agustín de Hipona | Santos | `san-agustin-de-hipona` | data/san-agustin-de-hipona.json | Corregida; pendiente CI |
 | 4 | San Benito Abad | Santos | `san-benito-abad` | data/san-benito-abad.json | Pendiente |
 | 5 | San Francisco de Asís | Santos | `san-francisco-de-asis` | data/san-francisco-de-asis.json | Pendiente |
 | 6 | San Ignacio de Loyola | Santos | `san-ignacio-de-loyola` | data/san-ignacio-de-loyola.json | Pendiente |
@@ -157,4 +157,5 @@
 |---|---|---|---|---|
 | 2026-12-24 | San José | Corrección editorial inicial aplicada; pendiente CI | PR #162 | Corregida la frase iconográfica; precisión sobre el oficio de José y el pasaje referido a María; añadida fuente vaticana y lectura bíblica breve para cada jornada, integrada en la vista diaria. |
 | 2026-12-24 | San Antonio de Padua | Corrección editorial inicial aplicada; pendiente CI | Rama `feature/b4-san-antonio-audit` | Se fortaleció el día 8 con datos documentados sobre la predicación a favor de los pobres y se integraron lecturas bíblicas específicas para los nueve días. |
+| 2026-12-24 | San Agustín de Hipona | Corrección editorial inicial aplicada; pendiente CI | Rama `feature/b4-san-agustin-audit` | Se añadieron lecturas bíblicas específicas para las nueve jornadas y una fuente vaticana adicional para documentar sus últimos días y la oración con los salmos penitenciales. |
 
