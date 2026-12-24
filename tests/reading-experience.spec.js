@@ -424,6 +424,15 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
         await expect(page.locator(".common-prayers")).toContainText("Padre Nuestro");
     });
 
+    test("San José presenta una lectura bíblica integrada y específica en cada jornada", async ({ page }) => {
+        await page.goto("/?ruta=dia&novena=san-jose&dia=7");
+        const reading = page.locator(".novena-bible-reading");
+        await expect(reading).toBeVisible();
+        await expect(reading).toContainText("Mateo 13,55");
+        await expect(reading).toContainText("hijo del carpintero");
+        await expect(reading).toContainText("Reina-Valera 1909");
+    });
+
     test("Divina Misericordia conserva su estructura especial sin la introducción general", async ({ page }) => {
         await page.goto("/?ruta=dia&novena=divina-misericordia&dia=2");
         await expect(page.locator(".novena-opening-sequence")).toHaveCount(0);
