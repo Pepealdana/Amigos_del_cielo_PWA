@@ -110,6 +110,12 @@
       "organization": "Arzobispado de San Salvador",
       "url": "https://arzobispadosansalvador.org/sobre-nosotros/resena-historica/",
       "type": "official"
+    },
+    {
+      "title": "Encuentro con los obispos de América Central — Viaje apostólico a Panamá, 24 de enero de 2019",
+      "organization": "Santa Sede",
+      "url": "https://www.vatican.va/content/francesco/es/speeches/2019/january/documents/papa-francesco_20190124_panama-vescovi-centroamericani.html",
+      "type": "official"
     }
   ],
   "interventions": [
@@ -214,20 +220,14 @@
       "day": 1,
       "theme": "Fe",
       "title": "Permanecer en Cristo",
-      "life": {
-        "title": "Conozcamos su vida",
-        "text": "Contemplemos el testimonio de San Óscar Romero desde su ministerio pastoral, su fidelidad a Cristo y el contexto histórico de El Salvador."
-      },
+      "life": "Óscar Arnulfo Romero nació en Ciudad Barrios, El Salvador, el 15 de agosto de 1917. Su infancia y juventud transcurrieron en el país donde más tarde ejercería su ministerio sacerdotal y episcopal. Su historia comenzó en una familia salvadoreña y se desarrolló dentro de la Iglesia local.",
       "learning": {
         "title": "¿Qué podemos aprender?",
         "text": "La fe se expresa en la oración, los sacramentos y la vida cotidiana."
       },
       "virtue": "Fidelidad",
       "reflection": "¿Qué me ayuda a permanecer cerca de Cristo?",
-      "intention": {
-        "title": "Intención del día",
-        "text": "Por quienes necesitan vivir esta virtud en sus circunstancias concretas."
-      },
+      "intention": "Por las familias de El Salvador y por quienes desean descubrir su vocación cristiana desde la vida cotidiana.",
       "prayer": {
         "title": "Oración del día",
         "text": "San Óscar Romero, ayúdanos a permanecer unidos a Cristo cuando la fe sea puesta a prueba. Que nuestra vida encuentre en el Evangelio la fuerza para amar y servir con fidelidad. Amén."
@@ -238,20 +238,14 @@
       "day": 2,
       "theme": "Pastoral",
       "title": "Acompañar al que sufre",
-      "life": {
-        "title": "Conozcamos su vida",
-        "text": "Contemplemos el testimonio de San Óscar Romero desde su ministerio pastoral, su fidelidad a Cristo y el contexto histórico de El Salvador."
-      },
+      "life": "Romero fue ordenado sacerdote en Roma en 1942. Después regresó a El Salvador y asumió distintos servicios pastorales. Su ministerio sacerdotal se fue formando en el contacto con comunidades concretas y en la responsabilidad de anunciar el Evangelio.",
       "learning": {
         "title": "¿Qué podemos aprender?",
         "text": "Acompañar al que sufre también significa escuchar y permanecer cerca."
       },
       "virtue": "Compasión",
       "reflection": "¿Quién necesita hoy mi presencia?",
-      "intention": {
-        "title": "Intención del día",
-        "text": "Por quienes necesitan vivir esta virtud en sus circunstancias concretas."
-      },
+      "intention": "Por los sacerdotes y seminaristas, para que sirvan con fidelidad, humildad y cercanía a sus comunidades.",
       "prayer": {
         "title": "Oración del día",
         "text": "San Óscar Romero, enséñanos a acercarnos a quienes sufren con un corazón de pastor. Que sepamos escuchar, acompañar y llevar consuelo a quienes necesitan sentirse acogidos. Amén."
@@ -262,20 +256,14 @@
       "day": 3,
       "theme": "Eucaristía",
       "title": "Encontrar a Cristo en la Eucaristía",
-      "life": {
-        "title": "Conozcamos su vida",
-        "text": "Contemplemos el testimonio de San Óscar Romero desde su ministerio pastoral, su fidelidad a Cristo y el contexto histórico de El Salvador."
-      },
+      "life": "En 1970 fue nombrado obispo auxiliar de San Salvador. Esta responsabilidad lo incorporó de manera más directa al servicio episcopal de la Iglesia salvadoreña, en un período de cambios sociales y eclesiales.",
       "learning": {
         "title": "¿Qué podemos aprender?",
         "text": "La Eucaristía impulsa a convertir la vida en servicio."
       },
       "virtue": "Entrega",
       "reflection": "¿Cómo puedo vivir la Eucaristía como entrega?",
-      "intention": {
-        "title": "Intención del día",
-        "text": "Por quienes necesitan vivir esta virtud en sus circunstancias concretas."
-      },
+      "intention": "Por los obispos y responsables pastorales, para que acompañen a sus comunidades con sabiduría y espíritu de servicio.",
       "prayer": {
         "title": "Oración del día",
         "text": "San Óscar Romero, ayúdanos a encontrar en la Eucaristía el centro de nuestra vida cristiana. Que al encontrarnos con Cristo sepamos llevar su amor a quienes nos rodean. Amén."
@@ -286,20 +274,14 @@
       "day": 4,
       "theme": "Dignidad",
       "title": "Reconocer el valor de cada persona",
-      "life": {
-        "title": "Conozcamos su vida",
-        "text": "Contemplemos el testimonio de San Óscar Romero desde su ministerio pastoral, su fidelidad a Cristo y el contexto histórico de El Salvador."
-      },
+      "life": "En 1977 fue nombrado arzobispo de San Salvador. Desde esa sede le correspondió acompañar pastoralmente a una Iglesia que vivía una situación de violencia y polarización. Su ministerio quedó unido a la escucha del pueblo y al anuncio del Evangelio.",
       "learning": {
         "title": "¿Qué podemos aprender?",
         "text": "Toda persona posee una dignidad que debe ser reconocida."
       },
       "virtue": "Respeto",
       "reflection": "¿A quién me cuesta tratar con dignidad?",
-      "intention": {
-        "title": "Intención del día",
-        "text": "Por quienes necesitan vivir esta virtud en sus circunstancias concretas."
-      },
+      "intention": "Por la Iglesia de El Salvador y por las comunidades que viven violencia, polarización o incertidumbre.",
       "prayer": {
         "title": "Oración del día",
         "text": "San Óscar Romero, intercede para que reconozcamos la dignidad de toda persona. Líbranos de la indiferencia y enséñanos a tratar a cada hermano con respeto, misericordia y amor. Amén."
@@ -310,20 +292,14 @@
       "day": 5,
       "theme": "Verdad",
       "title": "Vivir con integridad",
-      "life": {
-        "title": "Conozcamos su vida",
-        "text": "Contemplemos el testimonio de San Óscar Romero desde su ministerio pastoral, su fidelidad a Cristo y el contexto histórico de El Salvador."
-      },
+      "life": "Durante su servicio como arzobispo, Romero insistió en la cercanía pastoral con las personas que sufrían. El papa Francisco recordó que el pastor debe escuchar las alegrías, esperanzas, tristezas y angustias del pueblo que le ha sido confiado.",
       "learning": {
         "title": "¿Qué podemos aprender?",
         "text": "La verdad cristiana exige coherencia y responsabilidad."
       },
       "virtue": "Integridad",
       "reflection": "¿En qué situación necesito mayor honestidad?",
-      "intention": {
-        "title": "Intención del día",
-        "text": "Por quienes necesitan vivir esta virtud en sus circunstancias concretas."
-      },
+      "intention": "Por las personas que sufren pobreza, violencia o abandono y por quienes trabajan para acompañarlas.",
       "prayer": {
         "title": "Oración del día",
         "text": "San Óscar Romero, ayúdanos a vivir con integridad y verdad. Que nuestras palabras y decisiones sean coherentes con el Evangelio, incluso cuando hacerlo exija valentía y sacrificio. Amén."
@@ -334,20 +310,14 @@
       "day": 6,
       "theme": "Paz",
       "title": "Responder al conflicto sin odio",
-      "life": {
-        "title": "Conozcamos su vida",
-        "text": "Contemplemos el testimonio de San Óscar Romero desde su ministerio pastoral, su fidelidad a Cristo y el contexto histórico de El Salvador."
-      },
+      "life": "Su predicación se alimentaba de la Palabra de Dios y de la enseñanza de la Iglesia. El recuerdo de su ministerio destaca que escuchaba al pueblo y procuraba discernir, a la luz del Evangelio, cómo acompañar sus necesidades reales.",
       "learning": {
         "title": "¿Qué podemos aprender?",
         "text": "La paz requiere renunciar al odio y buscar la reconciliación."
       },
       "virtue": "Reconciliación",
       "reflection": "¿Qué conflicto necesito entregar a Dios?",
-      "intention": {
-        "title": "Intención del día",
-        "text": "Por quienes necesitan vivir esta virtud en sus circunstancias concretas."
-      },
+      "intention": "Por quienes anuncian el Evangelio y buscan discernir las necesidades de su pueblo a la luz de la Palabra de Dios.",
       "prayer": {
         "title": "Oración del día",
         "text": "San Óscar Romero, enséñanos a buscar la paz cuando existan conflictos. Que sepamos perdonar, reconciliarnos y trabajar por relaciones fundadas en la verdad y el amor. Amén."
@@ -358,20 +328,14 @@
       "day": 7,
       "theme": "Servicio",
       "title": "Servir sin buscar protagonismo",
-      "life": {
-        "title": "Conozcamos su vida",
-        "text": "Contemplemos el testimonio de San Óscar Romero desde su ministerio pastoral, su fidelidad a Cristo y el contexto histórico de El Salvador."
-      },
+      "life": "La defensa de la dignidad humana formó parte de su servicio pastoral en medio de la violencia salvadoreña. La Iglesia ha recordado su cercanía con quienes sufrían y su llamada a no permanecer indiferentes ante las heridas de la sociedad.",
       "learning": {
         "title": "¿Qué podemos aprender?",
         "text": "Servir significa poner nuestros dones al bien de otros."
       },
       "virtue": "Servicio",
       "reflection": "¿Qué puedo hacer sin buscar reconocimiento?",
-      "intention": {
-        "title": "Intención del día",
-        "text": "Por quienes necesitan vivir esta virtud en sus circunstancias concretas."
-      },
+      "intention": "Por las víctimas de la violencia, sus familias y quienes trabajan por la defensa de la dignidad humana.",
       "prayer": {
         "title": "Oración del día",
         "text": "San Óscar Romero, ayúdanos a servir sin buscar reconocimiento. Que aprendamos a poner nuestros dones al servicio de la Iglesia y de quienes necesitan nuestra ayuda. Amén."
@@ -382,20 +346,14 @@
       "day": 8,
       "theme": "Valentía",
       "title": "Permanecer firmes en el bien",
-      "life": {
-        "title": "Conozcamos su vida",
-        "text": "Contemplemos el testimonio de San Óscar Romero desde su ministerio pastoral, su fidelidad a Cristo y el contexto histórico de El Salvador."
-      },
+      "life": "El 24 de marzo de 1980, Óscar Romero fue asesinado mientras celebraba la Eucaristía en la capilla del hospital La Divina Providencia. La Iglesia reconoció su martirio y su muerte quedó vinculada a su fidelidad pastoral.",
       "learning": {
         "title": "¿Qué podemos aprender?",
         "text": "La valentía cristiana permanece fiel al bien sin buscar violencia."
       },
       "virtue": "Valentía",
       "reflection": "¿Qué bien debo hacer aunque resulte incómodo?",
-      "intention": {
-        "title": "Intención del día",
-        "text": "Por quienes necesitan vivir esta virtud en sus circunstancias concretas."
-      },
+      "intention": "Por quienes han sido asesinados por causa de su servicio, por la paz en El Salvador y por la reconciliación de los pueblos.",
       "prayer": {
         "title": "Oración del día",
         "text": "San Óscar Romero, danos valentía para permanecer firmes en el bien. Cuando tengamos miedo de defender la verdad o la dignidad de alguien, fortalece nuestra confianza en Dios. Amén."
@@ -406,20 +364,14 @@
       "day": 9,
       "theme": "Reconciliación",
       "title": "Ser constructores de paz",
-      "life": {
-        "title": "Conozcamos su vida",
-        "text": "Contemplemos el testimonio de San Óscar Romero desde su ministerio pastoral, su fidelidad a Cristo y el contexto histórico de El Salvador."
-      },
+      "life": "El papa Francisco canonizó a Óscar Romero el 14 de octubre de 2018. La Iglesia lo propone como testigo de Cristo, de la cercanía con quienes sufren y de una libertad que se expresa en el amor y la acogida.",
       "learning": {
         "title": "¿Qué podemos aprender?",
         "text": "La oración debe convertirse en compromisos concretos de paz."
       },
       "virtue": "Paz",
       "reflection": "¿Qué compromiso concreto puedo asumir para construir paz?",
-      "intention": {
-        "title": "Intención del día",
-        "text": "Por quienes necesitan vivir esta virtud en sus circunstancias concretas."
-      },
+      "intention": "Por la Iglesia universal, para que el testimonio de san Óscar Romero nos ayude a vivir la fe con amor, verdad y esperanza.",
       "prayer": {
         "title": "Oración del día",
         "text": "San Óscar Romero, intercede para que seamos constructores de reconciliación. Ayúdanos a superar las divisiones, a perdonar y a trabajar por una paz que haga visible el amor de Cristo. Amén."
