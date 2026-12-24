@@ -131,6 +131,7 @@ const APP_SHELL = [
     "./data/catalog/beatos.json",
     "./data/catalog/maria.json",
     "./data/catalog/devociones.json",
+    "./data/calendar-sources.json",
     "./data/novena-de-aguinaldos.json",
     "./data/oraciones.json",
     "./data/catalog/paises.json",
