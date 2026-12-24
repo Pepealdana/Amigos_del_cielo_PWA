@@ -138,7 +138,9 @@ function renderLecturaBiblicaDelDia(dia) {
             <h3>Lectura bíblica</h3>
             <p class="novena-bible-reference">${escaparHTML(lectura.reference)}</p>
             <blockquote>${escaparHTML(lectura.text)}</blockquote>
-            <p class="novena-bible-translation">Reina-Valera 1909</p>
+            ${lectura.translation
+                ? `<p class="novena-bible-translation">${escaparHTML(lectura.translation)}</p>`
+                : ""}
             ${lectura.note
                 ? `<p class="novena-bible-note">${escaparHTML(lectura.note)}</p>`
                 : ""}
