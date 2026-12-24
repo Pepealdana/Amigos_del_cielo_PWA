@@ -146,13 +146,20 @@ function main() {
     }
     for (const item of catalog.items) {
       if (item?.status !== 'published' || !item.sourceFile) continue;
+      // La Novena de la Divina Misericordia conserva literalmente la secuencia
+      // del Diario de Santa Faustina y queda fuera de esta normalización.
+      if (item.id === 'divina-misericordia' ||
+          item.prayerStructure?.type === 'divine-mercy') continue;
+      // La Novena de Navidad se incorporará como contenido tradicional
+      // independiente, no como una novena estándar de nueve días.
+      if (item.id === 'novena-de-aguinaldos' || item.id === 'navidad') continue;
       records.push(analyzeNovena(item, catalogName));
     }
   }
 
   const report = {
     generatedAt: new Date().toISOString(),
-    scope: 'published-novenas',
+    scope: 'published-standard-novenas-excluding-divine-mercy-and-christmas',
     totalPublished: records.length,
     structurallyClear: records.filter(item => item.status === 'structurally-clear').length,
     editorialReviewRequired: records.filter(item => item.status === 'editorial-review-required').length,
