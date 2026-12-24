@@ -65,7 +65,7 @@ function renderOracionAperturaNovena(novena) {
     const valor = novena?.openingPrayer?.text || novena?.openingPrayer;
     const texto = typeof valor === "string" ? valor : "";
     const textoSinSenal = texto.replace(
-        /^\\s*En el nombre del Padre, del Hijo y del Espíritu Santo\\. Amén\\.?\\s*/i,
+        /^\s*En el nombre del Padre, del Hijo y del Espíritu Santo\. Amén\.?\s*/i,
         ""
     ).trim();
 
