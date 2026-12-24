@@ -1716,6 +1716,10 @@ test.describe("Biblioteca: seguimiento de novenas y próximas celebraciones", ()
         await page.clock.install({ time: new Date("2026-12-17T12:00:00") });
         await page.setViewportSize({ width: 390, height: 844 });
         await page.goto("/?ruta=biblioteca");
+        await page.evaluate(() => {
+            state.configuracion.region = "CL";
+            document.getElementById("view").innerHTML = renderBiblioteca();
+        });
 
         const upcoming = page.locator(".library-upcoming-item");
         const andacollo = upcoming.filter({ hasText: "Nuestra Señora del Rosario de Andacollo" });
