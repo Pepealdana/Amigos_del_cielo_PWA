@@ -156,13 +156,40 @@
   "resources": {
     "bible": [
       {
-        "reference": "Lucas 10,1-9"
+        "reference": "Mateo 7,7",
+        "title": "La búsqueda sincera de Dios."
       },
       {
-        "reference": "Mateo 5,13-16"
+        "reference": "2 Timoteo 3,16",
+        "title": "La Palabra como fundamento de la formación cristiana."
       },
       {
-        "reference": "Isaías 61,1-3"
+        "reference": "Marcos 1,17",
+        "title": "La llamada de Jesús a seguirlo y servir."
+      },
+      {
+        "reference": "Romanos 8,28",
+        "title": "La confianza en Dios cuando los planes cambian."
+      },
+      {
+        "reference": "Marcos 16,15",
+        "title": "La misión de anunciar el Evangelio."
+      },
+      {
+        "reference": "Mateo 28,19-20",
+        "title": "La enseñanza cristiana como servicio a la misión."
+      },
+      {
+        "reference": "Mateo 6,6",
+        "title": "La oración y el silencio interior."
+      },
+      {
+        "reference": "Mateo 25,40",
+        "title": "La caridad concreta hacia los más pequeños."
+      },
+      {
+        "reference": "Hebreos 12,1",
+        "title": "La perseverancia en la vida cristiana."
       }
     ],
     "documents": [
@@ -246,7 +273,12 @@
         "title": "Oración del día",
         "text": "San Antonio, ayúdame a buscar a Dios con un corazón sincero y a crecer en la fe. Amén."
       },
-      "action": "Dedica hoy unos minutos a leer un pasaje del Evangelio en silencio."
+      "action": "Dedica hoy unos minutos a leer un pasaje del Evangelio en silencio.",
+      "bible": {
+        "reference": "Mateo 7,7",
+        "text": "Pedid, y se os dará; buscad, y hallaréis; llamad, y se os abrirá.",
+        "note": "La búsqueda sincera de Dios."
+      }
     },
     {
       "day": 2,
@@ -270,7 +302,12 @@
         "title": "Oración del día",
         "text": "San Antonio, maestro de la Palabra, ayúdame a aprender con humildad y a poner mis conocimientos al servicio del bien. Amén."
       },
-      "action": "Aprende hoy algo nuevo relacionado con tu fe y compártelo con alguien."
+      "action": "Aprende hoy algo nuevo relacionado con tu fe y compártelo con alguien.",
+      "bible": {
+        "reference": "2 Timoteo 3,16",
+        "text": "Toda Escritura es inspirada divinamente y útil para enseñar, para redargüir, para corregir, para instituir en justicia.",
+        "note": "La Palabra como fundamento de la formación cristiana."
+      }
     },
     {
       "day": 3,
@@ -294,7 +331,12 @@
         "title": "Oración del día",
         "text": "San Antonio, enséñame a escuchar las llamadas de Dios con libertad y generosidad. Amén."
       },
-      "action": "Identifica una responsabilidad o servicio que puedas asumir con mayor generosidad."
+      "action": "Identifica una responsabilidad o servicio que puedas asumir con mayor generosidad.",
+      "bible": {
+        "reference": "Marcos 1,17",
+        "text": "Y les dijo Jesús: Venid en pos de mí, y haré que seáis pescadores de hombres.",
+        "note": "La llamada de Jesús a seguirlo y servir."
+      }
     },
     {
       "day": 4,
@@ -318,7 +360,12 @@
         "title": "Oración del día",
         "text": "San Antonio, acompaña a quienes ven cambiar sus planes y ayúdanos a confiar en Dios. Amén."
       },
-      "action": "Ante una dificultad concreta, busca una forma de convertirla en oportunidad para hacer el bien."
+      "action": "Ante una dificultad concreta, busca una forma de convertirla en oportunidad para hacer el bien.",
+      "bible": {
+        "reference": "Romanos 8,28",
+        "text": "Y sabemos que á los que á Dios aman, todas las cosas les ayudan á bien.",
+        "note": "La confianza en Dios cuando los planes cambian."
+      }
     },
     {
       "day": 5,
@@ -342,7 +389,12 @@
         "title": "Oración del día",
         "text": "San Antonio, ayúdame a ser testigo de Cristo con palabras y acciones, con sabiduría y caridad. Amén."
       },
-      "action": "Haz hoy una obra concreta de caridad sin buscar reconocimiento."
+      "action": "Haz hoy una obra concreta de caridad sin buscar reconocimiento.",
+      "bible": {
+        "reference": "Marcos 16,15",
+        "text": "Id por todo el mundo; predicad el evangelio á toda criatura.",
+        "note": "La misión de anunciar el Evangelio."
+      }
     },
     {
       "day": 6,
@@ -366,7 +418,12 @@
         "title": "Oración del día",
         "text": "San Antonio, enséñame a aprender con humildad y a compartir lo que sé con paciencia. Amén."
       },
-      "action": "Ayuda hoy a alguien a comprender algo que sabes, sin esperar reconocimiento."
+      "action": "Ayuda hoy a alguien a comprender algo que sabes, sin esperar reconocimiento.",
+      "bible": {
+        "reference": "Mateo 28,19-20",
+        "text": "Por tanto, id, y doctrinad á todos los Gentiles, bautizándolos en el nombre del Padre, y del Hijo, y del Espíritu Santo: enseñándoles que guarden todas las cosas que os he mandado.",
+        "note": "La enseñanza cristiana como servicio a la misión."
+      }
     },
     {
       "day": 7,
@@ -390,7 +447,12 @@
         "title": "Oración del día",
         "text": "San Antonio, enséñame a entrar en el silencio interior y a presentar mis necesidades a Dios con confianza y gratitud. Amén."
       },
-      "action": "Reserva hoy diez minutos sin teléfono ni distracciones para la oración."
+      "action": "Reserva hoy diez minutos sin teléfono ni distracciones para la oración.",
+      "bible": {
+        "reference": "Mateo 6,6",
+        "text": "Mas tú, cuando ores, éntrate en tu cámara, y cerrada tu puerta, ora á tu Padre que está en secreto.",
+        "note": "La oración y el silencio interior."
+      }
     },
     {
       "day": 8,
@@ -398,23 +460,28 @@
       "title": "La fe que se convierte en servicio",
       "life": {
         "title": "Conozcamos su vida",
-        "text": "La predicación de Antonio buscaba acercar a las personas a la vida cristiana. La tradición de su santuario conserva una fuerte memoria de su intercesión ante necesidades concretas."
+        "text": "Antonio predicó con firmeza contra la avaricia y recordó a quienes tenían bienes la responsabilidad de atender a los pobres. Benedicto XVI destaca que sus sermones invitaban a abrir las casas a los necesitados y a buscar la verdadera riqueza, la que hace crecer un corazón bueno y misericordioso. Así, su predicación unía el anuncio del Evangelio con la defensa concreta de la caridad."
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
-        "text": "La fe madura cuando se transforma en caridad. Pedir la intercesión de un santo también puede llevarnos a imitar su disposición para ayudar."
+        "text": "La devoción a san Antonio no se reduce a pedir ayuda en una necesidad personal. Su ejemplo nos invita a reconocer a Cristo en quienes sufren y a convertir la oración en servicio concreto. La caridad no es un añadido de la fe: muestra si el Evangelio está transformando nuestra vida."
       },
       "virtue": "Caridad",
-      "reflection": "¿Qué necesidad concreta de otra persona puedo atender hoy?",
+      "reflection": "¿Qué persona necesitada puedo atender hoy con una ayuda concreta y respetuosa?",
       "intention": {
         "title": "Intención del día",
-        "text": "Por quienes tienen necesidades materiales o espirituales y por quienes los ayudan."
+        "text": "Por las personas que viven pobreza, por quienes carecen de alimento o vivienda y por quienes trabajan para atender a los más vulnerables."
       },
       "prayer": {
         "title": "Oración del día",
-        "text": "San Antonio, enséñame a reconocer las necesidades de quienes me rodean y a servir con generosidad. Amén."
+        "text": "San Antonio, predicador del Evangelio y servidor de los pobres, enséñame a no permanecer indiferente ante el sufrimiento. Que mi oración se convierta en generosidad, respeto y ayuda concreta. Amén."
       },
-      "action": "Realiza hoy una ayuda concreta a una persona que la necesite."
+      "action": "Comparte hoy alimento, tiempo o una ayuda concreta con una persona o familia que lo necesite.",
+      "bible": {
+        "reference": "Mateo 25,40",
+        "text": "De cierto os digo que en cuanto lo hicisteis á uno de estos mis hermanos pequeñitos, á mí lo hicisteis.",
+        "note": "La caridad concreta hacia los más pequeños."
+      }
     },
     {
       "day": 9,
@@ -438,7 +505,12 @@
         "title": "Oración del día",
         "text": "San Antonio de Padua, Doctor Evangélico, acompáñame en la fe y ayúdame a perseverar cuando aparezcan dificultades. Amén."
       },
-      "action": "Elige un compromiso espiritual sencillo que puedas mantener durante las próximas semanas."
+      "action": "Elige un compromiso espiritual sencillo que puedas mantener durante las próximas semanas.",
+      "bible": {
+        "reference": "Hebreos 12,1",
+        "text": "Corramos con paciencia la carrera que nos es propuesta.",
+        "note": "La perseverancia en la vida cristiana."
+      }
     }
   ],
   "metadata": {
@@ -446,6 +518,7 @@
     "language": "es",
     "author": "Amigos del Cielo",
     "license": "CC BY-NC-SA 4.0",
-    "updated": "2026-09-23"
+    "updated": "2026-12-24",
+    "bibleTranslation": "Reina-Valera 1909"
   }
 }
