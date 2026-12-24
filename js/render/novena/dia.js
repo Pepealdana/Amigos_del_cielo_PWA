@@ -87,7 +87,14 @@ function renderDia(
                 </progress>
             </section>
 
-            ${esNovenaConEstructuraIntacta(novena) ? `
+            ${novena?.prayerStructure?.type === "traditional-christmas" ? `
+                <h3 id="novena-day-title" tabindex="-1">
+                    ${escaparHTML(dia.title)}
+                </h3>
+
+                <div class="divider"></div>
+                ${renderNovenaAguinaldosDay(novena, dia)}
+            ` : esNovenaConEstructuraIntacta(novena) ? `
                 <h3 id="novena-day-title" tabindex="-1">
                     ${escaparHTML(dia.title)}
                 </h3>
