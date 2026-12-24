@@ -118,4 +118,4 @@ number,id,name,catalog,sourceFile,status,sourcesReviewed,daysReviewed,prayersRev
 "117","santos-arcangeles","Santos Arcángeles Miguel, Gabriel y Rafael","devociones","data/santos-arcangeles.json","pendiente","no","0/9","no",""
 "118","senor-de-los-milagros-de-buga","Señor de los Milagros de Buga","devociones","data/senor-de-los-milagros-de-buga.json","pendiente","no","0/9","no",""
 "119","senor-de-los-milagros-peru","Señor de los Milagros del Perú","devociones","data/senor-de-los-milagros-peru.json","pendiente","no","0/9","no",""
-"120","novena-de-aguinaldos","Novena de Aguinaldos","devociones","data/novena-de-aguinaldos.json","en validación","PDF de referencia cotejado","9/9","secuencia tradicional","Contenido y renderizado implementados; pendiente CI y revisión final."
+"120","novena-de-aguinaldos","Novena de Aguinaldos","devociones","data/novena-de-aguinaldos.json","validación técnica en curso","PDF de referencia cotejado","9/9","secuencia tradicional","Contenido y renderizado implementados; pruebas E2E y controles finales pendientes."
