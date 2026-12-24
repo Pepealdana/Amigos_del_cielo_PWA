@@ -217,7 +217,7 @@ test.describe("Inspiración — amigo del cielo anual", () => {
 });
 
 test.describe("Integridad de catálogos", () => {
-    test("carga las cuatro categorías y conserva las 119 novenas publicadas", async ({ page }) => {
+    test("carga las cuatro categorías y conserva las 120 novenas publicadas", async ({ page }) => {
         await page.goto("/");
         const result = await page.evaluate(async () => {
             await cargarCatalogo();
@@ -234,7 +234,7 @@ test.describe("Integridad de catálogos", () => {
         });
 
         expect(result.catalogLoaded).toBe(true);
-        expect(result.total).toBe(119);
+        expect(result.total).toBe(120);
         expect(Object.values(result.counts).every(count => count > 0)).toBe(true);
     });
 });
