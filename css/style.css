@@ -900,3 +900,25 @@ html.dark-preload .bottom-nav-item.active{
     background:rgba(127,178,214,.10);
     color:#9BC6E3;
 }
+
+
+/* B4 E2E/WCAG: contraste AA en metadatos y botones secundarios. */
+#view .btn-secondary {
+  color: #1e3852 !important;
+}
+#view .library-new .library-card-label,
+#view .library-new .library-upcoming-start,
+#view .library-new .library-upcoming-feast {
+  color: #52677b !important;
+}
+html[data-theme="oscuro"] #view .library-new .library-card-label,
+html[data-theme="oscuro"] #view .library-new .library-upcoming-start,
+html[data-theme="oscuro"] #view .library-new .library-upcoming-feast,
+html.dark-preload #view .library-new .library-card-label,
+html.dark-preload #view .library-new .library-upcoming-start,
+html.dark-preload #view .library-new .library-upcoming-feast,
+body.dark #view .library-new .library-card-label,
+body.dark #view .library-new .library-upcoming-start,
+body.dark #view .library-new .library-upcoming-feast {
+  color: #d4e0ec !important;
+}
