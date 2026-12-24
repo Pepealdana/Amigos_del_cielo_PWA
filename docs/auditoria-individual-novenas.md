@@ -68,14 +68,15 @@ El cribado automatizado verificó presencia de nueve jornadas, oración inicial,
 ### Hallazgos concretos que requieren corrección editorial
 
 **Santa Eduviges de Silesia**
-- El campo `learning.text` está presente en los nueve días, pero solo tiene un texto único.
-- Se debe redactar una enseñanza específica por jornada, conectada con el tema del día y con hechos verificables de su vida.
-- El contenido declara dos fuentes: se debe comprobar si bastan para sostener las afirmaciones históricas y espirituales.
+- Hallazgo inicial: `learning.text` estaba repetido exactamente en los nueve días.
+- Corrección aplicada en esta rama: nueve enseñanzas diferenciadas, vinculadas con familia, caridad, pérdidas, reconciliación, vida consagrada, oración, responsabilidad y legado.
+- Se incorporó Vatican News como fuente biográfica oficial adicional. La revisión histórica y doctrinal completa sigue pendiente.
 
 **Nuestra Señora del Rosario de Andacollo**
-- En una comprobación específica, `life.text`, `learning.text`, `action` y `closing` se repiten sin cambios en las nueve jornadas.
-- Las reflexiones, intenciones y oraciones del día sí presentan nueve textos diferentes.
-- Rehacer la progresión de las consideraciones y los compromisos con base en fuentes de la Iglesia de Chile y del santuario; conservar los textos propios que superen la revisión.
+- Hallazgo inicial: `life.text`, `learning.text` y `action` se repetían sin cambios en las nueve jornadas. Las reflexiones, intenciones y oraciones del día sí eran diferentes.
+- Corrección aplicada en esta rama: se redactaron nueve consideraciones y aprendizajes progresivos, así como nueve compromisos específicos.
+- Se añadieron referencias de la Arquidiócesis de La Serena, la Conferencia Episcopal de Chile, la Biblioteca Nacional y fuentes patrimoniales chilenas. El relato del hallazgo se identifica expresamente como tradición/leyenda, separado de datos históricos documentados.
+- La invocación breve de cierre repetida («ruega por nosotros») se conserva como respuesta devocional común; no se considera repetición editorial defectuosa.
 
 **Santa Filomena y San Expedito**
 - La cantidad de fuentes declaradas es reducida (dos y tres, respectivamente). No implica por sí sola que el contenido sea incorrecto, pero exige revisar con especial rigor qué se puede afirmar históricamente, qué pertenece a la tradición y qué no está documentado.
