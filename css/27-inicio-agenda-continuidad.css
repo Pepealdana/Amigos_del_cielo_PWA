@@ -164,3 +164,15 @@
 #view .calendar-agenda .btn-secondary {
     color: #253f59;
 }
+
+
+body.dark #view .calendar-agenda h2 {
+    color: #dce9f5;
+}
+body.dark #view .calendar-agenda-content span,
+body.dark #view .calendar-agenda-category {
+    color: #d4e0ec;
+}
+body.dark #view .calendar-agenda .btn-secondary {
+    color: #152536;
+}
