@@ -438,4 +438,17 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
         await expect(page.locator(".novena-opening-sequence")).toHaveCount(0);
         await expect(page.locator(".novena-day-page")).toBeVisible();
     });
+
+
+    test("San José integra lecturas bíblicas de una traducción católica histórica", async ({ page }) => {
+        await page.goto("/?ruta=dia&novena=san-jose&dia=1");
+        const reading = page.locator(".novena-bible-reading");
+        await expect(reading).toBeVisible();
+        await expect(reading.locator(".novena-bible-translation")).toHaveText("Torres Amat (edición de 1836)");
+        await expect(reading).toContainText("Joseph su esposo");
+        await page.goto("/?ruta=dia&novena=san-jose&dia=8");
+        await expect(page.locator(".novena-bible-reading")).toContainText(
+            "no como una palabra o acción atribuida a José"
+        );
+    });
 });
