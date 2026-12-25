@@ -117,3 +117,12 @@ html[data-theme="oscuro"] #view .calendar-agenda,
 html[data-theme="dark"] #view .calendar-agenda {
   color: #dce9f5 !important;
 }
+
+
+/* B4: contraste WCAG AA en etiquetas de próximas celebraciones y botones secundarios. */
+#view .library-new .library-upcoming-feast {
+  color: #52677b !important;
+}
+#view .btn-secondary[data-action="open-novena"] {
+  color: #263d55 !important;
+}
