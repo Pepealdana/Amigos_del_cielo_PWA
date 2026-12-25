@@ -764,7 +764,7 @@ function renderTarjetaCatalogoV2(item, seccion, indice = 0) {
     // atributo describa la consulta activa, incluso si el mes procede de
     // searchTerms/keywords y no de la fecha principal de la ficha.
     const mesAtributo = MESES_BUSQUEDA_CATALOGO.find((mes, indice) =>
-        indice > 0 && mesConsultado.split(/\\s+/).includes(mes)
+        indice > 0 && mesConsultado.split(/\s+/).includes(mes)
     ) || "";
 
     return `
