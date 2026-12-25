@@ -161,3 +161,49 @@ Una novena solo pasa a «revisada» cuando:
 - [ ] La estructura litúrgica/devocional propia se respeta.
 - [ ] El JSON y la vista de la app pasan validación y pruebas.
 - [ ] Se revisan accesibilidad, lectura móvil y funcionamiento sin conexión.
+
+
+## Cuarta pasada estructural y revisión editorial: contenidos 51–60
+
+Lote revisado sobre los archivos JSON de `main` después de la integración del PR #193. La revisión se hizo contenido por contenido, contrastando estructura, progresión de las nueve jornadas, afirmaciones biográficas, atribuciones de citas y fuentes declaradas. El cribado automatizado confirma nueve jornadas completas y campos diarios diferenciados en los diez contenidos. Esto no equivale a aprobación doctrinal definitiva.
+
+| N.º | Contenido | Jornadas | Campos diarios | Fuentes | Resultado editorial y doctrinal |
+|---:|---|---:|---|---:|---|
+| 51 | Santa Marta de Betania | 9 | Completos y diferenciados | 2 | La base evangélica está bien delimitada; el decreto de 2021 confirma la memoria conjunta de Marta, María y Lázaro el 29 de julio. Tradiciones posteriores se distinguen de los Evangelios. |
+| 52 | Santa Teresa de Calcuta | 9 | Completos y diferenciados | 3 | Cronología general y fundación de las Misioneras de la Caridad respaldadas por fuentes de la Santa Sede. La frase popular se presenta como atribución, no como cita literal documentada. |
+| 53 | San Francisco Javier | 9 | Completos y diferenciados | 3 | Trayectoria misionera, paso por India, Molucas y Japón, y muerte en Sancián contrastados con la catequesis de la Santa Sede. Revisar en una pasada posterior el lenguaje sobre evangelización intercultural y contexto colonial para evitar simplificaciones. |
+| 54 | San Luis Gonzaga | 9 | Completos y diferenciados | 1 tras corrección | **Corrección aplicada:** se retiró una URL atribuida a una audiencia de Benedicto XVI que no corresponde a San Luis Gonzaga. Se conserva la fuente biográfica de la Compañía de Jesús. La cronología de su muerte y el patronazgo se deben mantener ligados a fuentes específicas en futuras ampliaciones. |
+| 55 | Santa Lucía de Siracusa | 9 | Completos y diferenciados | 3 | El texto reconoce que los datos biográficos son inciertos y separa el culto antiguo de los relatos legendarios sobre los ojos. El culto del 13 de diciembre está respaldado por fuentes eclesiales. |
+| 56 | Santa Cecilia | 9 | Completos y diferenciados | 3 | Distingue correctamente la antigüedad del culto de los relatos hagiográficos sobre su martirio y su asociación musical. El patronazgo musical se atribuye a la piedad popular, no a un hecho biográfico probado. |
+| 57 | Santa Bárbara | 9 | Completos y diferenciados | 2 | El texto advierte que los detalles biográficos son legendarios. **Pendiente de refuerzo documental:** las fuentes declaradas no tienen la misma autoridad que las fuentes eclesiales primarias; no ampliar datos de vida, martirio o patronazgos sin nuevas referencias fiables. |
+| 58 | San Roque | 9 | Completos y diferenciados | 3 | Buena cautela hagiográfica: Montpellier, la atención a enfermos y el episodio del perro se presentan como tradición. Evita convertir relatos tardíos en hechos comprobados. |
+| 59 | San Pancracio | 9 | Completos y diferenciados | 4 | La antigüedad del culto romano y la memoria del joven mártir se apoyan en la Pontificia Academia Cultorum Martyrum. La asociación con trabajo y necesidades económicas se identifica como devoción popular, no como promesa de prosperidad. |
+| 60 | San Patricio | 9 | Completos y diferenciados | 3 | La propia *Confessio* se usa como fuente principal y permite distinguir cautiverio y misión de leyendas posteriores. La fecha de muerte se expresa con cautela. |
+
+### Corrección aplicada en el lote
+
+**San Luis Gonzaga — fuente no pertinente**
+- Se detectó que la URL `hf_ben-xvi_aud_20090603.html` estaba catalogada como fuente sobre San Luis Gonzaga, pero la audiencia general del 3 de junio de 2009 no corresponde a ese santo.
+- Se eliminó esa referencia del JSON. Se mantiene la biografía de la Compañía de Jesús: https://www.jesuits.global/es/saint-blessed/san-luis-gonzaga/
+- No se sustituyó por una referencia que no se hubiera comprobado directamente.
+
+### Observaciones para la siguiente revisión
+
+- **Santa Bárbara:** conservar la distinción entre culto antiguo y biografía legendaria; reforzar fuentes antes de afirmar detalles sobre su vida o martirio.
+- **San Roque y Santa Cecilia:** mantener explícita la diferencia entre tradición hagiográfica y dato históricamente documentado.
+- **San Francisco Javier:** conservar el contexto histórico de la misión en Asia y evitar presentar la expansión misionera como un proceso sin tensiones culturales.
+- **Santa Teresa de Calcuta:** mantener las citas atribuidas como tales mientras no se disponga de una fuente primaria que permita fijar su literalidad.
+
+### Resultado del lote 51–60
+
+- [x] Diez archivos revisados individualmente.
+- [x] Nueve jornadas por novena.
+- [x] Campos diarios medidos completos y sin repeticiones exactas accidentales.
+- [x] Apertura y cierre presentes en la estructura de los diez archivos.
+- [x] Fuentes y citas examinadas.
+- [x] Una referencia bibliográfica incorrecta retirada de San Luis Gonzaga.
+- [ ] Revisión doctrinal final con aprobación de cada novena.
+- [ ] Refuerzo de fuentes para Santa Bárbara.
+- [ ] Pruebas de renderizado, lectura móvil y funcionamiento sin conexión del lote integrado.
+
+El lote queda registrado como **revisión editorial realizada con una corrección de fuente**, no como aprobación doctrinal final de las diez novenas.
