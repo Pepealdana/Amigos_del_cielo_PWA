@@ -231,7 +231,15 @@
       "reflection": "¿Qué descubro al contemplar la cruz de Jesús desde mi propia historia?",
       "intention": "Por quienes necesitan renovar su fe en medio de una dificultad.",
       "prayer": "Señor Jesús, al contemplar tu cruz, enséñanos a reconocer tu amor. Que nuestra mirada no se quede en una imagen, sino que nos lleve a confiar en ti y a vivir como discípulos. Amén.",
-      "action": "Dedica unos minutos a contemplar un crucifijo y agradece a Cristo por su entrega."
+      "action": "Dedica unos minutos a contemplar un crucifijo y agradece a Cristo por su entrega.",
+      "life": {
+        "title": "Conozcamos la devoción",
+        "text": "La devoción al Señor de los Milagros nació alrededor de una imagen de Cristo crucificado pintada en Pachacamilla, Lima, en el siglo XVII. Su historia reúne memoria local, oración y expresiones de fe que se extendieron por el Perú."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "Contemplar la cruz no es detenerse en un objeto: es volver la mirada a Jesucristo y al amor que entrega su vida por la humanidad."
+      }
     },
     {
       "day": 2,
@@ -245,7 +253,15 @@
       "reflection": "¿Qué aspecto de mi vida necesita una conversión sincera?",
       "intention": "Por quienes desean regresar a Dios y comenzar una vida nueva.",
       "prayer": "Señor de los Milagros, mueve nuestro corazón a una conversión verdadera. Danos humildad para reconocer nuestros errores y valentía para tomar decisiones que nos acerquen al Evangelio. Amén.",
-      "action": "Reconoce ante Dios un aspecto que necesitas cambiar y concreta un primer paso."
+      "action": "Reconoce ante Dios un aspecto que necesitas cambiar y concreta un primer paso.",
+      "life": {
+        "title": "Conozcamos la devoción",
+        "text": "La tradición de Pachacamilla recuerda que la imagen permaneció en pie después de los terremotos que afectaron Lima. Estos acontecimientos fortalecieron la devoción popular y la confianza de los fieles."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La conversión cristiana no consiste en pedir que todo permanezca igual, sino en dejar que el Evangelio transforme nuestras decisiones y nuestra manera de vivir."
+      }
     },
     {
       "day": 3,
@@ -259,7 +275,15 @@
       "reflection": "¿Qué me impide aceptar el perdón y la misericordia de Dios?",
       "intention": "Por quienes cargan con culpa, vergüenza o heridas del pasado.",
       "prayer": "Jesús misericordioso, recibe nuestras fragilidades y enséñanos a confiar en tu perdón. Que no permanezcamos encerrados en nuestras faltas, sino que busquemos caminos de reconciliación. Amén.",
-      "action": "Haz un examen sereno de conciencia y, si corresponde, considera acercarte al sacramento de la Reconciliación."
+      "action": "Haz un examen sereno de conciencia y, si corresponde, considera acercarte al sacramento de la Reconciliación.",
+      "life": {
+        "title": "Conozcamos la devoción",
+        "text": "A lo largo de los siglos, la devoción reunió a personas que acudían a Cristo crucificado con sus necesidades y súplicas. La oración comunitaria se convirtió en una parte central de esta expresión de piedad."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La misericordia que recibimos de Dios nos invita a reconocer nuestras faltas, buscar la reconciliación y tratar a los demás con compasión."
+      }
     },
     {
       "day": 4,
@@ -273,7 +297,15 @@
       "reflection": "¿Qué paso prudente puedo dar para sanar una relación herida?",
       "intention": "Por las familias y comunidades afectadas por conflictos y resentimientos.",
       "prayer": "Señor Jesús, sana nuestras heridas y danos sabiduría para reconciliarnos. Enséñanos a pedir perdón cuando corresponda, a perdonar y también a establecer límites responsables frente al daño. Amén.",
-      "action": "Ora por una persona con quien exista un conflicto y considera un gesto concreto de paz."
+      "action": "Ora por una persona con quien exista un conflicto y considera un gesto concreto de paz.",
+      "life": {
+        "title": "Conozcamos la devoción",
+        "text": "La procesión del Señor de los Milagros ha convocado a generaciones de fieles en Lima y en comunidades peruanas de distintos lugares. Esta expresión pública de fe también invita a construir fraternidad."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La reconciliación requiere verdad, humildad y prudencia. Perdonar no obliga a tolerar abusos ni a exponerse nuevamente al daño."
+      }
     },
     {
       "day": 5,
@@ -287,7 +319,15 @@
       "reflection": "¿Cómo puedo acompañar a una persona que sufre sin minimizar su dolor?",
       "intention": "Por los enfermos, personas en duelo y quienes atraviesan sufrimientos prolongados.",
       "prayer": "Señor crucificado, permanece cerca de quienes sufren. Haznos capaces de escuchar, acompañar y ayudar de manera concreta, especialmente a quienes se sienten solos. Amén.",
-      "action": "Llama, visita o ayuda de manera concreta a una persona que necesite compañía."
+      "action": "Llama, visita o ayuda de manera concreta a una persona que necesite compañía.",
+      "life": {
+        "title": "Conozcamos la devoción",
+        "text": "La devoción se ha expresado mediante hermandades, servidores y peregrinos que acompañan la imagen y sostienen las celebraciones. Su sentido cristiano se reconoce en el servicio y la solidaridad."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "Contemplar a Cristo sufriente debe abrirnos a reconocer la dignidad de quienes padecen y a acompañarlos con acciones concretas."
+      }
     },
     {
       "day": 6,
@@ -301,7 +341,15 @@
       "reflection": "¿Qué preocupación necesito poner hoy en las manos de Dios?",
       "intention": "Por quienes viven incertidumbre, dificultades económicas, enfermedad o duelo.",
       "prayer": "Señor Jesús, fortalece nuestra esperanza cuando el camino parece difícil. Enséñanos a confiar en ti, pedir ayuda cuando sea necesario y actuar con responsabilidad para afrontar nuestras dificultades. Amén.",
-      "action": "Presenta a Dios una preocupación concreta y realiza una acción responsable que pueda mejorar tu situación."
+      "action": "Presenta a Dios una preocupación concreta y realiza una acción responsable que pueda mejorar tu situación.",
+      "life": {
+        "title": "Conozcamos la devoción",
+        "text": "Durante el Mes Morado, muchas personas llevan ante el Señor sus preocupaciones, enfermedades y esperanzas. La tradición devocional recuerda que la fe se vive también en tiempos de incertidumbre."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La esperanza cristiana no promete una solución inmediata a cada problema. Nos sostiene para afrontar las pruebas con confianza, responsabilidad y solidaridad."
+      }
     },
     {
       "day": 7,
@@ -315,7 +363,15 @@
       "reflection": "¿A quién puedo servir hoy sin buscar reconocimiento?",
       "intention": "Por las personas pobres, solas, enfermas o necesitadas de ayuda.",
       "prayer": "Señor de los Milagros, que nuestra devoción no se quede en palabras. Abre nuestros ojos ante las necesidades de los demás y danos generosidad para servir con humildad. Amén.",
-      "action": "Realiza hoy una obra concreta de misericordia."
+      "action": "Realiza hoy una obra concreta de misericordia.",
+      "life": {
+        "title": "Conozcamos la devoción",
+        "text": "La Iglesia de Lima invita a que la devoción al Señor de los Milagros se traduzca en misericordia y compromiso con los más necesitados."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La fe cristiana no se reduce a palabras o prácticas externas: se hace visible en obras de caridad, justicia y servicio."
+      }
     },
     {
       "day": 8,
@@ -329,7 +385,15 @@
       "reflection": "¿Qué puedo hacer para construir unidad en mi familia, comunidad o país?",
       "intention": "Por el Perú, sus familias, comunidades y todos quienes trabajan por la paz y el bien común.",
       "prayer": "Señor Jesús, reúne nuestros corazones en el amor. Ayúdanos a superar divisiones, a respetarnos y a trabajar por una sociedad más fraterna. Que la fe nos impulse a servir y no a separarnos. Amén.",
-      "action": "Haz hoy un gesto que favorezca la unidad: escuchar, agradecer, reconciliar o colaborar."
+      "action": "Haz hoy un gesto que favorezca la unidad: escuchar, agradecer, reconciliar o colaborar.",
+      "life": {
+        "title": "Conozcamos la devoción",
+        "text": "La procesión reúne a personas de distintas edades y condiciones en una manifestación común de fe. Esta experiencia puede fortalecer el sentido de pertenencia y responsabilidad por el bien de todos."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La unidad no exige pensar igual en todo. Nos llama a respetarnos, buscar el bien común y trabajar por la paz sin excluir a nadie."
+      }
     },
     {
       "day": 9,
@@ -343,7 +407,15 @@
       "reflection": "¿Qué compromiso concreto llevaré de esta novena a mi vida diaria?",
       "intention": "Por todas nuestras intenciones y para que la devoción al Señor de los Milagros produzca frutos de conversión, esperanza y caridad.",
       "prayer": "Señor Jesucristo, recibimos con gratitud este camino de oración. Haz que nuestra devoción continúe después de estos nueve días y se convierta en servicio, reconciliación, misericordia y testimonio del Evangelio. Bendice al Perú y a todos sus hijos. Amén.",
-      "action": "Escribe un compromiso concreto para mantener después de la novena y comienza a vivirlo hoy."
+      "action": "Escribe un compromiso concreto para mantener después de la novena y comienza a vivirlo hoy.",
+      "life": {
+        "title": "Conozcamos la devoción",
+        "text": "La devoción al Señor de los Milagros continúa más allá de octubre y de las procesiones. Su centro es Jesucristo, cuyo Evangelio envía a sus discípulos a anunciar y servir."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "Una novena alcanza su fruto cuando la oración continúa en la vida diaria mediante decisiones concretas de conversión, misericordia y testimonio."
+      }
     }
   ],
   "metadata": {
