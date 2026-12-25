@@ -233,7 +233,15 @@
       "reflection": "¿Estoy dejando espacio para escuchar a Dios antes de responder?",
       "intention": "Por quienes necesitan reconocer con serenidad el camino que Dios les propone.",
       "prayer": "Santa María de Guadalupe, enséñanos a escuchar antes de actuar. Danos un corazón disponible para recibir la palabra de Dios y responder con confianza. Amén.",
-      "action": "Guarda hoy unos minutos de silencio y lee lentamente un pasaje del Evangelio."
+      "action": "Guarda hoy unos minutos de silencio y lee lentamente un pasaje del Evangelio.",
+      "life": {
+        "title": "Conozcamos su historia",
+        "text": "Según la tradición guadalupana, en diciembre de 1531 Santa María se manifestó a Juan Diego Cuauhtlatoatzin en el cerro del Tepeyac, cerca de la actual Ciudad de México. La Iglesia conserva este relato como parte de la memoria espiritual de los pueblos de América."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "Escuchar a Dios requiere detenernos y prestar atención. La oración no consiste solo en hablar: también implica abrir el corazón para acoger la Palabra y discernir cómo responder."
+      }
     },
     {
       "day": 2,
@@ -247,7 +255,15 @@
       "reflection": "¿Dónde necesito dejar de buscar reconocimiento para servir con mayor libertad?",
       "intention": "Por quienes se sienten poco valorados, especialmente personas sencillas y vulnerables.",
       "prayer": "Santa María, ayúdanos a reconocer que nuestra dignidad no depende del reconocimiento de los demás. Enséñanos a servir con sencillez y a valorar a quienes suelen pasar desapercibidos. Amén.",
-      "action": "Haz hoy un servicio discreto sin buscar que otros sepan que lo realizaste."
+      "action": "Haz hoy un servicio discreto sin buscar que otros sepan que lo realizaste.",
+      "life": {
+        "title": "Conozcamos su historia",
+        "text": "Juan Diego era un indígena nahua que había recibido el bautismo y procuraba vivir su fe. El relato lo presenta como un hombre sencillo, atento a la oración y dispuesto a escuchar. Su figura recuerda que la llamada de Dios puede llegar a través de personas humildes."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La humildad no significa considerarse sin valor. Es reconocer la propia dignidad sin creerse superior, y poner los dones recibidos al servicio de una misión."
+      }
     },
     {
       "day": 3,
@@ -261,7 +277,15 @@
       "reflection": "¿Qué miedo necesito entregar hoy a Dios?",
       "intention": "Por quienes viven angustia, enfermedad, dificultades económicas o incertidumbre.",
       "prayer": "Madre de Guadalupe, acompaña a quienes tienen miedo. Ayúdanos a confiar en Dios sin negar nuestras dificultades y a buscar también la ayuda humana que necesitamos. Amén.",
-      "action": "Presenta a Dios una preocupación concreta y da hoy un paso responsable para afrontarla."
+      "action": "Presenta a Dios una preocupación concreta y da hoy un paso responsable para afrontarla.",
+      "life": {
+        "title": "Conozcamos su historia",
+        "text": "El Nican Mopohua, texto en náhuatl atribuido tradicionalmente a Antonio Valeriano, narra los encuentros de María con Juan Diego. Es una fuente fundamental de la tradición guadalupana y debe leerse atendiendo a su contexto histórico, literario y religioso."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "Las tradiciones religiosas necesitan ser conocidas con respeto y discernimiento. Leer las fuentes en su contexto ayuda a valorar su significado sin convertir cada detalle en una afirmación histórica independiente."
+      }
     },
     {
       "day": 4,
@@ -275,7 +299,15 @@
       "reflection": "¿Cómo puedo llevar hoy consuelo y esperanza a alguien?",
       "intention": "Por las personas enfermas, solas o afligidas y por quienes las acompañan.",
       "prayer": "Santa María de Guadalupe, enséñanos a estar atentos a las necesidades de los demás. Que, como tú, sepamos señalar siempre hacia Cristo y convertir nuestra fe en gestos concretos de amor. Amén.",
-      "action": "Visita, llama o ayuda hoy a una persona que necesite compañía."
+      "action": "Visita, llama o ayuda hoy a una persona que necesite compañía.",
+      "life": {
+        "title": "Conozcamos su historia",
+        "text": "En el relato, María pide a Juan Diego que comunique al obispo fray Juan de Zumárraga su deseo de que se construya una casa de oración en el Tepeyac. Juan Diego acepta la misión, aunque se siente pequeño ante la responsabilidad y las dificultades que encuentra."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "Una misión puede parecer demasiado grande para nuestras fuerzas. La confianza en Dios nos anima a dar el primer paso y a pedir ayuda cuando la responsabilidad nos supera."
+      }
     },
     {
       "day": 5,
@@ -289,7 +321,15 @@
       "reflection": "¿Qué puedo cambiar en mi hogar para hacerlo más acogedor y cristiano?",
       "intention": "Por las familias que necesitan reconciliación, diálogo y paz.",
       "prayer": "Madre de Guadalupe, acompaña nuestros hogares. Ayúdanos a construir ambientes donde haya respeto, perdón, oración y cuidado mutuo. Que nuestras casas sean lugares donde el amor pueda crecer. Amén.",
-      "action": "Realiza hoy un gesto concreto de reconciliación o servicio dentro de tu hogar."
+      "action": "Realiza hoy un gesto concreto de reconciliación o servicio dentro de tu hogar.",
+      "life": {
+        "title": "Conozcamos su historia",
+        "text": "El obispo solicita una señal que confirme el mensaje. Según la narración tradicional, María indica a Juan Diego que recoja flores en el cerro, aunque no era la época habitual para encontrarlas. Él las recoge y las lleva en su tilma como signo para presentar al obispo."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "Las señales pueden fortalecer la fe, pero no reemplazan la libertad ni la responsabilidad. Estamos llamados a discernir con serenidad y actuar con honestidad."
+      }
     },
     {
       "day": 6,
@@ -303,7 +343,15 @@
       "reflection": "¿Qué actitud mía puede contribuir a disminuir una división?",
       "intention": "Por los pueblos de América y por quienes trabajan por la paz, la justicia y la fraternidad.",
       "prayer": "Santa María de Guadalupe, Madre de los pueblos, ayúdanos a superar prejuicios y divisiones. Que aprendamos a reconocer la dignidad de cada persona y a construir comunidades donde haya respeto y fraternidad. Amén.",
-      "action": "Busca hoy un punto de encuentro con alguien con quien tengas una diferencia."
+      "action": "Busca hoy un punto de encuentro con alguien con quien tengas una diferencia.",
+      "life": {
+        "title": "Conozcamos su historia",
+        "text": "El relato cuenta que, al abrir Juan Diego su tilma ante el obispo, las flores cayeron y quedó visible la imagen de Santa María de Guadalupe. La tradición conserva este acontecimiento como un signo central de la devoción, sin que cada detalle narrativo deba confundirse con una conclusión científica."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "Los relatos de fe deben acercarnos a Dios y a los demás. La devoción no necesita exageraciones: su fruto se reconoce en una vida más fiel, caritativa y esperanzada."
+      }
     },
     {
       "day": 7,
@@ -317,7 +365,15 @@
       "reflection": "¿Qué camino bueno estoy a punto de abandonar por cansancio?",
       "intention": "Por peregrinos, migrantes y personas que atraviesan etapas de cambio.",
       "prayer": "Madre de Guadalupe, acompaña nuestros caminos. Danos perseverancia cuando no comprendamos todo y ayúdanos a continuar con esperanza, buscando siempre a Cristo. Amén.",
-      "action": "Retoma hoy una práctica buena que hayas abandonado por desánimo."
+      "action": "Retoma hoy una práctica buena que hayas abandonado por desánimo.",
+      "life": {
+        "title": "Conozcamos su historia",
+        "text": "Después de los acontecimientos, la imagen fue colocada en una ermita del Tepeyac, que se convirtió en lugar de oración y peregrinación. Con el tiempo, el santuario creció y la devoción guadalupana se extendió entre pueblos y culturas de América."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "Los santuarios son lugares de encuentro y oración. Su sentido se completa cuando quienes peregrinan regresan a sus hogares dispuestos a vivir el Evangelio."
+      }
     },
     {
       "day": 8,
@@ -331,7 +387,15 @@
       "reflection": "¿Cómo puedo compartir mi fe sin imponerla y sirviendo primero?",
       "intention": "Por catequistas, misioneros, evangelizadores y todos los cristianos que sirven a la Iglesia.",
       "prayer": "Santa María de Guadalupe, acompaña a quienes anuncian el Evangelio. Enséñanos a comunicar nuestra fe con humildad, respeto y caridad, recordando que el testimonio de vida también anuncia a Cristo. Amén.",
-      "action": "Realiza hoy un servicio que haga visible el amor cristiano sin buscar reconocimiento."
+      "action": "Realiza hoy un servicio que haga visible el amor cristiano sin buscar reconocimiento.",
+      "life": {
+        "title": "Conozcamos su historia",
+        "text": "Juan Diego fue canonizado por san Juan Pablo II el 31 de julio de 2002. La Iglesia lo presenta como testigo de fe y mensajero del acontecimiento guadalupano. Su memoria invita a reconocer la dignidad de los pueblos indígenas y su papel en la vida de la Iglesia."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La santidad se expresa también en la fidelidad de personas sencillas. Reconocer la dignidad de cada cultura y escuchar a quienes suelen ser ignorados es parte de la vida cristiana."
+      }
     },
     {
       "day": 9,
@@ -345,15 +409,23 @@
       "reflection": "¿Qué compromiso concreto quiero llevar conmigo después de esta novena?",
       "intention": "Por todas nuestras intenciones y para que María nos ayude a permanecer cerca de Cristo.",
       "prayer": "Santa María de Guadalupe, recibe nuestras súplicas y llévanos siempre hacia Jesús. Que después de estos nueve días vivamos con más fe, humildad, caridad y esperanza. Enséñanos a servir a quienes encontramos en el camino y a perseverar en el bien. Amén.",
-      "action": "Escribe un compromiso concreto de oración, servicio o reconciliación y comienza a cumplirlo hoy."
+      "action": "Escribe un compromiso concreto de oración, servicio o reconciliación y comienza a cumplirlo hoy.",
+      "life": {
+        "title": "Conozcamos su historia",
+        "text": "La fiesta de Nuestra Señora de Guadalupe se celebra el 12 de diciembre y tiene una especial relevancia para el continente americano. La devoción conduce a Cristo y llama a vivir la escucha, la humildad, la unidad y el servicio. María no retiene la mirada en sí misma: orienta a sus hijos hacia su Hijo."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "María conduce a Jesucristo. La devoción guadalupana invita a construir unidad entre pueblos, respetar la dignidad humana y transformar la fe en servicio cotidiano."
+      }
     }
   ],
   "metadata": {
-    "version": "1.0.0",
+    "version": "1.1",
     "language": "es",
     "author": "Amigos del Cielo",
     "license": "CC BY-NC-SA 4.0",
-    "updated": "2026-09-24",
+    "updated": "2026-12-24",
     "textNote": "Las reflexiones, oraciones, intenciones y compromisos son textos originales de Amigos del Cielo. La información histórica y devocional se fundamenta en fuentes oficiales de la Iglesia y en fuentes documentales de la Basílica de Guadalupe. No se reproducen literalmente novenas externas."
   },
   "calendarEvents": [
