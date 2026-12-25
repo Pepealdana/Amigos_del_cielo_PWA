@@ -95,3 +95,19 @@ body.dark #view .settings-page .settings-appearance-panel .appearance-options bu
 body[data-theme="dark"] #view .settings-page .settings-appearance-panel .appearance-options button.appearance-option > .appearance-option-description {
   color: #b2c4d3 !important;
 }
+
+/* Refuerzo final de contraste en Biblioteca y agenda (WCAG AA). */
+#view .library-new .library-card-label,
+#view .library-new .library-upcoming-start,
+#view .library-new .library-upcoming-feast,
+#view .library-new .library-upcoming-copy > strong {
+  color: #52677b !important;
+}
+#view .library-new .library-upcoming-button,
+#view .calendar-agenda .btn-secondary[data-action="open-novena"] {
+  color: #1e3852 !important;
+}
+#view .calendar-agenda-content > span,
+#view .calendar-agenda-category {
+  color: #52677b !important;
+}
