@@ -213,6 +213,11 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
 
     test("mantiene la continuidad por novena y día sin depender del scroll", async ({ page }) => {
         await page.goto("/?ruta=dia&novena=san-jose&dia=4");
+
+        await page.waitForFunction(() => {
+            const saved = JSON.parse(localStorage.getItem("adc-reading-experience") || "{}");
+            return saved.lastReading?.id === "san-jose" && saved.lastReading?.day === 4;
+        });
         await expect(page.locator(".adc-reader-toolbar")).toHaveCount(0);
 
         await page.evaluate(() => navegar("inicio"));
@@ -424,9 +429,31 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
         await expect(page.locator(".common-prayers")).toContainText("Padre Nuestro");
     });
 
+    test("San José presenta una lectura bíblica integrada y específica en cada jornada", async ({ page }) => {
+        await page.goto("/?ruta=dia&novena=san-jose&dia=7");
+        const reading = page.locator(".novena-bible-reading");
+        await expect(reading).toBeVisible();
+        await expect(reading).toContainText("Mateo 13,55");
+        await expect(reading).toContainText("hijo del artesano ó carpintero");
+        await expect(reading).toContainText("Torres Amat (edición de 1836)");
+    });
+
     test("Divina Misericordia conserva su estructura especial sin la introducción general", async ({ page }) => {
         await page.goto("/?ruta=dia&novena=divina-misericordia&dia=2");
         await expect(page.locator(".novena-opening-sequence")).toHaveCount(0);
         await expect(page.locator(".novena-day-page")).toBeVisible();
+    });
+
+
+    test("San José integra lecturas bíblicas de una traducción católica histórica", async ({ page }) => {
+        await page.goto("/?ruta=dia&novena=san-jose&dia=1");
+        const reading = page.locator(".novena-bible-reading");
+        await expect(reading).toBeVisible();
+        await expect(reading.locator(".novena-bible-translation")).toHaveText("Torres Amat (edición de 1836)");
+        await expect(reading).toContainText("Joseph su esposo");
+        await page.goto("/?ruta=dia&novena=san-jose&dia=8");
+        await expect(page.locator(".novena-bible-reading")).toContainText(
+            "no como una palabra o acción atribuida a José"
+        );
     });
 });

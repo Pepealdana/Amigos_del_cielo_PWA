@@ -247,3 +247,22 @@ body.dark #view .library-new .library-follow-progress { background: #354b5f; }
 #view .library-new .library-upcoming-feast {
   color: #52677b;
 }
+
+
+/* WCAG AA: metadatos de próximas celebraciones sobre superficies claras. */
+#view .library-new .library-upcoming-item .library-upcoming-visual .library-card-label,
+#view .library-new .library-upcoming-item .library-upcoming-visual .library-upcoming-start,
+#view .library-new .library-upcoming-item .library-upcoming-visual .library-upcoming-feast {
+  color: #52677b;
+}
+html[data-theme="oscuro"] #view .library-new .library-upcoming-item .library-upcoming-visual .library-card-label,
+html[data-theme="oscuro"] #view .library-new .library-upcoming-item .library-upcoming-visual .library-upcoming-start,
+html[data-theme="oscuro"] #view .library-new .library-upcoming-item .library-upcoming-visual .library-upcoming-feast,
+html.dark-preload #view .library-new .library-upcoming-item .library-upcoming-visual .library-card-label,
+html.dark-preload #view .library-new .library-upcoming-item .library-upcoming-visual .library-upcoming-start,
+html.dark-preload #view .library-new .library-upcoming-item .library-upcoming-visual .library-upcoming-feast,
+body.dark #view .library-new .library-upcoming-item .library-upcoming-visual .library-card-label,
+body.dark #view .library-new .library-upcoming-item .library-upcoming-visual .library-upcoming-start,
+body.dark #view .library-new .library-upcoming-item .library-upcoming-visual .library-upcoming-feast {
+  color: #d4e0ec;
+}
