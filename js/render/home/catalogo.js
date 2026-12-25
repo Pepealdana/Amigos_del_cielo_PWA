@@ -760,10 +760,10 @@ function renderTarjetaCatalogoV2(item, seccion, indice = 0) {
         : [];
     const mesConsultado = normalizarTextoBusqueda(state.busquedaCatalogo || "");
     const mesAtributo = MESES_BUSQUEDA_CATALOGO.find((mes, indice) =>
-        indice > 0 && mesConsultado.includes(mes) && mesesEventos.includes(indice)
-    ) || (Number.isInteger(mesFiesta) && mesFiesta >= 1 && mesFiesta <= 12
-        ? MESES_BUSQUEDA_CATALOGO[mesFiesta]
-        : "");
+        indice > 0 && mesConsultado.includes(mes) && (
+            mesesEventos.includes(indice) || mesFiesta === indice
+        )
+    ) || "";
 
     return `
         <button
