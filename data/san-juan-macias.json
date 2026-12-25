@@ -13,7 +13,7 @@
     "text": "16 de septiembre",
     "liturgicalRank": "Memoria",
     "movable": false,
-    "note": "En el Perú y en la tradición dominicana su celebración litúrgica se conmemora el 18 de septiembre."
+    "note": "La fecha de su muerte y del santoral universal es el 16 de septiembre. La Orden de Predicadores y la Conferencia Episcopal Peruana celebran su memoria local el 18 de septiembre; conservar esta distinción según el calendario que use la app."
   },
   "novena": {
     "days": 9
@@ -377,7 +377,8 @@
     "language": "es",
     "author": "Amigos del Cielo",
     "license": "CC BY-NC-SA 4.0",
-    "updated": "2026-09-25"
+    "updated": "2026-12-25",
+    "editorialUpdated": "2026-12-25"
   },
   "interventions": [
     {
