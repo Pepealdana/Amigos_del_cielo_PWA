@@ -225,7 +225,15 @@
       "reflection": "¿Qué lugar ocupa realmente la oración en mi vida diaria?",
       "intention": "Por quienes desean volver a Dios y comenzar una vida de oración.",
       "prayer": "Nuestra Señora de Fátima, enséñanos a acercarnos a Dios con confianza. Que nuestra oración no sea una costumbre vacía, sino un encuentro sincero que transforme nuestro corazón. Amén.",
-      "action": "Dedica hoy un momento concreto al Rosario o a una oración pausada."
+      "action": "Dedica hoy un momento concreto al Rosario o a una oración pausada.",
+      "life": {
+        "title": "Conozcamos su historia",
+        "text": "Los acontecimientos de Fátima se sitúan en Portugal, en un contexto marcado por la guerra y la incertidumbre de comienzos del siglo XX. Según las Memorias de sor Lucía y la documentación del santuario, en 1916 los tres niños recibieron visitas de un ángel que los invitó a la oración."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La oración puede comenzar con gestos sencillos y constantes. No se trata de acumular palabras, sino de abrir un espacio real para Dios y dejar que su presencia transforme nuestras decisiones."
+      }
     },
     {
       "day": 2,
@@ -239,7 +247,15 @@
       "reflection": "¿Qué actitud necesito reconocer y cambiar delante de Dios?",
       "intention": "Por quienes necesitan reconciliarse con Dios y por nosotros mismos.",
       "prayer": "María, Madre que nos conduce a Jesús, ayúdanos a reconocer nuestros errores sin desesperarnos. Danos humildad para pedir perdón y valentía para comenzar de nuevo. Amén.",
-      "action": "Haz hoy un examen sincero de conciencia y, si corresponde, busca reconciliación."
+      "action": "Haz hoy un examen sincero de conciencia y, si corresponde, busca reconciliación.",
+      "life": {
+        "title": "Conozcamos su historia",
+        "text": "Lucía dos Santos y sus primos Francisco y Jacinta Marto eran niños de familias campesinas de Aljustrel. Su vida transcurría entre las tareas familiares y el cuidado de los rebaños. La tradición de Fátima los recuerda como testigos de una experiencia religiosa que marcó sus vidas."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La fe no depende de la edad, la fama ni la posición social. Dios puede actuar a través de personas sencillas; por eso debemos escuchar y respetar a los demás."
+      }
     },
     {
       "day": 3,
@@ -253,7 +269,15 @@
       "reflection": "¿Rezo de manera que mi corazón se acerque realmente a Cristo?",
       "intention": "Por nuestras familias y por quienes buscan recuperar la vida de oración.",
       "prayer": "Nuestra Señora del Rosario, acompáñanos mientras contemplamos los misterios de Cristo. Que cada oración nos haga más atentos a su vida, a su palabra y a las necesidades de nuestros hermanos. Amén.",
-      "action": "Reza hoy un misterio del Rosario lentamente, procurando meditarlo."
+      "action": "Reza hoy un misterio del Rosario lentamente, procurando meditarlo.",
+      "life": {
+        "title": "Conozcamos su historia",
+        "text": "El 13 de mayo de 1917, según su testimonio, los tres niños vieron a una Señora en Cova da Iria. El relato de las apariciones se prolongó en los meses siguientes y quedó recogido, entre otras fuentes, en las Memorias de sor Lucía y en la documentación del Santuario de Fátima."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "Los testimonios religiosos se transmiten mediante relatos y documentos que requieren lectura cuidadosa. La fe cristiana no teme la investigación ni necesita confundir tradición, testimonio y prueba histórica."
+      }
     },
     {
       "day": 4,
@@ -267,7 +291,15 @@
       "reflection": "¿Qué sacrificio pequeño puedo ofrecer hoy por amor?",
       "intention": "Por quienes sufren y por la conversión de los corazones.",
       "prayer": "María, ayúdanos a comprender que la penitencia cristiana no busca el sufrimiento por sí mismo. Enséñanos a ofrecer con amor nuestras dificultades y a renunciar libremente a aquello que nos aleja del bien. Amén.",
-      "action": "Realiza hoy una renuncia concreta y conviértela en una oportunidad de caridad."
+      "action": "Realiza hoy una renuncia concreta y conviértela en una oportunidad de caridad.",
+      "life": {
+        "title": "Conozcamos su historia",
+        "text": "En los encuentros narrados por los niños, la oración del Rosario ocupó un lugar importante. El mensaje espiritual de Fátima llama a rezar por la paz y a orientar la vida hacia Dios. La Iglesia presenta este llamado dentro de la centralidad de Cristo y del Evangelio."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "El Rosario es una oración centrada en los misterios de la vida de Cristo contemplados con María. Su repetición debe ayudar a meditar el Evangelio y a crecer en el amor."
+      }
     },
     {
       "day": 5,
@@ -281,7 +313,15 @@
       "reflection": "¿Cómo puedo responder al mal sin reproducirlo?",
       "intention": "Por la paz, por las víctimas de la violencia y por quienes necesitan perdonar.",
       "prayer": "Nuestra Señora de Fátima, enséñanos a reparar el daño mediante el bien. Danos un corazón capaz de perdonar, pedir perdón y trabajar por la paz sin alimentar el odio. Amén.",
-      "action": "Busca hoy una forma concreta de reparar una ofensa o hacer el bien a alguien."
+      "action": "Busca hoy una forma concreta de reparar una ofensa o hacer el bien a alguien.",
+      "life": {
+        "title": "Conozcamos su historia",
+        "text": "Los testimonios de Fátima también hablan de conversión y penitencia. Estos términos deben comprenderse desde la enseñanza cristiana: la conversión es volver a Dios y cambiar de vida; la penitencia es una respuesta libre y prudente al amor, nunca una búsqueda del sufrimiento por sí mismo."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La penitencia cristiana no justifica el daño al cuerpo ni el sufrimiento buscado por sí mismo. Se expresa en la conversión, la renuncia libre al egoísmo y la reparación del mal mediante el bien."
+      }
     },
     {
       "day": 6,
@@ -295,7 +335,15 @@
       "reflection": "¿Qué estoy dejando entrar en mi mente y en mi corazón?",
       "intention": "Por niños, jóvenes y adultos que necesitan ambientes sanos y una vida interior firme.",
       "prayer": "María, Madre de corazón entregado a Dios, ayúdanos a cuidar nuestros pensamientos, palabras y decisiones. Que sepamos elegir aquello que construye la verdad, la bondad y la paz. Amén.",
-      "action": "Haz hoy una pausa de aquello que te dispersa y dedica ese tiempo a algo que fortalezca tu vida interior."
+      "action": "Haz hoy una pausa de aquello que te dispersa y dedica ese tiempo a algo que fortalezca tu vida interior.",
+      "life": {
+        "title": "Conozcamos su historia",
+        "text": "El 13 de octubre de 1917 tuvo lugar el último encuentro del ciclo de apariciones narrado por los niños. La tradición recuerda la gran concurrencia de personas en Cova da Iria. La Iglesia ha valorado el mensaje espiritual de Fátima sin convertir cada elemento del relato en una obligación de fe."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "Las peregrinaciones pueden reunir a personas con distintas motivaciones. La experiencia religiosa debe conducir a una vida más responsable, solidaria y fiel al Evangelio."
+      }
     },
     {
       "day": 7,
@@ -309,7 +357,15 @@
       "reflection": "¿Qué dificultad necesito colocar hoy en las manos de Dios?",
       "intention": "Por quienes viven enfermedad, duelo, ansiedad, pobreza o incertidumbre.",
       "prayer": "Nuestra Señora de Fátima, acompaña a quienes sufren. Ayúdanos a no confundir esperanza con ausencia de problemas. Que aprendamos a confiar en Dios y a sostenernos unos a otros en las dificultades. Amén.",
-      "action": "Llama o visita a alguien que esté pasando por una dificultad y ofrécele compañía."
+      "action": "Llama o visita a alguien que esté pasando por una dificultad y ofrécele compañía.",
+      "life": {
+        "title": "Conozcamos su historia",
+        "text": "Francisco y Jacinta Marto murieron siendo niños, después de enfermar durante la epidemia de gripe de 1918. Fueron beatificados por san Juan Pablo II en 2000 y canonizados por el papa Francisco el 13 de mayo de 2017. La Iglesia reconoce su testimonio de fe y caridad."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "Francisco y Jacinta muestran que la santidad se expresa en la oración y la caridad. Su testimonio invita a cuidar a los pequeños y a acompañar a quienes sufren."
+      }
     },
     {
       "day": 8,
@@ -323,7 +379,15 @@
       "reflection": "¿Qué conflicto cercano puedo ayudar a sanar?",
       "intention": "Por la paz del mundo, por las víctimas de la guerra y por nuestras comunidades.",
       "prayer": "María, Reina de la paz, haznos instrumentos de reconciliación. Que sepamos escuchar, evitar palabras que dividen y trabajar por la justicia y el respeto. Que la paz comience también en nuestros hogares. Amén.",
-      "action": "Evita hoy una palabra que pueda generar división y reemplázala por una palabra de paz."
+      "action": "Evita hoy una palabra que pueda generar división y reemplázala por una palabra de paz.",
+      "life": {
+        "title": "Conozcamos su historia",
+        "text": "Lucía dos Santos ingresó en la vida religiosa y continuó dando testimonio de los acontecimientos de Fátima. Vivió muchos años como carmelita y murió en Coimbra en 2005. Sus Memorias constituyen una fuente importante para conocer cómo narró los acontecimientos y su significado espiritual."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La perseverancia de Lucía recuerda la importancia de la memoria y del testimonio. Contar lo vivido exige responsabilidad, honestidad y fidelidad a la verdad."
+      }
     },
     {
       "day": 9,
@@ -337,15 +401,23 @@
       "reflection": "¿Qué compromiso quiero mantener después de terminar esta novena?",
       "intention": "Por todas nuestras intenciones y para que perseveremos en la fe, la oración y la caridad.",
       "prayer": "Nuestra Señora de Fátima, acompáñanos más allá de estos nueve días. Ayúdanos a perseverar en la oración, la conversión, el servicio y la esperanza. Que toda nuestra vida conduzca hacia Jesucristo. Amén.",
-      "action": "Escribe un compromiso concreto de oración, caridad o reconciliación para continuar después de la novena."
+      "action": "Escribe un compromiso concreto de oración, caridad o reconciliación para continuar después de la novena.",
+      "life": {
+        "title": "Conozcamos su historia",
+        "text": "El Santuario de Fátima se convirtió en un lugar internacional de peregrinación y oración. Los papas han visitado el santuario y han recordado que su mensaje invita a la conversión, la oración y la paz. La devoción mariana alcanza su sentido pleno cuando conduce a Cristo."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "El mensaje de Fátima no se reduce a un lugar ni a una fecha. La oración, la conversión y el trabajo por la paz deben continuar en la vida diaria de cada cristiano."
+      }
     }
   ],
   "metadata": {
-    "version": "1.0.0",
+    "version": "1.1",
     "language": "es",
     "author": "Amigos del Cielo",
     "license": "CC BY-NC-SA 4.0",
-    "updated": "2026-09-24",
+    "updated": "2026-12-24",
     "textNote": "Las reflexiones, oraciones, intenciones y compromisos son textos originales de Amigos del Cielo. La información histórica se fundamenta en fuentes oficiales del Santuario de Fátima y de la Santa Sede."
   }
 }
