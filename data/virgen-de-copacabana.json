@@ -70,7 +70,7 @@
         "title": "Oración del día",
         "text": "Nuestra Señora de Copacabana, acompaña nuestra búsqueda de Dios. Que, al contemplarte, aprendamos a confiar en Jesucristo y a vivir nuestra fe con sencillez. Amén."
       },
-      "action": "Realiza hoy una obra concreta de oración, reconciliación o servicio.",
+      "action": "Dedica un momento a la oración y presenta a Dios una preocupación que necesites afrontar con fe.",
       "closing": "Nuestra Señora de Copacabana, ruega por nosotros."
     },
     {
@@ -95,7 +95,7 @@
         "title": "Oración del día",
         "text": "Madre de Copacabana, fortalece a quienes atraviesan momentos difíciles. Enséñanos a perseverar y a mantener la esperanza aun cuando el camino se vuelva exigente. Amén."
       },
-      "action": "Realiza hoy una obra concreta de oración, reconciliación o servicio.",
+      "action": "Reconoce una capacidad que hayas recibido y ponla hoy al servicio de otra persona.",
       "closing": "Nuestra Señora de Copacabana, ruega por nosotros."
     },
     {
@@ -120,7 +120,7 @@
         "title": "Oración del día",
         "text": "Virgen de Copacabana, protege nuestros hogares. Ayúdanos a cuidar a quienes amamos y a construir familias donde la fe se viva con obras y palabras. Amén."
       },
-      "action": "Realiza hoy una obra concreta de oración, reconciliación o servicio.",
+      "action": "Comparte con tu familia una actividad creativa que fortalezca la unión y la confianza.",
       "closing": "Nuestra Señora de Copacabana, ruega por nosotros."
     },
     {
@@ -145,7 +145,7 @@
         "title": "Oración del día",
         "text": "Madre de Copacabana, enséñanos a servir con generosidad. Que sepamos poner nuestros dones al servicio de quienes necesitan compañía, ayuda o consuelo. Amén."
       },
-      "action": "Realiza hoy una obra concreta de oración, reconciliación o servicio.",
+      "action": "Colabora en el cuidado de tu comunidad parroquial o de un espacio compartido.",
       "closing": "Nuestra Señora de Copacabana, ruega por nosotros."
     },
     {
@@ -170,7 +170,7 @@
         "title": "Oración del día",
         "text": "Nuestra Señora de Copacabana, danos valor para defender la dignidad de cada persona. Haznos sensibles ante la pobreza, la exclusión y cualquier forma de injusticia. Amén."
       },
-      "action": "Realiza hoy una obra concreta de oración, reconciliación o servicio.",
+      "action": "Revisa si alguna práctica religiosa te está llevando a Dios con humildad y no a buscar reconocimiento.",
       "closing": "Nuestra Señora de Copacabana, ruega por nosotros."
     },
     {
@@ -195,7 +195,7 @@
         "title": "Oración del día",
         "text": "Madre de la unidad, reúne a quienes viven divididos. Que aprendamos a escucharnos, respetarnos y trabajar juntos por el bien común a la luz del Evangelio. Amén."
       },
-      "action": "Realiza hoy una obra concreta de oración, reconciliación o servicio.",
+      "action": "Antes de emprender un viaje, ora y adopta una medida concreta para proteger la vida de quienes te acompañan.",
       "closing": "Nuestra Señora de Copacabana, ruega por nosotros."
     },
     {
@@ -220,7 +220,7 @@
         "title": "Oración del día",
         "text": "Virgen peregrina de Copacabana, acompaña nuestros caminos. Que cada peregrinación exterior nos recuerde el camino interior hacia Cristo y nos renueve en la fe. Amén."
       },
-      "action": "Realiza hoy una obra concreta de oración, reconciliación o servicio.",
+      "action": "Reserva un momento para escuchar a un familiar y compartir juntos una oración.",
       "closing": "Nuestra Señora de Copacabana, ruega por nosotros."
     },
     {
@@ -245,7 +245,7 @@
         "title": "Oración del día",
         "text": "Madre de Copacabana, ayúdanos a convertir la oración en servicio. Muéstranos una necesidad concreta que podamos atender hoy con amor. Amén."
       },
-      "action": "Realiza hoy una obra concreta de oración, reconciliación o servicio.",
+      "action": "Si conoces a alguien que peregrina o atraviesa una dificultad, acompáñalo con una ayuda concreta.",
       "closing": "Nuestra Señora de Copacabana, ruega por nosotros."
     },
     {
@@ -270,7 +270,7 @@
         "title": "Oración del día",
         "text": "Nuestra Señora de Copacabana, recibe nuestra entrega y nuestras intenciones. Condúcenos siempre hacia Jesucristo y enséñanos a caminar con perseverancia en su presencia. Amén."
       },
-      "action": "Realiza hoy una obra concreta de oración, reconciliación o servicio.",
+      "action": "Elige una obra de servicio que puedas sostener más allá de esta novena.",
       "closing": "Nuestra Señora de Copacabana, ruega por nosotros."
     }
   ],
@@ -279,7 +279,9 @@
     "language": "es",
     "author": "Amigos del Cielo",
     "license": "CC BY-NC-SA 4.0",
-    "updated": "2026-12-24"
+    "updated": "2026-12-25",
+    "editorialReview": "Lote 108-117: revisión editorial",
+    "editorialUpdated": "2026-12-25"
   },
   "sources": [
     "San Juan Pablo II, Ángelus, 29 de marzo de 1992.",
