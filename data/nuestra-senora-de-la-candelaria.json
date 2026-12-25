@@ -70,7 +70,7 @@
         "title": "Oración del día",
         "text": "Nuestra Señora de la Candelaria, ayúdanos a acoger a Cristo como verdadera luz de nuestra vida. Que su presencia ilumine nuestras decisiones, nuestras familias y nuestro camino. Amén."
       },
-      "action": "Realiza hoy una obra concreta de oración, reconciliación o servicio.",
+      "action": "Enciende una vela en un lugar seguro y reza por alguien que necesite luz y esperanza.",
       "closing": "Nuestra Señora de la Candelaria, ruega por nosotros."
     },
     {
@@ -95,7 +95,7 @@
         "title": "Oración del día",
         "text": "Nuestra Señora de la Candelaria, fortalece nuestra fe cuando aparezcan dudas o dificultades. Enséñanos a confiar en Dios y a permanecer cerca de Jesucristo. Amén."
       },
-      "action": "Realiza hoy una obra concreta de oración, reconciliación o servicio.",
+      "action": "Visita o recuerda en oración a una persona que busque consuelo.",
       "closing": "Nuestra Señora de la Candelaria, ruega por nosotros."
     },
     {
@@ -120,7 +120,7 @@
         "title": "Oración del día",
         "text": "Nuestra Señora de la Candelaria, acompaña nuestros pasos cuando el camino sea incierto. Renueva nuestra esperanza y ayúdanos a mirar hacia adelante con confianza en Dios. Amén."
       },
-      "action": "Realiza hoy una obra concreta de oración, reconciliación o servicio.",
+      "action": "Lee Lucas 2,22-32 y comparte una enseñanza del pasaje.",
       "closing": "Nuestra Señora de la Candelaria, ruega por nosotros."
     },
     {
@@ -145,7 +145,7 @@
         "title": "Oración del día",
         "text": "Nuestra Señora de la Candelaria, bendice nuestras familias. Que aprendamos a construir unidad mediante el diálogo, el perdón y la paciencia, haciendo de nuestros hogares lugares de luz y amor. Amén."
       },
-      "action": "Realiza hoy una obra concreta de oración, reconciliación o servicio.",
+      "action": "Promueve un gesto de unidad en tu familia o comunidad.",
       "closing": "Nuestra Señora de la Candelaria, ruega por nosotros."
     },
     {
@@ -170,7 +170,7 @@
         "title": "Oración del día",
         "text": "Nuestra Señora de la Candelaria, abre nuestros ojos ante quien necesita ayuda. Que sepamos servir con generosidad y reconocer en cada hermano la presencia de Cristo. Amén."
       },
-      "action": "Realiza hoy una obra concreta de oración, reconciliación o servicio.",
+      "action": "Realiza una obra de misericordia con alguien que atraviese una necesidad.",
       "closing": "Nuestra Señora de la Candelaria, ruega por nosotros."
     },
     {
@@ -195,7 +195,7 @@
         "title": "Oración del día",
         "text": "Nuestra Señora de la Candelaria, haznos portadores de la luz del Evangelio. Que nuestras palabras y obras anuncien a Jesucristo con humildad, alegría y coherencia. Amén."
       },
-      "action": "Realiza hoy una obra concreta de oración, reconciliación o servicio.",
+      "action": "Lee el Evangelio del día y elige una palabra de Cristo para vivirla.",
       "closing": "Nuestra Señora de la Candelaria, ruega por nosotros."
     },
     {
@@ -220,7 +220,7 @@
         "title": "Oración del día",
         "text": "Nuestra Señora de la Candelaria, ayúdanos a vivir como hermanos. Libéranos de las divisiones y enséñanos a construir comunión, respeto y caridad en nuestras comunidades. Amén."
       },
-      "action": "Realiza hoy una obra concreta de oración, reconciliación o servicio.",
+      "action": "Comparte un momento de oración con tu familia o comunidad.",
       "closing": "Nuestra Señora de la Candelaria, ruega por nosotros."
     },
     {
@@ -245,7 +245,7 @@
         "title": "Oración del día",
         "text": "Nuestra Señora de la Candelaria, danos perseverancia para mantenernos fieles a Dios. Cuando llegue el cansancio, renueva nuestra confianza y ayúdanos a continuar haciendo el bien. Amén."
       },
-      "action": "Realiza hoy una obra concreta de oración, reconciliación o servicio.",
+      "action": "Convierte una intención de oración en un servicio concreto.",
       "closing": "Nuestra Señora de la Candelaria, ruega por nosotros."
     },
     {
@@ -270,7 +270,7 @@
         "title": "Oración del día",
         "text": "Nuestra Señora de la Candelaria, presentamos nuestra vida ante Dios. Recibe nuestros proyectos, alegrías y preocupaciones, y enséñanos a entregarnos con confianza a su voluntad. Amén."
       },
-      "action": "Realiza hoy una obra concreta de oración, reconciliación o servicio.",
+      "action": "Presenta a Dios tu vida y comprométete a reflejar la luz de Cristo con tus obras.",
       "closing": "Nuestra Señora de la Candelaria, ruega por nosotros."
     }
   ],
@@ -279,7 +279,7 @@
     "language": "es",
     "author": "Amigos del Cielo",
     "license": "CC BY-NC-SA 4.0",
-    "updated": "2026-12-24"
+    "updated": "2026-12-25"
   },
   "sources": [
     "San Juan Pablo II, Homilía durante la coronación de la imagen de Nuestra Señora de la Candelaria, Cartagena de Indias, 6 de julio de 1986.",
