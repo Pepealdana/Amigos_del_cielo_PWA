@@ -286,3 +286,60 @@ El índice `data/novenas.json` de `main` contiene **77 registros publicados**. L
 - [ ] Revisión doctrinal final y pruebas de renderizado, accesibilidad y funcionamiento offline.
 
 Esta revisión documenta estructura, coherencia editorial y una corrección factual interna. No constituye aprobación doctrinal definitiva del lote.
+
+
+## Séptima pasada editorial: lote 78–87
+
+### Criterio de admisibilidad eclesial
+
+La presencia de una novena tradicional impresa no es requisito para incluir a un santo o beato reconocido por la Iglesia, ni una condición para admitir una advocación mariana con culto eclesial legítimo. Debe distinguirse entre:
+- dogma o celebración del calendario litúrgico;
+- advocación con culto eclesial local o nacional;
+- aprobación de un fenómeno sobrenatural, que no se presume por la existencia de una devoción;
+- texto tradicional documentado, adaptación o composición propia de Amigos del Cielo.
+
+Los diez contenidos de este lote superan el criterio de admisibilidad establecido para esta revisión. No se identificó evidencia de culto expresamente prohibido o desaconsejado en estos diez casos. La conclusión no equivale a afirmar que cada título sea una solemnidad universal ni que cada novena sea un texto tradicional aprobado.
+
+### Inventario incorporado
+
+| N.º | Contenido | Clasificación eclesial/editorial | Observación |
+|---:|---|---|---|
+| 78 | Beato Fulton J. Sheen | Beato oficialmente reconocido; composición de Amigos del Cielo | Beatificado el 24 de septiembre de 2026. Vatican News informó de la celebración y lo denomina Beato. Fuente: https://www.vaticannews.va/es/iglesia/news/2026-09/beato-fulton-sheen-tagle-betificacion.html |
+| 79 | Inmaculada Concepción | Dogma mariano; composición de Amigos del Cielo | No presentar el texto como una novena histórica sin fuente editorial concreta. |
+| 80 | La Purísima | Devoción popular nicaragüense vinculada a la Inmaculada; composición de Amigos del Cielo | No constituye una solemnidad distinta de la Inmaculada Concepción. |
+| 81 | Nuestra Señora de Covadonga | Culto mariano local con santuario y reconocimiento eclesial | No atribuir carácter de dogma ni presentar relatos tradicionales como hechos históricos probados. |
+| 82 | Nuestra Señora de El Cisne | Culto mariano local ecuatoriano | Mantener la fecha del 15 de agosto como referencia devocional local, sin elevarla a fiesta universal. |
+| 83 | Nuestra Señora de la Almudena | Patrona de Madrid y culto eclesial local | Revisar y deduplicar las dos referencias papales del 15 de junio de 1993 si remiten al mismo acto. |
+| 84 | Nuestra Señora de la Candelaria | Culto mariano local en Cartagena de Indias | El 2 de febrero corresponde a la Presentación del Señor; no es una solemnidad mariana universal independiente. |
+| 85 | Nuestra Señora de la Divina Providencia | Patrona principal de Puerto Rico por declaración pontificia | No confundir patronazgo nacional con rango litúrgico universal. |
+| 86 | Nuestra Señora de los Ángeles | Patrona de Costa Rica y culto eclesial local | Presentar el relato del hallazgo de 1635 como tradición devocional. |
+| 87 | Nuestra Señora de los Desamparados | Patrona de Valencia y culto eclesial local | La fiesta local se celebra el segundo domingo de mayo. |
+
+### Correcciones aplicadas en esta pasada
+
+- Se incorporaron los diez registros al índice `data/novenas.json`: el catálogo pasa de 77 a 87 entradas.
+- Se diferenciaron los textos de aprendizaje y las acciones de los nueve días en Inmaculada Concepción, La Purísima, Covadonga, El Cisne, Almudena, Candelaria, Divina Providencia, Nuestra Señora de los Ángeles y Nuestra Señora de los Desamparados.
+- Se conservaron los bloques biográficos o históricos existentes; cuando el contexto histórico es común a toda la novena, no se inventaron nueve acontecimientos diferentes.
+- Se mantuvo la novena de Fulton Sheen y su condición de beato, con respaldo posterior a la celebración de beatificación.
+- Los diez contenidos se atribuyen a Amigos del Cielo en sus metadatos. No se les debe presentar como novenas tradicionales publicadas cuando las fuentes disponibles solo respaldan la devoción, la historia o el marco doctrinal.
+
+### Pendientes documentales y de producto
+
+- Nueve archivos conservan referencias bibliográficas en texto plano. No se añadieron URL no comprobadas; deben normalizarse con enlaces oficiales o institucionales después de verificar cada documento.
+- Revisar la posible duplicación de las referencias papales de la Almudena y la pertinencia exacta de las referencias de Candelaria.
+- El índice incorpora los contenidos con campos básicos y búsqueda por nombre. Las facetas de intervenciones específicas y la revisión visual de imágenes deben completarse en una pasada de producto.
+- Comprobar renderizado, navegación, calendario, lectura móvil y funcionamiento offline de las diez novenas integradas.
+
+### Resultado del lote 78–87
+
+- [x] Diez contenidos admisibles según el criterio eclesial definido.
+- [x] Nueve jornadas en cada contenido.
+- [x] Campos diarios principales presentes.
+- [x] Repeticiones exactas de aprendizaje y acciones corregidas en los nueve contenidos marianos donde se detectaron.
+- [x] Diez entradas incorporadas al índice; total de 87.
+- [x] Beatificación de Fulton Sheen corroborada con fuente vaticana posterior al acto.
+- [ ] Normalización documental de las fuentes de nueve contenidos.
+- [ ] Revisión de metadatos de búsqueda/intervenciones e imágenes.
+- [ ] Pruebas completas de integración, accesibilidad y funcionamiento offline.
+
+Esta pasada registra una integración editorial y de catálogo. No equivale a una aprobación doctrinal definitiva ni a una verificación externa exhaustiva de todas las referencias bibliográficas.
