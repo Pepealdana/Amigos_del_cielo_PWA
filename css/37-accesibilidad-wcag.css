@@ -96,18 +96,39 @@ body[data-theme="dark"] #view .settings-page .settings-appearance-panel .appeara
   color: #b2c4d3 !important;
 }
 
-/* Refuerzo final de contraste en Biblioteca y agenda (WCAG AA). */
-#view .library-new .library-card-label,
-#view .library-new .library-upcoming-start,
-#view .library-new .library-upcoming-feast,
-#view .library-new .library-upcoming-copy > strong {
+/* Refuerzo de contraste detectado por axe en la ejecución E2E del lote 9. */
+#view .calendar-agenda h2,
+#view .calendar-agenda-content > span,
+#view .calendar-agenda-category,
+#view .section-kicker {
   color: #52677b !important;
 }
-#view .library-new .library-upcoming-button,
-#view .calendar-agenda .btn-secondary[data-action="open-novena"] {
+#view .btn-hero {
+  color: #ffffff !important;
+  background-color: #526b85 !important;
+  border-color: #526b85 !important;
+}
+#view .btn-secondary[data-action="open-novena"] {
   color: #1e3852 !important;
 }
-#view .calendar-agenda-content > span,
-#view .calendar-agenda-category {
-  color: #52677b !important;
+.saint-quote footer {
+  color: #595959 !important;
+}
+html.dark-preload #view .calendar-agenda h2,
+html[data-theme="oscuro"] #view .calendar-agenda h2,
+html[data-theme="dark"] #view .calendar-agenda h2,
+body.dark #view .calendar-agenda h2,
+html.dark-preload #view .calendar-agenda-content > span,
+html[data-theme="oscuro"] #view .calendar-agenda-content > span,
+html[data-theme="dark"] #view .calendar-agenda-content > span,
+body.dark #view .calendar-agenda-content > span,
+html.dark-preload #view .section-kicker,
+html[data-theme="oscuro"] #view .section-kicker,
+html[data-theme="dark"] #view .section-kicker,
+body.dark #view .section-kicker,
+html.dark-preload .saint-quote footer,
+html[data-theme="oscuro"] .saint-quote footer,
+html[data-theme="dark"] .saint-quote footer,
+body.dark .saint-quote footer {
+  color: #b2c4d3 !important;
 }
