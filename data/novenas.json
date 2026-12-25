@@ -7790,5 +7790,292 @@
         ]
       }
     ]
+  },
+  {
+    "id": "beato-fulton-j-sheen",
+    "slug": "beato-fulton-j-sheen",
+    "name": "Beato Fulton J. Sheen",
+    "title": "Arzobispo y predicador",
+    "subtitle": "Evangelizador en la radio y la televisión",
+    "category": "Beatos",
+    "featured": false,
+    "image": "assets/images/santos/beato_fulton_sheen.webp",
+    "file": "data/beato-fulton-j-sheen.json",
+    "description": "Arzobispo y predicador católico; beatificado el 24 de septiembre de 2026.",
+    "feast": {
+      "day": 9,
+      "month": 12,
+      "text": "9 de diciembre",
+      "movable": false
+    },
+    "status": "published",
+    "search": [
+      "beato fulton j. sheen",
+      "beato fulton j sheen",
+      "beato",
+      "fulton sheen"
+    ],
+    "interventions": []
+  },
+  {
+    "id": "inmaculada-concepcion",
+    "slug": "inmaculada-concepcion",
+    "name": "Inmaculada Concepción de la Santísima Virgen María",
+    "title": "Novena a la Inmaculada Concepción",
+    "subtitle": "María, preservada del pecado original por la gracia de Dios",
+    "category": "María",
+    "featured": false,
+    "image": "assets/images/santos/inmaculada.webp",
+    "file": "data/inmaculada-concepcion.json",
+    "description": "Novena de composición de Amigos del Cielo sobre el dogma de la Inmaculada Concepción.",
+    "feast": {
+      "day": 8,
+      "month": 12,
+      "text": "8 de diciembre",
+      "movable": false,
+      "note": "Solemnidad de la Inmaculada Concepción de la Santísima Virgen María."
+    },
+    "status": "published",
+    "search": [
+      "inmaculada concepción de la santísima virgen maría",
+      "inmaculada concepcion",
+      "maría",
+      "virgen",
+      "advocación",
+      "devoción"
+    ],
+    "interventions": []
+  },
+  {
+    "id": "la-purisima",
+    "slug": "la-purisima",
+    "name": "La Purísima",
+    "title": "La Purísima",
+    "subtitle": "La devoción nicaragüense a María, concebida sin pecado original",
+    "category": "María",
+    "featured": false,
+    "image": "assets/images/santos/la_purisima.webp",
+    "file": "data/la-purisima.json",
+    "description": "Expresión devocional nicaragüense vinculada a la solemnidad de la Inmaculada Concepción.",
+    "feast": {
+      "day": 8,
+      "month": 12,
+      "text": "8 de diciembre",
+      "movable": false,
+      "note": "La Purísima es la expresión devocional nicaragüense vinculada a la solemnidad de la Inmaculada Concepción, que la Iglesia celebra el 8 de diciembre. No constituye una segunda solemnidad litúrgica."
+    },
+    "status": "published",
+    "search": [
+      "la purísima",
+      "la purisima",
+      "maría",
+      "virgen",
+      "advocación",
+      "devoción"
+    ],
+    "interventions": []
+  },
+  {
+    "id": "nuestra-senora-de-covadonga",
+    "slug": "nuestra-senora-de-covadonga",
+    "name": "Nuestra Señora de Covadonga",
+    "title": "Nuestra Señora de Covadonga",
+    "subtitle": "La Santina, Madre y Reina de Asturias",
+    "category": "María",
+    "featured": false,
+    "image": "assets/images/santos/nuestra_senora_de_covadonga.webp",
+    "file": "data/nuestra-senora-de-covadonga.json",
+    "description": "Advocación mariana vinculada al santuario de Covadonga y a la tradición cristiana de Asturias.",
+    "feast": {
+      "day": 8,
+      "month": 9,
+      "text": "8 de septiembre",
+      "movable": false,
+      "note": "La fiesta de Nuestra Señora de Covadonga se celebra el 8 de septiembre; es una advocación especialmente vinculada al Principado de Asturias, España."
+    },
+    "status": "published",
+    "search": [
+      "nuestra señora de covadonga",
+      "nuestra senora de covadonga",
+      "maría",
+      "virgen",
+      "advocación",
+      "devoción"
+    ],
+    "interventions": []
+  },
+  {
+    "id": "nuestra-senora-de-el-cisne",
+    "slug": "nuestra-senora-de-el-cisne",
+    "name": "Nuestra Señora de El Cisne",
+    "title": "Nuestra Señora de El Cisne",
+    "subtitle": "La Churona, Madre de los peregrinos y Reina de Loja",
+    "category": "María",
+    "featured": false,
+    "image": "assets/images/santos/nuestra_senora_de_el_cisne.webp",
+    "file": "data/nuestra-senora-de-el-cisne.json",
+    "description": "Advocación mariana ecuatoriana vinculada al santuario de El Cisne y a la diócesis de Loja.",
+    "feast": {
+      "day": 15,
+      "month": 8,
+      "text": "15 de agosto",
+      "movable": false,
+      "note": "Se conserva el 15 de agosto como fecha de la ficha de esta novena. La Diócesis de Loja documenta prácticas devocionales en esa fecha, pero la fuente no establece una fiesta litúrgica general ni un rango."
+    },
+    "status": "published",
+    "search": [
+      "nuestra señora de el cisne",
+      "nuestra senora de el cisne",
+      "maría",
+      "virgen",
+      "advocación",
+      "devoción"
+    ],
+    "interventions": []
+  },
+  {
+    "id": "nuestra-senora-de-la-almudena",
+    "slug": "nuestra-senora-de-la-almudena",
+    "name": "Nuestra Señora de la Almudena",
+    "title": "Nuestra Señora de la Almudena",
+    "subtitle": "Patrona de Madrid",
+    "category": "María",
+    "featured": false,
+    "image": "assets/images/santos/nuestra_senora_de_la_almudena.webp",
+    "file": "data/nuestra-senora-de-la-almudena.json",
+    "description": "Patrona de Madrid; novena de composición de Amigos del Cielo.",
+    "feast": {
+      "day": 9,
+      "month": 11,
+      "text": "9 de noviembre",
+      "movable": false,
+      "note": "La fiesta de Nuestra Señora de la Almudena se celebra el 9 de noviembre; es la patrona de la ciudad y archidiócesis de Madrid."
+    },
+    "status": "published",
+    "search": [
+      "nuestra señora de la almudena",
+      "nuestra senora de la almudena",
+      "maría",
+      "virgen",
+      "advocación",
+      "devoción"
+    ],
+    "interventions": []
+  },
+  {
+    "id": "nuestra-senora-de-la-candelaria",
+    "slug": "nuestra-senora-de-la-candelaria",
+    "name": "Nuestra Señora de la Candelaria",
+    "title": "Nuestra Señora de la Candelaria",
+    "subtitle": "Patrona de Cartagena de Indias y Madre de la luz",
+    "category": "María",
+    "featured": false,
+    "image": "assets/images/santos/nuestra_senora_de_la_candelaria.webp",
+    "file": "data/nuestra-senora-de-la-candelaria.json",
+    "description": "Advocación venerada en Cartagena de Indias, vinculada al santuario del Cerro de La Popa.",
+    "feast": {
+      "day": 2,
+      "month": 2,
+      "text": "2 de febrero",
+      "movable": false,
+      "note": "La fiesta de Nuestra Señora de la Candelaria se celebra el 2 de febrero, coincidiendo con la Fiesta de la Presentación del Señor."
+    },
+    "status": "published",
+    "search": [
+      "nuestra señora de la candelaria",
+      "nuestra senora de la candelaria",
+      "maría",
+      "virgen",
+      "advocación",
+      "devoción"
+    ],
+    "interventions": []
+  },
+  {
+    "id": "nuestra-senora-de-la-divina-providencia",
+    "slug": "nuestra-senora-de-la-divina-providencia",
+    "name": "Nuestra Señora de la Divina Providencia",
+    "title": "Nuestra Señora de la Divina Providencia",
+    "subtitle": "Madre y Patrona principal de Puerto Rico",
+    "category": "María",
+    "featured": false,
+    "image": "assets/images/santos/nuestra_senora_de_la_divina_providencia.webp",
+    "file": "data/nuestra-senora-de-la-divina-providencia.json",
+    "description": "Advocación declarada patrona principal de Puerto Rico por san Pablo VI.",
+    "feast": {
+      "day": 19,
+      "month": 11,
+      "text": "19 de noviembre",
+      "movable": false,
+      "note": "La fiesta de Nuestra Señora de la Divina Providencia se celebra el 19 de noviembre; es una advocación mariana de especial devoción en Puerto Rico."
+    },
+    "status": "published",
+    "search": [
+      "nuestra señora de la divina providencia",
+      "nuestra senora de la divina providencia",
+      "maría",
+      "virgen",
+      "advocación",
+      "devoción"
+    ],
+    "interventions": []
+  },
+  {
+    "id": "nuestra-senora-de-los-angeles",
+    "slug": "nuestra-senora-de-los-angeles",
+    "name": "Nuestra Señora de los Ángeles",
+    "title": "Nuestra Señora de los Ángeles",
+    "subtitle": "Patrona de Costa Rica y consuelo de su pueblo",
+    "category": "María",
+    "featured": false,
+    "image": "assets/images/santos/nuestra_senora_de_los_angeles.webp",
+    "file": "data/nuestra-senora-de-los-angeles.json",
+    "description": "Patrona de Costa Rica, venerada en el santuario de Cartago.",
+    "feast": {
+      "day": 2,
+      "month": 8,
+      "text": "2 de agosto",
+      "movable": false,
+      "note": "La fiesta de Nuestra Señora de los Ángeles se celebra el 2 de agosto; es Patrona de Costa Rica."
+    },
+    "status": "published",
+    "search": [
+      "nuestra señora de los ángeles",
+      "nuestra senora de los angeles",
+      "maría",
+      "virgen",
+      "advocación",
+      "devoción"
+    ],
+    "interventions": []
+  },
+  {
+    "id": "nuestra-senora-de-los-desamparados",
+    "slug": "nuestra-senora-de-los-desamparados",
+    "name": "Nuestra Señora de los Desamparados",
+    "title": "Nuestra Señora de los Desamparados",
+    "subtitle": "Patrona de Valencia y Madre de los que sufren",
+    "category": "María",
+    "featured": false,
+    "image": "assets/images/santos/nuestra_senora_de_los_desamparados.webp",
+    "file": "data/nuestra-senora-de-los-desamparados.json",
+    "description": "Patrona de Valencia, vinculada históricamente a obras de caridad y atención a personas vulnerables.",
+    "feast": {
+      "day": null,
+      "month": 5,
+      "text": "Segundo domingo de mayo",
+      "movable": true,
+      "note": "La fiesta de Nuestra Señora de los Desamparados se celebra en Valencia el segundo domingo de mayo."
+    },
+    "status": "published",
+    "search": [
+      "nuestra señora de los desamparados",
+      "nuestra senora de los desamparados",
+      "maría",
+      "virgen",
+      "advocación",
+      "devoción"
+    ],
+    "interventions": []
   }
 ]
