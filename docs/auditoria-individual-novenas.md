@@ -253,3 +253,36 @@ Se revisaron individualmente los contenidos 61 a 70, comprobando nueve jornadas,
 - [ ] Revisión doctrinal final y pruebas de renderizado, accesibilidad y funcionamiento offline.
 
 Este registro documenta una auditoría editorial con una corrección de contenido. No constituye aprobación doctrinal definitiva del lote.
+
+
+## Sexta pasada estructural y revisión editorial: contenidos 71–77
+
+### Inventario y alcance
+
+El índice `data/novenas.json` de `main` contiene **77 registros publicados**. La carpeta `data/` contiene 125 archivos JSON en total, de los cuales 124 son archivos de contenido y uno es el índice; por tanto, hay archivos de contenido que no están referenciados en el índice. No se asignaron arbitrariamente como novenas 78–80. Antes de continuar con la numeración 78–80, se debe reconciliar el inventario y determinar cuáles archivos son contenidos activos, históricos, auxiliares o pendientes de publicación.
+
+### Revisión de los registros 71–77
+
+| N.º | Contenido | Resultado |
+|---|---|---|
+| 71 | Beata Chiara Luce Badano | Nueve jornadas completas, oración inicial y final, y cinco fuentes. **Corrección aplicada:** la biografía resumida decía que fue diagnosticada a los 17 años, mientras que el propio desarrollo diario sitúa el diagnóstico en 1988, cuando tenía 16. Se corrigió la edad a 16 años. |
+| 72 | Beato Michael McGivney | Nueve jornadas completas, fuentes vaticanas, de los Caballeros de Colón y de la Arquidiócesis de Hartford. No se detectaron URL duplicadas. |
+| 73 | Beato Padre Marianito | Nueve jornadas completas y fuentes de la Santa Sede y la Diócesis de Santa Rosa de Osos. No se detectaron URL duplicadas. |
+| 74 | Beato Ceferino Namuncurá | Nueve jornadas completas y fuentes vaticanas. Mantener el enfoque intercultural: distinguir los datos biográficos de la memoria y la identidad mapuche, sin reducir su identidad a una sola dimensión. |
+| 75 | Beata Ana de los Ángeles Monteagudo | Nueve jornadas completas y fuentes vaticanas y dominicanas. El texto diferencia expresamente la tradición de los relatos místicos de los datos biográficos; conservar esa cautela. |
+| 76 | Beata Laura Vicuña | Nueve jornadas completas y dos fuentes vaticanas. Se mantiene la advertencia explícita de no interpretar el ofrecimiento espiritual de una menor como aprobación del abuso, el daño o el sacrificio impuesto; se priorizan dignidad y protección de la niñez. |
+| 77 | Beata Guadalupe Ortiz de Landázuri | Nueve jornadas completas y tres fuentes de la Santa Sede. No se detectaron URL duplicadas. |
+
+### Resultado estructural
+
+- [x] Siete registros del índice revisados individualmente.
+- [x] Nueve jornadas por registro (63 jornadas en total).
+- [x] Oración inicial y final presentes en los siete registros.
+- [x] Campos diarios `life`, `learning`, `reflection`, `intention`, `prayer` y `action` presentes en las 63 jornadas.
+- [x] Fuentes presentes en los siete registros; no se detectaron URL duplicadas en este lote.
+- [x] Corrección de la edad del diagnóstico de Chiara Luce Badano (16 años, no 17).
+- [ ] Reconciliar los 124 archivos de contenido con los 77 registros del índice antes de asignar los lotes 78–80.
+- [ ] Verificar documentalmente cada afirmación biográfica y cada cita; esta pasada estructural no sustituye la comprobación externa exhaustiva.
+- [ ] Revisión doctrinal final y pruebas de renderizado, accesibilidad y funcionamiento offline.
+
+Esta revisión documenta estructura, coherencia editorial y una corrección factual interna. No constituye aprobación doctrinal definitiva del lote.
