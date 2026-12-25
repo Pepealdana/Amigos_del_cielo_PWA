@@ -41,6 +41,24 @@
       "organization": "Vatican News",
       "url": "https://www.vaticannews.va/es/santos/09/30/s--jeronimo--sacerdote-y-doctor-de-la-iglesia.html",
       "type": "official"
+    },
+    {
+      "title": "Audiencia general: San Jerónimo (I), 7 de noviembre de 2007",
+      "organization": "Santa Sede — Benedicto XVI",
+      "url": "https://www.vatican.va/content/benedict-xvi/es/audiences/2007/documents/hf_ben-xvi_aud_20071107.html",
+      "type": "official"
+    },
+    {
+      "title": "Scripturae Sacrae affectus, 30 de septiembre de 2020",
+      "organization": "Santa Sede — Papa Francisco",
+      "url": "https://www.vatican.va/content/francesco/es/apost_letters/documents/papa-francesco-lettera-ap_20200930_scripturae-sacrae-affectus.html",
+      "type": "official"
+    },
+    {
+      "title": "30 de septiembre: San Jerónimo, Doctor de la Iglesia",
+      "organization": "Estado de la Ciudad del Vaticano",
+      "url": "https://www.vaticanstate.va/es/component/content/article/30-de-septiembre-san-jeronimo-doctor-de-la-iglesia.html?Itemid=356&catid=57",
+      "type": "official"
     }
   ],
   "days": [
@@ -50,7 +68,7 @@
       "title": "Buscar la verdad",
       "life": {
         "title": "Conozcamos su vida",
-        "text": "Jerónimo nació hacia el año 347 en Stridón. Recibió una sólida formación clásica y estudió en Roma. Después de una etapa de búsqueda y conversión, se dedicó a la vida ascética y al estudio de las lenguas bíblicas. Vivió en Oriente y trabajó en la traducción de las Escrituras que dio origen a la Vulgata. Murió en Belén en 420."
+        "text": "Jerónimo nació hacia el año 347 en Estridón, localidad situada en una región fronteriza del Imperio romano. Su familia cristiana procuró que recibiera una educación sólida, y fue enviado a Roma para estudiar gramática, retórica y literatura. Aquella formación clásica le proporcionó herramientas que más tarde pondría al servicio de la lectura y explicación de las Escrituras."
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
@@ -74,7 +92,7 @@
       "title": "Reconocer los errores",
       "life": {
         "title": "Conozcamos su vida",
-        "text": "Jerónimo nació hacia el año 347 en Stridón. Recibió una sólida formación clásica y estudió en Roma. Después de una etapa de búsqueda y conversión, se dedicó a la vida ascética y al estudio de las lenguas bíblicas. Vivió en Oriente y trabajó en la traducción de las Escrituras que dio origen a la Vulgata. Murió en Belén en 420."
+        "text": "Durante su juventud conoció de cerca la cultura y la vida urbana de Roma. Después recibió el bautismo y comenzó a orientar su vida hacia la búsqueda espiritual. Su camino no fue lineal: las tensiones interiores y el deseo de una vida más entregada lo llevaron a explorar distintas formas de comunidad y disciplina cristiana."
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
@@ -98,7 +116,7 @@
       "title": "Amar la Palabra de Dios",
       "life": {
         "title": "Conozcamos su vida",
-        "text": "Jerónimo nació hacia el año 347 en Stridón. Recibió una sólida formación clásica y estudió en Roma. Después de una etapa de búsqueda y conversión, se dedicó a la vida ascética y al estudio de las lenguas bíblicas. Vivió en Oriente y trabajó en la traducción de las Escrituras que dio origen a la Vulgata. Murió en Belén en 420."
+        "text": "Jerónimo se vinculó a un grupo de cristianos ascetas en Aquileya y luego viajó hacia Oriente. En Antioquía profundizó su conocimiento del griego y vivió experiencias de retiro y estudio. Estos años ampliaron su comprensión de la tradición cristiana oriental y prepararon su trabajo posterior con los textos bíblicos."
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
@@ -122,7 +140,7 @@
       "title": "Cultivar el estudio",
       "life": {
         "title": "Conozcamos su vida",
-        "text": "Jerónimo nació hacia el año 347 en Stridón. Recibió una sólida formación clásica y estudió en Roma. Después de una etapa de búsqueda y conversión, se dedicó a la vida ascética y al estudio de las lenguas bíblicas. Vivió en Oriente y trabajó en la traducción de las Escrituras que dio origen a la Vulgata. Murió en Belén en 420."
+        "text": "En su retiro en el desierto de Calcis se dedicó a la oración y al estudio, incluyendo el aprendizaje del hebreo. La disciplina intelectual y espiritual no estuvo exenta de dificultades, pero le permitió acercarse a las Escrituras en sus lenguas originales y comprender mejor los matices de los textos."
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
@@ -146,7 +164,7 @@
       "title": "Aprender con humildad",
       "life": {
         "title": "Conozcamos su vida",
-        "text": "Jerónimo nació hacia el año 347 en Stridón. Recibió una sólida formación clásica y estudió en Roma. Después de una etapa de búsqueda y conversión, se dedicó a la vida ascética y al estudio de las lenguas bíblicas. Vivió en Oriente y trabajó en la traducción de las Escrituras que dio origen a la Vulgata. Murió en Belén en 420."
+        "text": "Más adelante fue llamado a Roma y colaboró con el papa Dámaso. Allí revisó la traducción latina de los Evangelios y trabajó también con los Salmos. Su conocimiento de las lenguas y de las versiones existentes resultó valioso para una Iglesia que necesitaba textos bíblicos latinos más fiables."
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
@@ -170,7 +188,7 @@
       "title": "Hacer silencio y orar",
       "life": {
         "title": "Conozcamos su vida",
-        "text": "Jerónimo nació hacia el año 347 en Stridón. Recibió una sólida formación clásica y estudió en Roma. Después de una etapa de búsqueda y conversión, se dedicó a la vida ascética y al estudio de las lenguas bíblicas. Vivió en Oriente y trabajó en la traducción de las Escrituras que dio origen a la Vulgata. Murió en Belén en 420."
+        "text": "Tras la muerte del papa Dámaso, Jerónimo dejó Roma y se estableció en Belén alrededor del año 386. En Tierra Santa pudo continuar sus investigaciones cerca de los lugares vinculados a la historia bíblica. Su residencia en Belén se convirtió en un centro de estudio, vida monástica y acogida de peregrinos."
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
@@ -194,7 +212,7 @@
       "title": "Servir a la Iglesia con el conocimiento",
       "life": {
         "title": "Conozcamos su vida",
-        "text": "Jerónimo nació hacia el año 347 en Stridón. Recibió una sólida formación clásica y estudió en Roma. Después de una etapa de búsqueda y conversión, se dedicó a la vida ascética y al estudio de las lenguas bíblicas. Vivió en Oriente y trabajó en la traducción de las Escrituras que dio origen a la Vulgata. Murió en Belén en 420."
+        "text": "En Belén emprendió la traducción del Antiguo Testamento al latín a partir del texto hebreo, además de revisar y explicar otros libros bíblicos. Este trabajo, realizado durante años y con la ayuda de colaboradores, dio forma a la tradición conocida como Vulgata. Su labor contribuyó profundamente a la vida litúrgica, teológica y cultural de la Iglesia latina."
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
@@ -218,7 +236,7 @@
       "title": "Perseverar en la misión",
       "life": {
         "title": "Conozcamos su vida",
-        "text": "Jerónimo nació hacia el año 347 en Stridón. Recibió una sólida formación clásica y estudió en Roma. Después de una etapa de búsqueda y conversión, se dedicó a la vida ascética y al estudio de las lenguas bíblicas. Vivió en Oriente y trabajó en la traducción de las Escrituras que dio origen a la Vulgata. Murió en Belén en 420."
+        "text": "Jerónimo también escribió comentarios bíblicos, cartas, tratados y obras históricas. Su carácter podía ser vehemente y polémico, pero su pasión por la Escritura lo impulsó a estudiar, enseñar y defender la fe. En Belén colaboró además en la vida de comunidades monásticas y en la atención a quienes peregrinaban a Tierra Santa."
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
@@ -242,7 +260,7 @@
       "title": "Compartir la fe",
       "life": {
         "title": "Conozcamos su vida",
-        "text": "Jerónimo nació hacia el año 347 en Stridón. Recibió una sólida formación clásica y estudió en Roma. Después de una etapa de búsqueda y conversión, se dedicó a la vida ascética y al estudio de las lenguas bíblicas. Vivió en Oriente y trabajó en la traducción de las Escrituras que dio origen a la Vulgata. Murió en Belén en 420."
+        "text": "Jerónimo murió en Belén el 30 de septiembre del año 420. La Iglesia lo reconoce como uno de los grandes Padres de Occidente y Doctor de la Iglesia. Su testimonio recuerda que estudiar la Biblia no es solo una tarea intelectual: la Palabra debe ser comprendida, orada y llevada a la vida."
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
@@ -262,10 +280,10 @@
     }
   ],
   "metadata": {
-    "version": "1.0",
+    "version": "1.1",
     "language": "es",
     "author": "Amigos del Cielo",
     "license": "CC BY-NC-SA 4.0",
-    "updated": "2026-12-02"
+    "updated": "2026-12-24"
   }
 }
