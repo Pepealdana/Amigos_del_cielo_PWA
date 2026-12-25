@@ -52,14 +52,8 @@
       "day": 1,
       "theme": "Misericordia",
       "title": "Mirar el sufrimiento con compasión",
-      "life": {
-        "title": "Conozcamos su historia",
-        "text": "La devoción a Nuestra Señora de la Merced nació vinculada al servicio de quienes sufrían cautiverio y se extendió por América con la misión evangelizadora de la Orden de la Merced."
-      },
-      "learning": {
-        "title": "¿Qué podemos aprender?",
-        "text": "María nos conduce hacia Jesucristo y nos invita a responder al sufrimiento con misericordia, servicio y esperanza."
-      },
+      "life": "La advocación de Nuestra Señora de la Merced está unida a la historia de la Orden de la Merced y a su servicio en favor de los cristianos cautivos. La tradición mercedaria sitúa en 1218 la inspiración recibida por san Pedro Nolasco para organizar una comunidad dedicada a la redención de quienes sufrían cautiverio.",
+      "learning": "La misericordia comienza cuando dejamos de ser indiferentes ante el sufrimiento ajeno. Mirar con compasión nos dispone a actuar.",
       "virtue": "Misericordia",
       "reflection": "¿Ante qué sufrimiento de otra persona puedo dejar de ser indiferente?",
       "intention": {
@@ -70,21 +64,15 @@
         "title": "Oración del día",
         "text": "Nuestra Señora de la Merced, mira con misericordia a quienes sufren y a quienes se sienten olvidados. Enséñanos a acercarnos a ellos con compasión y respeto. Amén."
       },
-      "action": "Realiza hoy una obra concreta de misericordia, reconciliación o servicio.",
+      "action": "Presta atención a una persona que esté sufriendo y ofrécele escucha sin juzgar.",
       "closing": "Nuestra Señora de la Merced, ruega por nosotros."
     },
     {
       "day": 2,
       "theme": "Libertad",
       "title": "Buscar la libertad que Cristo ofrece",
-      "life": {
-        "title": "Conozcamos su historia",
-        "text": "La devoción a Nuestra Señora de la Merced nació vinculada al servicio de quienes sufrían cautiverio y se extendió por América con la misión evangelizadora de la Orden de la Merced."
-      },
-      "learning": {
-        "title": "¿Qué podemos aprender?",
-        "text": "María nos conduce hacia Jesucristo y nos invita a responder al sufrimiento con misericordia, servicio y esperanza."
-      },
+      "life": "San Pedro Nolasco, con el apoyo del rey Jaime I de Aragón y la orientación de san Raimundo de Peñafort, impulsó en Barcelona una comunidad con una misión concreta: socorrer a las personas cautivas. La misericordia se entendía como una obra que exigía recursos, compromiso y presencia junto a quienes estaban privados de libertad.",
+      "learning": "La libertad cristiana no es hacer cualquier cosa, sino vivir en la verdad y el amor. Cristo libera el corazón para amar y servir.",
       "virtue": "Libertad",
       "reflection": "¿Qué actitud, hábito o miedo limita mi libertad interior?",
       "intention": {
@@ -95,21 +83,15 @@
         "title": "Oración del día",
         "text": "Madre de la Merced, ayúdanos a reconocer las cadenas que nos alejan de Dios y de los demás. Condúcenos hacia la libertad que nace de vivir en Cristo. Amén."
       },
-      "action": "Realiza hoy una obra concreta de misericordia, reconciliación o servicio.",
+      "action": "Identifica una situación en la que alguien necesite recuperar su libertad interior y acompáñalo con respeto.",
       "closing": "Nuestra Señora de la Merced, ruega por nosotros."
     },
     {
       "day": 3,
       "theme": "Caridad",
       "title": "Servir a quien necesita ayuda",
-      "life": {
-        "title": "Conozcamos su historia",
-        "text": "La devoción a Nuestra Señora de la Merced nació vinculada al servicio de quienes sufrían cautiverio y se extendió por América con la misión evangelizadora de la Orden de la Merced."
-      },
-      "learning": {
-        "title": "¿Qué podemos aprender?",
-        "text": "María nos conduce hacia Jesucristo y nos invita a responder al sufrimiento con misericordia, servicio y esperanza."
-      },
+      "life": "La Orden de la Merced desarrolló una espiritualidad centrada en Cristo Redentor y en María como madre que acompaña la obra liberadora de su Hijo. Sus miembros asumieron el servicio a los cautivos como una forma exigente de caridad, que en determinados contextos llegó a implicar el ofrecimiento de la propia vida.",
+      "learning": "La caridad exige compromiso concreto. Acompañar a quien sufre puede requerir tiempo, valentía y renuncia a la comodidad.",
       "virtue": "Caridad",
       "reflection": "¿Qué obra concreta de misericordia puedo realizar hoy?",
       "intention": {
@@ -120,21 +102,15 @@
         "title": "Oración del día",
         "text": "Virgen de la Merced, despierta en nosotros un corazón generoso. Que sepamos compartir nuestro tiempo, nuestros bienes y nuestras capacidades con quienes necesitan ayuda. Amén."
       },
-      "action": "Realiza hoy una obra concreta de misericordia, reconciliación o servicio.",
+      "action": "Realiza una obra concreta de misericordia con una persona vulnerable.",
       "closing": "Nuestra Señora de la Merced, ruega por nosotros."
     },
     {
       "day": 4,
       "theme": "Familia",
       "title": "Acompañar a quienes sufren",
-      "life": {
-        "title": "Conozcamos su historia",
-        "text": "La devoción a Nuestra Señora de la Merced nació vinculada al servicio de quienes sufrían cautiverio y se extendió por América con la misión evangelizadora de la Orden de la Merced."
-      },
-      "learning": {
-        "title": "¿Qué podemos aprender?",
-        "text": "María nos conduce hacia Jesucristo y nos invita a responder al sufrimiento con misericordia, servicio y esperanza."
-      },
+      "life": "Con el paso del tiempo, la comunidad religiosa recibió reconocimiento eclesial y extendió su misión. La Orden adoptó oficialmente el nombre de Santa María de la Merced y sus religiosos fueron conocidos como mercedarios. La devoción mariana creció junto con la memoria de su servicio a los cautivos.",
+      "learning": "Una comunidad religiosa puede responder a una necesidad histórica con una misión duradera. La fe se vuelve fecunda cuando se organiza para servir.",
       "virtue": "Familia",
       "reflection": "¿A quién de mi familia puedo acompañar con mayor cercanía?",
       "intention": {
@@ -145,21 +121,15 @@
         "title": "Oración del día",
         "text": "Madre de misericordia, acompaña a nuestras familias y a quienes viven situaciones de dolor. Haznos capaces de escuchar, sostener y cuidar a quienes nos han sido confiados. Amén."
       },
-      "action": "Realiza hoy una obra concreta de misericordia, reconciliación o servicio.",
+      "action": "Apoya a una familia que esté atravesando una situación difícil, sin invadir su intimidad.",
       "closing": "Nuestra Señora de la Merced, ruega por nosotros."
     },
     {
       "day": 5,
       "theme": "Perdón",
       "title": "Abrir caminos de reconciliación",
-      "life": {
-        "title": "Conozcamos su historia",
-        "text": "La devoción a Nuestra Señora de la Merced nació vinculada al servicio de quienes sufrían cautiverio y se extendió por América con la misión evangelizadora de la Orden de la Merced."
-      },
-      "learning": {
-        "title": "¿Qué podemos aprender?",
-        "text": "María nos conduce hacia Jesucristo y nos invita a responder al sufrimiento con misericordia, servicio y esperanza."
-      },
+      "life": "La fiesta de Nuestra Señora de la Merced se celebra el 24 de septiembre. Su significado recuerda que la misericordia cristiana no es solo compasión interior: se convierte en acciones para aliviar el sufrimiento, proteger la dignidad y abrir caminos de libertad.",
+      "learning": "La fiesta mariana nos recuerda que la misericordia debe hacerse visible en obras. No basta con pedir libertad: también debemos respetar y proteger la dignidad de otros.",
       "virtue": "Perdón",
       "reflection": "¿Hay alguna herida que necesite comenzar a entregar a Dios?",
       "intention": {
@@ -170,21 +140,15 @@
         "title": "Oración del día",
         "text": "Nuestra Señora de la Merced, enséñanos a perdonar de corazón. Danos humildad para reconocer nuestros errores y valentía para dar pasos hacia la reconciliación. Amén."
       },
-      "action": "Realiza hoy una obra concreta de misericordia, reconciliación o servicio.",
+      "action": "Da un paso hacia la reconciliación cuando sea posible y prudente, sin ocultar ni justificar el daño.",
       "closing": "Nuestra Señora de la Merced, ruega por nosotros."
     },
     {
       "day": 6,
       "theme": "Esperanza",
       "title": "No perder la confianza en Dios",
-      "life": {
-        "title": "Conozcamos su historia",
-        "text": "La devoción a Nuestra Señora de la Merced nació vinculada al servicio de quienes sufrían cautiverio y se extendió por América con la misión evangelizadora de la Orden de la Merced."
-      },
-      "learning": {
-        "title": "¿Qué podemos aprender?",
-        "text": "María nos conduce hacia Jesucristo y nos invita a responder al sufrimiento con misericordia, servicio y esperanza."
-      },
+      "life": "La devoción se difundió por Europa y llegó a América mediante la presencia y la misión evangelizadora de los mercedarios. En los territorios americanos, la advocación adquirió expresiones propias y se vinculó a la vida de comunidades que buscaban protección, reconciliación y esperanza.",
+      "learning": "La evangelización debe respetar las culturas y reconocer la dignidad de los pueblos. La fe se anuncia con cercanía, diálogo y servicio.",
       "virtue": "Esperanza",
       "reflection": "¿Qué situación difícil necesito poner hoy en manos de Dios?",
       "intention": {
@@ -195,21 +159,15 @@
         "title": "Oración del día",
         "text": "Madre de la Esperanza, permanece junto a quienes sienten que ya no pueden continuar. Recuérdanos que Dios no abandona a sus hijos y fortalece nuestra confianza en Él. Amén."
       },
-      "action": "Realiza hoy una obra concreta de misericordia, reconciliación o servicio.",
+      "action": "Reza por quienes viven desesperanza y comparte con ellos una palabra de aliento acompañada de ayuda real.",
       "closing": "Nuestra Señora de la Merced, ruega por nosotros."
     },
     {
       "day": 7,
       "theme": "Servicio",
       "title": "Poner la fe al servicio de los demás",
-      "life": {
-        "title": "Conozcamos su historia",
-        "text": "La devoción a Nuestra Señora de la Merced nació vinculada al servicio de quienes sufrían cautiverio y se extendió por América con la misión evangelizadora de la Orden de la Merced."
-      },
-      "learning": {
-        "title": "¿Qué podemos aprender?",
-        "text": "María nos conduce hacia Jesucristo y nos invita a responder al sufrimiento con misericordia, servicio y esperanza."
-      },
+      "life": "La iconografía tradicional presenta a María con hábito blanco y, en algunas representaciones, con escapulario y cadenas o grilletes. Estos signos recuerdan el carisma de la Orden y la liberación de los cautivos. En muchas imágenes aparece también el Niño Jesús, señal de que toda esperanza cristiana procede de Cristo.",
+      "learning": "Los símbolos de la Merced recuerdan que la libertad es un don y una tarea. Estamos llamados a combatir las formas de esclavitud y exclusión que hieren a las personas.",
       "virtue": "Servicio",
       "reflection": "¿Qué puedo hacer hoy por alguien que atraviesa una dificultad?",
       "intention": {
@@ -220,21 +178,15 @@
         "title": "Oración del día",
         "text": "Virgen de la Merced, haznos servidores atentos de los más necesitados. Que nuestra fe se manifieste en gestos concretos de misericordia y solidaridad. Amén."
       },
-      "action": "Realiza hoy una obra concreta de misericordia, reconciliación o servicio.",
+      "action": "Infórmate sobre una iniciativa seria de acompañamiento a personas privadas de libertad y considera cómo apoyarla.",
       "closing": "Nuestra Señora de la Merced, ruega por nosotros."
     },
     {
       "day": 8,
       "theme": "Justicia",
       "title": "Defender la dignidad humana",
-      "life": {
-        "title": "Conozcamos su historia",
-        "text": "La devoción a Nuestra Señora de la Merced nació vinculada al servicio de quienes sufrían cautiverio y se extendió por América con la misión evangelizadora de la Orden de la Merced."
-      },
-      "learning": {
-        "title": "¿Qué podemos aprender?",
-        "text": "María nos conduce hacia Jesucristo y nos invita a responder al sufrimiento con misericordia, servicio y esperanza."
-      },
+      "life": "En distintos países de América Latina, Nuestra Señora de la Merced es invocada por las personas privadas de libertad y por quienes trabajan en su acompañamiento. Esta devoción invita a mirar más allá de la condena o del encierro y a reconocer la dignidad humana, sin negar la responsabilidad ni la justicia.",
+      "learning": "La dignidad humana no desaparece por estar privado de libertad. La justicia debe ir acompañada de respeto, atención y oportunidades de reintegración.",
       "virtue": "Justicia",
       "reflection": "¿Cómo puedo respetar y defender la dignidad de cada persona?",
       "intention": {
@@ -245,21 +197,15 @@
         "title": "Oración del día",
         "text": "Madre liberadora, ayúdanos a defender la dignidad de toda persona. Que nunca permanezcamos indiferentes ante la injusticia, la exclusión o cualquier forma de esclavitud. Amén."
       },
-      "action": "Realiza hoy una obra concreta de misericordia, reconciliación o servicio.",
+      "action": "Evita hoy una expresión que reduzca a alguien a su error o condición; reconoce su dignidad y responsabilidad.",
       "closing": "Nuestra Señora de la Merced, ruega por nosotros."
     },
     {
       "day": 9,
       "theme": "Entrega",
       "title": "Caminar hacia Cristo, verdadera libertad",
-      "life": {
-        "title": "Conozcamos su historia",
-        "text": "La devoción a Nuestra Señora de la Merced nació vinculada al servicio de quienes sufrían cautiverio y se extendió por América con la misión evangelizadora de la Orden de la Merced."
-      },
-      "learning": {
-        "title": "¿Qué podemos aprender?",
-        "text": "María nos conduce hacia Jesucristo y nos invita a responder al sufrimiento con misericordia, servicio y esperanza."
-      },
+      "life": "Al concluir la novena recordamos que Cristo es la fuente de la verdadera libertad. La Virgen de la Merced nos invita a acercarnos a quienes sufren cautiverio, abandono o exclusión, y a comprometernos con la misericordia, la justicia y la dignidad de cada persona.",
+      "learning": "María nos lleva a Cristo Redentor. La verdadera devoción se convierte en compromiso con quienes sufren y en defensa de la dignidad humana.",
       "virtue": "Entrega",
       "reflection": "¿Qué compromiso quiero asumir después de esta novena?",
       "intention": {
@@ -270,23 +216,26 @@
         "title": "Oración del día",
         "text": "Nuestra Señora de la Merced, llévanos hacia Jesucristo, verdadera fuente de libertad. Que después de esta novena permanezcamos disponibles para amar, servir y perdonar. Amén."
       },
-      "action": "Realiza hoy una obra concreta de misericordia, reconciliación o servicio.",
+      "action": "Elige una acción concreta en favor de la justicia, la reintegración o la ayuda a quienes sufren exclusión.",
       "closing": "Nuestra Señora de la Merced, ruega por nosotros."
     }
   ],
   "metadata": {
-    "version": "1.0",
+    "version": "1.1",
     "language": "es",
     "author": "Amigos del Cielo",
     "license": "CC BY-NC-SA 4.0",
-    "updated": "2026-09-28"
+    "updated": "2026-12-24"
   },
   "sources": [
     "San Juan Pablo II, Discurso a la Orden de la Bienaventurada Virgen María de la Merced, 23 de mayo de 1980.",
     "San Juan Pablo II, Discurso al Capítulo general de la Orden de la Merced, 25 de mayo de 1998.",
     "Francisco, Mensaje con motivo del 800.º aniversario de la Orden de la Santísima Virgen María de la Merced, 17 de enero de 2018.",
     "León XIV, Discurso a los obispos del Perú en visita ad Limina Apostolorum, 30 de enero de 2026.",
-    "Conferencia Episcopal Peruana, Solemnidad de Nuestra Señora de la Merced, 24 de septiembre."
+    "Conferencia Episcopal Peruana, Solemnidad de Nuestra Señora de la Merced, 24 de septiembre.",
+    "Vatican News, Mensaje de Mons. Romero en el día de Nuestra Señora de la Merced, 25 de septiembre de 2018: https://www.vaticannews.va/es/iglesia/news/2018-09/devocion-mariana-el-salvador-mons-romero-virgen-la-merced.html",
+    "Museo Colonial de Colombia, Nuestra Señora de las Mercedes: https://www.museocolonial.gov.co/colecciones/piezas-del-mes/Paginas/Nuestra-Se%C3%B1ora-de-las-Mercede.aspx",
+    "Catedral de Sevilla, La Virgen de la Merced: una historia de fe y libertad, 24 de septiembre de 2026: https://www.catedraldesevilla.es/la-virgen-de-la-merced-una-historia-de-fe-y-libertad-presente-en-la-catedral-de-sevilla/"
   ],
   "status": "published",
   "category": "María"
