@@ -39,6 +39,7 @@ test("las celebraciones abren una novena solo cuando el contenido tiene una disp
 test("Biblioteca presenta la celebración del día desde cualquier categoría y muestra su ámbito", async ({ page }) => {
     await page.clock.install({ time: new Date("2026-12-25T12:00:00") });
     await page.goto("/?ruta=biblioteca");
+    await page.clock.setFixedTime(new Date("2026-12-25T12:00:00"));
     await page.evaluate(() => {
         state.configuracion.region = "CO";
         state.catalogo = [
@@ -75,6 +76,10 @@ test("Biblioteca presenta la celebración del día desde cualquier categoría y 
                 }]
             }
         ];
+        const celebraciones = obtenerCelebracionesDelDia(state.catalogo, new Date(), "CO");
+        if (!celebraciones.some(evento => evento.name === "Solemnidad de prueba")) {
+            throw new Error("La fixture no produjo la celebración territorial esperada.");
+        }
         document.getElementById("view").innerHTML = renderBiblioteca();
     });
     const card = page.locator(".library-today-card");
