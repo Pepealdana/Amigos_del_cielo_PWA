@@ -240,7 +240,15 @@
       "reflection": "¿Qué espacio real estoy dando a la oración en mi vida?",
       "intention": "Por quienes necesitan recuperar una vida de oración y por quienes buscan a Dios.",
       "prayer": "Santa María del Carmen, enséñanos a buscar a Dios con un corazón sincero. Ayúdanos a encontrar momentos de silencio y oración en medio de nuestras ocupaciones, para que Cristo sea el centro de nuestra vida. Amén.",
-      "action": "Reserva hoy un momento concreto de silencio para orar sin distracciones."
+      "action": "Reserva hoy un momento concreto de silencio para orar sin distracciones.",
+      "life": {
+        "title": "Conozcamos su historia",
+        "text": "El Monte Carmelo, en Tierra Santa, está unido a la memoria bíblica del profeta Elías. Desde antiguo, la montaña fue asociada a la búsqueda de Dios y a la vida de oración, elementos que más tarde inspiraron la espiritualidad carmelitana."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "Buscar a Dios requiere espacios de silencio y oración. La vida interior se fortalece cuando reservamos tiempo para escuchar la Palabra y examinar nuestras decisiones."
+      }
     },
     {
       "day": 2,
@@ -254,7 +262,15 @@
       "reflection": "¿Escucho realmente la Palabra de Dios o solo la leo de manera apresurada?",
       "intention": "Por quienes necesitan discernir decisiones y aprender a escuchar antes de actuar.",
       "prayer": "Santa María del Carmen, mujer que escucha, enséñanos a guardar la Palabra de Dios en el corazón. Que aprendamos a meditarla y llevarla a nuestras decisiones cotidianas. Amén.",
-      "action": "Lee hoy un pasaje breve del Evangelio y quédate unos minutos en silencio después de leerlo."
+      "action": "Lee hoy un pasaje breve del Evangelio y quédate unos minutos en silencio después de leerlo.",
+      "life": {
+        "title": "Conozcamos su historia",
+        "text": "A finales del siglo XII y comienzos del XIII, algunos ermitaños cristianos se establecieron en el Monte Carmelo para vivir en oración y penitencia. De esa experiencia nació una comunidad que recibió una regla de vida y se desarrolló como familia religiosa."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La comunidad cristiana se construye con oración, fraternidad y servicio. La vida contemplativa no es indiferencia ante el mundo, sino una fuente de amor y entrega."
+      }
     },
     {
       "day": 3,
@@ -268,7 +284,15 @@
       "reflection": "¿Qué llamada buena estoy evitando por miedo o inseguridad?",
       "intention": "Por quienes buscan discernir su vocación, trabajo, familia o servicio.",
       "prayer": "Santa María del Carmen, ayúdanos a responder a Dios con confianza. Danos libertad para decir sí al bien y prudencia para discernir aquello que realmente corresponde a nuestra vocación. Amén.",
-      "action": "Presenta a Dios una decisión pendiente y busca hoy consejo prudente si lo necesitas."
+      "action": "Presenta a Dios una decisión pendiente y busca hoy consejo prudente si lo necesitas.",
+      "life": {
+        "title": "Conozcamos su historia",
+        "text": "La tradición carmelitana contempla a María como patrona y modelo de escucha y contemplación. El título de Nuestra Señora del Carmen expresa esa relación espiritual entre la comunidad carmelita y la Madre de Jesús."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "María enseña a escuchar y guardar la Palabra. Su ejemplo nos anima a contemplar a Cristo y a responder con disponibilidad a la voluntad de Dios."
+      }
     },
     {
       "day": 4,
@@ -282,7 +306,15 @@
       "reflection": "¿Qué enseñanza de Jesús necesito llevar hoy a la práctica?",
       "intention": "Por quienes desean renovar su vida cristiana y por nuestras familias.",
       "prayer": "Santa María del Carmen, llévanos siempre hacia Jesús. Que aprendamos de ti a escuchar su palabra y ponerla en práctica, especialmente cuando amar y servir nos resulte difícil. Amén.",
-      "action": "Elige hoy una enseñanza concreta de Jesús y conviértela en una acción."
+      "action": "Elige hoy una enseñanza concreta de Jesús y conviértela en una acción.",
+      "life": {
+        "title": "Conozcamos su historia",
+        "text": "Con la expansión de la Orden del Carmen por Europa, la devoción mariana se extendió a distintos pueblos. La oración, la vida interior y el servicio fraterno se convirtieron en rasgos importantes de esta espiritualidad."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La fe se transmite cuando la oración se convierte en caridad. La espiritualidad no se limita a prácticas personales: también transforma nuestra manera de tratar a los demás."
+      }
     },
     {
       "day": 5,
@@ -296,7 +328,15 @@
       "reflection": "¿Qué camino de mi vida necesita hoy más confianza y prudencia?",
       "intention": "Por conductores, transportadores, viajeros, marineros, pescadores y todos quienes trabajan en caminos y ríos.",
       "prayer": "Santa María del Carmen, acompaña a quienes recorren caminos y aguas. Pide para ellos prudencia, responsabilidad y protección. Que nunca olvidemos que cuidar la vida también es una forma de honrar a Dios. Amén.",
-      "action": "Antes de un desplazamiento, realiza una breve oración y comprométete a conducir o viajar con prudencia."
+      "action": "Antes de un desplazamiento, realiza una breve oración y comprométete a conducir o viajar con prudencia.",
+      "life": {
+        "title": "Conozcamos su historia",
+        "text": "El escapulario del Carmen se difundió como signo de pertenencia y devoción mariana. La Iglesia lo entiende como un sacramental que recuerda el compromiso de vivir como discípulos de Cristo, no como un objeto mágico ni una garantía automática de salvación."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "Los signos religiosos tienen sentido cuando expresan una vida coherente. El escapulario recuerda un compromiso de seguimiento de Cristo y de servicio, no una protección automática."
+      }
     },
     {
       "day": 6,
@@ -310,7 +350,15 @@
       "reflection": "¿Mi devoción exterior corresponde a una vida interior coherente?",
       "intention": "Por todos los devotos del Carmen, para que vivan su fe con coherencia y caridad.",
       "prayer": "Santa María del Carmen, ayúdanos a comprender el sentido verdadero de los signos de nuestra fe. Que el escapulario y toda expresión de devoción nos recuerden el compromiso de vivir como discípulos de Cristo y servir a los demás. Amén.",
-      "action": "Realiza hoy una obra de caridad que exprese de manera concreta tu fe."
+      "action": "Realiza hoy una obra de caridad que exprese de manera concreta tu fe.",
+      "life": {
+        "title": "Conozcamos su historia",
+        "text": "La fiesta de Nuestra Señora del Carmen se celebra el 16 de julio. A lo largo del tiempo, la devoción se arraigó en comunidades de marineros, pescadores, viajeros y trabajadores de caminos y ríos que encomiendan a Dios sus labores y desplazamientos."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "Encomendar los viajes a Dios debe ir unido a la responsabilidad. Conducir con prudencia, cuidar la vida y respetar a los demás también son actos de fe."
+      }
     },
     {
       "day": 7,
@@ -324,7 +372,15 @@
       "reflection": "¿Sé permanecer cerca de quien sufre aunque no pueda solucionar su problema?",
       "intention": "Por enfermos, personas en duelo y quienes atraviesan sufrimientos prolongados.",
       "prayer": "Santa María del Carmen, que permaneciste junto a la cruz, acompaña a quienes sufren. Enséñanos a estar presentes con respeto y compasión, sin ofrecer respuestas fáciles ni abandonar al que necesita compañía. Amén.",
-      "action": "Acompaña hoy a una persona que esté enferma, sola o atravesando un duelo."
+      "action": "Acompaña hoy a una persona que esté enferma, sola o atravesando un duelo.",
+      "life": {
+        "title": "Conozcamos su historia",
+        "text": "En Colombia, la Virgen del Carmen tiene una presencia muy extendida en pueblos y ciudades. La Conferencia Episcopal ha documentado celebraciones en mares, ríos y carreteras, con oraciones por conductores, transportadores, pescadores, marineros y familias."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La devoción popular puede fortalecer la identidad de una comunidad. Su fruto más importante es el cuidado mutuo, la solidaridad y la oración compartida."
+      }
     },
     {
       "day": 8,
@@ -338,7 +394,15 @@
       "reflection": "¿Qué puedo hacer para fortalecer la unidad de mi comunidad?",
       "intention": "Por nuestras parroquias, comunidades, familias y grupos de servicio.",
       "prayer": "Santa María del Carmen, reunida con los discípulos en oración, enséñanos a construir comunidad. Líbranos de la indiferencia y ayúdanos a servir con humildad, paciencia y alegría. Amén.",
-      "action": "Haz hoy algo concreto para fortalecer la unidad de tu familia o comunidad."
+      "action": "Haz hoy algo concreto para fortalecer la unidad de tu familia o comunidad.",
+      "life": {
+        "title": "Conozcamos su historia",
+        "text": "San Juan Pablo II explicó que el escapulario expresa una relación filial con María y el compromiso de orientar la vida según su ejemplo y al servicio de los hermanos. Su sentido se vive en coherencia con la fe y la vida cristiana."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La relación filial con María debe conducir a imitar sus virtudes. La verdadera devoción se reconoce en la fidelidad a Cristo y en el amor al prójimo."
+      }
     },
     {
       "day": 9,
@@ -352,15 +416,23 @@
       "reflection": "¿Qué compromiso de oración y servicio quiero mantener después de esta novena?",
       "intention": "Por todas nuestras intenciones y para que María nos ayude a permanecer cerca de Cristo.",
       "prayer": "Santa María del Carmen, Madre y modelo de vida cristiana, acompáñanos después de estos nueve días. Llévanos siempre hacia Jesucristo y ayúdanos a perseverar en la oración, el servicio y la caridad. Amén.",
-      "action": "Escribe un compromiso concreto de oración o servicio para continuar después de la novena."
+      "action": "Escribe un compromiso concreto de oración o servicio para continuar después de la novena.",
+      "life": {
+        "title": "Conozcamos su historia",
+        "text": "La espiritualidad del Carmen invita a buscar a Dios en la oración y a servir con caridad. María acompaña el camino de los fieles, pero siempre los conduce a Jesucristo, centro de la vida cristiana."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "Perseverar en el camino cristiano significa unir oración y servicio. María nos acompaña para que permanezcamos cerca de Jesús y vivamos con caridad."
+      }
     }
   ],
   "metadata": {
-    "version": "1.0.0",
+    "version": "1.1",
     "language": "es",
     "author": "Amigos del Cielo",
     "license": "CC BY-NC-SA 4.0",
-    "updated": "2026-09-24",
+    "updated": "2026-12-24",
     "textNote": "Las reflexiones, oraciones, intenciones y compromisos son textos originales de Amigos del Cielo. La información histórica y devocional se fundamenta en fuentes oficiales de la Iglesia. No se reproducen literalmente novenas externas."
   },
   "calendarEvents": [
