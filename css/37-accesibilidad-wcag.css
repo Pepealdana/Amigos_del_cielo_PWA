@@ -126,3 +126,16 @@ html[data-theme="dark"] #view .calendar-agenda {
 #view .btn-secondary[data-action="open-novena"] {
   color: #263d55 !important;
 }
+
+
+/* B4: refuerzo final de contraste AA para texto pequeño y botones secundarios. */
+#view .library-new .library-upcoming-item .library-upcoming-feast,
+#view .library-new .library-upcoming-feast {
+  color: #465b70 !important;
+}
+#view .btn-secondary,
+#view .library-new .btn-secondary,
+#view .library-new a.btn-secondary,
+#view .library-new button.btn-secondary {
+  color: #1e3852 !important;
+}
