@@ -38,5 +38,5 @@ test("San Óscar Romero presenta etapas históricas e intenciones diferenciadas"
     expect(novena.days).toHaveLength(9);
     expect(uniqueDailyTexts(novena.days, day => day.life?.text).size).toBe(9);
     expect(uniqueDailyTexts(novena.days, day => day.intention?.text).size).toBe(9);
-    expect(novena.sources.some(source => /causesanti\.va/.test(source?.url || ""))).toBe(true);
+    expect(novena.sources.some(source => /vatican\.va/.test(source?.url || ""))).toBe(true);
 });
