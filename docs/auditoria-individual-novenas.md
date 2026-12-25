@@ -207,3 +207,49 @@ Lote revisado sobre los archivos JSON de `main` después de la integración del 
 - [ ] Pruebas de renderizado, lectura móvil y funcionamiento sin conexión del lote integrado.
 
 El lote queda registrado como **revisión editorial realizada con una corrección de fuente**, no como aprobación doctrinal final de las diez novenas.
+
+
+## Quinta pasada estructural y revisión editorial: contenidos 61–70
+
+Se revisaron individualmente los contenidos 61 a 70, comprobando nueve jornadas, campos de formación, progresión temática, citas bíblicas, afirmaciones históricas y trazabilidad de las fuentes.
+
+| N.º | Contenido | Resultado de la revisión |
+|---:|---|---|
+| 61 | San Pedro Apóstol | Nueve jornadas completas. La primacía de Pedro debe expresarse en continuidad con los Evangelios y la tradición de la Iglesia, sin confundir textos bíblicos con formulaciones devocionales. Fuentes vaticanas y litúrgicas pertinentes. |
+| 62 | San Pablo Apóstol | Nueve jornadas completas. Buen respaldo de la cronología general y de la conversión mediante catequesis de Benedicto XVI y Francisco. Mantener diferenciados los datos de Hechos, las cartas paulinas y la tradición sobre su martirio. |
+| 63 | Santiago Apóstol | Nueve jornadas completas. La ejecución por Herodes Agripa I está respaldada por Hechos 12,2. La tradición de Compostela debe diferenciarse de los datos neotestamentarios. |
+| 64 | San Juan Diego | Nueve jornadas completas. Se distingue la tradición guadalupana y el *Nican Mopohua* de los datos biográficos y de canonización. Mantener la atribución de las palabras bíblicas a Mateo, no al santo. |
+| 65 | San José Sánchez del Río | Nueve jornadas completas. La historia se sitúa en el contexto de la persecución religiosa mexicana. La expresión «¡Viva Cristo Rey!» se identifica como palabras tradicionalmente atribuidas y no como consigna política. Hay una URL repetida en la lista de fuentes con dos títulos; conviene depurarla en una revisión posterior. |
+| 66 | San Pedro de San José de Betancur | Nueve jornadas completas. Fuentes de la Santa Sede, OFM y Dicasterio para las Causas de los Santos. Unificar la grafía del apellido en títulos y referencias (Betancur/Betancurt) según el nombre oficial de cada fuente, sin alterar citas bibliográficas. |
+| 67 | San Óscar Arnulfo Romero | Nueve jornadas completas. La cronología de beatificación y canonización está respaldada por fuentes vaticanas. La frase incluida se marca como atribuida, no como cita documental literal. |
+| 68 | Señor de los Milagros del Perú | **Corrección aplicada:** faltaban los bloques diarios de «Conozcamos…» y «¿Qué podemos aprender?» en las nueve jornadas. Se añadieron textos específicos bajo el rótulo «Conozcamos la devoción», adecuado para una advocación de Cristo y no para una biografía de santo. Se conserva la historia de Pachacamilla como tradición devocional, diferenciándola de los datos históricos. |
+| 69 | Nuestra Señora del Perpetuo Socorro | Nueve jornadas completas. El campo `sources` contiene referencias textuales sin URL ni metadatos estructurados; la lista identifica entidades y documentos, pero necesita enlaces verificables y normalización bibliográfica. No se inventaron URL. |
+| 70 | Nuestra Señora de la Dulce Espera | Nueve jornadas completas. La advocación se relaciona con la Expectación del parto y la preparación para Navidad, sin presentarla como solemnidad universal del calendario romano. El campo `sources` contiene referencias textuales sin URL ni metadatos estructurados; requiere trazabilidad documental. |
+
+### Corrección aplicada en el lote
+
+**Señor de los Milagros del Perú**
+- Se completaron los campos de formación que faltaban en los nueve días.
+- Se utilizó «Conozcamos la devoción» en lugar de «Conozcamos su vida», porque el contenido se centra en Jesucristo y en una expresión de piedad popular.
+- Los textos se vincularon con la historia de Pachacamilla, la contemplación de la cruz, la conversión, la misericordia, la reconciliación, la esperanza, el servicio y la unidad.
+- No se alteraron las oraciones ni las citas bíblicas existentes.
+
+### Pendientes documentales
+
+- **Nuestra Señora del Perpetuo Socorro:** convertir las cuatro referencias textuales existentes en registros bibliográficos verificables con URL oficial o institucional.
+- **Nuestra Señora de la Dulce Espera:** localizar y enlazar la audiencia pontificia de 2022, el Ángelus de 2024 y la referencia diocesana citada; verificar que cada documento respalde exactamente la afirmación asociada.
+- **San José Sánchez del Río:** eliminar la duplicación bibliográfica cuando se compruebe que ambas entradas remiten al mismo documento.
+- **San Pedro de San José de Betancur:** mantener una forma de nombre coherente en el contenido y respetar la grafía original de los títulos de fuente.
+
+### Resultado del lote 61–70
+
+- [x] Diez contenidos revisados individualmente.
+- [x] Nueve jornadas por contenido.
+- [x] Campos diarios de formación comprobados.
+- [x] Corrección de los dos campos formativos ausentes en las nueve jornadas del Señor de los Milagros.
+- [x] Revisión de referencias bíblicas, citas y distinción entre historia, tradición y devoción.
+- [ ] Normalización y verificación de fuentes de las advocaciones 69 y 70.
+- [ ] Depuración de duplicados bibliográficos y uniformidad de nombres.
+- [ ] Revisión doctrinal final y pruebas de renderizado, accesibilidad y funcionamiento offline.
+
+Este registro documenta una auditoría editorial con una corrección de contenido. No constituye aprobación doctrinal definitiva del lote.
