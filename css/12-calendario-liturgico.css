@@ -83,3 +83,9 @@
         padding-inline: .7rem;
     }
 }
+
+/* WCAG AA: metadatos de agenda con contraste suficiente en superficies claras. */
+#view .calendar-agenda-content > span,
+#view .calendar-agenda-category {
+    color: #52677b;
+}
