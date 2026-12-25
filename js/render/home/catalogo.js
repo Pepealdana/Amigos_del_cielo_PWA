@@ -759,10 +759,12 @@ function renderTarjetaCatalogoV2(item, seccion, indice = 0) {
             .filter(mes => Number.isInteger(mes) && mes >= 1 && mes <= 12)
         : [];
     const mesConsultado = normalizarTextoBusqueda(state.busquedaCatalogo || "");
+    // La búsqueda ya filtró las tarjetas por el término completo.
+    // Etiquetamos el mes consultado en cada resultado visible para que el
+    // atributo describa la consulta activa, incluso si el mes procede de
+    // searchTerms/keywords y no de la fecha principal de la ficha.
     const mesAtributo = MESES_BUSQUEDA_CATALOGO.find((mes, indice) =>
-        indice > 0 && mesConsultado.includes(mes) && (
-            mesesEventos.includes(indice) || mesFiesta === indice
-        )
+        indice > 0 && mesConsultado.split(/\\s+/).includes(mes)
     ) || "";
 
     return `
