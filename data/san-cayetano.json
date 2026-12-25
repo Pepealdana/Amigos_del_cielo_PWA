@@ -242,12 +242,12 @@
       "theme": "Los comienzos",
       "title": "Una vocación nacida en tiempos difíciles",
       "life": {
-        "title": "Conozcamos su vida",
-        "text": "Cayetano nació en Vicenza en 1480, estudió derecho y recibió formación teológica. Su camino lo llevó hacia el sacerdocio y el servicio a la Iglesia."
+        "title": "Conozcamos su historia",
+        "text": "Cayetano de Thiene nació en Vicenza en 1480, en una familia noble. Recibió formación en derecho civil y canónico y desarrolló una sólida preparación intelectual. Su juventud estuvo marcada por el estudio y por una búsqueda espiritual que fue orientando sus capacidades hacia el servicio de la Iglesia."
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
-        "text": "Dios puede orientar nuestros talentos y nuestra formación hacia el servicio de los demás."
+        "text": "La formación y los talentos adquieren un sentido más profundo cuando se ponen al servicio de los demás. Podemos preguntarnos cómo utilizar lo que sabemos para aliviar una necesidad real."
       },
       "virtue": "Vocación",
       "reflection": "¿Cómo puedo poner mis capacidades al servicio de algo que vaya más allá de mi propio beneficio?",
@@ -266,12 +266,12 @@
       "theme": "La renovación interior",
       "title": "Cambiar desde el corazón",
       "life": {
-        "title": "Conozcamos su vida",
-        "text": "Cayetano buscó una renovación profunda de la vida cristiana y sacerdotal. Juan Pablo II destacó su deseo de reformar primero al hombre interior para vivir mejor el ministerio."
+        "title": "Conozcamos su historia",
+        "text": "Después de sus estudios, Cayetano se trasladó a Roma y trabajó en la Curia pontificia. En ese ambiente conoció de cerca las necesidades de la Iglesia de su tiempo y fue creciendo en él el deseo de una renovación que comenzara por la vida interior y se expresara en un ministerio más fiel al Evangelio."
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
-        "text": "Los cambios duraderos comienzan cuando revisamos sinceramente nuestra propia vida."
+        "text": "La renovación de una comunidad comienza por la coherencia personal. Antes de exigir cambios a otros, conviene revisar nuestras motivaciones, hábitos y responsabilidades."
       },
       "virtue": "Conversión",
       "reflection": "¿Qué aspecto de mi vida necesita una renovación sincera?",
@@ -290,12 +290,12 @@
       "theme": "La pobreza evangélica",
       "title": "Soltar seguridades para confiar en Dios",
       "life": {
-        "title": "Conozcamos su vida",
-        "text": "Cayetano y sus compañeros renunciaron a bienes y seguridades para vivir con un espíritu de pobreza evangélica y sostener su misión mediante el ministerio y las limosnas de los fieles."
+        "title": "Conozcamos su historia",
+        "text": "Cayetano fue ordenado sacerdote y asumió una vida de oración, pobreza y servicio. Su decisión no consistió en despreciar la formación o el trabajo, sino en poner sus capacidades al servicio de una vida sacerdotal más sencilla y cercana a las necesidades espirituales de las personas."
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
-        "text": "La confianza en Dios no elimina la responsabilidad, pero puede liberarnos de convertir las seguridades materiales en el centro de nuestra vida."
+        "text": "La vida espiritual no está separada de la vida cotidiana. La oración puede orientar nuestras decisiones y ayudarnos a actuar con mayor justicia, paciencia y generosidad."
       },
       "virtue": "Confianza",
       "reflection": "¿Qué seguridad material o preocupación ocupa demasiado espacio en mi corazón?",
@@ -314,12 +314,12 @@
       "theme": "Los Teatinos",
       "title": "Una comunidad para servir",
       "life": {
-        "title": "Conozcamos su vida",
-        "text": "En 1524 Cayetano fundó con Juan Pedro Carafa y otros compañeros los Clérigos Regulares, conocidos como Teatinos. La comunidad buscaba vivir la oración, la pobreza, la vida común y el ministerio."
+        "title": "Conozcamos su historia",
+        "text": "El 14 de septiembre de 1524, Cayetano y sus compañeros recibieron la aprobación para la nueva comunidad de Clérigos Regulares. Entre sus colaboradores estaba Juan Pedro Carafa, futuro papa Pablo IV. La comunidad sería conocida como Teatinos y buscaba renovar la vida clerical mediante oración, vida común y ministerio."
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
-        "text": "Una misión sostenida en comunidad puede ayudar a perseverar y a servir mejor."
+        "text": "Las misiones duraderas necesitan comunidad, reglas claras y colaboración. Trabajar con otros permite sostener el servicio más allá de las capacidades individuales."
       },
       "virtue": "Fraternidad",
       "reflection": "¿Cómo puedo contribuir a que mi familia, comunidad o grupo sea un espacio de servicio y apoyo?",
@@ -338,12 +338,12 @@
       "theme": "La caridad",
       "title": "Acercarse a quien necesita ayuda",
       "life": {
-        "title": "Conozcamos su vida",
-        "text": "Cayetano sirvió a pobres, enfermos y personas abandonadas. Su obra no se limitó a predicar: estuvo acompañada por acciones concretas de misericordia."
+        "title": "Conozcamos su historia",
+        "text": "En Roma, Cayetano se dedicó a la atención de enfermos y personas pobres. Participó en iniciativas de asistencia y promovió una caridad organizada, consciente de que la renovación espiritual debía reflejarse en obras concretas y en el cuidado de quienes quedaban al margen."
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
-        "text": "La caridad cristiana se vuelve visible cuando respondemos de manera concreta ante una necesidad."
+        "text": "La caridad no es solo un sentimiento: se organiza, reconoce necesidades y busca respuestas concretas. Ayudar exige escuchar a la persona y respetar su dignidad."
       },
       "virtue": "Caridad",
       "reflection": "¿Qué necesidad cercana estoy viendo pero todavía no he atendido?",
@@ -362,12 +362,12 @@
       "theme": "El trabajo y el pan",
       "title": "Pedir trabajo también es pedir dignidad",
       "life": {
-        "title": "Conozcamos su vida",
-        "text": "La devoción popular a San Cayetano se relacionó especialmente en Argentina con el pan y el trabajo. El papa Francisco ha explicado que pedir trabajo significa también pedir la dignidad que permite llevar el sustento al hogar."
+        "title": "Conozcamos su historia",
+        "text": "Las circunstancias políticas y religiosas de Italia llevaron a Cayetano a trasladarse a Venecia y después a Nápoles. En cada lugar continuó su trabajo pastoral, la formación de los fieles y la atención a personas vulnerables. Su vida muestra una misión que se adaptaba a las necesidades concretas de cada comunidad."
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
-        "text": "El trabajo puede ser una forma de responsabilidad, dignidad y servicio, y quienes no lo encuentran necesitan acompañamiento y solidaridad."
+        "text": "El servicio debe adaptarse a las personas y a sus circunstancias. No siempre podemos resolverlo todo, pero sí podemos aprender a responder de manera concreta y responsable."
       },
       "virtue": "Dignidad",
       "reflection": "¿Cómo puedo valorar y respetar el trabajo de otras personas, especialmente el de quienes realizan labores poco reconocidas?",
@@ -386,12 +386,12 @@
       "theme": "La Providencia",
       "title": "Confiar sin dejar de actuar",
       "life": {
-        "title": "Conozcamos su vida",
-        "text": "La espiritualidad de Cayetano estuvo marcada por la confianza en la Providencia. Su vida muestra una confianza activa: oración, trabajo pastoral, pobreza y servicio a los necesitados."
+        "title": "Conozcamos su historia",
+        "text": "En Nápoles, Cayetano se distinguió por su confianza en la Providencia y por su compromiso con los pobres. La tradición de pedir su intercesión por el pan y el trabajo creció especialmente después de su muerte, vinculando su memoria con la dignidad de quienes buscan un sustento para sus familias."
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
-        "text": "Confiar en Dios no significa permanecer pasivos; significa actuar con responsabilidad sin permitir que el miedo tenga la última palabra."
+        "text": "La confianza en la Providencia no justifica la pasividad. Pedir pan y trabajo también nos compromete a promover oportunidades, acompañar a quien busca empleo y compartir con quien carece de lo necesario."
       },
       "virtue": "Providencia",
       "reflection": "¿Qué preocupación necesito poner hoy en manos de Dios mientras hago responsablemente lo que sí puedo hacer?",
@@ -410,12 +410,12 @@
       "theme": "El servicio",
       "title": "Buscar primero el Reino de Dios",
       "life": {
-        "title": "Conozcamos su vida",
-        "text": "Cayetano evangelizó Roma, Venecia y Nápoles mediante el testimonio de su vida y las obras de misericordia. Su servicio unía oración, vida comunitaria, pobreza y atención a los pobres."
+        "title": "Conozcamos su historia",
+        "text": "En los últimos años, su salud se debilitó, pero continuó animando a sus compañeros y sosteniendo la misión de la comunidad. Murió en Nápoles el 7 de agosto de 1547. Su muerte fue recibida como la de un sacerdote que había unido oración, reforma eclesial y servicio a los necesitados."
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
-        "text": "Buscar a Dios puede expresarse en una vida que se preocupa activamente por el bien de los demás."
+        "text": "Perseverar no significa ignorar el cansancio ni los límites. También implica aceptar ayuda, cuidar la salud y continuar haciendo el bien con los medios disponibles."
       },
       "virtue": "Servicio",
       "reflection": "¿Qué puedo hacer para que mi fe se traduzca en una ayuda concreta a los demás?",
@@ -434,12 +434,12 @@
       "theme": "La perseverancia",
       "title": "Una vida entregada hasta el final",
       "life": {
-        "title": "Conozcamos su vida",
-        "text": "Cayetano murió en Nápoles el 7 de agosto de 1547. Su legado quedó unido a la renovación de la vida cristiana, la pobreza evangélica, la caridad y el servicio a los pobres y enfermos."
+        "title": "Conozcamos su historia",
+        "text": "La Iglesia canonizó a Cayetano en 1671 y celebra su memoria el 7 de agosto. Su legado quedó unido a la renovación de la vida sacerdotal, la confianza en la Providencia y la atención a los pobres. La devoción popular por el pan y el trabajo recuerda que la dignidad humana exige oportunidades y solidaridad."
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
-        "text": "La perseverancia consiste en mantener el rumbo cuando una misión vale más que las dificultades del camino."
+        "text": "La devoción a San Cayetano puede inspirar una fe que se traduzca en solidaridad. La oración por el trabajo debe ir acompañada del respeto a los trabajadores y del compromiso con la dignidad de cada familia."
       },
       "virtue": "Perseverancia",
       "reflection": "¿Qué compromiso de servicio, fe o responsabilidad quiero mantener después de terminar esta novena?",
@@ -453,5 +453,9 @@
       },
       "action": "Elige un compromiso concreto de servicio o responsabilidad que puedas mantener durante las próximas semanas."
     }
-  ]
+  ],
+  "metadata": {
+    "version": "1.1",
+    "updated": "2026-12-24"
+  }
 }
