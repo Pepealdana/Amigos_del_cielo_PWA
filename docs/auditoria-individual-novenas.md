@@ -343,3 +343,45 @@ Los diez contenidos de este lote superan el criterio de admisibilidad establecid
 - [ ] Pruebas completas de integración, accesibilidad y funcionamiento offline.
 
 Esta pasada registra una integración editorial y de catálogo. No equivale a una aprobación doctrinal definitiva ni a una verificación externa exhaustiva de todas las referencias bibliográficas.
+
+
+## Lote 88–97: auditoría e integración en catálogo
+
+**Alcance:** diez archivos JSON, noventa jornadas. Se incorporan al índice de novenas los contenidos 88–97. La inclusión editorial no equivale a declarar como histórica una novena que no tenga fuente tradicional: los textos de oración y reflexión son composiciones de Amigos del Cielo cuando no se identifica una fuente devocional publicada.
+
+| N.º | Contenido | Fiesta indicada en el archivo | Jornadas | Observación de auditoría |
+|---:|---|---|---:|---|
+| 88 | Nuestra Señora de Montserrat | 27 de abril | 9 | La Abadía de Montserrat confirma la fecha y el patronazgo de las diócesis catalanas; la tradición del hallazgo se debe seguir presentando como leyenda. |
+| 89 | Nuestra Señora del Pilar | 12 de octubre | 9 | La tradición pilarista se atribuye expresamente a la tradición local medieval, no a una comprobación histórica contemporánea. |
+| 90 | Nuestra Señora del Rocío | Lunes de Pentecostés, según evento móvil | 9 | El archivo contiene evento devocional calculado respecto de Pascua; no se fuerza una fecha fija en el campo `feast`. |
+| 91 | Nuestra Señora del Rosario de Andacollo | 26 de diciembre | 9 | Se conserva la distinción entre leyenda de origen y datos históricos/patrimoniales posteriores. |
+| 92 | Nuestra Señora del Rosario de Chiquinquirá de Maracaibo | 18 de noviembre | 9 | Debe distinguirse siempre de la advocación de Chiquinquirá venerada en Colombia. |
+| 93 | Nuestra Señora del Rosario de Las Lajas | 15 de septiembre | 9 | Se mantiene como devoción vinculada al santuario de Ipiales; verificar transcripción y localización exactas de `Tutela caelestis`. |
+| 94 | Nuestra Señora del Valle | 8 de septiembre | 9 | Se retiró una referencia a Pío XII sobre Nuestra Señora de Coromoto por no respaldar esta advocación. |
+| 95 | Nuestra Señora Reina de la Paz | 21 de noviembre | 9 | La Conferencia Episcopal de El Salvador confirma su patronazgo nacional y la celebración del 21 de noviembre. |
+| 96 | San Alberto Hurtado | 18 de agosto | 9 | Biografía, beatificación y canonización respaldadas por fuentes de la Santa Sede y jesuitas de Chile. |
+| 97 | San Alfonso María de Ligorio | 1 de agosto | 9 | Memoria litúrgica; se detecta una URL duplicada/obsoleta del sitio Vaticanstate que conviene retirar. |
+
+### Correcciones realizadas en esta rama
+
+- Se diferenciaron los nueve aprendizajes y compromisos diarios de Montserrat, Pilar, Rocío, Chiquinquirá de Maracaibo, Las Lajas, Valle y Reina de la Paz. Andacollo, San Alberto Hurtado y San Alfonso ya presentaban diferenciación en esos campos.
+- Se retiró de las fuentes de Nuestra Señora del Valle la referencia no pertinente a la coronación de Nuestra Señora de Coromoto.
+- Se añadieron los diez registros al catálogo `data/novenas.json`, que pasa de 87 a 97 entradas, sin duplicar identificadores.
+- El evento del Rocío permanece como fecha móvil vinculada a Pentecostés y no se transforma en una fecha fija.
+
+### Pendientes documentales explícitos
+
+- En varios archivos marianos las fuentes aún están en formato de texto plano sin URL directa; se debe normalizar cada referencia contra el documento exacto antes de considerar cerrada la auditoría bibliográfica.
+- En Montserrat, Rocío, Chiquinquirá de Maracaibo, Las Lajas, Valle y Reina de la Paz, el bloque `life` mantiene un resumen histórico común repetido en las nueve jornadas. Los aprendizajes y acciones ya son distintos; falta decidir si se redactarán nueve cápsulas históricas sin fragmentar artificialmente la historia.
+- Confirmar en fuentes litúrgicas locales el rango exacto de las celebraciones que aparecen como «Solemnidad local», «Fiesta» o «Memoria». La fecha devocional local no debe confundirse con un rango litúrgico universal.
+- Revisar el documento original y la referencia exacta de `Tutela caelestis`; no se afirma que el texto ya haya sido cotejado palabra por palabra.
+- El contenido se admite en el catálogo bajo el criterio editorial del proyecto, pero esta pasada no constituye una declaración de aprobación sobrenatural de apariciones ni una aprobación doctrinal definitiva de cada formulación.
+
+### Fuentes web consultadas para esta pasada
+
+- Abadía de Montserrat, festividad del 27 de abril y patronazgo: https://abadiamontserrat.cat/es/santoral/265
+- Abadía de Montserrat, relato tradicional del hallazgo y fiesta: https://abadiamontserrat.cat/es/santuari/la-mare-de-deu-de-montserrat
+- Arquidiócesis de Bogotá, tradición de Nuestra Señora del Pilar: https://www.arquibogota.org.co/centro-de-informacion/articulos/nuestra-senora-del-pilar-12-de-octubre
+- Conferencia Episcopal de El Salvador, Año Mariano Nacional y patronazgo de Nuestra Señora de la Paz: https://iglesia.org.sv/conferencia-episcopal-de-el-salvador-proclama-un-ano-mariano-nacional-que-inicia-este-21-de-noviembre-de-2026/
+- Santa Sede, biografía y canonización de San Alberto Hurtado: https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_20051023_cruchaga_sp.html
+- Santa Sede, audiencia sobre San Alfonso María de Ligorio: https://www.vatican.va/content/benedict-xvi/es/audiences/2011/documents/hf_ben-xvi_aud_20110330.html
