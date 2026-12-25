@@ -8439,5 +8439,285 @@
       "santidad"
     ],
     "interventions": []
+  },
+  {
+    "id": "san-jeronimo",
+    "slug": "san-jeronimo",
+    "name": "San Jerónimo",
+    "title": "Presbítero y Doctor de la Iglesia",
+    "subtitle": "Traductor de la Biblia al latín",
+    "category": "Santos",
+    "featured": false,
+    "image": "assets/images/santos/san_jeronimo.webp",
+    "file": "data/san-jeronimo.json",
+    "description": "Sacerdote, estudioso de las Escrituras y traductor de la Biblia al latín. Su vida estuvo marcada por la búsqueda intelectual, la conversión, la vida ascética y el servicio a la Palabra.",
+    "feast": {
+      "day": 30,
+      "month": 9,
+      "text": "30 de septiembre",
+      "movable": false,
+      "liturgicalRank": "Memoria"
+    },
+    "status": "published",
+    "search": [
+      "san jerónimo",
+      "presbítero y doctor de la iglesia",
+      "santo",
+      "santidad",
+      "novena"
+    ],
+    "interventions": []
+  },
+  {
+    "id": "san-john-henry-newman",
+    "slug": "san-john-henry-newman",
+    "name": "San John Henry Newman",
+    "title": "Presbítero y Doctor de la Iglesia",
+    "subtitle": "Converso y fundador del Oratorio de San Felipe Neri en Inglaterra",
+    "category": "Santos",
+    "featured": false,
+    "image": "assets/images/santos/san_john_henry_newman.webp",
+    "file": "data/san-john-henry-newman.json",
+    "description": "Teólogo, sacerdote y cardenal inglés. Su camino intelectual y espiritual lo llevó del anglicanismo a la Iglesia católica. Fue proclamado Doctor de la Iglesia y su memoria fue inscrita en el Calendario Romano General.",
+    "feast": {
+      "day": 9,
+      "month": 10,
+      "text": "9 de octubre",
+      "movable": false,
+      "liturgicalRank": "Memoria facultativa"
+    },
+    "status": "published",
+    "search": [
+      "san john henry newman",
+      "presbítero y doctor de la iglesia",
+      "santo",
+      "santidad",
+      "novena"
+    ],
+    "interventions": []
+  },
+  {
+    "id": "san-jose-gabriel-del-rosario-brochero",
+    "slug": "san-jose-gabriel-del-rosario-brochero",
+    "name": "San José Gabriel del Rosario Brochero",
+    "title": "El Cura Brochero",
+    "subtitle": "Sacerdote argentino, misionero de las sierras y servidor de los más necesitados",
+    "category": "Santos",
+    "featured": false,
+    "image": "assets/images/santos/san_jose_gabriel_del_rosario_brochero.webp",
+    "file": "data/san-jose-gabriel-del-rosario-brochero.json",
+    "description": "Sacerdote diocesano argentino que recorrió incansablemente las sierras de Córdoba para anunciar el Evangelio, acercar a las personas a los Ejercicios Espirituales y servir especialmente a los pobres y enfermos.",
+    "feast": {
+      "day": 16,
+      "month": 3,
+      "text": "16 de marzo",
+      "liturgicalRank": "Memoria",
+      "movable": false,
+      "note": "La fiesta litúrgica de San José Gabriel del Rosario Brochero se celebra el 16 de marzo."
+    },
+    "status": "published",
+    "search": [
+      "san josé gabriel del rosario brochero",
+      "el cura brochero",
+      "santo",
+      "santidad",
+      "novena"
+    ],
+    "interventions": []
+  },
+  {
+    "id": "san-juan-macias",
+    "slug": "san-juan-macias",
+    "name": "San Juan Macías",
+    "title": "Padre de los pobres",
+    "subtitle": "Religioso dominico, servidor de los pobres y hombre de oración",
+    "category": "Santos",
+    "featured": false,
+    "image": "assets/images/santos/san_juan_macias.webp",
+    "file": "data/san-juan-macias.json",
+    "description": "San Juan Macías fue un religioso dominico español que llegó al Perú como emigrante y dedicó su vida a la oración, la caridad y el servicio de los pobres. Durante más de veinte años fue portero del convento de la Magdalena en Lima, desde donde atendió a personas necesitadas y unió la contemplación con una caridad concreta.",
+    "feast": {
+      "day": 16,
+      "month": 9,
+      "text": "16 de septiembre",
+      "liturgicalRank": "Memoria",
+      "movable": false,
+      "note": "En el Perú y en la tradición dominicana su celebración litúrgica se conmemora el 18 de septiembre."
+    },
+    "status": "published",
+    "search": [
+      "san juan macías",
+      "padre de los pobres",
+      "santo",
+      "santidad",
+      "novena"
+    ],
+    "interventions": []
+  },
+  {
+    "id": "san-juan-maria-vianney",
+    "slug": "san-juan-maria-vianney",
+    "name": "San Juan María Vianney",
+    "title": "Presbítero",
+    "subtitle": "Cura de Ars y patrono de los párrocos",
+    "category": "Santos",
+    "featured": false,
+    "image": "assets/images/santos/san_juan_maria_vianey.webp",
+    "file": "data/san-juan-maria-vianney.json",
+    "description": "Sacerdote francés conocido como el Cura de Ars. Su ministerio estuvo centrado en la oración, la predicación, la reconciliación y el acompañamiento de las personas.",
+    "feast": {
+      "day": 4,
+      "month": 8,
+      "text": "4 de agosto",
+      "movable": false,
+      "liturgicalRank": "Memoria"
+    },
+    "status": "published",
+    "search": [
+      "san juan maría vianney",
+      "presbítero",
+      "santo",
+      "santidad",
+      "novena"
+    ],
+    "interventions": []
+  },
+  {
+    "id": "san-nicolas-de-tolentino",
+    "slug": "san-nicolas-de-tolentino",
+    "name": "San Nicolás de Tolentino",
+    "title": "Presbítero de la Orden de San Agustín",
+    "subtitle": "Patrono de las almas del purgatorio",
+    "category": "Santos",
+    "featured": false,
+    "image": "assets/images/santos/san_nicolas_de_tolentino.webp",
+    "file": "data/san-nicolas-de-tolentino.json",
+    "description": "Religioso agustino, predicador y confesor, recordado por su vida de oración, su dedicación a los enfermos y pobres y su atención espiritual a quienes sufrían.",
+    "feast": {
+      "day": 10,
+      "month": 9,
+      "text": "10 de septiembre",
+      "movable": false,
+      "liturgicalRank": "Memoria"
+    },
+    "status": "published",
+    "search": [
+      "san nicolás de tolentino",
+      "presbítero de la orden de san agustín",
+      "santo",
+      "santidad",
+      "novena"
+    ],
+    "interventions": []
+  },
+  {
+    "id": "santa-carmen-rendiles",
+    "slug": "santa-carmen-rendiles",
+    "name": "Santa Carmen Rendiles Martínez",
+    "title": "Santa Carmen Rendiles Martínez",
+    "subtitle": "Religiosa venezolana, fundadora de las Siervas de Jesús y servidora de la Eucaristía y de los sacerdotes",
+    "category": "Santos",
+    "featured": false,
+    "image": "assets/images/santos/santa_carmen_rendiles_martinez.webp",
+    "file": "data/santa-carmen-rendiles-martinez.json",
+    "description": "Santa Carmen Rendiles Martínez nació en Caracas en 1903. Ingresó en 1927 en las Siervas de Jesús del Santísimo Sacramento y vivió profundamente su carisma eucarístico y de servicio a los sacerdotes. Cuando las religiosas de Venezuela y Colombia decidieron permanecer como congregación religiosa, participó en la creación de las Siervas de Jesús, de las que fue superiora general. La congregación creció en parroquias y seminarios, catequesis, educación, atención a los más necesitados y elaboración de ornamentos para el servicio sacerdotal. Tras un accidente en 1974, continuó trabajando y visitando las casas de la congregación pese a sus limitaciones físicas. Murió en Caracas el 9 de mayo de 1977 y fue canonizada por el papa León XIV el 19 de octubre de 2025.",
+    "feast": {
+      "day": 9,
+      "month": 5,
+      "text": "9 de mayo",
+      "liturgicalRank": "Memoria",
+      "movable": false,
+      "note": "La Iglesia celebra a Santa Carmen Rendiles Martínez el 9 de mayo."
+    },
+    "status": "published",
+    "search": [
+      "santa carmen rendiles martínez",
+      "santa carmen rendiles martínez",
+      "santo",
+      "santidad",
+      "novena"
+    ],
+    "interventions": []
+  },
+  {
+    "id": "santa-maria-la-antigua",
+    "slug": "santa-maria-la-antigua",
+    "name": "Santa María la Antigua",
+    "title": "Santa María la Antigua",
+    "subtitle": "Patrona de Panamá y Madre del pueblo panameño",
+    "category": "María",
+    "featured": false,
+    "image": "assets/images/santos/santa_maria_la_antigua.webp",
+    "file": "data/santa-maria-la-antigua.json",
+    "description": "Santa María la Antigua es la advocación mariana que dio nombre a la primera diócesis establecida en tierra firme del continente americano y es venerada como Patrona de Panamá.",
+    "feast": {
+      "day": 9,
+      "month": 9,
+      "text": "9 de septiembre",
+      "movable": false,
+      "note": "La fiesta de Santa María la Antigua se celebra el 9 de septiembre; es Patrona de Panamá."
+    },
+    "status": "published",
+    "search": [
+      "santa maría la antigua",
+      "santo",
+      "santidad",
+      "novena"
+    ],
+    "interventions": []
+  },
+  {
+    "id": "santa-mariana-de-jesus",
+    "slug": "santa-mariana-de-jesus",
+    "name": "Santa Mariana de Jesús",
+    "title": "La Azucena de Quito",
+    "subtitle": "Virgen y terciaria franciscana, ejemplo de oración, caridad y entrega",
+    "category": "Santos",
+    "featured": false,
+    "image": "assets/images/santos/santa_mariana_de_jesus.webp",
+    "file": "data/santa-mariana-de-jesus.json",
+    "description": "Santa Mariana de Jesús Paredes, conocida como la Azucena de Quito, vivió en Quito en el siglo XVII una vida de oración, penitencia, caridad y entrega a Dios. La Iglesia la canonizó en 1950.",
+    "feast": {
+      "day": 26,
+      "month": 5,
+      "text": "26 de mayo",
+      "movable": false
+    },
+    "status": "published",
+    "search": [
+      "santa mariana de jesús",
+      "la azucena de quito",
+      "santo",
+      "santidad",
+      "novena"
+    ],
+    "interventions": []
+  },
+  {
+    "id": "santa-teresa-de-jesus-de-los-andes",
+    "slug": "santa-teresa-de-jesus-de-los-andes",
+    "name": "Santa Teresa de Jesús de Los Andes",
+    "title": "La primera santa de Chile",
+    "subtitle": "Carmelita descalza, contemplativa y testigo de la alegría del Evangelio",
+    "category": "Santos",
+    "featured": false,
+    "image": "assets/images/santos/santa_teresa_de_jesus_de_los_andes.webp",
+    "file": "data/santa-teresa-de-jesus-de-los-andes.json",
+    "description": "Santa Teresa de Jesús de Los Andes, nacida Juana Fernández Solar, fue una joven chilena que vivió una intensa vida de oración, amor a Cristo, devoción mariana y servicio a los demás. Ingresó como carmelita descalza en 1919 y murió en 1920, antes de cumplir los veinte años. La Iglesia la reconoce como la primera santa de Chile y como un testimonio de que la santidad puede vivirse también en la juventud.",
+    "feast": {
+      "day": 13,
+      "month": 7,
+      "text": "13 de julio",
+      "movable": false
+    },
+    "status": "published",
+    "search": [
+      "santa teresa de jesús de los andes",
+      "la primera santa de chile",
+      "santo",
+      "santidad",
+      "novena"
+    ],
+    "interventions": []
   }
 ]

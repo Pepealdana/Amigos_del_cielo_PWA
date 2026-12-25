@@ -16,7 +16,8 @@
     "month": 10,
     "text": "9 de octubre",
     "movable": false,
-    "liturgicalRank": "Memoria facultativa"
+    "liturgicalRank": "Memoria facultativa",
+    "note": "El Dicasterio para el Culto Divino inscribió su memoria facultativa el 9 de octubre en el Calendario Romano General mediante decreto de 9 de noviembre de 2025, publicado en febrero de 2026."
   },
   "history": {
     "short": "John Henry Newman nació en Londres en 1801. Fue sacerdote anglicano y una figura destacada del Movimiento de Oxford. Tras años de estudio, oración y discernimiento, fue recibido en la Iglesia católica en 1845. Se ordenó sacerdote católico, fundó el Oratorio de San Felipe Neri en Inglaterra y fue creado cardenal. León XIV lo proclamó Doctor de la Iglesia en 2025. Murió en 1890.",
@@ -290,6 +291,7 @@
     "language": "es",
     "author": "Amigos del Cielo",
     "license": "CC BY-NC-SA 4.0",
-    "updated": "2026-12-24"
+    "updated": "2026-12-25",
+    "editorialUpdated": "2026-12-25"
   }
 }

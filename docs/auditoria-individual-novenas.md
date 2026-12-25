@@ -385,3 +385,48 @@ Esta pasada registra una integración editorial y de catálogo. No equivale a un
 - Conferencia Episcopal de El Salvador, Año Mariano Nacional y patronazgo de Nuestra Señora de la Paz: https://iglesia.org.sv/conferencia-episcopal-de-el-salvador-proclama-un-ano-mariano-nacional-que-inicia-este-21-de-noviembre-de-2026/
 - Santa Sede, biografía y canonización de San Alberto Hurtado: https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_20051023_cruchaga_sp.html
 - Santa Sede, audiencia sobre San Alfonso María de Ligorio: https://www.vatican.va/content/benedict-xvi/es/audiences/2011/documents/hf_ben-xvi_aud_20110330.html
+
+
+## Lote 98–107: auditoría e integración en catálogo
+
+**Alcance:** diez contenidos, noventa jornadas. Los diez archivos se incorporan al índice `data/novenas.json`; el catálogo pasa de 97 a 107 registros únicos.
+
+| N.º | Contenido | Celebración registrada | Jornadas | Observaciones |
+|---:|---|---|---:|---|
+| 98 | San Jerónimo | 30 de septiembre, Memoria | 9 | Biografía y enseñanzas respaldadas por fuentes vaticanas; se distingue su trabajo bíblico de las atribuciones legendarias. |
+| 99 | San John Henry Newman | 9 de octubre, Memoria facultativa | 9 | Actualizado conforme al decreto del Dicasterio para el Culto Divino que lo inscribe en el Calendario Romano General como Doctor de la Iglesia. |
+| 100 | San José Gabriel del Rosario Brochero | 16 de marzo, Memoria | 9 | Fuentes de la Santa Sede sobre beatificación, canonización y ministerio pastoral. |
+| 101 | San Juan Macías | 16 de septiembre en santoral universal; 18 de septiembre en calendarios dominicano/peruano | 9 | Se conserva la distinción entre fecha del santoral y celebración local; no se oculta la diferencia. |
+| 102 | San Juan María Vianney | 4 de agosto, Memoria | 9 | Fuentes vaticanas y del Dicasterio para el Clero. |
+| 103 | San Nicolás de Tolentino | 10 de septiembre, Memoria | 9 | Fuente institucional de la Orden de San Agustín; conviene ampliar bibliografía en una pasada posterior. |
+| 104 | Santa Carmen Rendiles Martínez | 9 de mayo | 9 | Canonizada por León XIV en 2025; fuentes de la Santa Sede y Vatican News. |
+| 105 | Santa María la Antigua | 9 de septiembre, Solemnidad en Panamá | 9 | Se corrigieron aprendizajes y acciones repetidos; se añadieron enlaces de la Arquidiócesis de Panamá sobre patronazgo y confirmación litúrgica. |
+| 106 | Santa Mariana de Jesús | 26 de mayo | 9 | Fuentes vaticanas sobre canonización y memoria de la santa ecuatoriana. |
+| 107 | Santa Teresa de Jesús de Los Andes | 13 de julio | 9 | Biografía, beatificación y canonización respaldadas por la Santa Sede y la Conferencia Episcopal de Chile. |
+
+### Correcciones y verificaciones
+
+- Se diferenciaron los nueve aprendizajes y compromisos de Santa María la Antigua, que estaban repetidos literalmente.
+- Se corrigió la referencia litúrgica de Santa María la Antigua: la Arquidiócesis de Panamá indica que el 9 de septiembre es su fiesta solemne en el país, con confirmación de la Santa Sede en 2001.
+- Se actualizó San John Henry Newman conforme al decreto del 9 de noviembre de 2025: Doctor de la Iglesia e inscripción de su memoria facultativa el 9 de octubre en el Calendario Romano General. La noticia/decreto se publicó en 2026.
+- Se aclaró la diferencia de San Juan Macías: 16 de septiembre como fecha del santoral y 18 de septiembre en calendarios dominicano/peruano. La Conferencia Episcopal Peruana y la Orden de Predicadores documentan el 18 de septiembre como celebración local.
+- Se comprobaron nueve jornadas, oración inicial y final en los diez archivos.
+- Se comprobó que no hay repeticiones exactas en los campos `learning` y `action` de las nueve jornadas de ninguno de los diez contenidos tras las correcciones.
+
+### Fuentes primarias y eclesiales destacadas
+
+- Dicasterio para el Culto Divino, decreto sobre San John Henry Newman y su inscripción en el Calendario Romano General: https://www.vatican.va/content/romancuria/en/dicasteri/dicastero-culto-divino-e-disciplina-sacramenti/documenti/20251109-decreto-iscrizione-newman.html
+- Arquidiócesis de Panamá, historia de la advocación y proclamación como Patrona de Panamá: https://arquidiocesisdepanama.org/historia-la-advocacion-santa-maria-istmo/
+- Conferencia Episcopal Peruana, celebración de San Juan Macías el 18 de septiembre: https://noticias.iglesia.org.pe/18-de-septiembre-san-juan-macias-padre-de-los-pobres-y-protector-de-las-almas/
+- Orden de Predicadores, San Juan Macías y fecha de celebración: https://www.dominicos.org/media/uploads/recursos/documentos/jubileo_de_la_orden/san_juan_macias.pdf
+- Santa Sede, biografía de San Jerónimo: https://www.vatican.va/content/francesco/es/apost_letters/documents/papa-francesco-lettera-ap_20200930_scripturae-sacrae-affectus.html
+- Santa Sede, canonización de San José Gabriel Brochero: https://www.vatican.va/content/francesco/es/homilies/2016/documents/papa-francesco_20161016_omelia-canonizzazione.html
+- Santa Sede, audiencia sobre San Juan María Vianney: https://www.vatican.va/content/benedict-xvi/es/audiences/2009/documents/hf_ben-xvi_aud_20090805.html
+- Santa Sede, canonización de Santa Mariana de Jesús: https://www.vatican.va/content/pius-xii/es/speeches/1950/documents/hf_p-xii_spe_19500710_mariana-paredes.html
+- Santa Sede, biografía de Santa Teresa de Jesús de Los Andes: https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_19930321_teresa-de-jesus_sp.html
+
+### Pendientes
+
+- Completar enlaces directos y referencias bibliográficas estructuradas de Santa Carmen Rendiles y algunas fuentes históricas de San Nicolás de Tolentino.
+- Revisar la conveniencia de mostrar el rango litúrgico según el país seleccionado por el usuario, especialmente cuando hay diferencias entre calendario universal y calendario local.
+- Esta auditoría valida elegibilidad por reconocimiento eclesial y consistencia editorial básica; no equivale a una aprobación doctrinal exhaustiva de cada oración ni a afirmar que todos los textos sean novenas tradicionales publicadas. Los textos creados por Amigos del Cielo deben conservar esa atribución editorial.
