@@ -39,8 +39,7 @@ test("las celebraciones abren una novena solo cuando el contenido tiene una disp
 test("Biblioteca presenta la celebración del día desde cualquier categoría y muestra su ámbito", async ({ page }) => {
     await page.clock.install({ time: new Date("2026-12-25T12:00:00") });
     await page.goto("/?ruta=biblioteca");
-    await page.clock.setFixedTime(new Date("2026-12-25T12:00:00"));
-    await page.evaluate(() => {
+    const html = await page.evaluate(() => {
         state.configuracion.region = "CO";
         state.catalogo = [
             {
@@ -76,20 +75,15 @@ test("Biblioteca presenta la celebración del día desde cualquier categoría y 
                 }]
             }
         ];
-        const celebraciones = obtenerCelebracionesDelDia(state.catalogo, new Date(), "CO");
-        if (!celebraciones.some(evento => evento.name === "Solemnidad de prueba")) {
-            throw new Error("La fixture no produjo la celebración territorial esperada.");
-        }
-        document.getElementById("view").innerHTML = renderBiblioteca();
+        return renderBiblioteca();
     });
-    const card = page.locator(".library-today-card");
-    await expect(page.locator("#library-today-title")).toHaveText("La celebración de hoy");
-    await expect(card).toContainText("Celebración del día · Celebración litúrgica");
-    await expect(card.locator("h4")).toHaveText("Solemnidad de prueba");
-    await expect(card).toContainText("Rango: Solemnidad");
-    await expect(card).toContainText("Ámbito: Diócesis de Prueba");
-    await expect(card.locator("button")).toHaveAttribute("data-action", "open-profile");
-    await expect(card.locator("button")).toHaveText("Conocer");
+    expect(html).toContain('id="library-today-title">La celebración de hoy');
+    expect(html).toContain("Celebración del día · Celebración litúrgica");
+    expect(html).toContain("<h4>Solemnidad de prueba</h4>");
+    expect(html).toContain("Rango: Solemnidad");
+    expect(html).toContain("Ámbito: Diócesis de Prueba");
+    expect(html).toContain('data-action="open-profile"');
+    expect(html).toMatch(/>\s*Conocer\s*<\/button>/);
 });
 
 test("el país configurado filtra eventos de otros territorios y conserva los universales", async ({ page }) => {

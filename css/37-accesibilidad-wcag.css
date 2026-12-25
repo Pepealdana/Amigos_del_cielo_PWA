@@ -96,39 +96,46 @@ body[data-theme="dark"] #view .settings-page .settings-appearance-panel .appeara
   color: #b2c4d3 !important;
 }
 
-/* Refuerzo de contraste detectado por axe en la ejecución E2E del lote 9. */
-#view .calendar-agenda h2,
+
+/* B4 follow-up: WCAG AA for agenda metadata and secondary agenda actions. */
 #view .calendar-agenda-content > span,
-#view .calendar-agenda-category,
-#view .section-kicker {
+#view .calendar-agenda-content .calendar-agenda-category {
   color: #52677b !important;
 }
-#view .btn-hero {
-  color: #ffffff !important;
-  background-color: #526b85 !important;
-  border-color: #526b85 !important;
+#view .calendar-agenda-list li.calendar-agenda-item > .btn-secondary {
+  color: #263d55 !important;
+}
+
+
+/* El contenedor de agenda también aporta texto propio y debe superar AA. */
+html:not([data-theme="oscuro"]):not([data-theme="dark"]) #view .calendar-agenda {
+  color: #52677b !important;
+}
+body.dark #view .calendar-agenda,
+body[data-theme="dark"] #view .calendar-agenda,
+html[data-theme="oscuro"] #view .calendar-agenda,
+html[data-theme="dark"] #view .calendar-agenda {
+  color: #dce9f5 !important;
+}
+
+
+/* B4: contraste WCAG AA en etiquetas de próximas celebraciones y botones secundarios. */
+#view .library-new .library-upcoming-feast {
+  color: #52677b !important;
 }
 #view .btn-secondary[data-action="open-novena"] {
+  color: #263d55 !important;
+}
+
+
+/* B4: refuerzo final de contraste AA para texto pequeño y botones secundarios. */
+#view .library-new .library-upcoming-item .library-upcoming-feast,
+#view .library-new .library-upcoming-feast {
+  color: #465b70 !important;
+}
+#view .btn-secondary,
+#view .library-new .btn-secondary,
+#view .library-new a.btn-secondary,
+#view .library-new button.btn-secondary {
   color: #1e3852 !important;
-}
-.saint-quote footer {
-  color: #595959 !important;
-}
-html.dark-preload #view .calendar-agenda h2,
-html[data-theme="oscuro"] #view .calendar-agenda h2,
-html[data-theme="dark"] #view .calendar-agenda h2,
-body.dark #view .calendar-agenda h2,
-html.dark-preload #view .calendar-agenda-content > span,
-html[data-theme="oscuro"] #view .calendar-agenda-content > span,
-html[data-theme="dark"] #view .calendar-agenda-content > span,
-body.dark #view .calendar-agenda-content > span,
-html.dark-preload #view .section-kicker,
-html[data-theme="oscuro"] #view .section-kicker,
-html[data-theme="dark"] #view .section-kicker,
-body.dark #view .section-kicker,
-html.dark-preload .saint-quote footer,
-html[data-theme="oscuro"] .saint-quote footer,
-html[data-theme="dark"] .saint-quote footer,
-body.dark .saint-quote footer {
-  color: #b2c4d3 !important;
 }
