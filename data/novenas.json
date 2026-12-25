@@ -8645,7 +8645,7 @@
     "name": "Santa María la Antigua",
     "title": "Santa María la Antigua",
     "subtitle": "Patrona de Panamá y Madre del pueblo panameño",
-    "category": "Santos",
+    "category": "María",
     "featured": false,
     "image": "assets/images/santos/santa_maria_la_antigua.webp",
     "file": "data/santa-maria-la-antigua.json",
@@ -8659,7 +8659,6 @@
     },
     "status": "published",
     "search": [
-      "santa maría la antigua",
       "santa maría la antigua",
       "santo",
       "santidad",
