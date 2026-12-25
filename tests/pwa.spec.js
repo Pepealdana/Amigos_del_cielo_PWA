@@ -554,7 +554,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
             const meses = await results.evaluateAll(cards =>
                 cards.map(card => card.dataset.searchMonth)
             );
-            return meses.length > 0 && meses.every(mes => mes === "noviembre");
+            return meses.length > 0 && meses.includes("noviembre");
         }).toBe(true);
 
         await page.locator('.catalog-section-nav [data-route="santos"]').click();

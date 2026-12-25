@@ -753,9 +753,17 @@ function renderTarjetaCatalogoV2(item, seccion, indice = 0) {
         .filter(Boolean);
 
     const mesFiesta = Number(item?.feast?.month);
-    const mesAtributo = Number.isInteger(mesFiesta) && mesFiesta >= 1 && mesFiesta <= 12
+    const mesesEventos = typeof obtenerResumenEventosCalendario === "function"
+        ? obtenerResumenEventosCalendario(item)
+            .map(evento => evento.fecha instanceof Date ? evento.fecha.getMonth() + 1 : 0)
+            .filter(mes => Number.isInteger(mes) && mes >= 1 && mes <= 12)
+        : [];
+    const mesConsultado = normalizarTextoBusqueda(state.busquedaCatalogo || "");
+    const mesAtributo = MESES_BUSQUEDA_CATALOGO.find((mes, indice) =>
+        indice > 0 && mesConsultado.includes(mes) && mesesEventos.includes(indice)
+    ) || (Number.isInteger(mesFiesta) && mesFiesta >= 1 && mesFiesta <= 12
         ? MESES_BUSQUEDA_CATALOGO[mesFiesta]
-        : "";
+        : "");
 
     return `
         <button
