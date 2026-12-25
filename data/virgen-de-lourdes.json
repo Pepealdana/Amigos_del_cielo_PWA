@@ -228,7 +228,15 @@
       "reflection": "¿Qué necesito cambiar para que mi oración sea más sincera y perseverante?",
       "intention": "Por quienes han dejado de orar y por quienes buscan volver a Dios.",
       "prayer": "Nuestra Señora de Lourdes, enséñanos a orar con un corazón sencillo. Que podamos acercarnos a Dios sin miedo y permanecer con Él incluso cuando no encontremos respuestas inmediatas. Amén.",
-      "action": "Dedica hoy un momento de silencio para hablar con Dios y escuchar."
+      "action": "Dedica hoy un momento de silencio para hablar con Dios y escuchar.",
+      "life": {
+        "title": "Conozcamos su historia",
+        "text": "Bernardita Soubirous nació en Lourdes, Francia, en 1844. Creció en una familia que atravesó dificultades económicas y de salud. Su infancia estuvo marcada por la sencillez y por una vida familiar que le enseñó a afrontar circunstancias exigentes."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La oración sencilla puede sostenernos incluso en circunstancias difíciles. No necesitamos palabras complicadas para acercarnos a Dios con sinceridad."
+      }
     },
     {
       "day": 2,
@@ -242,7 +250,15 @@
       "reflection": "¿Qué actitud necesito reconocer y entregar a Dios?",
       "intention": "Por quienes desean reconciliarse con Dios y por nosotros mismos.",
       "prayer": "María, Madre de misericordia, ayúdanos a reconocer nuestros errores. Danos humildad para pedir perdón y valentía para cambiar aquello que nos aleja de Dios y de los demás. Amén.",
-      "action": "Haz un examen de conciencia y da un paso concreto hacia la reconciliación."
+      "action": "Haz un examen de conciencia y da un paso concreto hacia la reconciliación.",
+      "life": {
+        "title": "Conozcamos su historia",
+        "text": "El 11 de febrero de 1858, según su testimonio, Bernardita vio a una Señora en la gruta de Massabielle. Fue el primero de los dieciocho encuentros que ella relató y que se extendieron hasta el 16 de julio de ese año."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "Los testimonios personales deben escucharse con respeto y examinarse con prudencia. La fe y el discernimiento pueden caminar juntos."
+      }
     },
     {
       "day": 3,
@@ -256,7 +272,15 @@
       "reflection": "¿Qué renuncia o esfuerzo puedo ofrecer hoy por amor?",
       "intention": "Por quienes sufren y por quienes necesitan aprender a ofrecer sus dificultades.",
       "prayer": "Nuestra Señora de Lourdes, enséñanos el sentido cristiano de la penitencia. Que no busquemos el sufrimiento por sí mismo, sino que sepamos ofrecer con amor nuestros esfuerzos y renuncias, unidos a Cristo. Amén.",
-      "action": "Haz hoy una pequeña renuncia voluntaria y conviértela en una oportunidad de servicio."
+      "action": "Haz hoy una pequeña renuncia voluntaria y conviértela en una oportunidad de servicio.",
+      "life": {
+        "title": "Conozcamos su historia",
+        "text": "Durante los encuentros, Bernardita describió gestos de oración y llamados a la conversión. El mensaje que la tradición de Lourdes transmite está vinculado a la oración, la penitencia y el retorno a Dios, siempre en el horizonte del Evangelio."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La conversión es un proceso que transforma las decisiones y las relaciones. No consiste en buscar sufrimiento, sino en volver a Dios y abandonar aquello que nos aleja del bien."
+      }
     },
     {
       "day": 4,
@@ -270,7 +294,15 @@
       "reflection": "¿Qué temor necesito poner hoy en las manos de Dios?",
       "intention": "Por quienes viven miedo, ansiedad, soledad o incertidumbre.",
       "prayer": "María, mujer de confianza, acompaña a quienes tienen miedo. Enséñanos a reconocer nuestras preocupaciones sin quedar dominados por ellas y a buscar en Dios una esperanza que nos sostenga. Amén.",
-      "action": "Presenta a Dios un temor concreto y realiza una acción prudente que te ayude a afrontarlo."
+      "action": "Presenta a Dios un temor concreto y realiza una acción prudente que te ayude a afrontarlo.",
+      "life": {
+        "title": "Conozcamos su historia",
+        "text": "El 25 de febrero de 1858, en el noveno encuentro, Bernardita relató que la Señora le pidió beber y lavarse en el lugar indicado. Allí brotó una fuente que con el tiempo quedó asociada a la historia del santuario y a la experiencia de numerosos peregrinos."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "El agua y los gestos de purificación recuerdan el llamado cristiano a una vida renovada. Ningún signo sustituye la fe, la conversión ni la gracia de Dios."
+      }
     },
     {
       "day": 5,
@@ -284,7 +316,15 @@
       "reflection": "¿Sé acompañar a quien sufre sin minimizar su dolor?",
       "intention": "Por los enfermos, sus familias, cuidadores y profesionales de la salud.",
       "prayer": "Nuestra Señora de Lourdes, acompaña a todos los que sufren enfermedad. Danos un corazón compasivo para estar cerca de ellos, escuchar, cuidar y servir. Que nunca dejemos sola a una persona por no saber qué decir. Amén.",
-      "action": "Comunícate hoy con una persona enferma o con alguien que la esté cuidando."
+      "action": "Comunícate hoy con una persona enferma o con alguien que la esté cuidando.",
+      "life": {
+        "title": "Conozcamos su historia",
+        "text": "El 25 de marzo de 1858, según el testimonio de Bernardita, la Señora se identificó con las palabras «Yo soy la Inmaculada Concepción». Esta expresión fue comprendida en relación con el dogma proclamado por Pío IX en 1854 y con la fe de la Iglesia sobre María."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La Inmaculada Concepción proclama la gracia de Dios en María. Contemplarla nos invita a vivir con gratitud, humildad y apertura a la acción de Dios."
+      }
     },
     {
       "day": 6,
@@ -298,7 +338,15 @@
       "reflection": "¿Qué pensamientos, palabras o hábitos necesito ordenar para vivir con mayor libertad?",
       "intention": "Por niños, jóvenes y adultos que buscan crecer en una vida interior sana.",
       "prayer": "María Inmaculada, ayúdanos a cuidar el corazón. Que nuestras palabras, pensamientos y decisiones estén orientados hacia la verdad, la bondad y el amor. Amén.",
-      "action": "Aparta hoy un tiempo de aquello que te dispersa y úsalo para una actividad que fortalezca tu vida interior."
+      "action": "Aparta hoy un tiempo de aquello que te dispersa y úsalo para una actividad que fortalezca tu vida interior.",
+      "life": {
+        "title": "Conozcamos su historia",
+        "text": "Las autoridades eclesiásticas examinaron los testimonios y las circunstancias de los acontecimientos. En 1862, el obispo de Tarbes publicó el reconocimiento eclesial de las apariciones. La investigación y el discernimiento formaron parte de la historia de Lourdes."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "El discernimiento eclesial enseña a no confundir una experiencia personal con una verdad que todos deban aceptar. La prudencia protege la fe de exageraciones y conclusiones precipitadas."
+      }
     },
     {
       "day": 7,
@@ -312,7 +360,15 @@
       "reflection": "¿Dónde necesito recuperar la esperanza?",
       "intention": "Por quienes atraviesan enfermedad, duelo, pobreza, soledad o dificultades prolongadas.",
       "prayer": "Nuestra Señora de Lourdes, acompaña a quienes sienten que ya no pueden más. Ayúdanos a comprender que la esperanza cristiana no niega el dolor, sino que permite atravesarlo confiando en Dios y apoyándonos unos a otros. Amén.",
-      "action": "Acompaña hoy a alguien que esté atravesando una dificultad."
+      "action": "Acompaña hoy a alguien que esté atravesando una dificultad.",
+      "life": {
+        "title": "Conozcamos su historia",
+        "text": "Bernardita ingresó en la comunidad de las Hermanas de la Caridad de Nevers en 1866. Vivió su vocación religiosa lejos de la atención pública y continuó su camino de oración y servicio. Murió el 16 de abril de 1879."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La fidelidad se construye también en la vida escondida. Servir con constancia, sin buscar reconocimiento, puede ser una forma profunda de responder a Dios."
+      }
     },
     {
       "day": 8,
@@ -326,7 +382,15 @@
       "reflection": "¿Cómo puedo convertirme hoy en una ayuda concreta para alguien?",
       "intention": "Por quienes trabajan al servicio de enfermos y personas vulnerables.",
       "prayer": "María, Madre que acompaña, haznos disponibles para servir. Que nuestra devoción no se quede en palabras y que sepamos convertir la oración en gestos concretos de cuidado, paciencia y misericordia. Amén.",
-      "action": "Realiza hoy una obra de servicio que alivie una necesidad concreta."
+      "action": "Realiza hoy una obra de servicio que alivie una necesidad concreta.",
+      "life": {
+        "title": "Conozcamos su historia",
+        "text": "Con el paso de los años, Lourdes se convirtió en un lugar de peregrinación especialmente cercano a las personas enfermas y con discapacidad. El santuario promueve la oración, la acogida y el acompañamiento, sin presentar la curación física como una promesa garantizada para cada peregrino."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "Estar junto al enfermo es una obra de misericordia. La esperanza cristiana acompaña y consuela, pero no promete resultados médicos ni reemplaza la atención profesional."
+      }
     },
     {
       "day": 9,
@@ -340,15 +404,23 @@
       "reflection": "¿Qué compromiso de oración y servicio quiero mantener después de esta novena?",
       "intention": "Por todas nuestras intenciones y para que perseveremos en la fe, la oración y la caridad.",
       "prayer": "Nuestra Señora de Lourdes, acompáñanos después de estos nueve días. Llévanos siempre a Jesucristo y ayúdanos a perseverar en la oración, la conversión y el servicio. Que sepamos cuidar a quienes sufren y mantener viva la esperanza. Amén.",
-      "action": "Escribe un compromiso concreto para continuar una práctica de oración o servicio después de la novena."
+      "action": "Escribe un compromiso concreto para continuar una práctica de oración o servicio después de la novena.",
+      "life": {
+        "title": "Conozcamos su historia",
+        "text": "Bernardita fue canonizada por Pío XI en 1933. La Iglesia celebra la memoria de Nuestra Señora de Lourdes el 11 de febrero, jornada también dedicada a la oración por los enfermos. La devoción invita a acercarse a Cristo y a cuidar con ternura a quienes sufren."
+      },
+      "learning": {
+        "title": "¿Qué podemos aprender?",
+        "text": "La devoción a Lourdes debe traducirse en oración y servicio. Recordar a los enfermos nos compromete a no dejarlos solos y a respetar su dignidad."
+      }
     }
   ],
   "metadata": {
-    "version": "1.0.0",
+    "version": "1.1",
     "language": "es",
     "author": "Amigos del Cielo",
     "license": "CC BY-NC-SA 4.0",
-    "updated": "2026-09-24",
+    "updated": "2026-12-24",
     "textNote": "Las reflexiones, oraciones, intenciones y compromisos son textos originales de Amigos del Cielo. La información histórica se fundamenta en fuentes oficiales del Santuario de Lourdes y de la Santa Sede."
   }
 }
