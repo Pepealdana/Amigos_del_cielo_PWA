@@ -51,14 +51,8 @@
       "day": 1,
       "theme": "Fe",
       "title": "Confiar en Dios",
-      "life": {
-        "title": "Conozcamos su historia",
-        "text": "La devoción a Nuestra Señora de Caacupé ha acompañado durante siglos la vida de fe del pueblo paraguayo y continúa reuniendo a peregrinos alrededor de su santuario."
-      },
-      "learning": {
-        "title": "¿Qué podemos aprender?",
-        "text": "María nos conduce hacia Jesucristo y nos enseña a vivir la fe con esperanza, unidad, servicio y perseverancia."
-      },
+      "life": "La devoción a Nuestra Señora de los Milagros de Caacupé está vinculada a una pequeña imagen de la Inmaculada venerada en Paraguay. La tradición popular atribuye su talla a un indígena guaraní llamado José y relaciona su origen con una experiencia de peligro y protección. Estos relatos se transmiten como memoria devocional y no deben confundirse con documentos históricos concluyentes.",
+      "learning": "La fe puede nacer y crecer en medio de situaciones difíciles. La confianza en Dios nos ayuda a no reducir nuestra vida a los obstáculos que encontramos.",
       "virtue": "Fe",
       "reflection": "¿En qué aspecto de mi vida necesito renovar mi confianza en Dios?",
       "intention": {
@@ -69,21 +63,15 @@
         "title": "Oración del día",
         "text": "Virgen de Caacupé, ayúdanos a confiar en Dios con un corazón sencillo. Que, como María, sepamos acoger su voluntad y caminar hacia Jesucristo con fe. Amén."
       },
-      "action": "Realiza hoy una obra concreta de oración, reconciliación o servicio.",
+      "action": "Presenta a Dios una dificultad concreta y busca una manera serena de afrontarla.",
       "closing": "Nuestra Señora de los Milagros de Caacupé, ruega por nosotros."
     },
     {
       "day": 2,
       "theme": "Esperanza",
       "title": "Permanecer firmes en la dificultad",
-      "life": {
-        "title": "Conozcamos su historia",
-        "text": "La devoción a Nuestra Señora de Caacupé ha acompañado durante siglos la vida de fe del pueblo paraguayo y continúa reuniendo a peregrinos alrededor de su santuario."
-      },
-      "learning": {
-        "title": "¿Qué podemos aprender?",
-        "text": "María nos conduce hacia Jesucristo y nos enseña a vivir la fe con esperanza, unidad, servicio y perseverancia."
-      },
+      "life": "Según la tradición más difundida, José habría prometido tallar una imagen de María si lograba ponerse a salvo. El relato recuerda la relación entre la fe cristiana, la cultura guaraní y el trabajo artesanal. La imagen se convirtió en un signo cercano de confianza para las familias y comunidades de la región.",
+      "learning": "La tradición popular merece respeto, pero también discernimiento. Podemos valorar su sentido espiritual sin presentar cada detalle legendario como un hecho comprobado.",
       "virtue": "Esperanza",
       "reflection": "¿Qué situación necesito entregar hoy a Dios con esperanza?",
       "intention": {
@@ -94,21 +82,15 @@
         "title": "Oración del día",
         "text": "Virgen de Caacupé, acompaña a quienes atraviesan dificultades. Sostén nuestra esperanza y enséñanos a seguir adelante aun cuando no veamos con claridad el camino. Amén."
       },
-      "action": "Realiza hoy una obra concreta de oración, reconciliación o servicio.",
+      "action": "Comparte con alguien una tradición de fe de tu familia, distinguiendo lo que es historia documentada de lo que pertenece al relato popular.",
       "closing": "Nuestra Señora de los Milagros de Caacupé, ruega por nosotros."
     },
     {
       "day": 3,
       "theme": "Familia",
       "title": "Cuidar el hogar y la comunidad",
-      "life": {
-        "title": "Conozcamos su historia",
-        "text": "La devoción a Nuestra Señora de Caacupé ha acompañado durante siglos la vida de fe del pueblo paraguayo y continúa reuniendo a peregrinos alrededor de su santuario."
-      },
-      "learning": {
-        "title": "¿Qué podemos aprender?",
-        "text": "María nos conduce hacia Jesucristo y nos enseña a vivir la fe con esperanza, unidad, servicio y perseverancia."
-      },
+      "life": "Los relatos populares vinculan también la imagen con una inundación y con su preservación entre las aguas. Más allá de las distintas versiones de esta narración, la devoción se consolidó alrededor de la imagen de la Inmaculada, venerada por el pueblo como Nuestra Señora de los Milagros.",
+      "learning": "Los signos religiosos orientan hacia Dios; no sustituyen la confianza en Él. La devoción mariana nos conduce a Cristo, fuente de nuestra esperanza.",
       "virtue": "Familia",
       "reflection": "¿Qué persona cercana necesita hoy mi presencia y atención?",
       "intention": {
@@ -119,21 +101,15 @@
         "title": "Oración del día",
         "text": "Madre de Caacupé, protege nuestras familias y comunidades. Ayúdanos a cultivar hogares donde haya oración, respeto, perdón y una fe que se traduzca en obras. Amén."
       },
-      "action": "Realiza hoy una obra concreta de oración, reconciliación o servicio.",
+      "action": "Dedica una oración a quienes necesitan esperanza y ofrece una ayuda concreta a alguien que esté pasando por una prueba.",
       "closing": "Nuestra Señora de los Milagros de Caacupé, ruega por nosotros."
     },
     {
       "day": 4,
       "theme": "Unidad",
       "title": "Construir fraternidad",
-      "life": {
-        "title": "Conozcamos su historia",
-        "text": "La devoción a Nuestra Señora de Caacupé ha acompañado durante siglos la vida de fe del pueblo paraguayo y continúa reuniendo a peregrinos alrededor de su santuario."
-      },
-      "learning": {
-        "title": "¿Qué podemos aprender?",
-        "text": "María nos conduce hacia Jesucristo y nos enseña a vivir la fe con esperanza, unidad, servicio y perseverancia."
-      },
+      "life": "Durante sus primeros tiempos, la imagen fue acogida por los fieles en espacios sencillos de oración. Con el crecimiento de la devoción, se levantó un lugar de culto que permitió reunir a los peregrinos. La historia del santuario está ligada a la expansión de la comunidad y a la memoria religiosa del Paraguay.",
+      "learning": "Las comunidades construyen espacios de encuentro cuando comparten sus recursos y sostienen la oración. La fe necesita lugares y personas que la hagan cercana.",
       "virtue": "Unidad",
       "reflection": "¿Qué puedo hacer para fortalecer la unidad?",
       "intention": {
@@ -144,21 +120,15 @@
         "title": "Oración del día",
         "text": "Señora de los Milagros, reúne a tus hijos en la fraternidad. Que aprendamos a superar divisiones y a reconocer en cada persona a un hermano llamado a caminar con nosotros. Amén."
       },
-      "action": "Realiza hoy una obra concreta de oración, reconciliación o servicio.",
+      "action": "Participa en una actividad de tu comunidad que ayude a fortalecer la oración o el encuentro fraterno.",
       "closing": "Nuestra Señora de los Milagros de Caacupé, ruega por nosotros."
     },
     {
       "day": 5,
       "theme": "Evangelización",
       "title": "Llevar a Cristo a los demás",
-      "life": {
-        "title": "Conozcamos su historia",
-        "text": "La devoción a Nuestra Señora de Caacupé ha acompañado durante siglos la vida de fe del pueblo paraguayo y continúa reuniendo a peregrinos alrededor de su santuario."
-      },
-      "learning": {
-        "title": "¿Qué podemos aprender?",
-        "text": "María nos conduce hacia Jesucristo y nos enseña a vivir la fe con esperanza, unidad, servicio y perseverancia."
-      },
+      "life": "El 8 de diciembre, solemnidad de la Inmaculada Concepción, se convirtió en la gran jornada de peregrinación a Caacupé. La fiesta reúne a personas que llegan de distintos puntos del país para agradecer, pedir ayuda y renovar su compromiso de fe.",
+      "learning": "La peregrinación es una oportunidad para renovar el corazón. No basta con llegar al santuario: estamos llamados a regresar con una vida más evangélica.",
       "virtue": "Evangelización",
       "reflection": "¿Cómo puedo dar hoy un testimonio sencillo de mi fe?",
       "intention": {
@@ -169,21 +139,15 @@
         "title": "Oración del día",
         "text": "Virgen de Caacupé, acompaña a la Iglesia en su misión. Haznos testigos humildes del Evangelio y ayúdanos a llevar a Cristo a quienes necesitan escuchar una palabra de esperanza. Amén."
       },
-      "action": "Realiza hoy una obra concreta de oración, reconciliación o servicio.",
+      "action": "Realiza una pequeña peregrinación o caminata en silencio y ofrece el recorrido por una intención especial.",
       "closing": "Nuestra Señora de los Milagros de Caacupé, ruega por nosotros."
     },
     {
       "day": 6,
       "theme": "Perseverancia",
       "title": "Seguir caminando con María",
-      "life": {
-        "title": "Conozcamos su historia",
-        "text": "La devoción a Nuestra Señora de Caacupé ha acompañado durante siglos la vida de fe del pueblo paraguayo y continúa reuniendo a peregrinos alrededor de su santuario."
-      },
-      "learning": {
-        "title": "¿Qué podemos aprender?",
-        "text": "María nos conduce hacia Jesucristo y nos enseña a vivir la fe con esperanza, unidad, servicio y perseverancia."
-      },
+      "life": "El santuario fue creciendo hasta convertirse en el principal centro mariano del Paraguay. El templo actual tuvo una larga historia de construcción y fue bendecido por san Juan Pablo II durante su visita pastoral al país en 1988. La basílica es hoy un punto de referencia espiritual para los paraguayos.",
+      "learning": "Un santuario es un lugar de oración y acogida, pero también una responsabilidad pastoral. Debe ayudar a los fieles a crecer en la fe y en la caridad.",
       "virtue": "Perseverancia",
       "reflection": "¿Qué dificultad estoy llamado a afrontar con mayor perseverancia?",
       "intention": {
@@ -194,21 +158,15 @@
         "title": "Oración del día",
         "text": "Madre peregrina, enséñanos a perseverar en la fe. Que no abandonemos el camino cuando aparezcan el cansancio, las dudas o las pruebas, sino que sigamos confiando en Dios. Amén."
       },
-      "action": "Realiza hoy una obra concreta de oración, reconciliación o servicio.",
+      "action": "Visita un templo o espacio de oración y dedica unos minutos a pedir por quienes no encuentran un lugar de acogida.",
       "closing": "Nuestra Señora de los Milagros de Caacupé, ruega por nosotros."
     },
     {
       "day": 7,
       "theme": "Servicio",
       "title": "Poner la fe en obras",
-      "life": {
-        "title": "Conozcamos su historia",
-        "text": "La devoción a Nuestra Señora de Caacupé ha acompañado durante siglos la vida de fe del pueblo paraguayo y continúa reuniendo a peregrinos alrededor de su santuario."
-      },
-      "learning": {
-        "title": "¿Qué podemos aprender?",
-        "text": "María nos conduce hacia Jesucristo y nos enseña a vivir la fe con esperanza, unidad, servicio y perseverancia."
-      },
+      "life": "La peregrinación a Caacupé se expresa en caminatas, encuentros familiares, oración y gestos de hospitalidad hacia quienes recorren largas distancias. Estas prácticas populares muestran una fe que se comparte en el camino y que se transmite entre generaciones.",
+      "learning": "Caminar juntos enseña solidaridad. El cansancio compartido, la hospitalidad y el cuidado del peregrino pueden convertirse en expresiones concretas del Evangelio.",
       "virtue": "Servicio",
       "reflection": "¿Qué necesidad concreta de mi entorno puedo atender hoy?",
       "intention": {
@@ -219,21 +177,15 @@
         "title": "Oración del día",
         "text": "Virgen de Caacupé, enséñanos a convertir nuestra fe en servicio. Muéstranos a quién podemos ayudar hoy y danos generosidad para responder con amor. Amén."
       },
-      "action": "Realiza hoy una obra concreta de oración, reconciliación o servicio.",
+      "action": "Ofrece hospitalidad a alguien, comparte agua o alimento, o ayuda a una persona que esté realizando un esfuerzo.",
       "closing": "Nuestra Señora de los Milagros de Caacupé, ruega por nosotros."
     },
     {
       "day": 8,
       "theme": "Reconciliación",
       "title": "Sanar heridas y buscar la paz",
-      "life": {
-        "title": "Conozcamos su historia",
-        "text": "La devoción a Nuestra Señora de Caacupé ha acompañado durante siglos la vida de fe del pueblo paraguayo y continúa reuniendo a peregrinos alrededor de su santuario."
-      },
-      "learning": {
-        "title": "¿Qué podemos aprender?",
-        "text": "María nos conduce hacia Jesucristo y nos enseña a vivir la fe con esperanza, unidad, servicio y perseverancia."
-      },
+      "life": "En 2015, el papa Francisco celebró la Eucaristía en la explanada del Santuario Mariano de Caacupé. Su visita puso de relieve el papel de la Virgen en la vida del pueblo paraguayo y la necesidad de que la Iglesia acompañe a las familias y a quienes viven situaciones de fragilidad.",
+      "learning": "La visita del Papa recuerda que la Iglesia está llamada a acompañar a las familias, escuchar sus desafíos y defender la dignidad de cada persona.",
       "virtue": "Reconciliación",
       "reflection": "¿Hay alguna relación en la que pueda dar un primer paso hacia la reconciliación?",
       "intention": {
@@ -244,21 +196,15 @@
         "title": "Oración del día",
         "text": "Madre de todos, intercede por quienes llevan heridas en el corazón. Ayúdanos a pedir perdón, perdonar y trabajar por la paz en nuestras familias y comunidades. Amén."
       },
-      "action": "Realiza hoy una obra concreta de oración, reconciliación o servicio.",
+      "action": "Reza por las familias y escucha sin juzgar a una persona que esté atravesando una dificultad.",
       "closing": "Nuestra Señora de los Milagros de Caacupé, ruega por nosotros."
     },
     {
       "day": 9,
       "theme": "Entrega",
       "title": "Caminar siempre hacia Jesucristo",
-      "life": {
-        "title": "Conozcamos su historia",
-        "text": "La devoción a Nuestra Señora de Caacupé ha acompañado durante siglos la vida de fe del pueblo paraguayo y continúa reuniendo a peregrinos alrededor de su santuario."
-      },
-      "learning": {
-        "title": "¿Qué podemos aprender?",
-        "text": "María nos conduce hacia Jesucristo y nos enseña a vivir la fe con esperanza, unidad, servicio y perseverancia."
-      },
+      "life": "Al terminar la novena contemplamos a Nuestra Señora de Caacupé como signo de fe y esperanza para el Paraguay. La historia de su imagen, sus peregrinaciones y su santuario invitan a caminar hacia Cristo, cuidar la fraternidad y poner la fe al servicio de los demás.",
+      "learning": "Una devoción mariana auténtica no se queda en una celebración anual. Se prolonga en la oración, la justicia, el servicio y la fraternidad de cada día.",
       "virtue": "Entrega",
       "reflection": "¿Qué compromiso quiero mantener después de terminar esta novena?",
       "intention": {
@@ -269,23 +215,26 @@
         "title": "Oración del día",
         "text": "Virgen de los Milagros de Caacupé, al terminar esta novena ponemos nuestra vida en tus manos. Condúcenos siempre hacia Jesucristo y ayúdanos a permanecer fieles a Él. Amén."
       },
-      "action": "Realiza hoy una obra concreta de oración, reconciliación o servicio.",
+      "action": "Elige una obra de servicio que puedas sostener durante el próximo mes como fruto de esta novena.",
       "closing": "Nuestra Señora de los Milagros de Caacupé, ruega por nosotros."
     }
   ],
   "metadata": {
-    "version": "1.0",
+    "version": "1.1",
     "language": "es",
     "author": "Amigos del Cielo",
     "license": "CC BY-NC-SA 4.0",
-    "updated": "2026-09-28"
+    "updated": "2026-12-24"
   },
   "sources": [
     "San Juan Pablo II, Santa Misa ante el Santuario Mariano de Caacupé, 18 de mayo de 1988.",
     "San Juan Pablo II, Consagración de Paraguay a la Virgen de Caacupé, 18 de mayo de 1988.",
     "San Juan Pablo II, Ángelus, 16 de agosto de 1992.",
     "Francisco, Santa Misa en la explanada del Santuario Mariano de Caacupé, 11 de julio de 2015.",
-    "Secretaría Nacional de Cultura del Paraguay, 8 de diciembre de 2025."
+    "Secretaría Nacional de Cultura del Paraguay, 8 de diciembre de 2025.",
+    "Arzobispado de la Santísima Asunción, Dedicación del Santuario a la Virgen de los Milagros de Caacupé, 18 de mayo de 2022: https://arzobispado.org.py/dedicacion-del-santuario-a-la-virgen-de-los-milagros-de-caacupe/",
+    "Visit Paraguay, Basílica Nuestra Señora de los Milagros de Caacupé: https://visitparaguay.travel/places/basilica-nuestra-senora-de-los-milagros-de-caacupe",
+    "Aci Prensa, Nuestra Señora de Caacupé (relato tradicional de origen): https://www.aciprensa.com/recurso/2423/nuestra-senora-de-caacupe"
   ],
   "status": "published",
   "category": "María"
