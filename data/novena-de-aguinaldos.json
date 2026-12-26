@@ -154,7 +154,12 @@
       "rank": null,
       "sourceIds": [],
       "displayInCalendar": true,
-      "schedulesNovena": true
+      "schedulesNovena": true,
+      "legacyFeast": {
+        "day": 16,
+        "month": 12,
+        "text": "16–24 de diciembre — tradición colombiana"
+      }
     }
   ],
   "gozosRefrain": "¡Ven a nuestras almas! ¡Ven, no tardes tanto!",
