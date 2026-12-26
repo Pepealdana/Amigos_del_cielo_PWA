@@ -430,3 +430,41 @@ Esta pasada registra una integración editorial y de catálogo. No equivale a un
 - Completar enlaces directos y referencias bibliográficas estructuradas de Santa Carmen Rendiles y algunas fuentes históricas de San Nicolás de Tolentino.
 - Revisar la conveniencia de mostrar el rango litúrgico según el país seleccionado por el usuario, especialmente cuando hay diferencias entre calendario universal y calendario local.
 - Esta auditoría valida elegibilidad por reconocimiento eclesial y consistencia editorial básica; no equivale a una aprobación doctrinal exhaustiva de cada oración ni a afirmar que todos los textos sean novenas tradicionales publicadas. Los textos creados por Amigos del Cielo deben conservar esa atribución editorial.
+
+
+## Lote 108–117: auditoría e integración
+
+**Alcance:** diez contenidos (90 jornadas) y catálogo actualizado de 107 a 117 entradas.
+
+| N.º | Contenido | Celebración consignada | Revisión editorial |
+|---:|---|---|---|
+| 108 | Santo Toribio de Mogrovejo | 23 de marzo | Santo canonizado; fuentes de la Santa Sede y USCCB enlazadas. La cita de León XIV está atribuida al Papa, no al santo. |
+| 109 | Nuestra Señora de Caacupé | 8 de diciembre | Advocación y festividad nacional paraguaya; tradición de origen diferenciada de la historia documental. |
+| 110 | Nuestra Señora del Rosario de Chiquinquirá | 9 de julio | Patrona de Colombia; fuente de la Arquidiócesis de Bogotá. |
+| 111 | Nuestra Señora de Copacabana | 5 de agosto | Devoción y patronazgo boliviano; se diversificaron las acciones diarias que estaban repetidas. |
+| 112 | Nuestra Señora de Coromoto | 11 de septiembre | Patronazgo nacional proclamado por el Episcopado venezolano y confirmado por Pío XII; se distingue la legitimidad del culto y patronazgo de una declaración específica sobre el carácter sobrenatural de cada relato de aparición. |
+| 113 | Nuestra Señora de El Quinche | 21 de noviembre | Advocación ecuatoriana y santuario de peregrinación; fuentes eclesiales documentadas en el contenido. |
+| 114 | Nuestra Señora de la Altagracia | 21 de enero | Advocación dominicana; se sustituyeron textos idénticos en las nueve jornadas por enfoques diarios distintos, sin añadir hechos históricos no acreditados. |
+| 115 | Nuestra Señora de la Caridad del Cobre | 8 de septiembre | Patrona de Cuba; fuentes oficiales enlazadas y tradición de hallazgo identificada como tradición. |
+| 116 | Nuestra Señora de la Merced | 24 de septiembre | Advocación ligada a la Orden de la Merced y a su carisma de redención; se mantiene la distinción entre tradición mercedaria e historia documentada. |
+| 117 | Virgen de los Treinta y Tres | 8 de noviembre | Patrona del Uruguay; se diferencian los datos históricos de la memoria tradicional y se diversificaron las acciones diarias repetidas. |
+
+### Comprobaciones estructurales
+- Diez archivos con nueve jornadas cada uno y oración inicial/final.
+- Catálogo con 117 entradas tras la integración, sin alterar los identificadores preexistentes.
+- Se corrigieron repeticiones exactas de acciones en Copacabana y Treinta y Tres.
+- Se diferenciaron vida/historia, aprendizaje y acciones de las nueve jornadas de Nuestra Señora de la Altagracia.
+- Se normalizó la categoría de las advocaciones como «María» y la del santo como «Santos».
+
+### Fuentes eclesiales y públicas consultadas
+- Conferencia Episcopal Venezolana, patronazgo nacional de Nuestra Señora de Coromoto: https://conferenciaepiscopalvenezolana.com/84-anos-de-la-proclamacion-de-la-virgen-de-coromoto-como-patrona-de-venezuela/
+- Conferencia Episcopal Venezolana, aprobación del patronazgo de Coromoto para la Arquidiócesis de Caracas por la Santa Sede: https://conferenciaepiscopalvenezolana.com/nuestra-senora-de-coromoto-7-anos-como-patrona-principal-de-la-arquidiocesis-de-caracas/
+- Arquidiócesis de Bogotá, Nuestra Señora de Chiquinquirá: https://www.arquibogota.org.co/centro-de-informacion/boletines/nuestra-senora-de-chiquinquira
+- Secretaría Nacional de Cultura de Paraguay, festividad de Caacupé: https://cultura.gov.py/2025/12/declaran-patrimonio-cultural-inmaterial-nacional-a-la-festividad-de-la-virgen-de-los-milagros-de-caacupe/
+- Biblioteca del Congreso Nacional de Paraguay, Ley 7702/2026 sobre la festividad de Caacupé: https://www.bacn.gov.py/leyes-paraguayas/13320/ley-n-7702-2026-que-declara-la-festividad-de-la-virgen-de-los-milagros-de-caacupe
+
+### Pendientes editoriales
+- Completar enlaces directos de varias fuentes actualmente registradas como referencias textuales, especialmente Caacupé, Chiquinquirá, Copacabana, Coromoto, El Quinche, Altagracia, Merced y Treinta y Tres.
+- Verificar rangos litúrgicos según calendario propio de cada país; no inferir que una celebración local tiene el mismo rango en el Calendario Romano General.
+- La documentación del patronazgo y del culto legítimo de Coromoto no debe interpretarse como una declaración independiente de la Santa Sede sobre el carácter sobrenatural de cada episodio de la tradición de la aparición.
+- Esta revisión editorial no equivale a aprobación doctrinal exhaustiva de cada oración ni convierte los textos de Amigos del Cielo en novenas tradicionales publicadas.
