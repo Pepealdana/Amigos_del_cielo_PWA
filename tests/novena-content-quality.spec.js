@@ -75,3 +75,31 @@ test("Novena de Aguinaldos conserva fechas fijas y saltos de párrafo en el cont
     expect(novena.days.every(day => day.consideration.includes("\n\n"))).toBe(true);
     expect(novena.gozos).toHaveLength(13);
 });
+
+
+test("Aguinaldos usa la imagen de Navidad y un flujo de oración compacto", async ({ page, request }) => {
+    const novena = await loadNovena(request, "novena-de-aguinaldos.json");
+    const catalogResponse = await request.get("/data/catalog/devociones.json");
+    const catalog = await catalogResponse.json();
+    const entry = catalog.items.find(item => item.id === "novena-de-aguinaldos");
+
+    expect(novena.image).toBe("assets/images/santos/nacimiento-jesus-navidad.png");
+    expect(entry.image).toBe(novena.image);
+
+    await page.goto("/");
+    await page.waitForFunction(() => typeof window.renderDia === "function");
+    const html = await page.evaluate(async () => {
+        const response = await fetch("/data/novena-de-aguinaldos.json");
+        const item = await response.json();
+        return window.renderDia(item, 1);
+    });
+
+    expect(html).toContain("Señal de la cruz");
+    expect(html).toContain("En el nombre del Padre");
+    expect(html).toContain("Rezar 3 veces: Gloria al Padre");
+    expect(html).toContain("Rezar 9 veces: Avemaría");
+    expect(html).not.toContain("LECTURA Y REFLEXIÓN DEL DÍA");
+    expect(html).not.toContain("Para meditar");
+    expect((html.match(/Rezar 3 veces: Gloria al Padre/g) || []).length).toBe(2);
+    expect((html.match(/Rezar 9 veces: Avemaría/g) || []).length).toBe(1);
+});
