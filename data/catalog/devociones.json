@@ -399,7 +399,9 @@
       ],
       "feast": {
         "movable": false,
-        "text": "Novena de preparación a la Navidad, tradicionalmente del 16 al 24 de diciembre."
+        "text": "Inicio tradicional de la Novena de Aguinaldos: del 16 al 24 de diciembre.",
+        "day": 16,
+        "month": 12
       }
     }
   ]
