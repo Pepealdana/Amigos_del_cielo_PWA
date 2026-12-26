@@ -28,8 +28,8 @@
     "Perseverancia"
   ],
   "history": {
-    "short": "Nuestra Señora de Suyapa es venerada como Patrona de Honduras. La tradición sitúa el hallazgo de una pequeña imagen de la Virgen de la Concepción en las cercanías de Suyapa en 1747. La devoción creció alrededor de su santuario en Tegucigalpa, convertido en uno de los principales centros marianos de Centroamérica.",
-    "extended": "La tradición de Nuestra Señora de Suyapa se remonta a 1747, cuando un joven labrador encontró inesperadamente una pequeña imagen de la Virgen de la Concepción cerca de la aldea de Suyapa, en las cercanías de Tegucigalpa. San Juan Pablo II recordó esta tradición en el Ángelus de 1992 y señaló que el hecho fue considerado milagroso y que los habitantes construyeron una sencilla ermita, que pronto se convirtió en centro de piedad popular. Con el tiempo, Suyapa se transformó en uno de los grandes santuarios de Centroamérica. Pío XII declaró a Nuestra Señora de Suyapa Patrona de Honduras. San Juan Pablo II peregrinó al santuario el 8 de marzo de 1983 y la presentó como Patrona de Honduras y Madre de quienes profesan la fe en Jesucristo. La celebración de su fiesta se realiza el 3 de febrero. La devoción a Suyapa invita a vivir la fe recibida, acoger a María como Madre y dirigir la vida hacia Jesucristo, fortaleciendo la unidad, la esperanza, la caridad y la paz."
+    "short": "Nuestra Señora de Suyapa es venerada como Patrona de Honduras. La tradición sitúa en 1747 el hallazgo de una pequeña imagen de la Virgen de la Concepción en las cercanías de Suyapa. La devoción creció alrededor de su santuario en Tegucigalpa, convertido en uno de los principales centros marianos de Centroamérica.",
+    "extended": "La tradición de Nuestra Señora de Suyapa se remonta a 1747, cuando un joven labrador encontró inesperadamente una pequeña imagen de la Virgen de la Concepción cerca de la aldea de Suyapa, en las cercanías de Tegucigalpa. San Juan Pablo II recordó esta tradición en el Ángelus de 1992 y señaló que el hecho fue considerado milagroso y que los habitantes construyeron una sencilla ermita, que pronto se convirtió en centro de piedad popular. Con el tiempo, Suyapa se transformó en uno de los grandes santuarios de Centroamérica. Pío XI declaró a Nuestra Señora de Suyapa Patrona de Honduras. San Juan Pablo II peregrinó al santuario el 8 de marzo de 1983 y la presentó como Patrona de Honduras y Madre de quienes profesan la fe en Jesucristo. La celebración de su fiesta se realiza el 3 de febrero. La devoción a Suyapa invita a vivir la fe recibida, acoger a María como Madre y dirigir la vida hacia Jesucristo, fortaleciendo la unidad, la esperanza, la caridad y la paz."
   },
   "openingPrayer": "Nuestra Señora de Suyapa, Patrona de Honduras, acompáñanos en esta novena. Ayúdanos a acercarnos a Jesucristo, a vivir nuestra fe con perseverancia y a servir con caridad a nuestras familias y comunidades. Amén.",
   "closingPrayer": "Nuestra Señora de Suyapa, Madre y Patrona de Honduras, intercede por nosotros, por nuestras familias y por todos los hijos de nuestra tierra. Llévanos siempre hacia Jesucristo y ayúdanos a vivir en fe, esperanza, caridad y unidad. Amén.",
@@ -279,7 +279,9 @@
     "language": "es",
     "author": "Amigos del Cielo",
     "license": "CC BY-NC-SA 4.0",
-    "updated": "2026-09-26"
+    "updated": "2026-12-25",
+    "editorialReview": "Lote 118-119: revisión editorial",
+    "editorialUpdated": "2026-12-25"
   },
   "interventions": [
     {
@@ -331,10 +333,10 @@
     }
   ],
   "sources": [
-    "San Juan Pablo II, Ángelus, 5 de julio de 1992.",
-    "San Juan Pablo II, Santa Misa en el Santuario de Nuestra Señora de Suyapa, Tegucigalpa, 8 de marzo de 1983.",
-    "San Juan Pablo II, discurso a los obispos de Honduras en visita ad limina, 4 de febrero de 1994.",
-    "Santa Sede, homilía en la Basílica de Suyapa, 14 de julio de 2024."
+    "San Juan Pablo II, Ángelus, 5 de julio de 1992, Santa Sede.",
+    "San Juan Pablo II, homilía en el Santuario de Nuestra Señora de Suyapa, Tegucigalpa, 8 de marzo de 1983, Santa Sede.",
+    "Seminario Mayor Nuestra Señora de Suyapa, «Nuestra Patrona», reseña histórica y patronazgo.",
+    "Congreso Nacional de Honduras, Decreto 188-2012, 3 de febrero como día festivo nacional."
   ],
   "status": "published",
   "category": "María"

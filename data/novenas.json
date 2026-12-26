@@ -9077,5 +9077,68 @@
       "caridad",
       "perseverancia"
     ]
+  },
+  {
+    "id": "virgen-de-lujan",
+    "slug": "virgen-de-lujan",
+    "name": "Nuestra Señora de Luján",
+    "title": "Nuestra Señora de Luján",
+    "subtitle": "Patrona de Argentina",
+    "category": "María",
+    "featured": false,
+    "image": "assets/images/santos/virgen_de_lujan.webp",
+    "file": "data/virgen-de-lujan.json",
+    "description": "Advocación mariana venerada desde el siglo XVII y reconocida como Patrona principal de Argentina, Uruguay y Paraguay por Pío XI en 1930.",
+    "feast": {
+      "day": 8,
+      "month": 5,
+      "text": "8 de mayo",
+      "movable": false,
+      "note": "La fiesta de Nuestra Señora de Luján se celebra el 8 de mayo; es la Patrona de Argentina."
+    },
+    "status": "published",
+    "search": [
+      "nuestra señora de luján",
+      "virgen de luján",
+      "patrona de argentina",
+      "patrona de uruguay",
+      "patrona de paraguay",
+      "8 de mayo",
+      "basílica de luján",
+      "peregrinación",
+      "maría",
+      "novena"
+    ]
+  },
+  {
+    "id": "virgen-de-suyapa",
+    "slug": "virgen-de-suyapa",
+    "name": "Nuestra Señora de Suyapa",
+    "title": "Nuestra Señora de Suyapa",
+    "subtitle": "Patrona de Honduras",
+    "category": "María",
+    "featured": false,
+    "image": "assets/images/santos/virgen_de_suyapa.webp",
+    "file": "data/virgen-de-suyapa.json",
+    "description": "Advocación mariana hondureña vinculada a la pequeña imagen hallada según la tradición en 1747 y reconocida como Patrona de Honduras por Pío XI en 1925.",
+    "feast": {
+      "day": 3,
+      "month": 2,
+      "text": "3 de febrero",
+      "movable": false,
+      "note": "La fiesta de Nuestra Señora de Suyapa se celebra el 3 de febrero; es Patrona de Honduras."
+    },
+    "status": "published",
+    "search": [
+      "nuestra señora de suyapa",
+      "virgen de suyapa",
+      "patrona de honduras",
+      "3 de febrero",
+      "tegucigalpa",
+      "basílica de suyapa",
+      "peregrinación",
+      "maría",
+      "novena"
+    ]
   }
 ]
