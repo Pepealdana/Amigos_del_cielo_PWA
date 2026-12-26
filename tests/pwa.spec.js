@@ -72,7 +72,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         expect(styles.some(style => style.endsWith("/" + libraryStylesheet))).toBe(true);
         expect(serviceWorker).toContain('"./' + libraryStylesheet + '"');
         expect(serviceWorker).toContain("./css/36-inspiracion-pulido-final.css?v=2");
-        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v494";');
+        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v495";');
         expect(serviceWorker).toContain('const CACHE_PREFIX = "amigos-del-cielo-";');
         expect(serviceWorker).toContain(".filter(");
         expect(serviceWorker).toContain("key.startsWith(CACHE_PREFIX) && key !== CACHE_NAME");
@@ -357,7 +357,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
             page.evaluate(() => fetch("./service-worker.js").then(response => response.text())),
             page.evaluate(() => fetch("./js/app.js").then(response => response.text()))
         ]);
-        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v494";');
+        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v495";');
         expect(serviceWorker).not.toContain('.then(() => self.skipWaiting())');
         expect(app).toContain('document.addEventListener("visibilitychange"');
         expect(app).toContain('window.addEventListener("pageshow"');
@@ -1152,7 +1152,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         );
     });
 
-    test("el App Shell incluye los archivos de las 119 novenas publicadas para uso offline", async ({ page }) => {
+    test("el App Shell incluye los archivos de las 120 novenas publicadas para uso offline", async ({ page }) => {
         await page.goto("/");
 
         const auditoria = await page.evaluate(async () => {
@@ -1189,7 +1189,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
             };
         });
 
-        expect(auditoria.totalPublicados).toBeGreaterThanOrEqual(119);
+        expect(auditoria.totalPublicados).toBeGreaterThanOrEqual(120);
         expect(auditoria.faltantes).toEqual([]);
     });
 

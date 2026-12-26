@@ -345,6 +345,62 @@
           "schedulesNovena": false
         }
       ]
+    },
+    {
+      "id": "novena-de-aguinaldos",
+      "name": "Novena de Aguinaldos",
+      "category": "devociones",
+      "status": "published",
+      "sourceFile": "data/novena-de-aguinaldos.json",
+      "territorial": {
+        "origin": [
+          "CO"
+        ],
+        "historicalLinks": [
+          "CO"
+        ],
+        "specialDevotion": [
+          "CO"
+        ]
+      },
+      "groups": [
+        "devociones-cristocentricas",
+        "devocion-extendida"
+      ],
+      "image": "assets/images/santos/nino_jesus.webp",
+      "prayerStructure": {
+        "type": "traditional-christmas",
+        "dailyPrayerFields": [
+          "consideration"
+        ],
+        "closingPrayers": []
+      },
+      "calendarEvents": [
+        {
+          "id": "novena-de-aguinaldos-christmas-season",
+          "type": "legacy-unknown",
+          "label": "Novena de Aguinaldos — preparación a la Navidad",
+          "scope": {
+            "type": "devotional",
+            "country": "CO",
+            "region": "Colombia",
+            "authority": "Tradición devocional colombiana"
+          },
+          "rank": null,
+          "sourceIds": [],
+          "displayInCalendar": true,
+          "schedulesNovena": true,
+          "legacyFeast": {
+            "day": 16,
+            "month": 12,
+            "text": "16–24 de diciembre — tradición colombiana"
+          }
+        }
+      ],
+      "feast": {
+        "movable": true,
+        "text": "Preparación a la Navidad — tradicionalmente del 16 al 24 de diciembre"
+      }
     }
   ]
 }

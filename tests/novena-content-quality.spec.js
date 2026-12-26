@@ -40,3 +40,17 @@ test("San Óscar Romero presenta etapas históricas e intenciones diferenciadas"
     expect(uniqueDailyTexts(novena.days, day => day.intention?.text).size).toBe(9);
     expect(novena.sources.some(source => /vatican\.va/.test(source?.url || ""))).toBe(true);
 });
+
+
+test("Novena de Aguinaldos conserva nueve consideraciones y sus oraciones tradicionales", async ({ request }) => {
+    const novena = await loadNovena(request, "novena-de-aguinaldos.json");
+    expect(novena.days).toHaveLength(9);
+    expect(novena.days.every(day => typeof day.consideration === "string" && day.consideration.trim().length > 100)).toBe(true);
+    expect(novena.days[8].rubric).toBe("Todo lo demás se reza como en el día primero.");
+    expect(novena.prayers.daily).toContain("Benignísimo Dios de infinita caridad");
+    expect(novena.prayers.mary).toContain("Soberana María");
+    expect(novena.prayers.joseph).toContain("¡Oh santísimo José");
+    expect(novena.prayers.child).toContain("Acordáos ¡oh dulcísimo Niño Jesús!");
+    expect(novena.gozos).toHaveLength(13);
+    expect(novena.gozosRefrain).toBe("¡Ven a nuestras almas! ¡Ven, no tardes tanto!");
+});
