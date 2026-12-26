@@ -54,3 +54,20 @@ test("Novena de Aguinaldos conserva nueve consideraciones y sus oraciones tradic
     expect(novena.gozos).toHaveLength(13);
     expect(novena.gozosRefrain).toBe("¡Ven a nuestras almas! ¡Ven, no tardes tanto!");
 });
+
+
+test("Novena de Aguinaldos conserva fechas fijas y saltos de párrafo en el contenido", async ({ request }) => {
+    const novena = await loadNovena(request, "novena-de-aguinaldos.json");
+    const catalogResponse = await request.get("/data/catalog/devociones.json");
+    expect(catalogResponse.ok()).toBeTruthy();
+    const catalog = await catalogResponse.json();
+    const entry = catalog.items.find(item => item.id === "novena-de-aguinaldos");
+
+    expect(entry).toBeTruthy();
+    expect(entry.feast.movable).toBe(false);
+    expect(novena.feast.movable).toBe(false);
+    expect(novena.feast.text).toContain("16 al 24 de diciembre");
+    expect(novena.prayers.daily).toContain("\\n\\n");
+    expect(novena.days.every(day => day.consideration.includes("\\n\\n"))).toBe(true);
+    expect(novena.gozos).toHaveLength(13);
+});
