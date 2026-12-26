@@ -30,6 +30,7 @@ function renderOracionesDelDia(novena, dia) {
             ${renderSenalDeLaCruz()}
             ${renderOracion("Oración para todos los días", texto.daily || "")}
             ${repetir("gloria", 3, "Gloria al Padre")}
+            ${dia.rubric ? renderOracion("Indicación del día", dia.rubric) : ""}
             ${renderOracion(dia.title || "Consideración del día", dia.consideration || "")}
             ${renderOracion("Oración a la Santísima Virgen María", texto.mary || "")}
             ${repetir("ave-maria", 9, "Avemaría")}
