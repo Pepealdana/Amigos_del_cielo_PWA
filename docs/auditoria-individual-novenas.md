@@ -468,3 +468,23 @@ Esta pasada registra una integración editorial y de catálogo. No equivale a un
 - Verificar rangos litúrgicos según calendario propio de cada país; no inferir que una celebración local tiene el mismo rango en el Calendario Romano General.
 - La documentación del patronazgo y del culto legítimo de Coromoto no debe interpretarse como una declaración independiente de la Santa Sede sobre el carácter sobrenatural de cada episodio de la tradición de la aparición.
 - Esta revisión editorial no equivale a aprobación doctrinal exhaustiva de cada oración ni convierte los textos de Amigos del Cielo en novenas tradicionales publicadas.
+
+
+## Lote 118–119: auditoría e integración
+
+**Alcance:** dos advocaciones marianas latinoamericanas; catálogo de 117 a 119 entradas.
+
+| N.º | Contenido | Celebración consignada | Revisión editorial |
+|---:|---|---|---|
+| 118 | Nuestra Señora de Luján | 8 de mayo | Advocación mariana y patronazgo nacional; la tradición del episodio de 1630 se identifica como tradición, diferenciada de la historia documentada del santuario. La Santa Sede refiere que Pío XI la proclamó Patrona principal de Argentina, Uruguay y Paraguay en 1930. |
+| 119 | Nuestra Señora de Suyapa | 3 de febrero | Advocación mariana hondureña; el hallazgo de 1747 se atribuye expresamente a la tradición. Corregida la atribución errónea a Pío XII: la referencia histórica consultada atribuye el patronazgo a Pío XI en 1925. |
+
+### Fuentes verificables añadidas
+- Luján: Vatican News (2026), Casa Rosada (8 de mayo de 2024) y Argentina.gob.ar (4 de diciembre de 2026), además de material de América Latina - Santa Sede.
+- Suyapa: Ángelus de san Juan Pablo II (5 de julio de 1992), Santa Sede; reseña del Seminario Mayor Nuestra Señora de Suyapa; Decreto 188-2012 del Congreso Nacional de Honduras.
+
+### Criterios y pendientes
+- Se distinguen tradición devocional e historia documental; el relato del hallazgo no se presenta como prueba independiente de un fenómeno sobrenatural.
+- Se corrigió la atribución histórica del patronazgo de Suyapa: Pío XI, no Pío XII.
+- Las solemnidades consignadas deben contrastarse con el calendario litúrgico particular de cada país; no se generalizan automáticamente al Calendario Romano General.
+- Los textos de las novenas están atribuidos a Amigos del Cielo y no se presentan como fórmulas tradicionales publicadas.
