@@ -398,8 +398,8 @@
         }
       ],
       "feast": {
-        "movable": true,
-        "text": "Preparación a la Navidad — tradicionalmente del 16 al 24 de diciembre"
+        "movable": false,
+        "text": "Novena de preparación a la Navidad, tradicionalmente del 16 al 24 de diciembre."
       }
     }
   ]
