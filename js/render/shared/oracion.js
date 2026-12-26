@@ -33,7 +33,7 @@ function renderOracion(
 
                 <p>
 
-                    ${escaparHTML(texto).replace(/\\n/g, "<br>")}
+                    ${escaparHTML(texto).replace(/\r\n|\r|\n/g, "<br>")}
 
                 </p>
 
@@ -64,7 +64,7 @@ function renderOracionDestacada(
 
             <p>
 
-                ${escaparHTML(texto).replace(/\\n/g, "<br>")}
+                ${escaparHTML(texto).replace(/\r\n|\r|\n/g, "<br>")}
 
             </p>
 
