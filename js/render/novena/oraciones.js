@@ -13,10 +13,10 @@ function renderOracionesDelDia(novena, dia) {
     if (novena?.id === "novena-de-aguinaldos") {
         const texto = novena.prayers || {};
         const comun = id => obtenerOraciones([id])[0]?.text || "";
-        const repetir = (id, cantidad, titulo) => Array.from(
-            { length: cantidad },
-            () => renderOracion(titulo, comun(id))
-        ).join("");
+        const repetir = (id, cantidad, titulo) => renderOracion(
+            cantidad > 1 ? `Rezar ${cantidad} veces: ${titulo}` : titulo,
+            comun(id)
+        );
 
         const gozos = [
             ...(novena.gozos || []).slice(0, 1),

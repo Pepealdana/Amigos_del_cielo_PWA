@@ -96,11 +96,11 @@ function renderDia(
                 <div class="divider"></div>
 
                 ${dia.life?.text ? renderOracion(dia.life.title || "Conozcamos su vida", dia.life.text) : ""}
-                ${renderLecturaBiblicaDelDia(dia)}
-                ${renderAcompanamientoEspiritual(novena, dia)}
-                ${dia.learning?.text ? renderOracion(dia.learning.title || "¿Qué podemos aprender?", dia.learning.text) : ""}
-                ${dia.reflection ? renderOracion("Reflexión", dia.reflection) : ""}
-                ${dia.intention?.text ? renderOracion("Intención del día", dia.intention.text) : ""}
+                ${novena.id === "novena-de-aguinaldos" ? "" : renderLecturaBiblicaDelDia(dia)}
+                ${novena.id === "novena-de-aguinaldos" ? "" : renderAcompanamientoEspiritual(novena, dia)}
+                ${novena.id !== "novena-de-aguinaldos" && dia.learning?.text ? renderOracion(dia.learning.title || "¿Qué podemos aprender?", dia.learning.text) : ""}
+                ${novena.id !== "novena-de-aguinaldos" && dia.reflection ? renderOracion("Reflexión", dia.reflection) : ""}
+                ${novena.id !== "novena-de-aguinaldos" && dia.intention?.text ? renderOracion("Intención del día", dia.intention.text) : ""}
                 ${renderOracionesDelDia(novena, dia)}
                 ${dia.action ? renderListaSeccion("Compromiso del día", [dia.action]) : ""}
                 ${novena.id === "beata-clara-fey" && novena.intercessionPrayer?.text
