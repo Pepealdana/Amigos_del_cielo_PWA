@@ -157,5 +157,9 @@
       "schedulesNovena": true
     }
   ],
-  "gozosRefrain": "¡Ven a nuestras almas! ¡Ven, no tardes tanto!"
+  "gozosRefrain": "¡Ven a nuestras almas! ¡Ven, no tardes tanto!",
+  "feast": {
+    "movable": true,
+    "text": "Preparación a la Navidad — tradicionalmente del 16 al 24 de diciembre"
+  }
 }
