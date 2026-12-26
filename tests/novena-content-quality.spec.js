@@ -65,7 +65,11 @@ test("Novena de Aguinaldos conserva fechas fijas y saltos de párrafo en el cont
 
     expect(entry).toBeTruthy();
     expect(entry.feast.movable).toBe(false);
+    expect(entry.feast.day).toBe(16);
+    expect(entry.feast.month).toBe(12);
     expect(novena.feast.movable).toBe(false);
+    expect(novena.feast.day).toBe(16);
+    expect(novena.feast.month).toBe(12);
     expect(novena.feast.text).toContain("16 al 24 de diciembre");
     expect(novena.prayers.daily).toContain("\n\n");
     expect(novena.days.every(day => day.consideration.includes("\n\n"))).toBe(true);
