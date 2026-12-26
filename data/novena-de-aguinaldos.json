@@ -1,0 +1,159 @@
+{
+  "id": "novena-de-aguinaldos",
+  "slug": "novena-de-aguinaldos",
+  "name": "Novena de Aguinaldos",
+  "title": "Novena de Aguinaldos",
+  "subtitle": "Tradición colombiana para preparar el nacimiento del Niño Jesús",
+  "category": "Devociones",
+  "image": "assets/images/santos/nino_jesus.webp",
+  "description": "Texto tradicional colombiano para los nueve días de preparación a la Navidad.",
+  "novena": {
+    "days": 9
+  },
+  "status": "published",
+  "content": {
+    "mode": "inline",
+    "folder": ""
+  },
+  "ui": {
+    "primaryColor": "#244A73",
+    "secondaryColor": "#D9B66B",
+    "icon": "✦"
+  },
+  "patronages": [
+    "Preparación espiritual para la Navidad",
+    "Familias y comunidades"
+  ],
+  "virtues": [
+    "Fe",
+    "Humildad",
+    "Esperanza",
+    "Caridad",
+    "Adoración"
+  ],
+  "search": [
+    "navidad",
+    "aguinaldos",
+    "niño jesus",
+    "niño Jesús",
+    "adviento",
+    "gozos",
+    "nacimiento"
+  ],
+  "openingPrayer": "",
+  "prayerStructure": {
+    "type": "traditional-christmas",
+    "dailyPrayerFields": [
+      "consideration"
+    ],
+    "closingPrayers": []
+  },
+  "prayers": {
+    "daily": "Benignísimo Dios de infinita caridad, que tanto amasteis a los hombres, que les disteis en vuestro Hijo la mejor prenda de vuestro amor, para que hecho hombre en las entrañas de una Virgen naciese en un pesebre para nuestra salud y remedio; yo, en nombre de todos los mortales, os doy infinitas gracias por tan soberano beneficio.\n\nEn retorno de él os ofrezco la pobreza, humildad y demás virtudes de vuestro Hijo humanado, suplicándoos por sus divinos méritos, por las incomodidades con que nació y por las tiernas lágrimas que derramó en el pesebre, que dispongáis nuestros corazones con humildad profunda, con amor encendido, con total desprecio de todo lo terreno, para que Jesús recién nacido tenga en ellos su cuna y more eternamente. Amén.",
+    "mary": "Soberana María, que por vuestras grandes virtudes y especialmente por vuestra humildad merecisteis que todo un Dios os escogiese por madre suya, os suplico que vos misma preparéis y dispongáis mi alma y la de todos los que en este tiempo hicieren esta novena para el nacimiento espiritual de vuestro adorado Hijo.\n\n¡Oh dulcísima Madre! Comunicadme algo del profundo recogimiento y divina ternura con que le aguardasteis vos, para que nos hagáis menos indignos de verle, amarle y adorarle por toda la eternidad. Amén.",
+    "joseph": "¡Oh santísimo José, esposo de María y padre putativo de Jesús! Infinitas gracias doy a Dios porque os escogió para tan soberanos ministerios y os adornó con todos los dones proporcionados a tan excelente grandeza.\n\nOs ruego, por el amor que tuvisteis al Divino Niño, me abracéis en fervorosos deseos de verle y recibirle sacramentalmente, mientras en su divina esencia le veo y le gozo en el cielo. Amén.",
+    "child": "Acordáos ¡oh dulcísimo Niño Jesús!, que dijisteis a la venerable Margarita del Santísimo Sacramento, y en persona suya a todos vuestros devotos estas palabras tan consoladoras para nuestra pobre humanidad agobiada y doliente: “Todo lo que quieras pedir, pídelo por los méritos de mi infancia y nada te será negado”. Llenos de confianza en Vos, oh Jesús, que sois la misma verdad, venimos a exponeros toda nuestra miseria. Ayudadnos a llevar una vida santa, para conseguir una eternidad bienaventurada. Concedednos por los méritos de vuestra encarnación y de vuestra infancia, la gracia de la cual necesitamos tanto. Nos entregamos a Vos, ¡oh Niño omnipotente! seguros de que no quedará frustrada nuestra esperanza y de que en virtud de vuestra divina promesa, acogeréis y despacharéis favorablemente nuestra súplica. Amén."
+  },
+  "gozos": [
+    "Dulce Jesús mío,\nmi Niño adorado,\n¡ven a nuestras almas!\n¡Ven, no tardes tanto!",
+    "¡Oh Sapiencia suma\ndel Dios soberano,\nque a infantil alcance\nte rebajas sacro!\n\n¡Oh Divino Niño,\nven para enseñarnos\nla prudencia que hace\nverdaderos sabios!",
+    "¡Oh Adonai potente\nque a Moisés hablando,\nde Israel al pueblo\ndisteis los mandatos!\n\n¡Ah, ven prontamente\npara rescatarnos,\ny que un Niño débil\nmuestre fuerte brazo!",
+    "¡Oh raíz sagrada\nde Jesé, que en lo alto\npresentas al orbe\ntu fragante nardo!\n\n¡Dulcísimo Niño,\nque has sido llamado\nLirio de los valles,\nBella flor del campo!",
+    "¡Llave de David\nque abre al desterrado\nlas cerradas puertas\nde regio palacio!\n\n¡Sácanos, oh Niño,\ncon tu blanda mano,\nde la cárcel triste\nque labró el pecado!",
+    "¡Oh lumbre de Oriente,\nsol de eternos rayos,\nque entre las tinieblas\ntu esplendor veamos!\n\n¡Niño tan precioso,\ndicha del cristiano,\nluzca la sonrisa\nde tus dulces labios!",
+    "¡Espejo sin mancha,\nSanto de los santos,\nsin igual imagen\ndel Dios soberano!\n\n¡Borra nuestras culpas,\nsalva al desterrado,\ny en forma de Niño\nda al mísero amparo!",
+    "¡Rey de las naciones,\nEmmanuel preclaro,\nde Israel anhelo,\nPastor del rebaño!\n\n¡Niño que apacientas\ncon suave cayado,\nya a la oveja arisca,\nya al cordero manso!",
+    "¡Ábranse los cielos\ny llueva de lo alto\nbienhechor rocío,\ncomo riego santo!\n\n¡Ven, hermoso Niño!\n¡Ven, Dios humanado!\n¡Luce, hermosa estrella!\n¡Brota, flor del campo!",
+    "¡Ven, que ya María\npreviene sus brazos,\ndo su Niño vean\nen tiempo cercano!\n\n¡Ven, que ya José,\ncon anhelo sacro,\nse dispone a hacerse\nde tu amor sagrario!",
+    "¡Del débil, auxilio;\ndel doliente, amparo;\nconsuelo del triste,\nluz del desterrado!\n\n¡Vida de mi vida,\nmi dueño adorado,\nmi constante amigo,\nmi divino hermano!",
+    "¡Veante mis ojos\nde ti enamorados!\n¡Bese ya tus plantas!\n¡Bese ya tus manos!\n\n¡Postrado en tierra,\nte tiendo los brazos,\ny aún más que mis frases\nte dice mi llanto!",
+    "¡Ven, Salvador nuestro,\npor quien suspiramos!\n¡Ven a nuestras almas!\n¡Ven, no tardes tanto!"
+  ],
+  "days": [
+    {
+      "day": 1,
+      "title": "Consideración del día 1",
+      "consideration": "En el principio de los tiempos el Verbo reposaba en el seno de su Padre, en lo más alto de los cielos; allí era la causa, a la par que el modelo de toda la creación.\n\nEn esas profundidades de una incalculable eternidad permanecía el Niño de Belén.\n\nAllí es donde debemos buscar sus principios que jamás han comenzado; de allí debemos datar la genealogía del Eterno, que no tiene antepasados, y contemplar la vida de complacencia infinita que allí llevaba.\n\nLa vida del Verbo Eterno en el seno de su Padre era una vida maravillosa y sin embargo, misterio sublime, busca otra morada: una mansión creada.\n\nNo era porque en su mansión eterna faltase algo a su infinita felicidad, sino porque su misericordia infinita anhelaba la redención y la salvación del género humano, que sin Él no podría verificarse.\n\nEl pecado de Adán había ofendido a un Dios y esa ofensa infinita no podría ser condonada sino por los méritos del mismo Dios.\n\nLa raza de Adán había desobedecido y merecido un castigo eterno; era, pues, necesario para salvarla y satisfacer su culpa, que Dios, sin dejar el cielo, tomase la forma del hombre sobre la tierra y con la obediencia a los designios de su Padre, expiase aquella desobediencia, ingratitud y rebeldía.\n\nEra necesario en las miras de su amor, que tomase la forma, las debilidades e ignorancia inconcientes de la infancia, para expiar las debilidades e ignorancia sistemáticas del hombre; que creciese para darle crecimiento espiritual; que sufriese, para enseñarle a morir a sus pasiones y a su orgullo y por eso el Verbo Eterno ardiendo en deseos de salvar al hombre resolvió hacerse hombre también y así redimir al culpable.",
+      "virtue": "Preparación para la Navidad"
+    },
+    {
+      "day": 2,
+      "title": "Consideración del día 2",
+      "consideration": "El Verbo Eterno se halla a punto de tomar su naturaleza creada en la santa casa de Nazaret, en donde moraban María y José.\n\nCuando la sombra del secreto divino vino a deslizarse sobre ella, María estaba sola y engolfada en la oración.\n\nPasaba las silenciosas horas de la noche en la unión más estrecha con Dios y mientras oraba, el Verbo tomó posesión de su morada creada.\n\nSin embargo, no llegó inopinadamente; antes de presentarse, envió un mensajero que fue el Arcángel San Gabriel, para pedir a María de parte de Dios su consentimiento para la encarnación.\n\nEl Creador no quiso efectuar este gran misterio sin la aquiescencia de su criatura.\n\nAquel momento fue muy solemne: era potestativo en María el rehusar… con qué adorables delicias, con qué inefable complacencia aguardaría la Santísima Trinidad a que María abriese los labios y pronunciase el fiat que debió de ser suave melodía para sus oídos, y con el cual se conformaba su profunda humildad a la omnipotente voluntad divina.\n\nLa Virgen inmaculada ha dado su asentimiento.\n\nEl Arcángel ha desaparecido.\n\nDios se ha revestido de una naturaleza creada; la voluntad eterna está cumplida y la creación completa.\n\nEn las regiones del mundo angélico estallaba un júbilo inmenso, pero la Virgen María ni lo oía, ni hubiera prestado atención a él.\n\nTenía inclinada la cabeza y su alma estaba sumida en un silencio que se asemejaba al de Dios.\n\nEl Verbo se había hecho carne y aunque todavía invisible para el mundo, habitaba ya entre los hombres a quienes su inmenso amor había venido a rescatar.\n\nNo era ya sólo el Verbo Eterno, era el Niño Jesús, revestido de la apariencia humana y justificando ya el elogio que de Él han hecho todas las generaciones al llamarle: el más hermoso de los hijos de los hombres.",
+      "virtue": "Preparación para la Navidad"
+    },
+    {
+      "day": 3,
+      "title": "Consideración del día 3",
+      "consideration": "Así había comenzado su vida encarnada el Niño Jesús.\n\nConsideremos el alma gloriosa y el santo cuerpo que había tomado, adorándolos profundamente.\n\nAdmirando en primer lugar el alma de ese divino Niño, consideremos en ella la plenitud de su gracia santificadora, la de su ciencia beatífica y por la cual, desde el primer momento de su vida vio la divina Esencia más claramente que todos los ángeles y leyó lo pasado y lo porvenir con todos sus arcanos conocimientos.\n\nNo supo nunca por adquisición voluntaria nada que no supiese por infusión desde el primer momento de su ser; pero Él adoptó todas las enfermedades de nuestra naturaleza a que dignamente podía someterse aún cuando no fuesen necesarias para la grande obra que debía cumplir.\n\nPidámosle que sus divinas facultades suplan la debilidad de las nuestras y les dé nueva energía; que su memoria nos enseñe a recordar sus beneficios; su entendimiento a pensar en Él, a no hacer sino su voluntad, lo que Él quiere y en servicio suyo.\n\nDel alma del Niño Jesús pasemos ahora a su cuerpo, que era un mundo de maravillas, una obra maestra de la mano de Dios.\n\nNo era, como el nuestro, una traba para el alma, era, por el contrario, un nuevo elemento de santidad.\n\nQuiso que fuese pequeño y débil como el de todos los niños y sujeto a todas las incomodidades de la infancia, para asemejarse más a nosotros y participar en nuestras humillaciones.\n\nEl Espíritu Santo formó ese cuerpecito con tal delicadeza y tal capacidad de sentir, que pudiese sufrir hasta el exceso para cumplir la grande obra de nuestra Redención.\n\nLa belleza de ese cuerpo del Divino Niño fue superior a cuanto se ha imaginado jamás; y la divina sangre que por sus venas empezó a circular desde el momento de su Encarnación, es la que lava todas las manchas del mundo culpable.\n\nPidámosle que lave las nuestras en el sacramento de la penitencia, para que el día de su dichosa Navidad nos encuentre purificados, perdonados y dispuestos a recibirle con amor y provecho espiritual.",
+      "virtue": "Preparación para la Navidad"
+    },
+    {
+      "day": 4,
+      "title": "Consideración del día 4",
+      "consideration": "Desde el seno de su Madre comenzó el Niño Jesús a poner en práctica su eterna sumisión a Dios, que continuó sin la menor interrupción durante toda su vida.\n\nAdoraba a su Eterno Padre, le amaba, se sometía a su voluntad; aceptaba con resignación el estado en que se hallaba, conociendo toda su debilidad, toda su humillación, todas sus incomodidades.\n\n¿Quién de nosotros quisiera retroceder a un estado semejante con el pleno goce de la razón y de la reflexión?\n\n¿Quién pudiera sostener a sabiendas un martirio tan prolongado, tan penoso de todas maneras?\n\nPor ahí entró el Divino Niño en su dolorosa y humillante carrera; así empezó a anonadarse delante de su Padre; a enseñarnos lo que Dios merece por parte de su criatura; a expiar nuestro orgullo, origen de todos nuestros pecados y hacernos sentir toda la criminalidad y el desorden de este orgullo.\n\n¿Deseamos hacer una verdadera oración?\n\nEmpecemos por formarnos de ella una exacta idea, contemplando al Niño en el seno de su Madre.\n\nEl Divino Niño ora del modo más excelente.\n\nNo habla, no medita, ni se deshace en tiernos afectos.\n\nSu mismo estado, aceptado con la intención de honrar a Dios en su oración: y en ese estado expresa altamente todo lo que Dios merece, y de qué modo quiere ser adorado por nosotros.\n\nUnámonos a las adoraciones del Niño Dios en el seno de María; unámonos a su profundo abatimiento, y sea éste el primer efecto de nuestro sacrificio a Dios, no para ser algo como lo pretende continuamente nuestra vanidad, sino para ser nada, para quedar eternamente consumidos y anonadados, para renunciar a la estimación de nosotros mismos, a todo cuidado de nuestra grandeza, aunque sea espiritual; a todo movimiento de vanagloria.\n\nDesaparezcamos a nuestros propios ojos, y que Dios sólo sea todo para nosotros.",
+      "virtue": "Preparación para la Navidad"
+    },
+    {
+      "day": 5,
+      "title": "Consideración del día 5",
+      "consideration": "Ya hemos visto la vida que llevaba el Niño Jesús en el seno de su purísima Madre; veamos hoy también la vida que llevaba también María, durante el mismo espacio de tiempo.\n\nNecesidad hay de que nos detengamos en ella si queremos comprender, en cuanto es posible a nuestra limitada capacidad, los sublimes misterios de la Encarnación y el modo como hemos de corresponder a ellos.\n\nMaría no cesaba de suspirar por el momento en que gozaría de esa visión beatífica terrestre: la faz de Dios encarnado.\n\nEstaba a punto de ver aquella faz humana que debía iluminar el cielo durante toda la eternidad.\n\nIba a leer el amor filial en aquellos mismos ojos cuyos rayos debían esparcir para siempre la felicidad en millones de elegidos.\n\nIba a ver aquel rostro todos los días, a todas horas, cada instante durante muchos años.\n\nIba a verle en la ignorancia aparente de la infancia, en los encantos particulares de la juventud y en la serenidad reflexiva de la edad madura.\n\nHaría todo lo que quisiese de aquella faz divina: podría estrecharla contra la suya con toda la libertad del amor materno; cubrir de besos los labios que debían pronunciar la sentencia a todos los hombres; contemplarla a su gusto durante su sueño o despierto hasta que la hubiese aprendido de memoria.\n\n¡Cuán ardientemente deseaba ese día!\n\n¡Tal era la vida de expectativa de María!\n\nEra inaudita en sí misma, más no por eso dejaba de ser el tipo magnífico de toda vida cristiana.\n\nNo nos contentemos con admirar a Jesús residiendo en María, sino que pensemos que en nosotros también reside por esencia, potencia y presencia.\n\nSi Jesús nace continuamente en nosotros y de nosotros por las buenas obras que nos hacen capaces de cumplir, y por nuestra cooperación a la gracia; por manera que el alma del que se halla en gracia es un seno perpetuo de María, un Belén interior sin fin.\n\nDespués de la comunión, Jesús habita en nosotros, durante algunos instantes, real y sustancialmente como Dios y como hombre, porque el mismo Niño que estaba en María está también en el Santísimo Sacramento.\n\n¿Qué es todo eso sino una participación de la vida de María durante esos maravillosos meses y una expectativa tan llena de delicias como la suya?",
+      "virtue": "Preparación para la Navidad"
+    },
+    {
+      "day": 6,
+      "title": "Consideración del día 6",
+      "consideration": "Jesús había sido concebido en Nazaret, domicilio de José y María, y allí era de creerse que había de nacer, según todas las probabilidades.\n\nMás Dios lo tenía dispuesto de otra manera y los profetas habían anunciado que el Mesías nacería en Belén de Judá, ciudad de David.\n\nPara que se cumpliera esta predicción, Dios se sirvió de un medio que no parecía tener ninguna relación con este objeto, a saber: la orden dada por el emperador Augusto de que todos los súbditos del imperio romano se empadronasen en el lugar de donde eran originarios.\n\nMaría y José, como descendientes que eran de David, no estaban dispensados de ir a Belén; y ni la situación de la Virgen Santísima, ni la necesidad en que estaba José del trabajo diario que le aseguraba la subsistencia, pudo eximirles de este largo y penoso viaje, en la estación más rigurosa e incómoda del año.\n\nNo ignoraba Jesús en qué lugar debía nacer, e inspira a sus padres que se entreguen a la Providencia, y que de esta manera concurran inconcientemente a la ejecución de sus designios.\n\nAlmas interiores: observad este manejo del Divino Niño, porque es el más importante de la vida espiritual: aprended que quien se haya entregado a Dios ya no ha de pertenecerse a sí mismo, ni ha de querer a cada instante sino lo que Dios quiera para él, siguiéndole ciegamente aún en las cosas exteriores, tales como el cambio de lugar donde quiera que le plazca conducirle.\n\nOcasión tendréis de observar esta dependencia y esta fidelidad inviolable en toda la vida de Jesucristo y este es el punto sobre el cual se han esmerado en imitarle los santos y las almas verdaderamente interiores, renunciando absolutamente a su propia voluntad.",
+      "virtue": "Preparación para la Navidad"
+    },
+    {
+      "day": 7,
+      "title": "Consideración del día 7",
+      "consideration": "Representémonos el viaje de María y José hacia Belén, llevando consigo, aún no nacido, al creador del Universo, hecho hombre.\n\nContemplemos la humildad y la obediencia de ese Divino Niño, que aunque de raza judía y habiendo amado durante siglos a su pueblo con una predilección inexplicable obedece así a un príncipe extranjero que forma el censo de población de su provincia, como si hubiese para él en esa circunstancia algo que le halagase, y quisiese apresurarse a aprovechar la ocasión de hacerse empadronar oficial y auténticamente como súbdito en el momento en que venía al mundo.\n\n¿No es extraño que la humillación, que causa tan invencible repugnancia a la criatura, parezca ser la única cosa creada que tenga atractivos para el Creador?\n\n¿No nos enseñará la humildad de Jesús a amar esa hermosa virtud?\n\n¡Ah!\n\nQue llegue el momento en que aparezca el deseado de las naciones, porque todo clama por ese feliz acontecimiento.\n\nEl mundo sumido en la oscuridad y en el malestar, buscando y no encontrando el alivio de sus males, suspira por su libertador.\n\nEl anhelo de José y la expectativa de María, son cosas que no pueden explicar el lenguaje humano.\n\nEl Padre Eterno se halla, si nos es lícito emplear esta expresión, adorablemente impaciente por dar a su hijo único al mundo y verle ocupar su puesto entre las criaturas visibles.\n\nEl Espíritu Santo arde en deseos de presentar a la luz del día esa santa humanidad tan bella y que Él mismo ha formado con tan especial y divino esmero.\n\nEn cuanto al Divino Niño, objeto de tantos anhelos, recordemos que hacia nosotros avanza lo mismo que hacia Belén.\n\nApresuremos con nuestro deseo el momento de su llegada; purifiquemos nuestras almas para que sean su mística morada y nuestros corazones para que sean su mansión terrenal; que nuestros actos de mortificación y desprendimiento “preparen los caminos del Señor y hagan rectos sus senderos”.",
+      "virtue": "Preparación para la Navidad"
+    },
+    {
+      "day": 8,
+      "title": "Consideración del día 8",
+      "consideration": "Llegan a Belén José y María, buscando hospedaje en los mesones; pero no lo encuentran, ya por hallarse todos ocupados, ya porque se les desechase a causa de su pobreza.\n\nEmpero, nada puede turbar la paz interior de los que están fijos en Dios.\n\nSi José experimentaba tristeza cuando era rechazado de casa en casa, porque pensaba en María y en el Niño, sonreíase también con santa tranquilidad cuando fijaba la mirada en su casta esposa.\n\nEl Niño, aún no nacido, regocijábase de aquellas negativas, que eran el preludio de sus humillaciones venideras.\n\nCada voz áspera, el ruido de cada puerta que se cerraba ante ellos, era una dulce melodía para sus oídos.\n\nEso era lo que había venido a buscar.\n\nEl deseo de esas humillaciones era lo que había contribuido a hacerle tomar la forma humana.\n\n¡Oh Divino Niño de Belén!\n\nEsos días que tantos han pasado en fiestas y diversiones o descansando muellemente en cómodas y ricas mansiones, han sido para vuestros padres un día de fatiga y vejaciones de toda clase.\n\n¡Ay! el espíritu de Belén es el de un mundo que ha olvidado a Dios.\n\n¿Cuántas veces no ha sido también el nuestro?\n\n¿No cerramos continuamente con ruda ignorancia la puerta a los llamamientos de Dios que nos solicita a convertirnos, o a santificarnos o a conformarnos con su voluntad?\n\n¿No hacemos mal uso de nuestras penas, desconociendo su carácter celestial, aunque cada uno a su modo lo lleva grabado en sí?\n\nDios viene a nosotros muchas veces en la vida, pero no conocemos su faz.\n\nNo le conocemos sino cuando nos vuelve la espalda y se aleja después de nuestra negativa.\n\nPónese el sol del 24 de diciembre detrás de los tejados de Belén y sus últimos rayos doran la cima de las rocas escarpadas que le rodean.\n\nHombres groseros codean rudamente al Señor en las calles de aquella aldea oriental y cierran sus puertas al ver a su Madre.\n\nLa bóveda de los cielos aparece purpurina por encima de aquellas colinas frecuentadas por los pastores.\n\nLas estrellas van apareciendo una tras otra.\n\nAlgunas horas más y aparecerá el Verbo Eterno.",
+      "virtue": "Preparación para la Navidad"
+    },
+    {
+      "day": 9,
+      "title": "Consideración del día 9",
+      "consideration": "La noche ha cerrado del todo en las campiñas de Belén.\n\nDesechados por los hombres y viéndose sin abrigo, María y José han salido de la inhospitalaria población y se han refugiado en una gruta que se encontraba al pié de la colina.\n\nSeguía a la Reina de los ángeles el jumento que les había servido de humilde cabalgadura durante el viaje y en aquella cueva hallaron un manso buey, dejado allí probablemente por alguno de los caminantes que habían ido a buscar hospedaje en la ciudad.\n\nEl Divino Niño, desconocido por sus criaturas racionales, va a tener que acudir a las irracionales para que calienten con su tibio aliento la atmósfera helada de esa noche de invierno y le manifiesten con esto su humilde actitud, el respeto y la adoración que le había negado Belén.\n\nLa rojiza linterna que José tenía en la mano iluminaba tenuemente ese pobrísimo recinto, ese pesebre lleno de paja, que es figura profética de las maravillas del altar y de la íntima y prodigiosa unión eucarística que Jesús ha de contraer con los hombres.\n\nMaría está en adoración en medio de la gruta, y así van pasando silenciosamente las horas de esa noche llena de misterio.\n\nPero ha llegado la media noche y de repente vemos dentro de ese pesebre poco antes vacío, al Divino Niño esperado, vaticinado, deseado durante cuatro mil años con tan inefables anhelos.\n\nA sus pies se postra su Santísima Madre en los transportes de una adoración de la cual nada puede dar idea.\n\nJosé también se le acerca y le rinde el homenaje con que inaugura su misterioso e imponderable oficio de padre putativo del Redentor de los hombres.\n\nLa multitud de ángeles que descienden del cielo a contemplar esa maravilla sin par, deja estallar su alegría y hace vibrar en los aires las armonías de ese Gloria in excelsis, que es el eco de adoración que se produce en torno del trono del Altísimo, hecha perceptible por un instante a los oídos de la pobre tierra.\n\nConvocados por ellos, vienen en tropel los pastores de la comarca a adorar al “recién nacido” y a presentarle sus humildes ofrendas.\n\nYa brilla en Oriente la misteriosa estrella de Jacob; y ya se pone en marcha hacia Belén la caravana espléndida de los Reyes Magos, que dentro de pocos días vendrán a depositar a los pies del Divino Niño el oro, el incienso y la mirra, que son símbolos de la caridad, de la oración y de la mortificación.\n\n¡Oh, adorable Niño!\n\nNosotros también, los que hemos hecho esta novena, para prepararnos al día de vuestra Navidad, queremos ofreceros nuestra pobre adoración; ¡no la rechacéis!, venid a nuestras almas, venid a nuestros corazones llenos de amor.\n\nEncended en ellos la devoción a vuestra santa infancia, no intermitente y sólo circunscrita al tiempo de vuestra Navidad, sino siempre y en todos los tiempos; devoción que fielmente practicada y celosamente propagada, nos conduzca a la vida eterna, librándonos del pecado y sembrando en nosotros todas las virtudes cristianas.",
+      "virtue": "Preparación para la Navidad"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Novena de Aguinaldos Colombiana Completa",
+      "organization": "Documento PDF proporcionado en esta conversación",
+      "type": "traditional-text",
+      "note": "Texto base de las oraciones, consideraciones y gozos. Transcripción conservada conforme al documento; no se atribuye autoría o edición que el PDF no identifica."
+    }
+  ],
+  "metadata": {
+    "version": "1.0.0",
+    "language": "es",
+    "author": "Amigos del Cielo",
+    "textNote": "Transcripción del texto tradicional según el PDF fuente facilitado para esta edición. Se omiten tabla de contenido y villancicos. No se afirma autoría, edición ni aprobación eclesiástica específica no indicada en el documento."
+  },
+  "calendarEvents": [
+    {
+      "id": "novena-de-aguinaldos-christmas-season",
+      "type": "legacy-unknown",
+      "label": "Novena de Aguinaldos — preparación a la Navidad",
+      "scope": {
+        "type": "devotional",
+        "country": "CO",
+        "region": "Colombia",
+        "authority": "Tradición devocional colombiana"
+      },
+      "rank": null,
+      "sourceIds": [],
+      "displayInCalendar": true,
+      "schedulesNovena": true
+    }
+  ]
+}
