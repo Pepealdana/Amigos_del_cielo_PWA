@@ -50,6 +50,17 @@ function validateDays(data, file) {
 
     seenDays.add(Number(day.day));
 
+    if (data.id === 'novena-de-aguinaldos') {
+      if (typeof day.title !== 'string' || !day.title.trim() ||
+          typeof day.consideration !== 'string' || !day.consideration.trim()) {
+        report(file, 'el día ' + expected + ' debe conservar su título y consideración tradicional.');
+      }
+      if (expected === 9 && day.rubric !== 'Todo lo demás se reza como en el día primero.') {
+        report(file, 'el día 9 debe conservar la indicación de repetir la estructura del día primero.');
+      }
+      continue;
+    }
+
     for (const field of DAY_FIELDS) {
       const value = day[field];
       const valido =
