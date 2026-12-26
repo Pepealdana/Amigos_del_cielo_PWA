@@ -1152,7 +1152,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         );
     });
 
-    test("el App Shell incluye los archivos de las 119 novenas publicadas para uso offline", async ({ page }) => {
+    test("el App Shell incluye los archivos de las 120 novenas publicadas para uso offline", async ({ page }) => {
         await page.goto("/");
 
         const auditoria = await page.evaluate(async () => {
@@ -1189,7 +1189,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
             };
         });
 
-        expect(auditoria.totalPublicados).toBeGreaterThanOrEqual(119);
+        expect(auditoria.totalPublicados).toBeGreaterThanOrEqual(120);
         expect(auditoria.faltantes).toEqual([]);
     });
 
