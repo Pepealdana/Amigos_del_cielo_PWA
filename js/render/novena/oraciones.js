@@ -9,6 +9,29 @@
 ========================================== */
 
 function renderOracionesDelDia(novena, dia) {
+    if (novena?.id === "divina-misericordia") {
+        const contenido = novena.resources?.chapletText;
+        if (!contenido) return "";
+        const inicio = (contenido.opening || []).map(item =>
+            renderOracion(item[0], item[1])
+        ).join("");
+        const decena = Array.from({ length: 5 }, (_, index) => `
+            <section class="prayer divine-mercy-decade" aria-label="Decena ${index + 1}">
+                <h4>Decena ${index + 1}</h4>
+                ${renderOracion("Padre eterno", contenido.large)}
+                ${renderOracion("En las diez cuentas", contenido.small)}
+            </section>
+        `).join("");
+        return `
+            <section class="divine-mercy-daily" aria-label="Coronilla a la Divina Misericordia">
+                <h3>Coronilla a la Divina Misericordia</h3>
+                ${renderOracion("Oraciones iniciales", "Al comenzar, reza una vez cada oración:")}
+                ${inicio}
+                ${decena}
+                ${renderOracion("Oración final · 3 veces", contenido.ending)}
+            </section>
+        `;
+    }
 
     if (novena?.id === "novena-de-aguinaldos") {
         const texto = novena.prayers || {};
@@ -17,7 +40,6 @@ function renderOracionesDelDia(novena, dia) {
             cantidad > 1 ? `Rezar ${cantidad} veces: ${titulo}` : titulo,
             comun(id)
         );
-
         const gozos = [
             ...(novena.gozos || []).slice(0, 1),
             ...((novena.gozos || []).slice(1).flatMap(estrofa => [
@@ -25,7 +47,6 @@ function renderOracionesDelDia(novena, dia) {
                 novena.gozosRefrain || "¡Ven a nuestras almas! ¡Ven, no tardes tanto!"
             ]))
         ];
-
         return `
             ${renderSenalDeLaCruz()}
             ${renderOracion("Oración para todos los días", texto.daily || "")}
@@ -42,40 +63,22 @@ function renderOracionesDelDia(novena, dia) {
             <section class="prayer novena-aguinaldos-gozos" aria-label="Gozos al Niño Jesús">
                 <h3>Gozos al Niño Jesús</h3>
                 ${gozos.map((estrofa, index) => renderOracion(
-                    index === 0 ? "Todos" : (index === 1 ? "Coro" : "Gozos"),
-                    estrofa
+                    index === 0 ? "Todos" : (index === 1 ? "Coro" : "Gozos"), estrofa
                 )).join("")}
             </section>
             ${renderOracion("Oración al Niño Jesús", texto.child || "")}
         `;
     }
 
-
-
     const fields = Array.isArray(novena?.prayerStructure?.dailyPrayerFields)
-        ? novena.prayerStructure.dailyPrayerFields
-        : ["prayer"];
-
+        ? novena.prayerStructure.dailyPrayerFields : ["prayer"];
     return fields.map(field => {
-
         const value = dia?.[field];
-
-        if (!value) {
-            return "";
-        }
-
+        if (!value) return "";
         if (typeof value === "object" && !Array.isArray(value)) {
-            return renderOracion(
-                value.title || "Oración",
-                value.text || ""
-            );
+            return renderOracion(value.title || "Oración", value.text || "");
         }
-
-        return renderOracion(
-            field === "eternalFather" ? "Oración al Padre eterno" : "Oración del día",
-            value
-        );
-
+        return renderOracion(field === "eternalFather" ? "Oración al Padre eterno" : "Oración del día", value);
     }).join("");
 }
 
