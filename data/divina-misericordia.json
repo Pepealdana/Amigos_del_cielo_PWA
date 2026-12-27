@@ -3,10 +3,10 @@
   "slug": "divina-misericordia",
   "name": "Divina Misericordia",
   "title": "Novena de la Divina Misericordia",
-  "subtitle": "Según el Diario de Santa Faustina Kowalska, nn. 1209–1229",
+  "subtitle": "Intenciones del Diario (1209–1229) y Coronilla (796)",
   "category": "Devociones",
   "image": "assets/images/santos/divina_misericordia.webp",
-  "description": "Novena transmitida por Santa Faustina Kowalska, centrada en llevar ante Jesús distintos grupos de almas y pedir para ellas la misericordia del Padre.",
+  "description": "Nueve intenciones que Jesús confió a santa Faustina, acompañadas cada día por la Coronilla a la Divina Misericordia. Preparación para la Fiesta de la Misericordia.",
   "novena": {
     "days": 9
   },
@@ -226,7 +226,7 @@
   "days": [
     {
       "day": 1,
-      "sourceReference": "Diario 1209–1210",
+      "sourceReference": "Diario 1209–1211",
       "theme": "Toda la humanidad y especialmente los pecadores",
       "title": "Día 1 · Toda la humanidad y especialmente los pecadores",
       "jesusText": "Hoy, tráeme a toda la humanidad y especialmente a todos los pecadores, y sumérgelos en el mar de mi misericordia. De esta forma me consolarás de la amarga tristeza en que me sumerge la pérdida de las almas.",
@@ -235,7 +235,7 @@
     },
     {
       "day": 2,
-      "sourceReference": "Diario 1211–1212",
+      "sourceReference": "Diario 1212–1213",
       "theme": "Sacerdotes y religiosos",
       "title": "Día 2 · Sacerdotes y religiosos",
       "jesusText": "Hoy, tráeme a las almas de los sacerdotes y las almas de los religiosos, y sumérgelas en mi misericordia insondable. Fueron ellas las que me dieron fortaleza para soportar mi amarga Pasión. A través de ellas, como a través de canales, mi misericordia fluye hacia la humanidad.",
@@ -244,7 +244,7 @@
     },
     {
       "day": 3,
-      "sourceReference": "Diario 1213–1214",
+      "sourceReference": "Diario 1214–1215",
       "theme": "Almas devotas y fieles",
       "title": "Día 3 · Almas devotas y fieles",
       "jesusText": "Hoy, tráeme a todas las almas devotas y fieles, y sumérgelas en el mar de mi misericordia. Estas almas me consolaron a lo largo del Vía Crucis. Fueron una gota de consuelo en medio de un mar de amargura.",
@@ -253,7 +253,7 @@
     },
     {
       "day": 4,
-      "sourceReference": "Diario 1215–1216",
+      "sourceReference": "Diario 1216–1217",
       "theme": "Paganos y quienes todavía no conocen a Jesús",
       "title": "Día 4 · Paganos y quienes todavía no conocen a Jesús",
       "jesusText": "Hoy, tráeme a los paganos y aquellos que todavía no me conocen. También pensaba en ellos durante mi amarga Pasión y su futuro celo consoló mi Corazón. Sumérgelos en el mar de mi misericordia.",
@@ -262,7 +262,7 @@
     },
     {
       "day": 5,
-      "sourceReference": "Diario 1217–1218",
+      "sourceReference": "Diario 1218–1219",
       "theme": "Hermanos separados",
       "title": "Día 5 · Hermanos separados",
       "jesusText": "Hoy, tráeme a las almas de los hermanos separados, y sumérgelas en el mar de mi misericordia. Durante mi amarga Pasión, desgarraron mi cuerpo y mi Corazón, es decir, mi Iglesia. Según regresan a la Iglesia, mis llagas cicatrizan y de este modo alivian mi Pasión.",
@@ -271,7 +271,7 @@
     },
     {
       "day": 6,
-      "sourceReference": "Diario 1219–1220",
+      "sourceReference": "Diario 1220–1223",
       "theme": "Almas mansas y humildes y niños pequeños",
       "title": "Día 6 · Almas mansas y humildes y niños pequeños",
       "jesusText": "Hoy, tráeme a las almas mansas y humildes y a las almas de los niños pequeños, y sumérgelas en mi misericordia. Éstas son las almas más semejantes a mi Corazón. Ellas me fortalecieron durante mi amarga agonía. Las veía como ángeles terrestres que velarían al pie de mis altares. Sobre ellas derramo torrentes enteros de gracias. Solamente el alma humilde es capaz de recibir mi gracia; concedo mi confianza a las almas humildes.",
@@ -280,7 +280,7 @@
     },
     {
       "day": 7,
-      "sourceReference": "Diario 1221–1222",
+      "sourceReference": "Diario 1224–1225",
       "theme": "Almas que veneran y glorifican la misericordia",
       "title": "Día 7 · Almas que veneran y glorifican la misericordia",
       "jesusText": "Hoy, tráeme a las almas que veneran y glorifican mi misericordia de modo especial y sumérgelas en mi misericordia. Estas almas son las que más lamentaron mi Pasión y penetraron más profundamente en mi espíritu. Ellas son un reflejo viviente de mi Corazón compasivo. Estas almas resplandecerán con un resplandor especial en la vida futura. Ninguna de ellas irá al fuego del infierno. Defenderé de modo especial a cada una en la hora de la muerte.",
@@ -289,7 +289,7 @@
     },
     {
       "day": 8,
-      "sourceReference": "Diario 1223–1224",
+      "sourceReference": "Diario 1226–1227",
       "theme": "Almas del purgatorio",
       "title": "Día 8 · Almas del purgatorio",
       "jesusText": "Hoy, tráeme a las almas que están en la cárcel del purgatorio y sumérgelas en el abismo de mi misericordia. Que los torrentes de mi sangre refresquen el ardor del purgatorio. Todas estas almas son muy amadas por mí. Ellas cumplen con el justo castigo que se debe a mi justicia. Está en tu poder llevarles alivio. Haz uso de todas las indulgencias del tesoro de mi Iglesia y ofrécelas en su nombre... Oh, si conocieras los tormentos que ellas sufren ofrecerías continuamente por ellas las limosnas del espíritu y saldarías las deudas que tienen con mi justicia.",
@@ -298,7 +298,7 @@
     },
     {
       "day": 9,
-      "sourceReference": "Diario 1225–1226",
+      "sourceReference": "Diario 1228–1229",
       "theme": "Almas tibias",
       "title": "Día 9 · Almas tibias",
       "jesusText": "Hoy, tráeme a las almas tibias y sumérgelas en el abismo de mi misericordia. Estas almas son las que más dolorosamente hieren mi Corazón. A causa de las almas tibias, mi alma experimentó la más intensa repugnancia en el Huerto de los Olivos. A causa de ellas dije: Padre, aleja de mí este cáliz, si es tu voluntad. Para ellas, la última tabla de salvación consiste en recurrir a mi misericordia.",
