@@ -114,7 +114,7 @@ function renderDia(
                 ${novena.id === "beata-clara-fey" && novena.intercessionPrayer?.text
                     ? renderOracion(novena.intercessionPrayer.title, novena.intercessionPrayer.text)
                     : ""}
-                ${renderOracionesComunesDelDia(novena)}
+                ${novena.id === "divina-misericordia" ? "" : renderOracionesComunesDelDia(novena)}
                 ${renderOracionCierreNovena(novena, numeroDia, total)}
             ` : `
                 ${renderOracionAperturaNovena(novena)}
@@ -154,7 +154,7 @@ function renderDia(
                         : ""}
                     ${renderTransicionNovena("Presentemos ahora nuestra súplica, confiando en la intercesión y el ejemplo que hemos contemplado.")}
                     ${renderOracionesDelDia(novena, dia)}
-                    ${renderOracionesComunesDelDia(novena)}
+                    ${novena.id === "divina-misericordia" ? "" : renderOracionesComunesDelDia(novena)}
                     ${renderOracionCierreNovena(novena, numeroDia, total)}
                 </div>
             `}
