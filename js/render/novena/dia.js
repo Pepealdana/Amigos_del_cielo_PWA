@@ -95,14 +95,22 @@ function renderDia(
                 ${crearChip(escaparHTML(dia.virtue || ""))}
                 <div class="divider"></div>
 
-                ${dia.life?.text ? renderOracion(dia.life.title || "Conozcamos su vida", dia.life.text) : ""}
-                ${novena.id === "novena-de-aguinaldos" ? "" : renderLecturaBiblicaDelDia(dia)}
-                ${novena.id === "novena-de-aguinaldos" ? "" : renderAcompanamientoEspiritual(novena, dia)}
-                ${novena.id !== "novena-de-aguinaldos" && dia.learning?.text ? renderOracion(dia.learning.title || "¿Qué podemos aprender?", dia.learning.text) : ""}
-                ${novena.id !== "novena-de-aguinaldos" && dia.reflection ? renderOracion("Reflexión", dia.reflection) : ""}
-                ${novena.id !== "novena-de-aguinaldos" && dia.intention?.text ? renderOracion("Intención del día", dia.intention.text) : ""}
-                ${renderOracionesDelDia(novena, dia)}
-                ${dia.action ? renderListaSeccion("Compromiso del día", [dia.action]) : ""}
+                ${novena.id === "divina-misericordia" ? `
+                    ${renderSenalDeLaCruz()}
+                    ${renderOracion("Intención del día", dia.jesusText || "")}
+                    ${renderOracion("Oración a Jesús misericordioso", dia.prayerAdapted || "")}
+                    ${renderOracion("Oración al Padre eterno", dia.eternalFather || "")}
+                    ${renderOracionesDelDia(novena, dia)}
+                ` : `
+                    ${dia.life?.text ? renderOracion(dia.life.title || "Conozcamos su vida", dia.life.text) : ""}
+                    ${novena.id === "novena-de-aguinaldos" ? "" : renderLecturaBiblicaDelDia(dia)}
+                    ${novena.id === "novena-de-aguinaldos" ? "" : renderAcompanamientoEspiritual(novena, dia)}
+                    ${novena.id !== "novena-de-aguinaldos" && dia.learning?.text ? renderOracion(dia.learning.title || "¿Qué podemos aprender?", dia.learning.text) : ""}
+                    ${novena.id !== "novena-de-aguinaldos" && dia.reflection ? renderOracion("Reflexión", dia.reflection) : ""}
+                    ${novena.id !== "novena-de-aguinaldos" && dia.intention?.text ? renderOracion("Intención del día", dia.intention.text) : ""}
+                    ${renderOracionesDelDia(novena, dia)}
+                    ${dia.action ? renderListaSeccion("Compromiso del día", [dia.action]) : ""}
+                `}
                 ${novena.id === "beata-clara-fey" && novena.intercessionPrayer?.text
                     ? renderOracion(novena.intercessionPrayer.title, novena.intercessionPrayer.text)
                     : ""}
