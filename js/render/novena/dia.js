@@ -92,7 +92,7 @@ function renderDia(
                     ${escaparHTML(dia.title)}
                 </h3>
 
-                ${crearChip(escaparHTML(dia.virtue || ""))}
+                ${novena.id === "divina-misericordia" ? "" : crearChip(escaparHTML(dia.virtue || ""))}
                 <div class="divider"></div>
 
                 ${novena.id === "divina-misericordia" ? `
