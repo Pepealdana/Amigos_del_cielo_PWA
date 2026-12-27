@@ -131,3 +131,32 @@ test.describe("Auditoría inicial de accesibilidad WCAG", () => {
   });
 
 });
+
+
+test("las acciones de favoritas y compartir conservan contraste en modo oscuro", async ({ page }) => {
+  await page.goto("/?ruta=portada&novena=san-jose");
+  await expect(page.locator("#view .novena-actions--editorial")).toBeVisible();
+
+  await page.evaluate(() => {
+    document.body.classList.add("dark");
+    document.documentElement.setAttribute("data-theme", "oscuro");
+  });
+
+  for (const selector of [
+    "#view .novena-action--favorite",
+    "#view .novena-action--share"
+  ]) {
+    const button = page.locator(selector);
+    await expect(button).toBeVisible();
+    const styles = await button.evaluate(element => {
+      const css = getComputedStyle(element);
+      return {
+        color: css.color,
+        backgroundColor: css.backgroundColor,
+        borderColor: css.borderColor
+      };
+    });
+    expect(styles.color).toBe("rgb(234, 243, 250)");
+    expect(styles.backgroundColor).not.toBe("rgba(0, 0, 0, 0)");
+  }
+});
