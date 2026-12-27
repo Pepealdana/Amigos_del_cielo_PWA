@@ -61,6 +61,15 @@ function validateDays(data, file) {
       continue;
     }
 
+    if (data.id === 'divina-misericordia') {
+      for (const field of ['theme', 'title', 'jesusText', 'prayerAdapted', 'eternalFather']) {
+        if (typeof day[field] !== 'string' || !day[field].trim()) {
+          report(file, 'el día ' + expected + ' no tiene "' + field + '" con contenido válido.');
+        }
+      }
+      continue;
+    }
+
     for (const field of DAY_FIELDS) {
       const value = day[field];
       const valido =
