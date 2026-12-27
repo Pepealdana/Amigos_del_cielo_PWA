@@ -147,25 +147,33 @@
   ],
   "history": {
     "short": "Santa María Faustina Kowalska nació como Helena Kowalska el 25 de agosto de 1905 en Głogowiec, Polonia. Ingresó en 1925 en la Congregación de las Hermanas de la Bienaventurada Virgen María de la Misericordia y vivió una vida religiosa sencilla marcada por la oración, el servicio y la confianza en la misericordia de Dios. Murió en Cracovia el 5 de octubre de 1938. Fue beatificada en 1993 y canonizada por san Juan Pablo II el 30 de abril de 2000.",
-    "extended": "Santa Faustina Kowalska nació como Helena Kowalska el 25 de agosto de 1905 en Głogowiec, Polonia, en una familia numerosa y cristiana. Desde joven mostró inclinación hacia la oración y el deseo de consagrarse a Dios. Después de trabajar para ayudar a su familia, ingresó el 1 de agosto de 1925 en la Congregación de las Hermanas de la Bienaventurada Virgen María de la Misericordia, donde recibió el nombre de sor María Faustina.\n\nDurante su vida religiosa desempeñó labores sencillas, entre ellas cocina, jardinería y portería, mientras cultivaba una intensa vida interior. Vivió en distintas casas de su congregación, especialmente en Cracovia, Płock y Vilna. En su Diario registró experiencias espirituales y mensajes que entendió como recibidos de Cristo, entre ellos la llamada a anunciar la misericordia de Dios y a confiar en ella.\n\nLa espiritualidad asociada a su misión comprende la imagen de Jesús Misericordioso, la confianza expresada en «Jesús, en ti confío», la Coronilla de la Divina Misericordia, la Hora de la Misericordia y la celebración litúrgica del Domingo de la Divina Misericordia. La Santa Sede ha presentado su mensaje como una forma de volver a proponer con fuerza el núcleo evangélico de la misericordia, el perdón y la solidaridad con quienes sufren.\n\nFaustina padeció tuberculosis y otros sufrimientos. Murió en Cracovia el 5 de octubre de 1938, a los 33 años. Fue beatificada por san Juan Pablo II el 18 de abril de 1993 y canonizada por él el 30 de abril de 2000. En aquella canonización, el Papa proclamó que el II Domingo de Pascua sería celebrado en toda la Iglesia como Domingo de la Divina Misericordia."
+    "extended": "La Novena a la Divina Misericordia está vinculada a las experiencias espirituales de santa María Faustina Kowalska, religiosa polaca de la Congregación de las Hermanas de la Madre de Dios de la Misericordia. En su Diario, Jesús le pidió llevar cada día a su Corazón a un grupo diferente de almas y pedir al Padre por ellas por los méritos de su Pasión (Diario, 1209–1229). En otra indicación, Jesús pidió rezar durante nueve días la Coronilla a la Divina Misericordia, comenzando el Viernes Santo, como preparación para la Fiesta de la Misericordia (Diario, 796). Esta experiencia de oración presenta juntas ambas prácticas: la intención y las oraciones de cada día de la novena, seguidas de la Coronilla. La Coronilla no forma parte del texto de las intenciones diarias, sino que se incorpora como oración complementaria conforme a la indicación del Diario 796."
   },
-  "openingPrayer": "Santa Faustina, apóstol de la Divina Misericordia, acompáñanos durante estos nueve días. Enséñanos a acercar a Dios nuestras propias vidas y las de nuestros hermanos, especialmente quienes necesitan perdón, esperanza, consuelo y conversión. Que aprendamos a confiar en Jesús y a practicar la misericordia con obras, palabras y oración. Amén.",
-  "closingPrayer": "Señor Jesús, gracias por este camino de oración. Por intercesión de santa Faustina, aumenta en nosotros la confianza en tu misericordia. Haznos capaces de perdonar, servir, acompañar y llevar esperanza a quienes sufren. Que al terminar esta novena no solo hayamos pedido misericordia, sino que también aprendamos a vivirla. Jesús, en ti confío. Amén.",
-  "intentions": [
-    "Por quienes viven alejados de Dios y necesitan volver a Él.",
-    "Por el Papa, los obispos, sacerdotes, diáconos, religiosos y religiosas.",
-    "Por quienes permanecen fieles a Dios en medio de pruebas y sufrimientos.",
-    "Por quienes no creen, tienen dudas de fe o buscan la verdad.",
-    "Por la unidad de los cristianos y por quienes se han alejado de la comunión de la Iglesia.",
-    "Por los niños y por las personas que viven con humildad y sencillez.",
-    "Por quienes difunden y practican la misericordia mediante sus obras.",
-    "Por los difuntos y por quienes lloran la pérdida de seres queridos.",
-    "Por quienes se han vuelto indiferentes o tibios en su vida espiritual.",
-    "Por nuestras intenciones personales y las necesidades del mundo."
-  ],
+  "openingPrayer": "",
+  "closingPrayer": "",
+  "intentions": [],
   "resources": {
-    "chaplet": "La Coronilla de la Divina Misericordia puede rezarse como oración adicional. En esta novena no se confunde con las intenciones de los nueve días del Diario.",
-    "timing": "La tradición difundida a partir del Diario sitúa el comienzo de esta novena en el Viernes Santo, para culminar en el Domingo de la Divina Misericordia. La fecha litúrgica es móvil."
+    "chaplet": "La Coronilla se reza después de la intención y las oraciones de cada jornada. Esta presentación reúne las intenciones de la novena (Diario 1209–1229) con la petición de rezar la Coronilla durante nueve días (Diario 796).",
+    "timing": "Jesús indicó comenzar el novenario de la Coronilla el Viernes Santo, como preparación para la Fiesta de la Misericordia.",
+    "chapletText": {
+      "opening": [
+        [
+          "Padre nuestro",
+          "Padre nuestro, que estás en el cielo, santificado sea tu nombre; venga a nosotros tu reino; hágase tu voluntad en la tierra como en el cielo. Danos hoy nuestro pan de cada día; perdona nuestras ofensas, como también nosotros perdonamos a los que nos ofenden; no nos dejes caer en la tentación, y líbranos del mal. Amén."
+        ],
+        [
+          "Dios te salve, María",
+          "Dios te salve, María, llena eres de gracia, el Señor es contigo, bendita Tú eres entre todas las mujeres y bendito es el fruto de tu vientre, Jesús. Santa María, Madre de Dios, ruega por nosotros, pecadores, ahora y en la hora de nuestra muerte. Amén."
+        ],
+        [
+          "Credo",
+          "Creo en Dios, Padre Todopoderoso, Creador del cielo y de la tierra. Creo en Jesucristo, su único Hijo, Nuestro Señor, que fue concebido por obra y gracia del Espíritu Santo, nació de Santa María Virgen, padeció bajo el poder de Poncio Pilato, fue crucificado, muerto y sepultado, descendió a los infiernos, al tercer día resucitó de entre los muertos, subió a los cielos y está sentado a la derecha de Dios, Padre todopoderoso. Desde allí ha de venir a juzgar a vivos y muertos. Creo en el Espíritu Santo, La Santa Iglesia Católica, la comunión de los santos, el perdón de los pecados, la resurrección de la carne y la vida eterna. Amén."
+        ]
+      ],
+      "large": "Padre Eterno, Te ofrezco el Cuerpo y la Sangre, el Alma y la Divinidad de Tu amadísimo Hijo, nuestro Señor Jesucristo, como propiciación de nuestros pecados y los del mundo entero.",
+      "small": "Por Su dolorosa Pasión, ten misericordia de nosotros y del mundo entero.",
+      "ending": "Santo Dios, Santo Fuerte, Santo Inmortal, ten piedad de nosotros y del mundo entero."
+    }
   },
   "sources": [
     {
@@ -203,6 +211,12 @@
       "organization": "Referencia primaria de la novena",
       "url": "https://faustina-message.com/The-Novena-to-the-Divine-Mercy.html",
       "type": "primary-reference"
+    },
+    {
+      "title": "Diario de santa Faustina Kowalska, entradas 796 y 1209–1229",
+      "organization": "Congregación de la Madre de Dios de la Misericordia",
+      "url": "https://www.saint-faustina.org/diary/",
+      "type": "primary-reference"
     }
   ],
   "audio": {
@@ -212,165 +226,84 @@
   "days": [
     {
       "day": 1,
-      "sourceReference": "Diario 1209–1211",
-      "theme": "Toda la humanidad",
-      "title": "La misericordia para todos, especialmente los pecadores",
-      "jesusQuote": "«Hoy tráeme a toda la humanidad, especialmente a todos los pecadores.»",
-      "jesusText": "Según el registro de santa Faustina, Jesús pide que durante este primer día sean llevados ante su misericordia todos los seres humanos, con una atención especial a quienes viven en pecado. La intención nace del deseo de que nadie quede fuera de la fuente de la misericordia.",
-      "prayerAdapted": "Jesús misericordioso, ponemos ante ti a toda la humanidad. Mira con compasión nuestras heridas, pecados, decisiones equivocadas y resistencias a tu amor. Recibe especialmente a quienes están más alejados de ti. Que nadie quede fuera de nuestra oración y que todos podamos descubrir tu misericordia y volver a ti con confianza.",
-      "eternalFather": "Padre eterno, mira con misericordia a toda la humanidad, especialmente a quienes necesitan conversión. Por la Pasión de tu Hijo, derrama sobre nosotros la gracia de reconocerte como Padre y de responder a tu amor con confianza. Amén.",
-      "bible": {
-        "reference": "Lucas 15,11-32",
-        "title": "El padre misericordioso"
-      },
-      "virtue": "Confianza",
-      "reflection": "¿Hay alguien a quien me cuesta creer que Dios pueda perdonar?",
-      "intention": "Por toda la humanidad, especialmente por quienes viven alejados de Dios.",
-      "action": "Ora hoy por una persona concreta que necesite reconciliación con Dios, sin juzgarla."
+      "sourceReference": "Diario 1209–1210",
+      "theme": "Toda la humanidad y especialmente los pecadores",
+      "title": "Día 1 · Toda la humanidad y especialmente los pecadores",
+      "jesusText": "Hoy, tráeme a toda la humanidad y especialmente a todos los pecadores, y sumérgelos en el mar de mi misericordia. De esta forma me consolarás de la amarga tristeza en que me sumerge la pérdida de las almas.",
+      "prayerAdapted": "Jesús tan misericordioso, cuya naturaleza es la de tener compasión de nosotros y de perdonarnos, no mires nuestros pecados, sino la confianza que depositamos en tu bondad infinita. Acógenos en la morada de tu muy compasivo Corazón y nunca nos dejes salir de Él. Te lo suplicamos por tu amor que te une al Padre y al Espíritu Santo.",
+      "eternalFather": "Padre eterno, mira con misericordia a toda la humanidad y especialmente a los pobres pecadores que están encerrados en el Corazón de Jesús lleno de compasión, y por su dolorosa Pasión muéstranos tu misericordia para que alabemos su omnipotencia por los siglos de los siglos. Amén."
     },
     {
       "day": 2,
-      "sourceReference": "Diario 1212–1213",
+      "sourceReference": "Diario 1211–1212",
       "theme": "Sacerdotes y religiosos",
-      "title": "Quienes sirven como instrumentos de misericordia",
-      "jesusQuote": "«Hoy tráeme las almas de los sacerdotes y religiosos, y sumérgelas en mi insondable misericordia.»",
-      "jesusText": "Faustina registra que Jesús presenta a sacerdotes y religiosos como personas llamadas a servir y transmitir la misericordia de Dios. La oración pide para ellos gracia, fortaleza, luz y capacidad para guiar a otros hacia la salvación.",
-      "prayerAdapted": "Jesús misericordioso, fortalece a quienes han consagrado su vida a tu servicio. Dales fidelidad en sus responsabilidades, pureza de intención, sabiduría para acompañar y fortaleza ante las dificultades. Haz que su vida sea un canal de tu misericordia para quienes encuentran en ellos orientación y consuelo.",
-      "eternalFather": "Padre eterno, mira con misericordia a los sacerdotes y religiosos. Sostén sus vocaciones, ilumina sus decisiones y concédeles la gracia necesaria para servir con fidelidad y conducir a otros hacia Cristo. Amén.",
-      "bible": {
-        "reference": "2 Corintios 4,7-10",
-        "title": "Tesoro en vasos de barro"
-      },
-      "virtue": "Fidelidad",
-      "reflection": "¿Cómo puedo orar concretamente por quienes sirven a la Iglesia?",
-      "intention": "Por el Papa, los obispos, sacerdotes, diáconos, religiosos y religiosas.",
-      "action": "Haz una oración personal por un sacerdote o religioso que conozcas."
+      "title": "Día 2 · Sacerdotes y religiosos",
+      "jesusText": "Hoy, tráeme a las almas de los sacerdotes y las almas de los religiosos, y sumérgelas en mi misericordia insondable. Fueron ellas las que me dieron fortaleza para soportar mi amarga Pasión. A través de ellas, como a través de canales, mi misericordia fluye hacia la humanidad.",
+      "prayerAdapted": "Jesús misericordiosísimo, de quien procede todo bien, aumenta tu gracia en nosotros para que realicemos dignas obras de misericordia, de manera que todos aquellos que nos vean, glorifiquen al Padre de misericordia que está en el cielo.",
+      "eternalFather": "Padre eterno, mira con misericordia al grupo elegido de tu viña, a las almas de los sacerdotes y a las almas de los religiosos; otórgales el poder de tu bendición. Por el amor del Corazón de tu Hijo, en el cual están encerradas, concédeles el poder de tu luz para que puedan guiar a otros en el camino de la salvación, y a una sola voz canten alabanzas de tu misericordia sin límite por los siglos de los siglos. Amén."
     },
     {
       "day": 3,
-      "sourceReference": "Diario 1214–1215",
+      "sourceReference": "Diario 1213–1214",
       "theme": "Almas devotas y fieles",
-      "title": "La fidelidad que acompaña a Cristo",
-      "jesusQuote": "«Hoy tráeme todas las almas devotas y fieles, y sumérgelas en el océano de mi misericordia.»",
-      "jesusText": "En este día la novena presenta a quienes permanecen fieles a Dios. Faustina registra que estas almas son descritas como un consuelo para Cristo en el camino de la Pasión, como una pequeña gota de consuelo en medio de un océano de amargura.",
-      "prayerAdapted": "Jesús misericordioso, recibe a quienes buscan permanecer fieles a ti. Sostén su perseverancia cuando la oración se vuelva difícil, cuando aparezcan dudas o cuando el bien parezca no producir fruto. Conserva en nosotros un corazón disponible para tu voluntad y una confianza que no dependa de las circunstancias.",
-      "eternalFather": "Padre eterno, mira con misericordia a quienes procuran permanecer fieles a tu Hijo. Por su Pasión, fortalécelos en la esperanza, la caridad y la perseverancia. Amén.",
-      "bible": {
-        "reference": "Hebreos 10,35-36",
-        "title": "Perseverar en la voluntad de Dios"
-      },
-      "virtue": "Perseverancia",
-      "reflection": "¿En qué aspecto de mi vida necesito volver a ser constante?",
-      "intention": "Por quienes perseveran en la fe en medio de dificultades, dudas o sufrimientos.",
-      "action": "Retoma hoy una práctica buena de oración o caridad que hayas abandonado."
+      "title": "Día 3 · Almas devotas y fieles",
+      "jesusText": "Hoy, tráeme a todas las almas devotas y fieles, y sumérgelas en el mar de mi misericordia. Estas almas me consolaron a lo largo del Vía Crucis. Fueron una gota de consuelo en medio de un mar de amargura.",
+      "prayerAdapted": "Jesús infinitamente compasivo, que desde el tesoro de tu misericordia les concedes a todos tus gracias en gran abundancia, acógenos en la morada de tu clementísimo Corazón y nunca nos dejes escapar de Él. Te lo suplicamos por el inconcebible amor tuyo con que tu Corazón arde por el Padre celestial.",
+      "eternalFather": "Padre eterno, mira con misericordia a las almas fieles como herencia de tu Hijo y por su dolorosa Pasión, concédeles tu bendición y rodéalas con tu protección constante para que no pierdan el amor y el tesoro de la santa fe, sino que con toda la legión de los ángeles y los santos, glorifiquen tu infinita misericordia por los siglos de los siglos. Amén."
     },
     {
       "day": 4,
-      "sourceReference": "Diario 1216–1217",
-      "theme": "Quienes no conocen o no creen en Cristo",
-      "title": "La luz para quienes buscan",
-      "jesusQuote": "«Hoy tráeme a los paganos y a quienes todavía no me conocen.»",
-      "jesusText": "El cuarto día pide oración por quienes no conocen a Cristo y por quienes no creen. El centro de la intención es que puedan recibir la luz y descubrir la bondad de Dios. La novena invita a pedir desde la misericordia y no desde la condena.",
-      "prayerAdapted": "Jesús misericordioso, acompaña a quienes todavía no te conocen o tienen dificultades para creer. Respeta sus caminos y búsquedas, ilumina sus conciencias y pon en su camino personas capaces de dar testimonio con humildad, coherencia y caridad. Que quienes buscan sinceramente la verdad puedan encontrar luz.",
-      "eternalFather": "Padre eterno, mira con misericordia a quienes no conocen todavía a tu Hijo y a quienes buscan la verdad. Concédeles luz, libertad interior y personas que puedan dar testimonio de tu amor con respeto y caridad. Amén.",
-      "bible": {
-        "reference": "Juan 1,1-9",
-        "title": "La luz que ilumina a todo ser humano"
-      },
-      "virtue": "Caridad",
-      "reflection": "¿Cómo puedo dar testimonio de mi fe sin imponerla?",
-      "intention": "Por quienes no creen, dudan o todavía no conocen a Jesucristo.",
-      "action": "Haz hoy un acto de bondad que sea un testimonio silencioso de tu fe."
+      "sourceReference": "Diario 1215–1216",
+      "theme": "Paganos y quienes todavía no conocen a Jesús",
+      "title": "Día 4 · Paganos y quienes todavía no conocen a Jesús",
+      "jesusText": "Hoy, tráeme a los paganos y aquellos que todavía no me conocen. También pensaba en ellos durante mi amarga Pasión y su futuro celo consoló mi Corazón. Sumérgelos en el mar de mi misericordia.",
+      "prayerAdapted": "Jesús compasivísimo, que eres la luz del mundo entero. Acoge en la morada de tu piadosísimo Corazón a las almas de los paganos que todavía no te conocen. Que los rayos de tu gracia las iluminen para que también ellas unidas a nosotros, ensalcen tu misericordia admirable y no las dejes salir de la morada de tu compasivísimo Corazón.",
+      "eternalFather": "Padre eterno, mira con misericordia a las almas de los paganos y de los que todavía no te conocen, pero que están encerrados en el muy compasivo Corazón de Jesús. Atráelas hacia la luz del Evangelio. Estas almas desconocen la gran felicidad que es amarte. Concédeles que también ellas ensalcen la generosidad de tu misericordia por los siglos de los siglos. Amén."
     },
     {
       "day": 5,
-      "sourceReference": "Diario 1218–1219",
-      "theme": "Unidad de los cristianos",
-      "title": "Orar por quienes están separados",
-      "jesusQuote": "«Hoy tráeme las almas de los hermanos separados y sumérgelas en el océano de mi misericordia.»",
-      "jesusText": "En el texto de Faustina, este día se dirige a quienes se encuentran separados de la plena comunión eclesial. El lenguaje histórico de su época es más fuerte que el utilizado hoy en muchos contextos pastorales. Para la aplicación conviene conservar la referencia al Diario y presentar la intención como una oración por la unidad de los cristianos y la búsqueda de la verdad en la caridad.",
-      "prayerAdapted": "Jesús misericordioso, mira a todos los cristianos que todavía no vivimos plenamente la unidad. Sana las heridas de la división, elimina el orgullo y el prejuicio, y ayúdanos a buscar la verdad sin perder la caridad. Haz que los discípulos de Cristo crezcamos en el amor y demos un testimonio más unido ante el mundo.",
-      "eternalFather": "Padre eterno, mira con misericordia a quienes están separados de la comunión plena de la Iglesia. Por la Pasión de tu Hijo, guía a los cristianos hacia la verdad, la reconciliación y la unidad. Amén.",
-      "bible": {
-        "reference": "Juan 17,20-23",
-        "title": "Que todos sean uno"
-      },
-      "virtue": "Unidad",
-      "reflection": "¿Qué prejuicio o actitud puede dificultar en mí la reconciliación con otros cristianos?",
-      "intention": "Por la unidad de los cristianos y por quienes han sufrido heridas o divisiones religiosas.",
-      "action": "Ora por una persona de otra comunidad cristiana y pide por la unidad de todos los discípulos de Cristo."
+      "sourceReference": "Diario 1217–1218",
+      "theme": "Hermanos separados",
+      "title": "Día 5 · Hermanos separados",
+      "jesusText": "Hoy, tráeme a las almas de los hermanos separados, y sumérgelas en el mar de mi misericordia. Durante mi amarga Pasión, desgarraron mi cuerpo y mi Corazón, es decir, mi Iglesia. Según regresan a la Iglesia, mis llagas cicatrizan y de este modo alivian mi Pasión.",
+      "prayerAdapted": "Jesús sumamente misericordioso, que eres la bondad misma, Tú no niegas la luz a quienes te la piden. Acoge en la morada de tu muy compasivo Corazón a las almas de los hermanos separados y llévalas con tu luz a la unidad con la Iglesia; no las dejes alejarse de la morada de tu compasivísimo Corazón, sino haz que también ellas glorifiquen la generosidad de tu misericordia.",
+      "eternalFather": "Padre eterno, mira con misericordia a las almas de los hermanos separados que han malgastado tus beneficios y han abusado de tus gracias por persistir obstinadamente en sus errores. No mires sus errores, sino el amor de tu Hijo y su amarga Pasión que sufrió por ellos ya que también ellos están acogidos en el sumamente compasivo Corazón de Jesús. Haz que también ellos glorifiquen tu gran misericordia por los siglos de los siglos. Amén."
     },
     {
       "day": 6,
-      "sourceReference": "Diario 1220–1223",
-      "theme": "Los humildes y los niños",
-      "title": "La sencillez que recibe la gracia",
-      "jesusQuote": "«Hoy tráeme las almas mansas y humildes y las almas de los pequeños.»",
-      "jesusText": "Faustina registra que Jesús presenta a los humildes y a los niños como quienes se asemejan especialmente a su corazón. La humildad aparece aquí como una disposición para recibir la gracia, no como desprecio de uno mismo.",
-      "prayerAdapted": "Jesús misericordioso, forma en nosotros un corazón sencillo y humilde. Protege a los niños, acompaña su crecimiento y permite que encuentren adultos que los cuiden con amor y responsabilidad. Líbranos del orgullo que nos cierra a la gracia y enséñanos a recibir de ti con confianza.",
-      "eternalFather": "Padre eterno, mira con misericordia a los humildes y a los niños. Protégelos, bendícelos y haz que el mundo que los rodea sea un lugar donde puedan crecer en verdad, seguridad, amor y esperanza. Amén.",
-      "bible": {
-        "reference": "Mateo 18,1-5",
-        "title": "Como los niños"
-      },
-      "virtue": "Humildad",
-      "reflection": "¿Puedo reconocer que necesito recibir ayuda, consejo o gracia?",
-      "intention": "Por los niños, por quienes los cuidan y por todas las personas que viven con humildad y sencillez.",
-      "action": "Realiza hoy un servicio sencillo sin buscar reconocimiento."
+      "sourceReference": "Diario 1219–1220",
+      "theme": "Almas mansas y humildes y niños pequeños",
+      "title": "Día 6 · Almas mansas y humildes y niños pequeños",
+      "jesusText": "Hoy, tráeme a las almas mansas y humildes y a las almas de los niños pequeños, y sumérgelas en mi misericordia. Éstas son las almas más semejantes a mi Corazón. Ellas me fortalecieron durante mi amarga agonía. Las veía como ángeles terrestres que velarían al pie de mis altares. Sobre ellas derramo torrentes enteros de gracias. Solamente el alma humilde es capaz de recibir mi gracia; concedo mi confianza a las almas humildes.",
+      "prayerAdapted": "Jesús, tan misericordioso, Tú mismo has dicho: “Aprendan de mí que soy manso y humilde de corazón”. Acoge en la morada de tu compasivísimo Corazón a las almas mansas y humildes y a las almas de los niños pequeños. Estas almas llevan a todo el cielo al éxtasis y son las preferidas del Padre celestial. Son un ramillete perfumado ante el trono de Dios, de cuyo perfume se deleita Dios mismo. Estas almas tienen una morada permanente en tu compasivísimo Corazón y cantan sin cesar un himno de amor y misericordia por la eternidad.",
+      "eternalFather": "Padre eterno, mira con misericordia a las almas mansas y humildes y a las almas de los niños pequeños que están encerradas en el muy compasivo Corazón de Jesús. Estas almas son las más semejantes a tu Hijo. Su fragancia asciende desde la tierra y alcanza tu trono. Padre de misericordia y de toda bondad, te suplico por el amor que tienes por estas almas y el gozo que te proporcionan, bendice al mundo entero para que todas las almas canten juntas las alabanzas de tu misericordia por los siglos de los siglos. Amén."
     },
     {
       "day": 7,
-      "sourceReference": "Diario 1224–1225",
-      "theme": "Quienes veneran y practican la misericordia",
-      "title": "Convertirse en testigos de la misericordia",
-      "jesusQuote": "«Hoy tráeme las almas que veneran y glorifican especialmente mi misericordia.»",
-      "jesusText": "Este día se dirige a quienes tienen una devoción especial a la misericordia de Dios. El texto de Faustina relaciona esa devoción con la confianza, la perseverancia y las obras concretas de misericordia. No se trata solamente de hablar de la misericordia, sino de vivirla.",
-      "prayerAdapted": "Jesús misericordioso, recibe a quienes desean honrar tu misericordia. Haz que su devoción se traduzca en obras: que sepan escuchar, perdonar, ayudar, acompañar y defender la dignidad de quienes sufren. Que su vida sea un testimonio visible del Evangelio de la misericordia.",
-      "eternalFather": "Padre eterno, mira con misericordia a quienes glorifican tu misericordia con la oración y las obras. Haz de ellos testigos fieles de tu amor y servidores atentos de quienes necesitan ayuda. Amén.",
-      "bible": {
-        "reference": "Mateo 25,31-40",
-        "title": "Tuve hambre y me diste de comer"
-      },
-      "virtue": "Misericordia",
-      "reflection": "¿Mi devoción a la misericordia de Dios se refleja realmente en cómo trato a los demás?",
-      "intention": "Por quienes promueven y practican las obras de misericordia.",
-      "action": "Realiza una obra de misericordia corporal o espiritual de manera concreta."
+      "sourceReference": "Diario 1221–1222",
+      "theme": "Almas que veneran y glorifican la misericordia",
+      "title": "Día 7 · Almas que veneran y glorifican la misericordia",
+      "jesusText": "Hoy, tráeme a las almas que veneran y glorifican mi misericordia de modo especial y sumérgelas en mi misericordia. Estas almas son las que más lamentaron mi Pasión y penetraron más profundamente en mi espíritu. Ellas son un reflejo viviente de mi Corazón compasivo. Estas almas resplandecerán con un resplandor especial en la vida futura. Ninguna de ellas irá al fuego del infierno. Defenderé de modo especial a cada una en la hora de la muerte.",
+      "prayerAdapted": "Jesús misericordiosísimo, cuyo Corazón es el amor mismo, acoge en la morada de tu compasivísimo Corazón a las almas que veneran y ensalzan de modo particular la grandeza de tu misericordia. Estas almas son fuertes con el poder de Dios mismo. En medio de toda clase de aflicciones y adversidades siguen adelante confiadas en tu misericordia, y unidas a ti, cargan sobre sus hombros a toda la humanidad. Estas almas no serán juzgadas severamente, sino que tu misericordia las protegerá en la hora de la muerte.",
+      "eternalFather": "Padre eterno, mira con misericordia a aquellas almas que glorifican y veneran tu mayor atributo, es decir, tu misericordia insondable y que están encerradas en el compasivísimo Corazón de Jesús. Estas almas son un Evangelio viviente, sus manos están llenas de obras de misericordia y sus corazones, desbordantes de gozo, te cantan, oh Altísimo, un cántico de misericordia. Te suplico, oh Dios, muéstrales tu misericordia según la esperanza y la confianza que han puesto en ti. Que se cumpla en ellas la promesa de Jesús quien les dijo: A las almas que veneren esta infinita misericordia mía, Yo mismo las defenderé como mi gloria durante sus vidas y especialmente en la hora de la muerte."
     },
     {
       "day": 8,
-      "sourceReference": "Diario 1226–1227",
-      "theme": "Las almas del purgatorio",
-      "title": "Orar por quienes esperan la plenitud de Dios",
-      "jesusQuote": "«Hoy tráeme las almas que están en la prisión del Purgatorio.»",
-      "jesusText": "El octavo día pide orar por las almas del purgatorio. Faustina registra una petición de misericordia para quienes, según la enseñanza católica, están siendo purificados antes de entrar en la plenitud de la comunión con Dios.",
-      "prayerAdapted": "Jesús misericordioso, presentamos ante ti a las almas de nuestros hermanos difuntos. Purifícalas y llévalas a la plenitud de tu presencia. Recibe también el dolor de quienes lloran a sus seres queridos y fortalece su esperanza en la vida eterna.",
-      "eternalFather": "Padre eterno, mira con misericordia a las almas que se encuentran en purificación. Por la Pasión de tu Hijo, concédeles la plenitud de tu misericordia y permite que entren en la alegría de tu presencia. Amén.",
-      "bible": {
-        "reference": "2 Macabeos 12,44-46",
-        "title": "Oración por los difuntos"
-      },
-      "virtue": "Esperanza",
-      "reflection": "¿A quién de mis seres queridos fallecidos quiero confiar hoy especialmente a Dios?",
-      "intention": "Por los difuntos, especialmente por quienes no tienen quien rece por ellos, y por sus familias.",
-      "action": "Dedica unos minutos a rezar por un familiar o conocido fallecido."
+      "sourceReference": "Diario 1223–1224",
+      "theme": "Almas del purgatorio",
+      "title": "Día 8 · Almas del purgatorio",
+      "jesusText": "Hoy, tráeme a las almas que están en la cárcel del purgatorio y sumérgelas en el abismo de mi misericordia. Que los torrentes de mi sangre refresquen el ardor del purgatorio. Todas estas almas son muy amadas por mí. Ellas cumplen con el justo castigo que se debe a mi justicia. Está en tu poder llevarles alivio. Haz uso de todas las indulgencias del tesoro de mi Iglesia y ofrécelas en su nombre... Oh, si conocieras los tormentos que ellas sufren ofrecerías continuamente por ellas las limosnas del espíritu y saldarías las deudas que tienen con mi justicia.",
+      "prayerAdapted": "Jesús misericordiosísimo. Tú mismo has dicho que deseas la misericordia; heme aquí que llevo a la morada de tu muy compasivo Corazón a las almas del purgatorio, almas que te son muy queridas, pero que deben pagar su culpa adeudada a tu justicia. Que los torrentes de Sangre y Agua que brotaron de tu Corazón, apaguen el fuego del purgatorio para que también allí sea glorificado el poder de tu misericordia.",
+      "eternalFather": "Padre eterno, mira con misericordia a las almas que sufren en el purgatorio y que están encerradas en el muy compasivo Corazón de Jesús. Te suplico por la dolorosa Pasión de Jesús, tu Hijo, y por toda la amargura con la cual su sacratísima alma fue inundada, muestra tu misericordia a las almas que están bajo tu justo escrutinio. No las mires sino a través de las heridas de Jesús, tu amadísimo Hijo, ya que creemos que tu bondad y tu compasión no tienen límites. Amén."
     },
     {
       "day": 9,
-      "sourceReference": "Diario 1228–1229",
-      "theme": "Las almas tibias",
-      "title": "Despertar el amor",
-      "jesusQuote": "«Hoy tráeme las almas que se han vuelto tibias y sumérgelas en el abismo de mi misericordia.»",
-      "jesusText": "El último día está dirigido a quienes han caído en la tibieza espiritual. Faustina registra que Jesús pide llevar estas almas a su misericordia porque la indiferencia hiere profundamente el amor. La intención no es condenar, sino pedir que vuelva a encenderse el deseo de Dios.",
-      "prayerAdapted": "Jesús misericordioso, mira a quienes se han acostumbrado a vivir la fe con indiferencia. Despierta en ellos el deseo de amarte, de orar y de hacer el bien. También nosotros te pedimos que renueves nuestro propio corazón cuando la rutina, el cansancio o el egoísmo hayan apagado nuestro fervor.",
-      "eternalFather": "Padre eterno, mira con misericordia a quienes se encuentran tibios o indiferentes. Por la Pasión de tu Hijo, despierta en ellos el deseo de tu amor y haz que vuelvan a caminar con esperanza hacia ti. Amén.",
-      "bible": {
-        "reference": "Apocalipsis 3,14-22",
-        "title": "No eres frío ni caliente"
-      },
-      "virtue": "Renovación",
-      "reflection": "¿En qué aspecto de mi vida espiritual me he vuelto indiferente?",
-      "intention": "Por quienes se han alejado interiormente de Dios y por nosotros, para que nuestro amor no se enfríe.",
-      "action": "Elige una práctica concreta de fe que quieras recuperar y comienza hoy."
+      "sourceReference": "Diario 1225–1226",
+      "theme": "Almas tibias",
+      "title": "Día 9 · Almas tibias",
+      "jesusText": "Hoy, tráeme a las almas tibias y sumérgelas en el abismo de mi misericordia. Estas almas son las que más dolorosamente hieren mi Corazón. A causa de las almas tibias, mi alma experimentó la más intensa repugnancia en el Huerto de los Olivos. A causa de ellas dije: Padre, aleja de mí este cáliz, si es tu voluntad. Para ellas, la última tabla de salvación consiste en recurrir a mi misericordia.",
+      "prayerAdapted": "Jesús piadosísimo, que eres la compasión misma, te traigo a las almas tibias a la morada de tu piadosísimo Corazón. Que estas almas heladas que se parecen a cadáveres y te llenan de gran repugnancia se calienten con el fuego de tu amor puro. Oh Jesús tan compasivo, ejercita la omnipotencia de tu misericordia y atráelas al mismo ardor de tu amor y concédeles el amor santo, porque Tú lo puedes todo.",
+      "eternalFather": "Padre eterno, mira con misericordia a las almas tibias que, sin embargo, están acogidas en el piadosísimo Corazón de Jesús. Padre de la misericordia, te suplico por la amarga Pasión de tu Hijo y por su agonía de tres horas en la cruz, permite que también ellas glorifiquen el abismo de tu misericordia."
     }
   ],
   "metadata": {
