@@ -444,9 +444,7 @@ test.describe("Resiliencia del almacenamiento local", () => {
 
             const accepted = finalizarNovena("san-jose");
             const memoryAfter = JSON.stringify(state.progreso);
-            const persistedAfter = originalSetItem === Storage.prototype.setItem
-                ? null
-                : localStorage.getItem(STORAGE_KEYS.PROGRESS);
+            const persistedAfter = localStorage.getItem(STORAGE_KEYS.PROGRESS);
             Storage.prototype.setItem = originalSetItem;
 
             return {
