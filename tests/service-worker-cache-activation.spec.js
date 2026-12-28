@@ -731,3 +731,123 @@ test("las escrituras concurrentes mantienen el límite de 160 imágenes en cach�
     expect(remainingImages).toHaveLength(160);
     expect(deleted).toHaveLength(12);
 });
+
+
+test("un fallo de cuota al guardar una imagen no interrumpe la respuesta ni bloquea escrituras posteriores", async () => {
+    const source = fs.readFileSync(path.join(__dirname, "..", "service-worker.js"), "utf8");
+    const listeners = {};
+    const stored = [];
+    let putCalls = 0;
+    const cache = {
+        async match(request) {
+            return stored.find(item => item.request.url === request.url)?.response;
+        },
+        async put(request, response) {
+            putCalls += 1;
+            if (putCalls === 1) {
+                const error = new Error("Storage quota exceeded");
+                error.name = "QuotaExceededError";
+                throw error;
+            }
+            stored.push({ request, response });
+        },
+        async keys() { return stored.map(item => item.request); },
+        async delete(request) {
+            const index = stored.findIndex(item => item.request === request);
+            if (index >= 0) stored.splice(index, 1);
+            return index >= 0;
+        }
+    };
+    const self = {
+        location: new URL("https://example.test/"),
+        addEventListener(type, listener) { listeners[type] = listener; }
+    };
+    const caches = {
+        async open() { return cache; },
+        async match() { return undefined; }
+    };
+
+    vm.runInNewContext(source, {
+        self, caches, URL, Promise, Response,
+        fetch: async request => new Response("image:" + request.url, { status: 200 }),
+        console
+    });
+
+    const backgroundWrites = [];
+    const responses = await Promise.all(["cuota.webp", "recuperada.webp"].map(name => {
+        let responsePromise;
+        const request = {
+            method: "GET",
+            url: "https://example.test/assets/images/santos/" + name
+        };
+        listeners.fetch({
+            request,
+            respondWith(promise) { responsePromise = promise; },
+            waitUntil(promise) { backgroundWrites.push(promise); }
+        });
+        return responsePromise;
+    }));
+
+    expect(responses.map(response => response.status)).toEqual([200, 200]);
+    await Promise.all(backgroundWrites);
+    expect(putCalls).toBe(2);
+    expect(stored.map(item => item.request.url)).toEqual([
+        "https://example.test/assets/images/santos/recuperada.webp"
+    ]);
+});
+
+
+test("un error de cuota durante la migración conserva la caché anterior y permite recuperar JSON offline", async () => {
+    const source = fs.readFileSync(path.join(__dirname, "..", "service-worker.js"), "utf8");
+    const listeners = {};
+    const request = { url: "https://example.test/data/catalog/offline-preservado.json" };
+    const oldResponse = new Response('{"offline":true}', { status: 200 });
+    const deleted = [];
+    let claimed = false;
+    const currentCache = {
+        async keys() { return []; },
+        async match() { return undefined; },
+        async put() {
+            const error = new Error("Storage quota exceeded");
+            error.name = "QuotaExceededError";
+            throw error;
+        }
+    };
+    const previousCache = {
+        async keys() { return [request]; },
+        async match(key) { return key.url === request.url ? oldResponse.clone() : undefined; }
+    };
+    const self = {
+        location: new URL("https://example.test/"),
+        addEventListener(type, listener) { listeners[type] = listener; },
+        clients: { async claim() { claimed = true; } }
+    };
+    const caches = {
+        async keys() { return ["amigos-del-cielo-v497", "amigos-del-cielo-v498"]; },
+        async open(name) { return name === "amigos-del-cielo-v498" ? currentCache : previousCache; },
+        async delete(name) { deleted.push(name); return true; },
+        async match(key) { return key.url === request.url ? oldResponse.clone() : undefined; }
+    };
+
+    vm.runInNewContext(source, {
+        self, caches, URL, Promise, Response,
+        fetch: async () => { throw new Error("offline"); },
+        console
+    });
+
+    let activation;
+    listeners.activate({ waitUntil(promise) { activation = promise; } });
+    await activation;
+    expect(deleted).toEqual([]);
+    expect(claimed).toBe(true);
+
+    let responsePromise;
+    listeners.fetch({
+        request: { ...request, method: "GET" },
+        respondWith(promise) { responsePromise = promise; },
+        waitUntil() {}
+    });
+    const response = await responsePromise;
+    expect(response.status).toBe(200);
+    expect(await response.json()).toEqual({ offline: true });
+});
