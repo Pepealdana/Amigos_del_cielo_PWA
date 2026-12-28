@@ -115,3 +115,36 @@ test.describe("Auditoría de disponibilidad offline", () => {
         expect(result.checks.filter(item => !item.ok)).toEqual([]);
     });
 });
+
+    test("si falla la carga de una novena, ofrece reintentar y recupera el contenido", async ({ page }) => {
+        await page.goto("/");
+        await expect(page.locator("#view")).toBeVisible();
+
+        await page.evaluate(() => {
+            window.__adcOriginalFetch = window.fetch.bind(window);
+            window.fetch = (input, options) => {
+                const url = typeof input === "string" ? input : input.url;
+                if (url.includes("/data/san-jose.json")) {
+                    return Promise.reject(new TypeError("Fallo de red simulado"));
+                }
+                return window.__adcOriginalFetch(input, options);
+            };
+        });
+
+        await page.evaluate(() => abrirNovena("san-jose"));
+
+        const retry = page.getByRole("button", { name: "Reintentar carga" });
+        await expect(retry).toBeVisible();
+        await expect(page.locator(".loader")).toHaveCount(0);
+        await expect(page.locator("#view")).toContainText("Sin conexión");
+
+        await page.evaluate(() => {
+            window.fetch = window.__adcOriginalFetch;
+            delete window.__adcOriginalFetch;
+        });
+
+        await retry.click();
+        await expect(page.locator("#view")).toContainText("San José");
+        await expect(page.locator(".loader")).toHaveCount(0);
+    });
+
