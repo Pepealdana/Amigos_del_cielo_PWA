@@ -367,7 +367,7 @@ test.describe("Resiliencia del almacenamiento local", () => {
         });
 
         expect(result.feedback).toContain("No se pudo guardar la finalización");
-        expect(result.feedback).toContain("progreso anterior se ha conservado");
+        expect(result.feedback).toContain("Comprueba el progreso e inténtalo de nuevo");
         expect(result.tituloActualizado).toBe(false);
         expect(result.vistaRenderizada).toBe(false);
         expect(result.diaActual).toBe(4);
