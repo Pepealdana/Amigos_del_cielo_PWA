@@ -290,3 +290,75 @@ body[data-theme="dark"] #view .novena-page .novena-actions--editorial .novena-ac
     border-color: #91abc2 !important;
     opacity: 1 !important;
 }
+
+
+/* Tono editorial solicitado: azul grisáceo claro tomado del botón
+   «Dejar de rezar esta novena» (#ACBCC9), aplicado a las tres acciones
+   de portada en todas las novenas. Se conserva la gama azul de la app. */
+html.dark-preload #view .novena-page .novena-actions--editorial .novena-actions-tools .novena-action--history,
+html.dark-preload #view .novena-page .novena-actions--editorial .novena-actions-tools .novena-action--favorite,
+html.dark-preload #view .novena-page .novena-actions--editorial .novena-actions-tools .novena-action--share,
+html[data-theme="oscuro"] #view .novena-page .novena-actions--editorial .novena-actions-tools .novena-action--history,
+html[data-theme="oscuro"] #view .novena-page .novena-actions--editorial .novena-actions-tools .novena-action--favorite,
+html[data-theme="oscuro"] #view .novena-page .novena-actions--editorial .novena-actions-tools .novena-action--share,
+html[data-theme="dark"] #view .novena-page .novena-actions--editorial .novena-actions-tools .novena-action--history,
+html[data-theme="dark"] #view .novena-page .novena-actions--editorial .novena-actions-tools .novena-action--favorite,
+html[data-theme="dark"] #view .novena-page .novena-actions--editorial .novena-actions-tools .novena-action--share,
+body.dark #view .novena-page .novena-actions--editorial .novena-actions-tools .novena-action--history,
+body.dark #view .novena-page .novena-actions--editorial .novena-actions-tools .novena-action--favorite,
+body.dark #view .novena-page .novena-actions--editorial .novena-actions-tools .novena-action--share,
+body[data-theme="dark"] #view .novena-page .novena-actions--editorial .novena-actions-tools .novena-action--history,
+body[data-theme="dark"] #view .novena-page .novena-actions--editorial .novena-actions-tools .novena-action--favorite,
+body[data-theme="dark"] #view .novena-page .novena-actions--editorial .novena-actions-tools .novena-action--share {
+    color: #ACBCC9 !important;
+    -webkit-text-fill-color: #ACBCC9 !important;
+    background: #304B63 !important;
+    border-color: #7898B2 !important;
+    opacity: 1 !important;
+    filter: none !important;
+    text-shadow: none !important;
+}
+
+/* «Anterior» adopta el tratamiento de contorno de «Historia».
+   El estado disabled sigue siendo legible: no se atenúa hasta desaparecer. */
+.novena-day-navigation .novena-day-control--previous {
+    border: 1px solid var(--color-primary, #2C4A6B);
+    background: transparent;
+    color: var(--color-primary, #2C4A6B);
+    box-shadow: none;
+}
+
+.novena-day-navigation .novena-day-control--previous:disabled {
+    opacity: 1;
+    cursor: not-allowed;
+}
+
+html.dark-preload #view .novena-day-navigation .novena-day-control--previous,
+html[data-theme="oscuro"] #view .novena-day-navigation .novena-day-control--previous,
+html[data-theme="dark"] #view .novena-day-navigation .novena-day-control--previous,
+body.dark #view .novena-day-navigation .novena-day-control--previous,
+body[data-theme="dark"] #view .novena-day-navigation .novena-day-control--previous {
+    color: #ACBCC9 !important;
+    -webkit-text-fill-color: #ACBCC9 !important;
+    background: #304B63 !important;
+    border: 1px solid #7898B2 !important;
+    opacity: 1 !important;
+    box-shadow: none !important;
+}
+
+html.dark-preload #view .novena-day-navigation .novena-day-control--previous:disabled,
+html[data-theme="oscuro"] #view .novena-day-navigation .novena-day-control--previous:disabled,
+html[data-theme="dark"] #view .novena-day-navigation .novena-day-control--previous:disabled,
+body.dark #view .novena-day-navigation .novena-day-control--previous:disabled,
+body[data-theme="dark"] #view .novena-day-navigation .novena-day-control--previous:disabled {
+    opacity: 1 !important;
+}
+
+html.dark-preload #view .novena-day-navigation .novena-day-control--previous:focus-visible,
+html[data-theme="oscuro"] #view .novena-day-navigation .novena-day-control--previous:focus-visible,
+html[data-theme="dark"] #view .novena-day-navigation .novena-day-control--previous:focus-visible,
+body.dark #view .novena-day-navigation .novena-day-control--previous:focus-visible,
+body[data-theme="dark"] #view .novena-day-navigation .novena-day-control--previous:focus-visible {
+    outline: 2px solid #A9C0D5 !important;
+    outline-offset: 2px;
+}
