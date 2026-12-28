@@ -714,13 +714,11 @@ test("las escrituras concurrentes mantienen el límite de 160 imágenes en cach�
             url: "https://example.test/assets/images/santos/nueva-" + index + ".webp"
         };
         let responsePromise;
-        let backgroundPromise;
         listeners.fetch({
             request,
             respondWith(promise) { responsePromise = promise; },
-            waitUntil(promise) { backgroundPromise = promise; }
+            waitUntil(promise) { backgroundWrites.push(promise); }
         });
-        backgroundWrites.push(backgroundPromise);
         return responsePromise;
     }));
 
