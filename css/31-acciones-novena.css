@@ -240,3 +240,42 @@ body.dark .novena-day-page .novena-day-abandon .btn {
 .novena-day-page .novena-day-abandon .btn {
     scroll-margin-block: 2rem calc(76px + env(safe-area-inset-bottom) + 1rem);
 }
+
+
+/* Refuerzo final de contraste: debe prevalecer sobre los estilos editoriales
+   anteriores y sobre la opacidad general de botones deshabilitados. */
+body.dark .novena-page .novena-actions--editorial .novena-actions-tools .novena-action,
+html[data-theme="oscuro"] .novena-page .novena-actions--editorial .novena-actions-tools .novena-action,
+html[data-theme="dark"] .novena-page .novena-actions--editorial .novena-actions-tools .novena-action {
+    color: #f4f8fc !important;
+    background: #304b63 !important;
+    border: 1px solid #91abc2 !important;
+    opacity: 1 !important;
+    filter: none !important;
+    text-shadow: none !important;
+}
+
+body.dark .novena-page .novena-actions--editorial .novena-actions-tools .novena-action--favorite,
+html[data-theme="oscuro"] .novena-page .novena-actions--editorial .novena-actions-tools .novena-action--favorite,
+html[data-theme="dark"] .novena-page .novena-actions--editorial .novena-actions-tools .novena-action--favorite {
+    color: #fff4d6 !important;
+    background: #594a2d !important;
+    border-color: #d9bd79 !important;
+}
+
+body.dark .novena-page .novena-actions--editorial .novena-actions-tools .novena-action--share,
+html[data-theme="oscuro"] .novena-page .novena-actions--editorial .novena-actions-tools .novena-action--share,
+html[data-theme="dark"] .novena-page .novena-actions--editorial .novena-actions-tools .novena-action--share {
+    color: #f4f8fc !important;
+    background: #304b63 !important;
+    border-color: #91abc2 !important;
+}
+
+body.dark .novena-page .novena-actions--editorial .novena-actions-tools .novena-action:disabled,
+html[data-theme="oscuro"] .novena-page .novena-actions--editorial .novena-actions-tools .novena-action:disabled,
+html[data-theme="dark"] .novena-page .novena-actions--editorial .novena-actions-tools .novena-action:disabled {
+    color: #dce7f0 !important;
+    background: #293e52 !important;
+    border-color: #718aa1 !important;
+    opacity: 1 !important;
+}
