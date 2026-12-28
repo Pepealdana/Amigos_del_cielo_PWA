@@ -373,4 +373,123 @@ test.describe("Resiliencia del almacenamiento local", () => {
         expect(result.diaActual).toBe(4);
     });
 
+    test("guarda el último día y el historial de finalización en una sola escritura", async ({ page }) => {
+        await page.goto("/");
+        const result = await page.evaluate(() => {
+            const originalSetItem = Storage.prototype.setItem;
+            const inicio = "2026-12-20T10:00:00.000Z";
+            state.progreso = {
+                "san-jose": {
+                    dia: 9,
+                    diaInicio: 1,
+                    diasVisitados: [1, 2, 3, 4, 5, 6, 7, 8],
+                    iniciada: true,
+                    completada: false,
+                    fechaInicio: inicio,
+                    fechaFinalizacion: null,
+                    historialCompletaciones: []
+                }
+            };
+            let writes = 0;
+            Storage.prototype.setItem = function (key, value) {
+                if (key === STORAGE_KEYS.PROGRESS) writes += 1;
+                return originalSetItem.call(this, key, value);
+            };
+
+            const outcome = marcarDiaRezado("san-jose", 9);
+            const stored = JSON.parse(localStorage.getItem(STORAGE_KEYS.PROGRESS));
+            Storage.prototype.setItem = originalSetItem;
+            return {
+                outcome,
+                writes,
+                completed: stored["san-jose"].completada,
+                days: stored["san-jose"].diasVisitados,
+                history: stored["san-jose"].historialCompletaciones
+            };
+        });
+
+        expect(result.outcome.ok).toBe(true);
+        expect(result.outcome.completada).toBe(true);
+        expect(result.writes).toBe(1);
+        expect(result.completed).toBe(true);
+        expect(result.days).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 9]);
+        expect(result.history).toHaveLength(1);
+        expect(result.history[0].fechaFinalizacion).toBeTruthy();
+    });
+
+    test("no deja progreso completado sin historial si falla la escritura final", async ({ page }) => {
+        await page.goto("/");
+        const result = await page.evaluate(() => {
+            const originalSetItem = Storage.prototype.setItem;
+            const previous = {
+                dia: 9,
+                diaInicio: 1,
+                diasVisitados: [1, 2, 3, 4, 5, 6, 7, 8, 9],
+                iniciada: true,
+                completada: true,
+                fechaInicio: "2026-12-20T10:00:00.000Z",
+                fechaFinalizacion: "2026-12-28T10:00:00.000Z",
+                historialCompletaciones: []
+            };
+            state.progreso = { "san-jose": { ...previous } };
+            const persistedBefore = JSON.stringify(state.progreso);
+            localStorage.setItem(STORAGE_KEYS.PROGRESS, persistedBefore);
+
+            Storage.prototype.setItem = function (key, value) {
+                if (key === STORAGE_KEYS.PROGRESS) {
+                    throw new DOMException("Quota exceeded", "QuotaExceededError");
+                }
+                return originalSetItem.call(this, key, value);
+            };
+
+            const accepted = finalizarNovena("san-jose");
+            const memoryAfter = JSON.stringify(state.progreso);
+            const persistedAfter = originalSetItem === Storage.prototype.setItem
+                ? null
+                : localStorage.getItem(STORAGE_KEYS.PROGRESS);
+            Storage.prototype.setItem = originalSetItem;
+
+            return {
+                accepted,
+                memoryAfter,
+                persistedAfter,
+                persistedBefore
+            };
+        });
+
+        expect(result.accepted).toBe(false);
+        expect(result.memoryAfter).toBe(result.persistedBefore);
+        expect(result.persistedAfter).toBe(result.persistedBefore);
+    });
+
+    test("finalizar una novena registra el historial sin duplicarlo", async ({ page }) => {
+        await page.goto("/");
+        const result = await page.evaluate(() => {
+            state.progreso = {
+                "san-jose": {
+                    dia: 9,
+                    diaInicio: 1,
+                    diasVisitados: [1, 2, 3, 4, 5, 6, 7, 8, 9],
+                    iniciada: true,
+                    completada: true,
+                    fechaInicio: "2026-12-20T10:00:00.000Z",
+                    fechaFinalizacion: "2026-12-28T10:00:00.000Z",
+                    historialCompletaciones: []
+                }
+            };
+            const first = finalizarNovena("san-jose");
+            const second = finalizarNovena("san-jose");
+            return {
+                first,
+                second,
+                history: state.progreso["san-jose"].historialCompletaciones
+            };
+        });
+
+        expect(result.first).toBe(true);
+        expect(result.second).toBe(true);
+        expect(result.history).toHaveLength(1);
+        expect(result.history[0].fechaFinalizacion).toBe("2026-12-28T10:00:00.000Z");
+    });
+
 });
