@@ -240,3 +240,26 @@ body.dark .novena-day-page .novena-day-abandon .btn {
 .novena-day-page .novena-day-abandon .btn {
     scroll-margin-block: 2rem calc(76px + env(safe-area-inset-bottom) + 1rem);
 }
+
+
+/* Corrección de cascada: este archivo se carga después de style.css.
+   La regla global #view .btn-secondary !important exige igualar su
+   especificidad para preservar los colores editoriales en modo oscuro. */
+body.dark #view .novena-page .novena-actions--editorial .novena-actions-tools .novena-action {
+    color: #EAF3FA !important;
+    background: #29465F !important;
+    border-color: #7898B2 !important;
+    opacity: 1;
+}
+
+body.dark #view .novena-page .novena-actions--editorial .novena-actions-tools .novena-action--favorite {
+    color: #FFE2A0 !important;
+    background: #51432D !important;
+    border-color: #B89A5B !important;
+}
+
+body.dark #view .novena-page .novena-actions--editorial .novena-actions-tools .novena-action--share {
+    color: #EAF3FA !important;
+    background: #29465F !important;
+    border-color: #7898B2 !important;
+}
