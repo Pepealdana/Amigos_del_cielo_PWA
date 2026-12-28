@@ -143,8 +143,16 @@ function renderOracionesComunesDelDia(novena) {
 
     const oraciones = obtenerOraciones(ids);
 
-    if (oraciones.length === 0) {
-        return "";
+    if (oraciones.length !== ids.length) {
+        return `
+            <section class="prayer common-prayers common-prayers-unavailable"
+                aria-live="polite" aria-labelledby="oraciones-comunes-error">
+                <h3 id="oraciones-comunes-error">Oraciones comunes no disponibles</h3>
+                <p>No se pudo cargar el banco de oraciones. Puedes continuar leyendo y volver a intentarlo.</p>
+                <button type="button" class="btn btn-outline"
+                    data-action="retry-prayer-bank">Reintentar carga de oraciones</button>
+            </section>
+        `;
     }
 
     return `

@@ -6,48 +6,80 @@
 const ORACIONES_PATH = "./data/oraciones.json";
 
 let oracionesCargadas = null;
+let oracionesPromise = null;
 
-async function cargarOraciones() {
-    if (oracionesCargadas) {
+async function cargarOraciones({ reintentar = false } = {}) {
+    if (oracionesCargadas && !reintentar) {
         return oracionesCargadas;
     }
 
-    let response;
+    if (oracionesPromise) {
+        return oracionesPromise;
+    }
 
+    const solicitud = (async () => {
+        let response;
+
+        try {
+            response = await fetch(ORACIONES_PATH, {
+                cache: reintentar ? "reload" : "no-cache"
+            });
+        } catch (error) {
+            const fallo = new Error("No fue posible cargar el banco de oraciones.");
+            fallo.code = "PRAYERS_NETWORK";
+            fallo.cause = error;
+            throw fallo;
+        }
+
+        if (!response.ok) {
+            const error = new Error(
+                "No fue posible cargar el banco de oraciones (" +
+                response.status +
+                ")."
+            );
+            error.code = response.status === 404
+                ? "PRAYERS_NOT_FOUND"
+                : "PRAYERS_HTTP";
+            error.status = response.status;
+            throw error;
+        }
+
+        let datos;
+        try {
+            datos = await response.json();
+        } catch (error) {
+            const fallo = new Error(
+                "El banco de oraciones contiene JSON inválido."
+            );
+            fallo.code = "PRAYERS_INVALID_JSON";
+            fallo.cause = error;
+            throw fallo;
+        }
+
+        if (!datos || typeof datos !== "object" ||
+            !datos.common || typeof datos.common !== "object" ||
+            Array.isArray(datos.common)) {
+            const error = new Error("El banco de oraciones tiene un formato inválido.");
+            error.code = "PRAYERS_INVALID";
+            throw error;
+        }
+
+        oracionesCargadas = datos;
+        return datos;
+    })();
+
+    oracionesPromise = solicitud;
     try {
-        response = await fetch(ORACIONES_PATH, { cache: "no-cache" });
-    } catch (error) {
-        const fallo = new Error("No fue posible cargar el banco de oraciones.");
-        fallo.code = "PRAYERS_NETWORK";
-        fallo.cause = error;
-        throw fallo;
+        return await solicitud;
+    } finally {
+        if (oracionesPromise === solicitud) {
+            oracionesPromise = null;
+        }
     }
+}
 
-    if (!response.ok) {
-        const error = new Error(
-            "No fue posible cargar el banco de oraciones (" +
-            response.status +
-            ")."
-        );
-        error.code = response.status === 404
-            ? "PRAYERS_NOT_FOUND"
-            : "PRAYERS_HTTP";
-        error.status = response.status;
-        throw error;
-    }
-
-    try {
-        oracionesCargadas = await response.json();
-    } catch (error) {
-        const fallo = new Error(
-            "El banco de oraciones contiene JSON inválido."
-        );
-        fallo.code = "PRAYERS_INVALID_JSON";
-        fallo.cause = error;
-        throw fallo;
-    }
-
-    return oracionesCargadas;
+function estaDisponibleBancoOraciones() {
+    return Boolean(oracionesCargadas?.common);
 }
 
 function obtenerOracion(id) {

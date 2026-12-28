@@ -456,4 +456,44 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
             "no como una palabra o acción atribuida a José"
         );
     });
+
+    test("permite recuperar el banco de oraciones después de un fallo temporal", async ({ browser }) => {
+        // El service worker usa cache-first para JSON y puede ocultar una
+        // respuesta 503 simulada. Se bloquea solo en esta prueba para que
+        // las dos peticiones de red sean observables y deterministas.
+        const context = await browser.newContext({ baseURL: "http://127.0.0.1:4173", serviceWorkers: "block" });
+        const page = await context.newPage();
+        let requests = 0;
+
+        try {
+            await page.route("**/data/oraciones.json", async route => {
+                requests += 1;
+                if (requests === 1) {
+                    await route.fulfill({
+                        status: 503,
+                        contentType: "application/json",
+                        body: JSON.stringify({ error: "Fallo temporal simulado" })
+                    });
+                    return;
+                }
+                await route.continue();
+            });
+
+            await page.goto("/?ruta=dia&novena=san-jose&dia=2");
+            const unavailable = page.locator(".common-prayers-unavailable");
+            await expect(unavailable).toBeVisible();
+            await expect(unavailable).toContainText("No se pudo cargar el banco de oraciones");
+
+            await unavailable.getByRole("button", { name: "Reintentar carga de oraciones" }).click();
+
+            const common = page.locator(".common-prayers");
+            await expect(common).toBeVisible();
+            await expect(common).toContainText("Padre Nuestro");
+            await expect(common).toContainText("Ave María");
+            await expect.poll(() => requests).toBe(2);
+        } finally {
+            await context.close();
+        }
+    });
+
 });
