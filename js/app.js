@@ -893,7 +893,8 @@ async function abrirNovena(id) {
         mostrarError(
             obtenerMensajeErrorNovena(error),
             obtenerTituloErrorNovena(error),
-            "biblioteca"
+            "biblioteca",
+            id
         );
 
     }
@@ -1764,7 +1765,8 @@ function obtenerView() {
 function mostrarError(
     mensaje,
     titulo = "Error",
-    accion = null
+    accion = null,
+    novenaIdReintento = null
 ) {
 
     const tituloSeguro =
@@ -1784,6 +1786,14 @@ function mostrarError(
     if (accion === "biblioteca") {
         botones.push(
             '<button class="btn btn-primary" type="button" data-action="go-library">Ir a la biblioteca</button>'
+        );
+    }
+
+    if (novenaIdReintento) {
+        botones.push(
+            '<button class="btn btn-primary" type="button" data-action="retry-novena" data-id="' +
+            escaparHTML(novenaIdReintento) +
+            '">Reintentar carga</button>'
         );
     }
 
@@ -2133,6 +2143,11 @@ function manejarClicksPWA(evento) {
 
         if (tipo === "retry-app") {
             window.location.reload();
+            return;
+        }
+
+        if (tipo === "retry-novena" && accion.dataset.id) {
+            void abrirNovena(accion.dataset.id);
             return;
         }
 
