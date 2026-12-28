@@ -403,6 +403,46 @@
         "day": 16,
         "month": 12
       }
+    },
+    {
+      "id": "santo-nino-de-atocha",
+      "name": "Santo Niño de Atocha",
+      "category": "devociones",
+      "status": "published",
+      "sourceFile": "data/santo-nino-de-atocha.json",
+      "territorial": {
+        "origin": [
+          "ES"
+        ],
+        "historicalLinks": [
+          "MX"
+        ],
+        "specialDevotion": [
+          "MX"
+        ]
+      },
+      "groups": [
+        "devociones-cristocentricas",
+        "devocion-extendida"
+      ],
+      "image": "assets/images/santos/file_000000006bb89212af6a96314035f8f5.png",
+      "prayerStructure": {
+        "type": "devotion-novena",
+        "dailyPrayerFields": [
+          "prayer"
+        ],
+        "closingPrayers": [
+          "padre-nuestro",
+          "ave-maria",
+          "gloria"
+        ]
+      },
+      "feast": {
+        "day": 25,
+        "month": 12,
+        "text": "25 de diciembre — celebración tradicional del Santo Niño de Atocha",
+        "movable": false
+      }
     }
   ]
 }
