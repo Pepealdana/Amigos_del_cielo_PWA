@@ -737,6 +737,29 @@
       ],
       "status": "verified",
       "notes": "La Diócesis de Loja documenta la celebración diocesana del aniversario de la aparición el 12 de octubre, indicando que ocurrió en 1594. Respalda la conmemoración histórica y devocional, no un rango litúrgico técnico."
+    },
+    {
+      "id": "desde-la-fe-santo-nino-atocha-december-25",
+      "title": "La esperada fiesta del Santo Niño de Atocha en Plateros",
+      "publisher": "Desde la Fe",
+      "authorityType": "other",
+      "scope": {
+        "type": "devotional",
+        "jurisdiction": "Tradición devocional del Santuario de Plateros, Fresnillo, Zacatecas, México",
+        "countryCode": "MX"
+      },
+      "url": "https://desdelafe.mx/noticias/turismo-religioso/la-esperada-fiesta-del-santo-nino-de-atocha-en-plateros/",
+      "language": "es",
+      "publishedAt": "2019-12-25",
+      "accessedAt": "2026-12-28",
+      "evidenceType": "devotional-reference",
+      "supports": [
+        "event-date",
+        "event-name",
+        "devotional-practice"
+      ],
+      "status": "verified",
+      "notes": "La publicación identifica el 25 de diciembre como la fiesta principal del Santo Niño de Atocha en Plateros. Se registra únicamente como celebración devocional local, no como rango litúrgico universal."
     }
   ],
   "notes": "Fuentes piloto incorporadas por evidencia documental. 'verified' significa que el documento y los atributos indicados se han comprobado; no significa que todos los usos o ámbitos de una fecha estén automáticamente aprobados."

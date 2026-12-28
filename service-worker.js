@@ -56,7 +56,7 @@ self.addEventListener("message", event => {
 ========================================== */
 
 const CACHE_PREFIX = "amigos-del-cielo-";
-const CACHE_NAME = "amigos-del-cielo-v498";
+const CACHE_NAME = "amigos-del-cielo-v499";
 const MAX_RUNTIME_IMAGE_CACHE_ENTRIES = 160;
 let runtimeImageCacheWriteQueue = Promise.resolve();
 
@@ -148,6 +148,7 @@ const APP_SHELL = [
     "./data/espiritu-santo.json",
     "./data/sagrado-corazon-de-jesus.json",
     "./data/divino-nino-jesus.json",
+    "./data/santo-nino-de-atocha.json",
     "./data/santos-arcangeles.json",
     "./data/santos-cosme-y-damian.json",
     "./data/senor-de-los-milagros-de-buga.json",
