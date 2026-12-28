@@ -924,44 +924,29 @@ body.dark #view .library-new .library-upcoming-feast {
 }
 
 
-/* Contraste WCAG AA: acciones secundarias de novena en modo oscuro.
-   Se limita a los botones de portada para no alterar otros botones secundarios. */
-html[data-theme="oscuro"] #view .novena-actions--editorial .novena-actions-tools .novena-action,
-html[data-theme="dark"] #view .novena-actions--editorial .novena-actions-tools .novena-action,
-html.dark-preload #view .novena-actions--editorial .novena-actions-tools .novena-action,
-body.dark #view .novena-actions--editorial .novena-actions-tools .novena-action,
-body[data-theme="dark"] #view .novena-actions--editorial .novena-actions-tools .novena-action {
+/* Contraste de acciones secundarias en modo oscuro.
+   Se apoya en el estado efectivo del tema (body.dark), igual que
+   el resto del sistema de temas, y mantiene el dorado de Favoritas. */
+body.dark .novena-page .novena-actions--editorial .novena-actions-tools .novena-action {
     color: #EAF3FA !important;
     background: #29465F !important;
-    border-color: #64839D !important;
+    border-color: #7898B2 !important;
     opacity: 1;
 }
 
-html[data-theme="oscuro"] #view .novena-actions--editorial .novena-action--favorite,
-html[data-theme="dark"] #view .novena-actions--editorial .novena-action--favorite,
-html.dark-preload #view .novena-actions--editorial .novena-action--favorite,
-body.dark #view .novena-actions--editorial .novena-action--favorite,
-body[data-theme="dark"] #view .novena-actions--editorial .novena-action--favorite {
+body.dark .novena-page .novena-actions--editorial .novena-actions-tools .novena-action--favorite {
     color: #FFE2A0 !important;
     background: #51432D !important;
     border-color: #B89A5B !important;
 }
 
-html[data-theme="oscuro"] #view .novena-actions--editorial .novena-action--share,
-html[data-theme="dark"] #view .novena-actions--editorial .novena-action--share,
-html.dark-preload #view .novena-actions--editorial .novena-action--share,
-body.dark #view .novena-actions--editorial .novena-action--share,
-body[data-theme="dark"] #view .novena-actions--editorial .novena-action--share {
+body.dark .novena-page .novena-actions--editorial .novena-actions-tools .novena-action--share {
     color: #EAF3FA !important;
     background: #29465F !important;
     border-color: #7898B2 !important;
 }
 
-html[data-theme="oscuro"] #view .novena-actions--editorial .novena-action:focus-visible,
-html[data-theme="dark"] #view .novena-actions--editorial .novena-action:focus-visible,
-html.dark-preload #view .novena-actions--editorial .novena-action:focus-visible,
-body.dark #view .novena-actions--editorial .novena-action:focus-visible,
-body[data-theme="dark"] #view .novena-actions--editorial .novena-action:focus-visible {
+body.dark .novena-page .novena-actions--editorial .novena-action:focus-visible {
     outline: 3px solid #E6C57A !important;
     outline-offset: 3px;
 }
