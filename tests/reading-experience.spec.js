@@ -456,4 +456,34 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
             "no como una palabra o acción atribuida a José"
         );
     });
+
+    test("permite recuperar el banco de oraciones después de un fallo temporal", async ({ page }) => {
+        let requests = 0;
+        await page.route("**/data/oraciones.json", async route => {
+            requests += 1;
+            if (requests === 1) {
+                await route.fulfill({
+                    status: 503,
+                    contentType: "application/json",
+                    body: JSON.stringify({ error: "Fallo temporal simulado" })
+                });
+                return;
+            }
+            await route.continue();
+        });
+
+        await page.goto("/?ruta=dia&novena=san-jose&dia=2");
+        const unavailable = page.locator(".common-prayers-unavailable");
+        await expect(unavailable).toBeVisible();
+        await expect(unavailable).toContainText("No se pudo cargar el banco de oraciones");
+
+        await unavailable.getByRole("button", { name: "Reintentar carga de oraciones" }).click();
+
+        const common = page.locator(".common-prayers");
+        await expect(common).toBeVisible();
+        await expect(common).toContainText("Padre Nuestro");
+        await expect(common).toContainText("Ave María");
+        expect(requests).toBe(2);
+    });
+
 });
