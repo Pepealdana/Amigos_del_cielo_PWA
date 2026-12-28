@@ -149,7 +149,7 @@ function renderOracionesComunesDelDia(novena) {
                 aria-live="polite" aria-labelledby="oraciones-comunes-error">
                 <h3 id="oraciones-comunes-error">Oraciones comunes no disponibles</h3>
                 <p>No se pudo cargar el banco de oraciones. Puedes continuar leyendo y volver a intentarlo.</p>
-                <button type="button" class="button button-secondary"
+                <button type="button" class="btn btn-outline"
                     data-action="retry-prayer-bank">Reintentar carga de oraciones</button>
             </section>
         `;
