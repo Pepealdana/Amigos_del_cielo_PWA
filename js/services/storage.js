@@ -79,11 +79,33 @@ function alternarFavorita(id) {
 ========================================== */
 
 function cargarProgreso() {
-    state.progreso = leerDeStorage(STORAGE_KEYS.PROGRESS, {});
+    let progresoGuardado;
 
-    if (!state.progreso || typeof state.progreso !== "object" || Array.isArray(state.progreso)) {
+    // No convertir un fallo de lectura o un JSON dañado en un objeto vacío
+    // persistible: hacerlo sobrescribiría la única copia que aún queda en el navegador.
+    try {
+        const contenido = localStorage.getItem(STORAGE_KEYS.PROGRESS);
+        progresoGuardado = contenido === null ? {} : JSON.parse(contenido);
+    } catch (error) {
         state.progreso = {};
+        state.ultimaNovenaId = null;
+        console.error(
+            "No se pudo leer el progreso guardado. Se conserva el contenido original para evitar pérdida de datos:",
+            error
+        );
+        return;
     }
+
+    if (!progresoGuardado || typeof progresoGuardado !== "object" || Array.isArray(progresoGuardado)) {
+        state.progreso = {};
+        state.ultimaNovenaId = null;
+        console.error(
+            "El progreso guardado tiene un formato inesperado. Se conserva el contenido original."
+        );
+        return;
+    }
+
+    state.progreso = progresoGuardado;
 
     for (const datos of Object.values(state.progreso)) {
         if (!datos || typeof datos !== "object") continue;
@@ -161,6 +183,8 @@ function cargarProgreso() {
             const fechaB = new Date(state.progreso[b]?.fecha || 0).getTime();
             return fechaB - fechaA;
         })[0];
+    } else {
+        state.ultimaNovenaId = null;
     }
 }
 
