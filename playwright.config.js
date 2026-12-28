@@ -22,7 +22,11 @@ module.exports = defineConfig({
         },
         {
             name: "webkit-iphone",
-            testMatch: "**/ios-layout-stability.spec.js",
+            testMatch: [
+                "**/ios-layout-stability.spec.js",
+                "**/responsive-layout-regression.spec.js",
+                "**/storage-policy.spec.js"
+            ],
             use: { ...devices["iPhone 13"] }
         }
     ],
