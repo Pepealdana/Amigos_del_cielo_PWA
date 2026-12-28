@@ -381,6 +381,38 @@ body.dark .novena-page .saint-quote {
     background: #2b3540;
 }
 
+/* Acciones secundarias de portada: contraste legible en modo oscuro.
+   Aplica a todas las novenas, independientemente de su estructura de oración. */
+body.dark .novena-page .novena-actions-secondary .btn,
+html[data-theme="oscuro"] .novena-page .novena-actions-secondary .btn {
+    color: #f2f6fb;
+    background: #30465b;
+    border: 1px solid #7890a8;
+    opacity: 1;
+    filter: none;
+    text-shadow: none;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, .28);
+}
+
+body.dark .novena-page .novena-actions-secondary .btn:hover,
+body.dark .novena-page .novena-actions-secondary .btn:focus-visible,
+html[data-theme="oscuro"] .novena-page .novena-actions-secondary .btn:hover,
+html[data-theme="oscuro"] .novena-page .novena-actions-secondary .btn:focus-visible {
+    color: #ffffff;
+    background: #3b5872;
+    border-color: #a9c0d5;
+    outline: 2px solid #a9c0d5;
+    outline-offset: 2px;
+}
+
+body.dark .novena-page .novena-actions-secondary .btn:disabled,
+html[data-theme="oscuro"] .novena-page .novena-actions-secondary .btn:disabled {
+    color: #c6d3df;
+    background: #293d51;
+    border-color: #60778e;
+    opacity: 1;
+}
+
 /* Responsive y accesibilidad. */
 @media (max-width: 600px) {
     #view {
