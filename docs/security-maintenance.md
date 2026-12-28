@@ -47,6 +47,10 @@ Este documento registra la línea base técnica de la etapa de seguridad y mante
 5. Restaurar el respaldo desde la función de recuperación de la aplicación solo después de comprobar que el archivo corresponde a Amigos del Cielo.
 6. Ante una vulnerabilidad, no publicar detalles explotables en una issue pública; seguir el canal privado descrito en `SECURITY.md`.
 
+## Verificación automatizada de instalabilidad
+
+La suite `tests/pwa-installability.spec.js` comprueba que la página publique un único manifiesto accesible, que el modo sea `standalone`, que el inicio permanezca dentro del alcance declarado y que los iconos declarados (192×192 y 512×512) existan y se sirvan con tipo WebP. Estas comprobaciones verifican los metadatos y la disponibilidad de los recursos; no sustituyen la instalación manual desde Chrome o Safari ni certifican la experiencia de instalación en cada dispositivo.
+
 ## Próximas verificaciones
 
 - Revisión visual manual en iPhone y Android físicos.
