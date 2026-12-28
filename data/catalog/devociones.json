@@ -460,7 +460,9 @@
             "authority": "Tradición devocional del Santuario de Plateros"
           },
           "rank": null,
-          "sourceIds": [],
+          "sourceIds": [
+            "desde-la-fe-santo-nino-atocha-december-25"
+          ],
           "displayInCalendar": true,
           "schedulesNovena": true
         }
