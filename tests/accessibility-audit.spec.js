@@ -137,26 +137,31 @@ test("las acciones de favoritas y compartir conservan contraste en modo oscuro",
   await page.goto("/?ruta=portada&novena=san-jose");
   await expect(page.locator("#view .novena-actions--editorial")).toBeVisible();
 
-  await page.evaluate(() => {
-    document.body.classList.add("dark");
-    document.documentElement.setAttribute("data-theme", "oscuro");
-  });
+  // Usa el estado de tema que gobierna los estilos globales de la aplicación.
+  await page.locator("body").evaluate(element => element.classList.add("dark"));
 
-  for (const selector of [
-    "#view .novena-action--favorite",
-    "#view .novena-action--share"
-  ]) {
-    const button = page.locator(selector);
+  const expectations = [
+    {
+      selector: "#view .novena-action--favorite",
+      color: "rgb(255, 226, 160)",
+      backgroundColor: "rgb(81, 67, 45)"
+    },
+    {
+      selector: "#view .novena-action--share",
+      color: "rgb(234, 243, 250)",
+      backgroundColor: "rgb(41, 70, 95)"
+    }
+  ];
+
+  for (const expected of expectations) {
+    const button = page.locator(expected.selector);
     await expect(button).toBeVisible();
-    const styles = await button.evaluate(element => {
+    await expect.poll(() => button.evaluate(element => {
       const css = getComputedStyle(element);
-      return {
-        color: css.color,
-        backgroundColor: css.backgroundColor,
-        borderColor: css.borderColor
-      };
+      return { color: css.color, backgroundColor: css.backgroundColor };
+    })).toEqual({
+      color: expected.color,
+      backgroundColor: expected.backgroundColor
     });
-    expect(styles.color).toBe("rgb(234, 243, 250)");
-    expect(styles.backgroundColor).not.toBe("rgba(0, 0, 0, 0)");
   }
 });
