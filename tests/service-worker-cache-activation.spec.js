@@ -662,3 +662,74 @@ test("un fallo al eliminar una caché anterior no bloquea la activación", async
     expect(deleted).toEqual(["amigos-del-cielo-v485", "amigos-del-cielo-v488", "amigos-del-cielo-v489", "amigos-del-cielo-v490"]);
     expect(claimed).toBe(true);
 });
+
+
+test("las escrituras concurrentes mantienen el límite de 160 imágenes en caché", async () => {
+    const source = fs.readFileSync(path.join(__dirname, "..", "service-worker.js"), "utf8");
+    const listeners = {};
+    const requests = Array.from({ length: 160 }, (_, index) => ({
+        url: "https://example.test/assets/images/santos/existente-" + String(index).padStart(3, "0") + ".webp"
+    }));
+    const deleted = [];
+    const cache = {
+        async match() { return undefined; },
+        async put(request) {
+            await Promise.resolve();
+            requests.push(request);
+        },
+        async keys() {
+            await Promise.resolve();
+            return [...requests];
+        },
+        async delete(request) {
+            deleted.push(request.url);
+            const index = requests.indexOf(request);
+            if (index >= 0) requests.splice(index, 1);
+            return true;
+        }
+    };
+    const self = {
+        location: new URL("https://example.test/"),
+        addEventListener(type, listener) { listeners[type] = listener; }
+    };
+    const caches = {
+        async open() { return cache; },
+        async match() { return undefined; }
+    };
+
+    vm.runInNewContext(source, {
+        self,
+        caches,
+        URL,
+        Promise,
+        Response,
+        fetch: async request => new Response(request.url, { status: 200 }),
+        console
+    });
+
+    const backgroundWrites = [];
+    const responses = await Promise.all(Array.from({ length: 12 }, (_, index) => {
+        const request = {
+            method: "GET",
+            url: "https://example.test/assets/images/santos/nueva-" + index + ".webp"
+        };
+        let responsePromise;
+        let backgroundPromise;
+        listeners.fetch({
+            request,
+            respondWith(promise) { responsePromise = promise; },
+            waitUntil(promise) { backgroundPromise = promise; }
+        });
+        backgroundWrites.push(backgroundPromise);
+        return responsePromise;
+    }));
+
+    expect(responses.every(response => response.status === 200)).toBe(true);
+    await Promise.all(backgroundWrites);
+
+    const remainingImages = requests.filter(request =>
+        new URL(request.url).pathname.includes("/assets/images/")
+    );
+    expect(remainingImages).toHaveLength(160);
+    expect(deleted).toHaveLength(12);
+});
