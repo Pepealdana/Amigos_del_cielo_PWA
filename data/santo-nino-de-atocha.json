@@ -1,0 +1,359 @@
+{
+  "id": "santo-nino-de-atocha",
+  "slug": "santo-nino-de-atocha",
+  "name": "Santo Niño de Atocha",
+  "title": "Novena al Santo Niño de Atocha",
+  "subtitle": "Caminar con Jesús, confiar en su providencia y servir al prójimo",
+  "category": "Devociones",
+  "image": "assets/images/santos/file_000000006bb89212af6a96314035f8f5.png",
+  "description": "Nueve días para contemplar a Jesús Niño como compañero del camino y pedir la gracia de vivir la fe con confianza, esperanza, solidaridad y caridad.",
+  "novena": {
+    "days": 9
+  },
+  "status": "published",
+  "content": {
+    "mode": "inline",
+    "folder": ""
+  },
+  "ui": {
+    "primaryColor": "#2C4A6B",
+    "secondaryColor": "#D9B66B",
+    "icon": "✦"
+  },
+  "feast": {
+    "day": 25,
+    "month": 12,
+    "text": "25 de diciembre — celebración tradicional del Santo Niño de Atocha",
+    "movable": false
+  },
+  "patronages": [
+    "Peregrinos y viajeros",
+    "Personas privadas de la libertad",
+    "Migrantes y sus familias",
+    "Enfermos y personas que atraviesan dificultades"
+  ],
+  "virtues": [
+    "Confianza",
+    "Esperanza",
+    "Caridad",
+    "Solidaridad",
+    "Perseverancia",
+    "Humildad",
+    "Servicio",
+    "Fe"
+  ],
+  "search": [
+    "santo niño de atocha",
+    "niño de atocha",
+    "niño manuelito",
+    "plateros",
+    "fresnillo",
+    "zacatecas",
+    "peregrinos",
+    "viajeros",
+    "migrantes",
+    "personas privadas de la libertad",
+    "prisioneros",
+    "mineros",
+    "enfermos",
+    "protección",
+    "ayuda",
+    "esperanza",
+    "camino",
+    "providencia"
+  ],
+  "interventions": [
+    {
+      "id": "viajeros-peregrinos",
+      "label": "Viajeros y peregrinos",
+      "keywords": [
+        "viajeros",
+        "viaje",
+        "peregrinos",
+        "peregrinacion",
+        "camino",
+        "desplazamiento",
+        "proteccion en carretera"
+      ]
+    },
+    {
+      "id": "migrantes",
+      "label": "Migrantes y familias a distancia",
+      "keywords": [
+        "migrantes",
+        "migracion",
+        "migrante",
+        "frontera",
+        "familias separadas",
+        "retorno",
+        "desplazados"
+      ]
+    },
+    {
+      "id": "libertad",
+      "label": "Personas privadas de la libertad",
+      "keywords": [
+        "presos",
+        "prisioneros",
+        "carcel",
+        "privados de la libertad",
+        "justicia",
+        "libertad"
+      ]
+    },
+    {
+      "id": "enfermos",
+      "label": "Enfermos y quienes sufren",
+      "keywords": [
+        "enfermos",
+        "enfermedad",
+        "hospital",
+        "dolor",
+        "sufrimiento",
+        "consuelo",
+        "salud"
+      ]
+    },
+    {
+      "id": "trabajo",
+      "label": "Trabajo y necesidades materiales",
+      "keywords": [
+        "trabajo",
+        "mineros",
+        "jornaleros",
+        "empleo",
+        "sustento",
+        "pobreza",
+        "necesidad"
+      ]
+    },
+    {
+      "id": "familia",
+      "label": "Familia y seres queridos",
+      "keywords": [
+        "familia",
+        "hijos",
+        "padres",
+        "hogar",
+        "seres queridos",
+        "reencuentro"
+      ]
+    },
+    {
+      "id": "esperanza",
+      "label": "Esperanza en las dificultades",
+      "keywords": [
+        "esperanza",
+        "angustia",
+        "miedo",
+        "incertidumbre",
+        "dificultad",
+        "afliccion",
+        "confianza"
+      ]
+    },
+    {
+      "id": "caridad",
+      "label": "Caridad y solidaridad",
+      "keywords": [
+        "caridad",
+        "solidaridad",
+        "ayuda",
+        "servicio",
+        "generosidad",
+        "obras de misericordia"
+      ]
+    }
+  ],
+  "history": {
+    "short": "La devoción al Santo Niño de Atocha está vinculada al culto de Nuestra Señora de Atocha y al Santuario de Plateros, en Fresnillo, Zacatecas (México). La tradición de Plateros desarrolló una veneración propia a la imagen del Niño Jesús, representado como peregrino.",
+    "extended": "La advocación del Niño de Atocha se relaciona históricamente con Nuestra Señora de Atocha. El Instituto Nacional de Antropología e Historia de México documenta que una imagen de Nuestra Señora de Atocha llegó al templo de Plateros y que, según la tradición popular, a comienzos del siglo XIX se elaboró una imagen con una figura separable del Niño, cuya devoción creció en la región. El santuario se convirtió en un importante centro de peregrinación.\n\nLa representación tradicional muestra al Niño Jesús vestido como peregrino, con sombrero, capa, bastón y recipiente para el agua; estos atributos evocan el camino, la asistencia y el cuidado del caminante. Las narraciones sobre auxilios a viajeros, personas encarceladas, mineros y enfermos forman parte de la tradición devocional popular. Conviene distinguir esas narraciones de los datos históricos documentados.\n\nEsta novena de Amigos del Cielo es una composición original de oración y meditación cristiana. No se presenta como texto oficial del Santuario de Plateros ni reproduce literalmente una novena publicada por otra institución. Sus días se inspiran en pasajes bíblicos sobre Jesús, el camino, la hospitalidad, la misericordia y la esperanza."
+  },
+  "openingPrayer": "En el nombre del Padre, del Hijo y del Espíritu Santo. Amén.\n\nSanto Niño de Atocha, contemplamos en ti a Jesús, el Hijo de Dios que se hizo pequeño y caminó entre nosotros. Acompaña nuestros pasos, fortalece a quienes atraviesan caminos difíciles y enséñanos a reconocer a Cristo en cada persona que necesita ayuda. Durante estos nueve días ponemos ante Dios nuestras intenciones, con fe y humildad, y pedimos la gracia de vivir en esperanza y caridad. Amén.",
+  "closingPrayer": "Jesús Niño, compañero de nuestro camino, gracias por estos nueve días de oración. No permitas que la confianza que hemos expresado se quede solo en palabras. Danos un corazón atento al peregrino, al migrante, al enfermo, al encarcelado y a toda persona que necesita consuelo. Guía nuestros pasos por el camino del Evangelio y haznos instrumentos de tu paz. Amén.",
+  "intentions": [
+    "Por quienes viajan, peregrinan o recorren caminos peligrosos, para que encuentren protección y ayuda.",
+    "Por las personas migrantes, desplazadas y separadas de sus familias.",
+    "Por quienes están privados de la libertad y por sus familias, para que no pierdan la dignidad ni la esperanza.",
+    "Por los enfermos, quienes sufren y quienes los cuidan.",
+    "Por los trabajadores, especialmente quienes realizan labores duras o viven en condiciones de inseguridad.",
+    "Por las familias que esperan el regreso de un ser querido.",
+    "Por quienes atraviesan dificultades económicas, soledad o incertidumbre.",
+    "Por quienes sirven a los pobres, viajeros y personas vulnerables.",
+    "Por nuestras intenciones personales y para que aprendamos a acompañar a otros con obras concretas de misericordia."
+  ],
+  "resources": {
+    "devotion": "La devoción se dirige a Jesucristo Niño. La imagen y el título del Santo Niño de Atocha pertenecen a una tradición de piedad popular relacionada con Nuestra Señora de Atocha y el Santuario de Plateros. La oración cristiana no atribuye poder autónomo a la imagen: pide a Dios por Jesucristo y contempla en esta representación al Señor que acompaña y cuida a su pueblo.",
+    "feast": "La celebración tradicional del Santo Niño de Atocha en Plateros tiene lugar el 25 de diciembre. La novena puede rezarse del 16 al 24 de diciembre como preparación, o en cualquier otro momento del año.",
+    "related": [
+      "Nuestra Señora de Atocha",
+      "Santuario de Plateros",
+      "Jesús Niño",
+      "Peregrinos y viajeros",
+      "Obras de misericordia"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Santuario de Plateros",
+      "organization": "Instituto Nacional de Antropología e Historia (INAH), México",
+      "url": "https://lugares.inah.gob.mx/es/node/4649",
+      "type": "official"
+    },
+    {
+      "title": "El santo Niño de Atocha: origen, función y actualidad",
+      "organization": "Anna María Fernández Poncela, Cuicuilco / INAH",
+      "url": "https://revistas.inah.gob.mx/index.php/cuicuilco/article/view/386",
+      "type": "academic"
+    },
+    {
+      "title": "La esperada fiesta del Santo Niño de Atocha en Plateros",
+      "organization": "Desde la Fe",
+      "url": "https://desdelafe.mx/noticias/turismo-religioso/la-esperada-fiesta-del-santo-nino-de-atocha-en-plateros/",
+      "type": "reference"
+    },
+    {
+      "title": "Catecismo de la Iglesia Católica — Los misterios de la infancia y vida oculta de Jesús",
+      "organization": "Santa Sede",
+      "url": "https://www.vatican.va/archive/catechism_sp/p122a3p3_sp.html",
+      "type": "official"
+    }
+  ],
+  "audio": {
+    "opening": "",
+    "closing": ""
+  },
+  "days": [
+    {
+      "day": 1,
+      "theme": "Jesús se hace pequeño",
+      "title": "Acoger la sencillez de Jesús",
+      "bible": {
+        "reference": "Lucas 2,1-7",
+        "title": "Nació y fue recostado en un pesebre"
+      },
+      "virtue": "Humildad",
+      "reflection": "El Hijo de Dios no eligió los privilegios ni la apariencia del poder. Nació en la sencillez y se acercó a nuestra fragilidad. La imagen del Santo Niño nos invita a contemplar ese misterio: Dios se hace cercano y no desprecia nuestra pequeñez. ¿Qué orgullo, autosuficiencia o dureza necesito dejar para recibir a Jesús con un corazón sencillo?",
+      "intention": "Por los niños que viven en pobreza, abandono o situaciones de vulnerabilidad.",
+      "prayer": "Jesús Niño, que quisiste compartir nuestra condición humana, enséñanos la humildad de Belén. Aparta de nosotros el orgullo y haznos capaces de reconocer tu presencia en los pequeños y sencillos. Amén.",
+      "action": "Realiza un gesto de servicio sin buscar reconocimiento."
+    },
+    {
+      "day": 2,
+      "theme": "Jesús, compañero del camino",
+      "title": "Caminar con confianza",
+      "bible": {
+        "reference": "Lucas 24,13-35",
+        "title": "Jesús se acerca y camina con los discípulos"
+      },
+      "virtue": "Confianza",
+      "reflection": "Los discípulos de Emaús caminaban tristes y confundidos, pero Jesús se acercó y recorrió con ellos el camino. También nosotros podemos atravesar etapas en las que no comprendemos lo que sucede. La fe no elimina todas las dificultades, pero nos recuerda que no caminamos solos y que Cristo puede iluminar nuestros pasos.",
+      "intention": "Por los viajeros, peregrinos y personas que deben recorrer caminos difíciles.",
+      "prayer": "Santo Niño de Atocha, Jesús compañero de los caminantes, acompaña a quienes salen de casa y a quienes no saben cómo continuar. Danos serenidad para confiar en Dios y prudencia para cuidar la vida propia y la de los demás. Amén.",
+      "action": "Ora por una persona que esté viajando y comunícate con alguien que necesite compañía."
+    },
+    {
+      "day": 3,
+      "theme": "La hospitalidad",
+      "title": "Reconocer a Cristo en quien llega",
+      "bible": {
+        "reference": "Mateo 25,35-40",
+        "title": "Fui forastero y me recibieron"
+      },
+      "virtue": "Hospitalidad",
+      "reflection": "Jesús enseña que el amor a Dios se hace visible en la manera como tratamos al hambriento, al forastero y al necesitado. El peregrino no es solamente quien camina hacia un santuario: también es quien llega a nuestra puerta buscando acogida. ¿A quién he tratado como extraño cuando podía ofrecer escucha, respeto o ayuda?",
+      "intention": "Por los migrantes, desplazados y familias que viven lejos de sus seres queridos.",
+      "prayer": "Jesús Niño, abre nuestros ojos para reconocerte en el extranjero, el migrante y quien busca un lugar seguro. Líbranos de la indiferencia y enséñanos a ofrecer una acogida respetuosa y generosa. Amén.",
+      "action": "Ofrece una ayuda concreta o una escucha respetuosa a alguien que se encuentre lejos de su hogar."
+    },
+    {
+      "day": 4,
+      "theme": "La libertad y la dignidad",
+      "title": "No perder la esperanza en la prueba",
+      "bible": {
+        "reference": "Lucas 4,16-21",
+        "title": "Anunciar la libertad a los cautivos"
+      },
+      "virtue": "Esperanza",
+      "reflection": "La misión de Jesús anuncia liberación y una vida restaurada. La tradición popular del Niño de Atocha lo invoca en situaciones de cautiverio y dificultad; esta memoria nos mueve a orar por quienes están privados de la libertad, sin olvidar su dignidad humana, a sus familias y a quienes trabajan por la justicia y la reconciliación.",
+      "intention": "Por las personas privadas de la libertad, sus familias y quienes buscan caminos de justicia.",
+      "prayer": "Señor Jesús, mira con misericordia a quienes viven privados de la libertad. Sostén a sus familias, protege a quienes sufren injusticias y despierta en todos el compromiso con la verdad, la justicia, la conversión y la dignidad humana. Amén.",
+      "action": "Ora por una persona privada de la libertad y evita los juicios ligeros sobre quienes viven esa realidad."
+    },
+    {
+      "day": 5,
+      "theme": "El cuidado de los enfermos",
+      "title": "Acompañar el sufrimiento",
+      "bible": {
+        "reference": "Marcos 1,29-34",
+        "title": "Jesús se acerca a los enfermos"
+      },
+      "virtue": "Compasión",
+      "reflection": "Jesús no pasa de largo ante el sufrimiento. Se acerca, escucha y devuelve esperanza. La oración por la salud no es una promesa de que todo dolor desaparecerá, sino una súplica confiada y una llamada a acompañar con ternura, atención y responsabilidad a quien está enfermo.",
+      "intention": "Por los enfermos, sus cuidadores y el personal sanitario.",
+      "prayer": "Jesús Niño, acompaña a quienes sufren enfermedad y a quienes los cuidan. Dales fortaleza, alivio y apoyo oportuno. Haznos cercanos, pacientes y atentos ante el dolor ajeno. Amén.",
+      "action": "Llama o visita, si es posible, a una persona enferma o a quien la cuida."
+    },
+    {
+      "day": 6,
+      "theme": "El sustento y el trabajo",
+      "title": "Confiar y trabajar con dignidad",
+      "bible": {
+        "reference": "Mateo 6,25-34",
+        "title": "El Padre conoce lo que necesitan"
+      },
+      "virtue": "Perseverancia",
+      "reflection": "Jesús invita a confiar en el Padre, no a vivir en la angustia. Esa confianza no reemplaza el esfuerzo ni la responsabilidad; los fortalece. Encomendamos a quienes trabajan en condiciones difíciles, a quienes buscan empleo y a las familias preocupadas por el sustento diario.",
+      "intention": "Por trabajadores, mineros, jornaleros y personas que buscan empleo o sustento.",
+      "prayer": "Padre bueno, por Jesucristo tu Hijo, sostén a quienes trabajan con esfuerzo y abre oportunidades dignas para quienes buscan empleo. Danos solidaridad para compartir y valentía para defender el trabajo justo. Amén.",
+      "action": "Agradece el trabajo de alguien y comparte, según tus posibilidades, con quien tenga una necesidad."
+    },
+    {
+      "day": 7,
+      "theme": "La familia que espera",
+      "title": "Sostener los vínculos del amor",
+      "bible": {
+        "reference": "Lucas 15,20-24",
+        "title": "El padre sale al encuentro de su hijo"
+      },
+      "virtue": "Amor",
+      "reflection": "La parábola del padre misericordioso revela un amor que espera, sale al encuentro y restaura la relación. Muchas familias viven la distancia, la migración, la separación o la preocupación por un ser querido. Pidamos la gracia de cuidar los vínculos con diálogo, perdón y respeto, sin dejar de buscar ayuda cuando sea necesaria.",
+      "intention": "Por las familias separadas por la distancia, la migración, los conflictos o la enfermedad.",
+      "prayer": "Jesús Niño, visita nuestros hogares. Consuela a quienes esperan noticias de un ser querido y enséñanos a construir relaciones donde haya respeto, escucha, perdón y cuidado mutuo. Amén.",
+      "action": "Da el primer paso para una conversación pendiente o envía un mensaje de reconciliación cuando sea prudente."
+    },
+    {
+      "day": 8,
+      "theme": "La caridad que se hace servicio",
+      "title": "Ser ayuda para el prójimo",
+      "bible": {
+        "reference": "Lucas 10,30-37",
+        "title": "El buen samaritano"
+      },
+      "virtue": "Caridad",
+      "reflection": "El buen samaritano no se limita a sentir compasión: se detiene, se acerca y actúa. La devoción auténtica al Niño Jesús debe conducirnos a una fe que se expresa en obras. No podemos resolver todas las necesidades, pero sí podemos dejar de pasar de largo ante la persona concreta que encontramos.",
+      "intention": "Por quienes sirven a peregrinos, pobres, migrantes, enfermos y personas vulnerables.",
+      "prayer": "Señor Jesús, haznos sensibles al dolor de los demás. Que la oración nos lleve a servir, compartir y acompañar con respeto. Bendice a quienes dedican su vida al cuidado de los más necesitados. Amén.",
+      "action": "Elige una obra de misericordia que puedas realizar hoy de manera concreta."
+    },
+    {
+      "day": 9,
+      "theme": "Seguir a Jesús por el camino del Evangelio",
+      "title": "Continuar el camino con fe",
+      "bible": {
+        "reference": "Juan 14,1-6",
+        "title": "Yo soy el camino, la verdad y la vida"
+      },
+      "virtue": "Fidelidad",
+      "reflection": "La novena termina, pero el seguimiento de Jesús continúa. Él es el camino que conduce al Padre y nos enseña a vivir con verdad, esperanza y amor. Al contemplar al Niño de Atocha como peregrino, recordamos que la vida cristiana es un camino compartido: recibimos consuelo para convertirnos también en compañía y ayuda para otros.",
+      "intention": "Por la perseverancia en la fe y por quienes necesitan descubrir un camino de esperanza.",
+      "prayer": "Jesús Niño, guía nuestros pasos por el camino del Evangelio. Que no olvidemos a quienes encontramos en el camino y que nuestras decisiones reflejen tu amor. Recibe nuestras intenciones y haznos perseverantes en la fe, la esperanza y la caridad. Amén.",
+      "action": "Escribe un compromiso concreto para continuar viviendo la caridad después de terminar la novena."
+    }
+  ],
+  "metadata": {
+    "editorialStatus": "original-devotional-text",
+    "historicalReview": "INAH and academic reference",
+    "lastEditorialReview": "2026-12-28"
+  }
+}
