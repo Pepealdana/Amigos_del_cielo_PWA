@@ -1339,6 +1339,8 @@ function mostrarAcerca() {
 
     );
 
+    actualizarPanelEstadoPWA();
+
 }
 
 /* ==========================================
@@ -2124,6 +2126,11 @@ function manejarClicksPWA(evento) {
 
         }
 
+        if (tipo === "pwa-check-updates") {
+            void comprobarActualizacionPWA({ manual: true });
+            return;
+        }
+
         if (tipo === "retry-app") {
             window.location.reload();
             return;
@@ -2642,7 +2649,10 @@ let comprobacionActualizacionEnCurso = false;
 let recargaPorActualizacionPendiente = false;
 let controladorInicialEstablecido = Boolean(navigator.serviceWorker?.controller);
 let cambioControladorPendientePWA = false;
+let estadoActualizacionPWA = "La aplicación comprobará las actualizaciones automáticamente cuando haya conexión.";
+let ultimaComprobacionActualizacionPWA = null;
 
+const CLAVE_ULTIMA_COMPROBACION_PWA = "adc-pwa-last-update-check";
 const INTERVALO_COMPROBACION_PWA = 15 * 60 * 1000;
 
 function puedeAplicarActualizacionPWA() {
@@ -2711,24 +2721,131 @@ function activarActualizacionPendientePWA() {
     }
 }
 
-async function comprobarActualizacionPWA() {
-    if (
-        !registroServiceWorkerActual ||
-        !navigator.onLine ||
-        comprobacionActualizacionEnCurso
-    ) return;
+function leerUltimaComprobacionPWA() {
+    try {
+        const valor = localStorage.getItem(CLAVE_ULTIMA_COMPROBACION_PWA);
+        const timestamp = Number(valor);
+        return Number.isFinite(timestamp) && timestamp > 0 ? timestamp : null;
+    } catch {
+        return null;
+    }
+}
+
+function guardarUltimaComprobacionPWA(timestamp) {
+    ultimaComprobacionActualizacionPWA = timestamp;
+    try {
+        localStorage.setItem(CLAVE_ULTIMA_COMPROBACION_PWA, String(timestamp));
+    } catch {
+        // El estado visual sigue funcionando aunque el navegador restrinja el almacenamiento.
+    }
+}
+
+function formatearFechaEstadoPWA(timestamp) {
+    if (!timestamp) return "Todavía no se ha comprobado";
+    try {
+        return new Intl.DateTimeFormat("es-CO", {
+            dateStyle: "medium",
+            timeStyle: "short"
+        }).format(new Date(timestamp));
+    } catch {
+        return new Date(timestamp).toLocaleString("es-CO");
+    }
+}
+
+function actualizarPanelEstadoPWA() {
+    const conexion = document.getElementById("pwa-connection-status");
+    const worker = document.getElementById("pwa-worker-status");
+    const ultima = document.getElementById("pwa-last-check");
+    const estado = document.getElementById("pwa-update-status");
+    const boton = document.getElementById("pwa-check-updates");
+
+    if (!conexion && !worker && !ultima && !estado && !boton) return;
+
+    ultimaComprobacionActualizacionPWA =
+        ultimaComprobacionActualizacionPWA || leerUltimaComprobacionPWA();
+
+    if (conexion) {
+        conexion.textContent = navigator.onLine ? "Con conexión" : "Sin conexión";
+        conexion.dataset.state = navigator.onLine ? "online" : "offline";
+    }
+
+    if (worker) {
+        const soportado = "serviceWorker" in navigator;
+        worker.textContent = !soportado
+            ? "No compatible con este navegador"
+            : navigator.serviceWorker.controller
+                ? "Activo y controlando la aplicación"
+                : "En inicialización";
+    }
+
+    if (ultima) {
+        ultima.textContent = formatearFechaEstadoPWA(ultimaComprobacionActualizacionPWA);
+    }
+
+    if (estado) estado.textContent = estadoActualizacionPWA;
+    if (boton) {
+        boton.disabled = comprobacionActualizacionEnCurso || !("serviceWorker" in navigator);
+        boton.textContent = comprobacionActualizacionEnCurso
+            ? "Comprobando…"
+            : "Comprobar actualizaciones";
+    }
+}
+
+async function comprobarActualizacionPWA({ manual = false } = {}) {
+    if (comprobacionActualizacionEnCurso) return;
+
+    if (!("serviceWorker" in navigator) || !registroServiceWorkerActual) {
+        if (manual) {
+            estadoActualizacionPWA = "El servicio de actualizaciones todavía no está disponible en este navegador.";
+            actualizarPanelEstadoPWA();
+        }
+        return;
+    }
+
+    if (!navigator.onLine) {
+        if (manual) {
+            estadoActualizacionPWA = "No hay conexión. Conéctate a Internet para buscar actualizaciones.";
+            actualizarPanelEstadoPWA();
+        }
+        return;
+    }
 
     comprobacionActualizacionEnCurso = true;
+    if (manual) {
+        estadoActualizacionPWA = "Buscando una versión nueva…";
+        actualizarPanelEstadoPWA();
+    }
+
     try {
         await registroServiceWorkerActual.update();
-        activarActualizacionPendientePWA();
+        guardarUltimaComprobacionPWA(Date.now());
+
+        const hayVersionEnPreparacion =
+            Boolean(registroServiceWorkerActual.waiting) ||
+            Boolean(registroServiceWorkerActual.installing);
+
+        if (registroServiceWorkerActual.waiting) {
+            estadoActualizacionPWA = "Hay una actualización lista. Se aplicará cuando sea seguro.";
+            activarActualizacionPendientePWA();
+        } else if (registroServiceWorkerActual.installing) {
+            estadoActualizacionPWA = "Se encontró una versión nueva. Se está descargando y preparando.";
+        } else {
+            estadoActualizacionPWA = "Estás utilizando la versión más reciente.";
+        }
+
+        if (!hayVersionEnPreparacion && !registroServiceWorkerActual.waiting) {
+            // No se detectó una versión distinta durante esta comprobación.
+            estadoActualizacionPWA = "Estás utilizando la versión más reciente.";
+        }
     } catch (error) {
+        estadoActualizacionPWA = "No fue posible comprobar actualizaciones. Se volverá a intentar más tarde.";
         console.warn(
             "No fue posible comprobar una actualización del Service Worker:",
             error
         );
     } finally {
         comprobacionActualizacionEnCurso = false;
+        actualizarPanelEstadoPWA();
     }
 }
 
@@ -2739,6 +2856,8 @@ function observarNuevaVersionPWA(registro) {
 
         nuevoTrabajador.addEventListener("statechange", () => {
             if (nuevoTrabajador.state === "installed") {
+                estadoActualizacionPWA = "La nueva versión está lista y se aplicará en un momento seguro.";
+                actualizarPanelEstadoPWA();
                 activarActualizacionPendientePWA();
                 return;
             }
@@ -2756,7 +2875,23 @@ function observarNuevaVersionPWA(registro) {
 }
 
 document.addEventListener("DOMContentLoaded", () => {
-    if (!("serviceWorker" in navigator)) return;
+    ultimaComprobacionActualizacionPWA = leerUltimaComprobacionPWA();
+    actualizarPanelEstadoPWA();
+
+    window.addEventListener("online", () => {
+        actualizarPanelEstadoPWA();
+        comprobarActualizacionPWA();
+    });
+    window.addEventListener("offline", () => {
+        estadoActualizacionPWA = "Sin conexión. Las funciones y los datos guardados siguen disponibles según la caché del dispositivo.";
+        actualizarPanelEstadoPWA();
+    });
+
+    if (!("serviceWorker" in navigator)) {
+        estadoActualizacionPWA = "Este navegador no permite actualizaciones PWA automáticas.";
+        actualizarPanelEstadoPWA();
+        return;
+    }
 
     // Escuchar siempre: una página que empezó sin controlador también
     // debe detectar cuando una actualización solicitada toma el control.
@@ -2786,6 +2921,7 @@ document.addEventListener("DOMContentLoaded", () => {
         .then(registro => {
             registroServiceWorkerActual = registro;
             observarNuevaVersionPWA(registro);
+            actualizarPanelEstadoPWA();
 
             // Una versión anterior en espera se activa solo en un momento seguro.
             activarActualizacionPendientePWA();
@@ -2802,8 +2938,6 @@ document.addEventListener("DOMContentLoaded", () => {
                 comprobarActualizacionPWA();
                 activarActualizacionPendientePWA();
             });
-
-            window.addEventListener("online", comprobarActualizacionPWA);
 
             // Reintenta aplicar cambios cuando termina cualquier estado que
             // bloqueaba la actualización: navegación, cierre de modal o pérdida
