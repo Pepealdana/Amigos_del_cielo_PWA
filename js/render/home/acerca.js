@@ -353,6 +353,7 @@ function renderAcerca() {
 
                 <p class="about-pwa-note">
                     Las actualizaciones se aplican en un momento seguro para no interrumpir una novena ni el Rosario.
+                    Las imágenes se guardan al abrirlas; las ya cargadas pueden consultarse sin conexión mientras permanezcan en la caché del dispositivo.
                 </p>
             </section>
 
