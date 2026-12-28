@@ -2,10 +2,10 @@ const { test, expect } = require("@playwright/test");
 const fs = require("node:fs");
 const path = require("node:path");
 
-function listarJson(directorio, raiz = directorio) {
+function listarJson(directorio) {
     return fs.readdirSync(directorio, { withFileTypes: true }).flatMap(entry => {
         const ruta = path.join(directorio, entry.name);
-        if (entry.isDirectory()) return listarJson(ruta, raiz);
+        if (entry.isDirectory()) return listarJson(ruta);
         return entry.isFile() && entry.name.endsWith(".json")
             ? [path.relative(path.join(__dirname, ".."), ruta).split(path.sep).join("/")]
             : [];
