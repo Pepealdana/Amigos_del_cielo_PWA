@@ -25,7 +25,8 @@ module.exports = defineConfig({
             testMatch: [
                 "**/ios-layout-stability.spec.js",
                 "**/responsive-layout-regression.spec.js",
-                "**/storage-policy.spec.js"
+                "**/storage-policy.spec.js",
+                "**/pwa-installability.spec.js"
             ],
             use: { ...devices["iPhone 13"] }
         }
