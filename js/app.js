@@ -2151,6 +2151,17 @@ function manejarClicksPWA(evento) {
             return;
         }
 
+        if (tipo === "retry-prayer-bank") {
+            accion.disabled = true;
+            void cargarOraciones({ reintentar: true })
+                .then(() => mostrarDia(state.diaActual))
+                .catch(error => {
+                    console.warn("No fue posible recuperar el banco de oraciones:", error);
+                    mostrarDia(state.diaActual);
+                });
+            return;
+        }
+
         if (tipo === "go-library") {
             navegar("biblioteca");
             return;
