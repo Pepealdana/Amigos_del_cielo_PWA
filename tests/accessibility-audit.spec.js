@@ -131,3 +131,34 @@ test.describe("Auditoría inicial de accesibilidad WCAG", () => {
   });
 
 });
+
+test("las acciones de novena mantienen la paleta azul y texto legible en modo oscuro", async ({ page }) => {
+  await page.goto("/?ruta=portada&novena=san-jose");
+  await expect(page.locator("#view .novena-actions--editorial")).toBeVisible();
+
+  // Activa el selector de tema que utiliza la hoja de estilos de la aplicación.
+  await page.locator("body").evaluate(element => element.classList.add("dark"));
+
+  const expected = {
+    color: "rgb(172, 188, 201)",
+    backgroundColor: "rgb(48, 75, 99)",
+    borderColor: "rgb(120, 152, 178)"
+  };
+
+  for (const selector of [
+    "#view .novena-action--history",
+    "#view .novena-action--favorite",
+    "#view .novena-action--share"
+  ]) {
+    const button = page.locator(selector);
+    await expect(button).toBeVisible();
+    await expect.poll(() => button.evaluate(element => {
+      const css = getComputedStyle(element);
+      return {
+        color: css.color,
+        backgroundColor: css.backgroundColor,
+        borderColor: css.borderTopColor
+      };
+    })).toEqual(expected);
+  }
+});
