@@ -119,6 +119,7 @@ test.describe("Auditoría de disponibilidad offline", () => {
     test("si falla la carga de una novena, ofrece reintentar y recupera el contenido", async ({ page }) => {
         await page.goto("/");
         await expect(page.locator("#view")).toBeVisible();
+        await expect.poll(() => page.evaluate(() => Array.isArray(state.catalogo) && state.catalogo.length > 0)).toBe(true);
 
         await page.evaluate(() => {
             window.__adcOriginalFetch = window.fetch.bind(window);
