@@ -355,5 +355,27 @@
     "editorialStatus": "original-devotional-text",
     "historicalReview": "INAH and academic reference",
     "lastEditorialReview": "2026-12-28"
-  }
+  },
+  "calendarEvents": [
+    {
+      "id": "santo-nino-de-atocha-christmas",
+      "type": "devotional",
+      "label": "Celebración tradicional del Santo Niño de Atocha",
+      "dateRule": {
+        "type": "fixed",
+        "day": 25,
+        "month": 12
+      },
+      "scope": {
+        "type": "devotional",
+        "country": "MX",
+        "region": "Plateros, Fresnillo, Zacatecas",
+        "authority": "Tradición devocional del Santuario de Plateros"
+      },
+      "rank": null,
+      "sourceIds": [],
+      "displayInCalendar": true,
+      "schedulesNovena": true
+    }
+  ]
 }
