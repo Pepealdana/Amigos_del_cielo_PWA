@@ -1,0 +1,62 @@
+/* Centro de estado PWA — identidad azul de Amigos del Cielo */
+.about-pwa-status-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:.7rem;
+  margin:1rem 0;
+}
+.about-pwa-status-item{
+  display:flex;
+  flex-direction:column;
+  gap:.35rem;
+  min-width:0;
+  padding:.85rem .95rem;
+  border:1px solid rgba(80,119,148,.2);
+  border-radius:14px;
+  background:rgba(226,238,247,.48);
+}
+.about-pwa-status-item span{
+  color:#60798d;
+  font-size:.78rem;
+  font-weight:600;
+}
+.about-pwa-status-item strong{
+  color:#294d69;
+  font-size:.91rem;
+  overflow-wrap:anywhere;
+}
+.about-pwa-status-item-wide{grid-column:1/-1}
+.about-pwa-update-message{
+  margin:.8rem 0;
+  padding:.8rem .95rem;
+  border-left:3px solid #7fb2d6;
+  border-radius:0 10px 10px 0;
+  background:rgba(127,178,214,.12);
+  color:#365a76;
+  font-size:.9rem;
+}
+.about-pwa-check-button{width:100%;min-height:46px}
+.about-pwa-check-button:disabled{opacity:.65;cursor:wait}
+.about-pwa-note{margin:.7rem 0 0;color:#71879a;font-size:.78rem;line-height:1.5}
+#pwa-connection-status[data-state="offline"]{color:#9a7045}
+html[data-theme="oscuro"] .about-pwa-status-item,
+body.dark .about-pwa-status-item{
+  background:rgba(43,67,88,.52);
+  border-color:rgba(145,177,201,.22);
+}
+html[data-theme="oscuro"] .about-pwa-status-item span,
+body.dark .about-pwa-status-item span{color:#a9bfd0}
+html[data-theme="oscuro"] .about-pwa-status-item strong,
+body.dark .about-pwa-status-item strong{color:#d8e7f1}
+html[data-theme="oscuro"] .about-pwa-update-message,
+body.dark .about-pwa-update-message{
+  background:rgba(89,139,174,.14);
+  color:#c5d9e8;
+}
+html[data-theme="oscuro"] .about-pwa-note,
+body.dark .about-pwa-note{color:#9fb4c5}
+@media(max-width:420px){
+  .about-pwa-status-grid{gap:.55rem}
+  .about-pwa-status-item{padding:.72rem .75rem}
+  .about-pwa-status-item strong{font-size:.84rem}
+}
