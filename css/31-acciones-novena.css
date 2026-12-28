@@ -242,36 +242,51 @@ body.dark .novena-day-page .novena-day-abandon .btn {
 }
 
 
-/* Acciones secundarias: una sola gama azul de la identidad Amigos del Cielo.
-   Favoritos y Compartir comparten el tratamiento visual de Historia. */
-body.dark .novena-page .novena-actions--editorial .novena-actions-tools .novena-action,
-html[data-theme="oscuro"] .novena-page .novena-actions--editorial .novena-actions-tools .novena-action,
-html[data-theme="dark"] .novena-page .novena-actions--editorial .novena-actions-tools .novena-action {
-    color: #f3f7fb !important;
+/* Contraste robusto de acciones secundarias en la portada de TODAS las novenas.
+   Se fija también -webkit-text-fill-color para evitar que navegadores móviles
+   mantengan un color de texto heredado distinto de color. */
+html.dark-preload #view .novena-page .novena-actions--editorial .novena-actions-tools .novena-action,
+html[data-theme="oscuro"] #view .novena-page .novena-actions--editorial .novena-actions-tools .novena-action,
+html[data-theme="dark"] #view .novena-page .novena-actions--editorial .novena-actions-tools .novena-action,
+body.dark #view .novena-page .novena-actions--editorial .novena-actions-tools .novena-action,
+body[data-theme="dark"] #view .novena-page .novena-actions--editorial .novena-actions-tools .novena-action {
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
     background: #304b63 !important;
-    border: 1px solid #7894ad !important;
+    border: 1px solid #91abc2 !important;
     opacity: 1 !important;
     filter: none !important;
     text-shadow: none !important;
     box-shadow: 0 2px 8px rgba(10, 25, 40, .18) !important;
+    font-weight: 700 !important;
 }
 
-body.dark .novena-page .novena-actions--editorial .novena-actions-tools .novena-action:hover,
-body.dark .novena-page .novena-actions--editorial .novena-actions-tools .novena-action:focus-visible,
-html[data-theme="oscuro"] .novena-page .novena-actions--editorial .novena-actions-tools .novena-action:hover,
-html[data-theme="oscuro"] .novena-page .novena-actions--editorial .novena-actions-tools .novena-action:focus-visible,
-html[data-theme="dark"] .novena-page .novena-actions--editorial .novena-actions-tools .novena-action:hover,
-html[data-theme="dark"] .novena-page .novena-actions--editorial .novena-actions-tools .novena-action:focus-visible {
+html.dark-preload #view .novena-page .novena-actions--editorial .novena-actions-tools .novena-action:hover,
+html.dark-preload #view .novena-page .novena-actions--editorial .novena-actions-tools .novena-action:focus-visible,
+html[data-theme="oscuro"] #view .novena-page .novena-actions--editorial .novena-actions-tools .novena-action:hover,
+html[data-theme="oscuro"] #view .novena-page .novena-actions--editorial .novena-actions-tools .novena-action:focus-visible,
+html[data-theme="dark"] #view .novena-page .novena-actions--editorial .novena-actions-tools .novena-action:hover,
+html[data-theme="dark"] #view .novena-page .novena-actions--editorial .novena-actions-tools .novena-action:focus-visible,
+body.dark #view .novena-page .novena-actions--editorial .novena-actions-tools .novena-action:hover,
+body.dark #view .novena-page .novena-actions--editorial .novena-actions-tools .novena-action:focus-visible,
+body[data-theme="dark"] #view .novena-page .novena-actions--editorial .novena-actions-tools .novena-action:hover,
+body[data-theme="dark"] #view .novena-page .novena-actions--editorial .novena-actions-tools .novena-action:focus-visible {
     color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
     background: #3b5a75 !important;
-    border-color: #9bb6ce !important;
+    border-color: #a9c0d5 !important;
+    outline: 2px solid #a9c0d5 !important;
+    outline-offset: 2px;
 }
 
-body.dark .novena-page .novena-actions--editorial .novena-actions-tools .novena-action:disabled,
-html[data-theme="oscuro"] .novena-page .novena-actions--editorial .novena-actions-tools .novena-action:disabled,
-html[data-theme="dark"] .novena-page .novena-actions--editorial .novena-actions-tools .novena-action:disabled {
-    color: #dce7f0 !important;
+html.dark-preload #view .novena-page .novena-actions--editorial .novena-actions-tools .novena-action:disabled,
+html[data-theme="oscuro"] #view .novena-page .novena-actions--editorial .novena-actions-tools .novena-action:disabled,
+html[data-theme="dark"] #view .novena-page .novena-actions--editorial .novena-actions-tools .novena-action:disabled,
+body.dark #view .novena-page .novena-actions--editorial .novena-actions-tools .novena-action:disabled,
+body[data-theme="dark"] #view .novena-page .novena-actions--editorial .novena-actions-tools .novena-action:disabled {
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
     background: #304b63 !important;
-    border-color: #7894ad !important;
+    border-color: #91abc2 !important;
     opacity: 1 !important;
 }

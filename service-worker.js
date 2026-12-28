@@ -56,7 +56,7 @@ self.addEventListener("message", event => {
 ========================================== */
 
 const CACHE_PREFIX = "amigos-del-cielo-";
-const CACHE_NAME = "amigos-del-cielo-v495";
+const CACHE_NAME = "amigos-del-cielo-v496";
 const MAX_RUNTIME_IMAGE_CACHE_ENTRIES = 160;
 let runtimeImageCacheWriteQueue = Promise.resolve();
 
@@ -94,7 +94,7 @@ const APP_SHELL = [
     "./css/28-biblioteca-mosaico.css?v=1",
     "./css/29-santos-galeria.css?v=2",
     "./css/30-patronazgos-virtudes.css?v=5",
-    "./css/31-acciones-novena.css?v=4",
+    "./css/31-acciones-novena.css?v=6",
     "./css/32-navegacion-inferior-editorial.css?v=1",
     "./css/33-biblioteca-identidad-editorial.css?v=1",
     "./css/34-biblioteca-tarjetas-visuales.css?v=2",
