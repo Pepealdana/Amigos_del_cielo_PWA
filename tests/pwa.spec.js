@@ -67,7 +67,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         expect(serviceWorker).toContain('"./' + navigationStylesheet + '"');
         const statusStylesheet = "css/39-pwa-status.css?v=1";
         expect(styles.some(style => style.endsWith("/" + statusStylesheet))).toBe(true);
-        expect(serviceWorker).toContain('"./' + statusStylesheet + '');
+        expect(serviceWorker).toContain('"./' + statusStylesheet + '" ');
         const readingStylesheet = "css/09-experiencia-oracion.css?v=8";
         expect(styles.some(style => style.endsWith("/" + readingStylesheet))).toBe(true);
         expect(serviceWorker).toContain('"./' + readingStylesheet + '"');
