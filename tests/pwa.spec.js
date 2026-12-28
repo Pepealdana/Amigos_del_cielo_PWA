@@ -34,6 +34,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
 
     test("Acerca muestra versión, compilación, conexión y estado del Service Worker", async ({ page }) => {
         await page.goto("/");
+        await esperarServiceWorker(page);
         await page.evaluate(() => mostrarAcerca());
 
         await expect(page.locator("#pwa-app-version")).toHaveText("1.9.5");
