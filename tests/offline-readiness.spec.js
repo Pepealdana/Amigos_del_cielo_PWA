@@ -63,6 +63,26 @@ test.describe("Auditoría de disponibilidad offline", () => {
         expect(missing).toEqual([]);
     });
 
+
+    test("la aplicación no queda en blanco y permite abrir una novena, su lectura y el Rosario sin red", async ({ page, context }) => {
+        await page.goto("/");
+        await expect.poll(() => page.evaluate(() => Boolean(navigator.serviceWorker?.controller))).toBe(true);
+        await context.setOffline(true);
+        await page.reload();
+
+        await expect(page.locator("#view")).toBeVisible();
+        await page.evaluate(async () => {
+            await abrirNovena("san-jose");
+        });
+        await expect(page.locator("#view")).toContainText("San José");
+
+        await page.evaluate(() => mostrarDia(1));
+        await expect(page.locator("#view")).toContainText("Día 1");
+
+        await page.evaluate(() => mostrarRosario());
+        await expect(page.locator("#view")).toContainText("Santo Rosario");
+    });
+
     test("la aplicación conserva el App Shell y todos los JSON cuando se pierde Internet", async ({ page, context }) => {
         const root = path.join(__dirname, "..");
         const dataFiles = listarJson(path.join(root, "data"));
