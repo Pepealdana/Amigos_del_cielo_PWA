@@ -864,7 +864,16 @@ test("la navegación offline recupera el App Shell cacheado aunque la URL incluy
             return cachedShell.clone();
         },
         async open() {
-            return { async put() {} };
+            return {
+                async match(request) {
+                    const url = typeof request === "string" ? request : request.url;
+                    requestedUrls.push(url);
+                    return url === "https://example.test/index.html"
+                        ? cachedShell.clone()
+                        : undefined;
+                },
+                async put() {}
+            };
         }
     };
     const self = {
