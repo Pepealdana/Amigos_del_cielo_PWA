@@ -136,7 +136,7 @@ test.describe("Auditoría de disponibilidad offline", () => {
         const retry = page.getByRole("button", { name: "Reintentar carga" });
         await expect(retry).toBeVisible();
         await expect(page.locator(".loader")).toHaveCount(0);
-        await expect(page.locator("#view")).toContainText("Sin conexión");
+        await expect(page.locator("#view")).toContainText("No fue posible cargar la novena");
 
         await page.evaluate(() => {
             window.fetch = window.__adcOriginalFetch;
