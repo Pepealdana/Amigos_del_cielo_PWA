@@ -1092,7 +1092,7 @@ function finalizarNovenaActual() {
 
     if (!finalizarNovena(state.novenaActual.id)) {
         mostrarConfirmacionAccion(
-            "No se pudo guardar la finalización. Tu progreso anterior se ha conservado. Inténtalo de nuevo."
+            "No se pudo completar el guardado de la finalización. Comprueba el progreso e inténtalo de nuevo."
         );
         return;
     }
