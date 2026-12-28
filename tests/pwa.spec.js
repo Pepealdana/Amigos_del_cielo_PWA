@@ -32,6 +32,53 @@ async function expectControlOutsideBottomNav(locator) {
 
 test.describe("Amigos del Cielo — navegación PWA", () => {
 
+    test("Acerca muestra versión, compilación, conexión y estado del Service Worker", async ({ page }) => {
+        await page.goto("/");
+        await esperarServiceWorker(page);
+        await page.evaluate(() => mostrarAcerca());
+
+        await expect(page.locator("#pwa-app-version")).toHaveText("1.9.5");
+        await expect(page.locator("#pwa-build-date")).toHaveText("2026-12-27");
+        await expect(page.locator("#pwa-connection-status")).toHaveText("Con conexión");
+        await expect(page.locator("#pwa-worker-status")).toContainText("Activo");
+        await expect(page.locator("#pwa-check-updates")).toBeVisible();
+    });
+
+    test("la comprobación manual registra la fecha y comunica que no hay una versión nueva", async ({ page }) => {
+        await page.goto("/");
+        await esperarServiceWorker(page);
+        await page.evaluate(() => {
+            mostrarAcerca();
+            registroServiceWorkerActual = {
+                waiting: null,
+                installing: null,
+                async update() {}
+            };
+        });
+
+        await page.locator("#pwa-check-updates").click();
+        await expect(page.locator("#pwa-update-status")).toHaveText("Estás utilizando la versión más reciente.");
+        await expect(page.locator("#pwa-last-check")).not.toHaveText("Todavía no se ha comprobado");
+    });
+
+    test("la comprobación manual informa cuando el dispositivo está sin conexión", async ({ page, context }) => {
+        await page.goto("/");
+        await esperarServiceWorker(page);
+        await page.evaluate(() => {
+            mostrarAcerca();
+            registroServiceWorkerActual = {
+                waiting: null,
+                installing: null,
+                async update() {}
+            };
+        });
+        await context.setOffline(true);
+        await page.locator("#pwa-check-updates").click();
+        await expect(page.locator("#pwa-connection-status")).toHaveText("Sin conexión");
+        await expect(page.locator("#pwa-update-status")).toContainText("No hay conexión");
+    });
+
+
     test("publica los renderizadores de novena con URLs versionadas y coherentes en el App Shell", async ({ page }) => {
         await page.goto("/");
 
@@ -65,6 +112,9 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         const navigationStylesheet = "css/32-navegacion-inferior-editorial.css?v=1";
         expect(styles.some(style => style.endsWith("/" + navigationStylesheet))).toBe(true);
         expect(serviceWorker).toContain('"./' + navigationStylesheet + '"');
+        const statusStylesheet = "css/39-pwa-status.css?v=1";
+        expect(styles.some(style => style.endsWith("/" + statusStylesheet))).toBe(true);
+        expect(serviceWorker).toContain('"./' + statusStylesheet + '"');
         const readingStylesheet = "css/09-experiencia-oracion.css?v=8";
         expect(styles.some(style => style.endsWith("/" + readingStylesheet))).toBe(true);
         expect(serviceWorker).toContain('"./' + readingStylesheet + '"');
@@ -72,7 +122,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         expect(styles.some(style => style.endsWith("/" + libraryStylesheet))).toBe(true);
         expect(serviceWorker).toContain('"./' + libraryStylesheet + '"');
         expect(serviceWorker).toContain("./css/36-inspiracion-pulido-final.css?v=2");
-        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v497";');
+        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v498";');
         expect(serviceWorker).toContain('const CACHE_PREFIX = "amigos-del-cielo-";');
         expect(serviceWorker).toContain(".filter(");
         expect(serviceWorker).toContain("key.startsWith(CACHE_PREFIX) && key !== CACHE_NAME");
@@ -357,7 +407,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
             page.evaluate(() => fetch("./service-worker.js").then(response => response.text())),
             page.evaluate(() => fetch("./js/app.js").then(response => response.text()))
         ]);
-        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v497";');
+        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v498";');
         expect(serviceWorker).not.toContain('.then(() => self.skipWaiting())');
         expect(app).toContain('document.addEventListener("visibilitychange"');
         expect(app).toContain('window.addEventListener("pageshow"');
