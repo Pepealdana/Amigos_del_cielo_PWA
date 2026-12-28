@@ -32,6 +32,52 @@ async function expectControlOutsideBottomNav(locator) {
 
 test.describe("Amigos del Cielo — navegación PWA", () => {
 
+    test("Acerca muestra versión, compilación, conexión y estado del Service Worker", async ({ page }) => {
+        await page.goto("/");
+        await page.evaluate(() => mostrarAcerca());
+
+        await expect(page.locator("#pwa-app-version")).toHaveText("1.9.5");
+        await expect(page.locator("#pwa-build-date")).toHaveText("2026-12-27");
+        await expect(page.locator("#pwa-connection-status")).toHaveText("Con conexión");
+        await expect(page.locator("#pwa-worker-status")).toContainText("Activo");
+        await expect(page.locator("#pwa-check-updates")).toBeVisible();
+    });
+
+    test("la comprobación manual registra la fecha y comunica que no hay una versión nueva", async ({ page }) => {
+        await page.goto("/");
+        await esperarServiceWorker(page);
+        await page.evaluate(() => {
+            mostrarAcerca();
+            registroServiceWorkerActual = {
+                waiting: null,
+                installing: null,
+                async update() {}
+            };
+        });
+
+        await page.locator("#pwa-check-updates").click();
+        await expect(page.locator("#pwa-update-status")).toHaveText("Estás utilizando la versión más reciente.");
+        await expect(page.locator("#pwa-last-check")).not.toHaveText("Todavía no se ha comprobado");
+    });
+
+    test("la comprobación manual informa cuando el dispositivo está sin conexión", async ({ page, context }) => {
+        await page.goto("/");
+        await esperarServiceWorker(page);
+        await page.evaluate(() => {
+            mostrarAcerca();
+            registroServiceWorkerActual = {
+                waiting: null,
+                installing: null,
+                async update() {}
+            };
+        });
+        await context.setOffline(true);
+        await page.locator("#pwa-check-updates").click();
+        await expect(page.locator("#pwa-connection-status")).toHaveText("Sin conexión");
+        await expect(page.locator("#pwa-update-status")).toContainText("No hay conexión");
+    });
+
+
     test("publica los renderizadores de novena con URLs versionadas y coherentes en el App Shell", async ({ page }) => {
         await page.goto("/");
 
