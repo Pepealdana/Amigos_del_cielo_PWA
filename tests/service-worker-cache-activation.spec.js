@@ -851,3 +851,46 @@ test("un error de cuota durante la migración conserva la caché anterior y perm
     expect(response.status).toBe(200);
     expect(await response.json()).toEqual({ offline: true });
 });
+
+
+test("la navegación offline recupera el App Shell cacheado aunque la URL incluya parámetros", async () => {
+    const source = fs.readFileSync(path.join(__dirname, "..", "service-worker.js"), "utf8");
+    const listeners = {};
+    const cachedShell = new Response("<!doctype html><title>Amigos del Cielo offline</title>", { status: 200 });
+    const requestedUrls = [];
+    const caches = {
+        async match(request) {
+            requestedUrls.push(typeof request === "string" ? request : request.url);
+            return cachedShell.clone();
+        },
+        async open() {
+            return { async put() {} };
+        }
+    };
+    const self = {
+        location: new URL("https://example.test/"),
+        addEventListener(type, listener) { listeners[type] = listener; }
+    };
+
+    vm.runInNewContext(source, {
+        self, caches, URL, Promise, Response,
+        fetch: async () => { throw new Error("offline"); },
+        console
+    });
+
+    let responsePromise;
+    listeners.fetch({
+        request: {
+            method: "GET",
+            mode: "navigate",
+            url: "https://example.test/novenas?categoria=santos&origen=agenda"
+        },
+        respondWith(promise) { responsePromise = promise; },
+        waitUntil() {}
+    });
+
+    const response = await responsePromise;
+    expect(response.status).toBe(200);
+    expect(await response.text()).toContain("Amigos del Cielo offline");
+    expect(requestedUrls).toContain("https://example.test/index.html");
+});
