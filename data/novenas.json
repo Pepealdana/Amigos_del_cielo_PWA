@@ -9140,5 +9140,147 @@
       "maría",
       "novena"
     ]
+  },
+  {
+    "id": "santo-nino-de-atocha",
+    "slug": "santo-nino-de-atocha",
+    "name": "Santo Niño de Atocha",
+    "title": "Novena al Santo Niño de Atocha",
+    "subtitle": "Caminar con Jesús, confiar en su providencia y servir al prójimo",
+    "category": "Devociones",
+    "featured": false,
+    "image": "assets/images/santos/file_000000006bb89212af6a96314035f8f5.png",
+    "file": "data/santo-nino-de-atocha.json",
+    "description": "Nueve días para contemplar a Jesús Niño como compañero del camino y pedir la gracia de vivir la fe con confianza, esperanza, solidaridad y caridad.",
+    "feast": {
+      "day": 25,
+      "month": 12,
+      "text": "25 de diciembre — celebración tradicional del Santo Niño de Atocha",
+      "movable": false
+    },
+    "status": "published",
+    "search": [
+      "santo niño de atocha",
+      "niño de atocha",
+      "niño manuelito",
+      "plateros",
+      "fresnillo",
+      "zacatecas",
+      "peregrinos",
+      "viajeros",
+      "migrantes",
+      "personas privadas de la libertad",
+      "prisioneros",
+      "mineros",
+      "enfermos",
+      "protección",
+      "ayuda",
+      "esperanza",
+      "camino",
+      "providencia"
+    ],
+    "interventions": [
+      {
+        "id": "viajeros-peregrinos",
+        "label": "Viajeros y peregrinos",
+        "keywords": [
+          "viajeros",
+          "viaje",
+          "peregrinos",
+          "peregrinacion",
+          "camino",
+          "desplazamiento",
+          "proteccion en carretera"
+        ]
+      },
+      {
+        "id": "migrantes",
+        "label": "Migrantes y familias a distancia",
+        "keywords": [
+          "migrantes",
+          "migracion",
+          "migrante",
+          "frontera",
+          "familias separadas",
+          "retorno",
+          "desplazados"
+        ]
+      },
+      {
+        "id": "libertad",
+        "label": "Personas privadas de la libertad",
+        "keywords": [
+          "presos",
+          "prisioneros",
+          "carcel",
+          "privados de la libertad",
+          "justicia",
+          "libertad"
+        ]
+      },
+      {
+        "id": "enfermos",
+        "label": "Enfermos y quienes sufren",
+        "keywords": [
+          "enfermos",
+          "enfermedad",
+          "hospital",
+          "dolor",
+          "sufrimiento",
+          "consuelo",
+          "salud"
+        ]
+      },
+      {
+        "id": "trabajo",
+        "label": "Trabajo y necesidades materiales",
+        "keywords": [
+          "trabajo",
+          "mineros",
+          "jornaleros",
+          "empleo",
+          "sustento",
+          "pobreza",
+          "necesidad"
+        ]
+      },
+      {
+        "id": "familia",
+        "label": "Familia y seres queridos",
+        "keywords": [
+          "familia",
+          "hijos",
+          "padres",
+          "hogar",
+          "seres queridos",
+          "reencuentro"
+        ]
+      },
+      {
+        "id": "esperanza",
+        "label": "Esperanza en las dificultades",
+        "keywords": [
+          "esperanza",
+          "angustia",
+          "miedo",
+          "incertidumbre",
+          "dificultad",
+          "afliccion",
+          "confianza"
+        ]
+      },
+      {
+        "id": "caridad",
+        "label": "Caridad y solidaridad",
+        "keywords": [
+          "caridad",
+          "solidaridad",
+          "ayuda",
+          "servicio",
+          "generosidad",
+          "obras de misericordia"
+        ]
+      }
+    ]
   }
 ]
