@@ -128,10 +128,25 @@ html[data-theme="dark"] #view .calendar-agenda {
 }
 
 
-/* B4: refuerzo final de contraste AA para texto pequeño y botones secundarios. */
+/* B4: refuerzo final de contraste AA para metadatos pequeños en tarjetas. */
+#view .library-new .library-upcoming-item .library-card-label,
+#view .library-new .library-upcoming-item .library-upcoming-start,
 #view .library-new .library-upcoming-item .library-upcoming-feast,
+#view .library-new .library-card-label,
+#view .library-new .library-upcoming-start,
 #view .library-new .library-upcoming-feast {
   color: #465b70 !important;
+}
+html[data-theme="oscuro"] #view .library-new .library-upcoming-item .library-card-label,
+html[data-theme="oscuro"] #view .library-new .library-upcoming-item .library-upcoming-start,
+html[data-theme="oscuro"] #view .library-new .library-upcoming-item .library-upcoming-feast,
+html.dark-preload #view .library-new .library-upcoming-item .library-card-label,
+html.dark-preload #view .library-new .library-upcoming-item .library-upcoming-start,
+html.dark-preload #view .library-new .library-upcoming-item .library-upcoming-feast,
+body.dark #view .library-new .library-upcoming-item .library-card-label,
+body.dark #view .library-new .library-upcoming-item .library-upcoming-start,
+body.dark #view .library-new .library-upcoming-item .library-upcoming-feast {
+  color: #d4e0ec !important;
 }
 #view .btn-secondary,
 #view .library-new .btn-secondary,
