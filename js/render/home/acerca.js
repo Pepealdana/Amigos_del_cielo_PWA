@@ -303,6 +303,59 @@ function renderAcerca() {
             </section>
 
 
+
+            <section
+                class="about-section about-pwa-status"
+                aria-labelledby="about-pwa-status-title">
+
+                <div class="about-section-heading">
+                    <span class="about-section-number" aria-hidden="true">04</span>
+                    <div>
+                        <p class="about-section-kicker">Información del dispositivo</p>
+                        <h3 id="about-pwa-status-title">Estado de la aplicación</h3>
+                    </div>
+                </div>
+
+                <div class="about-pwa-status-grid" aria-live="polite">
+                    <div class="about-pwa-status-item">
+                        <span>Versión instalada</span>
+                        <strong id="pwa-app-version">${APP_CONFIG.version}</strong>
+                    </div>
+                    <div class="about-pwa-status-item">
+                        <span>Fecha de compilación</span>
+                        <strong id="pwa-build-date">${APP_CONFIG.fechaCompilacion || "No disponible"}</strong>
+                    </div>
+                    <div class="about-pwa-status-item">
+                        <span>Conexión</span>
+                        <strong id="pwa-connection-status">Comprobando…</strong>
+                    </div>
+                    <div class="about-pwa-status-item">
+                        <span>Servicio de aplicación</span>
+                        <strong id="pwa-worker-status">Comprobando…</strong>
+                    </div>
+                    <div class="about-pwa-status-item about-pwa-status-item-wide">
+                        <span>Última comprobación de actualizaciones</span>
+                        <strong id="pwa-last-check">Todavía no se ha comprobado</strong>
+                    </div>
+                </div>
+
+                <p class="about-pwa-update-message" id="pwa-update-status" role="status">
+                    La aplicación comprobará las actualizaciones automáticamente cuando haya conexión.
+                </p>
+
+                <button
+                    class="btn btn-outline about-pwa-check-button"
+                    type="button"
+                    data-action="pwa-check-updates"
+                    id="pwa-check-updates">
+                    Comprobar actualizaciones
+                </button>
+
+                <p class="about-pwa-note">
+                    Las actualizaciones se aplican en un momento seguro para no interrumpir una novena ni el Rosario.
+                </p>
+            </section>
+
             <footer class="about-footer">
 
                 <div>
