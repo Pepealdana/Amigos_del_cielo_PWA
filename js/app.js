@@ -1090,7 +1090,12 @@ function finalizarNovenaActual() {
         return;
     }
 
-    finalizarNovena(state.novenaActual.id);
+    if (!finalizarNovena(state.novenaActual.id)) {
+        mostrarConfirmacionAccion(
+            "No se pudo guardar la finalización. Tu progreso anterior se ha conservado. Inténtalo de nuevo."
+        );
+        return;
+    }
 
     state.diaActual =
         obtenerTotalDiasNovena();
