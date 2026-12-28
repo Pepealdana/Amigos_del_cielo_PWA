@@ -461,7 +461,7 @@ test.describe("Amigos del Cielo — experiencia de oración V1.8", () => {
         // El service worker usa cache-first para JSON y puede ocultar una
         // respuesta 503 simulada. Se bloquea solo en esta prueba para que
         // las dos peticiones de red sean observables y deterministas.
-        const context = await browser.newContext({ serviceWorkers: "block" });
+        const context = await browser.newContext({ baseURL: "http://127.0.0.1:4173", serviceWorkers: "block" });
         const page = await context.newPage();
         let requests = 0;
 
