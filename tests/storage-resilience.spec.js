@@ -330,4 +330,47 @@ test.describe("Resiliencia del almacenamiento local", () => {
         expect(result.after).toEqual(result.previous);
         expect(result.writes).toBe(0);
     });
+
+    test("no muestra la novena como finalizada si falla el guardado de la finalización", async ({ page }) => {
+        await page.goto("/");
+        const result = await page.evaluate(() => {
+            const finalizarOriginal = finalizarNovena;
+            const confirmarOriginal = mostrarConfirmacionAccion;
+            const tituloOriginal = actualizarTituloPagina;
+            const renderizarOriginal = renderizar;
+            let feedback = "";
+            let tituloActualizado = false;
+            let vistaRenderizada = false;
+
+            state.novenaActual = { id: "san-jose" };
+            state.origenNovena = "biblioteca";
+            state.diaActual = 4;
+
+            finalizarNovena = () => false;
+            mostrarConfirmacionAccion = mensaje => { feedback = mensaje; };
+            actualizarTituloPagina = () => { tituloActualizado = true; };
+            renderizar = () => { vistaRenderizada = true; };
+
+            finalizarNovenaActual();
+
+            finalizarNovena = finalizarOriginal;
+            mostrarConfirmacionAccion = confirmarOriginal;
+            actualizarTituloPagina = tituloOriginal;
+            renderizar = renderizarOriginal;
+
+            return {
+                feedback,
+                tituloActualizado,
+                vistaRenderizada,
+                diaActual: state.diaActual
+            };
+        });
+
+        expect(result.feedback).toContain("No se pudo completar el guardado de la finalización");
+        expect(result.feedback).toContain("Comprueba el progreso e inténtalo de nuevo");
+        expect(result.tituloActualizado).toBe(false);
+        expect(result.vistaRenderizada).toBe(false);
+        expect(result.diaActual).toBe(4);
+    });
+
 });
