@@ -671,6 +671,15 @@ body.dark .catalog-section-chip[aria-pressed="true"] {
     margin: .35rem auto 1.1rem;
     border-radius: 20px;
 }
+/* La imagen de Jesús Misericordioso debe mostrar íntegra la inscripción inferior. */
+.novena-page .saint-image--divine-mercy {
+    width: min(88vw, 440px);
+    height: auto;
+    aspect-ratio: auto;
+    object-fit: contain;
+    object-position: center;
+}
+
 .novena-page .calendar-status,
 #view .home:has(.prayer) .calendar-status {
     width: fit-content;

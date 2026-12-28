@@ -30,7 +30,7 @@ function renderImagenNovena(novena) {
         <img
             src="${escaparHTML(novena.image)}"
             alt="${escaparHTML(novena.name)}"
-            class="saint-image">
+            class="saint-image${novena?.id === "divina-misericordia" ? " saint-image--divine-mercy" : ""}">
     `;
 }
 
