@@ -312,6 +312,26 @@ function marcarDiaRezado(novenaId, dia) {
 
     const ahora = new Date().toISOString();
 
+    const fechaFinalizacion = completada
+        ? (anterior.fechaFinalizacion || ahora)
+        : null;
+    const historialCompletaciones = Array.isArray(anterior.historialCompletaciones)
+        ? [...anterior.historialCompletaciones]
+        : [];
+
+    // El último día y su entrada de historial se persisten en una sola escritura.
+    if (
+        completada &&
+        !historialCompletaciones.some(item =>
+            item?.fechaFinalizacion === fechaFinalizacion
+        )
+    ) {
+        historialCompletaciones.push({
+            fechaInicio: anterior.fechaInicio || ahora,
+            fechaFinalizacion
+        });
+    }
+
     const registro = {
         ...anterior,
         dia: siguienteDia,
@@ -321,9 +341,8 @@ function marcarDiaRezado(novenaId, dia) {
         completada,
         fecha: ahora,
         fechaInicio: anterior.fechaInicio || ahora,
-        fechaFinalizacion: completada
-            ? (anterior.fechaFinalizacion || ahora)
-            : null
+        fechaFinalizacion,
+        historialCompletaciones
     };
 
     const guardado = guardarRegistroProgreso(novenaId, registro);
@@ -561,18 +580,30 @@ function finalizarNovena(novenaId) {
         anterior.fechaFinalizacion ||
         new Date().toISOString();
 
-    const guardado = guardarRegistroProgreso(novenaId, {
+    const historialCompletaciones = Array.isArray(anterior.historialCompletaciones)
+        ? [...anterior.historialCompletaciones]
+        : [];
+
+    // Progreso completado e historial forman una única operación persistente.
+    // Si la escritura falla, guardarRegistroProgreso restaura el registro anterior.
+    if (
+        !historialCompletaciones.some(item =>
+            item?.fechaFinalizacion === fechaFinalizacion
+        )
+    ) {
+        historialCompletaciones.push({
+            fechaInicio: anterior.fechaInicio || fechaFinalizacion,
+            fechaFinalizacion
+        });
+    }
+
+    return guardarRegistroProgreso(novenaId, {
         ...anterior,
         dia: obtenerTotalDiasProgreso(novenaId),
         iniciada: true,
         completada: true,
         fecha: fechaFinalizacion,
-        fechaFinalizacion
+        fechaFinalizacion,
+        historialCompletaciones
     });
-
-    if (!guardado) {
-        return false;
-    }
-
-    return registrarCompletacion(novenaId, fechaFinalizacion);
 }
