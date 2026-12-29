@@ -38,7 +38,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         await page.evaluate(() => mostrarAcerca());
 
         await expect(page.locator("#pwa-app-version")).toHaveText("1.9.6");
-        await expect(page.locator("#pwa-build-date")).toHaveText("2026-12-27");
+        await expect(page.locator("#pwa-build-date")).toHaveText("2026-12-29");
         await expect(page.locator("#pwa-connection-status")).toHaveText("Con conexión");
         await expect(page.locator("#pwa-worker-status")).toContainText("Activo");
         await expect(page.locator("#pwa-check-updates")).toBeVisible();
