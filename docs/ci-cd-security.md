@@ -2,7 +2,7 @@
 
 ## Línea base de la aplicación
 
-La versión funcional vigente es **1.9.5**, con **121 novenas** y caché del Service Worker **amigos-del-cielo-v508**. Estos datos deben contrastarse con `js/config/appConfig.js`, los catálogos y `service-worker.js` cuando se actualice esta documentación. La etapa de estabilización incluyó validación de E2E, seguridad, CodeQL y Lighthouse; los resultados de cada ejecución deben consultarse directamente en GitHub Actions y no inferirse de este documento.
+La versión funcional vigente es **1.9.6**, con **121 novenas** y caché del Service Worker **amigos-del-cielo-v509**. Estos datos deben contrastarse con `js/config/appConfig.js`, los catálogos y `service-worker.js` cuando se actualice esta documentación. La etapa de estabilización incluyó validación de E2E, seguridad, CodeQL y Lighthouse; los resultados de cada ejecución deben consultarse directamente en GitHub Actions y no inferirse de este documento.
 
 
 ## Objetivo
