@@ -2,7 +2,7 @@
 
 ## Objetivo y regla de trabajo
 
-Revisar individualmente cada contenido publicado. El inventario inicial confirmado en los catálogos contiene **119 novenas**: 68 Santos, 9 Beatos, 35 Advocaciones marianas y 7 Devociones. La Novena de Aguinaldos se incorporará como la número 120, sin desplazar ni sustituir las existentes. Las nuevas incorporaciones continuarán la numeración.
+Revisar individualmente cada contenido publicado. El inventario vigente de los catálogos contiene **121 contenidos publicados**: 68 Santos, 9 Beatos, 35 Advocaciones marianas y 9 Devociones. El universo estándar comprende 119 novenas; Divina Misericordia y Novena de Aguinaldos se conservan como dos estructuras especiales. Santo Niño de Atocha forma parte de las nueve devociones publicadas. El archivo `docs/registro-auditoria-novenas.csv` es el inventario vigente; las tablas históricas de este documento no deben usarse como contador actual.
 
 Cada novena pasa por dos niveles distintos:
 1. **Auditoría estructural:** nueve jornadas, campos presentes, diversidad entre jornadas, apertura/cierre, oraciones configuradas, fuentes y excepciones litúrgicas.
@@ -11,6 +11,9 @@ Cada novena pasa por dos niveles distintos:
 Una novena no se considera aprobada por tener nueve objetos JSON o textos distintos. La aprobación requiere revisar el contenido y sus fuentes.
 
 ## Inventario y progreso
+
+**Línea base actual:** 121 contenidos publicados; 119 novenas estándar para revisión editorial y dos estructuras protegidas (Divina Misericordia y Aguinaldos). El cribado automático identificó 13 repeticiones exactas en `life.text` y 2.419 campos cortos como señales de lectura; estas señales no equivalen por sí solas a defectos ni a aprobación editorial.
+
 
 | Categoría | Publicadas |
 |---|---:|
