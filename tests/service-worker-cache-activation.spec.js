@@ -18,6 +18,7 @@ test("la activación migra imágenes y JSON offline sin reemplazar catálogos nu
         "amigos-del-cielo-v498",
         "amigos-del-cielo-v499",
         "amigos-del-cielo-v501",
+        "amigos-del-cielo-v508",
         "otra-aplicacion-v12",
         "workbox-runtime-cache"
     ];
