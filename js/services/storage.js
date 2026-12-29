@@ -80,11 +80,12 @@ function alternarFavorita(id) {
 
 function cargarProgreso() {
     let progresoGuardado;
+    let contenido;
 
     // No convertir un fallo de lectura o un JSON dañado en un objeto vacío
     // persistible: hacerlo sobrescribiría la única copia que aún queda en el navegador.
     try {
-        const contenido = localStorage.getItem(STORAGE_KEYS.PROGRESS);
+        contenido = localStorage.getItem(STORAGE_KEYS.PROGRESS);
         progresoGuardado = contenido === null ? {} : JSON.parse(contenido);
     } catch (error) {
         state.progreso = {};
