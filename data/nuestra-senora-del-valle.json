@@ -9,10 +9,10 @@
     "month": 9,
     "text": "8 de septiembre",
     "movable": false,
-    "note": "El 8 de septiembre es la fecha fijada en 1921 para la celebración de Nuestra Señora del Valle como Patrona de la antigua Diócesis de Guayana y del Oriente venezolano; la CEV conmemoró el centenario en 2021.",
-    "liturgicalRank": "Solemnidad"
+    "note": "El 8 de septiembre es la fecha fijada en 1921 para la celebración de Nuestra Señora del Valle como Patrona principal de la antigua Diócesis de Guayana, cuyo territorio comprendía el Oriente venezolano. La Conferencia Episcopal Venezolana confirma que el decreto fijó su fiesta y le concedió los privilegios litúrgicos propios de los patronos principales; se registra como Fiesta en ese ámbito, no como solemnidad universal.",
+    "liturgicalRank": "Fiesta"
   },
-  "liturgicalRank": "Solemnidad",
+  "liturgicalRank": "Fiesta",
   "quote": null,
   "patronages": [
     "Oriente de Venezuela",
