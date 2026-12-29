@@ -47,7 +47,7 @@ Las fechas son objetivos de trabajo, no autorizaciones para saltarse controles. 
 1. Confirmar que el PR sigue abierto y que su rama está actualizada respecto a `main`.
 2. Revisar los 52 archivos modificados y confirmar que todos pertenecen al alcance de la versión 1.9.6.
 3. Ejecutar de nuevo la suite E2E completa en escritorio y Android emulado; no basta con que la prueba puntual pase.
-4. Verificar los nueve checks requeridos por las reglas de protección de `main`. Cada uno debe estar presente y en estado `success`.
+4. Verificar los tres estados requeridos por el ruleset activo de `main`: `E2E — escritorio y Android emulado`, `Controles estáticos de seguridad` y `validate`. Los tres deben estar presentes y en estado `success`. Además, todas las ejecuciones CI previstas para el último SHA deben terminar correctamente.
 5. Confirmar que no quedan comentarios de revisión relevantes sin resolver ni conflictos.
 6. No desactivar reglas, no omitir checks y no fusionar con estados `pending`, `queued`, `cancelled` o `failure`.
 
