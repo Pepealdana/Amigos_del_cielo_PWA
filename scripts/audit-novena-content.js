@@ -152,8 +152,55 @@ function analyzeNovena(item, catalogName) {
   };
 }
 
+function analyzeSpecialNovena(item, catalogName) {
+  const source = readJson(item.sourceFile);
+  const issues = [];
+  if (source.error) {
+    return { id: item.id, name: item.name, catalog: catalogName, sourceFile: item.sourceFile,
+      type: item.prayerStructure?.type || 'special', days: 0, status: 'blocked',
+      structuralIssues: [source.error + (source.message ? ': ' + source.message : '')] };
+  }
+
+  const days = Array.isArray(source.days) ? source.days : [];
+  if (days.length !== 9) issues.push('days-count:' + days.length);
+  const numbers = days.map(day => Number(day?.day));
+  if (new Set(numbers).size !== numbers.length) issues.push('duplicate-day-number');
+  if (numbers.some((day, index) => day !== index + 1)) issues.push('day-order-or-numbering');
+
+  const type = item.prayerStructure?.type || 'special';
+  if (type === 'divine-mercy') {
+    for (const field of ['sourceReference', 'theme', 'title', 'jesusText', 'prayerAdapted', 'eternalFather']) {
+      if (days.some(day => typeof day?.[field] !== 'string' || !day[field].trim())) {
+        issues.push('missing-divine-mercy-field:' + field);
+      }
+    }
+    if (!Array.isArray(source.sources) || source.sources.length === 0) issues.push('missing-source-register');
+  } else if (type === 'traditional-christmas') {
+    for (const field of ['consideration']) {
+      if (days.some(day => typeof day?.[field] !== 'string' || !day[field].trim())) {
+        issues.push('missing-christmas-field:' + field);
+      }
+    }
+    for (const field of ['daily', 'mary', 'joseph', 'child']) {
+      if (typeof source.prayers?.[field] !== 'string' || !source.prayers[field].trim()) {
+        issues.push('missing-christmas-prayer:' + field);
+      }
+    }
+    if (!Array.isArray(source.sources) || source.sources.length === 0) issues.push('missing-source-register');
+  } else {
+    issues.push('unrecognized-special-structure:' + type);
+  }
+
+  return {
+    id: item.id, name: item.name, catalog: catalogName, sourceFile: item.sourceFile,
+    type, days: days.length, status: issues.length ? 'special-structure-review-required' : 'special-structure-clear',
+    structuralIssues: issues
+  };
+}
+
 function main() {
   const records = [];
+  const specialRecords = [];
   const catalogErrors = [];
   for (const catalogName of CATALOGS) {
     const relativePath = 'data/catalog/' + catalogName + '.json';
@@ -164,36 +211,45 @@ function main() {
     }
     for (const item of catalog.items) {
       if (item?.status !== 'published' || !item.sourceFile) continue;
-      // La Novena de la Divina Misericordia conserva literalmente la secuencia
-      // del Diario de Santa Faustina y queda fuera de esta normalización.
-      if (item.id === 'divina-misericordia' ||
-          item.prayerStructure?.type === 'divine-mercy') continue;
-      // La Novena de Navidad se incorporará como contenido tradicional
-      // independiente, no como una novena estándar de nueve días.
-      if (item.id === 'novena-de-aguinaldos' || item.id === 'navidad') continue;
-      records.push(analyzeNovena(item, catalogName));
+      if (item.prayerStructure?.type === 'divine-mercy' ||
+          item.prayerStructure?.type === 'traditional-christmas') {
+        specialRecords.push(analyzeSpecialNovena(item, catalogName));
+      } else {
+        records.push(analyzeNovena(item, catalogName));
+      }
     }
   }
 
+  const allRecords = [...records, ...specialRecords];
   const report = {
     generatedAt: new Date().toISOString(),
-    scope: 'published-standard-novenas-excluding-divine-mercy-and-christmas',
-    totalPublished: records.length,
+    scope: 'all-published-novenas-with-standard-and-special-structure-validation',
+    totalNovenas: allRecords.length,
+    totalPublished: allRecords.length,
+    standardNovenas: records.length,
+    specialNovenas: specialRecords.length,
+    specialStructureClear: specialRecords.filter(item => item.status === 'special-structure-clear').length,
+    specialStructureReviewRequired: specialRecords.filter(item => item.status === 'special-structure-review-required').length,
     structurallyClear: records.filter(item => item.status === 'structurally-clear').length,
     structuralReviewRequired: records.filter(item => item.status === 'structural-review-required').length,
     editorialReviewRequired: records.filter(item => item.status === 'editorial-review-required').length,
-    manualEditorialReviewPending: records.length,
+    manualEditorialReviewPending: allRecords.length,
     sourceReviewRequired: records.filter(item => item.sourceFlags?.length).length,
-    blocked: records.filter(item => item.status === 'blocked').length,
+    blocked: allRecords.filter(item => item.status === 'blocked').length,
     shortContentSignals: records.reduce((total, item) => total + (item.qualitySignals?.length || 0), 0),
     catalogErrors,
-    novenas: records
+    novenas: allRecords
   };
 
   console.log(JSON.stringify({
     generatedAt: report.generatedAt,
     scope: report.scope,
+    totalNovenas: report.totalNovenas,
     totalPublished: report.totalPublished,
+    standardNovenas: report.standardNovenas,
+    specialNovenas: report.specialNovenas,
+    specialStructureClear: report.specialStructureClear,
+    specialStructureReviewRequired: report.specialStructureReviewRequired,
     structurallyClear: report.structurallyClear,
     structuralReviewRequired: report.structuralReviewRequired,
     editorialReviewRequired: report.editorialReviewRequired,
@@ -202,22 +258,16 @@ function main() {
     shortContentSignals: report.shortContentSignals,
     blocked: report.blocked,
     catalogErrors: report.catalogErrors,
-    novenas: records.map(item => ({
-      id: item.id,
-      name: item.name,
-      catalog: item.catalog,
-      sourceFile: item.sourceFile,
-      days: item.days,
-      status: item.status,
-      structuralIssues: item.structuralIssues,
-      editorialFlags: item.editorialFlags,
-      sourceFlags: item.sourceFlags,
-      sourceAudit: item.sourceAudit,
-      repetitions: item.repetitions,
-      qualitySignals: item.qualitySignals
+    novenas: allRecords.map(item => ({
+      id: item.id, name: item.name, catalog: item.catalog, sourceFile: item.sourceFile,
+      type: item.type || null, days: item.days, status: item.status,
+      structuralIssues: item.structuralIssues, editorialFlags: item.editorialFlags,
+      sourceFlags: item.sourceFlags, sourceAudit: item.sourceAudit,
+      repetitions: item.repetitions, qualitySignals: item.qualitySignals
     }))
   }, null, 2));
-  if (catalogErrors.length || report.blocked) process.exitCode = 1;
+  if (catalogErrors.length || report.blocked ||
+      report.specialStructureReviewRequired) process.exitCode = 1;
 }
 
 main();
