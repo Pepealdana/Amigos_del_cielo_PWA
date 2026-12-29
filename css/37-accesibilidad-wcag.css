@@ -194,3 +194,11 @@ body[data-theme="dark"] #view button.btn-accent[data-action="draw-patron"] {
 #view .catalog-search-hint {
   color: #626262 !important;
 }
+
+html.dark-preload #view .catalog-search-hint,
+html[data-theme="oscuro"] #view .catalog-search-hint,
+html[data-theme="dark"] #view .catalog-search-hint,
+body.dark #view .catalog-search-hint,
+body[data-theme="dark"] #view .catalog-search-hint {
+  color: #b2c4d3 !important;
+}
