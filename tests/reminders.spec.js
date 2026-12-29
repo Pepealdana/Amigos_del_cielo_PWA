@@ -54,6 +54,51 @@ test.describe("Recordatorios web", () => {
         await expect(page.locator("#reminder-time")).toHaveValue("20:15");
     });
 
+    test("envía un único aviso cuando existe una novena en curso", async ({ page, context, browserName }) => {
+        test.skip(browserName !== "chromium", "La concesión automatizada del permiso se valida en Chromium.");
+        await context.grantPermissions(["notifications"]);
+        await page.goto("/");
+        const resultado = await page.evaluate(async () => {
+            state.catalogo = [{ id: "san-jose", name: "San José" }];
+            state.progreso = {
+                "san-jose": {
+                    dia: 2,
+                    diaInicio: 1,
+                    diasVisitados: [1],
+                    iniciada: true,
+                    completada: false,
+                    pausada: false,
+                    fechaInicio: "2026-12-28T12:00:00.000Z"
+                }
+            };
+            state.configuracion.recordatorios = { habilitados: true, hora: "19:00" };
+            localStorage.removeItem("adc-reminder-last-fired");
+
+            const contenedor = navigator.serviceWorker;
+            const metodoOriginal = contenedor.getRegistration;
+            window.__avisoPrueba = null;
+            contenedor.getRegistration = async () => ({
+                showNotification: async (title, options) => {
+                    window.__avisoPrueba = { title, options };
+                }
+            });
+
+            const fecha = new Date();
+            fecha.setHours(19, 0, 0, 0);
+            const primero = await ADCRecordatorios.comprobar(fecha);
+            const segundo = await ADCRecordatorios.comprobar(fecha);
+            contenedor.getRegistration = metodoOriginal;
+
+            return { primero, segundo, aviso: window.__avisoPrueba };
+        });
+
+        expect(resultado.primero).toBe(true);
+        expect(resultado.segundo).toBe(false);
+        expect(resultado.aviso.title).toBe("Tu momento de oración");
+        expect(resultado.aviso.options.body).toContain("San José");
+        expect(resultado.aviso.options.body).toContain("Día 2");
+    });
+
     test("no envía avisos si no hay ninguna novena en curso", async ({ page, context, browserName }) => {
         test.skip(browserName !== "chromium", "La concesión automatizada del permiso se valida en Chromium.");
         await context.grantPermissions(["notifications"]);
