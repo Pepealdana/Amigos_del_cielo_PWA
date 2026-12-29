@@ -9,7 +9,8 @@
     "month": 2,
     "text": "3 de febrero",
     "movable": false,
-    "note": "El 3 de febrero se celebra la Solemnidad de Nuestra Señora de Suyapa, Patrona de Honduras, según el Calendario Litúrgico de la Comisión Nacional de Liturgia de Honduras (CONALITH). El rango se limita al calendario propio hondureño."
+    "note": "El 3 de febrero se celebra la Solemnidad de Nuestra Señora de Suyapa, Patrona de Honduras, según el Calendario Litúrgico de la Comisión Nacional de Liturgia de Honduras (CONALITH). El rango se limita al calendario propio hondureño.",
+    "liturgicalRank": "Solemnidad"
   },
   "liturgicalRank": "Solemnidad",
   "quote": null,
@@ -345,5 +346,29 @@
     }
   ],
   "status": "published",
-  "category": "María"
+  "category": "María",
+  "calendarEvents": [
+    {
+      "id": "virgen-de-suyapa-hn-solemnity",
+      "type": "liturgical",
+      "label": "Solemnidad de Nuestra Señora de Suyapa en Honduras",
+      "dateRule": {
+        "type": "fixed",
+        "day": 3,
+        "month": 2
+      },
+      "scope": {
+        "type": "particular",
+        "country": "HN",
+        "region": "Honduras",
+        "authority": "Comisión Nacional de Liturgia de Honduras (CONALITH), reproducido en Misal de Nuestra Señora de Suyapa"
+      },
+      "rank": "Solemnidad",
+      "sourceIds": [
+        "conalith-suyapa-solemnity-2019"
+      ],
+      "displayInCalendar": true,
+      "schedulesNovena": true
+    }
+  ]
 }
