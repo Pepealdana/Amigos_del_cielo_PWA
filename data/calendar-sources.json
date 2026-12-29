@@ -1209,26 +1209,27 @@
       "notes": "La carta pastoral recuerda que la Sagrada Congregación de Ritos confirmó el patronazgo el 27 de abril de 1921, fijó la fiesta el 8 de septiembre y le atribuyó los privilegios y honores propios de los patronos principales."
     },
     {
-      "id": "chiquinquira-maracaibo-basilica-solemnity-2021",
-      "title": "Programa oficial de fiestas patronales 2021: Solemnidad de Nuestra Señora del Rosario de Chiquinquirá",
-      "publisher": "Basílica Santuario de Nuestra Señora del Rosario de Chiquinquirá",
-      "authorityType": "sanctuary",
+      "id": "cev-liturgical-calendar-2022-2023-chiquinquira-maracaibo",
+      "title": "Calendario Litúrgico 2022-2023",
+      "publisher": "Conferencia Episcopal Venezolana — Comisión de Liturgia, Música y Arte Sagrado",
+      "authorityType": "episcopal-conference",
       "scope": {
         "type": "diocesan",
         "jurisdiction": "Arquidiócesis de Maracaibo, Venezuela",
         "countryCode": "VE"
       },
-      "url": "https://media.diarioversionfinal.com/wp-content/uploads/2021/11/Programa-2021-Fiestas-Patronales.pdf#page=7",
+      "url": "https://conferenciaepiscopalvenezolana.com/wp-content/uploads/2023/01/Calendario-liturgico-pastoral-2022-2023-version-1.pdf#page=205",
       "language": "es",
+      "publishedAt": "2023-01-19",
       "accessedAt": "2026-12-29",
-      "evidenceType": "official-programme",
+      "evidenceType": "liturgical-calendar",
       "supports": [
         "event-date",
         "event-scope",
         "liturgical-rank"
       ],
       "status": "verified",
-      "notes": "El programa de fiestas patronales de la Basílica identifica el 18 de noviembre como Solemnidad de Nuestra Señora del Rosario de Chiquinquirá y documenta la celebración presidida por el Arzobispo de Maracaibo."
+      "notes": "El Calendario Litúrgico 2022-2023 de la Conferencia Episcopal Venezolana, p. 205, registra el 18 de noviembre de 2023 y, en las celebraciones propias, «Arquidiócesis de Maracaibo: Ntra. Sra. de Chiquinquirá (Solemnidad)». Fuente episcopal oficial que respalda la fecha, el ámbito y el rango particular."
     },
     {
       "id": "covadonga-oviedo-solemnity-2011",
