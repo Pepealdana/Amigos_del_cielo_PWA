@@ -9,7 +9,8 @@
     "month": 2,
     "text": "2 de febrero",
     "movable": false,
-    "note": "El Calendario Litúrgico Propio de Bolivia, aprobado por la Congregación para el Culto Divino, registra el 2 de febrero como Fiesta de Nuestra Señora de Copacabana, unida a la Presentación del Señor. El 5 de agosto se conserva como celebración devocional local, sin rango litúrgico propio."
+    "note": "El Calendario Litúrgico Propio de Bolivia, aprobado por la Congregación para el Culto Divino, registra el 2 de febrero como Fiesta de Nuestra Señora de Copacabana, unida a la Presentación del Señor. El 5 de agosto se conserva como celebración devocional local, sin rango litúrgico propio.",
+    "liturgicalRank": "Fiesta"
   },
   "liturgicalRank": "Fiesta",
   "quote": null,
@@ -300,6 +301,28 @@
   "status": "published",
   "category": "María",
   "calendarEvents": [
+    {
+      "id": "copacabana-bolivia-february-2",
+      "type": "liturgical",
+      "label": "Nuestra Señora de Copacabana — Fiesta en Bolivia",
+      "dateRule": {
+        "type": "fixed",
+        "day": 2,
+        "month": 2
+      },
+      "scope": {
+        "type": "particular",
+        "country": "BO",
+        "region": "Bolivia",
+        "authority": "Conferencia Episcopal Boliviana — Calendario Litúrgico Propio"
+      },
+      "rank": "Fiesta",
+      "sourceIds": [
+        "ceb-copacabana-calendar-2019"
+      ],
+      "displayInCalendar": true,
+      "schedulesNovena": true
+    },
     {
       "id": "copacabana-august-5-local-devotion",
       "type": "devotional",
