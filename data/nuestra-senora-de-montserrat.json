@@ -9,9 +9,10 @@
     "month": 4,
     "text": "27 de abril",
     "movable": false,
-    "note": "La fiesta de Nuestra Señora de Montserrat se celebra el 27 de abril; es una advocación especialmente vinculada al santuario de Montserrat, en Cataluña, España."
+    "note": "La fiesta de Nuestra Señora de Montserrat se celebra el 27 de abril; es una advocación especialmente vinculada al santuario de Montserrat, en Cataluña, España.",
+    "liturgicalRank": "Solemnidad"
   },
-  "liturgicalRank": "Solemnidad local",
+  "liturgicalRank": "Solemnidad",
   "quote": null,
   "patronages": [
     "Cataluña",
@@ -129,7 +130,7 @@
       "title": "Servir al hermano",
       "life": {
         "title": "Conozcamos su historia",
-        "text": "La devoción se extendió por Cataluña y más allá. La devoción se vuelve concreta cuando se transforma en servicio respetuoso a quien lo necesita."
+        "text": "La devoción se extendió por Cataluña y más allá. Esta tradición invita a expresar la fe mediante el servicio respetuoso a quienes lo necesitan."
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
@@ -284,10 +285,36 @@
     "editorialUpdated": "2026-12-25"
   },
   "sources": [
-    "Abadía de Montserrat, historia del monasterio y de la Virgen de Montserrat.",
-    "Abadía de Montserrat, festividad de la Mare de Déu de Montserrat, 27 de abril.",
-    "San Juan Pablo II, Celebración de la Palabra en el Santuario de Montserrat, 7 de noviembre de 1982.",
-    "San Juan Pablo II, Ángelus en Barcelona, 7 de noviembre de 1982."
+    {
+      "title": "Historia del monasterio de Montserrat: fundación, hallazgo tradicional y coronación",
+      "organization": "Abadía de Montserrat",
+      "url": "https://abadiamontserrat.cat/es/monestir/historia-montserrat",
+      "type": "official"
+    },
+    {
+      "title": "Mare de Déu de Montserrat, festividad del 27 de abril",
+      "organization": "Abadía de Montserrat",
+      "url": "https://abadiamontserrat.cat/es/santoral/265",
+      "type": "official"
+    },
+    {
+      "title": "Celebración de la Palabra en el Santuario de Montserrat, homilía, 7 de noviembre de 1982",
+      "organization": "Santa Sede — San Juan Pablo II",
+      "url": "https://www.vatican.va/content/john-paul-ii/es/homilies/1982/documents/hf_jp-ii_hom_19821107_montserrat.html",
+      "type": "official"
+    },
+    {
+      "title": "Ángelus en Barcelona, 7 de noviembre de 1982",
+      "organization": "Santa Sede — San Juan Pablo II",
+      "url": "https://www.vatican.va/content/john-paul-ii/es/angelus/1982/documents/hf_jp-ii_ang_19821107.html",
+      "type": "official"
+    },
+    {
+      "title": "Agenda litúrgica: Solemnidad de la Mare de Déu de Montserrat, 27 de abril de 2026",
+      "organization": "Abadía de Montserrat",
+      "url": "https://abadiamontserrat.cat/agenda?veure=969-2026-4-27",
+      "type": "official"
+    }
   ],
   "status": "published",
   "category": "María"

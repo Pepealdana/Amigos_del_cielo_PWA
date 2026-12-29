@@ -268,7 +268,7 @@
       "id": "radio-ipiales-las-lajas-solemnity-2026-programme",
       "title": "Con pregón, peregrinaciones y eventos culturales comenzarán las fiestas de Las Lajas",
       "publisher": "Radio Ipiales",
-      "authorityType": "parish",
+      "authorityType": "other",
       "scope": {
         "type": "diocesan",
         "jurisdiction": "Santuario de Nuestra Señora del Rosario de Las Lajas, Diócesis de Ipiales, Colombia"
@@ -277,7 +277,7 @@
       "language": "es",
       "publishedAt": "2026-08-27",
       "accessedAt": "2026-12-22",
-      "evidenceType": "official-publication",
+      "evidenceType": "other",
       "supports": [
         "event-date",
         "event-scope",
@@ -285,7 +285,7 @@
         "event-name"
       ],
       "status": "verified",
-      "notes": "La noticia informa que el párroco del Santuario, P. Luis Carlos Gavilanes, dio a conocer la programación patronal de 2026: 15 de septiembre, vísperas; 16 de septiembre, día central y solemnidad de Nuestra Señora de Las Lajas. Es una fuente periodística local que atribuye el dato al rector del Santuario y documenta el programa de 2026; no equivale a un decreto de promulgación del calendario propio."
+      "notes": "Radio Ipiales informa, atribuyéndolo al párroco del Santuario, que el programa patronal de 2026 fija el 15 de septiembre para las vísperas y el 16 como día central y solemnidad local. Es una fuente periodística secundaria: documenta lo anunciado para el programa de 2026, pero no equivale a un decreto ni a la promulgación de un calendario litúrgico propio."
     },
     {
       "id": "eglise-catholique-fr-bernadette-february-18",
@@ -760,6 +760,52 @@
       ],
       "status": "verified",
       "notes": "La publicación identifica el 25 de diciembre como la fiesta principal del Santo Niño de Atocha en Plateros. Se registra únicamente como celebración devocional local, no como rango litúrgico universal."
+    },
+    {
+      "id": "santuario-el-cisne-solemnity-2026",
+      "title": "Pregón de fiestas y recorrido de la Virgen de El Cisne, programa oficial 2026",
+      "publisher": "Santuario Nacional de El Cisne",
+      "authorityType": "sanctuary",
+      "scope": {
+        "type": "local",
+        "jurisdiction": "Santuario Nacional de El Cisne, Loja, Ecuador",
+        "countryCode": "EC"
+      },
+      "url": "https://santuariodeelcisne.org/2026/07/13/pregon-de-fiestas-y-recorrido-de-la-virgen-de-el-cisne/",
+      "language": "es",
+      "publishedAt": "2026-07-13",
+      "accessedAt": "2026-12-29",
+      "evidenceType": "official-publication",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "liturgical-rank",
+        "event-name"
+      ],
+      "status": "verified",
+      "notes": "El programa oficial del Santuario denomina Solemnidad a la celebración del 15 de agosto y fija el inicio de la romería para el 17 de agosto. Evidencia de la celebración local en el Santuario."
+    },
+    {
+      "id": "municipio-loja-el-cisne-september-8-festivity",
+      "title": "El Cisne: festividades religiosas del 15 de agosto y 8 de septiembre",
+      "publisher": "Municipio de Loja",
+      "authorityType": "municipal",
+      "scope": {
+        "type": "local",
+        "jurisdiction": "El Cisne, Loja, Ecuador",
+        "countryCode": "EC"
+      },
+      "url": "https://vivem.loja.gob.ec/contenido/el-cisne",
+      "language": "es",
+      "accessedAt": "2026-12-29",
+      "evidenceType": "official-publication",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "devotional-practice"
+      ],
+      "status": "verified",
+      "notes": "El portal municipal registra el 8 de septiembre entre las festividades tradicionales y recoge la referencia de la crónica de 1651. Se registra como celebración devocional local, sin asignar rango litúrgico."
     }
   ],
   "notes": "Fuentes piloto incorporadas por evidencia documental. 'verified' significa que el documento y los atributos indicados se han comprobado; no significa que todos los usos o ámbitos de una fecha estén automáticamente aprobados."

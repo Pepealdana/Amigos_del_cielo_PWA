@@ -9,7 +9,8 @@
     "month": 12,
     "text": "8 de diciembre",
     "movable": false,
-    "note": "La Purísima es la expresión devocional nicaragüense vinculada a la solemnidad de la Inmaculada Concepción, que la Iglesia celebra el 8 de diciembre. No constituye una segunda solemnidad litúrgica."
+    "note": "La Purísima es la expresión devocional nicaragüense vinculada a la solemnidad de la Inmaculada Concepción, que la Iglesia celebra el 8 de diciembre. No constituye una segunda solemnidad litúrgica.",
+    "liturgicalRank": "Solemnidad"
   },
   "quote": {
     "text": "«¿Quién causa tanta alegría? ¡La Concepción de María!»",
@@ -283,12 +284,42 @@
     "updated": "2026-12-25"
   },
   "sources": [
-    "San Juan Pablo II, Ángelus, 13 de septiembre de 1992.",
-    "Francisco, Carta al Pueblo de Dios que peregrina en Nicaragua con motivo de la celebración de la Novena de la Inmaculada Concepción, 2 de diciembre de 2024.",
-    "Francisco, Ángelus, 8 de diciembre de 2024.",
-    "San Juan Pablo II, Misa para las familias en Managua, 7 de febrero de 1996.",
-    "San Juan Pablo II, Ángelus, 8 de diciembre de 1993.",
-    "Código de Derecho Canónico, canon 1246, sobre la solemnidad de la Inmaculada Concepción."
+    {
+      "title": "Ángelus, 13 de septiembre de 1992",
+      "organization": "Santa Sede",
+      "url": "https://www.vatican.va/content/john-paul-ii/es/angelus/1992/documents/hf_jp-ii_ang_19920913.html",
+      "type": "official"
+    },
+    {
+      "title": "Carta al Pueblo de Dios que peregrina en Nicaragua con motivo de la Novena de la Inmaculada Concepción, 2 de diciembre de 2024",
+      "organization": "Santa Sede",
+      "url": "https://www.vatican.va/content/francesco/es/letters/2024/documents/20241202-lettera-popolo-nicaragua.html",
+      "type": "official"
+    },
+    {
+      "title": "Ángelus, 8 de diciembre de 2024, Solemnidad de la Inmaculada Concepción",
+      "organization": "Santa Sede",
+      "url": "https://www.vatican.va/content/francesco/es/angelus/2024/documents/20241208-angelus.html",
+      "type": "official"
+    },
+    {
+      "title": "Celebración eucarística para las familias en el Parque Malecón, homilía, Managua, 7 de febrero de 1996",
+      "organization": "Santa Sede",
+      "url": "https://www.vatican.va/content/john-paul-ii/es/homilies/1996/documents/hf_jp-ii_hom_19960207_managua.html",
+      "type": "official"
+    },
+    {
+      "title": "Ángelus, 8 de diciembre de 1993, Solemnidad de la Inmaculada Concepción",
+      "organization": "Santa Sede",
+      "url": "https://www.vatican.va/content/john-paul-ii/es/angelus/1993/documents/hf_jp-ii_ang_19931208.html",
+      "type": "official"
+    },
+    {
+      "title": "Código de Derecho Canónico, libro IV, cánones 1246–1248",
+      "organization": "Santa Sede",
+      "url": "https://www.vatican.va/archive/cod-iuris-canonici/esp/documents/cic_libro4_cann1246-1248_sp.html",
+      "type": "official"
+    }
   ],
   "status": "published",
   "category": "María",

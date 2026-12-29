@@ -702,7 +702,7 @@
         "day": 9,
         "month": 9,
         "movable": false,
-        "liturgicalRank": "Memoria"
+        "liturgicalRank": "Solemnidad"
       },
       "prayerStructure": {
         "type": "standard-novena",
@@ -741,7 +741,7 @@
         "day": 21,
         "month": 11,
         "movable": false,
-        "liturgicalRank": "Memoria"
+        "liturgicalRank": "Solemnidad"
       },
       "prayerStructure": {
         "type": "standard-novena",
@@ -818,7 +818,8 @@
         "text": "8 de diciembre",
         "day": 8,
         "month": 12,
-        "movable": false
+        "movable": false,
+        "liturgicalRank": "Solemnidad"
       },
       "prayerStructure": {
         "type": "standard-novena",
@@ -916,7 +917,7 @@
         "day": 19,
         "month": 11,
         "movable": false,
-        "liturgicalRank": "Memoria"
+        "liturgicalRank": "Solemnidad"
       },
       "prayerStructure": {
         "type": "standard-novena",
@@ -1035,7 +1036,7 @@
         "day": 9,
         "month": 11,
         "movable": false,
-        "liturgicalRank": "Memoria"
+        "liturgicalRank": "Solemnidad"
       },
       "prayerStructure": {
         "type": "standard-novena",
@@ -1071,7 +1072,9 @@
       "image": "assets/images/santos/nuestra_senora_de_los_desamparados.webp",
       "feast": {
         "text": "Segundo domingo de mayo",
-        "movable": true
+        "movable": true,
+        "day": null,
+        "month": 5
       },
       "prayerStructure": {
         "type": "standard-novena",
@@ -1201,7 +1204,8 @@
         "text": "15 de septiembre",
         "day": 15,
         "month": 9,
-        "movable": false
+        "movable": false,
+        "note": "La tradición local sitúa el relato de la aparición el 15 de septiembre de 1754. La programación patronal de 2026 documenta las vísperas el 15 y la celebración central el 16 de septiembre; esta última se registra por separado en calendarEvents, con ámbito local."
       },
       "prayerStructure": {
         "type": "standard-novena",
@@ -1286,7 +1290,7 @@
         "day": 8,
         "month": 9,
         "movable": false,
-        "liturgicalRank": "Memoria"
+        "liturgicalRank": "Solemnidad"
       },
       "prayerStructure": {
         "type": "standard-novena",
@@ -1325,7 +1329,7 @@
         "day": 18,
         "month": 11,
         "movable": false,
-        "liturgicalRank": "Memoria"
+        "liturgicalRank": "Solemnidad"
       },
       "prayerStructure": {
         "type": "standard-novena",
@@ -1363,7 +1367,8 @@
         "text": "15 de agosto",
         "day": 15,
         "month": 8,
-        "movable": false
+        "movable": false,
+        "liturgicalRank": "Solemnidad"
       },
       "prayerStructure": {
         "type": "standard-novena",
@@ -1379,22 +1384,22 @@
       "calendarEvents": [
         {
           "id": "el-cisne-devotional-august-15",
-          "type": "devotional",
-          "label": "Práctica devocional de Nuestra Señora de El Cisne",
+          "type": "liturgical",
+          "label": "Solemnidad de Nuestra Señora de El Cisne",
           "dateRule": {
             "type": "fixed",
             "day": 15,
             "month": 8
           },
           "scope": {
-            "type": "devotional",
+            "type": "local",
             "country": "EC",
-            "region": "Provincia de Loja",
-            "authority": "Tradición devocional documentada por la Diócesis de Loja"
+            "region": "Santuario Nacional de El Cisne, Loja",
+            "authority": "Santuario Nacional de El Cisne"
           },
-          "rank": null,
+          "rank": "Solemnidad",
           "sourceIds": [
-            "diocese-loja-el-cisne-august-15-devotional-practice"
+            "santuario-el-cisne-solemnity-2026"
           ],
           "displayInCalendar": true,
           "schedulesNovena": true
@@ -1439,6 +1444,28 @@
           "rank": null,
           "sourceIds": [
             "diocese-loja-el-cisne-anniversary-october-12-2024"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": false
+        },
+        {
+          "id": "el-cisne-traditional-feast-september-8",
+          "type": "devotional",
+          "label": "Fiesta tradicional de Nuestra Señora de El Cisne",
+          "dateRule": {
+            "type": "fixed",
+            "day": 8,
+            "month": 9
+          },
+          "scope": {
+            "type": "local",
+            "country": "EC",
+            "region": "El Cisne, Loja",
+            "authority": "Municipio de Loja"
+          },
+          "rank": null,
+          "sourceIds": [
+            "municipio-loja-el-cisne-september-8-festivity"
           ],
           "displayInCalendar": true,
           "schedulesNovena": false
@@ -1532,7 +1559,7 @@
         "day": 8,
         "month": 9,
         "movable": false,
-        "liturgicalRank": "Memoria"
+        "liturgicalRank": "Solemnidad"
       },
       "prayerStructure": {
         "type": "standard-novena",
@@ -1571,7 +1598,7 @@
         "day": 27,
         "month": 4,
         "movable": false,
-        "liturgicalRank": "Memoria"
+        "liturgicalRank": "Solemnidad"
       },
       "prayerStructure": {
         "type": "standard-novena",
