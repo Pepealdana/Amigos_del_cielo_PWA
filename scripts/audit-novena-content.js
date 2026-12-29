@@ -147,7 +147,8 @@ function analyzeNovena(item, catalogName) {
     structuralIssues,
     editorialFlags,
     status: structuralIssues.length ? 'structural-review-required' :
-      editorialFlags.length ? 'editorial-review-required' : 'structurally-clear'
+      editorialFlags.length ? 'editorial-review-required' :
+      sourceFlags.length ? 'source-review-required' : 'structurally-clear'
   };
 }
 
