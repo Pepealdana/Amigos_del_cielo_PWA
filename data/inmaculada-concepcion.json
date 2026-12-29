@@ -9,7 +9,8 @@
     "month": 12,
     "text": "8 de diciembre",
     "movable": false,
-    "note": "Solemnidad de la Inmaculada Concepción de la Santísima Virgen María."
+    "note": "Solemnidad de la Inmaculada Concepción de la Santísima Virgen María.",
+    "liturgicalRank": "Solemnidad"
   },
   "liturgicalRank": "Solemnidad",
   "quote": {
