@@ -187,7 +187,7 @@ test("el catálogo mantiene contraste AA de chips y ayuda en tema oscuro", async
     const hintStyle = style(hint);
     return {
       chipRatio: ratio(chipStyle.foreground, chipStyle.background),
-      hintRatio: ratio(hintStyle.foreground, getComputedStyle(document.body).backgroundColor)
+      hintRatio: ratio(hintStyle.foreground, hintStyle.background)
     };
   });
   expect(result.chipRatio).toBeGreaterThanOrEqual(4.5);
