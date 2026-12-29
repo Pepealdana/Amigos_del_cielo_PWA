@@ -18,7 +18,7 @@ test.describe("Contraste de acciones de novena en tema oscuro", () => {
       ]) {
         const button = page.locator(`#view ${selector}`);
         await expect(button).toBeVisible();
-        const style = await button.evaluate(element => {
+        await expect.poll(async () => button.evaluate(element => {
           const css = getComputedStyle(element);
           return {
             color: css.color,
@@ -26,11 +26,12 @@ test.describe("Contraste de acciones de novena en tema oscuro", () => {
             background: css.backgroundColor,
             border: css.borderColor
           };
+        }), { timeout: 5000 }).toEqual({
+          color: "rgb(172, 188, 201)",
+          textFill: "rgb(172, 188, 201)",
+          background: "rgb(48, 75, 99)",
+          border: "rgb(120, 152, 178)"
         });
-        expect(style.color).toBe("rgb(172, 188, 201)");
-        expect(style.textFill).toBe("rgb(172, 188, 201)");
-        expect(style.background).toBe("rgb(48, 75, 99)");
-        expect(style.border).toBe("rgb(120, 152, 178)");
       }
     }
   });
@@ -44,7 +45,7 @@ test.describe("Contraste de acciones de novena en tema oscuro", () => {
 
     const previous = page.locator("#view .novena-day-control--previous");
     await expect(previous).toBeDisabled();
-    const style = await previous.evaluate(element => {
+    await expect.poll(async () => previous.evaluate(element => {
       const css = getComputedStyle(element);
       return {
         color: css.color,
@@ -53,11 +54,12 @@ test.describe("Contraste de acciones de novena en tema oscuro", () => {
         border: css.borderColor,
         opacity: css.opacity
       };
+    }), { timeout: 5000 }).toEqual({
+      color: "rgb(172, 188, 201)",
+      textFill: "rgb(172, 188, 201)",
+      background: "rgb(48, 75, 99)",
+      border: "rgb(120, 152, 178)",
+      opacity: "1"
     });
-    expect(style.color).toBe("rgb(172, 188, 201)");
-    expect(style.textFill).toBe("rgb(172, 188, 201)");
-    expect(style.background).toBe("rgb(48, 75, 99)");
-    expect(style.border).toBe("rgb(120, 152, 178)");
-    expect(style.opacity).toBe("1");
   });
 });
