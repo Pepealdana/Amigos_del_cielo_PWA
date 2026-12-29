@@ -167,6 +167,7 @@ function main() {
     structurallyClear: records.filter(item => item.status === 'structurally-clear').length,
     structuralReviewRequired: records.filter(item => item.status === 'structural-review-required').length,
     editorialReviewRequired: records.filter(item => item.status === 'editorial-review-required').length,
+    manualEditorialReviewPending: records.length,
     blocked: records.filter(item => item.status === 'blocked').length,
     shortContentSignals: records.reduce((total, item) => total + (item.qualitySignals?.length || 0), 0),
     catalogErrors,
@@ -178,7 +179,10 @@ function main() {
     scope: report.scope,
     totalPublished: report.totalPublished,
     structurallyClear: report.structurallyClear,
+    structuralReviewRequired: report.structuralReviewRequired,
     editorialReviewRequired: report.editorialReviewRequired,
+    manualEditorialReviewPending: report.manualEditorialReviewPending,
+    shortContentSignals: report.shortContentSignals,
     blocked: report.blocked,
     catalogErrors: report.catalogErrors,
     novenas: records.map(item => ({
