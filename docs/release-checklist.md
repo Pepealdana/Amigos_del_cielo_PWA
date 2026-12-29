@@ -9,14 +9,18 @@ La aplicación se documenta actualmente como versión **1.9.6**, con **121 noven
 
 - [ ] El inventario coincide con los cuatro catálogos maestros y contempla los contenidos especiales.
 - [ ] El diagnóstico separa errores estructurales, repeticiones exactas y señales de longitud; no declara aprobado el contenido por una métrica automática.
-- [ ] Cada novena tiene revisión editorial y de fuentes registrada; las excepciones tradicionales están protegidas.
-- [ ] No quedan referencias sin URL directa sin una justificación bibliográfica explícita y verificable.
+- [x] Las 13 fichas con intervención editorial de jornadas y oraciones en la versión 1.9.6 tienen revisión humana completa de sus nueve jornadas y oraciones; los cambios de calendario en las demás fichas se validaron por metadatos y fuentes.
+- [x] Las 39 referencias de fuentes de los eventos marianos de esta entrega están vinculadas a registros con URL directa; no quedan referencias huérfanas. Una fuente histórica marcada `needs-review` permanece en el registro central, sin vinculación a eventos activos.
 - [ ] Las advertencias de identificadores, nombres y campos de celebración están reconciliadas o documentadas como alias/excepciones intencionales.
 - [ ] Las vistas principales superan la comprobación de contraste WCAG AA en tema claro y oscuro.
 - [ ] Se verifican actualización, persistencia y funcionamiento offline en una instalación existente.
 - [ ] Se comprueba la URL publicada y se completa una prueba en dispositivo físico.
 - [ ] Se revisan las licencias y la procedencia de textos, imágenes y recursos.
 - [x] Se documentó la procedencia y las condiciones de uso de las 124 imágenes en `docs/asset-licensing-audit.csv` (124/124 con origen y condiciones registrados; no se identifica atribución obligatoria en el inventario). Esto no garantiza exclusividad ni descarta derechos de terceros aportados como entrada.
+
+## Alcance de la auditoría editorial global
+
+La revisión de las 13 fichas intervenidas en jornadas y oraciones durante la versión 1.9.6 está completada. Esto no equivale a una auditoría integral de las 121 novenas: el corte de `docs/registro-auditoria-novenas.csv` registra 13 revisiones humanas completas, 84 pendientes, 20 hallazgos automáticos por revisar, 1 revisión parcial, 2 excepciones de estructura protegida y 1 ficha nueva pendiente. La auditoría global continúa como trabajo editorial independiente y no se declara terminada con este lanzamiento técnico. Cualquier error grave conocido en contenido publicado sí debe corregirse antes de compartir la versión.
 
 ## Pendiente editorial de imágenes (seguimiento separado)
 
