@@ -2,7 +2,7 @@
 
 ## Objetivo y regla de trabajo
 
-Revisar individualmente cada contenido publicado. El inventario vigente de los catálogos contiene **121 contenidos publicados**: 68 Santos, 9 Beatos, 35 Advocaciones marianas y 9 Devociones. El universo estándar comprende 119 novenas; Divina Misericordia y Novena de Aguinaldos se conservan como dos estructuras especiales. Santo Niño de Atocha forma parte de las nueve devociones publicadas. El archivo `docs/registro-auditoria-novenas.csv` es el inventario vigente; las tablas históricas de este documento no deben usarse como contador actual.
+Revisar individualmente las **121 novenas publicadas**: 68 Santos, 9 Beatos, 35 Advocaciones marianas y 9 Devociones. De ellas, 119 siguen la estructura estándar y dos son estructuras especiales protegidas: Divina Misericordia y Novena de Aguinaldos. Santo Niño de Atocha forma parte de las nueve devociones publicadas. El archivo `docs/registro-auditoria-novenas.csv` es el inventario vigente; las tablas históricas de este documento no deben usarse como contador actual.
 
 Cada novena pasa por dos niveles distintos:
 1. **Auditoría estructural:** nueve jornadas, campos presentes, diversidad entre jornadas, apertura/cierre, oraciones configuradas, fuentes y excepciones litúrgicas.
@@ -12,7 +12,7 @@ Una novena no se considera aprobada por tener nueve objetos JSON o textos distin
 
 ## Inventario y progreso
 
-**Línea base actual:** 121 contenidos publicados; 119 novenas estándar para revisión editorial y dos estructuras protegidas (Divina Misericordia y Aguinaldos). El cribado automático identificó 13 repeticiones exactas en `life.text` y 2.419 campos cortos como señales de lectura; estas señales no equivalen por sí solas a defectos ni a aprobación editorial.
+**Línea base actual:** 121 novenas publicadas; 119 de estructura estándar y dos de estructura especial (Divina Misericordia y Aguinaldos), todas incluidas en el inventario y la auditoría. El cribado automático identificó 13 repeticiones exactas en `life.text` y 2.419 campos cortos como señales de lectura; estas señales no equivalen por sí solas a defectos ni a aprobación editorial.
 
 
 | Categoría | Publicadas |
@@ -21,14 +21,14 @@ Una novena no se considera aprobada por tener nueve objetos JSON o textos distin
 | Beatos | 9 |
 | Advocaciones marianas | 35 |
 | Devociones | 9 |
-| **Total publicado** | **121** |
-| Novenas estándar | 119 |
-| Estructuras especiales protegidas | 2 |
+| **Total de novenas publicadas** | **121** |
+| Novenas de estructura estándar | 119 |
+| Novenas de estructura especial | 2 |
 
-- [x] Inventario de los cuatro catálogos actualizado: 121 contenidos.
+- [x] Inventario de los cuatro catálogos actualizado: 121 novenas.
 - [x] Incorporación de Santo Niño de Atocha al inventario.
-- [ ] Diagnóstico estructural actualizado de las 119 novenas estándar.
-- [ ] Revisión editorial y doctrinal de las 119 novenas estándar.
+- [ ] Diagnóstico estructural de las 121 novenas (119 estándar y 2 especiales).
+- [ ] Revisión editorial y doctrinal de las 121 novenas, respetando las dos estructuras especiales.
 - [ ] Revisión independiente de Divina Misericordia y Aguinaldos, respetando sus estructuras.
 - [ ] Verificación de enlaces y trazabilidad de las fuentes declaradas.
 - [ ] Establecer revisión recurrente para cada nueva incorporación.
