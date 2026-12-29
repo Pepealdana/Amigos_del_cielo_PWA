@@ -5,6 +5,7 @@
 - Se corrigen las expectativas de Las Lajas para distinguir la programación pastoral de un rango litúrgico técnico.
 - Se retiran rangos heredados de nivel raíz de 24 fichas marianas para evitar que rangos particulares se presenten como universales.
 - Se refuerzan pruebas E2E para fechas, ámbitos, rangos y programación de novenas.
+- Se invalidan las URLs de CSS37 y CSS39 (v14/v3) para que las instalaciones existentes reciban los ajustes WCAG de la vista Inspiración y no reutilicen estilos obsoletos.
 - Se conserva la migración de caché anterior y se actualiza el Service Worker a **v509** para que las instalaciones existentes reciban los datos nuevos.
 - La migración de imágenes conserva la copia más reciente y evita que una caché antigua sobrescriba imágenes actuales; la regresión queda cubierta por una prueba específica.
 - La solemnidad de Chiquinquirá de Maracaibo queda respaldada por el Calendario Litúrgico oficial de la CEV (2022-2023, p. 205), con autoridad y ámbito arquidiocesano explícitos.

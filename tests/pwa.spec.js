@@ -112,7 +112,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         const navigationStylesheet = "css/32-navegacion-inferior-editorial.css?v=1";
         expect(styles.some(style => style.endsWith("/" + navigationStylesheet))).toBe(true);
         expect(serviceWorker).toContain('"./' + navigationStylesheet + '"');
-        const statusStylesheet = "css/39-pwa-status.css?v=2";
+        const statusStylesheet = "css/39-pwa-status.css?v=3";
         expect(styles.some(style => style.endsWith("/" + statusStylesheet))).toBe(true);
         expect(serviceWorker).toContain('"./' + statusStylesheet + '"');
         const readingStylesheet = "css/09-experiencia-oracion.css?v=8";
@@ -122,7 +122,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         expect(styles.some(style => style.endsWith("/" + libraryStylesheet))).toBe(true);
         expect(serviceWorker).toContain('"./' + libraryStylesheet + '"');
         expect(serviceWorker).toContain("./css/36-inspiracion-pulido-final.css?v=2");
-        expect(serviceWorker).toContain("./css/37-accesibilidad-wcag.css?v=13");
+        expect(serviceWorker).toContain("./css/37-accesibilidad-wcag.css?v=14");
         expect(serviceWorker).toContain("./css/40-recordatorios.css?v=1");
         expect(serviceWorker).toContain("./js/services/reminderService.js?v=1");
         expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v509";');
