@@ -843,6 +843,28 @@
           ],
           "displayInCalendar": true,
           "schedulesNovena": true
+        },
+        {
+          "id": "copacabana-august-5-local-devotion",
+          "type": "devotional",
+          "label": "Celebración devocional de Nuestra Señora de Copacabana",
+          "dateRule": {
+            "type": "fixed",
+            "day": 5,
+            "month": 8
+          },
+          "scope": {
+            "type": "local",
+            "country": "BO",
+            "region": "Santuario de Copacabana, La Paz",
+            "authority": "Iglesia católica en Bolivia"
+          },
+          "rank": null,
+          "sourceIds": [
+            "ceb-bolivia-copacabana-august-5-devotional-2024"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": false
         }
       ]
     },
@@ -1484,8 +1506,8 @@
         },
         {
           "id": "lajas-patronal-solemnity-sep-16",
-          "type": "liturgical",
-          "label": "Solemnidad patronal de Nuestra Señora del Rosario de Las Lajas",
+          "type": "pastoral",
+          "label": "Celebración patronal central de Nuestra Señora del Rosario de Las Lajas (programación 2026)",
           "dateRule": {
             "type": "fixed",
             "day": 16,
@@ -1497,7 +1519,7 @@
             "region": "Santuario de Las Lajas",
             "authority": "Santuario de Nuestra Señora del Rosario de Las Lajas"
           },
-          "rank": "Solemnidad",
+          "rank": null,
           "sourceIds": [
             "radio-ipiales-las-lajas-solemnity-2026-programme"
           ],
