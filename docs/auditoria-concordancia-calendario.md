@@ -92,3 +92,8 @@ El campo heredado de nivel raíz `liturgicalRank` no forma parte de la comparaci
 - Se completó el registro de la fuente de la Conferencia Episcopal Boliviana para la celebración devocional de Copacabana del 5 de agosto.
 
 Este resultado corresponde a la rama `editorial/reina-de-la-paz-correction-1692`; no equivale a validación de CI ni a aprobación doctrinal de los rangos que siguen pendientes de modelación territorial.
+
+
+### Precisión editorial de Las Lajas — 29-12-2026
+
+La programación local de 2026 distingue las vísperas del 15 de septiembre y la celebración patronal central del 16. La noticia de Radio Ipiales es una fuente periodística secundaria y no constituye decreto ni calendario litúrgico propio. Por ello, ambos registros se mantienen como eventos pastorales locales, visibles en calendario, con rango litúrgico nulo. El evento del 15 conserva la programación de la novena; el del 16 no la programa. La prueba E2E debe comprobar esta clasificación prudente y no exigir una Solemnidad que la fuente disponible no acredita como rango técnico.

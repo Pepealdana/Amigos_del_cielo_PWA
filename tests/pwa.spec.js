@@ -1958,9 +1958,9 @@ test.describe("Adaptador de eventos de calendario", () => {
             },
             lajas: {
                 dates: ["2027-09-15", "2027-09-16"],
-                types: ["pastoral", "liturgical"],
+                types: ["pastoral", "pastoral"],
                 scopes: ["local", "local"],
-                ranks: [null, "Solemnidad"],
+                ranks: [null, null],
                 scheduler: "lajas-vigil-sep-15",
                 visibleCount: 2
             },
