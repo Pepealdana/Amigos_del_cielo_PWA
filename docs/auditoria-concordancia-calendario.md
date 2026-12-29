@@ -49,7 +49,7 @@ Se compararon los 35 registros de `data/catalog/maria.json` con el archivo `sour
 - **35/35 nombres de catálogo y contenido alineados** tras normalizar las diferencias de Carmen, Fátima, Lourdes, Las Lajas y Andacollo.
 - **35/35 metadatos de fiesta concordantes** en presencia y valor de `day`, `month`, `text`, `movable`, `liturgicalRank` y `type`.
 - **35/35 listas de `calendarEvents` concordantes** en identificador, tipo, etiqueta, regla de fecha, ámbito, rango, visibilidad, programación y fuentes.
-- El catálogo contiene **35 eventos** y **40 referencias de fuente**; el registro central contiene **59 fuentes** (**58 verificadas** y **una en `needs-review`**).
+- El catálogo contiene **35 eventos** y **39 referencias de fuente**; el registro central contiene **58 fuentes** (**57 verificadas** y **una en `needs-review`**).
 - La fuente `cec-chile-own-calendar-legacy-entry-795` permanece marcada para revisión porque documenta una discrepancia entre una ficha institucional antigua y el calendario propio chileno posterior; no está vinculada a ningún evento activo.
 - Las 39 referencias de los eventos apuntan a fuentes existentes y no se detectaron problemas de cardinalidad de `schedulesNovena`: cada ficha que declara eventos tiene exactamente un evento programador.
 
@@ -89,7 +89,7 @@ Casos limítrofes resueltos:
 - **Nuestra Señora del Rosario de Andacollo:** se conserva el 26 de diciembre como Solemnidad propia de la Arquidiócesis de La Serena, respaldada por su evento diocesano; se retiró el duplicado heredado de nivel raíz.
 - **Inmaculada Concepción y Lourdes:** mantienen sus rangos del calendario general.
 
-Se retiró el campo heredado de nivel raíz `liturgicalRank` de los 20 archivos marianos que lo conservaban. Los rangos se mantienen en `feast.liturgicalRank` cuando corresponden a la ficha y, para celebraciones territoriales, en `calendarEvents[].rank`. Esto evita que el campo raíz actúe como fallback ambiguo y presente una solemnidad local como universal.
+Se retiró el campo heredado de nivel raíz `liturgicalRank` de los 21 archivos marianos que lo conservaban. Los rangos se mantienen en `feast.liturgicalRank` cuando corresponden a la ficha y, para celebraciones territoriales, en `calendarEvents[].rank`. Esto evita que el campo raíz actúe como fallback ambiguo y presente una solemnidad local como universal.
 
 ### Correcciones aplicadas durante la comparación
 
