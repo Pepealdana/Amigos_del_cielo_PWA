@@ -26,13 +26,13 @@ test.describe("Recuperación de migraciones cuando se agota el almacenamiento", 
                 return originalSetItem.call(this, key, value);
             };
 
-            cargarProgreso();
+            const firstLoad = cargarProgreso();
             const persistedAfterQuotaFailure = originalGetItem.call(localStorage, STORAGE_KEYS.PROGRESS);
             const migratedInMemory = state.progreso["san-jose"];
 
             // Simular que el usuario libera espacio y vuelve a cargar el progreso.
             Storage.prototype.setItem = originalSetItem;
-            cargarProgreso();
+            const retryLoad = cargarProgreso();
 
             const persistedAfterRetry = JSON.parse(
                 originalGetItem.call(localStorage, STORAGE_KEYS.PROGRESS)
@@ -40,7 +40,11 @@ test.describe("Recuperación de migraciones cuando se agota el almacenamiento", 
 
             return {
                 legacyPreservedAfterFailure: persistedAfterQuotaFailure === legacyJson,
+                migrationPendingAfterFailure: firstLoad.migrationPending,
+                migrationFailureReason: firstLoad.reason,
                 memoryHasMigratedDays: migratedInMemory.diasVisitados,
+                migrationPendingAfterRetry: retryLoad.migrationPending,
+                migratedAfterRetry: retryLoad.migrated,
                 persistedMigratedDays: persistedAfterRetry["san-jose"].diasVisitados,
                 persistedInitiated: persistedAfterRetry["san-jose"].iniciada,
                 persistedHistory: persistedAfterRetry["san-jose"].historialCompletaciones
@@ -48,7 +52,11 @@ test.describe("Recuperación de migraciones cuando se agota el almacenamiento", 
         });
 
         expect(result.legacyPreservedAfterFailure).toBe(true);
+        expect(result.migrationPendingAfterFailure).toBe(true);
+        expect(result.migrationFailureReason).toBe("write-failed");
         expect(result.memoryHasMigratedDays).toEqual([1, 2]);
+        expect(result.migrationPendingAfterRetry).toBe(false);
+        expect(result.migratedAfterRetry).toBe(true);
         expect(result.persistedMigratedDays).toEqual([1, 2]);
         expect(result.persistedInitiated).toBe(true);
         expect(result.persistedHistory).toHaveLength(1);
