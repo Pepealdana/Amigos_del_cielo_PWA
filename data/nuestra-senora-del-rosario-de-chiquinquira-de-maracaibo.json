@@ -299,12 +299,6 @@
       "type": "official"
     },
     {
-      "title": "Pontificio para Nuestra Chinita: breve de coronación de 1917, elevación a Basílica Menor de 1920 y coronación de 1942",
-      "organization": "El Zuliano Rajao — fuente histórica secundaria",
-      "url": "https://www.elzulianorajao.com/noticias/pontificio-para-nuestra-chinita/",
-      "type": "secondary"
-    },
-    {
       "title": "Programa oficial de fiestas patronales 2021: Solemnidad de Nuestra Señora del Rosario de Chiquinquirá",
       "organization": "Basílica Santuario de Nuestra Señora del Rosario de Chiquinquirá",
       "url": "https://media.diarioversionfinal.com/wp-content/uploads/2021/11/Programa-2021-Fiestas-Patronales.pdf#page=7",
@@ -315,6 +309,12 @@
       "organization": "Copia documental publicada por Diario Versión Final",
       "url": "https://media.diarioversionfinal.com/wp-content/uploads/2015/09/chinita.pdf#page=17",
       "type": "primary-document-copy"
+    },
+    {
+      "title": "Acta Apostolicae Sedis, vol. XIII (1921), Litterae Apostolicae de elevación de la iglesia de San Juan de Dios de Maracaibo a Basílica Menor",
+      "organization": "Santa Sede — Acta Apostolicae Sedis, decreto de Benedicto XV",
+      "url": "https://press.vatican.va/archive/aas/documents/AAS-13-1921-ocr.pdf#page=5",
+      "type": "primary-official-document"
     }
   ],
   "status": "published",
