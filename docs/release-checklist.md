@@ -16,7 +16,11 @@ La aplicación se documenta actualmente como versión **1.9.6**, con **121 noven
 - [ ] Se verifican actualización, persistencia y funcionamiento offline en una instalación existente.
 - [ ] Se comprueba la URL publicada y se completa una prueba en dispositivo físico.
 - [ ] Se revisan las licencias y la procedencia de textos, imágenes y recursos.
-- [ ] Se completa `docs/asset-licensing-audit.csv` para las 124 imágenes y se documentan licencias/atribuciones verificables.
+- [x] Se documentó la procedencia y las condiciones de uso de las 124 imágenes en `docs/asset-licensing-audit.csv` (124/124 con origen y condiciones registrados; no se identifica atribución obligatoria en el inventario). Esto no garantiza exclusividad ni descarta derechos de terceros aportados como entrada.
+
+## Pendiente editorial de imágenes (seguimiento separado)
+
+- [ ] Completar la revisión humana de fidelidad iconográfica de las 124 imágenes. El inventario de procedencia y condiciones de uso está documentado, pero las 124 filas siguen marcadas `pendiente-revision-iconografica`. No presentar esta revisión visual como terminada ni confundirla con el control de licencias. Este pendiente no sustituye ni altera los controles técnicos de publicación.
 
 ## Antes de abrir un Pull Request
 
