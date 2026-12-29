@@ -185,8 +185,13 @@
         const preferencias = obtenerPreferenciasRecordatorio();
         if (!preferencias.habilitados || obtenerPermisoNotificaciones() !== "granted") return false;
 
-        const horaActual = `${String(fecha.getHours()).padStart(2, "0")}:${String(fecha.getMinutes()).padStart(2, "0")}`;
-        if (horaActual !== preferencias.hora) return false;
+        const [horaProgramada, minutoProgramado] = preferencias.hora.split(":").map(Number);
+        const minutosTranscurridos =
+            (fecha.getHours() * 60 + fecha.getMinutes()) -
+            (horaProgramada * 60 + minutoProgramado);
+        // Una ventana de 60 minutos tolera la limitación de temporizadores
+        // en segundo plano sin convertir el aviso en una notificación tardía.
+        if (minutosTranscurridos < 0 || minutosTranscurridos > 60) return false;
 
         const fechaClave = obtenerFechaLocalClave(fecha);
         try {
@@ -239,8 +244,10 @@
         const registro = await navigator.serviceWorker.ready;
         const existente = await registro.pushManager.getSubscription();
         if (existente) return existente;
+        const claveBase64 = clavePublicaVapid.replace(/-/g, "+").replace(/_/g, "/");
+        const claveConRelleno = claveBase64 + "=".repeat((4 - claveBase64.length % 4) % 4);
         const clave = Uint8Array.from(
-            atob(clavePublicaVapid.replace(/-/g, "+").replace(/_/g, "/")),
+            atob(claveConRelleno),
             caracter => caracter.charCodeAt(0)
         );
         return registro.pushManager.subscribe({
