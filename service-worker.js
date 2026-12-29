@@ -76,7 +76,7 @@ const APP_SHELL = [
     "./data/escritos.json",
     "./js/services/readingExperience.js?v=5",
     "./js/services/rosarioService.js?v=4",
-    "./js/render/home/rosario.js?v=10",
+    "./js/render/home/rosario.js?v=11",
     "./data/rosario.json",
     "./css/15-santo-rosario.css?v=9",
     "./css/16-microinteracciones.css?v=1",
