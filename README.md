@@ -8,10 +8,10 @@ La aplicación reúne contenidos de oración y formación en una experiencia ins
 
 ## Estado de la versión
 
-- **Versión de la aplicación:** 1.9.5 (fuente: `js/config/appConfig.js`).
+- **Versión de la aplicación:** 1.9.6 (fuente: `js/config/appConfig.js`).
 - **Novenas disponibles:** 121.
-- **Service Worker:** caché `amigos-del-cielo-v508`.
-- **Estado de desarrollo:** etapa 1.9.5 integrada en `main`; mantenimiento correctivo y mejoras futuras se gestionan mediante PR.
+- **Service Worker:** caché `amigos-del-cielo-v509`.
+- **Estado de desarrollo:** etapa 1.9.6 preparada para publicación; mantenimiento correctivo y mejoras futuras se gestionan mediante PR.
 - **Plataforma:** GitHub Pages.
 - **Idioma principal:** español.
 - **Licencia del código:** MIT (`LICENSE`). Los textos, imágenes y otros recursos pueden tener condiciones propias; la licencia del código no los convierte automáticamente en contenido abierto.
@@ -85,7 +85,7 @@ Las oraciones comunes se centralizan en `data/oraciones.json` y se resuelven med
 
 ## Funcionamiento PWA y caché
 
-`service-worker.js` administra el App Shell y los recursos offline. La caché vigente es `amigos-del-cielo-v508`.
+`service-worker.js` administra el App Shell y los recursos offline. La caché vigente es `amigos-del-cielo-v509`.
 
 La estrategia combina:
 - recursos principales precargados;
