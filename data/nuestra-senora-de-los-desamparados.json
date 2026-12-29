@@ -201,7 +201,10 @@
       "day": 7,
       "theme": "Servicio",
       "title": "Poner la fe en obras",
-      "life": "El 8 de noviembre de 1982, san Juan Pablo II se encontró con personas mayores en el Santuario de la Virgen de los Desamparados y pidió respeto, estima y acompañamiento para ellas.",
+      "life": {
+        "title": "Conozcamos su historia",
+        "text": "El 8 de noviembre de 1982, san Juan Pablo II se encontró con personas mayores en el Santuario de la Virgen de los Desamparados y pidió respeto, estima y acompañamiento para ellas."
+      },
       "learning": {
         "title": "¿Qué podemos aprender?",
         "text": "La fe se verifica en obras de justicia y misericordia."
