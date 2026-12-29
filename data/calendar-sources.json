@@ -806,6 +806,119 @@
       ],
       "status": "verified",
       "notes": "El portal municipal registra el 8 de septiembre entre las festividades tradicionales y recoge la referencia de la crónica de 1651. Se registra como celebración devocional local, sin asignar rango litúrgico."
+    },
+    {
+      "id": "cea-lujan-solemnity-2025",
+      "title": "Solemnidad litúrgica de Nuestra Señora de Luján, Patrona de Argentina",
+      "publisher": "Conferencia Episcopal Argentina",
+      "authorityType": "episcopal-conference",
+      "scope": {
+        "type": "national",
+        "jurisdiction": "Iglesia católica en Argentina",
+        "countryCode": "AR"
+      },
+      "url": "https://episcopado.org/ver/2873",
+      "language": "es",
+      "publishedAt": "2021-05-03",
+      "accessedAt": "2026-12-29",
+      "evidenceType": "liturgical-calendar",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "liturgical-rank"
+      ],
+      "status": "verified",
+      "notes": "La Conferencia Episcopal Argentina identifica expresamente el 8 de mayo como solemnidad de la Patrona de Argentina. El rango se limita al calendario propio argentino."
+    },
+    {
+      "id": "cev-coromoto-solemnity-2022-2023",
+      "title": "Calendario litúrgico-pastoral 2022–2023: Solemnidad de Nuestra Señora de Coromoto",
+      "publisher": "Conferencia Episcopal Venezolana",
+      "authorityType": "episcopal-conference",
+      "scope": {
+        "type": "national",
+        "jurisdiction": "Iglesia católica en Venezuela",
+        "countryCode": "VE"
+      },
+      "url": "https://conferenciaepiscopalvenezolana.com/wp-content/uploads/2023/01/Calendario-liturgico-pastoral-2022-2023-version-1.pdf#page=172",
+      "language": "es",
+      "publishedAt": "2023-01-01",
+      "accessedAt": "2026-12-29",
+      "evidenceType": "liturgical-calendar",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "liturgical-rank"
+      ],
+      "status": "verified",
+      "notes": "El calendario de la Conferencia Episcopal Venezolana señala el 11 de septiembre como solemnidad de Nuestra Señora de Coromoto, Patrona de Venezuela; prescribe misa y Liturgia de las Horas de la solemnidad."
+    },
+    {
+      "id": "conalith-suyapa-solemnity-2019",
+      "title": "Calendario Litúrgico 2019 de Honduras: Solemnidad de Nuestra Señora de Suyapa, 3 de febrero",
+      "publisher": "Comisión Nacional de Liturgia de Honduras (CONALITH), reproducido en Misal de Nuestra Señora de Suyapa",
+      "authorityType": "national-liturgical-commission",
+      "scope": {
+        "type": "national",
+        "jurisdiction": "Iglesia católica en Honduras",
+        "countryCode": "HN"
+      },
+      "url": "https://suyapamedios.hn/wp-content/uploads/2022/02/Misal-Nuestra-Se%C3%B1ora-de-Suyapa.pdf#page=9",
+      "language": "es",
+      "accessedAt": "2026-12-29",
+      "evidenceType": "liturgical-calendar",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "liturgical-rank"
+      ],
+      "status": "verified",
+      "notes": "El misal cita expresamente el Calendario Litúrgico 2019 de CONALITH: el 3 de febrero se celebra la Solemnidad de Nuestra Señora de Suyapa, Patrona de Honduras, con misa y oficio propios."
+    },
+    {
+      "id": "cecosta-angeles-solemnity-2023",
+      "title": "Fiestas nacionales en honor a Nuestra Señora de los Ángeles",
+      "publisher": "Conferencia Episcopal de Costa Rica",
+      "authorityType": "episcopal-conference",
+      "scope": {
+        "type": "national",
+        "jurisdiction": "Iglesia católica en Costa Rica",
+        "countryCode": "CR"
+      },
+      "url": "https://www.iglesiacr.org/fiestas-nacionales-en-honor-a-nuestra-senora-de-los-angeles/",
+      "language": "es",
+      "publishedAt": "2023-07-14",
+      "accessedAt": "2026-12-29",
+      "evidenceType": "official-publication",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "liturgical-rank"
+      ],
+      "status": "verified",
+      "notes": "La Conferencia Episcopal de Costa Rica denomina expresamente Solemnidad a la celebración del 2 de agosto de Nuestra Señora de los Ángeles, Patrona de Costa Rica."
+    },
+    {
+      "id": "ceu-treinta-y-tres-solemnity-1992",
+      "title": "Liturgia de las Horas: Purísima Virgen de los Treinta y Tres, 8 de noviembre",
+      "publisher": "Conferencia Episcopal del Uruguay — Departamento de Liturgia",
+      "authorityType": "episcopal-conference",
+      "scope": {
+        "type": "national",
+        "jurisdiction": "Iglesia católica en Uruguay",
+        "countryCode": "UY"
+      },
+      "url": "https://iglesiacatolica.org.uy/wp-content/uploads/2021/11/LITURGIA-DE-LAS-HORAS-virgen-de-los-33.pdf#page=1",
+      "language": "es",
+      "accessedAt": "2026-12-29",
+      "evidenceType": "liturgical-calendar",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "liturgical-rank"
+      ],
+      "status": "verified",
+      "notes": "El texto oficial de Liturgia de las Horas señala que la Virgen de los Treinta y Tres, Patrona principal del Uruguay, se celebra el 8 de noviembre como Solemnidad; fue aprobado por el Consejo Permanente de la CEU en 1992."
     }
   ],
   "notes": "Fuentes piloto incorporadas por evidencia documental. 'verified' significa que el documento y los atributos indicados se han comprobado; no significa que todos los usos o ámbitos de una fecha estén automáticamente aprobados."
