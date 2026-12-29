@@ -56,7 +56,7 @@ self.addEventListener("message", event => {
 ========================================== */
 
 const CACHE_PREFIX = "amigos-del-cielo-";
-const CACHE_NAME = "amigos-del-cielo-v499";
+const CACHE_NAME = "amigos-del-cielo-v500";
 const MAX_RUNTIME_IMAGE_CACHE_ENTRIES = 160;
 let runtimeImageCacheWriteQueue = Promise.resolve();
 
