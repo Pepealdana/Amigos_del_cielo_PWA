@@ -36,5 +36,5 @@ test("Service Worker precarga el contenido de la novena del Santo Niño de Atoch
     expect(response.ok()).toBeTruthy();
     const source = await response.text();
     expect(source).toContain('"./data/santo-nino-de-atocha.json"');
-    expect(source).toContain('amigos-del-cielo-v505');
+    expect(source).toContain('amigos-del-cielo-v506');
 });
