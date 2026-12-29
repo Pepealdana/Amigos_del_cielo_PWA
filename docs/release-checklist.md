@@ -16,6 +16,7 @@ La aplicación se documenta actualmente como versión **1.9.5**, con **121 noven
 - [ ] Se verifican actualización, persistencia y funcionamiento offline en una instalación existente.
 - [ ] Se comprueba la URL publicada y se completa una prueba en dispositivo físico.
 - [ ] Se revisan las licencias y la procedencia de textos, imágenes y recursos.
+- [ ] Se completa `docs/asset-licensing-audit.csv` para las 124 imágenes y se documentan licencias/atribuciones verificables.
 
 ## Antes de abrir un Pull Request
 
