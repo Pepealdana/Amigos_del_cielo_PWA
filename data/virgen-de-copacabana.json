@@ -5,11 +5,11 @@
   "subtitle": "Patrona de Bolivia y Madre del pueblo boliviano",
   "image": "assets/images/santos/virgen_de_copacabana.webp",
   "feast": {
-    "day": 5,
-    "month": 8,
-    "text": "5 de agosto",
+    "day": 2,
+    "month": 2,
+    "text": "2 de febrero",
     "movable": false,
-    "note": "La fiesta de Nuestra Señora de Copacabana se celebra el 5 de agosto; es reconocida como Madre y Patrona de Bolivia."
+    "note": "El Calendario Litúrgico Propio de Bolivia, aprobado por la Congregación para el Culto Divino, registra el 2 de febrero como Fiesta de Nuestra Señora de Copacabana, unida a la Presentación del Señor. El 5 de agosto se conserva como celebración devocional local, sin rango litúrgico propio."
   },
   "liturgicalRank": "Fiesta",
   "quote": null,
@@ -289,8 +289,38 @@
     "San Juan Pablo II, Radiomensaje al pueblo boliviano, 14 de mayo de 1988.",
     "San Pablo VI, Carta apostólica Maria, Mater, 4 de noviembre de 1968.",
     "Francisco, Palabras con ocasión de la entrega de dos condecoraciones a la Virgen de Copacabana, 10 de julio de 2015.",
-    "Vatican News, Comunidad boliviana celebra Virgen de Copacabana en Roma, 4 de febrero de 2019."
+    "Vatican News, Comunidad boliviana celebra Virgen de Copacabana en Roma, 4 de febrero de 2019.",
+    {
+      "title": "Calendario Litúrgico Propio de Bolivia: Nuestra Señora de Copacabana, Fiesta del 2 de febrero",
+      "organization": "Conferencia Episcopal Boliviana — aprobado por la Congregación para el Culto Divino",
+      "url": "https://evangelizacion.ceb.bo/wp-content/uploads/2019/12/CALENDARIO-LITURGICO-2019-FILM.pdf#page=10",
+      "type": "official"
+    }
   ],
   "status": "published",
-  "category": "María"
+  "category": "María",
+  "calendarEvents": [
+    {
+      "id": "copacabana-august-5-local-devotion",
+      "type": "devotional",
+      "label": "Celebración devocional de Nuestra Señora de Copacabana",
+      "dateRule": {
+        "type": "fixed",
+        "day": 5,
+        "month": 8
+      },
+      "scope": {
+        "type": "local",
+        "country": "BO",
+        "region": "Santuario de Copacabana, La Paz",
+        "authority": "Iglesia católica en Bolivia"
+      },
+      "rank": null,
+      "sourceIds": [
+        "ceb-bolivia-copacabana-august-5-devotional-2024"
+      ],
+      "displayInCalendar": true,
+      "schedulesNovena": false
+    }
+  ]
 }
