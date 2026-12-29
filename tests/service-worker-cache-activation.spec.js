@@ -80,7 +80,7 @@ test("la activación migra imágenes y JSON offline sin reemplazar catálogos nu
         { request: imageRequest, response: imageResponse },
         { request: jsonRequest, response: jsonResponse }
     ]);
-    expect(deleted).toEqual(["amigos-del-cielo-v483", "amigos-del-cielo-v487", "amigos-del-cielo-v488", "amigos-del-cielo-v489", "amigos-del-cielo-v490", "amigos-del-cielo-v498", "amigos-del-cielo-v499"]);
+    expect(deleted).toEqual(["amigos-del-cielo-v483", "amigos-del-cielo-v487", "amigos-del-cielo-v488", "amigos-del-cielo-v489", "amigos-del-cielo-v490", "amigos-del-cielo-v498", "amigos-del-cielo-v499", "amigos-del-cielo-v501"]);
     expect(claimed).toBe(true);
 });
 
@@ -621,7 +621,7 @@ test("la activación conserva cachés anteriores si falla la migración", async 
     const caches = {
         async keys() { return ["amigos-del-cielo-v485", "amigos-del-cielo-v488", "amigos-del-cielo-v489", "amigos-del-cielo-v490", "amigos-del-cielo-v499", "amigos-del-cielo-v501"]; },
         async open(name) {
-            return name === "amigos-del-cielo-v501" ? currentCache : previousCache;
+            return name === "amigos-del-cielo-v502" ? currentCache : previousCache;
         },
         async delete(name) { deleted.push(name); return true; }
     };
@@ -662,7 +662,7 @@ test("un fallo al eliminar una caché anterior no bloquea la activación", async
     let activation;
     listeners.activate({ waitUntil(promise) { activation = promise; } });
     await activation;
-    expect(deleted).toEqual(["amigos-del-cielo-v485", "amigos-del-cielo-v488", "amigos-del-cielo-v489", "amigos-del-cielo-v490", "amigos-del-cielo-v499"]);
+    expect(deleted).toEqual(["amigos-del-cielo-v485", "amigos-del-cielo-v488", "amigos-del-cielo-v489", "amigos-del-cielo-v490", "amigos-del-cielo-v499", "amigos-del-cielo-v501"]);
     expect(claimed).toBe(true);
 });
 
