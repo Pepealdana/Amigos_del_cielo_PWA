@@ -2,12 +2,16 @@
 
 ## Alcance
 
-El catálogo actual contiene 119 registros publicados. Esta intervención comprende las novenas estándar, excluyendo expresamente:
+El catálogo vigente contiene **121 contenidos publicados**: 68 Santos, 9 Beatos, 35 advocaciones marianas y 9 devociones. El universo de novenas estándar de esta auditoría comprende **119 registros**; se excluyen dos estructuras especiales:
 
 - **Divina Misericordia:** conservar literalmente el texto y la secuencia del Diario de Santa Faustina. No aplicar reescritura, normalización ni ampliación editorial.
-- **Novena de Navidad / Aguinaldos:** se incorporará como contenido tradicional colombiano independiente, con su orden y oraciones propias; no se someterá al esquema estándar de nueve días.
+- **Novena de Navidad / Aguinaldos:** contenido tradicional colombiano independiente, con su orden y oraciones propias; no se somete al esquema estándar.
 
 El universo de revisión estándar se calcula desde los catálogos maestros publicados, no desde una cifra codificada manualmente. El resultado del auditor debe indicar cuántos registros elegibles encontró y qué archivos pudo analizar.
+
+## Línea base del diagnóstico automático
+
+La ejecución del 29 de diciembre de 2026 encontró 119 novenas estándar analizables, sin errores de catálogo ni archivos bloqueados. Detectó 13 casos de repetición exacta en `life.text`, concentrados en advocaciones marianas. Además, registró 2.419 campos con menos de 35 palabras. **La longitud se trata como señal para lectura, no como error ni criterio de aprobación**: una oración breve puede ser válida. Las 13 repeticiones requieren cotejo editorial; no se reescriben automáticamente. El diagnóstico automático no certifica fuentes ni fidelidad doctrinal.
 
 ## Secuencia diaria objetivo
 
@@ -40,7 +44,7 @@ No se debe inventar una oración tradicional ni atribuirla a una fuente sin evid
 ## Niveles de estado
 
 - **Inventariada:** archivo localizado y asociado a un registro publicado.
-- **Diagnóstico estructural:** el auditor automático ha comprobado estructura, campos, numeración, repeticiones exactas y longitudes orientativas.
+- **Diagnóstico estructural:** el auditor automático ha comprobado archivos, campos, numeración y estructura; las repeticiones se informan como señales editoriales independientes.
 - **Intervención editorial:** se han corregido los hallazgos de contenido y secuencia.
 - **Verificación de fuentes:** las afirmaciones y citas tienen respaldo comprobable.
 - **Validación funcional:** pruebas de la experiencia de oración superadas.
