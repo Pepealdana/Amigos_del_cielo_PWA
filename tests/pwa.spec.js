@@ -112,7 +112,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         const navigationStylesheet = "css/32-navegacion-inferior-editorial.css?v=1";
         expect(styles.some(style => style.endsWith("/" + navigationStylesheet))).toBe(true);
         expect(serviceWorker).toContain('"./' + navigationStylesheet + '"');
-        const statusStylesheet = "css/39-pwa-status.css?v=1";
+        const statusStylesheet = "css/39-pwa-status.css?v=2";
         expect(styles.some(style => style.endsWith("/" + statusStylesheet))).toBe(true);
         expect(serviceWorker).toContain('"./' + statusStylesheet + '"');
         const readingStylesheet = "css/09-experiencia-oracion.css?v=8";
@@ -123,7 +123,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         expect(serviceWorker).toContain('"./' + libraryStylesheet + '"');
         expect(serviceWorker).toContain("./css/36-inspiracion-pulido-final.css?v=2");
         expect(serviceWorker).toContain("./css/37-accesibilidad-wcag.css?v=12");
-        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v506";');
+        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v507";');
         expect(serviceWorker).toContain('const CACHE_PREFIX = "amigos-del-cielo-";');
         expect(serviceWorker).toContain(".filter(");
         expect(serviceWorker).toContain("key.startsWith(CACHE_PREFIX) && key !== CACHE_NAME");
@@ -408,7 +408,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
             page.evaluate(() => fetch("./service-worker.js").then(response => response.text())),
             page.evaluate(() => fetch("./js/app.js").then(response => response.text()))
         ]);
-        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v506";');
+        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v507";');
         expect(serviceWorker).not.toContain('.then(() => self.skipWaiting())');
         expect(app).toContain('document.addEventListener("visibilitychange"');
         expect(app).toContain('window.addEventListener("pageshow"');
