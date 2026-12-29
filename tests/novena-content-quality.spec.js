@@ -117,5 +117,5 @@ test("Aguinaldos usa la imagen de Navidad y un flujo de oración compacto", asyn
 
     expect(html).toContain("Estrofa 1");
     expect(html).toContain("Estrofa 12");
-    expect((html.match(/<h3 class="prayer-title">\\s*Coro\\s*<\\/h3>/g) || []).length).toBe(13);
+    expect((html.match(/<h3 class="prayer-title">\s*Coro\s*<\/h3>/g) || []).length).toBe(13);
 });
