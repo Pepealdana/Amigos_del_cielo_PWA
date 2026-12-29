@@ -818,8 +818,7 @@
         "text": "8 de diciembre",
         "day": 8,
         "month": 12,
-        "movable": false,
-        "liturgicalRank": "Solemnidad"
+        "movable": false
       },
       "prayerStructure": {
         "type": "standard-novena",
@@ -1290,7 +1289,8 @@
         "day": 8,
         "month": 9,
         "movable": false,
-        "liturgicalRank": "Solemnidad"
+        "liturgicalRank": "Fiesta",
+        "note": "Celebración propia vinculada al patronazgo principal de la antigua Diócesis de Guayana y del Oriente venezolano; la Conferencia Episcopal Venezolana documenta que la Sagrada Congregación de Ritos fijó su fiesta el 8 de septiembre de 1921. El rango se limita a ese ámbito eclesial y no es universal."
       },
       "prayerStructure": {
         "type": "standard-novena",
@@ -1367,8 +1367,7 @@
         "text": "15 de agosto",
         "day": 15,
         "month": 8,
-        "movable": false,
-        "liturgicalRank": "Solemnidad"
+        "movable": false
       },
       "prayerStructure": {
         "type": "standard-novena",
