@@ -20,7 +20,8 @@ test.describe("Restauración de preferencias desde respaldos parciales", () => {
             tema: "oscuro",
             tamanoTexto: "normal",
             idioma: "es",
-            region: "CO"
+            region: "CO",
+            recordatorios: { habilitados: false, hora: "19:00" }
         });
     });
 
