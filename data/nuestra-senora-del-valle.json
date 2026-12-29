@@ -9,10 +9,9 @@
     "month": 9,
     "text": "8 de septiembre",
     "movable": false,
-    "note": "El 8 de septiembre es la fecha fijada en 1921 para la celebración de Nuestra Señora del Valle como Patrona principal de la antigua Diócesis de Guayana, cuyo territorio comprendía el Oriente venezolano. La Conferencia Episcopal Venezolana confirma que el decreto fijó su fiesta y le concedió los privilegios litúrgicos propios de los patronos principales; se registra como Fiesta en ese ámbito, no como solemnidad universal.",
+    "note": "Fiesta propia fijada el 8 de septiembre por decreto de la Sagrada Congregación de Ritos de 1921 para Nuestra Señora del Valle, Patrona de la antigua Diócesis de Guayana; el ámbito corresponde al Oriente venezolano y no es universal.",
     "liturgicalRank": "Fiesta"
   },
-  "liturgicalRank": "Fiesta",
   "quote": null,
   "patronages": [
     "Oriente de Venezuela",
@@ -280,7 +279,7 @@
     "language": "es",
     "author": "Amigos del Cielo",
     "license": "CC BY-NC-SA 4.0",
-    "updated": "2026-12-25",
+    "updated": "2026-12-29",
     "editorialReview": "Lote 88-97: diferenciación de aprendizaje y acción diaria",
     "editorialUpdated": "2026-12-25"
   },
@@ -311,5 +310,29 @@
     }
   ],
   "status": "published",
-  "category": "María"
+  "category": "María",
+  "calendarEvents": [
+    {
+      "id": "valle-oriente-venezuela-feast-sep-8",
+      "type": "liturgical",
+      "label": "Fiesta de Nuestra Señora del Valle, Patrona del Oriente venezolano",
+      "dateRule": {
+        "type": "fixed",
+        "day": 8,
+        "month": 9
+      },
+      "scope": {
+        "type": "particular",
+        "country": "VE",
+        "region": "Oriente venezolano, territorio de la antigua Diócesis de Guayana",
+        "authority": "Obispos del Oriente venezolano y Conferencia Episcopal Venezolana"
+      },
+      "rank": "Fiesta",
+      "sourceIds": [
+        "valle-cev-decree-feast-1921"
+      ],
+      "displayInCalendar": true,
+      "schedulesNovena": true
+    }
+  ]
 }
