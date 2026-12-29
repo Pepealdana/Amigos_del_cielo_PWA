@@ -527,7 +527,31 @@
           "ave-maria",
           "gloria"
         ]
-      }
+      },
+      "calendarEvents": [
+        {
+          "id": "caridad-cuba-september-8",
+          "type": "liturgical",
+          "label": "Nuestra Señora de la Caridad — Solemnidad en Cuba",
+          "dateRule": {
+            "type": "fixed",
+            "day": 8,
+            "month": 9
+          },
+          "scope": {
+            "type": "particular",
+            "country": "CU",
+            "region": "Cuba",
+            "authority": "Conferencia de Obispos Católicos de Cuba"
+          },
+          "rank": "Solemnidad",
+          "sourceIds": [
+            "obispado-santa-clara-caridad-solemnity-2026"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": true
+        }
+      ]
     },
     {
       "id": "virgen-de-el-quinche",
@@ -709,7 +733,31 @@
           "ave-maria",
           "gloria"
         ]
-      }
+      },
+      "calendarEvents": [
+        {
+          "id": "altagracia-dominican-republic-january-21",
+          "type": "liturgical",
+          "label": "Nuestra Señora de la Altagracia — Solemnidad en República Dominicana",
+          "dateRule": {
+            "type": "fixed",
+            "day": 21,
+            "month": 1
+          },
+          "scope": {
+            "type": "particular",
+            "country": "DO",
+            "region": "República Dominicana",
+            "authority": "Conferencia del Episcopado Dominicano"
+          },
+          "rank": "Solemnidad",
+          "sourceIds": [
+            "vatican-news-altagracia-feast-of-church-1927"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": true
+        }
+      ]
     },
     {
       "id": "virgen-de-copacabana",
@@ -748,7 +796,31 @@
           "ave-maria",
           "gloria"
         ]
-      }
+      },
+      "calendarEvents": [
+        {
+          "id": "copacabana-bolivia-february-2",
+          "type": "liturgical",
+          "label": "Nuestra Señora de Copacabana — Fiesta en Bolivia",
+          "dateRule": {
+            "type": "fixed",
+            "day": 2,
+            "month": 2
+          },
+          "scope": {
+            "type": "particular",
+            "country": "BO",
+            "region": "Bolivia",
+            "authority": "Conferencia Episcopal Boliviana — Calendario Litúrgico Propio"
+          },
+          "rank": "Fiesta",
+          "sourceIds": [
+            "ceb-copacabana-calendar-2019"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": true
+        }
+      ]
     },
     {
       "id": "santa-maria-la-antigua",
@@ -1131,7 +1203,31 @@
           "ave-maria",
           "gloria"
         ]
-      }
+      },
+      "calendarEvents": [
+        {
+          "id": "pilar-spain-october-12",
+          "type": "liturgical",
+          "label": "Bienaventurada Virgen María del Pilar — Fiesta en España",
+          "dateRule": {
+            "type": "fixed",
+            "day": 12,
+            "month": 10
+          },
+          "scope": {
+            "type": "particular",
+            "country": "ES",
+            "region": "España",
+            "authority": "Conferencia Episcopal Española"
+          },
+          "rank": "Fiesta",
+          "sourceIds": [
+            "cee-pilar-calendar-2026"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": true
+        }
+      ]
     },
     {
       "id": "nuestra-senora-de-la-almudena",
