@@ -186,220 +186,43 @@ body[data-theme="dark"] #view button.btn-accent[data-action="draw-patron"] {
 }
 
 
-/* Auditoría final: contraste AA para chips de categoría y ayuda de búsqueda. */
+/* Correcciones consolidadas WCAG AA para catálogo, novenas e Inspiración. */
 #view .catalog-section-chip.active {
-  color: #ffffff !important;
-  background-color: #45678c !important;
-}
-#view .catalog-search-hint {
-  color: #626262 !important;
-}
-
-html.dark-preload #view .catalog-search-hint,
-html[data-theme="oscuro"] #view .catalog-search-hint,
-html[data-theme="dark"] #view .catalog-search-hint,
-body.dark #view .catalog-search-hint,
-body[data-theme="dark"] #view .catalog-search-hint {
-  color: #b2c4d3 !important;
-}
-
-
-/* Selectores con la misma especificidad que las reglas base de catálogo. */
-#view .catalog-page .catalog-search-hint {
-  color: #626262 !important;
-}
-html.dark-preload #view .catalog-page .catalog-search-hint,
-html[data-theme="oscuro"] #view .catalog-page .catalog-search-hint,
-html[data-theme="dark"] #view .catalog-page .catalog-search-hint,
-body.dark #view .catalog-page .catalog-search-hint,
-body[data-theme="dark"] #view .catalog-page .catalog-search-hint {
-  color: #b2c4d3 !important;
-}
-
-/* La referencia bíblica hereda reglas de .novena-page más específicas. */
-#view .novena-page blockquote.saint-quote > footer {
-  color: #595959 !important;
-}
-html.dark-preload #view .novena-page blockquote.saint-quote > footer,
-html[data-theme="oscuro"] #view .novena-page blockquote.saint-quote > footer,
-html[data-theme="dark"] #view .novena-page blockquote.saint-quote > footer,
-body.dark #view .novena-page blockquote.saint-quote > footer,
-body[data-theme="dark"] #view .novena-page blockquote.saint-quote > footer {
-  color: #b2c4d3 !important;
-}
-
-/* Metadatos de próximas celebraciones: selectores directos de los spans reales. */
-#view .library-upcoming-start,
-#view .library-upcoming-feast {
-  color: #465b70 !important;
-}
-html.dark-preload #view .library-upcoming-start,
-html.dark-preload #view .library-upcoming-feast,
-html[data-theme="oscuro"] #view .library-upcoming-start,
-html[data-theme="oscuro"] #view .library-upcoming-feast,
-html[data-theme="dark"] #view .library-upcoming-start,
-html[data-theme="dark"] #view .library-upcoming-feast,
-body.dark #view .library-upcoming-start,
-body.dark #view .library-upcoming-feast,
-body[data-theme="dark"] #view .library-upcoming-start,
-body[data-theme="dark"] #view .library-upcoming-feast {
-  color: #d4e0ec !important;
-}
-
-
-/* Ajustes WCAG AA: selectores con prioridad suficiente sobre los estilos base. */
-#view .catalog-page .catalog-search-hint {
-  color: #626262 !important;
-}
-#view .novena-page blockquote.saint-quote > footer {
-  color: #666666 !important;
-}
-html.dark-preload #view .catalog-page .catalog-search-hint,
-html[data-theme="oscuro"] #view .catalog-page .catalog-search-hint,
-html[data-theme="dark"] #view .catalog-page .catalog-search-hint,
-body.dark #view .catalog-page .catalog-search-hint,
-body[data-theme="dark"] #view .catalog-page .catalog-search-hint,
-html.dark-preload #view .novena-page blockquote.saint-quote > footer,
-html[data-theme="oscuro"] #view .novena-page blockquote.saint-quote > footer,
-html[data-theme="dark"] #view .novena-page blockquote.saint-quote > footer,
-body.dark #view .novena-page blockquote.saint-quote > footer,
-body[data-theme="dark"] #view .novena-page blockquote.saint-quote > footer {
-  color: #b2c4d3 !important;
-}
-
-
-/* Selectores finales de contraste: los componentes también aparecen sin .catalog-page. */
-#view .catalog-search-hint {
-  color: #595959 !important;
-}
-body.dark #view .catalog-search-hint,
-html.dark-preload #view .catalog-search-hint,
-html[data-theme="oscuro"] #view .catalog-search-hint,
-html[data-theme="dark"] #view .catalog-search-hint {
-  color: #d0dce7 !important;
-}
-#view blockquote.saint-quote > footer {
-  color: #595959 !important;
-}
-body.dark #view blockquote.saint-quote > footer,
-html.dark-preload #view blockquote.saint-quote > footer,
-html[data-theme="oscuro"] #view blockquote.saint-quote > footer,
-html[data-theme="dark"] #view blockquote.saint-quote > footer {
-  color: #d0dce7 !important;
-}
-
-
-/* Refuerzo final: contraste AA en botones de acción y referencias de cita.
-   Se conserva el azul de la identidad y se evita heredar grises de componentes. */
-#view button.btn.btn-secondary[data-action="open-novena"] {
-  color: #172f47 !important;
-}
-#view blockquote.saint-quote {
-  color: #595959 !important;
-}
-#view blockquote.saint-quote > footer {
-  color: #595959 !important;
-}
-
-
-/* Corrección E2E 2026-12-29: contraste real del catálogo en ambos temas.
-   Se usa un fondo azul explícito en la ayuda para que el texto no dependa
-   del fondo transparente del contenedor ni de variables heredadas. */
-#view .catalog-section-chip.active,
-body.dark #view .catalog-section-chip.active {
   color: #ffffff !important;
   background-color: #45678c !important;
   border-color: #45678c !important;
 }
-
 #view .catalog-search-hint {
   color: #595959 !important;
   background-color: #f5f5f5 !important;
   border-radius: 6px;
   padding: .2rem .35rem;
 }
-
-body.dark #view .catalog-search-hint,
-html.dark-preload #view .catalog-search-hint,
-html[data-theme="oscuro"] #view .catalog-search-hint,
-html[data-theme="dark"] #view .catalog-search-hint {
+:where(html.dark-preload, html[data-theme="oscuro"], html[data-theme="dark"], body.dark, body[data-theme="dark"]) #view .catalog-search-hint {
   color: #dce9f5 !important;
   background-color: #1b2937 !important;
 }
 
-
-/* Correcciones E2E 2026-12-29: contraste en Inspiración, explorador,
-   cita bíblica y tarjetas de próximas celebraciones. */
-#view .camino-page button.btn.btn-accent[data-action="draw-patron"] {
-  color: #302510 !important;
-}
-#view button[data-action="library-explorer-mode"] {
-  color: #40566c !important;
-}
+/* Referencias bíblicas: texto y atribución legibles en ambos temas. */
 #view blockquote.saint-quote,
-#view blockquote.saint-quote > footer {
-  color: #595959 !important;
-}
-#view .library-new article.library-upcoming-item .library-upcoming-copy,
-#view .library-new article.library-upcoming-item .library-upcoming-copy strong,
-#view .library-new article.library-upcoming-item .library-upcoming-copy .library-card-label,
-#view .library-new article.library-upcoming-item .library-upcoming-copy .library-upcoming-start,
-#view .library-new article.library-upcoming-item .library-upcoming-copy .library-upcoming-feast,
-#view .library-new article.library-upcoming-item button.library-upcoming-button {
-  color: #40566c !important;
-}
-html.dark-preload #view button[data-action="library-explorer-mode"],
-html[data-theme="oscuro"] #view button[data-action="library-explorer-mode"],
-html[data-theme="dark"] #view button[data-action="library-explorer-mode"],
-body.dark #view button[data-action="library-explorer-mode"],
-body[data-theme="dark"] #view button[data-action="library-explorer-mode"],
-html.dark-preload #view .library-new article.library-upcoming-item .library-upcoming-copy,
-html.dark-preload #view .library-new article.library-upcoming-item .library-upcoming-copy strong,
-html.dark-preload #view .library-new article.library-upcoming-item .library-upcoming-copy .library-card-label,
-html.dark-preload #view .library-new article.library-upcoming-item .library-upcoming-copy .library-upcoming-start,
-html.dark-preload #view .library-new article.library-upcoming-item .library-upcoming-copy .library-upcoming-feast,
-html.dark-preload #view .library-new article.library-upcoming-item button.library-upcoming-button,
-html[data-theme="oscuro"] #view .library-new article.library-upcoming-item .library-upcoming-copy,
-html[data-theme="oscuro"] #view .library-new article.library-upcoming-item .library-upcoming-copy strong,
-html[data-theme="oscuro"] #view .library-new article.library-upcoming-item .library-upcoming-copy .library-card-label,
-html[data-theme="oscuro"] #view .library-new article.library-upcoming-item .library-upcoming-copy .library-upcoming-start,
-html[data-theme="oscuro"] #view .library-new article.library-upcoming-item .library-upcoming-copy .library-upcoming-feast,
-html[data-theme="oscuro"] #view .library-new article.library-upcoming-item button.library-upcoming-button,
-html[data-theme="dark"] #view .library-new article.library-upcoming-item .library-upcoming-copy,
-html[data-theme="dark"] #view .library-new article.library-upcoming-item .library-upcoming-copy strong,
-html[data-theme="dark"] #view .library-new article.library-upcoming-item .library-upcoming-copy .library-card-label,
-html[data-theme="dark"] #view .library-new article.library-upcoming-item .library-upcoming-copy .library-upcoming-start,
-html[data-theme="dark"] #view .library-new article.library-upcoming-item .library-upcoming-copy .library-upcoming-feast,
-html[data-theme="dark"] #view .library-new article.library-upcoming-item button.library-upcoming-button,
-body.dark #view .library-new article.library-upcoming-item .library-upcoming-copy,
-body.dark #view .library-new article.library-upcoming-item .library-upcoming-copy strong,
-body.dark #view .library-new article.library-upcoming-item .library-upcoming-copy .library-card-label,
-body.dark #view .library-new article.library-upcoming-item .library-upcoming-copy .library-upcoming-start,
-body.dark #view .library-new article.library-upcoming-item .library-upcoming-copy .library-upcoming-feast,
-body.dark #view .library-new article.library-upcoming-item button.library-upcoming-button {
-  color: #dce9f5 !important;
-}
-html.dark-preload #view .camino-page button.btn.btn-accent[data-action="draw-patron"],
-html[data-theme="oscuro"] #view .camino-page button.btn.btn-accent[data-action="draw-patron"],
-html[data-theme="dark"] #view .camino-page button.btn.btn-accent[data-action="draw-patron"],
-body.dark #view .camino-page button.btn.btn-accent[data-action="draw-patron"],
-body[data-theme="dark"] #view .camino-page button.btn.btn-accent[data-action="draw-patron"] {
-  color: #f4e7c8 !important;
-}
-
-
-/* E2E 2026-12-29: los componentes de Biblioteca y citas se montan
-   fuera de #view en algunas rutas. Estos selectores globales corrigen
-   el contraste efectivo sin modificar fondos ni la paleta azul. */
-button.btn.btn-accent[data-action="draw-patron"] {
-  color: #302510 !important;
-}
-button[data-action="library-explorer-mode"] {
-  color: #40566c !important;
-}
+#view blockquote.saint-quote > footer,
 blockquote.saint-quote,
 blockquote.saint-quote > footer {
   color: #595959 !important;
+}
+:where(html.dark-preload, html[data-theme="oscuro"], html[data-theme="dark"], body.dark, body[data-theme="dark"]) #view blockquote.saint-quote,
+:where(html.dark-preload, html[data-theme="oscuro"], html[data-theme="dark"], body.dark, body[data-theme="dark"]) #view blockquote.saint-quote > footer,
+:where(html.dark-preload, html[data-theme="oscuro"], html[data-theme="dark"], body.dark, body[data-theme="dark"]) blockquote.saint-quote,
+:where(html.dark-preload, html[data-theme="oscuro"], html[data-theme="dark"], body.dark, body[data-theme="dark"]) blockquote.saint-quote > footer {
+  color: #dce9f5 !important;
+}
+
+/* Acciones de Biblioteca y metadatos de próximas celebraciones. */
+#view button.btn.btn-secondary[data-action="open-novena"] {
+  color: #172f47 !important;
+}
+button[data-action="library-explorer-mode"] {
+  color: #40566c !important;
 }
 .library-upcoming-copy,
 .library-upcoming-copy strong,
@@ -409,101 +232,20 @@ blockquote.saint-quote > footer {
 button.library-upcoming-button {
   color: #40566c !important;
 }
-html.dark-preload button.btn.btn-accent[data-action="draw-patron"],
-html[data-theme="oscuro"] button.btn.btn-accent[data-action="draw-patron"],
-html[data-theme="dark"] button.btn.btn-accent[data-action="draw-patron"],
-body.dark button.btn.btn-accent[data-action="draw-patron"],
-body[data-theme="dark"] button.btn.btn-accent[data-action="draw-patron"] {
+:where(html.dark-preload, html[data-theme="oscuro"], html[data-theme="dark"], body.dark, body[data-theme="dark"]) button[data-action="library-explorer-mode"],
+:where(html.dark-preload, html[data-theme="oscuro"], html[data-theme="dark"], body.dark, body[data-theme="dark"]) .library-upcoming-copy,
+:where(html.dark-preload, html[data-theme="oscuro"], html[data-theme="dark"], body.dark, body[data-theme="dark"]) .library-upcoming-copy strong,
+:where(html.dark-preload, html[data-theme="oscuro"], html[data-theme="dark"], body.dark, body[data-theme="dark"]) .library-upcoming-copy .library-card-label,
+:where(html.dark-preload, html[data-theme="oscuro"], html[data-theme="dark"], body.dark, body[data-theme="dark"]) .library-upcoming-copy .library-upcoming-start,
+:where(html.dark-preload, html[data-theme="oscuro"], html[data-theme="dark"], body.dark, body[data-theme="dark"]) .library-upcoming-copy .library-upcoming-feast,
+:where(html.dark-preload, html[data-theme="oscuro"], html[data-theme="dark"], body.dark, body[data-theme="dark"]) button.library-upcoming-button {
+  color: #dce9f5 !important;
+}
+
+/* Acción dorada de Inspiración: mantiene la paleta establecida. */
+button.btn.btn-accent[data-action="draw-patron"] {
+  color: #302510 !important;
+}
+:where(html.dark-preload, html[data-theme="oscuro"], html[data-theme="dark"], body.dark, body[data-theme="dark"]) button.btn.btn-accent[data-action="draw-patron"] {
   color: #f4e7c8 !important;
-}
-html.dark-preload button[data-action="library-explorer-mode"],
-html[data-theme="oscuro"] button[data-action="library-explorer-mode"],
-html[data-theme="dark"] button[data-action="library-explorer-mode"],
-body.dark button[data-action="library-explorer-mode"],
-body[data-theme="dark"] button[data-action="library-explorer-mode"],
-html.dark-preload blockquote.saint-quote,
-html.dark-preload blockquote.saint-quote > footer,
-html[data-theme="oscuro"] blockquote.saint-quote,
-html[data-theme="oscuro"] blockquote.saint-quote > footer,
-html[data-theme="dark"] blockquote.saint-quote,
-html[data-theme="dark"] blockquote.saint-quote > footer,
-body.dark blockquote.saint-quote,
-body.dark blockquote.saint-quote > footer,
-body[data-theme="dark"] blockquote.saint-quote,
-body[data-theme="dark"] blockquote.saint-quote > footer,
-html.dark-preload .library-upcoming-copy,
-html.dark-preload .library-upcoming-copy strong,
-html.dark-preload .library-upcoming-copy .library-card-label,
-html.dark-preload .library-upcoming-copy .library-upcoming-start,
-html.dark-preload .library-upcoming-copy .library-upcoming-feast,
-html.dark-preload button.library-upcoming-button,
-html[data-theme="oscuro"] .library-upcoming-copy,
-html[data-theme="oscuro"] .library-upcoming-copy strong,
-html[data-theme="oscuro"] .library-upcoming-copy .library-card-label,
-html[data-theme="oscuro"] .library-upcoming-copy .library-upcoming-start,
-html[data-theme="oscuro"] .library-upcoming-copy .library-upcoming-feast,
-html[data-theme="oscuro"] button.library-upcoming-button,
-html[data-theme="dark"] .library-upcoming-copy,
-html[data-theme="dark"] .library-upcoming-copy strong,
-html[data-theme="dark"] .library-upcoming-copy .library-card-label,
-html[data-theme="dark"] .library-upcoming-copy .library-upcoming-start,
-html[data-theme="dark"] .library-upcoming-copy .library-upcoming-feast,
-html[data-theme="dark"] button.library-upcoming-button,
-body.dark .library-upcoming-copy,
-body.dark .library-upcoming-copy strong,
-body.dark .library-upcoming-copy .library-card-label,
-body.dark .library-upcoming-copy .library-upcoming-start,
-body.dark .library-upcoming-copy .library-upcoming-feast,
-body.dark button.library-upcoming-button,
-body[data-theme="dark"] .library-upcoming-copy,
-body[data-theme="dark"] .library-upcoming-copy strong,
-body[data-theme="dark"] .library-upcoming-copy .library-card-label,
-body[data-theme="dark"] .library-upcoming-copy .library-upcoming-start,
-body[data-theme="dark"] .library-upcoming-copy .library-upcoming-feast,
-body[data-theme="dark"] button.library-upcoming-button {
-  color: #dce9f5 !important;
-}
-
-
-/* WCAG AA: las tarjetas de próximas celebraciones también se renderizan
-   fuera de .library-new. Se aplican selectores directos al contenido real. */
-#view .library-upcoming-copy,
-#view .library-upcoming-copy strong,
-#view .library-upcoming-copy .library-card-label,
-#view .library-upcoming-copy .library-upcoming-start,
-#view .library-upcoming-copy .library-upcoming-feast,
-#view button.library-upcoming-button {
-  color: #40566c !important;
-}
-html.dark-preload #view .library-upcoming-copy,
-html.dark-preload #view .library-upcoming-copy strong,
-html.dark-preload #view .library-upcoming-copy .library-card-label,
-html.dark-preload #view .library-upcoming-copy .library-upcoming-start,
-html.dark-preload #view .library-upcoming-copy .library-upcoming-feast,
-html.dark-preload #view button.library-upcoming-button,
-html[data-theme="oscuro"] #view .library-upcoming-copy,
-html[data-theme="oscuro"] #view .library-upcoming-copy strong,
-html[data-theme="oscuro"] #view .library-upcoming-copy .library-card-label,
-html[data-theme="oscuro"] #view .library-upcoming-copy .library-upcoming-start,
-html[data-theme="oscuro"] #view .library-upcoming-copy .library-upcoming-feast,
-html[data-theme="oscuro"] #view button.library-upcoming-button,
-html[data-theme="dark"] #view .library-upcoming-copy,
-html[data-theme="dark"] #view .library-upcoming-copy strong,
-html[data-theme="dark"] #view .library-upcoming-copy .library-card-label,
-html[data-theme="dark"] #view .library-upcoming-copy .library-upcoming-start,
-html[data-theme="dark"] #view .library-upcoming-copy .library-upcoming-feast,
-html[data-theme="dark"] #view button.library-upcoming-button,
-body.dark #view .library-upcoming-copy,
-body.dark #view .library-upcoming-copy strong,
-body.dark #view .library-upcoming-copy .library-card-label,
-body.dark #view .library-upcoming-copy .library-upcoming-start,
-body.dark #view .library-upcoming-copy .library-upcoming-feast,
-body.dark #view button.library-upcoming-button,
-body[data-theme="dark"] #view .library-upcoming-copy,
-body[data-theme="dark"] #view .library-upcoming-copy strong,
-body[data-theme="dark"] #view .library-upcoming-copy .library-card-label,
-body[data-theme="dark"] #view .library-upcoming-copy .library-upcoming-start,
-body[data-theme="dark"] #view .library-upcoming-copy .library-upcoming-feast,
-body[data-theme="dark"] #view button.library-upcoming-button {
-  color: #dce9f5 !important;
 }
