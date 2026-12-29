@@ -9,7 +9,7 @@
     "month": 11,
     "text": "8 de noviembre",
     "movable": false,
-    "note": "La solemnidad de la Virgen de los Treinta y Tres se celebra el 8 de noviembre. La peregrinación nacional se realiza el segundo domingo de noviembre."
+    "note": "El 8 de noviembre se celebra la Solemnidad de la Purísima Virgen de los Treinta y Tres, Patrona principal del Uruguay. La Conferencia Episcopal del Uruguay aprobó sus textos litúrgicos en 1992; la peregrinación nacional se realiza el segundo domingo de noviembre."
   },
   "liturgicalRank": "Solemnidad",
   "quote": null,
@@ -286,7 +286,13 @@
     "San Juan XXIII, Carta Apostólica por la que se proclama a la Virgen de los Treinta y Tres Patrona del Uruguay, 1961.",
     "San Juan Pablo II, Homilía en el Santuario de la Virgen de los Treinta y Tres, Florida, 8 de mayo de 1988.",
     "San Juan Pablo II, Discurso a los obispos del Uruguay en visita ad limina, 1989.",
-    "Conferencia Episcopal del Uruguay, información sobre el Santuario Nacional de la Virgen de los Treinta y Tres."
+    "Conferencia Episcopal del Uruguay, información sobre el Santuario Nacional de la Virgen de los Treinta y Tres.",
+    {
+      "title": "Liturgia de las Horas: Purísima Virgen de los Treinta y Tres, solemnidad aprobada por el Consejo Permanente de la CEU en 1992",
+      "organization": "Conferencia Episcopal del Uruguay — Departamento de Liturgia",
+      "url": "https://iglesiacatolica.org.uy/wp-content/uploads/2021/11/LITURGIA-DE-LAS-HORAS-virgen-de-los-33.pdf#page=1",
+      "type": "official"
+    }
   ],
   "status": "published",
   "category": "María"
