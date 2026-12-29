@@ -40,19 +40,15 @@ function renderOracionesDelDia(novena, dia) {
             cantidad > 1 ? `Rezar ${cantidad} veces: ${titulo}` : titulo,
             comun(id)
         );
-        const gozos = [
-            ...(novena.gozos || []).slice(0, 1),
-            ...((novena.gozos || []).slice(1).flatMap(estrofa => [
-                estrofa,
-                novena.gozosRefrain || "¡Ven a nuestras almas! ¡Ven, no tardes tanto!"
-            ]))
-        ];
+        const gozos = Array.isArray(novena.gozos) ? novena.gozos : [];
+        const estrofas = gozos.slice(1);
+        const coro = novena.gozosRefrain || "¡Ven a nuestras almas! ¡Ven, no tardes tanto!";
         return `
             ${renderSenalDeLaCruz()}
-            ${renderOracion("Oración para todos los días", texto.daily || "")}
-            ${repetir("gloria", 3, "Gloria al Padre")}
             ${dia.rubric ? renderOracion("Indicación del día", dia.rubric) : ""}
             ${renderOracion(dia.title || "Consideración del día", dia.consideration || "")}
+            ${renderOracion("Oración para todos los días", texto.daily || "")}
+            ${repetir("gloria", 3, "Gloria al Padre")}
             ${renderOracion("Oración a la Santísima Virgen María", texto.mary || "")}
             ${repetir("ave-maria", 9, "Avemaría")}
             ${repetir("gloria", 3, "Gloria al Padre")}
@@ -62,9 +58,12 @@ function renderOracionesDelDia(novena, dia) {
             ${repetir("gloria", 1, "Gloria al Padre")}
             <section class="prayer novena-aguinaldos-gozos" aria-label="Gozos al Niño Jesús">
                 <h3>Gozos al Niño Jesús</h3>
-                ${gozos.map((estrofa, index) => renderOracion(
-                    index === 0 ? "Todos" : (index === 1 ? "Coro" : "Gozos"), estrofa
-                )).join("")}
+                ${gozos.length ? renderOracion("Todos", gozos[0]) : ""}
+                ${renderOracion("Coro", coro)}
+                ${estrofas.map((estrofa, index) => `
+                    ${renderOracion("Estrofa " + (index + 1), estrofa)}
+                    ${renderOracion("Coro", coro)}
+                `).join("")}
             </section>
             ${renderOracion("Oración al Niño Jesús", texto.child || "")}
         `;
