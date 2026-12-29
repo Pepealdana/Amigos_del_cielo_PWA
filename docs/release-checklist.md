@@ -2,7 +2,7 @@
 
 ## Línea base vigente
 
-La aplicación se documenta actualmente como versión **1.9.5**, con **121 novenas** y caché **amigos-del-cielo-v508**. Antes de modificar estos valores, confirmar los datos en `js/config/appConfig.js`, los catálogos y `service-worker.js`. La versión funcional y la versión de caché no son equivalentes.
+La aplicación se documenta actualmente como versión **1.9.6**, con **121 novenas** y caché **amigos-del-cielo-v509**. Antes de modificar estos valores, confirmar los datos en `js/config/appConfig.js`, los catálogos y `service-worker.js`. La versión funcional y la versión de caché no son equivalentes.
 
 
 ## Condiciones específicas para declarar una versión compartible
