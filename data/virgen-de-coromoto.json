@@ -9,7 +9,8 @@
     "month": 9,
     "text": "11 de septiembre",
     "movable": false,
-    "note": "El 11 de septiembre se celebra la Solemnidad de Nuestra Señora de Coromoto, Patrona de Venezuela, según el Calendario Litúrgico-Pastoral de la Iglesia en Venezuela. Este rango corresponde al calendario propio venezolano."
+    "note": "El 11 de septiembre se celebra la Solemnidad de Nuestra Señora de Coromoto, Patrona de Venezuela, según el Calendario Litúrgico-Pastoral de la Iglesia en Venezuela. Este rango corresponde al calendario propio venezolano.",
+    "liturgicalRank": "Solemnidad"
   },
   "liturgicalRank": "Solemnidad",
   "quote": null,
@@ -345,5 +346,29 @@
     }
   ],
   "status": "published",
-  "category": "María"
+  "category": "María",
+  "calendarEvents": [
+    {
+      "id": "virgen-de-coromoto-ve-solemnity",
+      "type": "liturgical",
+      "label": "Solemnidad de Nuestra Señora de Coromoto en Venezuela",
+      "dateRule": {
+        "type": "fixed",
+        "day": 11,
+        "month": 9
+      },
+      "scope": {
+        "type": "particular",
+        "country": "VE",
+        "region": "Venezuela",
+        "authority": "Conferencia Episcopal Venezolana"
+      },
+      "rank": "Solemnidad",
+      "sourceIds": [
+        "cev-coromoto-solemnity-2022-2023"
+      ],
+      "displayInCalendar": true,
+      "schedulesNovena": true
+    }
+  ]
 }
