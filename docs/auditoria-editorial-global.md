@@ -11,7 +11,7 @@ El universo de revisión estándar se calcula desde los catálogos maestros publ
 
 ## Línea base del diagnóstico automático
 
-La ejecución del 29 de diciembre de 2026 encontró 119 novenas estándar analizables, sin errores de catálogo ni archivos bloqueados. Detectó 13 casos de repetición exacta en `life.text`, concentrados en advocaciones marianas. Además, registró 2.419 campos con menos de 35 palabras. **La longitud se trata como señal para lectura, no como error ni criterio de aprobación**: una oración breve puede ser válida. Las 13 repeticiones requieren cotejo editorial; no se reescriben automáticamente. El diagnóstico automático no certifica fuentes ni fidelidad doctrinal.
+La última ejecución de CI revisada encontró 119 novenas estándar analizables, sin errores de catálogo ni archivos bloqueados. Detectó 13 casos de repetición exacta en `life.text`, concentrados en advocaciones marianas. Además, registró 2.419 campos con menos de 35 palabras. **La longitud se trata como señal para lectura, no como error ni criterio de aprobación**: una oración breve puede ser válida. Las 13 repeticiones requieren cotejo editorial; no se reescriben automáticamente. El diagnóstico automático no certifica fuentes ni fidelidad doctrinal.
 
 ## Secuencia diaria objetivo
 
