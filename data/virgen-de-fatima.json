@@ -419,5 +419,29 @@
     "license": "CC BY-NC-SA 4.0",
     "updated": "2026-12-24",
     "textNote": "Las reflexiones, oraciones, intenciones y compromisos son textos originales de Amigos del Cielo. La información histórica se fundamenta en fuentes oficiales del Santuario de Fátima y de la Santa Sede."
-  }
+  },
+  "calendarEvents": [
+    {
+      "id": "fatima-braga-may-13-feast",
+      "type": "liturgical",
+      "label": "Bienaventurada Virgen María del Rosario de Fátima — Fiesta en Braga",
+      "dateRule": {
+        "type": "fixed",
+        "day": 13,
+        "month": 5
+      },
+      "scope": {
+        "type": "particular",
+        "country": "PT",
+        "region": "Arquidiócesis de Braga, Portugal",
+        "authority": "Arquidiocese de Braga"
+      },
+      "rank": "Fiesta",
+      "sourceIds": [
+        "archdiocese-braga-fatima-liturgical-calendar-2021"
+      ],
+      "displayInCalendar": true,
+      "schedulesNovena": true
+    }
+  ]
 }
