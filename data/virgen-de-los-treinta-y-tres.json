@@ -9,7 +9,8 @@
     "month": 11,
     "text": "8 de noviembre",
     "movable": false,
-    "note": "El 8 de noviembre se celebra la Solemnidad de la Purísima Virgen de los Treinta y Tres, Patrona principal del Uruguay. La Conferencia Episcopal del Uruguay aprobó sus textos litúrgicos en 1992; la peregrinación nacional se realiza el segundo domingo de noviembre."
+    "note": "El 8 de noviembre se celebra la Solemnidad de la Purísima Virgen de los Treinta y Tres, Patrona principal del Uruguay. La Conferencia Episcopal del Uruguay aprobó sus textos litúrgicos en 1992; la peregrinación nacional se realiza el segundo domingo de noviembre.",
+    "liturgicalRank": "Solemnidad"
   },
   "liturgicalRank": "Solemnidad",
   "quote": null,
@@ -295,5 +296,29 @@
     }
   ],
   "status": "published",
-  "category": "María"
+  "category": "María",
+  "calendarEvents": [
+    {
+      "id": "virgen-de-los-treinta-y-tres-uy-solemnity",
+      "type": "liturgical",
+      "label": "Solemnidad de Virgen de los Treinta y Tres en Uruguay",
+      "dateRule": {
+        "type": "fixed",
+        "day": 8,
+        "month": 11
+      },
+      "scope": {
+        "type": "particular",
+        "country": "UY",
+        "region": "Uruguay",
+        "authority": "Conferencia Episcopal del Uruguay — Departamento de Liturgia"
+      },
+      "rank": "Solemnidad",
+      "sourceIds": [
+        "ceu-treinta-y-tres-solemnity-1992"
+      ],
+      "displayInCalendar": true,
+      "schedulesNovena": true
+    }
+  ]
 }
