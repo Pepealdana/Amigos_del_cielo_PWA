@@ -1029,6 +1029,28 @@
       ],
       "status": "verified",
       "notes": "El calendario litúrgico español de 2026 registra el 12 de octubre como Fiesta de la Bienaventurada Virgen María del Pilar. En determinados calendarios particulares de Aragón, Huesca y el Arzobispado Castrense figura como solemnidad; no extrapolar ese grado a toda España."
+    },
+    {
+      "id": "vatican-news-ced-altagracia-solemnity-2024",
+      "title": "Carta pastoral de los obispos dominicanos dedicada a la oración, publicada con motivo de la solemnidad de Nuestra Señora de la Altagracia",
+      "publisher": "Conferencia del Episcopado Dominicano, difundida por Vatican News",
+      "authorityType": "national-conference",
+      "scope": {
+        "type": "national",
+        "jurisdiction": "República Dominicana"
+      },
+      "url": "https://www.vaticannews.va/es/iglesia/news/2024-01/carta-pastoral-de-los-obispos-dominicanos-dedicada-a-la-oracion.html",
+      "language": "es",
+      "publishedAt": "2024-01-21",
+      "accessedAt": "2026-12-29",
+      "evidenceType": "official-publication",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "liturgical-rank"
+      ],
+      "status": "verified",
+      "notes": "Vatican News informa que la Conferencia del Episcopado Dominicano publicó su carta pastoral con motivo de la solemnidad de Nuestra Señora de la Altagracia del 21 de enero. El rango se limita al calendario propio dominicano."
     }
   ],
   "notes": "Fuentes piloto incorporadas por evidencia documental. 'verified' significa que el documento y los atributos indicados se han comprobado; no significa que todos los usos o ámbitos de una fecha estén automáticamente aprobados."
