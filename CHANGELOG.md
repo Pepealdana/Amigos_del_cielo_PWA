@@ -1,7 +1,7 @@
 ## [1.9.6] — Calendario mariano y estabilización PWA
 
 - Se incorporan ocho eventos litúrgicos territoriales con fechas, rangos y ámbitos eclesiásticos explícitos.
-- Se completan 35 eventos marianos, 39 referencias y 58 fuentes verificadas, sin referencias huérfanas.
+- Se registran 35 eventos marianos y 39 referencias a fuentes; el registro central contiene 58 fuentes (57 verificadas y una marcada `needs-review`, no vinculada a eventos activos). Todas las referencias de los eventos apuntan a fuentes existentes.
 - Se corrigen las expectativas de Las Lajas para distinguir la programación pastoral de un rango litúrgico técnico.
 - Se retiran rangos heredados de nivel raíz de 20 fichas para evitar que rangos particulares se presenten como universales.
 - Se refuerzan pruebas E2E para fechas, ámbitos, rangos y programación de novenas.
