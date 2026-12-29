@@ -56,7 +56,7 @@ self.addEventListener("message", event => {
 ========================================== */
 
 const CACHE_PREFIX = "amigos-del-cielo-";
-const CACHE_NAME = "amigos-del-cielo-v507";
+const CACHE_NAME = "amigos-del-cielo-v508";
 const MAX_RUNTIME_IMAGE_CACHE_ENTRIES = 160;
 let runtimeImageCacheWriteQueue = Promise.resolve();
 
@@ -103,6 +103,7 @@ const APP_SHELL = [
     "./css/37-accesibilidad-wcag.css?v=13",
     "./css/38-ios-layout-stability.css?v=1",
     "./css/39-pwa-status.css?v=2",
+    "./css/40-recordatorios.css?v=1",
     "./js/services/headerMotion.js?v=428",
     "./js/services/scrollReveal.js?v=3",
     "./js/services/lecturasBiblicasService.js?v=378",
@@ -243,6 +244,7 @@ const APP_SHELL = [
     "./css/07-design-system-v15.css",
         "./css/08-visual-v15.css",
     "./js/config/appConfig.js",
+    "./js/services/reminderService.js?v=1",
     "./js/state/state.js",
     "./js/services/storage.js",
     "./js/services/backupService.js",
@@ -376,6 +378,66 @@ self.addEventListener("activate", event => {
             })
             .then(() => self.clients.claim())
     );
+});
+
+
+/* ==========================================
+   NOTIFICACIONES PUSH
+   La suscripción requiere una clave pública VAPID
+   y un servicio emisor que todavía no está conectado.
+========================================== */
+
+self.addEventListener("push", event => {
+    let payload = {};
+    try {
+        payload = event.data ? event.data.json() : {};
+    } catch {
+        payload = { body: event.data?.text?.() || "" };
+    }
+
+    const title = typeof payload.title === "string" && payload.title.trim()
+        ? payload.title.trim()
+        : "Amigos del Cielo";
+    const options = {
+        body: typeof payload.body === "string" ? payload.body : "Tienes un momento de oración pendiente.",
+        icon: "./assets/branding/isotipo-amigos-del-cielo.webp",
+        badge: "./assets/branding/isotipo-amigos-del-cielo.webp",
+        tag: typeof payload.tag === "string" ? payload.tag : "adc-push-notification",
+        renotify: false,
+        data: {
+            url: typeof payload.url === "string" ? payload.url : "./"
+        }
+    };
+
+    event.waitUntil(self.registration.showNotification(title, options));
+});
+
+self.addEventListener("notificationclick", event => {
+    event.notification.close();
+    const destinoSolicitado = event.notification.data?.url || "./";
+    let destino = new URL("./", self.location.origin);
+
+    try {
+        const candidato = new URL(destinoSolicitado, self.location.origin);
+        if (candidato.origin === self.location.origin) destino = candidato;
+    } catch {
+        // Un destino inválido o externo nunca se abre desde la notificación.
+    }
+
+    event.waitUntil((async () => {
+        const ventanas = await self.clients.matchAll({
+            type: "window",
+            includeUncontrolled: true
+        });
+        for (const ventana of ventanas) {
+            if (new URL(ventana.url).origin === self.location.origin && "focus" in ventana) {
+                await ventana.focus();
+                if ("navigate" in ventana) await ventana.navigate(destino.href);
+                return;
+            }
+        }
+        if (self.clients.openWindow) await self.clients.openWindow(destino.href);
+    })());
 });
 
 self.addEventListener("fetch", event => {
