@@ -9,10 +9,9 @@
     "month": 11,
     "text": "18 de noviembre",
     "movable": false,
-    "note": "La celebración patronal de la Basílica de Maracaibo tiene lugar el 18 de noviembre y sus programas oficiales la denominan Solemnidad de Nuestra Señora del Rosario de Chiquinquirá. El relato de la renovación de 1709 se conserva como tradición devocional; la carta pastoral del Arzobispo de Maracaibo advierte que no todos sus detalles están históricamente corroborados.",
+    "note": "Solemnidad propia celebrada el 18 de noviembre en la Arquidiócesis de Maracaibo, según el programa oficial de la Basílica Santuario; no se extiende a otras jurisdicciones.",
     "liturgicalRank": "Solemnidad"
   },
-  "liturgicalRank": "Solemnidad",
   "quote": null,
   "patronages": [
     "Maracaibo",
@@ -281,7 +280,7 @@
     "language": "es",
     "author": "Amigos del Cielo",
     "license": "CC BY-NC-SA 4.0",
-    "updated": "2026-12-25",
+    "updated": "2026-12-29",
     "editorialReview": "Lote 88-97: diferenciación de aprendizaje y acción diaria",
     "editorialUpdated": "2026-12-25"
   },
@@ -318,5 +317,29 @@
     }
   ],
   "status": "published",
-  "category": "María"
+  "category": "María",
+  "calendarEvents": [
+    {
+      "id": "chiquinquira-maracaibo-solemnity-nov-18",
+      "type": "liturgical",
+      "label": "Solemnidad de Nuestra Señora del Rosario de Chiquinquirá de Maracaibo",
+      "dateRule": {
+        "type": "fixed",
+        "day": 18,
+        "month": 11
+      },
+      "scope": {
+        "type": "diocesan",
+        "country": "VE",
+        "region": "Arquidiócesis de Maracaibo",
+        "authority": "Basílica Santuario de Nuestra Señora del Rosario de Chiquinquirá"
+      },
+      "rank": "Solemnidad",
+      "sourceIds": [
+        "chiquinquira-maracaibo-basilica-solemnity-2021"
+      ],
+      "displayInCalendar": true,
+      "schedulesNovena": true
+    }
+  ]
 }
