@@ -9,10 +9,9 @@
     "month": 11,
     "text": "21 de noviembre",
     "movable": false,
-    "note": "La fiesta de Nuestra Señora Reina de la Paz se celebra el 21 de noviembre; es Patrona de El Salvador.",
+    "note": "Solemnidad propia de Nuestra Señora Reina de la Paz, Patrona de El Salvador, celebrada el 21 de noviembre en el calendario de la Iglesia salvadoreña.",
     "liturgicalRank": "Solemnidad"
   },
-  "liturgicalRank": "Solemnidad",
   "quote": null,
   "patronages": [
     "El Salvador",
@@ -280,7 +279,7 @@
     "language": "es",
     "author": "Amigos del Cielo",
     "license": "CC BY-NC-SA 4.0",
-    "updated": "2026-12-25",
+    "updated": "2026-12-29",
     "editorialReview": "Lote 88-97: diferenciación de aprendizaje y acción diaria",
     "editorialUpdated": "2026-12-25"
   },
@@ -308,8 +307,39 @@
       "organization": "Diócesis de San Miguel",
       "url": "https://diocesisdesanmiguelsv.org/wp-content/uploads/2020/11/INSTRUCTIVO-Fiestas-Reina-de-la-Paz.pdf",
       "type": "official"
+    },
+    {
+      "title": "La Conferencia Episcopal de El Salvador proclama un Año Mariano Nacional",
+      "organization": "Conferencia Episcopal de El Salvador",
+      "url": "https://iglesia.org.sv/conferencia-episcopal-de-el-salvador-proclama-un-ano-mariano-nacional-que-inicia-este-21-de-noviembre-de-2026/",
+      "type": "official"
     }
   ],
   "status": "published",
-  "category": "María"
+  "category": "María",
+  "calendarEvents": [
+    {
+      "id": "reina-paz-el-salvador-solemnity-nov-21",
+      "type": "liturgical",
+      "label": "Solemnidad de Nuestra Señora Reina de la Paz, Patrona de El Salvador",
+      "dateRule": {
+        "type": "fixed",
+        "day": 21,
+        "month": 11
+      },
+      "scope": {
+        "type": "particular",
+        "country": "SV",
+        "region": "El Salvador",
+        "authority": "Conferencia Episcopal de El Salvador"
+      },
+      "rank": "Solemnidad",
+      "sourceIds": [
+        "reina-paz-diocese-san-miguel-solemnity-2020",
+        "reina-paz-cedes-national-patronage-2026"
+      ],
+      "displayInCalendar": true,
+      "schedulesNovena": true
+    }
+  ]
 }
