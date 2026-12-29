@@ -97,3 +97,11 @@ Al retomar el proyecto desde otro chat:
 4. Actualizar este documento con el nuevo estado verificado antes de iniciar otra etapa.
 
 No asumir que un estado descrito aquí sigue vigente sin contrastarlo con GitHub.
+
+
+## Seguimiento del cierre 1.9.6 — 29-12-2026
+
+- El PR #239 quedó fusionado en `main` mediante el commit `3bfe64b7543d335b05751b306bdd5a9088700456`.
+- La ejecución E2E posterior a la fusión detectó una lectura intermitente de estilos CSS antiguos en la vista Inspiración. El trace mostró que instalaciones con caché previa podían reutilizar CSS37 v13 y CSS39 v2 aunque las reglas corregidas ya estuvieran en el código.
+- El PR #242 actualiza esas URLs a CSS37 v14 y CSS39 v3 en HTML y App Shell. La versión funcional permanece en 1.9.6 y el Service Worker en v509.
+- No declarar el cierre estable hasta que el PR #242 pase todos los checks y se complete la comprobación física en Android prevista para el 02-01-2027.
