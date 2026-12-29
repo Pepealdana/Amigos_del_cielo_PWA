@@ -41,3 +41,35 @@ test.describe("Intervención editorial: repetición diaria", () => {
     });
   }
 });
+
+
+test("el inventario cuenta las 121 novenas y valida las dos estructuras especiales", () => {
+  const catalogNames = ["santos", "beatos", "maria", "devociones"];
+  const published = catalogNames.flatMap(name => {
+    const catalog = JSON.parse(fs.readFileSync(
+      path.resolve(process.cwd(), "data/catalog/" + name + ".json"), "utf8"
+    ));
+    return catalog.items.filter(item => item.status === "published" && item.sourceFile);
+  });
+
+  expect(published).toHaveLength(121);
+  const special = published.filter(item =>
+    ["divine-mercy", "traditional-christmas"].includes(item.prayerStructure?.type)
+  );
+  expect(special).toHaveLength(2);
+  expect(published.length - special.length).toBe(119);
+
+  const mercy = JSON.parse(fs.readFileSync(path.resolve(process.cwd(), "data/divina-misericordia.json"), "utf8"));
+  expect(mercy.days).toHaveLength(9);
+  for (const field of ["sourceReference", "theme", "title", "jesusText", "prayerAdapted", "eternalFather"]) {
+    expect(mercy.days.every(day => typeof day[field] === "string" && day[field].trim())).toBe(true);
+  }
+
+  const christmas = JSON.parse(fs.readFileSync(path.resolve(process.cwd(), "data/novena-de-aguinaldos.json"), "utf8"));
+  expect(christmas.days).toHaveLength(9);
+  expect(christmas.days.every(day => typeof day.consideration === "string" && day.consideration.trim())).toBe(true);
+  for (const prayer of ["daily", "mary", "joseph", "child"]) {
+    expect(typeof christmas.prayers?.[prayer]).toBe("string");
+    expect(christmas.prayers[prayer].trim()).not.toBe("");
+  }
+});
