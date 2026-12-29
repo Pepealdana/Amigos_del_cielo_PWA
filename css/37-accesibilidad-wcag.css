@@ -463,3 +463,47 @@ body[data-theme="dark"] .library-upcoming-copy .library-upcoming-feast,
 body[data-theme="dark"] button.library-upcoming-button {
   color: #dce9f5 !important;
 }
+
+
+/* WCAG AA: las tarjetas de próximas celebraciones también se renderizan
+   fuera de .library-new. Se aplican selectores directos al contenido real. */
+#view .library-upcoming-copy,
+#view .library-upcoming-copy strong,
+#view .library-upcoming-copy .library-card-label,
+#view .library-upcoming-copy .library-upcoming-start,
+#view .library-upcoming-copy .library-upcoming-feast,
+#view button.library-upcoming-button {
+  color: #40566c !important;
+}
+html.dark-preload #view .library-upcoming-copy,
+html.dark-preload #view .library-upcoming-copy strong,
+html.dark-preload #view .library-upcoming-copy .library-card-label,
+html.dark-preload #view .library-upcoming-copy .library-upcoming-start,
+html.dark-preload #view .library-upcoming-copy .library-upcoming-feast,
+html.dark-preload #view button.library-upcoming-button,
+html[data-theme="oscuro"] #view .library-upcoming-copy,
+html[data-theme="oscuro"] #view .library-upcoming-copy strong,
+html[data-theme="oscuro"] #view .library-upcoming-copy .library-card-label,
+html[data-theme="oscuro"] #view .library-upcoming-copy .library-upcoming-start,
+html[data-theme="oscuro"] #view .library-upcoming-copy .library-upcoming-feast,
+html[data-theme="oscuro"] #view button.library-upcoming-button,
+html[data-theme="dark"] #view .library-upcoming-copy,
+html[data-theme="dark"] #view .library-upcoming-copy strong,
+html[data-theme="dark"] #view .library-upcoming-copy .library-card-label,
+html[data-theme="dark"] #view .library-upcoming-copy .library-upcoming-start,
+html[data-theme="dark"] #view .library-upcoming-copy .library-upcoming-feast,
+html[data-theme="dark"] #view button.library-upcoming-button,
+body.dark #view .library-upcoming-copy,
+body.dark #view .library-upcoming-copy strong,
+body.dark #view .library-upcoming-copy .library-card-label,
+body.dark #view .library-upcoming-copy .library-upcoming-start,
+body.dark #view .library-upcoming-copy .library-upcoming-feast,
+body.dark #view button.library-upcoming-button,
+body[data-theme="dark"] #view .library-upcoming-copy,
+body[data-theme="dark"] #view .library-upcoming-copy strong,
+body[data-theme="dark"] #view .library-upcoming-copy .library-card-label,
+body[data-theme="dark"] #view .library-upcoming-copy .library-upcoming-start,
+body[data-theme="dark"] #view .library-upcoming-copy .library-upcoming-feast,
+body[data-theme="dark"] #view button.library-upcoming-button {
+  color: #dce9f5 !important;
+}
