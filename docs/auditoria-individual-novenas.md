@@ -20,16 +20,18 @@ Una novena no se considera aprobada por tener nueve objetos JSON o textos distin
 | Santos | 68 |
 | Beatos | 9 |
 | Advocaciones marianas | 35 |
-| Devociones | 7 |
-| **Total actual** | **119** |
-| Novena de Aguinaldos | **+1 (n.º 120)** |
+| Devociones | 9 |
+| **Total publicado** | **121** |
+| Novenas estándar | 119 |
+| Estructuras especiales protegidas | 2 |
 
-- [x] Inventario de catálogos confirmado: 119.
-- [x] Primera pasada estructural de 50 contenidos de Santos.
-- [ ] Auditoría estructural de los 69 contenidos restantes.
-- [ ] Revisión editorial y doctrinal profunda de las 119 novenas.
-- [ ] Incorporación y validación de la Novena de Aguinaldos n.º 120.
-- [ ] Establecer revisión recurrente para cada nueva novena.
+- [x] Inventario de los cuatro catálogos actualizado: 121 contenidos.
+- [x] Incorporación de Santo Niño de Atocha al inventario.
+- [ ] Diagnóstico estructural actualizado de las 119 novenas estándar.
+- [ ] Revisión editorial y doctrinal de las 119 novenas estándar.
+- [ ] Revisión independiente de Divina Misericordia y Aguinaldos, respetando sus estructuras.
+- [ ] Verificación de enlaces y trazabilidad de las fuentes declaradas.
+- [ ] Establecer revisión recurrente para cada nueva incorporación.
 
 ## Primera pasada estructural: contenidos 1–30
 
