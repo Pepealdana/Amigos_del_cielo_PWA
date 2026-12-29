@@ -274,7 +274,13 @@ async function iniciarApp() {
 
         registrarEventos();
 
-        inicializarStorage();
+        const resultadoStorage = inicializarStorage();
+
+        if (resultadoStorage?.progreso?.migrationPending) {
+            mostrarConfirmacionAccion(
+                "Tu progreso se pudo cargar, pero su actualización quedó pendiente por falta de espacio. Tus datos anteriores se conservaron; libera espacio y vuelve a abrir la aplicación."
+            );
+        }
 
         aplicarPreferenciasVisuales();
         escucharPreferenciaSistema();
