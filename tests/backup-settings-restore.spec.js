@@ -44,7 +44,8 @@ test.describe("Restauración de preferencias desde respaldos parciales", () => {
             tema: "claro",
             tamanoTexto: "grande",
             idioma: "en",
-            region: "US"
+            region: "US",
+            recordatorios: { habilitados: false, hora: "19:00" }
         });
     });
 });
