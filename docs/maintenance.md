@@ -4,7 +4,7 @@
 
 - Versión de aplicación: **1.9.5** (consultar `js/config/appConfig.js`).
 - Novenas publicadas: **121**.
-- Caché del Service Worker: **amigos-del-cielo-v501**.
+- Caché del Service Worker: **amigos-del-cielo-v507**.
 - La versión funcional y la caché son identificadores independientes.
 - La etapa 1.9.5 está integrada en `main`; cualquier mejora posterior debe entrar mediante una nueva rama y Pull Request.
 
