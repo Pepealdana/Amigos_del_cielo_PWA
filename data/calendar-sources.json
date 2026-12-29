@@ -1097,28 +1097,6 @@
       "notes": "La CEB documenta el 5 de agosto como una de las dos celebraciones importantes de Nuestra Señora de Copacabana y describe la peregrinación de fieles. La fuente no asigna un rango litúrgico técnico a esta fecha; se registra como celebración devocional local, distinta de la Fiesta del 2 de febrero del calendario propio boliviano."
     },
     {
-      "id": "santa-maria-antigua-panama-solemnity-2001",
-      "title": "Historia de la advocación de Santa María en el Istmo y confirmación del patronazgo de Panamá",
-      "publisher": "Arquidiócesis de Panamá",
-      "authorityType": "archdiocese",
-      "scope": {
-        "type": "particular",
-        "jurisdiction": "Iglesia católica en Panamá",
-        "countryCode": "PA"
-      },
-      "url": "https://arquidiocesisdepanama.org/historia-la-advocacion-santa-maria-istmo/",
-      "language": "es",
-      "accessedAt": "2026-12-29",
-      "evidenceType": "official-publication",
-      "supports": [
-        "event-date",
-        "event-scope",
-        "liturgical-rank"
-      ],
-      "status": "verified",
-      "notes": "La Arquidiócesis de Panamá documenta la confirmación del patronazgo nacional por la Santa Sede y establece el 9 de septiembre como fiesta en todo el país con rango de Solemnidad y misa propia."
-    },
-    {
       "id": "reina-paz-diocese-san-miguel-solemnity-2020",
       "title": "Instructivo para medios de comunicación: Fiestas Reina de la Paz, Patrona de El Salvador",
       "publisher": "Diócesis de San Miguel",
@@ -1140,28 +1118,6 @@
       ],
       "status": "verified",
       "notes": "El instructivo diocesano denomina expresamente Solemnidad a la celebración de Nuestra Señora Reina de la Paz el 21 de noviembre y la identifica como Patrona de El Salvador."
-    },
-    {
-      "id": "reina-paz-cedes-national-patronage-2026",
-      "title": "La Conferencia Episcopal de El Salvador proclama un Año Mariano Nacional",
-      "publisher": "Conferencia Episcopal de El Salvador",
-      "authorityType": "episcopal-conference",
-      "scope": {
-        "type": "particular",
-        "jurisdiction": "Iglesia católica en El Salvador",
-        "countryCode": "SV"
-      },
-      "url": "https://iglesia.org.sv/conferencia-episcopal-de-el-salvador-proclama-un-ano-mariano-nacional-que-inicia-este-21-de-noviembre-de-2026/",
-      "language": "es",
-      "publishedAt": "2026-11-21",
-      "accessedAt": "2026-12-29",
-      "evidenceType": "official-publication",
-      "supports": [
-        "event-date",
-        "event-scope"
-      ],
-      "status": "verified",
-      "notes": "La Conferencia Episcopal sitúa la fiesta de Nuestra Señora de la Paz el 21 de noviembre y la identifica como celebración nacional que reúne a la Iglesia salvadoreña."
     },
     {
       "id": "divina-providencia-vatican-patronage-1969",
@@ -1319,6 +1275,29 @@
       ],
       "status": "verified",
       "notes": "El programa oficial de la Abadía denomina Solemnidad a la celebración de la patrona de Cataluña y fija sus oficios litúrgicos el 27 de abril."
+    },
+    {
+      "id": "archdiocese-panama-santa-maria-antigua-solemnity-2024",
+      "title": "Panamá celebra la solemnidad de Santa María la Antigua con llamado a la solidaridad y la oración",
+      "publisher": "Arquidiócesis de Panamá",
+      "authorityType": "archdiocese",
+      "scope": {
+        "type": "particular",
+        "jurisdiction": "Iglesia católica en Panamá",
+        "countryCode": "PA"
+      },
+      "url": "https://arquidiocesisdepanama.org/panama-celebra-la-solemnidad-de-santa-maria-la-antigua-con-llamado-a-la-solidaridad-y-la-oracion/",
+      "language": "es",
+      "publishedAt": "2024-09-12",
+      "accessedAt": "2026-12-29",
+      "evidenceType": "official-publication",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "liturgical-rank"
+      ],
+      "status": "verified",
+      "notes": "La Arquidiócesis de Panamá informa que la Catedral Basílica celebró la solemnidad de Santa María la Antigua el 9 de septiembre y la identifica como Patrona de la nación."
     }
   ],
   "notes": "Fuentes piloto incorporadas por evidencia documental. 'verified' significa que el documento y los atributos indicados se han comprobado; no significa que todos los usos o ámbitos de una fecha estén automáticamente aprobados."
