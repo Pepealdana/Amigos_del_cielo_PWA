@@ -9,7 +9,8 @@
     "month": 1,
     "text": "21 de enero",
     "movable": false,
-    "note": "El 21 de enero se celebra la Solemnidad de Nuestra Señora de la Altagracia, Patrona y Protectora de la República Dominicana, según la denominación empleada por la Conferencia del Episcopado Dominicano en su carta pastoral de enero de 2024. El rango se limita al calendario propio dominicano y no se presenta como solemnidad universal."
+    "note": "El 21 de enero se celebra la Solemnidad de Nuestra Señora de la Altagracia, Patrona y Protectora de la República Dominicana, según la denominación empleada por la Conferencia del Episcopado Dominicano en su carta pastoral de enero de 2024. El rango se limita al calendario propio dominicano y no se presenta como solemnidad universal.",
+    "liturgicalRank": "Solemnidad"
   },
   "liturgicalRank": "Solemnidad",
   "quote": null,
@@ -302,5 +303,29 @@
     }
   ],
   "status": "published",
-  "category": "María"
+  "category": "María",
+  "calendarEvents": [
+    {
+      "id": "altagracia-dominican-republic-january-21",
+      "type": "liturgical",
+      "label": "Nuestra Señora de la Altagracia — Solemnidad en República Dominicana",
+      "dateRule": {
+        "type": "fixed",
+        "day": 21,
+        "month": 1
+      },
+      "scope": {
+        "type": "particular",
+        "country": "DO",
+        "region": "República Dominicana",
+        "authority": "Conferencia del Episcopado Dominicano"
+      },
+      "rank": "Solemnidad",
+      "sourceIds": [
+        "vatican-news-ced-altagracia-solemnity-2024"
+      ],
+      "displayInCalendar": true,
+      "schedulesNovena": true
+    }
+  ]
 }
