@@ -49,9 +49,9 @@ Se compararon los 35 registros de `data/catalog/maria.json` con el archivo `sour
 - **35/35 nombres de catálogo y contenido alineados** tras normalizar las diferencias de Carmen, Fátima, Lourdes, Las Lajas y Andacollo.
 - **35/35 metadatos de fiesta concordantes** en presencia y valor de `day`, `month`, `text`, `movable`, `liturgicalRank` y `type`.
 - **35/35 listas de `calendarEvents` concordantes** en identificador, tipo, etiqueta, regla de fecha, ámbito, rango, visibilidad, programación y fuentes.
-- El catálogo contiene **35 eventos** y **40 referencias de fuente**, correspondientes a **39 fuentes distintas**; la referencia `radio-ipiales-las-lajas-solemnity-2026-programme` se reutiliza en los dos eventos de Las Lajas. El registro central contiene **59 fuentes** (**58 verificadas** y **una en `needs-review`**).
+- El catálogo contiene **35 eventos** y **39 referencias de fuente**, correspondientes a **38 fuentes distintas**; la referencia `radio-ipiales-las-lajas-solemnity-2026-programme` se reutiliza en los dos eventos de Las Lajas. El registro central contiene **58 fuentes** (**57 verificadas** y **una en `needs-review`**).
 - La fuente `cec-chile-own-calendar-legacy-entry-795` permanece marcada para revisión porque documenta una discrepancia entre una ficha institucional antigua y el calendario propio chileno posterior; no está vinculada a ningún evento activo.
-- Las 40 referencias de los eventos apuntan a fuentes existentes y no se detectaron problemas de cardinalidad de `schedulesNovena`: cada ficha que declara eventos tiene exactamente un evento programador.
+- Las 39 referencias de los eventos apuntan a fuentes existentes y no se detectaron problemas de cardinalidad de `schedulesNovena`: cada ficha que declara eventos tiene exactamente un evento programador.
 
 ### Identificadores históricos conservados
 
