@@ -9,9 +9,9 @@
     "month": 1,
     "text": "21 de enero",
     "movable": false,
-    "note": "El 21 de enero se celebra la fiesta de Nuestra Señora de la Altagracia, Patrona y Protectora de la República Dominicana. Vatican News informa que Pío XI la declaró festividad de la Iglesia en 1927; no se eleva a solemnidad sin un calendario propio que lo indique."
+    "note": "El 21 de enero se celebra la Solemnidad de Nuestra Señora de la Altagracia, Patrona y Protectora de la República Dominicana, según la denominación empleada por la Conferencia del Episcopado Dominicano en su carta pastoral de enero de 2024. El rango se limita al calendario propio dominicano y no se presenta como solemnidad universal."
   },
-  "liturgicalRank": "Fiesta",
+  "liturgicalRank": "Solemnidad",
   "quote": null,
   "patronages": [
     "República Dominicana",
@@ -292,6 +292,12 @@
       "title": "La República Dominicana celebra año jubilar dedicado a la Virgen de Altagracia",
       "organization": "Vatican News",
       "url": "https://www.vaticannews.va/es/iglesia/news/2022-04/ano-jubilar-virgen-altagracia-rep-dominicana-celebraciones.html",
+      "type": "official"
+    },
+    {
+      "title": "Carta pastoral de los obispos dominicanos dedicada a la oración, publicada con motivo de la solemnidad de Nuestra Señora de la Altagracia",
+      "organization": "Conferencia del Episcopado Dominicano, difundida por Vatican News",
+      "url": "https://www.vaticannews.va/es/iglesia/news/2024-01/carta-pastoral-de-los-obispos-dominicanos-dedicada-a-la-oracion.html",
       "type": "official"
     }
   ],
