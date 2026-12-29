@@ -2,16 +2,22 @@
 
 ## Línea base vigente
 
-- Versión de aplicación: **1.9.5** (consultar `js/config/appConfig.js`).
+- Versión de aplicación: **1.9.6** (consultar `js/config/appConfig.js`).
 - Novenas publicadas: **121**.
-- Caché del Service Worker: **amigos-del-cielo-v507**.
+- Caché del Service Worker: **amigos-del-cielo-v509**.
 - La versión funcional y la caché son identificadores independientes.
-- La etapa 1.9.5 está integrada en `main`; cualquier mejora posterior debe entrar mediante una nueva rama y Pull Request.
+- La etapa de estabilización 1.9.6 se cierra mediante el PR #239; las mejoras posteriores deben entrar mediante una nueva rama y Pull Request.
 
 
 ## Propósito
 
 Este documento conserva los acuerdos operativos necesarios para mantener el proyecto aunque haya periodos de inactividad o cambie el equipo de trabajo. El repositorio es la fuente de verdad: las decisiones importantes deben quedar reflejadas aquí y en los documentos técnicos correspondientes.
+
+## Corte de auditoría — 29-12-2026
+
+- **121 novenas:** 13 con revisión humana completada; 84 pendientes; 20 con hallazgos automáticos por revisar; 1 con corrección aplicada y revisión parcial; 2 excepciones de estructura protegida; 1 ficha nueva pendiente de revisión editorial.
+- **124 imágenes:** procedencia y datos de licencia documentados; la revisión iconográfica humana sigue pendiente y no se declara aprobada.
+- **PWA:** versión candidata 1.9.6, Service Worker v509. La validación automatizada y la comprobación física final en Android deben quedar registradas antes de anunciar el lanzamiento como verificado en dispositivo.
 
 ## Estado de auditoría de preparación para compartir
 
