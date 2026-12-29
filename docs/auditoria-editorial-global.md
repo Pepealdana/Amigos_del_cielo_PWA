@@ -17,6 +17,10 @@ La comprobación de trazabilidad examinó 526 referencias declaradas: 388 tienen
 
 El diagnóstico automático no certifica fuentes ni fidelidad doctrinal.
 
+## Recursos visuales y licencias
+
+El repositorio contiene 124 imágenes bajo `assets/images/`. Se generó el inventario `docs/asset-licensing-audit.csv`; los 124 recursos quedan pendientes de verificar en cuanto a origen, autoría, licencia y atribución. La licencia MIT del repositorio cubre el código, no concede automáticamente derechos sobre imágenes ni textos. Los metadatos CC BY-NC-SA 4.0 presentes en los JSON describen el contenido declarado, pero no constituyen por sí solos evidencia de licencia de cada imagen.
+
 ## Secuencia diaria objetivo
 
 Para cada novena estándar, salvo particularidades legítimas documentadas:
