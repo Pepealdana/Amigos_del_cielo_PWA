@@ -239,7 +239,7 @@ function normalizarConfiguracionSegura(configuracion = {}, base = state.configur
             ? entrada.region.toUpperCase()
             : (typeof valoresBase.region === "string" && /^[A-Z]{2}$/i.test(valoresBase.region) ? valoresBase.region : "CO"),
         recordatorios: {
-            habilitados: entrada.recordatorios?.habilitados === true,
+            habilitados: entrada.recordatorios?.habilitados === true || (entrada.recordatorios?.habilitados == null && valoresBase.recordatorios?.habilitados === true),
             hora: typeof entrada.recordatorios?.hora === "string" && /^(?:[01]\d|2[0-3]):[0-5]\d$/.test(entrada.recordatorios.hora)
                 ? entrada.recordatorios.hora
                 : (typeof valoresBase.recordatorios?.hora === "string" && /^(?:[01]\d|2[0-3]):[0-5]\d$/.test(valoresBase.recordatorios.hora) ? valoresBase.recordatorios.hora : "19:00")
