@@ -9,7 +9,8 @@
     "month": 5,
     "text": "8 de mayo",
     "movable": false,
-    "note": "El 8 de mayo se celebra la solemnidad de Nuestra Señora de Luján, Patrona de Argentina. El rango se refiere al calendario y a la celebración propia de la Iglesia en Argentina; no es una solemnidad universal."
+    "note": "El 8 de mayo se celebra la solemnidad de Nuestra Señora de Luján, Patrona de Argentina. El rango se refiere al calendario y a la celebración propia de la Iglesia en Argentina; no es una solemnidad universal.",
+    "liturgicalRank": "Solemnidad"
   },
   "liturgicalRank": "Solemnidad",
   "quote": null,
@@ -345,5 +346,29 @@
     "América Latina - Santa Sede, «En Luján, la Virgen entró en la historia del pueblo argentino»."
   ],
   "status": "published",
-  "category": "María"
+  "category": "María",
+  "calendarEvents": [
+    {
+      "id": "virgen-de-lujan-ar-solemnity",
+      "type": "liturgical",
+      "label": "Solemnidad de Nuestra Señora de Luján en Argentina",
+      "dateRule": {
+        "type": "fixed",
+        "day": 8,
+        "month": 5
+      },
+      "scope": {
+        "type": "particular",
+        "country": "AR",
+        "region": "Argentina",
+        "authority": "Conferencia Episcopal Argentina"
+      },
+      "rank": "Solemnidad",
+      "sourceIds": [
+        "cea-lujan-solemnity-2025"
+      ],
+      "displayInCalendar": true,
+      "schedulesNovena": true
+    }
+  ]
 }
