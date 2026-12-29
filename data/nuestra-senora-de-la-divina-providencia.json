@@ -9,10 +9,9 @@
     "month": 11,
     "text": "19 de noviembre",
     "movable": false,
-    "note": "En Puerto Rico, el 19 de noviembre se celebra la solemnidad de su Patrona principal. La declaración del patronazgo consta en las Letras Apostólicas de Pablo VI de 1969; Radio Vaticana documenta el traslado de la celebración a esta fecha.",
+    "note": "Solemnidad de la Patrona principal de Puerto Rico, trasladada al 19 de noviembre por decreto de Pablo VI de 1969; el ámbito del rango es el calendario propio puertorriqueño.",
     "liturgicalRank": "Solemnidad"
   },
-  "liturgicalRank": "Solemnidad",
   "quote": null,
   "patronages": [
     "Puerto Rico",
@@ -280,7 +279,7 @@
     "language": "es",
     "author": "Amigos del Cielo",
     "license": "CC BY-NC-SA 4.0",
-    "updated": "2026-12-25"
+    "updated": "2026-12-29"
   },
   "sources": [
     {
@@ -315,5 +314,30 @@
     }
   ],
   "status": "published",
-  "category": "María"
+  "category": "María",
+  "calendarEvents": [
+    {
+      "id": "divina-providencia-puerto-rico-solemnity-nov-19",
+      "type": "liturgical",
+      "label": "Solemnidad de Nuestra Señora de la Divina Providencia, Patrona principal de Puerto Rico",
+      "dateRule": {
+        "type": "fixed",
+        "day": 19,
+        "month": 11
+      },
+      "scope": {
+        "type": "particular",
+        "country": "PR",
+        "region": "Puerto Rico",
+        "authority": "Santa Sede e Iglesia en Puerto Rico"
+      },
+      "rank": "Solemnidad",
+      "sourceIds": [
+        "divina-providencia-vatican-patronage-1969",
+        "divina-providencia-radio-vaticana-solemnity-2013"
+      ],
+      "displayInCalendar": true,
+      "schedulesNovena": true
+    }
+  ]
 }
