@@ -9,10 +9,9 @@
     "month": 11,
     "text": "9 de noviembre",
     "movable": false,
-    "note": "La fiesta de Nuestra Señora de la Almudena se celebra el 9 de noviembre; es la patrona de la ciudad y archidiócesis de Madrid.",
+    "note": "Solemnidad propia de Santa María la Real de la Almudena, Patrona de la Archidiócesis de Madrid, celebrada el 9 de noviembre.",
     "liturgicalRank": "Solemnidad"
   },
-  "liturgicalRank": "Solemnidad",
   "quote": null,
   "patronages": [
     "Madrid",
@@ -279,7 +278,7 @@
     "language": "es",
     "author": "Amigos del Cielo",
     "license": "CC BY-NC-SA 4.0",
-    "updated": "2026-12-25"
+    "updated": "2026-12-29"
   },
   "sources": [
     {
@@ -311,8 +310,38 @@
       "organization": "Parroquia de San Vicente Ferrer — Archidiócesis de Madrid",
       "url": "https://sanvicenteferrer.archimadrid.es/2021/11/08/santa-maria-la-real-de-la-almudena-9-noviembre/",
       "type": "official"
+    },
+    {
+      "title": "La Vicaría General y la Delegación de Liturgia aclaran el calendario de celebraciones litúrgicas del 8 al 10 de noviembre",
+      "organization": "Archidiócesis de Madrid",
+      "url": "https://archimadrid.org/index.php/oficina-de-informacion/noticias-madrid/la-delegacion-episcopal-de-liturgia-recuerda-la-obligacion-de-celebrar-la-dedicacion-de-la-basilica-de-letran",
+      "type": "official"
     }
   ],
   "status": "published",
-  "category": "María"
+  "category": "María",
+  "calendarEvents": [
+    {
+      "id": "almudena-madrid-solemnity-nov-9",
+      "type": "liturgical",
+      "label": "Solemnidad de Santa María la Real de la Almudena, Patrona de Madrid",
+      "dateRule": {
+        "type": "fixed",
+        "day": 9,
+        "month": 11
+      },
+      "scope": {
+        "type": "diocesan",
+        "country": "ES",
+        "region": "Archidiócesis de Madrid",
+        "authority": "Archidiócesis de Madrid"
+      },
+      "rank": "Solemnidad",
+      "sourceIds": [
+        "almudena-madrid-liturgical-solemnity-2020"
+      ],
+      "displayInCalendar": true,
+      "schedulesNovena": true
+    }
+  ]
 }
