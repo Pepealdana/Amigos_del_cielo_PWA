@@ -893,7 +893,8 @@
         "day": 9,
         "month": 9,
         "movable": false,
-        "liturgicalRank": "Solemnidad"
+        "liturgicalRank": "Solemnidad",
+        "note": "Solemnidad propia de la Iglesia en Panamá, Patrona de la República; se celebra el 9 de septiembre y la Santa Sede confirmó el patronazgo en 2001."
       },
       "prayerStructure": {
         "type": "standard-novena",
@@ -905,7 +906,31 @@
           "ave-maria",
           "gloria"
         ]
-      }
+      },
+      "calendarEvents": [
+        {
+          "id": "santa-maria-antigua-panama-solemnity-sep-9",
+          "type": "liturgical",
+          "label": "Solemnidad de Santa María la Antigua, Patrona de Panamá",
+          "dateRule": {
+            "type": "fixed",
+            "day": 9,
+            "month": 9
+          },
+          "scope": {
+            "type": "particular",
+            "country": "PA",
+            "region": "República de Panamá",
+            "authority": "Conferencia Episcopal Panameña y Santa Sede"
+          },
+          "rank": "Solemnidad",
+          "sourceIds": [
+            "santa-maria-antigua-panama-solemnity-2001"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": true
+        }
+      ]
     },
     {
       "id": "nuestra-senora-reina-de-la-paz",
@@ -932,7 +957,8 @@
         "day": 21,
         "month": 11,
         "movable": false,
-        "liturgicalRank": "Solemnidad"
+        "liturgicalRank": "Solemnidad",
+        "note": "Solemnidad propia de Nuestra Señora Reina de la Paz, Patrona de El Salvador, celebrada el 21 de noviembre en el calendario de la Iglesia salvadoreña."
       },
       "prayerStructure": {
         "type": "standard-novena",
@@ -944,7 +970,32 @@
           "ave-maria",
           "gloria"
         ]
-      }
+      },
+      "calendarEvents": [
+        {
+          "id": "reina-paz-el-salvador-solemnity-nov-21",
+          "type": "liturgical",
+          "label": "Solemnidad de Nuestra Señora Reina de la Paz, Patrona de El Salvador",
+          "dateRule": {
+            "type": "fixed",
+            "day": 21,
+            "month": 11
+          },
+          "scope": {
+            "type": "particular",
+            "country": "SV",
+            "region": "El Salvador",
+            "authority": "Conferencia Episcopal de El Salvador"
+          },
+          "rank": "Solemnidad",
+          "sourceIds": [
+            "reina-paz-diocese-san-miguel-solemnity-2020",
+            "reina-paz-cedes-national-patronage-2026"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": true
+        }
+      ]
     },
     {
       "id": "nuestra-senora-de-los-angeles",
@@ -1132,7 +1183,8 @@
         "day": 19,
         "month": 11,
         "movable": false,
-        "liturgicalRank": "Solemnidad"
+        "liturgicalRank": "Solemnidad",
+        "note": "Solemnidad de la Patrona principal de Puerto Rico, trasladada al 19 de noviembre por decreto de Pablo VI de 1969; el ámbito del rango es el calendario propio puertorriqueño."
       },
       "prayerStructure": {
         "type": "standard-novena",
@@ -1144,7 +1196,32 @@
           "ave-maria",
           "gloria"
         ]
-      }
+      },
+      "calendarEvents": [
+        {
+          "id": "divina-providencia-puerto-rico-solemnity-nov-19",
+          "type": "liturgical",
+          "label": "Solemnidad de Nuestra Señora de la Divina Providencia, Patrona principal de Puerto Rico",
+          "dateRule": {
+            "type": "fixed",
+            "day": 19,
+            "month": 11
+          },
+          "scope": {
+            "type": "particular",
+            "country": "PR",
+            "region": "Puerto Rico",
+            "authority": "Santa Sede e Iglesia en Puerto Rico"
+          },
+          "rank": "Solemnidad",
+          "sourceIds": [
+            "divina-providencia-vatican-patronage-1969",
+            "divina-providencia-radio-vaticana-solemnity-2013"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": true
+        }
+      ]
     },
     {
       "id": "virgen-de-los-treinta-y-tres",
@@ -1300,7 +1377,8 @@
         "day": 9,
         "month": 11,
         "movable": false,
-        "liturgicalRank": "Solemnidad"
+        "liturgicalRank": "Solemnidad",
+        "note": "Solemnidad propia de Santa María la Real de la Almudena, Patrona de la Archidiócesis de Madrid, celebrada el 9 de noviembre."
       },
       "prayerStructure": {
         "type": "standard-novena",
@@ -1312,7 +1390,31 @@
           "ave-maria",
           "gloria"
         ]
-      }
+      },
+      "calendarEvents": [
+        {
+          "id": "almudena-madrid-solemnity-nov-9",
+          "type": "liturgical",
+          "label": "Solemnidad de Santa María la Real de la Almudena, Patrona de Madrid",
+          "dateRule": {
+            "type": "fixed",
+            "day": 9,
+            "month": 11
+          },
+          "scope": {
+            "type": "diocesan",
+            "country": "ES",
+            "region": "Archidiócesis de Madrid",
+            "authority": "Archidiócesis de Madrid"
+          },
+          "rank": "Solemnidad",
+          "sourceIds": [
+            "almudena-madrid-liturgical-solemnity-2020"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": true
+        }
+      ]
     },
     {
       "id": "nuestra-senora-de-los-desamparados",
@@ -1554,7 +1656,7 @@
         "month": 9,
         "movable": false,
         "liturgicalRank": "Fiesta",
-        "note": "Celebración propia vinculada al patronazgo principal de la antigua Diócesis de Guayana y del Oriente venezolano; la Conferencia Episcopal Venezolana documenta que la Sagrada Congregación de Ritos fijó su fiesta el 8 de septiembre de 1921. El rango se limita a ese ámbito eclesial y no es universal."
+        "note": "Fiesta propia fijada el 8 de septiembre por decreto de la Sagrada Congregación de Ritos de 1921 para Nuestra Señora del Valle, Patrona de la antigua Diócesis de Guayana; el ámbito corresponde al Oriente venezolano y no es universal."
       },
       "prayerStructure": {
         "type": "standard-novena",
@@ -1566,7 +1668,31 @@
           "ave-maria",
           "gloria"
         ]
-      }
+      },
+      "calendarEvents": [
+        {
+          "id": "valle-oriente-venezuela-feast-sep-8",
+          "type": "liturgical",
+          "label": "Fiesta de Nuestra Señora del Valle, Patrona del Oriente venezolano",
+          "dateRule": {
+            "type": "fixed",
+            "day": 8,
+            "month": 9
+          },
+          "scope": {
+            "type": "particular",
+            "country": "VE",
+            "region": "Oriente venezolano, territorio de la antigua Diócesis de Guayana",
+            "authority": "Obispos del Oriente venezolano y Conferencia Episcopal Venezolana"
+          },
+          "rank": "Fiesta",
+          "sourceIds": [
+            "valle-cev-decree-feast-1921"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": true
+        }
+      ]
     },
     {
       "id": "virgen-de-chiquinquira-de-maracaibo",
@@ -1593,7 +1719,8 @@
         "day": 18,
         "month": 11,
         "movable": false,
-        "liturgicalRank": "Solemnidad"
+        "liturgicalRank": "Solemnidad",
+        "note": "Solemnidad propia celebrada el 18 de noviembre en la Arquidiócesis de Maracaibo, según el programa oficial de la Basílica Santuario; no se extiende a otras jurisdicciones."
       },
       "prayerStructure": {
         "type": "standard-novena",
@@ -1605,7 +1732,31 @@
           "ave-maria",
           "gloria"
         ]
-      }
+      },
+      "calendarEvents": [
+        {
+          "id": "chiquinquira-maracaibo-solemnity-nov-18",
+          "type": "liturgical",
+          "label": "Solemnidad de Nuestra Señora del Rosario de Chiquinquirá de Maracaibo",
+          "dateRule": {
+            "type": "fixed",
+            "day": 18,
+            "month": 11
+          },
+          "scope": {
+            "type": "diocesan",
+            "country": "VE",
+            "region": "Arquidiócesis de Maracaibo",
+            "authority": "Basílica Santuario de Nuestra Señora del Rosario de Chiquinquirá"
+          },
+          "rank": "Solemnidad",
+          "sourceIds": [
+            "chiquinquira-maracaibo-basilica-solemnity-2021"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": true
+        }
+      ]
     },
     {
       "id": "virgen-del-cisne",
@@ -1822,7 +1973,8 @@
         "day": 8,
         "month": 9,
         "movable": false,
-        "liturgicalRank": "Solemnidad"
+        "liturgicalRank": "Solemnidad",
+        "note": "Solemnidad propia de Nuestra Señora de Covadonga, celebrada el 8 de septiembre en el ámbito de Asturias y documentada por el Arzobispado de Oviedo."
       },
       "prayerStructure": {
         "type": "standard-novena",
@@ -1834,7 +1986,31 @@
           "ave-maria",
           "gloria"
         ]
-      }
+      },
+      "calendarEvents": [
+        {
+          "id": "covadonga-asturias-solemnity-sep-8",
+          "type": "liturgical",
+          "label": "Solemnidad de Nuestra Señora de Covadonga, Patrona de Asturias",
+          "dateRule": {
+            "type": "fixed",
+            "day": 8,
+            "month": 9
+          },
+          "scope": {
+            "type": "particular",
+            "country": "ES",
+            "region": "Principado de Asturias",
+            "authority": "Arzobispado de Oviedo"
+          },
+          "rank": "Solemnidad",
+          "sourceIds": [
+            "covadonga-oviedo-solemnity-2011"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": true
+        }
+      ]
     },
     {
       "id": "virgen-de-montserrat",
@@ -1861,7 +2037,8 @@
         "day": 27,
         "month": 4,
         "movable": false,
-        "liturgicalRank": "Solemnidad"
+        "liturgicalRank": "Solemnidad",
+        "note": "Solemnidad propia de Nuestra Señora de Montserrat, Patrona de las diócesis catalanas, celebrada el 27 de abril; no es una solemnidad universal."
       },
       "prayerStructure": {
         "type": "standard-novena",
@@ -1873,7 +2050,31 @@
           "ave-maria",
           "gloria"
         ]
-      }
+      },
+      "calendarEvents": [
+        {
+          "id": "montserrat-catalonia-solemnity-apr-27",
+          "type": "liturgical",
+          "label": "Solemnidad de Nuestra Señora de Montserrat, Patrona de las diócesis catalanas",
+          "dateRule": {
+            "type": "fixed",
+            "day": 27,
+            "month": 4
+          },
+          "scope": {
+            "type": "particular",
+            "country": "ES",
+            "region": "Diócesis de Cataluña",
+            "authority": "Abadía de Montserrat y diócesis catalanas"
+          },
+          "rank": "Solemnidad",
+          "sourceIds": [
+            "montserrat-abbey-solemnity-2021"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": true
+        }
+      ]
     },
     {
       "id": "virgen-del-rocio",
