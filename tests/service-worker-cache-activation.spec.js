@@ -24,10 +24,13 @@ test("la activación migra imágenes y JSON offline sin reemplazar catálogos nu
         "workbox-runtime-cache"
     ];
     const imageRequest = { url: "https://example.test/assets/images/santos/san-jose.webp" };
+    const currentImageRequest = { url: "https://example.test/assets/images/santos/virgen-actualizada.webp" };
     const jsonRequest = { url: "https://example.test/data/san-jose.json" };
     const refreshedJsonRequest = { url: "https://example.test/data/catalog/santos.json" };
     const htmlRequest = { url: "https://example.test/index.html" };
     const imageResponse = { cached: "image" };
+    const olderImageResponse = { cached: "older-image" };
+    const currentImageResponse = { cached: "current-image" };
     const jsonResponse = { cached: "offline-json" };
     const refreshedJsonResponse = { cached: "new-json" };
     const deleted = [];
@@ -35,22 +38,29 @@ test("la activación migra imágenes y JSON offline sin reemplazar catálogos nu
     let claimed = false;
     const listeners = {};
     const olderCache = {
-        async keys() { return [jsonRequest]; },
-        async match(request) { return request === jsonRequest ? { cached: "older-json" } : undefined; }
+        async keys() { return [jsonRequest, imageRequest]; },
+        async match(request) {
+            if (request === jsonRequest) return { cached: "older-json" };
+            if (request === imageRequest) return olderImageResponse;
+            return undefined;
+        }
     };
     const previousCache = {
-        async keys() { return [imageRequest, jsonRequest, refreshedJsonRequest, htmlRequest]; },
+        async keys() { return [imageRequest, jsonRequest, refreshedJsonRequest, htmlRequest, currentImageRequest]; },
         async match(request) {
             if (request === imageRequest) return imageResponse;
             if (request === jsonRequest) return jsonResponse;
             if (request === refreshedJsonRequest) return { cached: "old-json" };
+            if (request === currentImageRequest) return { cached: "old-current-image" };
             return undefined;
         }
     };
     const currentCache = {
-        async keys() { return [refreshedJsonRequest]; },
+        async keys() { return [refreshedJsonRequest, currentImageRequest]; },
         async match(request) {
-            return request === refreshedJsonRequest ? refreshedJsonResponse : undefined;
+            if (request === refreshedJsonRequest) return refreshedJsonResponse;
+            if (request === currentImageRequest) return currentImageResponse;
+            return undefined;
         },
         async delete() { return true; },
         async put(request, response) { migrated.push({ request, response }); }
