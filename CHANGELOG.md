@@ -1,3 +1,13 @@
+## [1.9.6] — Calendario mariano y estabilización PWA
+
+- Se incorporan ocho eventos litúrgicos territoriales con fechas, rangos y ámbitos eclesiásticos explícitos.
+- Se completan 35 eventos marianos, 39 referencias y 58 fuentes verificadas, sin referencias huérfanas.
+- Se corrigen las expectativas de Las Lajas para distinguir la programación pastoral de un rango litúrgico técnico.
+- Se retiran rangos heredados de nivel raíz de 20 fichas para evitar que rangos particulares se presenten como universales.
+- Se refuerzan pruebas E2E para fechas, ámbitos, rangos y programación de novenas.
+- Se conserva la migración de caché anterior y se actualiza el Service Worker a **v509** para que las instalaciones existentes reciban los datos nuevos.
+- Se mantiene la versión funcional separada de la versión de caché.
+
 ## [1.9.5] — Estabilización, confiabilidad y cierre de la etapa
 
 - Se consolida la versión funcional 1.9.5 como referencia de la aplicación.
