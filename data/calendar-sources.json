@@ -1209,29 +1209,6 @@
       "notes": "La carta pastoral recuerda que la Sagrada Congregación de Ritos confirmó el patronazgo el 27 de abril de 1921, fijó la fiesta el 8 de septiembre y le atribuyó los privilegios y honores propios de los patronos principales."
     },
     {
-      "id": "cev-liturgical-calendar-2022-2023-chiquinquira-maracaibo",
-      "title": "Calendario Litúrgico 2022-2023",
-      "publisher": "Conferencia Episcopal Venezolana — Comisión de Liturgia, Música y Arte Sagrado",
-      "authorityType": "episcopal-conference",
-      "scope": {
-        "type": "diocesan",
-        "jurisdiction": "Arquidiócesis de Maracaibo, Venezuela",
-        "countryCode": "VE"
-      },
-      "url": "https://conferenciaepiscopalvenezolana.com/wp-content/uploads/2023/01/Calendario-liturgico-pastoral-2022-2023-version-1.pdf#page=205",
-      "language": "es",
-      "publishedAt": "2023-01-19",
-      "accessedAt": "2026-12-29",
-      "evidenceType": "liturgical-calendar",
-      "supports": [
-        "event-date",
-        "event-scope",
-        "liturgical-rank"
-      ],
-      "status": "verified",
-      "notes": "El Calendario Litúrgico 2022-2023 de la Conferencia Episcopal Venezolana, p. 205, registra el 18 de noviembre de 2023 y, en las celebraciones propias, «Arquidiócesis de Maracaibo: Ntra. Sra. de Chiquinquirá (Solemnidad)». Fuente episcopal oficial que respalda la fecha, el ámbito y el rango particular."
-    },
-    {
       "id": "covadonga-oviedo-solemnity-2011",
       "title": "Homilía en la solemnidad de Nuestra Señora de Covadonga",
       "publisher": "Arzobispado de Oviedo",
@@ -1309,7 +1286,7 @@
         "jurisdiction": "Arquidiócesis de Maracaibo, Venezuela",
         "countryCode": "VE"
       },
-      "url": "https://conferenciaepiscopalvenezolana.com/wp-content/uploads/2023/01/Calendario-liturgico-pastoral-2022-2023-version-1.pdf",
+      "url": "https://conferenciaepiscopalvenezolana.com/wp-content/uploads/2023/01/Calendario-liturgico-pastoral-2022-2023-version-1.pdf#page=205",
       "language": "es",
       "accessedAt": "2026-12-29",
       "evidenceType": "liturgical-calendar",
@@ -1319,7 +1296,8 @@
         "liturgical-rank"
       ],
       "status": "verified",
-      "notes": "El calendario litúrgico-pastoral oficial de la CEV incluye, el 18 de noviembre, la entrada particular «Arquidiócesis de Maracaibo: Ntra. Sra. de Chiquinquirá (Solemnidad)». La fuente acredita la fecha y el rango en el calendario propio arquidiocesano; no es una solemnidad nacional."
+      "notes": "El calendario litúrgico-pastoral oficial de la CEV, p. 205, incluye el 18 de noviembre de 2023 la entrada particular «Arquidiócesis de Maracaibo: Ntra. Sra. de Chiquinquirá (Solemnidad)». La fuente acredita la fecha y el rango en el calendario propio arquidiocesano; no es una solemnidad nacional.",
+      "publishedAt": "2023-01-19"
     }
   ],
   "notes": "Fuentes piloto incorporadas por evidencia documental. 'verified' significa que el documento y los atributos indicados se han comprobado; no significa que todos los usos o ámbitos de una fecha estén automáticamente aprobados."
