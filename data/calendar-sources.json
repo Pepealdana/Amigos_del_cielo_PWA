@@ -1095,6 +1095,230 @@
       ],
       "status": "verified",
       "notes": "La CEB documenta el 5 de agosto como una de las dos celebraciones importantes de Nuestra Señora de Copacabana y describe la peregrinación de fieles. La fuente no asigna un rango litúrgico técnico a esta fecha; se registra como celebración devocional local, distinta de la Fiesta del 2 de febrero del calendario propio boliviano."
+    },
+    {
+      "id": "santa-maria-antigua-panama-solemnity-2001",
+      "title": "Historia de la advocación de Santa María en el Istmo y confirmación del patronazgo de Panamá",
+      "publisher": "Arquidiócesis de Panamá",
+      "authorityType": "archdiocese",
+      "scope": {
+        "type": "particular",
+        "jurisdiction": "Iglesia católica en Panamá",
+        "countryCode": "PA"
+      },
+      "url": "https://arquidiocesisdepanama.org/historia-la-advocacion-santa-maria-istmo/",
+      "language": "es",
+      "accessedAt": "2026-12-29",
+      "evidenceType": "official-publication",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "liturgical-rank"
+      ],
+      "status": "verified",
+      "notes": "La Arquidiócesis de Panamá documenta la confirmación del patronazgo nacional por la Santa Sede y establece el 9 de septiembre como fiesta en todo el país con rango de Solemnidad y misa propia."
+    },
+    {
+      "id": "reina-paz-diocese-san-miguel-solemnity-2020",
+      "title": "Instructivo para medios de comunicación: Fiestas Reina de la Paz, Patrona de El Salvador",
+      "publisher": "Diócesis de San Miguel",
+      "authorityType": "diocese",
+      "scope": {
+        "type": "particular",
+        "jurisdiction": "Iglesia católica en El Salvador",
+        "countryCode": "SV"
+      },
+      "url": "https://diocesisdesanmiguelsv.org/wp-content/uploads/2020/11/INSTRUCTIVO-Fiestas-Reina-de-la-Paz.pdf",
+      "language": "es",
+      "publishedAt": "2020-11-20",
+      "accessedAt": "2026-12-29",
+      "evidenceType": "official-publication",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "liturgical-rank"
+      ],
+      "status": "verified",
+      "notes": "El instructivo diocesano denomina expresamente Solemnidad a la celebración de Nuestra Señora Reina de la Paz el 21 de noviembre y la identifica como Patrona de El Salvador."
+    },
+    {
+      "id": "reina-paz-cedes-national-patronage-2026",
+      "title": "La Conferencia Episcopal de El Salvador proclama un Año Mariano Nacional",
+      "publisher": "Conferencia Episcopal de El Salvador",
+      "authorityType": "episcopal-conference",
+      "scope": {
+        "type": "particular",
+        "jurisdiction": "Iglesia católica en El Salvador",
+        "countryCode": "SV"
+      },
+      "url": "https://iglesia.org.sv/conferencia-episcopal-de-el-salvador-proclama-un-ano-mariano-nacional-que-inicia-este-21-de-noviembre-de-2026/",
+      "language": "es",
+      "publishedAt": "2026-11-21",
+      "accessedAt": "2026-12-29",
+      "evidenceType": "official-publication",
+      "supports": [
+        "event-date",
+        "event-scope"
+      ],
+      "status": "verified",
+      "notes": "La Conferencia Episcopal sitúa la fiesta de Nuestra Señora de la Paz el 21 de noviembre y la identifica como celebración nacional que reúne a la Iglesia salvadoreña."
+    },
+    {
+      "id": "divina-providencia-vatican-patronage-1969",
+      "title": "Litterae Apostolicae S. Ioannis Portoricensis: declaración de Nuestra Señora de la Divina Providencia como Patrona principal de Puerto Rico",
+      "publisher": "Santa Sede — Pablo VI",
+      "authorityType": "holy-see",
+      "scope": {
+        "type": "particular",
+        "jurisdiction": "Puerto Rico",
+        "countryCode": "PR"
+      },
+      "url": "https://www.vatican.va/content/paul-vi/la/apost_letters/documents/hf_p-vi_apl_19691119_s-ioannis.html",
+      "language": "la",
+      "publishedAt": "1969-11-19",
+      "accessedAt": "2026-12-29",
+      "evidenceType": "official-decree",
+      "supports": [
+        "event-scope"
+      ],
+      "status": "verified",
+      "notes": "Las Letras Apostólicas de Pablo VI constituyen a Nuestra Señora de la Divina Providencia como Patrona principal de toda la nación puertorriqueña."
+    },
+    {
+      "id": "divina-providencia-radio-vaticana-solemnity-2013",
+      "title": "Puerto Rico celebra a su Patrona, Nuestra Señora de la Divina Providencia",
+      "publisher": "Radio Vaticana",
+      "authorityType": "holy-see-media",
+      "scope": {
+        "type": "particular",
+        "jurisdiction": "Iglesia católica en Puerto Rico",
+        "countryCode": "PR"
+      },
+      "url": "https://www.archivioradiovaticana.va/storico/2013/11/19/puerto_rico_celebra_a_su_patrona%2C_nuestra_se%C3%B1ora_de_la_divina/spa-747901",
+      "language": "es",
+      "publishedAt": "2013-11-19",
+      "accessedAt": "2026-12-29",
+      "evidenceType": "official-publication",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "liturgical-rank"
+      ],
+      "status": "verified",
+      "notes": "Radio Vaticana informa que el decreto de Pablo VI trasladó la Solemnidad del 2 de enero al 19 de noviembre, fecha de la proclamación de la Patrona principal."
+    },
+    {
+      "id": "almudena-madrid-liturgical-solemnity-2020",
+      "title": "La Vicaría General y la Delegación de Liturgia aclaran el calendario de celebraciones litúrgicas del 8 al 10 de noviembre",
+      "publisher": "Archidiócesis de Madrid",
+      "authorityType": "diocese",
+      "scope": {
+        "type": "diocesan",
+        "jurisdiction": "Archidiócesis de Madrid, España",
+        "countryCode": "ES"
+      },
+      "url": "https://archimadrid.org/index.php/oficina-de-informacion/noticias-madrid/la-delegacion-episcopal-de-liturgia-recuerda-la-obligacion-de-celebrar-la-dedicacion-de-la-basilica-de-letran",
+      "language": "es",
+      "publishedAt": "2020-11-03",
+      "accessedAt": "2026-12-29",
+      "evidenceType": "official-liturgical-guidance",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "liturgical-rank"
+      ],
+      "status": "verified",
+      "notes": "La Delegación Episcopal de Liturgia identifica expresamente el 9 de noviembre como solemnidad de Santa María la Real de la Almudena y señala el uso de los formularios litúrgicos propios diocesanos."
+    },
+    {
+      "id": "valle-cev-decree-feast-1921",
+      "title": "Carta Pastoral conjunta por el centenario de la proclamación de Nuestra Señora del Valle como Patrona de la Diócesis de Guayana",
+      "publisher": "Conferencia Episcopal Venezolana y obispos del Oriente venezolano",
+      "authorityType": "episcopal-conference",
+      "scope": {
+        "type": "particular",
+        "jurisdiction": "Oriente venezolano, territorio de la antigua Diócesis de Guayana",
+        "countryCode": "VE"
+      },
+      "url": "https://conferenciaepiscopalvenezolana.com/wp-content/uploads/2021/07/100-an%CC%83os-VIRGEN-DEL-VALLE-Carta-Pastoral-27072021-Definitivo.pdf#page=3",
+      "language": "es",
+      "publishedAt": "2021-07-27",
+      "accessedAt": "2026-12-29",
+      "evidenceType": "official-pastoral-letter",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "liturgical-rank"
+      ],
+      "status": "verified",
+      "notes": "La carta pastoral recuerda que la Sagrada Congregación de Ritos confirmó el patronazgo el 27 de abril de 1921, fijó la fiesta el 8 de septiembre y le atribuyó los privilegios y honores propios de los patronos principales."
+    },
+    {
+      "id": "chiquinquira-maracaibo-basilica-solemnity-2021",
+      "title": "Programa oficial de fiestas patronales 2021: Solemnidad de Nuestra Señora del Rosario de Chiquinquirá",
+      "publisher": "Basílica Santuario de Nuestra Señora del Rosario de Chiquinquirá",
+      "authorityType": "sanctuary",
+      "scope": {
+        "type": "diocesan",
+        "jurisdiction": "Arquidiócesis de Maracaibo, Venezuela",
+        "countryCode": "VE"
+      },
+      "url": "https://media.diarioversionfinal.com/wp-content/uploads/2021/11/Programa-2021-Fiestas-Patronales.pdf#page=7",
+      "language": "es",
+      "accessedAt": "2026-12-29",
+      "evidenceType": "official-programme",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "liturgical-rank"
+      ],
+      "status": "verified",
+      "notes": "El programa de fiestas patronales de la Basílica identifica el 18 de noviembre como Solemnidad de Nuestra Señora del Rosario de Chiquinquirá y documenta la celebración presidida por el Arzobispo de Maracaibo."
+    },
+    {
+      "id": "covadonga-oviedo-solemnity-2011",
+      "title": "Homilía en la solemnidad de Nuestra Señora de Covadonga",
+      "publisher": "Arzobispado de Oviedo",
+      "authorityType": "diocese",
+      "scope": {
+        "type": "particular",
+        "jurisdiction": "Principado de Asturias, España",
+        "countryCode": "ES"
+      },
+      "url": "https://iglesiadeasturias.org/homilia/homilia-la-solemnidad-nuestra-senora-covadonga/",
+      "language": "es",
+      "publishedAt": "2011-09-08",
+      "accessedAt": "2026-12-29",
+      "evidenceType": "official-homily",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "liturgical-rank"
+      ],
+      "status": "verified",
+      "notes": "El Arzobispado de Oviedo publica la homilía de la solemnidad celebrada en Covadonga el 8 de septiembre de 2011."
+    },
+    {
+      "id": "montserrat-abbey-solemnity-2021",
+      "title": "Solemnitat de la Mare de Déu de Montserrat, Patrona de Catalunya — horarios litúrgicos",
+      "publisher": "Abadía de Montserrat",
+      "authorityType": "sanctuary",
+      "scope": {
+        "type": "particular",
+        "jurisdiction": "Diócesis de Cataluña, España",
+        "countryCode": "ES"
+      },
+      "url": "https://abadiamontserrat.cat/wp-content/uploads/2021/04/SolemnitatMareDeuMontserrat-horaris.pdf#page=2",
+      "language": "ca",
+      "accessedAt": "2026-12-29",
+      "evidenceType": "official-liturgical-programme",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "liturgical-rank"
+      ],
+      "status": "verified",
+      "notes": "El programa oficial de la Abadía denomina Solemnidad a la celebración de la patrona de Cataluña y fija sus oficios litúrgicos el 27 de abril."
     }
   ],
   "notes": "Fuentes piloto incorporadas por evidencia documental. 'verified' significa que el documento y los atributos indicados se han comprobado; no significa que todos los usos o ámbitos de una fecha estén automáticamente aprobados."
