@@ -12,7 +12,7 @@ Una novena no se considera aprobada por tener nueve objetos JSON o textos distin
 
 ## Inventario y progreso
 
-**Línea base actual:** 121 novenas publicadas; 119 de estructura estándar y dos de estructura especial (Divina Misericordia y Aguinaldos), todas incluidas en el inventario y la auditoría. El cribado automático identificó 13 repeticiones exactas en `life.text` y 2.419 campos cortos como señales de lectura; estas señales no equivalen por sí solas a defectos ni a aprobación editorial.
+**Línea base actual:** 121 novenas publicadas; 119 de estructura estándar y dos de estructura especial (Divina Misericordia y Aguinaldos), todas incluidas en el inventario y la auditoría. El cribado automático identificó 13 repeticiones exactas en `life.text` y 2.389 campos cortos como señales de lectura; estas señales no equivalen por sí solas a defectos ni a aprobación editorial.
 
 
 | Categoría | Publicadas |
