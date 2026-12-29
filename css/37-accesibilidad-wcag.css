@@ -386,3 +386,80 @@ body.dark #view .camino-page button.btn.btn-accent[data-action="draw-patron"],
 body[data-theme="dark"] #view .camino-page button.btn.btn-accent[data-action="draw-patron"] {
   color: #f4e7c8 !important;
 }
+
+
+/* E2E 2026-12-29: los componentes de Biblioteca y citas se montan
+   fuera de #view en algunas rutas. Estos selectores globales corrigen
+   el contraste efectivo sin modificar fondos ni la paleta azul. */
+button.btn.btn-accent[data-action="draw-patron"] {
+  color: #302510 !important;
+}
+button[data-action="library-explorer-mode"] {
+  color: #40566c !important;
+}
+blockquote.saint-quote,
+blockquote.saint-quote > footer {
+  color: #595959 !important;
+}
+.library-upcoming-copy,
+.library-upcoming-copy strong,
+.library-upcoming-copy .library-card-label,
+.library-upcoming-copy .library-upcoming-start,
+.library-upcoming-copy .library-upcoming-feast,
+button.library-upcoming-button {
+  color: #40566c !important;
+}
+html.dark-preload button.btn.btn-accent[data-action="draw-patron"],
+html[data-theme="oscuro"] button.btn.btn-accent[data-action="draw-patron"],
+html[data-theme="dark"] button.btn.btn-accent[data-action="draw-patron"],
+body.dark button.btn.btn-accent[data-action="draw-patron"],
+body[data-theme="dark"] button.btn.btn-accent[data-action="draw-patron"] {
+  color: #f4e7c8 !important;
+}
+html.dark-preload button[data-action="library-explorer-mode"],
+html[data-theme="oscuro"] button[data-action="library-explorer-mode"],
+html[data-theme="dark"] button[data-action="library-explorer-mode"],
+body.dark button[data-action="library-explorer-mode"],
+body[data-theme="dark"] button[data-action="library-explorer-mode"],
+html.dark-preload blockquote.saint-quote,
+html.dark-preload blockquote.saint-quote > footer,
+html[data-theme="oscuro"] blockquote.saint-quote,
+html[data-theme="oscuro"] blockquote.saint-quote > footer,
+html[data-theme="dark"] blockquote.saint-quote,
+html[data-theme="dark"] blockquote.saint-quote > footer,
+body.dark blockquote.saint-quote,
+body.dark blockquote.saint-quote > footer,
+body[data-theme="dark"] blockquote.saint-quote,
+body[data-theme="dark"] blockquote.saint-quote > footer,
+html.dark-preload .library-upcoming-copy,
+html.dark-preload .library-upcoming-copy strong,
+html.dark-preload .library-upcoming-copy .library-card-label,
+html.dark-preload .library-upcoming-copy .library-upcoming-start,
+html.dark-preload .library-upcoming-copy .library-upcoming-feast,
+html.dark-preload button.library-upcoming-button,
+html[data-theme="oscuro"] .library-upcoming-copy,
+html[data-theme="oscuro"] .library-upcoming-copy strong,
+html[data-theme="oscuro"] .library-upcoming-copy .library-card-label,
+html[data-theme="oscuro"] .library-upcoming-copy .library-upcoming-start,
+html[data-theme="oscuro"] .library-upcoming-copy .library-upcoming-feast,
+html[data-theme="oscuro"] button.library-upcoming-button,
+html[data-theme="dark"] .library-upcoming-copy,
+html[data-theme="dark"] .library-upcoming-copy strong,
+html[data-theme="dark"] .library-upcoming-copy .library-card-label,
+html[data-theme="dark"] .library-upcoming-copy .library-upcoming-start,
+html[data-theme="dark"] .library-upcoming-copy .library-upcoming-feast,
+html[data-theme="dark"] button.library-upcoming-button,
+body.dark .library-upcoming-copy,
+body.dark .library-upcoming-copy strong,
+body.dark .library-upcoming-copy .library-card-label,
+body.dark .library-upcoming-copy .library-upcoming-start,
+body.dark .library-upcoming-copy .library-upcoming-feast,
+body.dark button.library-upcoming-button,
+body[data-theme="dark"] .library-upcoming-copy,
+body[data-theme="dark"] .library-upcoming-copy strong,
+body[data-theme="dark"] .library-upcoming-copy .library-card-label,
+body[data-theme="dark"] .library-upcoming-copy .library-upcoming-start,
+body[data-theme="dark"] .library-upcoming-copy .library-upcoming-feast,
+body[data-theme="dark"] button.library-upcoming-button {
+  color: #dce9f5 !important;
+}
