@@ -154,3 +154,33 @@ body.dark #view .library-new .library-upcoming-item .library-upcoming-feast {
 #view .library-new button.btn-secondary {
   color: #1e3852 !important;
 }
+
+
+/* Inspiración: contraste AA para la acción dorada de descubrimiento. */
+#view .camino-page button.btn-accent[data-action="draw-patron"] {
+  color: #3b2f17 !important;
+}
+
+
+/* Correcciones de contraste detectadas por la auditoría E2E WCAG AA.
+   Selectores directos para los elementos reales de las vistas. */
+#view blockquote.saint-quote > footer {
+  color: #595959 !important;
+}
+#view button.btn-accent[data-action="draw-patron"] {
+  color: #3b2f17 !important;
+}
+html.dark-preload #view blockquote.saint-quote > footer,
+html[data-theme="oscuro"] #view blockquote.saint-quote > footer,
+html[data-theme="dark"] #view blockquote.saint-quote > footer,
+body.dark #view blockquote.saint-quote > footer,
+body[data-theme="dark"] #view blockquote.saint-quote > footer {
+  color: #b2c4d3 !important;
+}
+html.dark-preload #view button.btn-accent[data-action="draw-patron"],
+html[data-theme="oscuro"] #view button.btn-accent[data-action="draw-patron"],
+html[data-theme="dark"] #view button.btn-accent[data-action="draw-patron"],
+body.dark #view button.btn-accent[data-action="draw-patron"],
+body[data-theme="dark"] #view button.btn-accent[data-action="draw-patron"] {
+  color: #f4e7c8 !important;
+}
