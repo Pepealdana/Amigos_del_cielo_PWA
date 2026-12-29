@@ -93,7 +93,7 @@ function cargarProgreso() {
             "No se pudo leer el progreso guardado. Se conserva el contenido original para evitar pérdida de datos:",
             error
         );
-        return;
+        return { ok: false, migrated: false, migrationPending: false, reason: "read-error" };
     }
 
     if (!progresoGuardado || typeof progresoGuardado !== "object" || Array.isArray(progresoGuardado)) {
@@ -102,7 +102,7 @@ function cargarProgreso() {
         console.error(
             "El progreso guardado tiene un formato inesperado. Se conserva el contenido original."
         );
-        return;
+        return { ok: false, migrated: false, migrationPending: false, reason: "invalid-format" };
     }
 
     state.progreso = progresoGuardado;
@@ -173,7 +173,14 @@ function cargarProgreso() {
         }
     }
 
-    guardarEnStorage(STORAGE_KEYS.PROGRESS, state.progreso);
+    // Persistir únicamente si la normalización cambió el formato guardado.
+    // Si el navegador no tiene espacio, conservar el JSON original y comunicar
+    // que la migración queda pendiente para que pueda reintentarse.
+    const progresoNormalizado = JSON.stringify(state.progreso);
+    const migracionNecesaria =
+        contenido !== null && contenido !== progresoNormalizado;
+    const migracionGuardada = !migracionNecesaria ||
+        guardarEnStorage(STORAGE_KEYS.PROGRESS, state.progreso);
 
     const ids = Object.keys(state.progreso);
 
@@ -186,6 +193,19 @@ function cargarProgreso() {
     } else {
         state.ultimaNovenaId = null;
     }
+
+    if (migracionNecesaria && !migracionGuardada) {
+        console.warn(
+            "La migración del progreso está pendiente. Los datos originales siguen conservados."
+        );
+    }
+
+    return {
+        ok: migracionGuardada,
+        migrated: migracionNecesaria && migracionGuardada,
+        migrationPending: migracionNecesaria && !migracionGuardada,
+        reason: migracionNecesaria && !migracionGuardada ? "write-failed" : null
+    };
 }
 
 function guardarProgreso() {
@@ -306,10 +326,12 @@ function guardarIntenciones() {
 
 function inicializarStorage() {
     cargarFavoritos();
-    cargarProgreso();
+    const resultadoProgreso = cargarProgreso();
     cargarConfiguracion();
     cargarPatronoAnual();
     cargarIntenciones();
+
+    return { progreso: resultadoProgreso };
 }
 
 
