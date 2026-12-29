@@ -9,7 +9,7 @@
     "month": 11,
     "text": "18 de noviembre",
     "movable": false,
-    "note": "Solemnidad propia celebrada el 18 de noviembre en la Arquidiócesis de Maracaibo, según el programa oficial de la Basílica Santuario; no se extiende a otras jurisdicciones.",
+    "note": "El Calendario Litúrgico 2022-2023 de la Conferencia Episcopal Venezolana registra el 18 de noviembre como Solemnidad propia de la Arquidiócesis de Maracaibo; no se extiende a otras jurisdicciones.",
     "liturgicalRank": "Solemnidad"
   },
   "quote": null,
@@ -332,7 +332,7 @@
         "type": "diocesan",
         "country": "VE",
         "region": "Arquidiócesis de Maracaibo",
-        "authority": "Basílica Santuario de Nuestra Señora del Rosario de Chiquinquirá"
+        "authority": "Arquidiócesis de Maracaibo"
       },
       "rank": "Solemnidad",
       "sourceIds": [
