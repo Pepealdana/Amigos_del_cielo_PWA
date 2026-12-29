@@ -28,7 +28,7 @@ En el último corte conocido, el único PR abierto era el #239. Confirmar siempr
 - 35 registros marianos en el catálogo.
 - 35 eventos de calendario concordantes entre catálogo y fichas.
 - 39 referencias a fuentes en los eventos.
-- 58 fuentes en el registro central.
+- 58 fuentes en el registro central: 57 verificadas y una marcada `needs-review` por una discrepancia histórica, sin vinculación a eventos activos.
 - Cero referencias de fuente huérfanas.
 - Siete alias históricos de identificadores conservados y documentados.
 - Se añadieron eventos territoriales para Santa María la Antigua, Reina de la Paz, Divina Providencia, Almudena, Nuestra Señora del Valle, Chiquinquirá de Maracaibo, Covadonga y Montserrat.
