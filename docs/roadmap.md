@@ -2,11 +2,11 @@
 
 ## Estado de referencia
 
-- **Versión funcional:** 1.9.5, definida en `js/config/appConfig.js`.
+- **Versión funcional:** 1.9.6, definida en `js/config/appConfig.js`.
 - **Novenas publicadas:** 121.
-- **Service Worker:** `amigos-del-cielo-v508`.
+- **Service Worker:** `amigos-del-cielo-v509`.
 - **Rama principal:** `main`.
-- **Estado:** etapa 1.9.5 integrada; la siguiente evolución debe planificarse como una etapa nueva.
+- **Estado:** etapa 1.9.6 en cierre de estabilización; las siguientes mejoras deben planificarse como una etapa nueva.
 
 La versión funcional identifica el producto. El identificador de caché del Service Worker controla la renovación de recursos en los dispositivos. No deben confundirse ni actualizarse de forma automática al mismo ritmo.
 
