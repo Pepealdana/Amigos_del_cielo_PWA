@@ -152,7 +152,10 @@
       "day": 5,
       "theme": "Caridad",
       "title": "Servir al necesitado",
-      "life": "La imagen de Nuestra Señora de la Almudena fue coronada solemnemente el 10 de noviembre de 1948.",
+      "life": {
+        "title": "Conozcamos su historia",
+        "text": "La imagen de Nuestra Señora de la Almudena fue coronada solemnemente el 10 de noviembre de 1948."
+      },
       "learning": {
         "title": "¿Qué podemos aprender?",
         "text": "El servicio a quien necesita ayuda hace visible la misericordia de Dios."
