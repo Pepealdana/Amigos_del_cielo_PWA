@@ -326,3 +326,63 @@ html[data-theme="dark"] #view .catalog-search-hint {
   color: #dce9f5 !important;
   background-color: #1b2937 !important;
 }
+
+
+/* Correcciones E2E 2026-12-29: contraste en Inspiración, explorador,
+   cita bíblica y tarjetas de próximas celebraciones. */
+#view .camino-page button.btn.btn-accent[data-action="draw-patron"] {
+  color: #302510 !important;
+}
+#view button[data-action="library-explorer-mode"] {
+  color: #40566c !important;
+}
+#view blockquote.saint-quote,
+#view blockquote.saint-quote > footer {
+  color: #595959 !important;
+}
+#view .library-new article.library-upcoming-item .library-upcoming-copy,
+#view .library-new article.library-upcoming-item .library-upcoming-copy strong,
+#view .library-new article.library-upcoming-item .library-upcoming-copy .library-card-label,
+#view .library-new article.library-upcoming-item .library-upcoming-copy .library-upcoming-start,
+#view .library-new article.library-upcoming-item .library-upcoming-copy .library-upcoming-feast,
+#view .library-new article.library-upcoming-item button.library-upcoming-button {
+  color: #40566c !important;
+}
+html.dark-preload #view button[data-action="library-explorer-mode"],
+html[data-theme="oscuro"] #view button[data-action="library-explorer-mode"],
+html[data-theme="dark"] #view button[data-action="library-explorer-mode"],
+body.dark #view button[data-action="library-explorer-mode"],
+body[data-theme="dark"] #view button[data-action="library-explorer-mode"],
+html.dark-preload #view .library-new article.library-upcoming-item .library-upcoming-copy,
+html.dark-preload #view .library-new article.library-upcoming-item .library-upcoming-copy strong,
+html.dark-preload #view .library-new article.library-upcoming-item .library-upcoming-copy .library-card-label,
+html.dark-preload #view .library-new article.library-upcoming-item .library-upcoming-copy .library-upcoming-start,
+html.dark-preload #view .library-new article.library-upcoming-item .library-upcoming-copy .library-upcoming-feast,
+html.dark-preload #view .library-new article.library-upcoming-item button.library-upcoming-button,
+html[data-theme="oscuro"] #view .library-new article.library-upcoming-item .library-upcoming-copy,
+html[data-theme="oscuro"] #view .library-new article.library-upcoming-item .library-upcoming-copy strong,
+html[data-theme="oscuro"] #view .library-new article.library-upcoming-item .library-upcoming-copy .library-card-label,
+html[data-theme="oscuro"] #view .library-new article.library-upcoming-item .library-upcoming-copy .library-upcoming-start,
+html[data-theme="oscuro"] #view .library-new article.library-upcoming-item .library-upcoming-copy .library-upcoming-feast,
+html[data-theme="oscuro"] #view .library-new article.library-upcoming-item button.library-upcoming-button,
+html[data-theme="dark"] #view .library-new article.library-upcoming-item .library-upcoming-copy,
+html[data-theme="dark"] #view .library-new article.library-upcoming-item .library-upcoming-copy strong,
+html[data-theme="dark"] #view .library-new article.library-upcoming-item .library-upcoming-copy .library-card-label,
+html[data-theme="dark"] #view .library-new article.library-upcoming-item .library-upcoming-copy .library-upcoming-start,
+html[data-theme="dark"] #view .library-new article.library-upcoming-item .library-upcoming-copy .library-upcoming-feast,
+html[data-theme="dark"] #view .library-new article.library-upcoming-item button.library-upcoming-button,
+body.dark #view .library-new article.library-upcoming-item .library-upcoming-copy,
+body.dark #view .library-new article.library-upcoming-item .library-upcoming-copy strong,
+body.dark #view .library-new article.library-upcoming-item .library-upcoming-copy .library-card-label,
+body.dark #view .library-new article.library-upcoming-item .library-upcoming-copy .library-upcoming-start,
+body.dark #view .library-new article.library-upcoming-item .library-upcoming-copy .library-upcoming-feast,
+body.dark #view .library-new article.library-upcoming-item button.library-upcoming-button {
+  color: #dce9f5 !important;
+}
+html.dark-preload #view .camino-page button.btn.btn-accent[data-action="draw-patron"],
+html[data-theme="oscuro"] #view .camino-page button.btn.btn-accent[data-action="draw-patron"],
+html[data-theme="dark"] #view .camino-page button.btn.btn-accent[data-action="draw-patron"],
+body.dark #view .camino-page button.btn.btn-accent[data-action="draw-patron"],
+body[data-theme="dark"] #view .camino-page button.btn.btn-accent[data-action="draw-patron"] {
+  color: #f4e7c8 !important;
+}
