@@ -38,8 +38,8 @@ La aplicación se documenta actualmente como versión **1.9.6**, con **121 noven
 
 No fusionar hasta que:
 
-- [ ] Los nueve checks requeridos por el ruleset de main estén presentes y en estado `success`.
-- [ ] No haya checks pendientes, en cola, cancelados o fallidos.
+- [ ] Los tres estados requeridos por el ruleset activo de `main` estén presentes y en estado `success`: `E2E — escritorio y Android emulado`, `Controles estáticos de seguridad` y `validate`.
+- [ ] Todas las ejecuciones CI previstas para el último SHA hayan terminado correctamente; no haya checks pendientes, en cola, cancelados, fallidos o ausentes.
 - [ ] El PR esté actualizado con la rama base.
 - [ ] El diff y los archivos modificados hayan sido revisados.
 - [ ] Los cambios de seguridad y permisos sean coherentes con mínimo privilegio.
