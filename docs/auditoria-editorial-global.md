@@ -2,16 +2,16 @@
 
 ## Alcance
 
-El catálogo vigente contiene **121 contenidos publicados**: 68 Santos, 9 Beatos, 35 advocaciones marianas y 9 devociones. El universo de novenas estándar de esta auditoría comprende **119 registros**; se excluyen dos estructuras especiales:
+El catálogo vigente contiene **121 novenas publicadas**: 68 Santos, 9 Beatos, 35 advocaciones marianas y 9 devociones. La auditoría cubre las **121 novenas**: 119 siguen la estructura estándar y dos tienen estructuras especiales con validación propia:
 
 - **Divina Misericordia:** conservar literalmente el texto y la secuencia del Diario de Santa Faustina. No aplicar reescritura, normalización ni ampliación editorial.
 - **Novena de Navidad / Aguinaldos:** contenido tradicional colombiano independiente, con su orden y oraciones propias; no se somete al esquema estándar.
 
-El universo de revisión estándar se calcula desde los catálogos maestros publicados, no desde una cifra codificada manualmente. El resultado del auditor debe indicar cuántos registros elegibles encontró y qué archivos pudo analizar.
+El total se calcula desde los cuatro catálogos maestros publicados, no desde una cifra codificada manualmente. El auditor informa el total de 121, separa 119 novenas estándar y 2 especiales, y valida los archivos y campos específicos de cada estructura.
 
 ## Línea base del diagnóstico automático
 
-La última ejecución de CI revisada encontró 119 novenas estándar analizables, sin archivos bloqueados ni errores de catálogo. La línea base detectó 13 casos de repetición exacta en `life.text`. Se realizó una intervención en las 13 fichas: cada uno de sus nueve días recibió un texto diferenciado, tomando como base el relato histórico ya registrado y añadiendo una aplicación espiritual coherente con el tema del día. La intervención no añade episodios históricos nuevos ni modifica la historia general. La comprobación de repetición exacta debe volver a ejecutarse sobre el nuevo commit; la revisión humana de progresión, tono, precisión doctrinal y correspondencia con las fuentes sigue pendiente. También se detectaron 2.419 campos con menos de 35 palabras. **La longitud se trata como señal para lectura, no como error ni criterio de aprobación**: una oración breve puede ser válida.
+La ejecución de CI debe encontrar 121 novenas publicadas: 119 estándar y 2 especiales validadas con sus propios criterios, sin archivos bloqueados ni errores de catálogo. La línea base detectó 13 casos de repetición exacta en `life.text`. Se realizó una intervención en las 13 fichas: cada uno de sus nueve días recibió un texto diferenciado, tomando como base el relato histórico ya registrado y añadiendo una aplicación espiritual coherente con el tema del día. La intervención no añade episodios históricos nuevos ni modifica la historia general. La comprobación de repetición exacta debe volver a ejecutarse sobre el nuevo commit; la revisión humana de progresión, tono, precisión doctrinal y correspondencia con las fuentes sigue pendiente. También se detectaron 2.419 campos con menos de 35 palabras. **La longitud se trata como señal para lectura, no como error ni criterio de aprobación**: una oración breve puede ser válida.
 
 La comprobación de trazabilidad examinó 526 referencias declaradas: 388 tienen título y URL directa, mientras 138 son referencias sin enlace directo. Hay 31 novenas con al menos una referencia sin enlace y 30 sin ninguna fuente enlazada. La validación de catálogos también emitió 63 advertencias de metadatos: 23 rangos litúrgicos ausentes, 7 diferencias de identificadores que pueden ser alias históricos, 6 diferencias de nombre y 26 discrepancias de campos `feast` (las categorías pueden solaparse). Son pendientes de reconciliación, no prueba automática de error doctrinal.
 
@@ -23,7 +23,7 @@ El repositorio contiene 124 imágenes bajo `assets/images/`. Se generó el inven
 
 ## Secuencia diaria objetivo
 
-Para cada novena estándar, salvo particularidades legítimas documentadas:
+Para cada novena estándar, salvo particularidades legítimas documentadas; Divina Misericordia y Aguinaldos se revisan con sus estructuras protegidas propias:
 
 1. Señal de la cruz: «En el nombre del Padre, del Hijo y del Espíritu Santo. Amén».
 2. Oración inicial o «todos los días», común a los nueve días y adecuada a la advocación, santo o devoción.
@@ -71,4 +71,4 @@ Un resultado automático «sin incidencias estructurales» no equivale a auditor
 
 ## Exclusiones protegidas
 
-La automatización debe omitir el id divina-misericordia y cualquier registro con prayerStructure.type igual a divine-mercy. La Navidad se gestiona en su propia estructura tradicional y no se cuenta como novena estándar de nueve días.
+La automatización no debe excluir del contador ninguna novena publicada. Divina Misericordia (prayerStructure.type = divine-mercy) y Novena de Aguinaldos (traditional-christmas) se incluyen en el total de 121 y se validan con reglas especiales, sin aplicarles el esquema estándar.
