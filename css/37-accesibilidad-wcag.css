@@ -249,3 +249,16 @@ button.btn.btn-accent[data-action="draw-patron"] {
 :where(html.dark-preload, html[data-theme="oscuro"], html[data-theme="dark"], body.dark, body[data-theme="dark"]) button.btn.btn-accent[data-action="draw-patron"] {
   color: #f4e7c8 !important;
 }
+
+
+/* Contraste AA real para el texto de tarjetas de próximas celebraciones.
+   Los nodos se renderizan dentro de .library-upcoming-item, no de
+   .library-upcoming-copy/.library-new en todas las variantes de Biblioteca. */
+#view .library-upcoming-item,
+#view .library-upcoming-item :is(strong, span, p, button, a) {
+  color: #40566c !important;
+}
+:where(html.dark-preload, html[data-theme="oscuro"], html[data-theme="dark"], body.dark, body[data-theme="dark"]) #view .library-upcoming-item,
+:where(html.dark-preload, html[data-theme="oscuro"], html[data-theme="dark"], body.dark, body[data-theme="dark"]) #view .library-upcoming-item :is(strong, span, p, button, a) {
+  color: #dce9f5 !important;
+}
