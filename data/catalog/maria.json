@@ -1445,7 +1445,7 @@
     },
     {
       "id": "nuestra-senora-de-las-lajas",
-      "name": "Nuestra Señora de Las Lajas",
+      "name": "Nuestra Señora del Rosario de Las Lajas",
       "status": "published",
       "category": "maria",
       "sourceFile": "data/nuestra-senora-del-rosario-de-las-lajas.json",
@@ -1485,7 +1485,7 @@
         {
           "id": "lajas-vigil-sep-15",
           "type": "pastoral",
-          "label": "Vísperas de la solemnidad de Nuestra Señora del Rosario de Las Lajas",
+          "label": "Vísperas de la celebración patronal local (programación 2026)",
           "dateRule": {
             "type": "fixed",
             "day": 15,
@@ -1737,7 +1737,7 @@
     },
     {
       "id": "virgen-de-andacollo",
-      "name": "Nuestra Señora de Andacollo",
+      "name": "Nuestra Señora del Rosario de Andacollo",
       "status": "published",
       "category": "maria",
       "sourceFile": "data/nuestra-senora-del-rosario-de-andacollo.json",
