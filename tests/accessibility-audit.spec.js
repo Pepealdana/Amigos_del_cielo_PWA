@@ -170,7 +170,7 @@ test("el catálogo mantiene contraste AA de chips y ayuda en tema oscuro", async
   const result = await page.evaluate(() => {
     const ratio = (foreground, background) => {
       const luminance = color => {
-        const values = color.match(/\\d+/g).slice(0, 3).map(Number).map(value => value / 255);
+        const values = color.slice(color.indexOf('(') + 1, color.indexOf(')')).split(',').map(Number).map(value => value / 255);
         const linear = values.map(value => value <= 0.04045 ? value / 12.92 : ((value + 0.055) / 1.055) ** 2.4);
         return 0.2126 * linear[0] + 0.7152 * linear[1] + 0.0722 * linear[2];
       };
