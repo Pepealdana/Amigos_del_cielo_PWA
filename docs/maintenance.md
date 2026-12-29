@@ -15,7 +15,7 @@ Este documento conserva los acuerdos operativos necesarios para mantener el proy
 
 ## Estado de auditoría de preparación para compartir
 
-La revisión de los cinco bloques está en curso. El inventario de referencia es `docs/registro-auditoria-novenas.csv` y se genera a partir de los cuatro catálogos. La comprobación automática separa errores estructurales de señales editoriales: la longitud breve no se considera defecto por sí sola. No declarar la auditoría editorial cerrada hasta completar la verificación humana de contenido y fuentes. La publicación requiere además pruebas de accesibilidad, actualización/offline, licencias y dispositivo físico.
+La revisión de los cinco bloques está en curso. El inventario de referencia es `docs/registro-auditoria-novenas.csv` y se genera a partir de los cuatro catálogos. La comprobación automática separa errores estructurales de señales editoriales: la longitud breve no se considera defecto por sí sola. No declarar la auditoría editorial cerrada hasta completar la verificación humana de contenido y fuentes. La publicación requiere además pruebas de accesibilidad, actualización/offline, licencias y dispositivo físico. El inventario de 124 imágenes está en `docs/asset-licensing-audit.csv` y no debe considerarse aprobado hasta verificar cada recurso.
 
 ## Principios que no se deben romper
 
