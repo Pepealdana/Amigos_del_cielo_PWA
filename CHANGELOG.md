@@ -6,6 +6,8 @@
 - Se retiran rangos heredados de nivel raíz de 24 fichas marianas para evitar que rangos particulares se presenten como universales.
 - Se refuerzan pruebas E2E para fechas, ámbitos, rangos y programación de novenas.
 - Se conserva la migración de caché anterior y se actualiza el Service Worker a **v509** para que las instalaciones existentes reciban los datos nuevos.
+- La migración de imágenes conserva la copia más reciente y evita que una caché antigua sobrescriba imágenes actuales; la regresión queda cubierta por una prueba específica.
+- La solemnidad de Chiquinquirá de Maracaibo queda respaldada por el Calendario Litúrgico oficial de la CEV (2022-2023, p. 205), con autoridad y ámbito arquidiocesano explícitos.
 - Se mantiene la versión funcional separada de la versión de caché.
 
 ## [1.9.5] — Estabilización, confiabilidad y cierre de la etapa
