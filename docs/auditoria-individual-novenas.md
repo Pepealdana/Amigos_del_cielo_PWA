@@ -2,7 +2,7 @@
 
 ## Objetivo y regla de trabajo
 
-Revisar individualmente cada contenido publicado. El inventario inicial confirmado en los catálogos contiene **119 novenas**: 68 Santos, 9 Beatos, 35 Advocaciones marianas y 7 Devociones. La Novena de Aguinaldos se incorporará como la número 120, sin desplazar ni sustituir las existentes. Las nuevas incorporaciones continuarán la numeración.
+Revisar individualmente las **121 novenas publicadas**: 68 Santos, 9 Beatos, 35 Advocaciones marianas y 9 Devociones. De ellas, 119 siguen la estructura estándar y dos son estructuras especiales protegidas: Divina Misericordia y Novena de Aguinaldos. Santo Niño de Atocha forma parte de las nueve devociones publicadas. El archivo `docs/registro-auditoria-novenas.csv` es el inventario vigente; las tablas históricas de este documento no deben usarse como contador actual.
 
 Cada novena pasa por dos niveles distintos:
 1. **Auditoría estructural:** nueve jornadas, campos presentes, diversidad entre jornadas, apertura/cierre, oraciones configuradas, fuentes y excepciones litúrgicas.
@@ -12,21 +12,26 @@ Una novena no se considera aprobada por tener nueve objetos JSON o textos distin
 
 ## Inventario y progreso
 
+**Línea base actual:** 121 novenas publicadas; 119 de estructura estándar y dos de estructura especial (Divina Misericordia y Aguinaldos), todas incluidas en el inventario y la auditoría. El cribado automático identificó 13 repeticiones exactas en `life.text` y 2.389 campos cortos como señales de lectura; estas señales no equivalen por sí solas a defectos ni a aprobación editorial.
+
+
 | Categoría | Publicadas |
 |---|---:|
 | Santos | 68 |
 | Beatos | 9 |
 | Advocaciones marianas | 35 |
-| Devociones | 7 |
-| **Total actual** | **119** |
-| Novena de Aguinaldos | **+1 (n.º 120)** |
+| Devociones | 9 |
+| **Total de novenas publicadas** | **121** |
+| Novenas de estructura estándar | 119 |
+| Novenas de estructura especial | 2 |
 
-- [x] Inventario de catálogos confirmado: 119.
-- [x] Primera pasada estructural de 50 contenidos de Santos.
-- [ ] Auditoría estructural de los 69 contenidos restantes.
-- [ ] Revisión editorial y doctrinal profunda de las 119 novenas.
-- [ ] Incorporación y validación de la Novena de Aguinaldos n.º 120.
-- [ ] Establecer revisión recurrente para cada nueva novena.
+- [x] Inventario de los cuatro catálogos actualizado: 121 novenas.
+- [x] Incorporación de Santo Niño de Atocha al inventario.
+- [ ] Diagnóstico estructural de las 121 novenas (119 estándar y 2 especiales).
+- [ ] Revisión editorial y doctrinal de las 121 novenas, respetando las dos estructuras especiales.
+- [ ] Revisión independiente de Divina Misericordia y Aguinaldos, respetando sus estructuras.
+- [ ] Verificación de enlaces y trazabilidad de las fuentes declaradas.
+- [ ] Establecer revisión recurrente para cada nueva incorporación.
 
 ## Primera pasada estructural: contenidos 1–30
 

@@ -2,8 +2,21 @@
 
 ## Línea base vigente
 
-La aplicación se documenta actualmente como versión **1.9.5**, con **121 novenas** y caché **amigos-del-cielo-v501**. Antes de modificar estos valores, confirmar los datos en `js/config/appConfig.js`, los catálogos y `service-worker.js`. La versión funcional y la versión de caché no son equivalentes.
+La aplicación se documenta actualmente como versión **1.9.5**, con **121 novenas** y caché **amigos-del-cielo-v507**. Antes de modificar estos valores, confirmar los datos en `js/config/appConfig.js`, los catálogos y `service-worker.js`. La versión funcional y la versión de caché no son equivalentes.
 
+
+## Condiciones específicas para declarar una versión compartible
+
+- [ ] El inventario coincide con los cuatro catálogos maestros y contempla los contenidos especiales.
+- [ ] El diagnóstico separa errores estructurales, repeticiones exactas y señales de longitud; no declara aprobado el contenido por una métrica automática.
+- [ ] Cada novena tiene revisión editorial y de fuentes registrada; las excepciones tradicionales están protegidas.
+- [ ] No quedan referencias sin URL directa sin una justificación bibliográfica explícita y verificable.
+- [ ] Las advertencias de identificadores, nombres y campos de celebración están reconciliadas o documentadas como alias/excepciones intencionales.
+- [ ] Las vistas principales superan la comprobación de contraste WCAG AA en tema claro y oscuro.
+- [ ] Se verifican actualización, persistencia y funcionamiento offline en una instalación existente.
+- [ ] Se comprueba la URL publicada y se completa una prueba en dispositivo físico.
+- [ ] Se revisan las licencias y la procedencia de textos, imágenes y recursos.
+- [ ] Se completa `docs/asset-licensing-audit.csv` para las 124 imágenes y se documentan licencias/atribuciones verificables.
 
 ## Antes de abrir un Pull Request
 
