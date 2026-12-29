@@ -287,3 +287,16 @@ html[data-theme="oscuro"] #view blockquote.saint-quote > footer,
 html[data-theme="dark"] #view blockquote.saint-quote > footer {
   color: #d0dce7 !important;
 }
+
+
+/* Refuerzo final: contraste AA en botones de acción y referencias de cita.
+   Se conserva el azul de la identidad y se evita heredar grises de componentes. */
+#view button.btn.btn-secondary[data-action="open-novena"] {
+  color: #172f47 !important;
+}
+#view blockquote.saint-quote {
+  color: #595959 !important;
+}
+#view blockquote.saint-quote > footer {
+  color: #595959 !important;
+}
