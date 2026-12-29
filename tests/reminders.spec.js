@@ -1,0 +1,80 @@
+const { test, expect } = require("@playwright/test");
+
+test.describe("Recordatorios web", () => {
+    test("muestra la configuración de recordatorios y explica el alcance de esta versión", async ({ page }) => {
+        await page.goto("/");
+        await page.evaluate(() => navegar("configuracion"));
+
+        await expect(page.getByRole("heading", { name: "Recordatorios de oración" })).toBeVisible();
+        await expect(page.locator("#reminder-time")).toHaveValue("19:00");
+        await expect(page.locator("#reminder-enabled")).toBeDisabled();
+        await expect(page.locator(".reminder-support-note")).toContainText("mientras Amigos del Cielo permanece abierto");
+    });
+
+    test("normaliza y conserva las preferencias sin aceptar horas inválidas", async ({ page }) => {
+        await page.goto("/");
+        const result = await page.evaluate(() => {
+            const normalizada = normalizarConfiguracionSegura({
+                tema: "claro",
+                tamanoTexto: "normal",
+                idioma: "es",
+                region: "CO",
+                recordatorios: { habilitados: true, hora: "27:90" }
+            });
+            state.configuracion = normalizada;
+            guardarConfiguracion();
+            return {
+                recordatorios: normalizada.recordatorios,
+                guardado: JSON.parse(localStorage.getItem(STORAGE_KEYS.SETTINGS)).recordatorios
+            };
+        });
+
+        expect(result.recordatorios).toEqual({ habilitados: true, hora: "19:00" });
+        expect(result.guardado).toEqual({ habilitados: true, hora: "19:00" });
+    });
+
+    test("permite activar el recordatorio y guardar la hora cuando el permiso está concedido", async ({ page, context, browserName }) => {
+        test.skip(browserName !== "chromium", "La concesión automatizada del permiso se valida en Chromium.");
+        await context.grantPermissions(["notifications"]);
+        await page.goto("/");
+        await page.evaluate(() => navegar("configuracion"));
+
+        const enabled = page.locator("#reminder-enabled");
+        await expect(enabled).toBeEnabled();
+        await enabled.check();
+        await page.locator("#reminder-time").fill("20:15");
+
+        await expect.poll(() => page.evaluate(() => state.configuracion.recordatorios)).toEqual({
+            habilitados: true,
+            hora: "20:15"
+        });
+        await page.reload();
+        await page.evaluate(() => navegar("configuracion"));
+        await expect(page.locator("#reminder-enabled")).toBeChecked();
+        await expect(page.locator("#reminder-time")).toHaveValue("20:15");
+    });
+
+    test("no envía avisos si no hay ninguna novena en curso", async ({ page, context, browserName }) => {
+        test.skip(browserName !== "chromium", "La concesión automatizada del permiso se valida en Chromium.");
+        await context.grantPermissions(["notifications"]);
+        await page.goto("/");
+        const resultado = await page.evaluate(async () => {
+            state.progreso = {};
+            state.configuracion.recordatorios = { habilitados: true, hora: "19:00" };
+            localStorage.removeItem("adc-reminder-last-fired");
+            const fecha = new Date();
+            fecha.setHours(19, 0, 0, 0);
+            return ADCRecordatorios.comprobar(fecha);
+        });
+        expect(resultado).toBe(false);
+    });
+
+    test("el Service Worker contiene los manejadores Push y de apertura de notificaciones", async ({ request }) => {
+        const response = await request.get("/service-worker.js");
+        expect(response.ok()).toBeTruthy();
+        const source = await response.text();
+        expect(source).toContain('self.addEventListener("push"');
+        expect(source).toContain('self.addEventListener("notificationclick"');
+        expect(source).toContain("showNotification");
+    });
+});
