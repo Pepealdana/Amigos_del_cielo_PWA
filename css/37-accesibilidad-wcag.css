@@ -266,3 +266,24 @@ body.dark #view .novena-page blockquote.saint-quote > footer,
 body[data-theme="dark"] #view .novena-page blockquote.saint-quote > footer {
   color: #b2c4d3 !important;
 }
+
+
+/* Selectores finales de contraste: los componentes también aparecen sin .catalog-page. */
+#view .catalog-search-hint {
+  color: #595959 !important;
+}
+body.dark #view .catalog-search-hint,
+html.dark-preload #view .catalog-search-hint,
+html[data-theme="oscuro"] #view .catalog-search-hint,
+html[data-theme="dark"] #view .catalog-search-hint {
+  color: #d0dce7 !important;
+}
+#view blockquote.saint-quote > footer {
+  color: #595959 !important;
+}
+body.dark #view blockquote.saint-quote > footer,
+html.dark-preload #view blockquote.saint-quote > footer,
+html[data-theme="oscuro"] #view blockquote.saint-quote > footer,
+html[data-theme="dark"] #view blockquote.saint-quote > footer {
+  color: #d0dce7 !important;
+}
