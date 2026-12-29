@@ -9,7 +9,7 @@
     "month": 8,
     "text": "2 de agosto",
     "movable": false,
-    "note": "La fiesta de Nuestra Señora de los Ángeles se celebra el 2 de agosto; es Patrona de Costa Rica."
+    "note": "El 2 de agosto se celebra la Solemnidad de Nuestra Señora de los Ángeles, Patrona de Costa Rica, según la Conferencia Episcopal de Costa Rica. El rango se limita al calendario propio costarricense."
   },
   "liturgicalRank": "Solemnidad",
   "quote": null,
@@ -286,7 +286,13 @@
     "San Juan Pablo II, Santa Misa en Costa Rica, 3 de marzo de 1983.",
     "San Juan Pablo II, A los obispos de Costa Rica en visita ad limina, 21 de abril de 1989.",
     "San Juan XXIII, Discurso al Presidente de Costa Rica, 18 de marzo de 1962.",
-    "Benedicto XVI, Discurso al Embajador de Costa Rica ante la Santa Sede, 3 de diciembre de 2010."
+    "Benedicto XVI, Discurso al Embajador de Costa Rica ante la Santa Sede, 3 de diciembre de 2010.",
+    {
+      "title": "Fiestas nacionales en honor a Nuestra Señora de los Ángeles; la Conferencia Episcopal identifica el 2 de agosto como solemnidad",
+      "organization": "Conferencia Episcopal de Costa Rica",
+      "url": "https://www.iglesiacr.org/fiestas-nacionales-en-honor-a-nuestra-senora-de-los-angeles/",
+      "type": "official"
+    }
   ],
   "status": "published",
   "category": "María"
