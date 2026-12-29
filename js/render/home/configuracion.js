@@ -69,6 +69,32 @@ function renderConfiguracion() {
                 </div>
             </section>
 
+            <section class="simple-panel settings-section settings-reminders-panel" aria-labelledby="settings-reminders-title">
+                <div class="settings-section-heading">
+                    <span class="settings-section-symbol" aria-hidden="true">♧</span>
+                    <div><h3 id="settings-reminders-title">Recordatorios de oración</h3><p>Recibe un aviso a la hora que prefieras cuando tengas una novena en curso.</p></div>
+                </div>
+                <div class="settings-control-group reminder-settings">
+                    <div class="reminder-permission-row">
+                        <div>
+                            <h4>Permiso de notificaciones</h4>
+                            <p id="reminder-permission-status" class="settings-help" role="status" aria-live="polite">Comprobando disponibilidad…</p>
+                        </div>
+                        <button class="btn btn-outline" id="reminder-permission-button" type="button" data-reminder-action="request-permission">Activar notificaciones</button>
+                    </div>
+                    <label class="reminder-toggle" for="reminder-enabled">
+                        <span><strong>Recordatorio diario</strong><small>Solo se enviará si tienes una novena activa.</small></span>
+                        <input id="reminder-enabled" type="checkbox" data-reminder-setting="enabled" ${state.configuracion?.recordatorios?.habilitados === true ? "checked" : ""} disabled>
+                    </label>
+                    <div class="reminder-time-control">
+                        <label for="reminder-time">Hora preferida</label>
+                        <input id="reminder-time" type="time" value="${/^(?:[01]\d|2[0-3]):[0-5]\d$/.test(state.configuracion?.recordatorios?.hora || "") ? state.configuracion.recordatorios.hora : "19:00"}" data-reminder-setting="time" ${state.configuracion?.recordatorios?.habilitados === true ? "" : "disabled"}>
+                    </div>
+                    <p class="settings-help reminder-support-note">En esta versión, el aviso programado funciona mientras Amigos del Cielo permanece abierto. Para recibir notificaciones con la aplicación cerrada será necesario conectar un servicio de envío Push.</p>
+                    <p id="reminder-next-status" class="settings-help" aria-live="polite"></p>
+                </div>
+            </section>
+
             <section class="simple-panel settings-section settings-data-panel" aria-labelledby="settings-data-title">
                 <div class="settings-section-heading">
                     <span class="settings-section-symbol" aria-hidden="true">▤</span>

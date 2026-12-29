@@ -279,7 +279,8 @@ test.describe("Resiliencia del almacenamiento local", () => {
             tema: "claro",
             tamanoTexto: "normal",
             idioma: "es",
-            region: "CO"
+            region: "CO",
+            recordatorios: { habilitados: false, hora: "19:00" }
         });
         expect(result.html).not.toContain("data-inyectado");
         expect(result.html).not.toContain("propiedadExtra");

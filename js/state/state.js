@@ -24,7 +24,11 @@ const state = {
         tema: "claro",
         idioma: "es",
         region: "CO",
-        tamanoTexto: "normal"
+        tamanoTexto: "normal",
+        recordatorios: {
+            habilitados: false,
+            hora: "19:00"
+        }
     },
     busqueda: "",
     busquedaCatalogo: "",

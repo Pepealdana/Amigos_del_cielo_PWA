@@ -4,7 +4,7 @@
 
 - **Versión funcional:** 1.9.5, definida en `js/config/appConfig.js`.
 - **Novenas publicadas:** 121.
-- **Service Worker:** `amigos-del-cielo-v507`.
+- **Service Worker:** `amigos-del-cielo-v508`.
 - **Rama principal:** `main`.
 - **Estado:** etapa 1.9.5 integrada; la siguiente evolución debe planificarse como una etapa nueva.
 
