@@ -32,7 +32,7 @@ En el último corte conocido, el único PR abierto era el #239. Confirmar siempr
 - Cero referencias de fuente huérfanas.
 - Siete alias históricos de identificadores conservados y documentados.
 - Se añadieron eventos territoriales para Santa María la Antigua, Reina de la Paz, Divina Providencia, Almudena, Nuestra Señora del Valle, Chiquinquirá de Maracaibo, Covadonga y Montserrat.
-- Se retiró el campo heredado raíz `liturgicalRank` de los 21 archivos marianos que lo conservaban.
+- Se retiró el campo heredado raíz `liturgicalRank` de los 24 archivos marianos que lo conservaban.
 - El Quinche conserva un evento devocional sin rango técnico; Andacollo conserva la Solemnidad en su evento diocesano.
 - Las 13 fichas intervenidas en el PR #239 tienen revisión humana de sus nueve jornadas y oraciones completada.
 
