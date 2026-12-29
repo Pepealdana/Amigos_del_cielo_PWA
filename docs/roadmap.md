@@ -10,7 +10,7 @@
 
 La versión funcional identifica el producto. El identificador de caché del Service Worker controla la renovación de recursos en los dispositivos. No deben confundirse ni actualizarse de forma automática al mismo ritmo.
 
-## Etapa 1.9.5 — estabilización y cierre
+## Etapa 1.9.6 — estabilización y cierre
 
 La etapa actual consolida la experiencia de oración, el progreso de novenas y la confiabilidad de la PWA.
 
@@ -20,7 +20,7 @@ La etapa actual consolida la experiencia de oración, el progreso de novenas y l
 - [x] Reforzar el guardado atómico de la finalización de novenas.
 - [x] Informar sobre migraciones de progreso que no se hayan podido completar.
 - [x] Mejorar contraste y accesibilidad de componentes de interfaz.
-- [x] Mantener el Service Worker en caché v501.
+- [x] Actualizar el Service Worker a caché v509 con migración desde v508.
 - [x] Mantener validaciones E2E, seguridad, CodeQL, Lighthouse y controles de dependencias.
 - [x] Actualizar README, historial de cambios y documentación operativa.
 
@@ -44,7 +44,7 @@ No crear una aplicación Android independiente ni duplicar lógica de negocio si
 
 ## Próximas líneas de evolución
 
-Estas líneas son propuestas, no compromisos incluidos en la versión 1.9.5. Cada una requiere priorización, alcance y criterios de aceptación.
+Estas líneas son propuestas, no compromisos incluidos en la versión 1.9.6. Cada una requiere priorización, alcance y criterios de aceptación.
 
 ### Calidad editorial y contenido
 - [ ] Mantener auditoría de las 121 novenas: estructura, fuentes, citas, fechas y coherencia doctrinal.
