@@ -89,7 +89,7 @@ Casos limítrofes resueltos:
 - **Nuestra Señora del Rosario de Andacollo:** se conserva el 26 de diciembre como Solemnidad propia de la Arquidiócesis de La Serena, respaldada por su evento diocesano; se retiró el duplicado heredado de nivel raíz.
 - **Inmaculada Concepción y Lourdes:** mantienen sus rangos del calendario general.
 
-Se retiró el campo heredado de nivel raíz `liturgicalRank` de los 21 archivos marianos que lo conservaban. Los rangos se mantienen en `feast.liturgicalRank` cuando corresponden a la ficha y, para celebraciones territoriales, en `calendarEvents[].rank`. Esto evita que el campo raíz actúe como fallback ambiguo y presente una solemnidad local como universal.
+Se retiró el campo heredado de nivel raíz `liturgicalRank` de los 24 archivos marianos que lo conservaban. Los rangos se mantienen en `feast.liturgicalRank` cuando corresponden a la ficha y, para celebraciones territoriales, en `calendarEvents[].rank`. Esto evita que el campo raíz actúe como fallback ambiguo y presente una solemnidad local como universal.
 
 ### Correcciones aplicadas durante la comparación
 
