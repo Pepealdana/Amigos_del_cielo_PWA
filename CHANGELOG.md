@@ -3,7 +3,7 @@
 - Se incorporan ocho eventos litúrgicos territoriales con fechas, rangos y ámbitos eclesiásticos explícitos.
 - Se registran 35 eventos marianos y 40 referencias a fuentes (39 fuentes distintas; la referencia de Las Lajas se reutiliza en sus dos eventos); el registro central contiene 59 fuentes (58 verificadas y una marcada `needs-review`, no vinculada a eventos activos). Todas las referencias de los eventos apuntan a fuentes existentes.
 - Se corrigen las expectativas de Las Lajas para distinguir la programación pastoral de un rango litúrgico técnico.
-- Se retiran rangos heredados de nivel raíz de 21 fichas para evitar que rangos particulares se presenten como universales.
+- Se retiran rangos heredados de nivel raíz de 24 fichas marianas para evitar que rangos particulares se presenten como universales.
 - Se refuerzan pruebas E2E para fechas, ámbitos, rangos y programación de novenas.
 - Se conserva la migración de caché anterior y se actualiza el Service Worker a **v509** para que las instalaciones existentes reciban los datos nuevos.
 - Se mantiene la versión funcional separada de la versión de caché.
