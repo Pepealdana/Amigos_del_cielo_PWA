@@ -919,6 +919,116 @@
       ],
       "status": "verified",
       "notes": "El texto oficial de Liturgia de las Horas señala que la Virgen de los Treinta y Tres, Patrona principal del Uruguay, se celebra el 8 de noviembre como Solemnidad; fue aprobado por el Consejo Permanente de la CEU en 1992."
+    },
+    {
+      "id": "ceb-copacabana-calendar-2019",
+      "title": "Calendario Litúrgico Propio de Bolivia: Nuestra Señora de Copacabana, Fiesta del 2 de febrero",
+      "publisher": "Conferencia Episcopal Boliviana — aprobado por la Congregación para el Culto Divino",
+      "authorityType": "national-conference",
+      "scope": {
+        "type": "national",
+        "jurisdiction": "Bolivia"
+      },
+      "url": "https://evangelizacion.ceb.bo/wp-content/uploads/2019/12/CALENDARIO-LITURGICO-2019-FILM.pdf#page=10",
+      "language": "es",
+      "publishedAt": "2019-12-01",
+      "accessedAt": "2026-12-29",
+      "evidenceType": "official-calendar",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "liturgical-rank"
+      ],
+      "status": "verified",
+      "notes": "El calendario propio boliviano registra el 2 de febrero como Fiesta de Nuestra Señora de Copacabana, unida a la Presentación del Señor. El 5 de agosto no se registra como rango litúrgico propio."
+    },
+    {
+      "id": "arzobispado-asuncion-caacupe-inmaculada-2024",
+      "title": "El ciclo natalicio 2024: la solemnidad de la Inmaculada Concepción celebrada en Paraguay bajo la advocación de Nuestra Señora de Caacupé",
+      "publisher": "Arzobispado de la Santísima Asunción",
+      "authorityType": "archdiocese",
+      "scope": {
+        "type": "national",
+        "jurisdiction": "Paraguay"
+      },
+      "url": "https://arzobispado.org.py/el-ciclo-natalicio-2024-un-tiempo-de-esperanza/",
+      "language": "es",
+      "publishedAt": "2024-12-01",
+      "accessedAt": "2026-12-29",
+      "evidenceType": "official-publication",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "event-name"
+      ],
+      "status": "verified",
+      "notes": "La solemnidad del 8 de diciembre es la Inmaculada Concepción; Caacupé es la advocación bajo la que se vive con especial fervor en Paraguay. No constituye una segunda solemnidad independiente."
+    },
+    {
+      "id": "obispado-santa-clara-caridad-solemnity-2026",
+      "title": "Solemnidad de Nuestra Señora de la Caridad, Patrona de Cuba, mensaje del Obispo de Santa Clara",
+      "publisher": "Obispado de Santa Clara — Conferencia de Obispos Católicos de Cuba",
+      "authorityType": "diocese",
+      "scope": {
+        "type": "national",
+        "jurisdiction": "Cuba"
+      },
+      "url": "https://iglesiacubana.org/podcast/solemnidad-de-la-virgen-de-la-caridad/",
+      "language": "es",
+      "publishedAt": "2026-09-08",
+      "accessedAt": "2026-12-29",
+      "evidenceType": "official-publication",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "liturgical-rank"
+      ],
+      "status": "verified",
+      "notes": "El Obispado de Santa Clara denomina expresamente Solemnidad de Nuestra Señora de la Caridad a la celebración del 8 de septiembre como Patrona de Cuba. El rango se limita al calendario propio cubano."
+    },
+    {
+      "id": "vatican-news-altagracia-feast-of-church-1927",
+      "title": "La República Dominicana celebra año jubilar dedicado a la Virgen de Altagracia",
+      "publisher": "Vatican News",
+      "authorityType": "holy-see-media",
+      "scope": {
+        "type": "national",
+        "jurisdiction": "República Dominicana"
+      },
+      "url": "https://www.vaticannews.va/es/iglesia/news/2022-04/ano-jubilar-virgen-altagracia-rep-dominicana-celebraciones.html",
+      "language": "es",
+      "publishedAt": "2022-04-01",
+      "accessedAt": "2026-12-29",
+      "evidenceType": "official-publication",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "liturgical-rank"
+      ],
+      "status": "verified",
+      "notes": "Vatican News informa que Pío XI declaró fiesta de la Iglesia la celebración del 21 de enero en 1927. Sin embargo, una comunicación posterior de la Conferencia del Episcopado Dominicano, difundida por Vatican News en 2024, denomina solemnidad a la celebración nacional; prevalece esa evidencia más reciente para el rango propio dominicano."
+    },
+    {
+      "id": "cee-pilar-calendar-2026",
+      "title": "Calendario Litúrgico 2026: Bienaventurada Virgen María del Pilar, fiesta",
+      "publisher": "Conferencia Episcopal Española",
+      "authorityType": "national-conference",
+      "scope": {
+        "type": "national",
+        "jurisdiction": "España"
+      },
+      "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/01/Calendario-Liturgico-CEE-2026.pdf#page=323",
+      "language": "es",
+      "publishedAt": "2026-01-01",
+      "accessedAt": "2026-12-29",
+      "evidenceType": "official-calendar",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "liturgical-rank"
+      ],
+      "status": "verified",
+      "notes": "El calendario litúrgico español de 2026 registra el 12 de octubre como Fiesta de la Bienaventurada Virgen María del Pilar. En determinados calendarios particulares de Aragón, Huesca y el Arzobispado Castrense figura como solemnidad; no extrapolar ese grado a toda España."
     }
   ],
   "notes": "Fuentes piloto incorporadas por evidencia documental. 'verified' significa que el documento y los atributos indicados se han comprobado; no significa que todos los usos o ámbitos de una fecha estén automáticamente aprobados."
