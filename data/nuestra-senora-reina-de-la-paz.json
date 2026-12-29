@@ -307,12 +307,6 @@
       "organization": "Diócesis de San Miguel",
       "url": "https://diocesisdesanmiguelsv.org/wp-content/uploads/2020/11/INSTRUCTIVO-Fiestas-Reina-de-la-Paz.pdf",
       "type": "official"
-    },
-    {
-      "title": "La Conferencia Episcopal de El Salvador proclama un Año Mariano Nacional",
-      "organization": "Conferencia Episcopal de El Salvador",
-      "url": "https://iglesia.org.sv/conferencia-episcopal-de-el-salvador-proclama-un-ano-mariano-nacional-que-inicia-este-21-de-noviembre-de-2026/",
-      "type": "official"
     }
   ],
   "status": "published",
@@ -335,8 +329,7 @@
       },
       "rank": "Solemnidad",
       "sourceIds": [
-        "reina-paz-diocese-san-miguel-solemnity-2020",
-        "reina-paz-cedes-national-patronage-2026"
+        "reina-paz-diocese-san-miguel-solemnity-2020"
       ],
       "displayInCalendar": true,
       "schedulesNovena": true
