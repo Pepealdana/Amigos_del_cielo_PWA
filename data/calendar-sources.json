@@ -1073,6 +1073,28 @@
       ],
       "status": "verified",
       "notes": "Documento primario de la Santa Sede. En las páginas 5–6 del volumen (líneas 31–43 de la transcripción web) se identifica la iglesia de San Juan de Dios de Maracaibo, que custodia la imagen de la Virgen de Chiquinquirá, y se concede el título y dignidad de Basílica Menor. El breve está fechado en Roma el 18 de mayo de 1920."
+    },
+    {
+      "id": "ceb-copacabana-august-5-devotional-2024",
+      "title": "Celebraciones especiales en los primeros días de agosto: Nuestra Señora de Copacabana, 5 de agosto",
+      "publisher": "Conferencia Episcopal Boliviana — Área de Evangelización",
+      "authorityType": "national-conference",
+      "scope": {
+        "type": "diocesan",
+        "jurisdiction": "Santuario de Copacabana, Diócesis de El Alto, Bolivia"
+      },
+      "url": "https://evangelizacion.ceb.bo/celebraciones-especiales-en-los-primeros-dias-de-agosto/",
+      "language": "es",
+      "publishedAt": "2024-07-31",
+      "accessedAt": "2026-12-29",
+      "evidenceType": "official-publication",
+      "supports": [
+        "event-date",
+        "devotional-practice",
+        "event-scope"
+      ],
+      "status": "verified",
+      "notes": "La CEB documenta el 5 de agosto como una de las dos celebraciones importantes de Nuestra Señora de Copacabana y describe la peregrinación de fieles. La fuente no asigna un rango litúrgico técnico a esta fecha; se registra como celebración devocional local, distinta de la Fiesta del 2 de febrero del calendario propio boliviano."
     }
   ],
   "notes": "Fuentes piloto incorporadas por evidencia documental. 'verified' significa que el documento y los atributos indicados se han comprobado; no significa que todos los usos o ámbitos de una fecha estén automáticamente aprobados."
