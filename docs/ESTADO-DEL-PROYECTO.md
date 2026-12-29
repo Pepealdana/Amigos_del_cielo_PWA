@@ -19,7 +19,7 @@ Este documento es la referencia de continuidad del proyecto. Debe actualizarse d
 - **PR #238:** sincronización de referencias de caché v507 — fusionado.
 - **PR #240:** recordatorios locales de oración — fusionado en `main` mediante `fc95293e4cd9088497c2d652d32a6a030464c328`.
 - **PR #241:** documentación de procedencia de las 124 imágenes generadas con IA — fusionado.
-- **PR #239:** correcciones editoriales y territoriales marianas, preparación de la versión 1.9.6 y caché v509 — candidato de cierre. No fusionar hasta que los nueve checks requeridos pasen sobre el último SHA.
+- **PR #239:** correcciones editoriales y territoriales marianas, preparación de la versión 1.9.6 y caché v509 — candidato de cierre. No fusionar hasta que los tres checks obligatorios del ruleset activo de `main` —`E2E — escritorio y Android emulado`, `Controles estáticos de seguridad` y `validate`— pasen sobre el último SHA, y todas las demás ejecuciones CI previstas terminen correctamente.
 
 En el último corte conocido, el único PR abierto era el #239. Confirmar siempre este dato en GitHub antes de continuar.
 
@@ -72,7 +72,7 @@ Las 124 imágenes tienen su procedencia IA y datos de licencia documentados en `
 
 ## Condiciones para declarar la PWA estable y compartible
 
-1. Los nueve checks requeridos deben estar en `success` en el último SHA del PR.
+1. Los tres checks obligatorios del ruleset activo de `main` —`E2E — escritorio y Android emulado`, `Controles estáticos de seguridad` y `validate`— deben estar en `success` en el último SHA del PR. Además, todas las ejecuciones CI previstas deben terminar correctamente; no se aceptan estados pendientes, cancelados, fallidos o ausentes.
 2. Fusionar el PR #239 mediante squash, después de verificar que la rama está actualizada con `main`.
 3. Comprobar los workflows posteriores a la fusión en `main`.
 4. Confirmar el despliegue de GitHub Pages y abrir la aplicación publicada.
