@@ -40,7 +40,8 @@ function readJson(relativePath) {
 }
 
 function analyzeNovena(item, catalogName) {
-  const issues = [];
+  const structuralIssues = [];
+  const editorialFlags = [];
   const source = readJson(item.sourceFile);
   if (source.error) {
     return {
@@ -50,24 +51,26 @@ function analyzeNovena(item, catalogName) {
       sourceFile: item.sourceFile,
       days: 0,
       status: 'blocked',
-      issues: [source.error + (source.message ? ': ' + source.message : '')]
+      structuralIssues: [source.error + (source.message ? ': ' + source.message : '')],
+      editorialFlags: [],
+      qualitySignals: []
     };
   }
 
   const days = Array.isArray(source.days) ? source.days : [];
-  if (days.length !== 9) issues.push('days-count:' + days.length);
-  if (!source.openingPrayer) issues.push('missing-opening-prayer');
-  if (!source.closingPrayer) issues.push('missing-closing-prayer');
+  if (days.length !== 9) structuralIssues.push('days-count:' + days.length);
+  if (!source.openingPrayer) structuralIssues.push('missing-opening-prayer');
+  if (!source.closingPrayer) structuralIssues.push('missing-closing-prayer');
   if (!Array.isArray(item.prayerStructure?.dailyPrayerFields) ||
       item.prayerStructure.dailyPrayerFields.length === 0) {
-    issues.push('missing-daily-prayer-fields');
+    structuralIssues.push('missing-daily-prayer-fields');
   }
   if (!Array.isArray(item.prayerStructure?.closingPrayers) ||
       item.prayerStructure.closingPrayers.length === 0) {
-    issues.push('missing-common-closing-prayers');
+    structuralIssues.push('missing-common-closing-prayers');
   }
   if (!Array.isArray(source.sources) || source.sources.length === 0) {
-    issues.push('missing-source-register');
+    structuralIssues.push('missing-source-register');
   }
 
   const repetitions = [];
@@ -100,20 +103,18 @@ function analyzeNovena(item, catalogName) {
     }
   }
 
-  if (repetitions.length) issues.push('repeated-day-content:' + repetitions.length);
-  // Only substantial narrative/prayer fields receive a minimum-length heuristic.
-  // Reflections, intentions and actions are intentionally concise and are not
-  // penalized merely for being short.
-  const shortContent = ['life.text', 'learning.text', 'prayer.text'].flatMap(field =>
+  if (repetitions.length) editorialFlags.push('repeated-day-content:' + repetitions.length);
+  // La longitud es una señal de lectura, no un criterio de error: una oración
+  // breve puede ser correcta y una extensa puede ser repetitiva o inexacta.
+  const qualitySignals = ['life.text', 'learning.text', 'prayer.text'].flatMap(field =>
     (lengths[field] || [])
       .filter(entry => entry.words > 0 && entry.words < 35)
       .map(entry => ({ field, day: entry.day, words: entry.words }))
   );
-  if (shortContent.length) issues.push('short-narrative-content:' + shortContent.length);
 
   const dayNumbers = days.map(day => Number(day?.day));
-  if (new Set(dayNumbers).size !== dayNumbers.length) issues.push('duplicate-day-number');
-  if (dayNumbers.some((day, index) => day !== index + 1)) issues.push('day-order-or-numbering');
+  if (new Set(dayNumbers).size !== dayNumbers.length) structuralIssues.push('duplicate-day-number');
+  if (dayNumbers.some((day, index) => day !== index + 1)) structuralIssues.push('day-order-or-numbering');
 
   return {
     id: item.id,
@@ -128,9 +129,11 @@ function analyzeNovena(item, catalogName) {
     commonPrayers: item.prayerStructure?.closingPrayers || [],
     sourceCount: Array.isArray(source.sources) ? source.sources.length : 0,
     repetitions,
-    shortContent,
-    issues,
-    status: issues.length ? 'editorial-review-required' : 'structurally-clear'
+    qualitySignals,
+    structuralIssues,
+    editorialFlags,
+    status: structuralIssues.length ? 'structural-review-required' :
+      editorialFlags.length ? 'editorial-review-required' : 'structurally-clear'
   };
 }
 
@@ -162,8 +165,10 @@ function main() {
     scope: 'published-standard-novenas-excluding-divine-mercy-and-christmas',
     totalPublished: records.length,
     structurallyClear: records.filter(item => item.status === 'structurally-clear').length,
+    structuralReviewRequired: records.filter(item => item.status === 'structural-review-required').length,
     editorialReviewRequired: records.filter(item => item.status === 'editorial-review-required').length,
     blocked: records.filter(item => item.status === 'blocked').length,
+    shortContentSignals: records.reduce((total, item) => total + (item.qualitySignals?.length || 0), 0),
     catalogErrors,
     novenas: records
   };
@@ -183,9 +188,10 @@ function main() {
       sourceFile: item.sourceFile,
       days: item.days,
       status: item.status,
-      issues: item.issues,
+      structuralIssues: item.structuralIssues,
+      editorialFlags: item.editorialFlags,
       repetitions: item.repetitions,
-      shortContent: item.shortContent
+      qualitySignals: item.qualitySignals
     }))
   }, null, 2));
   if (catalogErrors.length || report.blocked) process.exitCode = 1;
