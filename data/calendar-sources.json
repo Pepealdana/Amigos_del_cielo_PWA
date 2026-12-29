@@ -1051,6 +1051,28 @@
       ],
       "status": "verified",
       "notes": "Vatican News informa que la Conferencia del Episcopado Dominicano publicó su carta pastoral con motivo de la solemnidad de Nuestra Señora de la Altagracia del 21 de enero. El rango se limita al calendario propio dominicano."
+    },
+    {
+      "id": "holy-see-maracaibo-basilica-minor-1920",
+      "title": "Litterae Apostolicae: Templum parochiale Sancti Ioannis de Deo, in civitate Macaraibo, titulo ac privilegiis Basilicae Minoris augetur",
+      "publisher": "Santa Sede — Acta Apostolicae Sedis, vol. XIII, 3 de enero de 1921",
+      "authorityType": "holy-see",
+      "scope": {
+        "type": "diocesan",
+        "jurisdiction": "Maracaibo, Diócesis del Zulia, Venezuela"
+      },
+      "url": "https://press.vatican.va/archive/aas/documents/AAS-13-1921-ocr.pdf#page=5",
+      "language": "la",
+      "publishedAt": "1921-01-03",
+      "accessedAt": "2026-12-29",
+      "evidenceType": "official-decree",
+      "supports": [
+        "historical-event",
+        "church-status",
+        "source-attribution"
+      ],
+      "status": "verified",
+      "notes": "Documento primario de la Santa Sede. En las páginas 5–6 del volumen (líneas 31–43 de la transcripción web) se identifica la iglesia de San Juan de Dios de Maracaibo, que custodia la imagen de la Virgen de Chiquinquirá, y se concede el título y dignidad de Basílica Menor. El breve está fechado en Roma el 18 de mayo de 1920."
     }
   ],
   "notes": "Fuentes piloto incorporadas por evidencia documental. 'verified' significa que el documento y los atributos indicados se han comprobado; no significa que todos los usos o ámbitos de una fecha estén automáticamente aprobados."
