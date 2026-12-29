@@ -2,8 +2,8 @@
 
 ## Estado
 
-**Versión:** 1.9.5  
-**Service Worker:** v501  
+**Versión:** 1.9.6  
+**Service Worker:** v509  
 **Catálogo:** 121 contenidos publicados (119 estándar y dos estructuras especiales).
 
 ## Capas
