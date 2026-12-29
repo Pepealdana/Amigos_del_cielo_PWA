@@ -154,3 +154,9 @@ body.dark #view .library-new .library-upcoming-item .library-upcoming-feast {
 #view .library-new button.btn-secondary {
   color: #1e3852 !important;
 }
+
+
+/* Inspiración: contraste AA para la acción dorada de descubrimiento. */
+#view .camino-page button.btn-accent[data-action="draw-patron"] {
+  color: #51421f !important;
+}
