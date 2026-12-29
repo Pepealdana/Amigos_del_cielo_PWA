@@ -162,3 +162,34 @@ test("las acciones de novena mantienen la paleta azul y texto legible en modo os
     })).toEqual(expected);
   }
 });
+
+
+test("el catálogo mantiene contraste AA de chips y ayuda en tema oscuro", async ({ page }) => {
+  await page.goto("/?ruta=santos");
+  await page.locator("body").evaluate(element => element.classList.add("dark"));
+  const result = await page.evaluate(() => {
+    const ratio = (foreground, background) => {
+      const luminance = color => {
+        const values = color.match(/[\\d.]+/g).slice(0, 3).map(Number).map(value => value / 255);
+        const linear = values.map(value => value <= 0.04045 ? value / 12.92 : ((value + 0.055) / 1.055) ** 2.4);
+        return 0.2126 * linear[0] + 0.7152 * linear[1] + 0.0722 * linear[2];
+      };
+      const [a, b] = [luminance(foreground), luminance(background)].sort((x, y) => y - x);
+      return (a + 0.05) / (b + 0.05);
+    };
+    const chip = document.querySelector("#view .catalog-section-chip.active");
+    const hint = document.querySelector("#view .catalog-search-hint");
+    const style = element => {
+      const css = getComputedStyle(element);
+      return { foreground: css.color, background: css.backgroundColor };
+    };
+    const chipStyle = style(chip);
+    const hintStyle = style(hint);
+    return {
+      chipRatio: ratio(chipStyle.foreground, chipStyle.background),
+      hintRatio: ratio(hintStyle.foreground, getComputedStyle(document.body).backgroundColor)
+    };
+  });
+  expect(result.chipRatio).toBeGreaterThanOrEqual(4.5);
+  expect(result.hintRatio).toBeGreaterThanOrEqual(4.5);
+});
