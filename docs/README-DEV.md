@@ -2,8 +2,8 @@
 
 ## Estado
 
-**Versión:** 1.9.5  
-**Service Worker:** v508  
+**Versión:** 1.9.6  
+**Service Worker:** v509  
 **Catálogo:** 121 registros publicados (68 santos, 9 beatos, 35 advocaciones marianas y 9 devociones)
 
 La aplicación es una PWA estática construida con HTML, CSS, JavaScript y JSON. No requiere backend para las funciones actuales.
@@ -68,7 +68,7 @@ Las pruebas E2E requieren Playwright y Chromium.
 
 Toda modificación que afecte código de aplicación, estilos, datos, recursos o comportamiento PWA debe incrementar CACHE_NAME en service-worker.js.
 
-La versión vigente es v508.
+La versión vigente es v509.
 
 ## Pruebas móviles
 

@@ -9,9 +9,9 @@
     "month": 9,
     "text": "8 de septiembre",
     "movable": false,
-    "note": "La fiesta de Nuestra Señora de Covadonga se celebra el 8 de septiembre; es una advocación especialmente vinculada al Principado de Asturias, España."
+    "note": "Solemnidad propia de Nuestra Señora de Covadonga, celebrada el 8 de septiembre en el ámbito de Asturias y documentada por el Arzobispado de Oviedo.",
+    "liturgicalRank": "Solemnidad"
   },
-  "liturgicalRank": "Solemnidad local",
   "quote": null,
   "patronages": [
     "Asturias",
@@ -279,15 +279,70 @@
     "language": "es",
     "author": "Amigos del Cielo",
     "license": "CC BY-NC-SA 4.0",
-    "updated": "2026-12-25"
+    "updated": "2026-12-29"
   },
   "sources": [
-    "San Juan Pablo II, Homilía en la Basílica de Covadonga, 21 de agosto de 1989.",
-    "San Juan Pablo II, Oración a la Santina de Covadonga, 21 de agosto de 1989.",
-    "San Juan Pablo II, Audiencia general del 23 de agosto de 1989.",
-    "Real Sitio de Covadonga, documentación histórica y pastoral del santuario.",
-    "Archidiócesis de Oviedo, documentación sobre el Santuario de Covadonga."
+    {
+      "title": "Homilía en la Basílica Mariana de Covadonga, 21 de agosto de 1989",
+      "organization": "Santa Sede — San Juan Pablo II",
+      "url": "https://www.vatican.va/content/john-paul-ii/es/homilies/1989/documents/hf_jp-ii_hom_19890821_covadonga-asturie.html",
+      "type": "official"
+    },
+    {
+      "title": "Oración de Su Santidad Juan Pablo II en la Cueva de Covadonga, 21 de agosto de 1989",
+      "organization": "Santa Sede — San Juan Pablo II",
+      "url": "https://www.vatican.va/content/john-paul-ii/es/speeches/1989/august/documents/hf_jp_spe_19890821_prayer-covadonga.html",
+      "type": "official"
+    },
+    {
+      "title": "Audiencia general, 23 de agosto de 1989",
+      "organization": "Santa Sede — San Juan Pablo II",
+      "url": "https://www.vatican.va/content/john-paul-ii/es/audiences/1989/documents/hf_jp-ii_aud_19890823.html",
+      "type": "official"
+    },
+    {
+      "title": "Cronología del Santuario de Covadonga: coronación canónica de 1918",
+      "organization": "Santuario de Covadonga",
+      "url": "https://santuariodecovadonga.es/cronologia/",
+      "type": "official"
+    },
+    {
+      "title": "Homilía en la solemnidad de Nuestra Señora de Covadonga, 8 de septiembre de 2011",
+      "organization": "Arzobispado de Oviedo",
+      "url": "https://iglesiadeasturias.org/homilia/homilia-la-solemnidad-nuestra-senora-covadonga/",
+      "type": "official"
+    },
+    {
+      "title": "Misa en la festividad de la Virgen de Covadonga, 8 de septiembre de 2026",
+      "organization": "Arzobispado de Oviedo",
+      "url": "https://iglesiadeasturias.org/misa-en-la-festividad-de-la-virgen-de-covadonga-dios-cuenta-con-nuestras-manos-para-construir-un-mundo-distinto/",
+      "type": "official"
+    }
   ],
   "status": "published",
-  "category": "María"
+  "category": "María",
+  "calendarEvents": [
+    {
+      "id": "covadonga-asturias-solemnity-sep-8",
+      "type": "liturgical",
+      "label": "Solemnidad de Nuestra Señora de Covadonga, Patrona de Asturias",
+      "dateRule": {
+        "type": "fixed",
+        "day": 8,
+        "month": 9
+      },
+      "scope": {
+        "type": "particular",
+        "country": "ES",
+        "region": "Principado de Asturias",
+        "authority": "Arzobispado de Oviedo"
+      },
+      "rank": "Solemnidad",
+      "sourceIds": [
+        "covadonga-oviedo-solemnity-2011"
+      ],
+      "displayInCalendar": true,
+      "schedulesNovena": true
+    }
+  ]
 }

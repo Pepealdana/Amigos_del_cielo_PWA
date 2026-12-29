@@ -9,9 +9,9 @@
     "month": 1,
     "text": "21 de enero",
     "movable": false,
-    "note": "La fiesta de Nuestra Señora de la Altagracia se celebra el 21 de enero; es Patrona y Protectora de la República Dominicana."
+    "note": "El 21 de enero se celebra la Solemnidad de Nuestra Señora de la Altagracia, Patrona y Protectora de la República Dominicana, según la denominación empleada por la Conferencia del Episcopado Dominicano en su carta pastoral de enero de 2024. El rango se limita al calendario propio dominicano y no se presenta como solemnidad universal.",
+    "liturgicalRank": "Solemnidad"
   },
-  "liturgicalRank": "Solemnidad",
   "quote": null,
   "patronages": [
     "República Dominicana",
@@ -287,8 +287,44 @@
     "San Juan Pablo II, Santa Misa en el Santuario de Nuestra Señora de la Altagracia, Higüey, 12 de octubre de 1992.",
     "San Juan Pablo II, Acto de consagración de la República Dominicana a la Virgen de la Altagracia, 12 de octubre de 1992.",
     "Vatican News, República Dominicana: Centenario de la Virgen de la Altagracia, 2021.",
-    "Vatican News, Dominicanos esperan al Papa en el Centenario de la Coronación de Altagracia, 2022."
+    "Vatican News, Dominicanos esperan al Papa en el Centenario de la Coronación de Altagracia, 2022.",
+    {
+      "title": "La República Dominicana celebra año jubilar dedicado a la Virgen de Altagracia",
+      "organization": "Vatican News",
+      "url": "https://www.vaticannews.va/es/iglesia/news/2022-04/ano-jubilar-virgen-altagracia-rep-dominicana-celebraciones.html",
+      "type": "official"
+    },
+    {
+      "title": "Carta pastoral de los obispos dominicanos dedicada a la oración, publicada con motivo de la solemnidad de Nuestra Señora de la Altagracia",
+      "organization": "Conferencia del Episcopado Dominicano, difundida por Vatican News",
+      "url": "https://www.vaticannews.va/es/iglesia/news/2024-01/carta-pastoral-de-los-obispos-dominicanos-dedicada-a-la-oracion.html",
+      "type": "official"
+    }
   ],
   "status": "published",
-  "category": "María"
+  "category": "María",
+  "calendarEvents": [
+    {
+      "id": "altagracia-dominican-republic-january-21",
+      "type": "liturgical",
+      "label": "Nuestra Señora de la Altagracia — Solemnidad en República Dominicana",
+      "dateRule": {
+        "type": "fixed",
+        "day": 21,
+        "month": 1
+      },
+      "scope": {
+        "type": "particular",
+        "country": "DO",
+        "region": "República Dominicana",
+        "authority": "Conferencia del Episcopado Dominicano"
+      },
+      "rank": "Solemnidad",
+      "sourceIds": [
+        "vatican-news-ced-altagracia-solemnity-2024"
+      ],
+      "displayInCalendar": true,
+      "schedulesNovena": true
+    }
+  ]
 }

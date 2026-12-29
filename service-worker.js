@@ -56,7 +56,7 @@ self.addEventListener("message", event => {
 ========================================== */
 
 const CACHE_PREFIX = "amigos-del-cielo-";
-const CACHE_NAME = "amigos-del-cielo-v508";
+const CACHE_NAME = "amigos-del-cielo-v509";
 const MAX_RUNTIME_IMAGE_CACHE_ENTRIES = 160;
 let runtimeImageCacheWriteQueue = Promise.resolve();
 
@@ -324,7 +324,8 @@ self.addEventListener("activate", event => {
         const migratedJsonUrls = new Set();
 
         // Las cachés más recientes se consultan primero para conservar
-        // la última copia offline cuando un JSON aparece en varias versiones.
+        // la última copia offline de imágenes y JSON cuando aparecen en varias versiones.
+        const migratedImageUrls = new Set();
         for (const cacheName of [...previousCaches].reverse()) {
             const previousCache = await caches.open(cacheName);
             const requests = await previousCache.keys();
@@ -340,8 +341,8 @@ self.addEventListener("activate", event => {
                 // Conserva datos JSON descargados dinámicamente para uso offline.
                 // Si la nueva versión ya precargó ese JSON, prevalece la copia nueva.
                 if (
-                    isJson &&
-                    (currentRequestUrls.has(request.url) || migratedJsonUrls.has(request.url))
+                    (isJson && (currentRequestUrls.has(request.url) || migratedJsonUrls.has(request.url))) ||
+                    (isImage && (currentRequestUrls.has(request.url) || migratedImageUrls.has(request.url)))
                 ) {
                     continue;
                 }
@@ -350,6 +351,7 @@ self.addEventListener("activate", event => {
                 if (response) {
                     await currentCache.put(request, response);
                     if (isJson) migratedJsonUrls.add(request.url);
+                    if (isImage) migratedImageUrls.add(request.url);
                 }
             }
         }

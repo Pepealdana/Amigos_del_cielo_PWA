@@ -9,10 +9,9 @@
     "month": 9,
     "text": "9 de septiembre",
     "movable": false,
-    "note": "Solemnidad de Santa María la Antigua, Patrona de la República de Panamá; celebrada el 9 de septiembre y confirmada por la Santa Sede en 2001.",
-    "liturgicalRank": "Solemnity"
+    "note": "Solemnidad propia de la Iglesia en Panamá, Patrona de la República; se celebra el 9 de septiembre y la Santa Sede confirmó el patronazgo en 2001.",
+    "liturgicalRank": "Solemnidad"
   },
-  "liturgicalRank": "Solemnidad",
   "quote": null,
   "patronages": [
     "Panamá",
@@ -30,7 +29,7 @@
   ],
   "history": {
     "short": "Santa María la Antigua es la advocación mariana que dio nombre a la primera diócesis establecida en tierra firme del continente americano y es venerada como Patrona de Panamá.",
-    "extended": "La devoción a Santa María la Antigua está vinculada a los primeros tiempos de la presencia cristiana en el istmo de Panamá. La advocación dio nombre a Santa María la Antigua del Darién, sede de la primera diócesis establecida en tierra firme del continente americano, creada en 1513. Con el traslado de la población y de la sede episcopal hacia Panamá, la devoción continuó y quedó profundamente vinculada a la historia religiosa del país. La Conferencia Episcopal Panameña reconoce a Santa María la Antigua como Patrona de Panamá. San Juan Pablo II, durante su visita al país en 1983, puso de relieve la tradición mariana de la Iglesia panameña y la importancia de la evangelización iniciada en el istmo. En 2013, con motivo del quinto centenario de la diócesis de Santa María la Antigua del Darién, Benedicto XVI y posteriormente Francisco recordaron la importancia histórica de aquella primera sede episcopal. La advocación continúa siendo un referente de identidad católica y de oración por Panamá, sus familias y su misión evangelizadora."
+    "extended": "La devoción a Santa María la Antigua está vinculada a los primeros tiempos de la presencia cristiana en el istmo de Panamá. La advocación dio nombre a Santa María la Antigua del Darién, sede de la primera diócesis establecida en tierra firme del continente americano, creada en 1513. Con el traslado de la población y de la sede episcopal hacia Panamá, la devoción continuó y quedó profundamente vinculada a la historia religiosa del país. La Conferencia Episcopal Panameña reconoce a Santa María la Antigua como Patrona de Panamá. San Juan Pablo II, durante su visita al país en 1983, puso de relieve la tradición mariana de la Iglesia panameña y la importancia de la evangelización iniciada en el istmo. En 2009, Benedicto XVI recordó la proximidad del quinto centenario; en 2014, Francisco dirigió una carta al enviado especial para la clausura del año jubilar por los quinientos años de la primera diócesis. La advocación continúa siendo un referente de identidad católica y de oración por Panamá, sus familias y su misión evangelizadora."
   },
   "openingPrayer": "Santa María la Antigua, Patrona de Panamá, acompáñanos en esta novena. Llévanos siempre hacia Jesucristo, fortalece nuestra fe y enséñanos a vivir con caridad, unidad y esperanza. Amén.",
   "closingPrayer": "Santa María la Antigua, Madre y Patrona de Panamá, intercede por tu pueblo. Protege nuestras familias, acompaña a quienes anuncian el Evangelio y ayúdanos a caminar siempre hacia Jesucristo. Amén.",
@@ -280,15 +279,15 @@
     "language": "es",
     "author": "Amigos del Cielo",
     "license": "CC BY-NC-SA 4.0",
-    "updated": "2026-12-25",
+    "updated": "2026-12-29",
     "editorialReview": "Lote 98-107: diferenciación de aprendizaje y acción diaria",
     "editorialUpdated": "2026-12-25"
   },
   "sources": [
     {
-      "title": "Historia de la advocación de Santa María en el Istmo y proclamación como Patrona de Panamá",
+      "title": "Panamá celebra la solemnidad de Santa María la Antigua con llamado a la solidaridad y la oración",
       "organization": "Arquidiócesis de Panamá",
-      "url": "https://arquidiocesisdepanama.org/historia-la-advocacion-santa-maria-istmo/",
+      "url": "https://arquidiocesisdepanama.org/panama-celebra-la-solemnidad-de-santa-maria-la-antigua-con-llamado-a-la-solidaridad-y-la-oracion/",
       "type": "official"
     },
     {
@@ -298,17 +297,48 @@
       "type": "official"
     },
     {
-      "title": "Homilía en la Santa Misa en Panamá, 5 de marzo de 1983",
+      "title": "Celebración de la Eucaristía con las familias cristianas de Panamá, homilía, 5 de marzo de 1983",
       "organization": "Santa Sede — San Juan Pablo II",
-      "url": "https://www.vatican.va/content/john-paul-ii/es/homilies/1983.html",
+      "url": "https://www.vatican.va/content/john-paul-ii/es/homilies/1983/documents/hf_jp-ii_hom_19830305_panama.html",
       "type": "official"
     },
     {
-      "title": "Mensaje con motivo del V centenario de la diócesis de Santa María la Antigua del Darién",
+      "title": "Discurso de Benedicto XVI a la Embajadora de Panamá ante la Santa Sede, 30 de octubre de 2009",
       "organization": "Santa Sede — Benedicto XVI",
+      "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2009/10/30/0675/01587.html",
+      "type": "official"
+    },
+    {
+      "title": "Carta de Francisco al enviado especial para la clausura del Año Jubilar del V Centenario de la erección de la primera diócesis (Santa María la Antigua), 14–15 de febrero de 2014",
+      "organization": "Santa Sede — Francisco",
+      "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2014/02/08/0095.pdf#page=2",
       "type": "official"
     }
   ],
   "status": "published",
-  "category": "María"
+  "category": "María",
+  "calendarEvents": [
+    {
+      "id": "santa-maria-antigua-panama-solemnity-sep-9",
+      "type": "liturgical",
+      "label": "Solemnidad de Santa María la Antigua, Patrona de Panamá",
+      "dateRule": {
+        "type": "fixed",
+        "day": 9,
+        "month": 9
+      },
+      "scope": {
+        "type": "particular",
+        "country": "PA",
+        "region": "República de Panamá",
+        "authority": "Conferencia Episcopal Panameña y Santa Sede"
+      },
+      "rank": "Solemnidad",
+      "sourceIds": [
+        "archdiocese-panama-santa-maria-antigua-solemnity-2024"
+      ],
+      "displayInCalendar": true,
+      "schedulesNovena": true
+    }
+  ]
 }

@@ -9,9 +9,9 @@
     "month": 12,
     "text": "8 de diciembre",
     "movable": false,
-    "note": "Solemnidad de la Inmaculada Concepción de la Santísima Virgen María."
+    "note": "Solemnidad de la Inmaculada Concepción de la Santísima Virgen María.",
+    "liturgicalRank": "Solemnidad"
   },
-  "liturgicalRank": "Solemnidad",
   "quote": {
     "text": "«Alégrate, llena de gracia, el Señor está contigo»",
     "reference": "Lucas 1,28. Traducción bíblica; verificar la edición utilizada en la publicación final."

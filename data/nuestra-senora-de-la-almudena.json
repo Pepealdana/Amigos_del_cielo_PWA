@@ -9,9 +9,9 @@
     "month": 11,
     "text": "9 de noviembre",
     "movable": false,
-    "note": "La fiesta de Nuestra Señora de la Almudena se celebra el 9 de noviembre; es la patrona de la ciudad y archidiócesis de Madrid."
+    "note": "Solemnidad propia de Santa María la Real de la Almudena, Patrona de la Archidiócesis de Madrid, celebrada el 9 de noviembre.",
+    "liturgicalRank": "Solemnidad"
   },
-  "liturgicalRank": "Solemnidad",
   "quote": null,
   "patronages": [
     "Madrid",
@@ -28,7 +28,7 @@
   ],
   "history": {
     "short": "Nuestra Señora de la Almudena es la patrona de Madrid y una de las advocaciones marianas más vinculadas a la historia religiosa de la capital española.",
-    "extended": "La devoción a Nuestra Señora de la Almudena está estrechamente vinculada a Madrid. La tradición cuenta que la imagen de la Virgen habría sido escondida durante la conquista musulmana y posteriormente encontrada en las proximidades de la muralla de la ciudad tras siglos de ocultamiento. El nombre «Almudena» se relaciona tradicionalmente con el término árabe al-mudayna, asociado a la ciudadela o recinto fortificado. La imagen venerada actualmente es una talla medieval y su culto se consolidó a lo largo de la historia de Madrid. En 1908, san Pío X concedió la coronación canónica de la imagen. La Virgen de la Almudena fue proclamada patrona de Madrid y su fiesta se celebra el 9 de noviembre. San Juan Pablo II dedicó la catedral de Madrid a Nuestra Señora de la Almudena el 15 de junio de 1993, durante su visita a España."
+    "extended": "La devoción a Nuestra Señora de la Almudena está estrechamente vinculada a Madrid. La tradición cuenta que la imagen de la Virgen habría sido escondida durante la conquista musulmana y posteriormente encontrada en las proximidades de la muralla de la ciudad tras siglos de ocultamiento. El nombre «Almudena» se relaciona tradicionalmente con el término árabe al-mudayna, asociado a la ciudadela o recinto fortificado. La talla actual data de finales del siglo XV y se atribuye al escultor Diego Copín de Toledo; su culto se consolidó a lo largo de la historia de Madrid. En 1908, san Pío X declaró a la Virgen patrona de Madrid. La imagen fue coronada solemnemente el 10 de noviembre de 1948. La Virgen de la Almudena fue proclamada patrona de Madrid; el papa Pablo VI la declaró patrona principal de la Archidiócesis en 1977. Su fiesta se celebra el 9 de noviembre. San Juan Pablo II dedicó la catedral de Madrid a Nuestra Señora de la Almudena el 15 de junio de 1993, durante su visita a España."
   },
   "openingPrayer": "Nuestra Señora de la Almudena, Patrona de Madrid, acompáñanos en esta novena. Ayúdanos a permanecer firmes en la fe y a caminar siempre hacia Jesucristo con esperanza y caridad. Amén.",
   "closingPrayer": "Nuestra Señora de la Almudena, Madre y Patrona de Madrid, intercede por nosotros y acompaña a nuestras familias y comunidades en el camino hacia Cristo. Amén.",
@@ -153,7 +153,7 @@
       "title": "Servir al necesitado",
       "life": {
         "title": "Conozcamos su historia",
-        "text": "En 1908, san Pío X concedió la coronación canónica de la imagen."
+        "text": "La imagen de Nuestra Señora de la Almudena fue coronada solemnemente el 10 de noviembre de 1948."
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
@@ -278,15 +278,70 @@
     "language": "es",
     "author": "Amigos del Cielo",
     "license": "CC BY-NC-SA 4.0",
-    "updated": "2026-12-25"
+    "updated": "2026-12-29"
   },
   "sources": [
-    "San Juan Pablo II, Homilía en la dedicación de la Catedral de la Almudena, Madrid, 15 de junio de 1993.",
-    "San Juan Pablo II, Discurso durante la dedicación de la Catedral de la Almudena, 15 de junio de 1993.",
-    "Archidiócesis de Madrid, información histórica sobre Nuestra Señora de la Almudena y su catedral.",
-    "Catedral de Santa María la Real de la Almudena, historia y devoción mariana.",
-    "San Pío X, concesión de la coronación canónica de Nuestra Señora de la Almudena, 1908."
+    {
+      "title": "Celebración eucarística para la consagración de la Catedral de la Almudena de Madrid, homilía, 15 de junio de 1993",
+      "organization": "Santa Sede — San Juan Pablo II",
+      "url": "https://www.vatican.va/content/john-paul-ii/es/homilies/1993/documents/hf_jp-ii_hom_19930615_almudena-madrid.html",
+      "type": "official"
+    },
+    {
+      "title": "Viaje apostólico a España, 12–17 de junio de 1993",
+      "organization": "Santa Sede — San Juan Pablo II",
+      "url": "https://www.vatican.va/content/john-paul-ii/es/travels/1993/travels/documents/trav_spain-1993.html",
+      "type": "official"
+    },
+    {
+      "title": "Santa María la Real de la Almudena, patrona de la Archidiócesis de Madrid",
+      "organization": "Archidiócesis de Madrid",
+      "url": "https://transparencia.archimadrid.es/transparencia/archidiocesis/santos-y-patronos/",
+      "type": "official"
+    },
+    {
+      "title": "Folleto de la Catedral de la Almudena: historia de la talla actual y de la advocación",
+      "organization": "Catedral de la Almudena — Museo",
+      "url": "https://catedraldelaalmudena.es/wp-content/uploads/2020/01/Folleto_Catedral_2019_ESPA%C3%91OL.pdf#page=1",
+      "type": "official"
+    },
+    {
+      "title": "Santa María la Real de la Almudena: patronazgo de Madrid y de la Archidiócesis",
+      "organization": "Parroquia de San Vicente Ferrer — Archidiócesis de Madrid",
+      "url": "https://sanvicenteferrer.archimadrid.es/2021/11/08/santa-maria-la-real-de-la-almudena-9-noviembre/",
+      "type": "official"
+    },
+    {
+      "title": "La Vicaría General y la Delegación de Liturgia aclaran el calendario de celebraciones litúrgicas del 8 al 10 de noviembre",
+      "organization": "Archidiócesis de Madrid",
+      "url": "https://archimadrid.org/index.php/oficina-de-informacion/noticias-madrid/la-delegacion-episcopal-de-liturgia-recuerda-la-obligacion-de-celebrar-la-dedicacion-de-la-basilica-de-letran",
+      "type": "official"
+    }
   ],
   "status": "published",
-  "category": "María"
+  "category": "María",
+  "calendarEvents": [
+    {
+      "id": "almudena-madrid-solemnity-nov-9",
+      "type": "liturgical",
+      "label": "Solemnidad de Santa María la Real de la Almudena, Patrona de Madrid",
+      "dateRule": {
+        "type": "fixed",
+        "day": 9,
+        "month": 11
+      },
+      "scope": {
+        "type": "diocesan",
+        "country": "ES",
+        "region": "Archidiócesis de Madrid",
+        "authority": "Archidiócesis de Madrid"
+      },
+      "rank": "Solemnidad",
+      "sourceIds": [
+        "almudena-madrid-liturgical-solemnity-2020"
+      ],
+      "displayInCalendar": true,
+      "schedulesNovena": true
+    }
+  ]
 }

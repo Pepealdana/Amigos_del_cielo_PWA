@@ -9,9 +9,9 @@
     "month": 9,
     "text": "8 de septiembre",
     "movable": false,
-    "note": "La fiesta de Nuestra Señora del Valle se celebra el 8 de septiembre; es una advocación mariana de especial devoción en el Oriente de Venezuela."
+    "note": "Fiesta propia fijada el 8 de septiembre por decreto de la Sagrada Congregación de Ritos de 1921 para Nuestra Señora del Valle, Patrona de la antigua Diócesis de Guayana; el ámbito corresponde al Oriente venezolano y no es universal.",
+    "liturgicalRank": "Fiesta"
   },
-  "liturgicalRank": "Solemnidad local",
   "quote": null,
   "patronages": [
     "Oriente de Venezuela",
@@ -28,7 +28,7 @@
   ],
   "history": {
     "short": "Nuestra Señora del Valle es una de las advocaciones marianas más arraigadas de Venezuela, venerada especialmente en la isla de Margarita y en el Oriente del país.",
-    "extended": "La devoción a Nuestra Señora del Valle está vinculada a la isla de Margarita y a la antigua presencia de una imagen de la Inmaculada Concepción en la isla de Cubagua. La Conferencia Episcopal Venezolana explica que la imagen llegó a Cubagua durante los primeros tiempos de la evangelización y que, después de la destrucción de Nueva Cádiz por un huracán en 1541, fue trasladada a Margarita, donde comenzó a ser venerada en El Valle del Espíritu Santo. Algunos detalles de este traslado pertenecen a la tradición devocional y no deben confundirse con hechos históricos documentados. La devoción se extendió por el Oriente venezolano y recibió reconocimiento eclesial. En 1910 fue concedida la coronación canónica y el acto de coronación se realizó el 8 de septiembre de 1911. En 1921 fue proclamada patrona de la diócesis de Santo Tomás de Guayana, entonces de gran extensión territorial, y en 2021 la Iglesia en Venezuela conmemoró el centenario de su patronazgo sobre el Oriente venezolano. San Juan Pablo II también la mencionó públicamente como Nuestra Señora del Valle durante su visita a Venezuela en 1985. Su santuario principal se encuentra en El Valle del Espíritu Santo, en la isla de Margarita."
+    "extended": "La devoción a Nuestra Señora del Valle está vinculada a la isla de Margarita y a la antigua presencia de una imagen de la Inmaculada Concepción en la isla de Cubagua. La Conferencia Episcopal Venezolana explica que la imagen llegó a Cubagua durante los primeros tiempos de la evangelización y que, después del huracán que azotó Cubagua en 1542, fue trasladada a Margarita, donde comenzó a ser venerada en El Valle del Espíritu Santo. Algunos detalles de este traslado pertenecen a la tradición devocional y no deben confundirse con hechos históricos documentados. La devoción se extendió por el Oriente venezolano y recibió reconocimiento eclesial. En 1910 fue concedida la coronación canónica y el acto de coronación se realizó el 8 de septiembre de 1911. En 1921 fue proclamada patrona de la diócesis de Santo Tomás de Guayana, entonces de gran extensión territorial, y en 2021 la Iglesia en Venezuela conmemoró el centenario de su patronazgo sobre el Oriente venezolano. San Juan Pablo II también la mencionó públicamente como Nuestra Señora del Valle durante su visita a Venezuela en 1985. Su santuario principal se encuentra en El Valle del Espíritu Santo, en la isla de Margarita."
   },
   "openingPrayer": "Nuestra Señora del Valle, Madre cercana y protectora, acompáñanos en esta novena. Enséñanos a confiar en Dios, a perseverar en las dificultades y a cuidar con caridad a quienes necesitan nuestra ayuda. Amén.",
   "closingPrayer": "Nuestra Señora del Valle, intercede por nosotros y conduce nuestras vidas hacia Jesucristo. Protege a nuestras familias, acompaña a quienes trabajan en el mar y ayúdanos a vivir con fe, esperanza y caridad. Amén.",
@@ -79,7 +79,7 @@
       "title": "Mirar el futuro con confianza",
       "life": {
         "title": "Conozcamos su historia",
-        "text": "La Conferencia Episcopal Venezolana explica que la imagen llegó a Cubagua durante los primeros tiempos de la evangelización y que, después de la destrucción de Nueva Cádiz por un huracán en 1541, fue trasladada a Margarita, donde comenzó a ser venerada en El Valle del Espíritu Santo. La esperanza cristiana permite mirar el futuro sin negar las dificultades del presente."
+        "text": "La Conferencia Episcopal Venezolana explica que la imagen llegó a Cubagua durante los primeros tiempos de la evangelización y que, después del huracán que azotó Cubagua en 1542, fue trasladada a Margarita, donde comenzó a ser venerada en El Valle del Espíritu Santo. La esperanza cristiana permite mirar el futuro sin negar las dificultades del presente."
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
@@ -279,16 +279,60 @@
     "language": "es",
     "author": "Amigos del Cielo",
     "license": "CC BY-NC-SA 4.0",
-    "updated": "2026-12-25",
+    "updated": "2026-12-29",
     "editorialReview": "Lote 88-97: diferenciación de aprendizaje y acción diaria",
     "editorialUpdated": "2026-12-25"
   },
   "sources": [
-    "Conferencia Episcopal Venezolana, Virgen del Valle: 100 años como Patrona del Oriente venezolano, 8 de septiembre de 2021.",
-    "Conferencia Episcopal Venezolana, Carta Pastoral conjunta con motivo del centenario de la proclamación de Nuestra Señora del Valle como patrona del Oriente, 27 de julio de 2021.",
-    "Basílica Santuario de Nuestra Señora del Valle, historia de la parroquia y de la advocación.",
-    "San Juan Pablo II, Liturgia eucarística con los trabajadores en Ciudad Guayana, Venezuela, 29 de enero de 1985."
+    {
+      "title": "Virgen del Valle: 100 años como Patrona del Oriente venezolano, 8 de septiembre de 2021",
+      "organization": "Conferencia Episcopal Venezolana",
+      "url": "https://conferenciaepiscopalvenezolana.com/virgen-del-valle-100-anos-como-patrona-del-oriente-venezolano/",
+      "type": "official"
+    },
+    {
+      "title": "Carta Pastoral conjunta con motivo del centenario de la proclamación de Nuestra Señora del Valle como Patrona de la Diócesis de Guayana, 27 de julio de 2021",
+      "organization": "Conferencia Episcopal Venezolana y obispos del Oriente",
+      "url": "https://conferenciaepiscopalvenezolana.com/wp-content/uploads/2021/07/100-an%CC%83os-VIRGEN-DEL-VALLE-Carta-Pastoral-27072021-Definitivo.pdf#page=3",
+      "type": "official"
+    },
+    {
+      "title": "Historia de Nuestra Señora del Valle y de la Basílica Santuario",
+      "organization": "Santuario Basílica Menor Nuestra Señora del Valle",
+      "url": "https://basilicadelvalle.org/parroquia/historia_parroquia",
+      "type": "official"
+    },
+    {
+      "title": "Liturgia eucarística con los trabajadores en Ciudad Guayana, homilía, 29 de enero de 1985",
+      "organization": "Santa Sede — San Juan Pablo II",
+      "url": "https://www.vatican.va/content/john-paul-ii/es/homilies/1985/documents/hf_jp-ii_hom_19850129_lavoratori.html",
+      "type": "official"
+    }
   ],
   "status": "published",
-  "category": "María"
+  "category": "María",
+  "calendarEvents": [
+    {
+      "id": "valle-oriente-venezuela-feast-sep-8",
+      "type": "liturgical",
+      "label": "Fiesta de Nuestra Señora del Valle, Patrona del Oriente venezolano",
+      "dateRule": {
+        "type": "fixed",
+        "day": 8,
+        "month": 9
+      },
+      "scope": {
+        "type": "particular",
+        "country": "VE",
+        "region": "Oriente venezolano, territorio de la antigua Diócesis de Guayana",
+        "authority": "Obispos del Oriente venezolano y Conferencia Episcopal Venezolana"
+      },
+      "rank": "Fiesta",
+      "sourceIds": [
+        "valle-cev-decree-feast-1921"
+      ],
+      "displayInCalendar": true,
+      "schedulesNovena": true
+    }
+  ]
 }

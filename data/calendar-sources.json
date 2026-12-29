@@ -268,7 +268,7 @@
       "id": "radio-ipiales-las-lajas-solemnity-2026-programme",
       "title": "Con pregón, peregrinaciones y eventos culturales comenzarán las fiestas de Las Lajas",
       "publisher": "Radio Ipiales",
-      "authorityType": "parish",
+      "authorityType": "other",
       "scope": {
         "type": "diocesan",
         "jurisdiction": "Santuario de Nuestra Señora del Rosario de Las Lajas, Diócesis de Ipiales, Colombia"
@@ -277,7 +277,7 @@
       "language": "es",
       "publishedAt": "2026-08-27",
       "accessedAt": "2026-12-22",
-      "evidenceType": "official-publication",
+      "evidenceType": "other",
       "supports": [
         "event-date",
         "event-scope",
@@ -285,7 +285,7 @@
         "event-name"
       ],
       "status": "verified",
-      "notes": "La noticia informa que el párroco del Santuario, P. Luis Carlos Gavilanes, dio a conocer la programación patronal de 2026: 15 de septiembre, vísperas; 16 de septiembre, día central y solemnidad de Nuestra Señora de Las Lajas. Es una fuente periodística local que atribuye el dato al rector del Santuario y documenta el programa de 2026; no equivale a un decreto de promulgación del calendario propio."
+      "notes": "Radio Ipiales informa, atribuyéndolo al párroco del Santuario, que el programa patronal de 2026 fija el 15 de septiembre para las vísperas y el 16 como día central y solemnidad local. Es una fuente periodística secundaria: documenta lo anunciado para el programa de 2026, pero no equivale a un decreto ni a la promulgación de un calendario litúrgico propio."
     },
     {
       "id": "eglise-catholique-fr-bernadette-february-18",
@@ -760,6 +760,544 @@
       ],
       "status": "verified",
       "notes": "La publicación identifica el 25 de diciembre como la fiesta principal del Santo Niño de Atocha en Plateros. Se registra únicamente como celebración devocional local, no como rango litúrgico universal."
+    },
+    {
+      "id": "santuario-el-cisne-solemnity-2026",
+      "title": "Pregón de fiestas y recorrido de la Virgen de El Cisne, programa oficial 2026",
+      "publisher": "Santuario Nacional de El Cisne",
+      "authorityType": "sanctuary",
+      "scope": {
+        "type": "local",
+        "jurisdiction": "Santuario Nacional de El Cisne, Loja, Ecuador",
+        "countryCode": "EC"
+      },
+      "url": "https://santuariodeelcisne.org/2026/07/13/pregon-de-fiestas-y-recorrido-de-la-virgen-de-el-cisne/",
+      "language": "es",
+      "publishedAt": "2026-07-13",
+      "accessedAt": "2026-12-29",
+      "evidenceType": "official-publication",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "liturgical-rank",
+        "event-name"
+      ],
+      "status": "verified",
+      "notes": "El programa oficial del Santuario denomina Solemnidad a la celebración del 15 de agosto y fija el inicio de la romería para el 17 de agosto. Evidencia de la celebración local en el Santuario."
+    },
+    {
+      "id": "municipio-loja-el-cisne-september-8-festivity",
+      "title": "El Cisne: festividades religiosas del 15 de agosto y 8 de septiembre",
+      "publisher": "Municipio de Loja",
+      "authorityType": "municipal",
+      "scope": {
+        "type": "local",
+        "jurisdiction": "El Cisne, Loja, Ecuador",
+        "countryCode": "EC"
+      },
+      "url": "https://vivem.loja.gob.ec/contenido/el-cisne",
+      "language": "es",
+      "accessedAt": "2026-12-29",
+      "evidenceType": "official-publication",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "devotional-practice"
+      ],
+      "status": "verified",
+      "notes": "El portal municipal registra el 8 de septiembre entre las festividades tradicionales y recoge la referencia de la crónica de 1651. Se registra como celebración devocional local, sin asignar rango litúrgico."
+    },
+    {
+      "id": "cea-lujan-solemnity-2025",
+      "title": "Solemnidad litúrgica de Nuestra Señora de Luján, Patrona de Argentina",
+      "publisher": "Conferencia Episcopal Argentina",
+      "authorityType": "episcopal-conference",
+      "scope": {
+        "type": "national",
+        "jurisdiction": "Iglesia católica en Argentina",
+        "countryCode": "AR"
+      },
+      "url": "https://episcopado.org/ver/2873",
+      "language": "es",
+      "publishedAt": "2021-05-03",
+      "accessedAt": "2026-12-29",
+      "evidenceType": "liturgical-calendar",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "liturgical-rank"
+      ],
+      "status": "verified",
+      "notes": "La Conferencia Episcopal Argentina identifica expresamente el 8 de mayo como solemnidad de la Patrona de Argentina. El rango se limita al calendario propio argentino."
+    },
+    {
+      "id": "cev-coromoto-solemnity-2022-2023",
+      "title": "Calendario litúrgico-pastoral 2022–2023: Solemnidad de Nuestra Señora de Coromoto",
+      "publisher": "Conferencia Episcopal Venezolana",
+      "authorityType": "episcopal-conference",
+      "scope": {
+        "type": "national",
+        "jurisdiction": "Iglesia católica en Venezuela",
+        "countryCode": "VE"
+      },
+      "url": "https://conferenciaepiscopalvenezolana.com/wp-content/uploads/2023/01/Calendario-liturgico-pastoral-2022-2023-version-1.pdf#page=172",
+      "language": "es",
+      "publishedAt": "2023-01-01",
+      "accessedAt": "2026-12-29",
+      "evidenceType": "liturgical-calendar",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "liturgical-rank"
+      ],
+      "status": "verified",
+      "notes": "El calendario de la Conferencia Episcopal Venezolana señala el 11 de septiembre como solemnidad de Nuestra Señora de Coromoto, Patrona de Venezuela; prescribe misa y Liturgia de las Horas de la solemnidad."
+    },
+    {
+      "id": "conalith-suyapa-solemnity-2019",
+      "title": "Calendario Litúrgico 2019 de Honduras: Solemnidad de Nuestra Señora de Suyapa, 3 de febrero",
+      "publisher": "Comisión Nacional de Liturgia de Honduras (CONALITH), reproducido en Misal de Nuestra Señora de Suyapa",
+      "authorityType": "national-liturgical-commission",
+      "scope": {
+        "type": "national",
+        "jurisdiction": "Iglesia católica en Honduras",
+        "countryCode": "HN"
+      },
+      "url": "https://suyapamedios.hn/wp-content/uploads/2022/02/Misal-Nuestra-Se%C3%B1ora-de-Suyapa.pdf#page=9",
+      "language": "es",
+      "accessedAt": "2026-12-29",
+      "evidenceType": "liturgical-calendar",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "liturgical-rank"
+      ],
+      "status": "verified",
+      "notes": "El misal cita expresamente el Calendario Litúrgico 2019 de CONALITH: el 3 de febrero se celebra la Solemnidad de Nuestra Señora de Suyapa, Patrona de Honduras, con misa y oficio propios."
+    },
+    {
+      "id": "cecosta-angeles-solemnity-2023",
+      "title": "Fiestas nacionales en honor a Nuestra Señora de los Ángeles",
+      "publisher": "Conferencia Episcopal de Costa Rica",
+      "authorityType": "episcopal-conference",
+      "scope": {
+        "type": "national",
+        "jurisdiction": "Iglesia católica en Costa Rica",
+        "countryCode": "CR"
+      },
+      "url": "https://www.iglesiacr.org/fiestas-nacionales-en-honor-a-nuestra-senora-de-los-angeles/",
+      "language": "es",
+      "publishedAt": "2023-07-14",
+      "accessedAt": "2026-12-29",
+      "evidenceType": "official-publication",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "liturgical-rank"
+      ],
+      "status": "verified",
+      "notes": "La Conferencia Episcopal de Costa Rica denomina expresamente Solemnidad a la celebración del 2 de agosto de Nuestra Señora de los Ángeles, Patrona de Costa Rica."
+    },
+    {
+      "id": "ceu-treinta-y-tres-solemnity-1992",
+      "title": "Liturgia de las Horas: Purísima Virgen de los Treinta y Tres, 8 de noviembre",
+      "publisher": "Conferencia Episcopal del Uruguay — Departamento de Liturgia",
+      "authorityType": "episcopal-conference",
+      "scope": {
+        "type": "national",
+        "jurisdiction": "Iglesia católica en Uruguay",
+        "countryCode": "UY"
+      },
+      "url": "https://iglesiacatolica.org.uy/wp-content/uploads/2021/11/LITURGIA-DE-LAS-HORAS-virgen-de-los-33.pdf#page=1",
+      "language": "es",
+      "accessedAt": "2026-12-29",
+      "evidenceType": "liturgical-calendar",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "liturgical-rank"
+      ],
+      "status": "verified",
+      "notes": "El texto oficial de Liturgia de las Horas señala que la Virgen de los Treinta y Tres, Patrona principal del Uruguay, se celebra el 8 de noviembre como Solemnidad; fue aprobado por el Consejo Permanente de la CEU en 1992."
+    },
+    {
+      "id": "ceb-copacabana-calendar-2019",
+      "title": "Calendario Litúrgico Propio de Bolivia: Nuestra Señora de Copacabana, Fiesta del 2 de febrero",
+      "publisher": "Conferencia Episcopal Boliviana — aprobado por la Congregación para el Culto Divino",
+      "authorityType": "national-conference",
+      "scope": {
+        "type": "national",
+        "jurisdiction": "Bolivia"
+      },
+      "url": "https://evangelizacion.ceb.bo/wp-content/uploads/2019/12/CALENDARIO-LITURGICO-2019-FILM.pdf#page=10",
+      "language": "es",
+      "publishedAt": "2019-12-01",
+      "accessedAt": "2026-12-29",
+      "evidenceType": "official-calendar",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "liturgical-rank"
+      ],
+      "status": "verified",
+      "notes": "El calendario propio boliviano registra el 2 de febrero como Fiesta de Nuestra Señora de Copacabana, unida a la Presentación del Señor. El 5 de agosto no se registra como rango litúrgico propio."
+    },
+    {
+      "id": "arzobispado-asuncion-caacupe-inmaculada-2024",
+      "title": "El ciclo natalicio 2024: la solemnidad de la Inmaculada Concepción celebrada en Paraguay bajo la advocación de Nuestra Señora de Caacupé",
+      "publisher": "Arzobispado de la Santísima Asunción",
+      "authorityType": "archdiocese",
+      "scope": {
+        "type": "national",
+        "jurisdiction": "Paraguay"
+      },
+      "url": "https://arzobispado.org.py/el-ciclo-natalicio-2024-un-tiempo-de-esperanza/",
+      "language": "es",
+      "publishedAt": "2024-12-01",
+      "accessedAt": "2026-12-29",
+      "evidenceType": "official-publication",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "event-name"
+      ],
+      "status": "verified",
+      "notes": "La solemnidad del 8 de diciembre es la Inmaculada Concepción; Caacupé es la advocación bajo la que se vive con especial fervor en Paraguay. No constituye una segunda solemnidad independiente."
+    },
+    {
+      "id": "obispado-santa-clara-caridad-solemnity-2026",
+      "title": "Solemnidad de Nuestra Señora de la Caridad, Patrona de Cuba, mensaje del Obispo de Santa Clara",
+      "publisher": "Obispado de Santa Clara — Conferencia de Obispos Católicos de Cuba",
+      "authorityType": "diocese",
+      "scope": {
+        "type": "national",
+        "jurisdiction": "Cuba"
+      },
+      "url": "https://iglesiacubana.org/podcast/solemnidad-de-la-virgen-de-la-caridad/",
+      "language": "es",
+      "publishedAt": "2026-09-08",
+      "accessedAt": "2026-12-29",
+      "evidenceType": "official-publication",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "liturgical-rank"
+      ],
+      "status": "verified",
+      "notes": "El Obispado de Santa Clara denomina expresamente Solemnidad de Nuestra Señora de la Caridad a la celebración del 8 de septiembre como Patrona de Cuba. El rango se limita al calendario propio cubano."
+    },
+    {
+      "id": "vatican-news-altagracia-feast-of-church-1927",
+      "title": "La República Dominicana celebra año jubilar dedicado a la Virgen de Altagracia",
+      "publisher": "Vatican News",
+      "authorityType": "holy-see-media",
+      "scope": {
+        "type": "national",
+        "jurisdiction": "República Dominicana"
+      },
+      "url": "https://www.vaticannews.va/es/iglesia/news/2022-04/ano-jubilar-virgen-altagracia-rep-dominicana-celebraciones.html",
+      "language": "es",
+      "publishedAt": "2022-04-01",
+      "accessedAt": "2026-12-29",
+      "evidenceType": "official-publication",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "liturgical-rank"
+      ],
+      "status": "verified",
+      "notes": "Vatican News informa que Pío XI declaró fiesta de la Iglesia la celebración del 21 de enero en 1927. Sin embargo, una comunicación posterior de la Conferencia del Episcopado Dominicano, difundida por Vatican News en 2024, denomina solemnidad a la celebración nacional; prevalece esa evidencia más reciente para el rango propio dominicano."
+    },
+    {
+      "id": "cee-pilar-calendar-2026",
+      "title": "Calendario Litúrgico 2026: Bienaventurada Virgen María del Pilar, fiesta",
+      "publisher": "Conferencia Episcopal Española",
+      "authorityType": "national-conference",
+      "scope": {
+        "type": "national",
+        "jurisdiction": "España"
+      },
+      "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/01/Calendario-Liturgico-CEE-2026.pdf#page=323",
+      "language": "es",
+      "publishedAt": "2026-01-01",
+      "accessedAt": "2026-12-29",
+      "evidenceType": "official-calendar",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "liturgical-rank"
+      ],
+      "status": "verified",
+      "notes": "El calendario litúrgico español de 2026 registra el 12 de octubre como Fiesta de la Bienaventurada Virgen María del Pilar. En determinados calendarios particulares de Aragón, Huesca y el Arzobispado Castrense figura como solemnidad; no extrapolar ese grado a toda España."
+    },
+    {
+      "id": "vatican-news-ced-altagracia-solemnity-2024",
+      "title": "Carta pastoral de los obispos dominicanos dedicada a la oración, publicada con motivo de la solemnidad de Nuestra Señora de la Altagracia",
+      "publisher": "Conferencia del Episcopado Dominicano, difundida por Vatican News",
+      "authorityType": "national-conference",
+      "scope": {
+        "type": "national",
+        "jurisdiction": "República Dominicana"
+      },
+      "url": "https://www.vaticannews.va/es/iglesia/news/2024-01/carta-pastoral-de-los-obispos-dominicanos-dedicada-a-la-oracion.html",
+      "language": "es",
+      "publishedAt": "2024-01-21",
+      "accessedAt": "2026-12-29",
+      "evidenceType": "official-publication",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "liturgical-rank"
+      ],
+      "status": "verified",
+      "notes": "Vatican News informa que la Conferencia del Episcopado Dominicano publicó su carta pastoral con motivo de la solemnidad de Nuestra Señora de la Altagracia del 21 de enero. El rango se limita al calendario propio dominicano."
+    },
+    {
+      "id": "holy-see-maracaibo-basilica-minor-1920",
+      "title": "Litterae Apostolicae: Templum parochiale Sancti Ioannis de Deo, in civitate Macaraibo, titulo ac privilegiis Basilicae Minoris augetur",
+      "publisher": "Santa Sede — Acta Apostolicae Sedis, vol. XIII, 3 de enero de 1921",
+      "authorityType": "holy-see",
+      "scope": {
+        "type": "diocesan",
+        "jurisdiction": "Maracaibo, Diócesis del Zulia, Venezuela"
+      },
+      "url": "https://press.vatican.va/archive/aas/documents/AAS-13-1921-ocr.pdf#page=5",
+      "language": "la",
+      "publishedAt": "1921-01-03",
+      "accessedAt": "2026-12-29",
+      "evidenceType": "official-decree",
+      "supports": [
+        "historical-event",
+        "church-status",
+        "source-attribution"
+      ],
+      "status": "verified",
+      "notes": "Documento primario de la Santa Sede. En las páginas 5–6 del volumen (líneas 31–43 de la transcripción web) se identifica la iglesia de San Juan de Dios de Maracaibo, que custodia la imagen de la Virgen de Chiquinquirá, y se concede el título y dignidad de Basílica Menor. El breve está fechado en Roma el 18 de mayo de 1920."
+    },
+    {
+      "id": "ceb-bolivia-copacabana-august-5-devotional-2024",
+      "title": "Celebraciones especiales en los primeros días de agosto: Nuestra Señora de Copacabana, 5 de agosto",
+      "publisher": "Conferencia Episcopal Boliviana — Área de Evangelización",
+      "authorityType": "national-conference",
+      "scope": {
+        "type": "diocesan",
+        "jurisdiction": "Santuario de Copacabana, Diócesis de El Alto, Bolivia"
+      },
+      "url": "https://evangelizacion.ceb.bo/celebraciones-especiales-en-los-primeros-dias-de-agosto/",
+      "language": "es",
+      "publishedAt": "2024-07-31",
+      "accessedAt": "2026-12-29",
+      "evidenceType": "official-publication",
+      "supports": [
+        "event-date",
+        "devotional-practice",
+        "event-scope"
+      ],
+      "status": "verified",
+      "notes": "La CEB documenta el 5 de agosto como una de las dos celebraciones importantes de Nuestra Señora de Copacabana y describe la peregrinación de fieles. La fuente no asigna un rango litúrgico técnico a esta fecha; se registra como celebración devocional local, distinta de la Fiesta del 2 de febrero del calendario propio boliviano."
+    },
+    {
+      "id": "reina-paz-diocese-san-miguel-solemnity-2020",
+      "title": "Instructivo para medios de comunicación: Fiestas Reina de la Paz, Patrona de El Salvador",
+      "publisher": "Diócesis de San Miguel",
+      "authorityType": "diocese",
+      "scope": {
+        "type": "particular",
+        "jurisdiction": "Iglesia católica en El Salvador",
+        "countryCode": "SV"
+      },
+      "url": "https://diocesisdesanmiguelsv.org/wp-content/uploads/2020/11/INSTRUCTIVO-Fiestas-Reina-de-la-Paz.pdf",
+      "language": "es",
+      "accessedAt": "2026-12-29",
+      "evidenceType": "official-publication",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "liturgical-rank"
+      ],
+      "status": "verified",
+      "notes": "El instructivo diocesano denomina expresamente Solemnidad a la celebración de Nuestra Señora Reina de la Paz el 21 de noviembre y la identifica como Patrona de El Salvador."
+    },
+    {
+      "id": "divina-providencia-vatican-patronage-1969",
+      "title": "Litterae Apostolicae S. Ioannis Portoricensis: declaración de Nuestra Señora de la Divina Providencia como Patrona principal de Puerto Rico",
+      "publisher": "Santa Sede — Pablo VI",
+      "authorityType": "holy-see",
+      "scope": {
+        "type": "particular",
+        "jurisdiction": "Puerto Rico",
+        "countryCode": "PR"
+      },
+      "url": "https://www.vatican.va/content/paul-vi/la/apost_letters/documents/hf_p-vi_apl_19691119_s-ioannis.html",
+      "language": "la",
+      "publishedAt": "1969-11-19",
+      "accessedAt": "2026-12-29",
+      "evidenceType": "official-decree",
+      "supports": [
+        "event-scope"
+      ],
+      "status": "verified",
+      "notes": "Las Letras Apostólicas de Pablo VI constituyen a Nuestra Señora de la Divina Providencia como Patrona principal de toda la nación puertorriqueña."
+    },
+    {
+      "id": "divina-providencia-radio-vaticana-solemnity-2013",
+      "title": "Puerto Rico celebra a su Patrona, Nuestra Señora de la Divina Providencia",
+      "publisher": "Radio Vaticana",
+      "authorityType": "holy-see-media",
+      "scope": {
+        "type": "particular",
+        "jurisdiction": "Iglesia católica en Puerto Rico",
+        "countryCode": "PR"
+      },
+      "url": "https://www.archivioradiovaticana.va/storico/2013/11/19/puerto_rico_celebra_a_su_patrona%2C_nuestra_se%C3%B1ora_de_la_divina/spa-747901",
+      "language": "es",
+      "publishedAt": "2013-11-19",
+      "accessedAt": "2026-12-29",
+      "evidenceType": "official-publication",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "liturgical-rank"
+      ],
+      "status": "verified",
+      "notes": "Radio Vaticana informa que el decreto de Pablo VI trasladó la Solemnidad del 2 de enero al 19 de noviembre, fecha de la proclamación de la Patrona principal."
+    },
+    {
+      "id": "almudena-madrid-liturgical-solemnity-2020",
+      "title": "La Vicaría General y la Delegación de Liturgia aclaran el calendario de celebraciones litúrgicas del 8 al 10 de noviembre",
+      "publisher": "Archidiócesis de Madrid",
+      "authorityType": "diocese",
+      "scope": {
+        "type": "diocesan",
+        "jurisdiction": "Archidiócesis de Madrid, España",
+        "countryCode": "ES"
+      },
+      "url": "https://archimadrid.org/index.php/oficina-de-informacion/noticias-madrid/la-delegacion-episcopal-de-liturgia-recuerda-la-obligacion-de-celebrar-la-dedicacion-de-la-basilica-de-letran",
+      "language": "es",
+      "publishedAt": "2020-11-03",
+      "accessedAt": "2026-12-29",
+      "evidenceType": "official-liturgical-guidance",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "liturgical-rank"
+      ],
+      "status": "verified",
+      "notes": "La Delegación Episcopal de Liturgia identifica expresamente el 9 de noviembre como solemnidad de Santa María la Real de la Almudena y señala el uso de los formularios litúrgicos propios diocesanos."
+    },
+    {
+      "id": "valle-cev-decree-feast-1921",
+      "title": "Carta Pastoral conjunta por el centenario de la proclamación de Nuestra Señora del Valle como Patrona de la Diócesis de Guayana",
+      "publisher": "Conferencia Episcopal Venezolana y obispos del Oriente venezolano",
+      "authorityType": "episcopal-conference",
+      "scope": {
+        "type": "particular",
+        "jurisdiction": "Oriente venezolano, territorio de la antigua Diócesis de Guayana",
+        "countryCode": "VE"
+      },
+      "url": "https://conferenciaepiscopalvenezolana.com/wp-content/uploads/2021/07/100-an%CC%83os-VIRGEN-DEL-VALLE-Carta-Pastoral-27072021-Definitivo.pdf#page=3",
+      "language": "es",
+      "publishedAt": "2021-07-27",
+      "accessedAt": "2026-12-29",
+      "evidenceType": "official-pastoral-letter",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "liturgical-rank"
+      ],
+      "status": "verified",
+      "notes": "La carta pastoral recuerda que la Sagrada Congregación de Ritos confirmó el patronazgo el 27 de abril de 1921, fijó la fiesta el 8 de septiembre y le atribuyó los privilegios y honores propios de los patronos principales."
+    },
+    {
+      "id": "covadonga-oviedo-solemnity-2011",
+      "title": "Homilía en la solemnidad de Nuestra Señora de Covadonga",
+      "publisher": "Arzobispado de Oviedo",
+      "authorityType": "diocese",
+      "scope": {
+        "type": "particular",
+        "jurisdiction": "Principado de Asturias, España",
+        "countryCode": "ES"
+      },
+      "url": "https://iglesiadeasturias.org/homilia/homilia-la-solemnidad-nuestra-senora-covadonga/",
+      "language": "es",
+      "publishedAt": "2011-09-08",
+      "accessedAt": "2026-12-29",
+      "evidenceType": "official-homily",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "liturgical-rank"
+      ],
+      "status": "verified",
+      "notes": "El Arzobispado de Oviedo publica la homilía de la solemnidad celebrada en Covadonga el 8 de septiembre de 2011."
+    },
+    {
+      "id": "montserrat-abbey-solemnity-2021",
+      "title": "Solemnitat de la Mare de Déu de Montserrat, Patrona de Catalunya — horarios litúrgicos",
+      "publisher": "Abadía de Montserrat",
+      "authorityType": "sanctuary",
+      "scope": {
+        "type": "particular",
+        "jurisdiction": "Diócesis de Cataluña, España",
+        "countryCode": "ES"
+      },
+      "url": "https://abadiamontserrat.cat/wp-content/uploads/2021/04/SolemnitatMareDeuMontserrat-horaris.pdf#page=2",
+      "language": "ca",
+      "accessedAt": "2026-12-29",
+      "evidenceType": "official-liturgical-programme",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "liturgical-rank"
+      ],
+      "status": "verified",
+      "notes": "El programa oficial de la Abadía denomina Solemnidad a la celebración de la patrona de Cataluña y fija sus oficios litúrgicos el 27 de abril."
+    },
+    {
+      "id": "archdiocese-panama-santa-maria-antigua-solemnity-2024",
+      "title": "Panamá celebra la solemnidad de Santa María la Antigua con llamado a la solidaridad y la oración",
+      "publisher": "Arquidiócesis de Panamá",
+      "authorityType": "archdiocese",
+      "scope": {
+        "type": "particular",
+        "jurisdiction": "Iglesia católica en Panamá",
+        "countryCode": "PA"
+      },
+      "url": "https://arquidiocesisdepanama.org/panama-celebra-la-solemnidad-de-santa-maria-la-antigua-con-llamado-a-la-solidaridad-y-la-oracion/",
+      "language": "es",
+      "publishedAt": "2024-09-12",
+      "accessedAt": "2026-12-29",
+      "evidenceType": "official-publication",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "liturgical-rank"
+      ],
+      "status": "verified",
+      "notes": "La Arquidiócesis de Panamá informa que la Catedral Basílica celebró la solemnidad de Santa María la Antigua el 9 de septiembre y la identifica como Patrona de la nación."
+    },
+    {
+      "id": "cev-maracaibo-chiquinquira-solemnity-2022-2023",
+      "title": "Calendario Litúrgico 2022–2023: solemnidad de Nuestra Señora de Chiquinquirá en la Arquidiócesis de Maracaibo",
+      "publisher": "Conferencia Episcopal Venezolana — Comisión Episcopal de Liturgia, Música y Arte Sagrado",
+      "authorityType": "episcopal-conference",
+      "scope": {
+        "type": "diocesan",
+        "jurisdiction": "Arquidiócesis de Maracaibo, Venezuela",
+        "countryCode": "VE"
+      },
+      "url": "https://conferenciaepiscopalvenezolana.com/wp-content/uploads/2023/01/Calendario-liturgico-pastoral-2022-2023-version-1.pdf#page=205",
+      "language": "es",
+      "accessedAt": "2026-12-29",
+      "evidenceType": "liturgical-calendar",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "liturgical-rank"
+      ],
+      "status": "verified",
+      "notes": "El calendario litúrgico-pastoral oficial de la CEV, p. 205, incluye el 18 de noviembre de 2023 la entrada particular «Arquidiócesis de Maracaibo: Ntra. Sra. de Chiquinquirá (Solemnidad)». La fuente acredita la fecha y el rango en el calendario propio arquidiocesano; no es una solemnidad nacional.",
+      "publishedAt": "2023-01-19"
     }
   ],
   "notes": "Fuentes piloto incorporadas por evidencia documental. 'verified' significa que el documento y los atributos indicados se han comprobado; no significa que todos los usos o ámbitos de una fecha estén automáticamente aprobados."

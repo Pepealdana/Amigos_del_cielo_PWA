@@ -9,9 +9,9 @@
     "month": 11,
     "text": "21 de noviembre",
     "movable": false,
-    "note": "La fiesta de Nuestra Señora Reina de la Paz se celebra el 21 de noviembre; es Patrona de El Salvador."
+    "note": "Solemnidad propia de Nuestra Señora Reina de la Paz, Patrona de El Salvador, celebrada el 21 de noviembre en el calendario de la Iglesia salvadoreña.",
+    "liturgicalRank": "Solemnidad"
   },
-  "liturgicalRank": "Fiesta",
   "quote": null,
   "patronages": [
     "El Salvador",
@@ -29,7 +29,7 @@
   ],
   "history": {
     "short": "Nuestra Señora Reina de la Paz es una de las principales advocaciones marianas de El Salvador y es venerada como Patrona del país.",
-    "extended": "La devoción a Nuestra Señora Reina de la Paz está profundamente vinculada a la ciudad de San Miguel y a la historia religiosa de El Salvador. La tradición local relata que en 1682 una caja encontrada en la costa fue llevada a San Miguel; al abrirla se descubrió una imagen de la Virgen, y el pueblo interpretó su llegada como un signo de paz en un contexto de enfrentamientos. La imagen comenzó a ser venerada bajo el título de Reina de la Paz. El patronazgo nacional fue reconocido por la Santa Sede en el siglo XX, y la imagen recibió la coronación pontificia en 1921. San Juan Pablo II visitó El Salvador en 1983 y confió al pueblo salvadoreño a la protección de la Virgen, vinculando la devoción mariana con la búsqueda de reconciliación, justicia y paz. La celebración de la advocación se realiza el 21 de noviembre y el santuario de San Miguel continúa siendo un centro importante de peregrinación y oración."
+    "extended": "La devoción a Nuestra Señora Reina de la Paz está profundamente vinculada a la ciudad de San Miguel y a la historia religiosa de El Salvador. La tradición local relata que en 1692 una caja encontrada en la costa fue llevada a San Miguel; al abrirla se descubrió una imagen de la Virgen, y el pueblo interpretó su llegada como un signo de paz en un contexto de enfrentamientos. La imagen comenzó a ser venerada bajo el título de Reina de la Paz. El patronazgo nacional fue reconocido por la Santa Sede en el siglo XX, y la imagen recibió la coronación pontificia en 1921. San Juan Pablo II visitó El Salvador en 1983 y confió al pueblo salvadoreño a la protección de la Virgen, vinculando la devoción mariana con la búsqueda de reconciliación, justicia y paz. La celebración de la advocación se realiza el 21 de noviembre y el santuario de San Miguel continúa siendo un centro importante de peregrinación y oración."
   },
   "openingPrayer": "Nuestra Señora Reina de la Paz, Patrona de El Salvador, acompáñanos en esta novena. Enséñanos a recibir la paz de Cristo y a llevarla a nuestras familias, comunidades y pueblos. Amén.",
   "closingPrayer": "Nuestra Señora Reina de la Paz, intercede por El Salvador y por todos los que buscan la reconciliación. Ayúdanos a construir la paz, perdonar las ofensas y caminar siempre hacia Jesucristo. Amén.",
@@ -79,7 +79,7 @@
       "title": "Confiar en Dios",
       "life": {
         "title": "Conozcamos su historia",
-        "text": "La tradición local relata que en 1682 una caja encontrada en la costa fue llevada a San Miguel y que, al abrirla, se descubrió una imagen de la Virgen."
+        "text": "La tradición local relata que en 1692 una caja encontrada en la costa fue llevada a San Miguel y que, al abrirla, se descubrió una imagen de la Virgen."
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
@@ -229,7 +229,7 @@
       "title": "Construir fraternidad",
       "life": {
         "title": "Conozcamos su historia",
-        "text": "La tradición de la imagen de 1682 se conserva como relato local de la devoción y debe distinguirse de los documentos históricos que acreditan su desarrollo posterior."
+        "text": "La tradición del hallazgo de 1692 se conserva como relato local de la devoción y debe distinguirse de los documentos históricos que acreditan su desarrollo posterior."
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
@@ -279,16 +279,60 @@
     "language": "es",
     "author": "Amigos del Cielo",
     "license": "CC BY-NC-SA 4.0",
-    "updated": "2026-12-25",
+    "updated": "2026-12-29",
     "editorialReview": "Lote 88-97: diferenciación de aprendizaje y acción diaria",
     "editorialUpdated": "2026-12-25"
   },
   "sources": [
-    "San Juan Pablo II, Homilía en la Santa Misa celebrada en San Salvador, 6 de marzo de 1983.",
-    "San Juan Pablo II, Discurso a los obispos de El Salvador, 6 de marzo de 1983.",
-    "Conferencia Episcopal de El Salvador, información sobre Nuestra Señora Reina de la Paz.",
-    "Santuario de Nuestra Señora Reina de la Paz, San Miguel, El Salvador."
+    {
+      "title": "San Juan Pablo II, Homilía en la Santa Misa celebrada en San Salvador, 6 de marzo de 1983",
+      "organization": "Santa Sede",
+      "url": "https://www.vatican.va/content/john-paul-ii/es/homilies/1983/documents/hf_jp-ii_hom_19830306_san-salvador.html",
+      "type": "official"
+    },
+    {
+      "title": "San Juan Pablo II, Ceremonia de despedida de El Salvador, 6 de marzo de 1983",
+      "organization": "Santa Sede",
+      "url": "https://www.vatican.va/content/john-paul-ii/es/speeches/1983/march/documents/hf_jp-ii_spe_19830306_commiato-el-salvador.html",
+      "type": "official"
+    },
+    {
+      "title": "Historia — El hallazgo de la imagen de la Reina de la Paz",
+      "organization": "Diócesis de San Miguel",
+      "url": "https://dsmsv.com/historia/",
+      "type": "official"
+    },
+    {
+      "title": "Reina de la Paz, patrona de El Salvador — Instructivo de fiestas",
+      "organization": "Diócesis de San Miguel",
+      "url": "https://diocesisdesanmiguelsv.org/wp-content/uploads/2020/11/INSTRUCTIVO-Fiestas-Reina-de-la-Paz.pdf",
+      "type": "official"
+    }
   ],
   "status": "published",
-  "category": "María"
+  "category": "María",
+  "calendarEvents": [
+    {
+      "id": "reina-paz-el-salvador-solemnity-nov-21",
+      "type": "liturgical",
+      "label": "Solemnidad de Nuestra Señora Reina de la Paz, Patrona de El Salvador",
+      "dateRule": {
+        "type": "fixed",
+        "day": 21,
+        "month": 11
+      },
+      "scope": {
+        "type": "particular",
+        "country": "SV",
+        "region": "El Salvador",
+        "authority": "Conferencia Episcopal de El Salvador"
+      },
+      "rank": "Solemnidad",
+      "sourceIds": [
+        "reina-paz-diocese-san-miguel-solemnity-2020"
+      ],
+      "displayInCalendar": true,
+      "schedulesNovena": true
+    }
+  ]
 }

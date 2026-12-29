@@ -9,9 +9,9 @@
     "month": 11,
     "text": "19 de noviembre",
     "movable": false,
-    "note": "La fiesta de Nuestra Señora de la Divina Providencia se celebra el 19 de noviembre; es una advocación mariana de especial devoción en Puerto Rico."
+    "note": "Solemnidad de la Patrona principal de Puerto Rico, trasladada al 19 de noviembre por decreto de Pablo VI de 1969; el ámbito del rango es el calendario propio puertorriqueño.",
+    "liturgicalRank": "Solemnidad"
   },
-  "liturgicalRank": "Solemnidad",
   "quote": null,
   "patronages": [
     "Puerto Rico",
@@ -279,14 +279,65 @@
     "language": "es",
     "author": "Amigos del Cielo",
     "license": "CC BY-NC-SA 4.0",
-    "updated": "2026-12-25"
+    "updated": "2026-12-29"
   },
   "sources": [
-    "San Pablo VI, Letras Apostólicas por las que se declara a la Bienaventurada Virgen María de la Divina Providencia Patrona principal de Puerto Rico, 19 de noviembre de 1969.",
-    "San Juan Pablo II, Homilía en San Juan de Puerto Rico, 12 de octubre de 1984.",
-    "San Juan Pablo II, Ángelus, 8 de noviembre de 1992.",
-    "San Juan Pablo II, Discurso a los obispos de Puerto Rico en visita ad limina, 11 de septiembre de 1999."
+    {
+      "title": "Litterae Apostolicae S. Ioannis Portoricensis, declaración de Nuestra Señora de la Divina Providencia como Patrona principal de Puerto Rico, 19 de noviembre de 1969",
+      "organization": "Santa Sede — Pablo VI",
+      "url": "https://www.vatican.va/content/paul-vi/la/apost_letters/documents/hf_p-vi_apl_19691119_s-ioannis.html",
+      "type": "official"
+    },
+    {
+      "title": "Homilía en San Juan de Puerto Rico, 12 de octubre de 1984",
+      "organization": "Santa Sede — San Juan Pablo II",
+      "url": "https://www.vatican.va/content/john-paul-ii/es/homilies/1984/documents/hf_jp-ii_hom_19841012_messa-puerto-rico.html",
+      "type": "official"
+    },
+    {
+      "title": "Ángelus, 8 de noviembre de 1992",
+      "organization": "Santa Sede — San Juan Pablo II",
+      "url": "https://www.vatican.va/content/john-paul-ii/es/angelus/1992/documents/hf_jp-ii_ang_19921108.html",
+      "type": "official"
+    },
+    {
+      "title": "Discurso a los obispos de la Conferencia Episcopal de Puerto Rico en visita ad limina, 11 de septiembre de 1999",
+      "organization": "Santa Sede — San Juan Pablo II",
+      "url": "https://www.vatican.va/content/john-paul-ii/es/speeches/1999/september/documents/hf_jp-ii_spe_11091999_ad-limina-puerto-rico.html",
+      "type": "official"
+    },
+    {
+      "title": "Puerto Rico celebra a su Patrona, Nuestra Señora de la Divina Providencia, 19 de noviembre de 2013",
+      "organization": "Radio Vaticana",
+      "url": "https://www.archivioradiovaticana.va/storico/2013/11/19/puerto_rico_celebra_a_su_patrona%2C_nuestra_se%C3%B1ora_de_la_divina/spa-747901",
+      "type": "official"
+    }
   ],
   "status": "published",
-  "category": "María"
+  "category": "María",
+  "calendarEvents": [
+    {
+      "id": "divina-providencia-puerto-rico-solemnity-nov-19",
+      "type": "liturgical",
+      "label": "Solemnidad de Nuestra Señora de la Divina Providencia, Patrona principal de Puerto Rico",
+      "dateRule": {
+        "type": "fixed",
+        "day": 19,
+        "month": 11
+      },
+      "scope": {
+        "type": "particular",
+        "country": "PR",
+        "region": "Puerto Rico",
+        "authority": "Santa Sede e Iglesia en Puerto Rico"
+      },
+      "rank": "Solemnidad",
+      "sourceIds": [
+        "divina-providencia-vatican-patronage-1969",
+        "divina-providencia-radio-vaticana-solemnity-2013"
+      ],
+      "displayInCalendar": true,
+      "schedulesNovena": true
+    }
+  ]
 }

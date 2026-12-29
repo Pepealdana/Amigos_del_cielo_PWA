@@ -276,10 +276,42 @@
     "editorialUpdated": "2026-12-25"
   },
   "sources": [
-    "Pontificia, Real e Ilustre Hermandad Matriz de Nuestra Señora del Rocío de Almonte, documentación oficial del santuario y de la devoción.",
-    "Hermandad Matriz de Nuestra Señora del Rocío, programa oficial de cultos y romería 2026.",
-    "San Juan Pablo II, homilía durante la visita al Santuario del Rocío, 14 de junio de 1993.",
-    "San Juan Pablo II, oración y encuentro con los fieles en El Rocío, 14 de junio de 1993."
+    {
+      "title": "Historia de la Hermandad Matriz de Nuestra Señora del Rocío de Almonte",
+      "organization": "Pontificia, Real e Ilustre Hermandad Matriz de Nuestra Señora del Rocío",
+      "url": "https://hermandadmatrizrocio.org/historia-de-la-hermandad-matriz/",
+      "type": "official"
+    },
+    {
+      "title": "Historia de la devoción rociera y acuerdo de patronazgo de Almonte de 1653",
+      "organization": "Hermandad Matriz de Nuestra Señora del Rocío — revista Exvoto",
+      "url": "https://hermandadmatrizrocio.org/wp-content/uploads/2018/05/texto-exvoto-no2-anyo-3-2013.pdf#page=37",
+      "type": "official"
+    },
+    {
+      "title": "Programa extraordinario del centenario de la Coronación Canónica de la Virgen del Rocío, 1918–1919",
+      "organization": "Hermandad Matriz de Nuestra Señora del Rocío",
+      "url": "https://hermandadmatrizrocio.org/wp-content/uploads/2018/05/programacoronacion05_18_v01.pdf#page=7",
+      "type": "official"
+    },
+    {
+      "title": "Discurso al final de la celebración mariana en el Santuario de Nuestra Señora del Rocío, 14 de junio de 1993",
+      "organization": "Santa Sede — San Juan Pablo II",
+      "url": "https://www.vatican.va/content/john-paul-ii/es/speeches/1993/june/documents/hf_jp-ii_spe_19930614_virgen-rocio.html",
+      "type": "official"
+    },
+    {
+      "title": "San Juan Pablo II en El Rocío: recuerdo de la visita del 14 de junio de 1993",
+      "organization": "Hermandad Matriz de Nuestra Señora del Rocío",
+      "url": "https://hermandadmatrizrocio.org/san-juan-pablo-ii-en-el-rocio/",
+      "type": "official"
+    },
+    {
+      "title": "Historia de la Romería y de las hermandades del Rocío",
+      "organization": "Hermandad Matriz de Nuestra Señora del Rocío",
+      "url": "https://hermandadmatrizrocio.org/historia/",
+      "type": "official"
+    }
   ],
   "status": "published",
   "category": "María",
@@ -305,5 +337,11 @@
       "displayInCalendar": true,
       "schedulesNovena": true
     }
-  ]
+  ],
+  "feast": {
+    "text": "Lunes de Pentecostés",
+    "movable": true,
+    "type": "lunes-pentecostes",
+    "note": "La fecha es móvil y corresponde al lunes siguiente al domingo de Pentecostés; el catálogo y el evento calendario la calculan mediante la regla litúrgica propia del Lunes de Pentecostés. No se asigna un rango litúrgico sin confirmación del calendario diocesano."
+  }
 }

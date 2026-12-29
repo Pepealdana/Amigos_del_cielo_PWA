@@ -193,7 +193,31 @@
           "ave-maria",
           "gloria"
         ]
-      }
+      },
+      "calendarEvents": [
+        {
+          "id": "fatima-braga-may-13-feast",
+          "type": "liturgical",
+          "label": "Bienaventurada Virgen María del Rosario de Fátima — Fiesta en Braga",
+          "dateRule": {
+            "type": "fixed",
+            "day": 13,
+            "month": 5
+          },
+          "scope": {
+            "type": "particular",
+            "country": "PT",
+            "region": "Arquidiócesis de Braga, Portugal",
+            "authority": "Arquidiocese de Braga"
+          },
+          "rank": "Fiesta",
+          "sourceIds": [
+            "archdiocese-braga-fatima-liturgical-calendar-2021"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": true
+        }
+      ]
     },
     {
       "id": "virgen-de-lourdes",
@@ -259,7 +283,8 @@
         "day": 8,
         "month": 5,
         "movable": false,
-        "liturgicalRank": "Memoria"
+        "liturgicalRank": "Solemnidad",
+        "note": "Solemnidad propia del calendario litúrgico de Argentina (AR); no debe interpretarse como rango universal."
       },
       "prayerStructure": {
         "type": "standard-novena",
@@ -271,7 +296,31 @@
           "ave-maria",
           "gloria"
         ]
-      }
+      },
+      "calendarEvents": [
+        {
+          "id": "virgen-de-lujan-ar-solemnity",
+          "type": "liturgical",
+          "label": "Solemnidad de Nuestra Señora de Luján en Argentina",
+          "dateRule": {
+            "type": "fixed",
+            "day": 8,
+            "month": 5
+          },
+          "scope": {
+            "type": "particular",
+            "country": "AR",
+            "region": "Argentina",
+            "authority": "Conferencia Episcopal Argentina"
+          },
+          "rank": "Solemnidad",
+          "sourceIds": [
+            "cea-lujan-solemnity-2025"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": true
+        }
+      ]
     },
     {
       "id": "virgen-de-chiquinquira",
@@ -362,7 +411,8 @@
         "day": 11,
         "month": 9,
         "movable": false,
-        "liturgicalRank": "Memoria"
+        "liturgicalRank": "Solemnidad",
+        "note": "Solemnidad propia del calendario litúrgico de Venezuela (VE); no debe interpretarse como rango universal."
       },
       "prayerStructure": {
         "type": "standard-novena",
@@ -374,7 +424,31 @@
           "ave-maria",
           "gloria"
         ]
-      }
+      },
+      "calendarEvents": [
+        {
+          "id": "virgen-de-coromoto-ve-solemnity",
+          "type": "liturgical",
+          "label": "Solemnidad de Nuestra Señora de Coromoto en Venezuela",
+          "dateRule": {
+            "type": "fixed",
+            "day": 11,
+            "month": 9
+          },
+          "scope": {
+            "type": "particular",
+            "country": "VE",
+            "region": "Venezuela",
+            "authority": "Conferencia Episcopal Venezolana"
+          },
+          "rank": "Solemnidad",
+          "sourceIds": [
+            "cev-coromoto-solemnity-2022-2023"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": true
+        }
+      ]
     },
     {
       "id": "virgen-de-suyapa",
@@ -401,7 +475,8 @@
         "day": 3,
         "month": 2,
         "movable": false,
-        "liturgicalRank": "Memoria"
+        "liturgicalRank": "Solemnidad",
+        "note": "Solemnidad propia del calendario litúrgico de Honduras (HN); no debe interpretarse como rango universal."
       },
       "prayerStructure": {
         "type": "standard-novena",
@@ -413,7 +488,31 @@
           "ave-maria",
           "gloria"
         ]
-      }
+      },
+      "calendarEvents": [
+        {
+          "id": "virgen-de-suyapa-hn-solemnity",
+          "type": "liturgical",
+          "label": "Solemnidad de Nuestra Señora de Suyapa en Honduras",
+          "dateRule": {
+            "type": "fixed",
+            "day": 3,
+            "month": 2
+          },
+          "scope": {
+            "type": "particular",
+            "country": "HN",
+            "region": "Honduras",
+            "authority": "Comisión Nacional de Liturgia de Honduras (CONALITH), reproducido en Misal de Nuestra Señora de Suyapa"
+          },
+          "rank": "Solemnidad",
+          "sourceIds": [
+            "conalith-suyapa-solemnity-2019"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": true
+        }
+      ]
     },
     {
       "id": "virgen-de-la-caridad-del-cobre",
@@ -440,7 +539,7 @@
         "day": 8,
         "month": 9,
         "movable": false,
-        "liturgicalRank": "Memoria"
+        "liturgicalRank": "Solemnidad"
       },
       "prayerStructure": {
         "type": "standard-novena",
@@ -452,7 +551,31 @@
           "ave-maria",
           "gloria"
         ]
-      }
+      },
+      "calendarEvents": [
+        {
+          "id": "caridad-cuba-september-8",
+          "type": "liturgical",
+          "label": "Nuestra Señora de la Caridad — Solemnidad en Cuba",
+          "dateRule": {
+            "type": "fixed",
+            "day": 8,
+            "month": 9
+          },
+          "scope": {
+            "type": "particular",
+            "country": "CU",
+            "region": "Cuba",
+            "authority": "Conferencia de Obispos Católicos de Cuba"
+          },
+          "rank": "Solemnidad",
+          "sourceIds": [
+            "obispado-santa-clara-caridad-solemnity-2026"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": true
+        }
+      ]
     },
     {
       "id": "virgen-de-el-quinche",
@@ -541,8 +664,7 @@
         "text": "8 de diciembre",
         "day": 8,
         "month": 12,
-        "movable": false,
-        "liturgicalRank": "Memoria"
+        "movable": false
       },
       "prayerStructure": {
         "type": "standard-novena",
@@ -584,8 +706,7 @@
         "text": "24 de septiembre",
         "day": 24,
         "month": 9,
-        "movable": false,
-        "liturgicalRank": "Memoria"
+        "movable": false
       },
       "prayerStructure": {
         "type": "standard-novena",
@@ -624,7 +745,7 @@
         "day": 21,
         "month": 1,
         "movable": false,
-        "liturgicalRank": "Memoria"
+        "liturgicalRank": "Solemnidad"
       },
       "prayerStructure": {
         "type": "standard-novena",
@@ -636,7 +757,31 @@
           "ave-maria",
           "gloria"
         ]
-      }
+      },
+      "calendarEvents": [
+        {
+          "id": "altagracia-dominican-republic-january-21",
+          "type": "liturgical",
+          "label": "Nuestra Señora de la Altagracia — Solemnidad en República Dominicana",
+          "dateRule": {
+            "type": "fixed",
+            "day": 21,
+            "month": 1
+          },
+          "scope": {
+            "type": "particular",
+            "country": "DO",
+            "region": "República Dominicana",
+            "authority": "Conferencia del Episcopado Dominicano"
+          },
+          "rank": "Solemnidad",
+          "sourceIds": [
+            "vatican-news-ced-altagracia-solemnity-2024"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": true
+        }
+      ]
     },
     {
       "id": "virgen-de-copacabana",
@@ -659,11 +804,11 @@
       ],
       "image": "assets/images/santos/virgen_de_copacabana.webp",
       "feast": {
-        "text": "5 de agosto",
-        "day": 5,
-        "month": 8,
+        "text": "2 de febrero",
+        "day": 2,
+        "month": 2,
         "movable": false,
-        "liturgicalRank": "Memoria"
+        "liturgicalRank": "Fiesta"
       },
       "prayerStructure": {
         "type": "standard-novena",
@@ -675,7 +820,53 @@
           "ave-maria",
           "gloria"
         ]
-      }
+      },
+      "calendarEvents": [
+        {
+          "id": "copacabana-bolivia-february-2",
+          "type": "liturgical",
+          "label": "Nuestra Señora de Copacabana — Fiesta en Bolivia",
+          "dateRule": {
+            "type": "fixed",
+            "day": 2,
+            "month": 2
+          },
+          "scope": {
+            "type": "particular",
+            "country": "BO",
+            "region": "Bolivia",
+            "authority": "Conferencia Episcopal Boliviana — Calendario Litúrgico Propio"
+          },
+          "rank": "Fiesta",
+          "sourceIds": [
+            "ceb-copacabana-calendar-2019"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": true
+        },
+        {
+          "id": "copacabana-august-5-local-devotion",
+          "type": "devotional",
+          "label": "Celebración devocional de Nuestra Señora de Copacabana",
+          "dateRule": {
+            "type": "fixed",
+            "day": 5,
+            "month": 8
+          },
+          "scope": {
+            "type": "local",
+            "country": "BO",
+            "region": "Santuario de Copacabana, La Paz",
+            "authority": "Iglesia católica en Bolivia"
+          },
+          "rank": null,
+          "sourceIds": [
+            "ceb-bolivia-copacabana-august-5-devotional-2024"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": false
+        }
+      ]
     },
     {
       "id": "santa-maria-la-antigua",
@@ -702,7 +893,8 @@
         "day": 9,
         "month": 9,
         "movable": false,
-        "liturgicalRank": "Memoria"
+        "liturgicalRank": "Solemnidad",
+        "note": "Solemnidad propia de la Iglesia en Panamá, Patrona de la República; se celebra el 9 de septiembre y la Santa Sede confirmó el patronazgo en 2001."
       },
       "prayerStructure": {
         "type": "standard-novena",
@@ -714,7 +906,31 @@
           "ave-maria",
           "gloria"
         ]
-      }
+      },
+      "calendarEvents": [
+        {
+          "id": "santa-maria-antigua-panama-solemnity-sep-9",
+          "type": "liturgical",
+          "label": "Solemnidad de Santa María la Antigua, Patrona de Panamá",
+          "dateRule": {
+            "type": "fixed",
+            "day": 9,
+            "month": 9
+          },
+          "scope": {
+            "type": "particular",
+            "country": "PA",
+            "region": "República de Panamá",
+            "authority": "Conferencia Episcopal Panameña y Santa Sede"
+          },
+          "rank": "Solemnidad",
+          "sourceIds": [
+            "archdiocese-panama-santa-maria-antigua-solemnity-2024"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": true
+        }
+      ]
     },
     {
       "id": "nuestra-senora-reina-de-la-paz",
@@ -741,7 +957,8 @@
         "day": 21,
         "month": 11,
         "movable": false,
-        "liturgicalRank": "Memoria"
+        "liturgicalRank": "Solemnidad",
+        "note": "Solemnidad propia de Nuestra Señora Reina de la Paz, Patrona de El Salvador, celebrada el 21 de noviembre en el calendario de la Iglesia salvadoreña."
       },
       "prayerStructure": {
         "type": "standard-novena",
@@ -753,7 +970,31 @@
           "ave-maria",
           "gloria"
         ]
-      }
+      },
+      "calendarEvents": [
+        {
+          "id": "reina-paz-el-salvador-solemnity-nov-21",
+          "type": "liturgical",
+          "label": "Solemnidad de Nuestra Señora Reina de la Paz, Patrona de El Salvador",
+          "dateRule": {
+            "type": "fixed",
+            "day": 21,
+            "month": 11
+          },
+          "scope": {
+            "type": "particular",
+            "country": "SV",
+            "region": "El Salvador",
+            "authority": "Conferencia Episcopal de El Salvador"
+          },
+          "rank": "Solemnidad",
+          "sourceIds": [
+            "reina-paz-diocese-san-miguel-solemnity-2020"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": true
+        }
+      ]
     },
     {
       "id": "nuestra-senora-de-los-angeles",
@@ -780,7 +1021,8 @@
         "day": 2,
         "month": 8,
         "movable": false,
-        "liturgicalRank": "Memoria"
+        "liturgicalRank": "Solemnidad",
+        "note": "Solemnidad propia del calendario litúrgico de Costa Rica (CR); no debe interpretarse como rango universal."
       },
       "prayerStructure": {
         "type": "standard-novena",
@@ -792,7 +1034,31 @@
           "ave-maria",
           "gloria"
         ]
-      }
+      },
+      "calendarEvents": [
+        {
+          "id": "nuestra-senora-de-los-angeles-cr-solemnity",
+          "type": "liturgical",
+          "label": "Solemnidad de Nuestra Señora de los Ángeles en Costa Rica",
+          "dateRule": {
+            "type": "fixed",
+            "day": 2,
+            "month": 8
+          },
+          "scope": {
+            "type": "particular",
+            "country": "CR",
+            "region": "Costa Rica",
+            "authority": "Conferencia Episcopal de Costa Rica"
+          },
+          "rank": "Solemnidad",
+          "sourceIds": [
+            "cecosta-angeles-solemnity-2023"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": true
+        }
+      ]
     },
     {
       "id": "la-purisima",
@@ -916,7 +1182,8 @@
         "day": 19,
         "month": 11,
         "movable": false,
-        "liturgicalRank": "Memoria"
+        "liturgicalRank": "Solemnidad",
+        "note": "Solemnidad de la Patrona principal de Puerto Rico, trasladada al 19 de noviembre por decreto de Pablo VI de 1969; el ámbito del rango es el calendario propio puertorriqueño."
       },
       "prayerStructure": {
         "type": "standard-novena",
@@ -928,7 +1195,32 @@
           "ave-maria",
           "gloria"
         ]
-      }
+      },
+      "calendarEvents": [
+        {
+          "id": "divina-providencia-puerto-rico-solemnity-nov-19",
+          "type": "liturgical",
+          "label": "Solemnidad de Nuestra Señora de la Divina Providencia, Patrona principal de Puerto Rico",
+          "dateRule": {
+            "type": "fixed",
+            "day": 19,
+            "month": 11
+          },
+          "scope": {
+            "type": "particular",
+            "country": "PR",
+            "region": "Puerto Rico",
+            "authority": "Santa Sede e Iglesia en Puerto Rico"
+          },
+          "rank": "Solemnidad",
+          "sourceIds": [
+            "divina-providencia-vatican-patronage-1969",
+            "divina-providencia-radio-vaticana-solemnity-2013"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": true
+        }
+      ]
     },
     {
       "id": "virgen-de-los-treinta-y-tres",
@@ -955,7 +1247,8 @@
         "day": 8,
         "month": 11,
         "movable": false,
-        "liturgicalRank": "Memoria"
+        "liturgicalRank": "Solemnidad",
+        "note": "Solemnidad propia del calendario litúrgico de Uruguay (UY); no debe interpretarse como rango universal."
       },
       "prayerStructure": {
         "type": "standard-novena",
@@ -967,7 +1260,31 @@
           "ave-maria",
           "gloria"
         ]
-      }
+      },
+      "calendarEvents": [
+        {
+          "id": "virgen-de-los-treinta-y-tres-uy-solemnity",
+          "type": "liturgical",
+          "label": "Solemnidad de Virgen de los Treinta y Tres en Uruguay",
+          "dateRule": {
+            "type": "fixed",
+            "day": 8,
+            "month": 11
+          },
+          "scope": {
+            "type": "particular",
+            "country": "UY",
+            "region": "Uruguay",
+            "authority": "Conferencia Episcopal del Uruguay — Departamento de Liturgia"
+          },
+          "rank": "Solemnidad",
+          "sourceIds": [
+            "ceu-treinta-y-tres-solemnity-1992"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": true
+        }
+      ]
     },
     {
       "id": "nuestra-senora-del-pilar",
@@ -996,7 +1313,7 @@
         "day": 12,
         "month": 10,
         "movable": false,
-        "liturgicalRank": "Memoria"
+        "liturgicalRank": "Fiesta"
       },
       "prayerStructure": {
         "type": "standard-novena",
@@ -1008,7 +1325,31 @@
           "ave-maria",
           "gloria"
         ]
-      }
+      },
+      "calendarEvents": [
+        {
+          "id": "pilar-spain-october-12",
+          "type": "liturgical",
+          "label": "Bienaventurada Virgen María del Pilar — Fiesta en España",
+          "dateRule": {
+            "type": "fixed",
+            "day": 12,
+            "month": 10
+          },
+          "scope": {
+            "type": "particular",
+            "country": "ES",
+            "region": "España",
+            "authority": "Conferencia Episcopal Española"
+          },
+          "rank": "Fiesta",
+          "sourceIds": [
+            "cee-pilar-calendar-2026"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": true
+        }
+      ]
     },
     {
       "id": "nuestra-senora-de-la-almudena",
@@ -1035,7 +1376,8 @@
         "day": 9,
         "month": 11,
         "movable": false,
-        "liturgicalRank": "Memoria"
+        "liturgicalRank": "Solemnidad",
+        "note": "Solemnidad propia de Santa María la Real de la Almudena, Patrona de la Archidiócesis de Madrid, celebrada el 9 de noviembre."
       },
       "prayerStructure": {
         "type": "standard-novena",
@@ -1047,7 +1389,31 @@
           "ave-maria",
           "gloria"
         ]
-      }
+      },
+      "calendarEvents": [
+        {
+          "id": "almudena-madrid-solemnity-nov-9",
+          "type": "liturgical",
+          "label": "Solemnidad de Santa María la Real de la Almudena, Patrona de Madrid",
+          "dateRule": {
+            "type": "fixed",
+            "day": 9,
+            "month": 11
+          },
+          "scope": {
+            "type": "diocesan",
+            "country": "ES",
+            "region": "Archidiócesis de Madrid",
+            "authority": "Archidiócesis de Madrid"
+          },
+          "rank": "Solemnidad",
+          "sourceIds": [
+            "almudena-madrid-liturgical-solemnity-2020"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": true
+        }
+      ]
     },
     {
       "id": "nuestra-senora-de-los-desamparados",
@@ -1071,7 +1437,9 @@
       "image": "assets/images/santos/nuestra_senora_de_los_desamparados.webp",
       "feast": {
         "text": "Segundo domingo de mayo",
-        "movable": true
+        "movable": true,
+        "day": null,
+        "month": 5
       },
       "prayerStructure": {
         "type": "standard-novena",
@@ -1162,8 +1530,7 @@
         "text": "2 de febrero",
         "day": 2,
         "month": 2,
-        "movable": false,
-        "liturgicalRank": "Memoria"
+        "movable": false
       },
       "prayerStructure": {
         "type": "standard-novena",
@@ -1179,7 +1546,7 @@
     },
     {
       "id": "nuestra-senora-de-las-lajas",
-      "name": "Nuestra Señora de Las Lajas",
+      "name": "Nuestra Señora del Rosario de Las Lajas",
       "status": "published",
       "category": "maria",
       "sourceFile": "data/nuestra-senora-del-rosario-de-las-lajas.json",
@@ -1201,7 +1568,8 @@
         "text": "15 de septiembre",
         "day": 15,
         "month": 9,
-        "movable": false
+        "movable": false,
+        "note": "La tradición local sitúa el relato de la aparición el 15 de septiembre de 1754. La programación patronal de 2026 documenta las vísperas el 15 y la celebración central el 16 de septiembre; esta última se registra por separado en calendarEvents, con ámbito local."
       },
       "prayerStructure": {
         "type": "standard-novena",
@@ -1218,7 +1586,7 @@
         {
           "id": "lajas-vigil-sep-15",
           "type": "pastoral",
-          "label": "Vísperas de la solemnidad de Nuestra Señora del Rosario de Las Lajas",
+          "label": "Vísperas de la celebración patronal local (programación 2026)",
           "dateRule": {
             "type": "fixed",
             "day": 15,
@@ -1239,8 +1607,8 @@
         },
         {
           "id": "lajas-patronal-solemnity-sep-16",
-          "type": "liturgical",
-          "label": "Solemnidad patronal de Nuestra Señora del Rosario de Las Lajas",
+          "type": "pastoral",
+          "label": "Celebración patronal central de Nuestra Señora del Rosario de Las Lajas (programación 2026)",
           "dateRule": {
             "type": "fixed",
             "day": 16,
@@ -1252,7 +1620,7 @@
             "region": "Santuario de Las Lajas",
             "authority": "Santuario de Nuestra Señora del Rosario de Las Lajas"
           },
-          "rank": "Solemnidad",
+          "rank": null,
           "sourceIds": [
             "radio-ipiales-las-lajas-solemnity-2026-programme"
           ],
@@ -1286,7 +1654,8 @@
         "day": 8,
         "month": 9,
         "movable": false,
-        "liturgicalRank": "Memoria"
+        "liturgicalRank": "Fiesta",
+        "note": "Fiesta propia fijada el 8 de septiembre por decreto de la Sagrada Congregación de Ritos de 1921 para Nuestra Señora del Valle, Patrona de la antigua Diócesis de Guayana; el ámbito corresponde al Oriente venezolano y no es universal."
       },
       "prayerStructure": {
         "type": "standard-novena",
@@ -1298,7 +1667,31 @@
           "ave-maria",
           "gloria"
         ]
-      }
+      },
+      "calendarEvents": [
+        {
+          "id": "valle-oriente-venezuela-feast-sep-8",
+          "type": "liturgical",
+          "label": "Fiesta de Nuestra Señora del Valle, Patrona del Oriente venezolano",
+          "dateRule": {
+            "type": "fixed",
+            "day": 8,
+            "month": 9
+          },
+          "scope": {
+            "type": "particular",
+            "country": "VE",
+            "region": "Oriente venezolano, territorio de la antigua Diócesis de Guayana",
+            "authority": "Obispos del Oriente venezolano y Conferencia Episcopal Venezolana"
+          },
+          "rank": "Fiesta",
+          "sourceIds": [
+            "valle-cev-decree-feast-1921"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": true
+        }
+      ]
     },
     {
       "id": "virgen-de-chiquinquira-de-maracaibo",
@@ -1325,7 +1718,8 @@
         "day": 18,
         "month": 11,
         "movable": false,
-        "liturgicalRank": "Memoria"
+        "liturgicalRank": "Solemnidad",
+        "note": "El Calendario Litúrgico 2022-2023 de la Conferencia Episcopal Venezolana registra el 18 de noviembre como Solemnidad propia de la Arquidiócesis de Maracaibo; no se extiende a otras jurisdicciones."
       },
       "prayerStructure": {
         "type": "standard-novena",
@@ -1337,7 +1731,31 @@
           "ave-maria",
           "gloria"
         ]
-      }
+      },
+      "calendarEvents": [
+        {
+          "id": "chiquinquira-maracaibo-solemnity-nov-18",
+          "type": "liturgical",
+          "label": "Solemnidad de Nuestra Señora del Rosario de Chiquinquirá de Maracaibo",
+          "dateRule": {
+            "type": "fixed",
+            "day": 18,
+            "month": 11
+          },
+          "scope": {
+            "type": "diocesan",
+            "country": "VE",
+            "region": "Arquidiócesis de Maracaibo",
+            "authority": "Arquidiócesis de Maracaibo"
+          },
+          "rank": "Solemnidad",
+          "sourceIds": [
+            "cev-maracaibo-chiquinquira-solemnity-2022-2023"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": true
+        }
+      ]
     },
     {
       "id": "virgen-del-cisne",
@@ -1379,22 +1797,22 @@
       "calendarEvents": [
         {
           "id": "el-cisne-devotional-august-15",
-          "type": "devotional",
-          "label": "Práctica devocional de Nuestra Señora de El Cisne",
+          "type": "liturgical",
+          "label": "Solemnidad de Nuestra Señora de El Cisne",
           "dateRule": {
             "type": "fixed",
             "day": 15,
             "month": 8
           },
           "scope": {
-            "type": "devotional",
+            "type": "local",
             "country": "EC",
-            "region": "Provincia de Loja",
-            "authority": "Tradición devocional documentada por la Diócesis de Loja"
+            "region": "Santuario Nacional de El Cisne, Loja",
+            "authority": "Santuario Nacional de El Cisne"
           },
-          "rank": null,
+          "rank": "Solemnidad",
           "sourceIds": [
-            "diocese-loja-el-cisne-august-15-devotional-practice"
+            "santuario-el-cisne-solemnity-2026"
           ],
           "displayInCalendar": true,
           "schedulesNovena": true
@@ -1442,12 +1860,34 @@
           ],
           "displayInCalendar": true,
           "schedulesNovena": false
+        },
+        {
+          "id": "el-cisne-traditional-feast-september-8",
+          "type": "devotional",
+          "label": "Fiesta tradicional de Nuestra Señora de El Cisne",
+          "dateRule": {
+            "type": "fixed",
+            "day": 8,
+            "month": 9
+          },
+          "scope": {
+            "type": "local",
+            "country": "EC",
+            "region": "El Cisne, Loja",
+            "authority": "Municipio de Loja"
+          },
+          "rank": null,
+          "sourceIds": [
+            "municipio-loja-el-cisne-september-8-festivity"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": false
         }
       ]
     },
     {
       "id": "virgen-de-andacollo",
-      "name": "Nuestra Señora de Andacollo",
+      "name": "Nuestra Señora del Rosario de Andacollo",
       "status": "published",
       "category": "maria",
       "sourceFile": "data/nuestra-senora-del-rosario-de-andacollo.json",
@@ -1532,7 +1972,8 @@
         "day": 8,
         "month": 9,
         "movable": false,
-        "liturgicalRank": "Memoria"
+        "liturgicalRank": "Solemnidad",
+        "note": "Solemnidad propia de Nuestra Señora de Covadonga, celebrada el 8 de septiembre en el ámbito de Asturias y documentada por el Arzobispado de Oviedo."
       },
       "prayerStructure": {
         "type": "standard-novena",
@@ -1544,7 +1985,31 @@
           "ave-maria",
           "gloria"
         ]
-      }
+      },
+      "calendarEvents": [
+        {
+          "id": "covadonga-asturias-solemnity-sep-8",
+          "type": "liturgical",
+          "label": "Solemnidad de Nuestra Señora de Covadonga, Patrona de Asturias",
+          "dateRule": {
+            "type": "fixed",
+            "day": 8,
+            "month": 9
+          },
+          "scope": {
+            "type": "particular",
+            "country": "ES",
+            "region": "Principado de Asturias",
+            "authority": "Arzobispado de Oviedo"
+          },
+          "rank": "Solemnidad",
+          "sourceIds": [
+            "covadonga-oviedo-solemnity-2011"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": true
+        }
+      ]
     },
     {
       "id": "virgen-de-montserrat",
@@ -1571,7 +2036,8 @@
         "day": 27,
         "month": 4,
         "movable": false,
-        "liturgicalRank": "Memoria"
+        "liturgicalRank": "Solemnidad",
+        "note": "Solemnidad propia de Nuestra Señora de Montserrat, Patrona de las diócesis catalanas, celebrada el 27 de abril; no es una solemnidad universal."
       },
       "prayerStructure": {
         "type": "standard-novena",
@@ -1583,7 +2049,31 @@
           "ave-maria",
           "gloria"
         ]
-      }
+      },
+      "calendarEvents": [
+        {
+          "id": "montserrat-catalonia-solemnity-apr-27",
+          "type": "liturgical",
+          "label": "Solemnidad de Nuestra Señora de Montserrat, Patrona de las diócesis catalanas",
+          "dateRule": {
+            "type": "fixed",
+            "day": 27,
+            "month": 4
+          },
+          "scope": {
+            "type": "particular",
+            "country": "ES",
+            "region": "Diócesis de Cataluña",
+            "authority": "Abadía de Montserrat y diócesis catalanas"
+          },
+          "rank": "Solemnidad",
+          "sourceIds": [
+            "montserrat-abbey-solemnity-2021"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": true
+        }
+      ]
     },
     {
       "id": "virgen-del-rocio",
@@ -1669,8 +2159,7 @@
         "text": "27 de junio",
         "day": 27,
         "month": 6,
-        "movable": false,
-        "liturgicalRank": "Memoria"
+        "movable": false
       },
       "image": "assets/images/santos/virgen_del_perpetuo_socorro.webp",
       "prayerStructure": {
@@ -1709,8 +2198,7 @@
         "text": "18 de diciembre",
         "day": 18,
         "month": 12,
-        "movable": false,
-        "liturgicalRank": "Memoria"
+        "movable": false
       },
       "image": "assets/images/santos/virgen_de_la_dulce_espera.webp",
       "prayerStructure": {

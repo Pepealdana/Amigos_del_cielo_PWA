@@ -9,7 +9,7 @@
     "month": 5,
     "text": "Segundo domingo de mayo",
     "movable": true,
-    "note": "La fiesta de Nuestra Señora de los Desamparados se celebra en Valencia el segundo domingo de mayo."
+    "note": "En Valencia, la fiesta popular se celebra el segundo domingo de mayo. El programa oficial de la Basílica de 2025 distinguió la solemnidad litúrgica (10 de mayo) de la fiesta popular (11 de mayo); no debe inferirse el día litúrgico de otros años sin consultar el calendario local correspondiente."
   },
   "quote": null,
   "patronages": [
@@ -27,7 +27,7 @@
   ],
   "history": {
     "short": "Nuestra Señora de los Desamparados es la patrona de Valencia y una advocación profundamente vinculada a la atención de los pobres, enfermos, huérfanos y personas necesitadas.",
-    "extended": "La devoción a Nuestra Señora de los Desamparados nació en Valencia en el contexto de una obra de caridad dedicada a atender a personas sin recursos y, especialmente, a quienes morían abandonados. A comienzos del siglo XV se fundó el Hospital de los Inocentes, antecedente de una institución vinculada a la atención de personas con enfermedad mental y de otros necesitados. La imagen de la Virgen fue venerada bajo el título de Nuestra Señora de los Inocentes y Desamparados. La tradición valenciana conserva una especial relación entre la advocación y las obras de misericordia. El santuario y basílica de la Virgen de los Desamparados se encuentran en el centro histórico de Valencia, junto a la catedral. La imagen fue coronada canónicamente en 1923 y la Virgen es reconocida como patrona de Valencia. San Juan Pablo II visitó el santuario durante su visita a Valencia en 1982 y destacó la importancia de la caridad cristiana y del servicio a los más necesitados."
+    "extended": "La devoción a Nuestra Señora de los Desamparados nació en Valencia en el contexto de una obra de caridad dedicada a atender a personas sin recursos y, especialmente, a quienes morían abandonados. A comienzos del siglo XV se fundó el Hospital de los Inocentes, antecedente de una institución vinculada a la atención de personas con enfermedad mental y de otros necesitados. La imagen de la Virgen fue venerada bajo el título de Nuestra Señora de los Inocentes y Desamparados. La tradición valenciana conserva una especial relación entre la advocación y las obras de misericordia. El santuario y basílica de la Virgen de los Desamparados se encuentran en el centro histórico de Valencia, junto a la catedral. La imagen fue coronada canónicamente en 1923 y la Virgen es reconocida como patrona de Valencia. El 8 de noviembre de 1982, san Juan Pablo II se encontró con personas mayores en el Santuario de la Virgen de los Desamparados y pidió que recibieran respeto, estima y acompañamiento. En su homilía en Valencia también exhortó a la solidaridad cristiana ante quienes sufrían las inundaciones."
   },
   "openingPrayer": "Nuestra Señora de los Desamparados, Madre de misericordia, acompáñanos en esta novena. Enséñanos a reconocer a Cristo en quienes sufren y a servir con generosidad a nuestros hermanos. Amén.",
   "closingPrayer": "Nuestra Señora de los Desamparados, Madre y Patrona de Valencia, intercede por nosotros y enséñanos a vivir la misericordia, la caridad y el servicio. Amén.",
@@ -203,7 +203,7 @@
       "title": "Poner la fe en obras",
       "life": {
         "title": "Conozcamos su historia",
-        "text": "San Juan Pablo II visitó el santuario durante su visita a Valencia en 1982 y destacó la importancia de la caridad cristiana y del servicio a los más necesitados."
+        "text": "El 8 de noviembre de 1982, san Juan Pablo II se encontró con personas mayores en el Santuario de la Virgen de los Desamparados y pidió respeto, estima y acompañamiento para ellas."
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
@@ -281,11 +281,48 @@
     "updated": "2026-12-25"
   },
   "sources": [
-    "San Juan Pablo II, Homilía durante la visita a Valencia, 8 de noviembre de 1982.",
-    "San Juan Pablo II, Discurso en Valencia, 8 de noviembre de 1982.",
-    "Arzobispado de Valencia, Basílica de la Virgen de los Desamparados.",
-    "Generalitat Valenciana, historia y patrimonio de la Basílica de la Virgen de los Desamparados.",
-    "Real Basílica de Nuestra Señora de los Desamparados, historia de la advocación y del santuario."
+    {
+      "title": "Homilía en Valencia durante la misa con ordenaciones sacerdotales, 8 de noviembre de 1982",
+      "organization": "Santa Sede — San Juan Pablo II",
+      "url": "https://www.vatican.va/content/john-paul-ii/es/homilies/1982/documents/hf_jp-ii_hom_19821108_valencia.html",
+      "type": "official"
+    },
+    {
+      "title": "Encuentro con los ancianos en el Santuario de la Virgen de los Desamparados, Valencia, 8 de noviembre de 1982",
+      "organization": "Santa Sede — San Juan Pablo II",
+      "url": "https://www.vatican.va/content/john-paul-ii/es/speeches/1982/november/documents/hf_jp-ii_spe_19821108_anziani-valencia.html",
+      "type": "official"
+    },
+    {
+      "title": "Virgen de los Desamparados: guía didáctica e historia de la advocación",
+      "organization": "Arzobispado de Valencia",
+      "url": "https://archivalencia.org/wp-content/uploads/2022/02/Guia-didactica-Desampara2.0_compressed.pdf#page=6",
+      "type": "official"
+    },
+    {
+      "title": "Crónica del centenario de la coronación canónica de la imagen de la Mare de Déu dels Desamparats",
+      "organization": "Boletín Oficial del Arzobispado de Valencia",
+      "url": "https://www.archivalencia.org/wp-content/uploads/2023/07/05-MAYO-2023-_-BOA-_-3484-_-CONSULTA_compressed.pdf#page=107",
+      "type": "official"
+    },
+    {
+      "title": "Real Basílica de Nuestra Señora de los Desamparados: historia y patrimonio",
+      "organization": "Ayuntamiento de València — Cultural València",
+      "url": "https://cultural.valencia.es/es/monument/real-basilica-de-nuestra-senora-de-los-desamparados/",
+      "type": "official"
+    },
+    {
+      "title": "Fiestas de la Virgen de los Desamparados",
+      "organization": "Ayuntamiento de València",
+      "url": "https://www.valencia.es/es/-/fiestas-virgen-desamparados",
+      "type": "official"
+    },
+    {
+      "title": "Programa de actos de la Festa de la Mare de Déu dels Desamparats 2025",
+      "organization": "Real Basílica de Nuestra Señora de los Desamparados",
+      "url": "https://basilicadesamparados.org/wp-content/uploads/2025/04/festa-mare-deu-programa-Actos-2025.pdf#page=1",
+      "type": "official"
+    }
   ],
   "status": "published",
   "category": "María",

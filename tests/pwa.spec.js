@@ -37,8 +37,8 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         await esperarServiceWorker(page);
         await page.evaluate(() => mostrarAcerca());
 
-        await expect(page.locator("#pwa-app-version")).toHaveText("1.9.5");
-        await expect(page.locator("#pwa-build-date")).toHaveText("2026-12-27");
+        await expect(page.locator("#pwa-app-version")).toHaveText("1.9.6");
+        await expect(page.locator("#pwa-build-date")).toHaveText("2026-12-29");
         await expect(page.locator("#pwa-connection-status")).toHaveText("Con conexión");
         await expect(page.locator("#pwa-worker-status")).toContainText("Activo");
         await expect(page.locator("#pwa-check-updates")).toBeVisible();
@@ -125,7 +125,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
         expect(serviceWorker).toContain("./css/37-accesibilidad-wcag.css?v=13");
         expect(serviceWorker).toContain("./css/40-recordatorios.css?v=1");
         expect(serviceWorker).toContain("./js/services/reminderService.js?v=1");
-        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v508";');
+        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v509";');
         expect(serviceWorker).toContain('const CACHE_PREFIX = "amigos-del-cielo-";');
         expect(serviceWorker).toContain(".filter(");
         expect(serviceWorker).toContain("key.startsWith(CACHE_PREFIX) && key !== CACHE_NAME");
@@ -410,7 +410,7 @@ test.describe("Amigos del Cielo — navegación PWA", () => {
             page.evaluate(() => fetch("./service-worker.js").then(response => response.text())),
             page.evaluate(() => fetch("./js/app.js").then(response => response.text()))
         ]);
-        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v508";');
+        expect(serviceWorker).toContain('const CACHE_NAME = "amigos-del-cielo-v509";');
         expect(serviceWorker).not.toContain('.then(() => self.skipWaiting())');
         expect(app).toContain('document.addEventListener("visibilitychange"');
         expect(app).toContain('window.addEventListener("pageshow"');
@@ -1960,9 +1960,9 @@ test.describe("Adaptador de eventos de calendario", () => {
             },
             lajas: {
                 dates: ["2027-09-15", "2027-09-16"],
-                types: ["pastoral", "liturgical"],
+                types: ["pastoral", "pastoral"],
                 scopes: ["local", "local"],
-                ranks: [null, "Solemnidad"],
+                ranks: [null, null],
                 scheduler: "lajas-vigil-sep-15",
                 visibleCount: 2
             },
@@ -2424,4 +2424,74 @@ test.describe("Calendario móvil — matriz multianual B2.9.3", () => {
             }
         });
     });
+
+test.describe("Calendario mariano: fechas y rangos territoriales", () => {
+    test("conserva fechas, rangos y ámbitos particulares en catálogo y fichas", async ({ page }) => {
+        await page.goto("/");
+        const resultado = await page.evaluate(async () => {
+            const catalogo = await fetch("./data/catalog/maria.json").then(response => response.json());
+            const ids = [
+                "santa-maria-la-antigua",
+                "nuestra-senora-reina-de-la-paz",
+                "nuestra-senora-de-la-divina-providencia",
+                "nuestra-senora-de-la-almudena",
+                "virgen-del-valle",
+                "virgen-de-chiquinquira-de-maracaibo",
+                "nuestra-senora-de-covadonga",
+                "virgen-de-montserrat"
+            ];
+            const salida = [];
+            for (const id of ids) {
+                const item = catalogo.items.find(entry => entry.id === id);
+                const contenido = await fetch("./" + item.sourceFile).then(response => response.json());
+                const eventos = normalizarEventosCalendario(contenido);
+                const evento = eventos[0];
+                salida.push({
+                    id,
+                    concordante: JSON.stringify(item.calendarEvents) === JSON.stringify(contenido.calendarEvents),
+                    fecha: formatearFechaISO(obtenerFechaEventoCalendario(evento, 2027)),
+                    tipo: evento.type,
+                    ambito: evento.scope.type,
+                    rango: evento.rank,
+                    programaNovena: evento.schedulesNovena,
+                    rangoRaiz: contenido.liturgicalRank ?? null
+                });
+            }
+            return salida;
+        });
+        expect(resultado).toEqual([
+            { id: "santa-maria-la-antigua", concordante: true, fecha: "2027-09-09", tipo: "liturgical", ambito: "particular", rango: "Solemnidad", programaNovena: true, rangoRaiz: null },
+            { id: "nuestra-senora-reina-de-la-paz", concordante: true, fecha: "2027-11-21", tipo: "liturgical", ambito: "particular", rango: "Solemnidad", programaNovena: true, rangoRaiz: null },
+            { id: "nuestra-senora-de-la-divina-providencia", concordante: true, fecha: "2027-11-19", tipo: "liturgical", ambito: "particular", rango: "Solemnidad", programaNovena: true, rangoRaiz: null },
+            { id: "nuestra-senora-de-la-almudena", concordante: true, fecha: "2027-11-09", tipo: "liturgical", ambito: "diocesan", rango: "Solemnidad", programaNovena: true, rangoRaiz: null },
+            { id: "virgen-del-valle", concordante: true, fecha: "2027-09-08", tipo: "liturgical", ambito: "particular", rango: "Fiesta", programaNovena: true, rangoRaiz: null },
+            { id: "virgen-de-chiquinquira-de-maracaibo", concordante: true, fecha: "2027-11-18", tipo: "liturgical", ambito: "diocesan", rango: "Solemnidad", programaNovena: true, rangoRaiz: null },
+            { id: "nuestra-senora-de-covadonga", concordante: true, fecha: "2027-09-08", tipo: "liturgical", ambito: "particular", rango: "Solemnidad", programaNovena: true, rangoRaiz: null },
+            { id: "virgen-de-montserrat", concordante: true, fecha: "2027-04-27", tipo: "liturgical", ambito: "particular", rango: "Solemnidad", programaNovena: true, rangoRaiz: null }
+        ]);
+    });
+
+    test("El Quinche y Andacollo no dependen de rangos heredados de nivel raíz", async ({ page }) => {
+        await page.goto("/");
+        const resultado = await page.evaluate(async () => {
+            const rutas = ["data/virgen-de-el-quinche.json", "data/nuestra-senora-del-rosario-de-andacollo.json"];
+            const fichas = await Promise.all(rutas.map(ruta => fetch("./" + ruta).then(response => response.json())));
+            return fichas.map(ficha => {
+                const evento = normalizarEventosCalendario(ficha)[0];
+                return {
+                    id: ficha.id,
+                    rangoRaiz: ficha.liturgicalRank ?? null,
+                    rangoEvento: evento.rank,
+                    ambito: evento.scope.type,
+                    fecha: formatearFechaISO(obtenerFechaEventoCalendario(evento, 2027))
+                };
+            });
+        });
+        expect(resultado).toEqual([
+            { id: "virgen-de-el-quinche", rangoRaiz: null, rangoEvento: null, ambito: "diocesan", fecha: "2027-11-21" },
+            { id: "nuestra-senora-del-rosario-de-andacollo", rangoRaiz: null, rangoEvento: "Solemnidad", ambito: "diocesan", fecha: "2027-12-26" }
+        ]);
+    });
+});
+
 });

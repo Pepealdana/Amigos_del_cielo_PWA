@@ -9,7 +9,7 @@
     "month": 8,
     "text": "15 de agosto",
     "movable": false,
-    "note": "Se conserva el 15 de agosto como fecha de la ficha de esta novena. La Diócesis de Loja documenta prácticas devocionales en esa fecha, pero la fuente no establece una fiesta litúrgica general ni un rango."
+    "note": "El programa oficial del Santuario para 2026 denomina Solemnidad a la celebración local del 15 de agosto. Este rango se limita al ámbito del Santuario Nacional de El Cisne y no se presenta como rango universal ni como rango general de todo Ecuador. La romería comienza el 17 de agosto; la historia del Santuario y la documentación municipal registran también el 8 de septiembre entre las festividades tradicionales."
   },
   "quote": null,
   "patronages": [
@@ -27,7 +27,7 @@
   ],
   "history": {
     "short": "Nuestra Señora de El Cisne es una antigua advocación mariana de la provincia de Loja, Ecuador, cuyo santuario es uno de los principales centros de peregrinación mariana del país.",
-    "extended": "La devoción a Nuestra Señora de El Cisne se remonta a finales del siglo XVI. Las fuentes locales conservan distintas tradiciones sobre el origen de la advocación. Una relación histórica atribuida a los Anales de Montesinos sitúa una manifestación de la Virgen en 1594, mientras que una crónica de 1651 recoge un testimonio según el cual una imagen fue llevada desde Quito por indígenas y ya era venerada en El Cisne. Por esta razón, estos relatos se presentan como tradición histórica y devocional, sin confundirlos con hechos cuya documentación permita establecer todos sus detalles con certeza. La imagen que se venera actualmente fue tallada en cedro por el escultor Diego de Robles a finales del siglo XVI, según las fuentes del santuario y del municipio de Loja. El culto se consolidó en la región y el santuario pasó a estar atendido también por los franciscanos durante un largo período. El actual templo fue construido entre 1934 y 1978 y fue elevado a basílica por san Juan Pablo II en 1980, según la documentación del municipio de Loja. La fiesta principal se celebra el 15 de agosto. A partir del 17 de agosto comienza la tradicional romería de la imagen desde El Cisne hacia Loja, una peregrinación que congrega cada año a numerosos fieles."
+    "extended": "La devoción a Nuestra Señora de El Cisne se remonta a finales del siglo XVI. Las fuentes locales conservan distintas tradiciones sobre el origen de la advocación. Una relación histórica atribuida a los Anales de Montesinos sitúa una manifestación de la Virgen en 1594, mientras que una crónica publicada en 1651 recoge un testimonio que sitúa en 1596 la presencia de una imagen llevada desde Quito por indígenas y venerada en El Cisne. Por esta razón, estos relatos se presentan como tradición histórica y devocional, sin confundirlos con hechos cuya documentación permita establecer todos sus detalles con certeza. La imagen que se venera actualmente fue tallada en cedro por el escultor Diego de Robles a finales del siglo XVI, según las fuentes del santuario y del municipio de Loja. El culto se consolidó en la región y el santuario pasó a estar atendido también por los franciscanos durante un largo período. La construcción del actual templo comenzó en 1930; una primera etapa terminó en 1934 y las obras posteriores culminaron con su consagración en 1979. San Juan Pablo II elevó el santuario a basílica menor en 1980. La fiesta principal se celebra el 15 de agosto. A partir del 17 de agosto comienza la tradicional romería de la imagen desde El Cisne hacia Loja, una peregrinación que congrega cada año a numerosos fieles."
   },
   "openingPrayer": "Nuestra Señora de El Cisne, Madre de los peregrinos, acompáñanos en esta novena. Enséñanos a caminar con fe, a perseverar en las dificultades y a acercarnos cada día más a Jesucristo. Amén.",
   "closingPrayer": "Nuestra Señora de El Cisne, acompaña nuestros pasos y llévanos hacia Cristo. Protege a nuestras familias, recibe nuestras súplicas y ayúdanos a vivir con fe, esperanza y caridad. Amén.",
@@ -103,7 +103,7 @@
       "title": "No abandonar el camino",
       "life": {
         "title": "Conozcamos su historia",
-        "text": "Una relación histórica atribuida a los Anales de Montesinos sitúa una manifestación de la Virgen en 1594, mientras que una crónica de 1651 recoge un testimonio según el cual una imagen fue llevada desde Quito por indígenas y ya era venerada en El Cisne. La perseverancia se construye con decisiones pequeñas y fieles, incluso cuando el camino se hace difícil."
+        "text": "Una relación histórica atribuida a los Anales de Montesinos sitúa una manifestación de la Virgen en 1594, mientras que una crónica publicada en 1651 recoge un testimonio que sitúa en 1596 la presencia de una imagen llevada desde Quito por indígenas y venerada en El Cisne. La perseverancia se construye con decisiones pequeñas y fieles, incluso cuando el camino se hace difícil."
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
@@ -203,7 +203,7 @@
       "title": "Caminar hacia Cristo",
       "life": {
         "title": "Conozcamos su historia",
-        "text": "El actual templo fue construido entre 1934 y 1978 y fue elevado a basílica por san Juan Pablo II en 1980, según la documentación del municipio de Loja. Toda peregrinación exterior está llamada a convertirse en un camino interior hacia Cristo."
+        "text": "La construcción del actual templo comenzó en 1930; una primera etapa terminó en 1934 y las obras posteriores culminaron con su consagración en 1979. San Juan Pablo II elevó el santuario a basílica menor en 1980."
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
@@ -228,7 +228,7 @@
       "title": "Llevar la fe a los demás",
       "life": {
         "title": "Conozcamos su historia",
-        "text": "La fiesta principal se celebra el 15 de agosto. La misión cristiana se transmite con palabras prudentes y obras que hagan visible el Evangelio."
+        "text": "El programa oficial del Santuario para 2026 denomina Solemnidad a la celebración del 15 de agosto; la historia del santuario y la documentación municipal registran también el 8 de septiembre entre las festividades tradicionales."
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
@@ -281,32 +281,52 @@
     "updated": "2026-12-25"
   },
   "sources": [
-    "Santuario Nacional de El Cisne, historia del santuario y programa oficial de fiestas 2026.",
-    "Municipio de Loja, información histórica y turística sobre El Cisne y su santuario.",
-    "Diócesis de Loja, documentación sobre la devoción y la tradición de Nuestra Señora de El Cisne.",
-    "Santa Sede, documentación sobre la visita y ministerio de san Juan Pablo II."
+    {
+      "title": "La Basílica y la historia del Santuario Nacional de Nuestra Señora de El Cisne",
+      "organization": "Santuario Nacional de El Cisne — Diócesis de Loja",
+      "url": "https://santuariodeelcisne.org/la-basilica/",
+      "type": "official"
+    },
+    {
+      "title": "Pregón de fiestas y recorrido de la Virgen de El Cisne, programa oficial 2026",
+      "organization": "Santuario Nacional de El Cisne",
+      "url": "https://santuariodeelcisne.org/2026/07/13/pregon-de-fiestas-y-recorrido-de-la-virgen-de-el-cisne/",
+      "type": "official"
+    },
+    {
+      "title": "El Cisne: historia, imagen de Diego de Robles y templo",
+      "organization": "Municipio de Loja",
+      "url": "https://loja.gob.ec/node/162",
+      "type": "official"
+    },
+    {
+      "title": "Historia de la parroquia de El Cisne y fuentes históricas sobre su origen",
+      "organization": "Gobierno Autónomo Descentralizado Parroquial de El Cisne",
+      "url": "https://elcisne.gob.ec/el-cisne/",
+      "type": "official"
+    }
   ],
   "status": "published",
   "category": "María",
   "calendarEvents": [
     {
       "id": "el-cisne-devotional-august-15",
-      "type": "devotional",
-      "label": "Práctica devocional de Nuestra Señora de El Cisne",
+      "type": "liturgical",
+      "label": "Solemnidad de Nuestra Señora de El Cisne",
       "dateRule": {
         "type": "fixed",
         "day": 15,
         "month": 8
       },
       "scope": {
-        "type": "devotional",
+        "type": "local",
         "country": "EC",
-        "region": "Provincia de Loja",
-        "authority": "Tradición devocional documentada por la Diócesis de Loja"
+        "region": "Santuario Nacional de El Cisne, Loja",
+        "authority": "Santuario Nacional de El Cisne"
       },
-      "rank": null,
+      "rank": "Solemnidad",
       "sourceIds": [
-        "diocese-loja-el-cisne-august-15-devotional-practice"
+        "santuario-el-cisne-solemnity-2026"
       ],
       "displayInCalendar": true,
       "schedulesNovena": true
@@ -351,6 +371,28 @@
       "rank": null,
       "sourceIds": [
         "diocese-loja-el-cisne-anniversary-october-12-2024"
+      ],
+      "displayInCalendar": true,
+      "schedulesNovena": false
+    },
+    {
+      "id": "el-cisne-traditional-feast-september-8",
+      "type": "devotional",
+      "label": "Fiesta tradicional de Nuestra Señora de El Cisne",
+      "dateRule": {
+        "type": "fixed",
+        "day": 8,
+        "month": 9
+      },
+      "scope": {
+        "type": "local",
+        "country": "EC",
+        "region": "El Cisne, Loja",
+        "authority": "Municipio de Loja"
+      },
+      "rank": null,
+      "sourceIds": [
+        "municipio-loja-el-cisne-september-8-festivity"
       ],
       "displayInCalendar": true,
       "schedulesNovena": false

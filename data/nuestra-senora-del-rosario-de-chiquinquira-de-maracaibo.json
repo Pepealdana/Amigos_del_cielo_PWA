@@ -9,9 +9,9 @@
     "month": 11,
     "text": "18 de noviembre",
     "movable": false,
-    "note": "La fiesta de Nuestra Señora del Rosario de Chiquinquirá de Maracaibo, conocida como La Chinita, se celebra el 18 de noviembre y está especialmente vinculada al estado Zulia, Venezuela."
+    "note": "El Calendario Litúrgico 2022-2023 de la Conferencia Episcopal Venezolana registra el 18 de noviembre como Solemnidad propia de la Arquidiócesis de Maracaibo; no se extiende a otras jurisdicciones.",
+    "liturgicalRank": "Solemnidad"
   },
-  "liturgicalRank": "Fiesta",
   "quote": null,
   "patronages": [
     "Maracaibo",
@@ -280,16 +280,66 @@
     "language": "es",
     "author": "Amigos del Cielo",
     "license": "CC BY-NC-SA 4.0",
-    "updated": "2026-12-25",
+    "updated": "2026-12-29",
     "editorialReview": "Lote 88-97: diferenciación de aprendizaje y acción diaria",
     "editorialUpdated": "2026-12-25"
   },
   "sources": [
-    "Arquidiócesis de Maracaibo, Carta Pastoral por los 300 años de la renovación de la Chinita, 2009.",
-    "Arquidiócesis de Maracaibo, documentación sobre la fiesta y devoción a Nuestra Señora del Rosario de Chiquinquirá.",
-    "Benedicto XV, decreto de elevación de la iglesia de Nuestra Señora de Chiquinquirá a basílica menor, 1920.",
-    "Documentación histórica y eclesial sobre la coronación canónica de Nuestra Señora de Chiquinquirá de Maracaibo, 18 de noviembre de 1942."
+    {
+      "title": "Carta pastoral por los 300 años de la renovación de la Chinita, 2009",
+      "organization": "Arquidiócesis de Maracaibo — Mons. Ubaldo Santana",
+      "url": "https://secatmaracaibo.wordpress.com/2009/12/02/carta-pastoral-por-los-300-anos-de-la-renovacion-de-la-chinita/",
+      "type": "official"
+    },
+    {
+      "title": "Celebración eucarística por los 313 años de la renovación de la Virgen de Chiquinquirá, 18 de noviembre de 2022",
+      "organization": "Conferencia Episcopal Venezolana",
+      "url": "https://conferenciaepiscopalvenezolana.com/mons-pena-parra-en-la-basilica-de-la-chinita-la-paz-crece-con-el-perdon-y-la-reconciliacion/",
+      "type": "official"
+    },
+    {
+      "title": "Programa oficial de fiestas patronales 2021: Solemnidad de Nuestra Señora del Rosario de Chiquinquirá",
+      "organization": "Basílica Santuario de Nuestra Señora del Rosario de Chiquinquirá",
+      "url": "https://media.diarioversionfinal.com/wp-content/uploads/2021/11/Programa-2021-Fiestas-Patronales.pdf#page=7",
+      "type": "official"
+    },
+    {
+      "title": "Acta notarial de la coronación canónica de Nuestra Señora del Rosario de Chiquinquirá, 18 de noviembre de 1942",
+      "organization": "Copia documental publicada por Diario Versión Final",
+      "url": "https://media.diarioversionfinal.com/wp-content/uploads/2015/09/chinita.pdf#page=17",
+      "type": "primary-document-copy"
+    },
+    {
+      "title": "Acta Apostolicae Sedis, vol. XIII (1921), Litterae Apostolicae de elevación de la iglesia de San Juan de Dios de Maracaibo a Basílica Menor",
+      "organization": "Santa Sede — Acta Apostolicae Sedis, decreto de Benedicto XV",
+      "url": "https://press.vatican.va/archive/aas/documents/AAS-13-1921-ocr.pdf#page=5",
+      "type": "primary-official-document"
+    }
   ],
   "status": "published",
-  "category": "María"
+  "category": "María",
+  "calendarEvents": [
+    {
+      "id": "chiquinquira-maracaibo-solemnity-nov-18",
+      "type": "liturgical",
+      "label": "Solemnidad de Nuestra Señora del Rosario de Chiquinquirá de Maracaibo",
+      "dateRule": {
+        "type": "fixed",
+        "day": 18,
+        "month": 11
+      },
+      "scope": {
+        "type": "diocesan",
+        "country": "VE",
+        "region": "Arquidiócesis de Maracaibo",
+        "authority": "Arquidiócesis de Maracaibo"
+      },
+      "rank": "Solemnidad",
+      "sourceIds": [
+        "cev-maracaibo-chiquinquira-solemnity-2022-2023"
+      ],
+      "displayInCalendar": true,
+      "schedulesNovena": true
+    }
+  ]
 }

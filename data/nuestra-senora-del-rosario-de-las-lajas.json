@@ -9,9 +9,8 @@
     "month": 9,
     "text": "15 de septiembre",
     "movable": false,
-    "note": "La fiesta de Nuestra Señora del Rosario de Las Lajas se celebra el 15 de septiembre; la advocación está especialmente vinculada al santuario de Las Lajas, en Nariño, Colombia."
+    "note": "La tradición local sitúa el relato de la aparición el 15 de septiembre de 1754. La programación patronal de 2026 documenta las vísperas el 15 y la celebración central el 16 de septiembre; esta última se registra por separado en calendarEvents, con ámbito local."
   },
-  "liturgicalRank": "Memoria",
   "quote": null,
   "patronages": [
     "Diócesis de Ipiales",
@@ -28,7 +27,7 @@
   ],
   "history": {
     "short": "Nuestra Señora del Rosario de Las Lajas es una advocación mariana venerada en el santuario de Las Lajas, en Ipiales, Nariño, junto al cañón del río Guáitara.",
-    "extended": "La devoción a Nuestra Señora del Rosario de Las Lajas está vinculada a una imagen mariana representada sobre la roca en el lugar donde se encuentra el santuario de Las Lajas, cerca de Ipiales, en Nariño. La tradición local sitúa el origen de la devoción en 1754 y relaciona el hallazgo con María Mueses de Quiñónez y su hija Rosa. Esta narración pertenece a la tradición devocional del santuario y debe distinguirse de la documentación histórica sobre su desarrollo posterior. Con el paso del tiempo el lugar se convirtió en un importante centro de peregrinación de Colombia y de la región fronteriza con Ecuador. En 1965, san Pablo VI proclamó a Nuestra Señora del Rosario de Las Lajas patrona principal de la diócesis de Ipiales, reconociendo la devoción extendida entre los habitantes de la región. La Conferencia Episcopal de Colombia señala el 15 de septiembre como fecha tradicional de la fiesta patronal y destaca la llegada de peregrinos de distintas regiones y del Ecuador."
+    "extended": "La devoción a Nuestra Señora del Rosario de Las Lajas está vinculada a una imagen mariana representada sobre la roca en el lugar donde se encuentra el santuario de Las Lajas, cerca de Ipiales, en Nariño. La tradición local sitúa el origen de la devoción en 1754 y relaciona el hallazgo con María Mueses de Quiñónez y su hija Rosa. Esta narración pertenece a la tradición devocional del santuario y debe distinguirse de la documentación histórica sobre su desarrollo posterior. Con el paso del tiempo el lugar se convirtió en un importante centro de peregrinación de Colombia y de la región fronteriza con Ecuador. En 1965, san Pablo VI proclamó a Nuestra Señora del Rosario de Las Lajas patrona principal de la diócesis de Ipiales, reconociendo la devoción extendida entre los habitantes de la región. La publicación de la Conferencia Episcopal de Colombia de 2022 recoge el 15 de septiembre como fecha tradicional de la fiesta y, en otra sección del mismo texto, llama al 16 fecha de la aparición; por ello, la cronología se presenta con esa discrepancia explícita. La programación patronal del Santuario para 2026 distinguió las vísperas del 15 y la celebración patronal central del 16. La publicación también destaca la llegada de peregrinos de distintas regiones y del Ecuador."
   },
   "openingPrayer": "Nuestra Señora del Rosario de Las Lajas, acompáñanos en esta novena. Ayúdanos a crecer en la fe, a confiar en Dios en las dificultades y a llevar esperanza y paz a quienes encontramos en el camino. Amén.",
   "closingPrayer": "Nuestra Señora del Rosario de Las Lajas, Madre de Dios y Madre nuestra, intercede por nosotros y enséñanos a permanecer cerca de Cristo con fe, esperanza y caridad. Amén.",
@@ -179,7 +178,7 @@
       "title": "No abandonar el camino",
       "life": {
         "title": "Conozcamos su historia",
-        "text": "La Conferencia Episcopal de Colombia señala el 15 de septiembre como fecha tradicional de la fiesta patronal."
+        "text": "La publicación de la Conferencia Episcopal de Colombia de 2022 recoge el 15 de septiembre como fecha tradicional de la fiesta, aunque en otra sección del mismo texto llama al 16 fecha de la aparición. La programación patronal del Santuario para 2026 distinguió las vísperas del 15 y la celebración patronal central del 16."
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
@@ -284,10 +283,30 @@
     "editorialUpdated": "2026-12-25"
   },
   "sources": [
-    "San Pablo VI, carta apostólica Tutela caelestis, 26 de abril de 1965.",
-    "Conferencia Episcopal de Colombia, Fiesta Patronal en honor a Nuestra Señora del Rosario de Las Lajas.",
-    "San Juan Pablo II, audiencia del 16 de julio de 1986, sobre su peregrinación a Colombia y los santuarios marianos.",
-    "Santa Sede, documentación sobre la visita apostólica de san Juan Pablo II a Colombia en 1986."
+    {
+      "title": "Tutela caelestis — Pablo VI, patronazgo principal de la Diócesis de Ipiales (26 de abril de 1965)",
+      "organization": "Santa Sede",
+      "url": "https://www.vatican.va/content/paul-vi/la/apost_letters/documents/hf_p-vi_apl_19650426_tutela-caelestis.html",
+      "type": "official"
+    },
+    {
+      "title": "Ipiales: Fiesta Patronal en honor a Nuestra Señora del Rosario de Las Lajas (29 de agosto de 2022)",
+      "organization": "Conferencia Episcopal de Colombia",
+      "url": "https://www.cec.org.co/sistema-informativo/actualidad/ipiales-fiesta-patronal-en-honor-nuestra-senora-del-rosario-de-las",
+      "type": "official"
+    },
+    {
+      "title": "Programación patronal 2026: 15 de septiembre, vísperas; 16 de septiembre, solemnidad",
+      "organization": "Radio Ipiales — información atribuida al párroco del Santuario",
+      "url": "https://www.radioipiales.co/2026/08/con-pregon-peregrinaciones-y-eventos-culturales-comenzaran-las-fiestas-de-las-lajas/",
+      "type": "secondary"
+    },
+    {
+      "title": "Parroquias — Santuario Nuestra Señora del Rosario de Las Lajas",
+      "organization": "Diócesis de Ipiales",
+      "url": "https://diocesisdeipiales.org/parroquias",
+      "type": "official"
+    }
   ],
   "status": "published",
   "category": "María",
@@ -295,7 +314,7 @@
     {
       "id": "lajas-vigil-sep-15",
       "type": "pastoral",
-      "label": "Vísperas de la solemnidad de Nuestra Señora del Rosario de Las Lajas",
+      "label": "Vísperas de la celebración patronal local (programación 2026)",
       "dateRule": {
         "type": "fixed",
         "day": 15,
@@ -316,8 +335,8 @@
     },
     {
       "id": "lajas-patronal-solemnity-sep-16",
-      "type": "liturgical",
-      "label": "Solemnidad patronal de Nuestra Señora del Rosario de Las Lajas",
+      "type": "pastoral",
+      "label": "Celebración patronal central de Nuestra Señora del Rosario de Las Lajas (programación 2026)",
       "dateRule": {
         "type": "fixed",
         "day": 16,
@@ -329,7 +348,7 @@
         "region": "Santuario de Las Lajas",
         "authority": "Santuario de Nuestra Señora del Rosario de Las Lajas"
       },
-      "rank": "Solemnidad",
+      "rank": null,
       "sourceIds": [
         "radio-ipiales-las-lajas-solemnity-2026-programme"
       ],
