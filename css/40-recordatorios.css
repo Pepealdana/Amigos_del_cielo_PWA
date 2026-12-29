@@ -1,0 +1,50 @@
+/* ==========================================
+   RECORDATORIOS — configuración
+========================================== */
+#view .reminder-settings{display:grid;gap:1rem}
+#view .reminder-permission-row{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.9rem 0;border-bottom:1px solid rgba(73,112,143,.16)
+}
+#view .reminder-permission-row h4,
+#view .reminder-time-control label{margin:0 0 .3rem;color:#36536c;font-weight:700}
+#view .reminder-permission-row .settings-help{margin:.2rem 0 0}
+#view .reminder-permission-row .btn{flex:0 0 auto;min-height:42px}
+#view .reminder-toggle{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.25rem 0;cursor:pointer
+}
+#view .reminder-toggle span{display:grid;gap:.2rem;color:#36536c}
+#view .reminder-toggle small{font-size:.82rem;font-weight:400;color:#63798b}
+#view .reminder-toggle input{width:1.25rem;height:1.25rem;accent-color:#2c4a6b;flex:0 0 auto}
+#view .reminder-time-control{display:grid;gap:.35rem}
+#view .reminder-time-control input{
+  width:100%;min-height:46px;padding:.6rem .8rem;border:1px solid rgba(73,112,143,.24);
+  border-radius:13px;background:#f7fafc;color:#2e4e68;font:inherit
+}
+#view .reminder-time-control input:focus-visible,
+#view .reminder-toggle input:focus-visible{
+  outline:3px solid rgba(111,165,202,.55);outline-offset:2px
+}
+#view .reminder-support-note{
+  margin:0;padding:.8rem .9rem;border-left:3px solid #7fb2d6;
+  border-radius:0 10px 10px 0;background:rgba(127,178,214,.1);line-height:1.5
+}
+#view .reminder-toggle input:disabled,
+#view .reminder-time-control input:disabled{opacity:.55;cursor:not-allowed}
+html[data-theme="oscuro"] #view .reminder-permission-row h4,
+html[data-theme="oscuro"] #view .reminder-time-control label,
+html[data-theme="oscuro"] #view .reminder-toggle span,
+body.dark #view .reminder-permission-row h4,
+body.dark #view .reminder-time-control label,
+body.dark #view .reminder-toggle span{color:#d8e6f0}
+html[data-theme="oscuro"] #view .reminder-toggle small,
+body.dark #view .reminder-toggle small{color:#b5c9d9}
+html[data-theme="oscuro"] #view .reminder-time-control input,
+body.dark #view .reminder-time-control input{
+  background:#243c52;border-color:#49647c;color:#e0edf6
+}
+@media(max-width:480px){
+  #view .reminder-permission-row{align-items:flex-start;flex-direction:column}
+  #view .reminder-permission-row .btn{width:100%}
+}
