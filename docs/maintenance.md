@@ -13,6 +13,10 @@
 
 Este documento conserva los acuerdos operativos necesarios para mantener el proyecto aunque haya periodos de inactividad o cambie el equipo de trabajo. El repositorio es la fuente de verdad: las decisiones importantes deben quedar reflejadas aquí y en los documentos técnicos correspondientes.
 
+## Estado de auditoría de preparación para compartir
+
+La revisión de los cinco bloques está en curso. El inventario de referencia es `docs/registro-auditoria-novenas.csv` y se genera a partir de los cuatro catálogos. La comprobación automática separa errores estructurales de señales editoriales: la longitud breve no se considera defecto por sí sola. No declarar la auditoría editorial cerrada hasta completar la verificación humana de contenido y fuentes. La publicación requiere además pruebas de accesibilidad, actualización/offline, licencias y dispositivo físico.
+
 ## Principios que no se deben romper
 
 1. La PWA es el producto principal y la fuente de verdad.
