@@ -49,7 +49,7 @@ Se compararon los 35 registros de `data/catalog/maria.json` con el archivo `sour
 - **35/35 nombres de catálogo y contenido alineados** tras normalizar las diferencias de Carmen, Fátima, Lourdes, Las Lajas y Andacollo.
 - **35/35 metadatos de fiesta concordantes** en presencia y valor de `day`, `month`, `text`, `movable`, `liturgicalRank` y `type`.
 - **35/35 listas de `calendarEvents` concordantes** en identificador, tipo, etiqueta, regla de fecha, ámbito, rango, visibilidad, programación y fuentes.
-- El catálogo contiene **35 eventos** y **40 referencias de fuente**; el registro central contiene **59 fuentes**.
+- El catálogo contiene **35 eventos** y **39 referencias de fuente**; el registro central contiene **58 fuentes**.
 - No quedan referencias de fuente huérfanas y no se detectaron problemas de cardinalidad de `schedulesNovena` en los eventos existentes: cada ficha que declara eventos tiene exactamente un evento programador.
 
 ### Identificadores históricos conservados
