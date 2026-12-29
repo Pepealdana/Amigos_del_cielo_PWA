@@ -336,7 +336,8 @@
       },
       "rank": "Solemnidad",
       "sourceIds": [
-        "cev-liturgical-calendar-2022-2023-chiquinquira-maracaibo"
+        "cev-liturgical-calendar-2022-2023-chiquinquira-maracaibo",
+        "cev-maracaibo-chiquinquira-solemnity-2022-2023"
       ],
       "displayInCalendar": true,
       "schedulesNovena": true

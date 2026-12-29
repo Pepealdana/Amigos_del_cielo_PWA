@@ -10,7 +10,7 @@ La aplicación se documenta actualmente como versión **1.9.6**, con **121 noven
 - [ ] El inventario coincide con los cuatro catálogos maestros y contempla los contenidos especiales.
 - [ ] El diagnóstico separa errores estructurales, repeticiones exactas y señales de longitud; no declara aprobado el contenido por una métrica automática.
 - [x] Las 13 fichas con intervención editorial de jornadas y oraciones en la versión 1.9.6 tienen revisión humana completa de sus nueve jornadas y oraciones; los cambios de calendario en las demás fichas se validaron por metadatos y fuentes.
-- [x] Las 39 referencias de fuentes de los eventos marianos de esta entrega están vinculadas a registros con URL directa; no quedan referencias huérfanas. Una fuente histórica marcada `needs-review` permanece en el registro central, sin vinculación a eventos activos.
+- [x] Las 40 referencias de fuentes de los eventos marianos de esta entrega están vinculadas a registros con URL directa; no quedan referencias huérfanas. Una fuente histórica marcada `needs-review` permanece en el registro central, sin vinculación a eventos activos.
 - [ ] Las advertencias de identificadores, nombres y campos de celebración están reconciliadas o documentadas como alias/excepciones intencionales.
 - [ ] Las vistas principales superan la comprobación de contraste WCAG AA en tema claro y oscuro.
 - [ ] Se verifican actualización, persistencia y funcionamiento offline en una instalación existente.

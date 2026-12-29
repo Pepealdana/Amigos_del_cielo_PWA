@@ -1298,6 +1298,28 @@
       ],
       "status": "verified",
       "notes": "La Arquidiócesis de Panamá informa que la Catedral Basílica celebró la solemnidad de Santa María la Antigua el 9 de septiembre y la identifica como Patrona de la nación."
+    },
+    {
+      "id": "cev-maracaibo-chiquinquira-solemnity-2022-2023",
+      "title": "Calendario Litúrgico 2022–2023: solemnidad de Nuestra Señora de Chiquinquirá en la Arquidiócesis de Maracaibo",
+      "publisher": "Conferencia Episcopal Venezolana — Comisión Episcopal de Liturgia, Música y Arte Sagrado",
+      "authorityType": "episcopal-conference",
+      "scope": {
+        "type": "diocesan",
+        "jurisdiction": "Arquidiócesis de Maracaibo, Venezuela",
+        "countryCode": "VE"
+      },
+      "url": "https://conferenciaepiscopalvenezolana.com/wp-content/uploads/2023/01/Calendario-liturgico-pastoral-2022-2023-version-1.pdf",
+      "language": "es",
+      "accessedAt": "2026-12-29",
+      "evidenceType": "liturgical-calendar",
+      "supports": [
+        "event-date",
+        "event-scope",
+        "liturgical-rank"
+      ],
+      "status": "verified",
+      "notes": "El calendario litúrgico-pastoral oficial de la CEV incluye, el 18 de noviembre, la entrada particular «Arquidiócesis de Maracaibo: Ntra. Sra. de Chiquinquirá (Solemnidad)». La fuente acredita la fecha y el rango en el calendario propio arquidiocesano; no es una solemnidad nacional."
     }
   ],
   "notes": "Fuentes piloto incorporadas por evidencia documental. 'verified' significa que el documento y los atributos indicados se han comprobado; no significa que todos los usos o ámbitos de una fecha estén automáticamente aprobados."
