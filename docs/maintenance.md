@@ -1,5 +1,14 @@
 # Mantenimiento de Amigos del Cielo
 
+## Línea base vigente
+
+- Versión de aplicación: **1.9.5** (consultar `js/config/appConfig.js`).
+- Novenas publicadas: **121**.
+- Caché del Service Worker: **amigos-del-cielo-v501**.
+- La versión funcional y la caché son identificadores independientes.
+- La etapa 1.9.5 está integrada en `main`; cualquier mejora posterior debe entrar mediante una nueva rama y Pull Request.
+
+
 ## Propósito
 
 Este documento conserva los acuerdos operativos necesarios para mantener el proyecto aunque haya periodos de inactividad o cambie el equipo de trabajo. El repositorio es la fuente de verdad: las decisiones importantes deben quedar reflejadas aquí y en los documentos técnicos correspondientes.
