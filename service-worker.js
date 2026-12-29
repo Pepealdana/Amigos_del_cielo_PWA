@@ -415,11 +415,15 @@ self.addEventListener("push", event => {
 self.addEventListener("notificationclick", event => {
     event.notification.close();
     const destinoSolicitado = event.notification.data?.url || "./";
-    let destino = new URL("./", self.location.origin);
+    const alcance = new URL(self.registration.scope);
+    let destino = new URL("./", alcance);
 
     try {
-        const candidato = new URL(destinoSolicitado, self.location.origin);
-        if (candidato.origin === self.location.origin) destino = candidato;
+        const candidato = new URL(destinoSolicitado, alcance);
+        if (
+            candidato.origin === alcance.origin &&
+            candidato.pathname.startsWith(alcance.pathname)
+        ) destino = candidato;
     } catch {
         // Un destino inválido o externo nunca se abre desde la notificación.
     }
