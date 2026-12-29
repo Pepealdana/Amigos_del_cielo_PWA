@@ -102,4 +102,20 @@ test("Aguinaldos usa la imagen de Navidad y un flujo de oración compacto", asyn
     expect(html).not.toContain("Para meditar");
     expect((html.match(/Rezar 3 veces: Gloria al Padre/g) || []).length).toBe(2);
     expect((html.match(/Rezar 9 veces: Avemaría/g) || []).length).toBe(1);
+
+    const sequence = [
+        "Consideración del día 1",
+        "Oración para todos los días",
+        "Oración a la Santísima Virgen María",
+        "Oración a San José",
+        "Gozos al Niño Jesús",
+        "Oración al Niño Jesús"
+    ];
+    const positions = sequence.map(label => html.indexOf(label));
+    expect(positions.every(position => position >= 0)).toBe(true);
+    expect(positions).toEqual([...positions].sort((a, b) => a - b));
+
+    expect(html).toContain("Estrofa 1");
+    expect(html).toContain("Estrofa 12");
+    expect((html.match(/<h3 class="prayer-title">\\s*Coro\\s*<\\/h3>/g) || []).length).toBe(13);
 });
