@@ -1,160 +1,76 @@
 # Roadmap — Amigos del Cielo
 
-## Dirección tecnológica permanente
+## Estado de referencia
 
-**Objetivo de arquitectura a medio plazo: PWA + TWA para distribución en Google Play.**
+- **Versión funcional:** 1.9.5, definida en `js/config/appConfig.js`.
+- **Novenas publicadas:** 121.
+- **Service Worker:** `amigos-del-cielo-v501`.
+- **Rama principal:** `main`.
+- **Estado:** etapa 1.9.5 integrada; la siguiente evolución debe planificarse como una etapa nueva.
 
-La aplicación continuará desarrollándose como una **PWA multiplataforma**, pero todas las decisiones estructurales futuras deben preservar la posibilidad de empaquetarla posteriormente como **Trusted Web Activity (TWA)** para Android y publicarla en Google Play.
+La versión funcional identifica el producto. El identificador de caché del Service Worker controla la renovación de recursos en los dispositivos. No deben confundirse ni actualizarse de forma automática al mismo ritmo.
 
-### Consigna de desarrollo
-- [x] Mantener la PWA como aplicación principal.
-- [ ] Preparar progresivamente la PWA para una futura TWA.
-- [ ] Mantener **un solo repositorio y una sola base de código** como fuente de verdad.
-- [ ] No crear una aplicación Android independiente ni duplicar la lógica de negocio.
-- [ ] Cuando llegue la etapa de distribución, añadir únicamente la capa Android/TWA necesaria.
-- [ ] Mantener GitHub Pages/web como canal de distribución de la PWA.
-- [ ] Añadir Google Play como canal adicional, no como sustituto de la PWA.
+## Etapa 1.9.5 — estabilización y cierre
 
-### Requisitos que deben preservarse desde ahora
-- [x] HTTPS estable.
-- [x] Manifest válido.
-- [x] Service Worker.
-- [x] Diseño responsive y multiplataforma.
-- [x] Arquitectura web independiente de Android.
-- [ ] URL de producción estable para la TWA.
-- [ ] Digital Asset Links (`/.well-known/assetlinks.json`).
-- [ ] Identidad de aplicación Android y firma.
-- [ ] Generación de Android App Bundle (AAB).
-- [ ] Pruebas específicas de TWA/Android.
-- [ ] Preparación de ficha y requisitos de Google Play.
+La etapa actual consolida la experiencia de oración, el progreso de novenas y la confiabilidad de la PWA.
 
-> **Regla:** ninguna mejora futura debe introducir una dependencia que obligue a mantener una versión web y una versión Android separadas, salvo que exista una necesidad técnica explícita y documentada.
+- [x] Mantener 121 novenas publicadas en el catálogo.
+- [x] Integrar la Novena de Aguinaldos y respetar su secuencia tradicional.
+- [x] Verificar el orden de oraciones y gozos, incluidas sus doce estrofas.
+- [x] Reforzar el guardado atómico de la finalización de novenas.
+- [x] Informar sobre migraciones de progreso que no se hayan podido completar.
+- [x] Mejorar contraste y accesibilidad de componentes de interfaz.
+- [x] Mantener el Service Worker en caché v501.
+- [x] Mantener validaciones E2E, seguridad, CodeQL, Lighthouse y controles de dependencias.
+- [x] Actualizar README, historial de cambios y documentación operativa.
 
-## Estado actual
+La etapa se considera cerrada cuando los checks de PR y las ejecuciones posteriores a la fusión en `main` finalizan correctamente y se completa la comprobación funcional de la PWA publicada.
 
-**Versión funcional registrada en APP_CONFIG: 1.8.0**
+## Dirección tecnológica permanente: PWA + TWA
 
-**Catálogo verificado en main:** 119 registros (68 santos, 9 beatos, 35 advocaciones marianas y 7 devociones).
+La PWA seguirá siendo el producto principal y la fuente de verdad. A medio plazo se contempla distribuirla también mediante Trusted Web Activity (TWA) en Google Play.
 
-**Service Worker en main:** caché v494.
+Principios:
+- [x] Mantener una sola base de código web.
+- [x] Mantener GitHub Pages como canal web.
+- [ ] Confirmar una URL de producción estable para TWA.
+- [ ] Configurar Digital Asset Links (`/.well-known/assetlinks.json`).
+- [ ] Definir identidad Android y firma de publicación.
+- [ ] Generar y validar Android App Bundle (AAB).
+- [ ] Ejecutar pruebas específicas de TWA.
+- [ ] Preparar ficha y requisitos de Google Play.
 
-La etapa V1.9 de navegación, accesibilidad y experiencia de lectura está integrada en main. El Bloque B se ejecuta conforme a docs/bloque-b-matriz.md.
+No crear una aplicación Android independiente ni duplicar lógica de negocio sin una decisión arquitectónica justificada.
 
-La versión 1.5.0 cierra una etapa centrada en descubrimiento, continuidad de oración, adaptación móvil y el primer modelo de camino personal.
+## Próximas líneas de evolución
 
-### Arquitectura
-- [x] HTML
-- [x] CSS
-- [x] Router
-- [x] Estado
-- [x] Servicios
-- [x] Renderizado
-- [x] Utilidades
-- [x] Catálogo maestro V2
-- [x] PWA
+Estas líneas son propuestas, no compromisos incluidos en la versión 1.9.5. Cada una requiere priorización, alcance y criterios de aceptación.
 
-### Experiencia
-- [x] Inicio
-- [x] Mi Camino y amigo del cielo anual
-- [x] Círculo de amigos con santos y beatos completados
-- [x] Jardín de María con advocaciones completadas
-- [x] Colección separada de devociones completadas
-- [x] Explorador de experiencias y virtudes
-- [x] Descubrimiento variable del catálogo
-- [x] Diseño responsive para pantallas móviles
-- [x] Biblioteca
-- [x] Catálogo
-- [x] Búsqueda
-- [x] Favoritos
-- [x] Mi progreso
-- [x] Compartir
-- [x] Configuración
-- [x] Temas claro/oscuro/automático
-- [x] Tamaño de texto
-- [x] Calendario litúrgico
-- [x] Filtros por país y tema
-- [x] Historia extendida
+### Calidad editorial y contenido
+- [ ] Mantener auditoría de las 121 novenas: estructura, fuentes, citas, fechas y coherencia doctrinal.
+- [ ] Revisar progresivamente la exactitud de celebraciones y calendarios por país, con fuentes eclesiales apropiadas.
+- [ ] Mejorar trazabilidad de fuentes y diferenciar datos históricos, tradición devocional y redacción editorial.
 
-### Contenido
-- [x] Más de 70 novenas publicadas
-- [x] Catálogo ampliado de Santos
-- [x] Catálogo de Beatos
-- [x] Catálogo de María
-- [x] Catálogo de Devociones
-- [x] Fuentes y metadatos territoriales
-- [x] Imágenes normalizadas
+### Experiencia y accesibilidad
+- [ ] Completar auditoría WCAG con revisión manual y pruebas en dispositivos reales.
+- [ ] Continuar pruebas físicas en Android e iOS, especialmente instalación, actualización y modo offline.
+- [ ] Medir rendimiento real y optimizar imágenes o recursos solo cuando la auditoría lo justifique.
+- [ ] Revisar la experiencia de lectura y navegación con usuarios.
 
-### PWA
-- [x] Manifest
-- [x] Service Worker
-- [x] Caché offline
-- [x] Instalación
-- [x] Actualización de caché por versión
+### Funciones futuras
+- [ ] Evaluar notificaciones locales o push, considerando permisos y privacidad.
+- [ ] Evaluar audio y lectura por voz.
+- [ ] Diseñar sincronización entre dispositivos solo si existe una necesidad clara y un modelo de privacidad adecuado.
+- [ ] Planificar internacionalización y otros idiomas después de consolidar la experiencia en español.
 
-## Pendiente
+## Reglas para iniciar una nueva etapa
 
-### Próxima etapa
-- [ ] Contexto regional efectivo en calendario y celebraciones
-- [ ] Notificaciones locales o push
-- [ ] Auditoría WCAG más profunda
-- [ ] Optimización de imágenes y rendimiento
-- [x] Pruebas automatizadas de navegación
-- [x] Pruebas automatizadas offline con Service Worker
-- [x] Pruebas móviles emuladas con perfil Pixel 5
-- [ ] Pruebas físicas offline en Android/iOS
+1. Definir el problema y el resultado esperado antes de programar.
+2. Establecer criterios de aceptación y pruebas de regresión.
+3. Mantener cambios acotados y revisables mediante PR.
+4. No fusionar con checks requeridos ausentes, pendientes, cancelados o fallidos.
+5. Actualizar la versión funcional solo cuando corresponda a un cambio de producto.
+6. Actualizar la caché del Service Worker cuando cambien recursos cacheados o el App Shell.
+7. Verificar las ejecuciones posteriores al merge y el despliegue.
+8. Actualizar README, CHANGELOG y documentos afectados.
 
-### Evolución
-- [ ] Continuidad diaria y recuperación sin culpa
-- [ ] Méritos narrativos y reconocimientos personales
-- [ ] Detalle de camino por santo y virtudes aprendidas
-- [ ] Biblioteca espiritual
-- [ ] Audio
-- [ ] Lectura por voz
-- [ ] Sincronización entre dispositivos
-- [ ] Multiidioma
-
-### Distribución Android — TWA / Google Play
-**Plan de medio plazo; no forma parte de la implementación inmediata de V1.5.**
-
-- [ ] Confirmar la PWA como base estable para empaquetado.
-- [ ] Validar instalación y comportamiento real en Android.
-- [ ] Definir URL de producción estable.
-- [ ] Preparar Trusted Web Activity (TWA).
-- [ ] Configurar Digital Asset Links.
-- [ ] Crear la capa Android dentro del mismo repositorio.
-- [ ] Configurar identidad, firma y generación de AAB.
-- [ ] Probar la aplicación empaquetada frente a la PWA instalada.
-- [ ] Preparar requisitos de publicación de Google Play.
-- [ ] Publicar Amigos del Cielo en Google Play sin abandonar la PWA.
-
-## Criterio de versión
-
-La versión funcional se mantiene en APP_CONFIG.version.
-
-La aplicación está en **1.8.0**. El Service Worker utiliza **v494** como identificador de caché. La navegación interna utiliza ?ruta= y los enlaces directos de novenas mantienen compatibilidad con ?novena=.
-
-La versión funcional y la generación de caché son conceptos distintos: la primera identifica cambios de producto; la segunda invalida recursos del navegador.
-
-No deben utilizarse números antiguos de cache-busting salvo que exista una razón documentada.
-
-El splash nativo se mantiene sujeto a la selección de iconos que realiza el navegador a partir del manifest; no existe un campo estándar independiente para definir un icono exclusivo del splash.
-
-## Bloque B — Calendario y contenido espiritual
-
-La matriz de trabajo, auditoría estructural inicial, hallazgos y criterios de aceptación están documentados en docs/bloque-b-matriz.md.
-
-- [x] B1: inventario estructural de calendarios y celebraciones.
-- [ ] B1: verificación litúrgica con fuentes oficiales.
-- [ ] B2: normalización de fechas y reglas móviles.
-- [x] B3: mejoras funcionales del calendario (5/5 entregables, 100%; selección de país y filtrado por ámbito documentado integrados).
-- [x] B4.1: secuencia guiada de oración y carga fiable del banco común (PR #156 integrado; 8/8 grupos de CI aprobados).
-- [ ] B4.2: auditoría individual de las 119 novenas publicadas y registro de hallazgos (protocolo y auditor automático en PR).
-- [ ] B4.3: incorporación de la Novena de Aguinaldos como número 120, fiel al PDF de referencia.
-- [ ] B5: enriquecimiento, verificación de fuentes y progresión editorial de cada novena.
-- [ ] B6: validación integral.
-
-**Regla de integración:** el desarrollo del Bloque B se realiza directamente en main. Cada cambio de recursos de la PWA debe incrementar la caché del Service Worker y revisar el App Shell para conservar disponibilidad offline.
-
-## Horizonte V2.0–V3.0
-
-El horizonte de internacionalización, calendario regional avanzado, evolución de Mi Camino, notificaciones, biblioteca espiritual, audio, sincronización y evolución arquitectónica/TWA está descrito en docs/bloque-b-matriz.md. Se abordará por versiones, con auditorías y criterios de aceptación propios.

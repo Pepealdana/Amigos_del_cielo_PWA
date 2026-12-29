@@ -1,3 +1,15 @@
+## [1.9.5] — Estabilización, confiabilidad y cierre de la etapa
+
+- Se consolida la versión funcional 1.9.5 como referencia de la aplicación.
+- Se incorporan 121 novenas al catálogo publicado, incluida la Novena de Aguinaldos.
+- Se fija la caché del Service Worker en `amigos-del-cielo-v501`; la versión de caché se mantiene separada de la versión funcional.
+- Se refuerza la persistencia del progreso y la finalización de novenas para evitar confirmar cambios que no se hayan guardado correctamente.
+- Se informa al usuario cuando una migración de progreso queda pendiente y requiere recuperación.
+- Se organiza la secuencia de la Novena de Aguinaldos: oración inicial, consideración, oraciones a la Virgen y San José, gozos y oración al Niño Jesús.
+- Se verifica el orden de los gozos, sus doce estrofas y la repetición del coro.
+- Se corrigen contrastes de interfaz y se ajustan pruebas de accesibilidad y regresión.
+- Se actualiza la documentación del producto, mantenimiento, CI/CD y publicación para reflejar la versión vigente.
+
 ## [1.8.0] — Experiencia de oración y continuidad de lectura
 
 - Se incorpora un modo oración enfocado en la lectura, con interfaz despejada y salida accesible.
