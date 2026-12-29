@@ -9,10 +9,9 @@
     "month": 9,
     "text": "8 de septiembre",
     "movable": false,
-    "note": "La Archidiócesis de Oviedo celebra la festividad de Nuestra Señora de Covadonga el 8 de septiembre; sus fuentes diocesanas la denominan solemnidad local. La coronación canónica de la imagen tuvo lugar el 8 de septiembre de 1918.",
+    "note": "Solemnidad propia de Nuestra Señora de Covadonga, celebrada el 8 de septiembre en el ámbito de Asturias y documentada por el Arzobispado de Oviedo.",
     "liturgicalRank": "Solemnidad"
   },
-  "liturgicalRank": "Solemnidad",
   "quote": null,
   "patronages": [
     "Asturias",
@@ -280,7 +279,7 @@
     "language": "es",
     "author": "Amigos del Cielo",
     "license": "CC BY-NC-SA 4.0",
-    "updated": "2026-12-25"
+    "updated": "2026-12-29"
   },
   "sources": [
     {
@@ -321,5 +320,29 @@
     }
   ],
   "status": "published",
-  "category": "María"
+  "category": "María",
+  "calendarEvents": [
+    {
+      "id": "covadonga-asturias-solemnity-sep-8",
+      "type": "liturgical",
+      "label": "Solemnidad de Nuestra Señora de Covadonga, Patrona de Asturias",
+      "dateRule": {
+        "type": "fixed",
+        "day": 8,
+        "month": 9
+      },
+      "scope": {
+        "type": "particular",
+        "country": "ES",
+        "region": "Principado de Asturias",
+        "authority": "Arzobispado de Oviedo"
+      },
+      "rank": "Solemnidad",
+      "sourceIds": [
+        "covadonga-oviedo-solemnity-2011"
+      ],
+      "displayInCalendar": true,
+      "schedulesNovena": true
+    }
+  ]
 }
