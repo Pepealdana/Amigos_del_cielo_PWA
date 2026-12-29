@@ -184,3 +184,13 @@ body.dark #view button.btn-accent[data-action="draw-patron"],
 body[data-theme="dark"] #view button.btn-accent[data-action="draw-patron"] {
   color: #f4e7c8 !important;
 }
+
+
+/* Auditoría final: contraste AA para chips de categoría y ayuda de búsqueda. */
+#view .catalog-section-chip.active {
+  color: #ffffff !important;
+  background-color: #45678c !important;
+}
+#view .catalog-search-hint {
+  color: #626262 !important;
+}
