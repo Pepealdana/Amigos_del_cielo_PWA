@@ -193,7 +193,31 @@
           "ave-maria",
           "gloria"
         ]
-      }
+      },
+      "calendarEvents": [
+        {
+          "id": "fatima-braga-may-13-feast",
+          "type": "liturgical",
+          "label": "Bienaventurada Virgen María del Rosario de Fátima — Fiesta en Braga",
+          "dateRule": {
+            "type": "fixed",
+            "day": 13,
+            "month": 5
+          },
+          "scope": {
+            "type": "particular",
+            "country": "PT",
+            "region": "Arquidiócesis de Braga, Portugal",
+            "authority": "Arquidiocese de Braga"
+          },
+          "rank": "Fiesta",
+          "sourceIds": [
+            "archdiocese-braga-fatima-liturgical-calendar-2021"
+          ],
+          "displayInCalendar": true,
+          "schedulesNovena": true
+        }
+      ]
     },
     {
       "id": "virgen-de-lourdes",
