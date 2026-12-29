@@ -73,6 +73,18 @@ function analyzeNovena(item, catalogName) {
     structuralIssues.push('missing-source-register');
   }
 
+  const sourceEntries = Array.isArray(source.sources) ? source.sources : [];
+  const sourceAudit = {
+    total: sourceEntries.length,
+    linked: sourceEntries.filter(entry => entry && typeof entry === 'object' &&
+      typeof entry.title === 'string' && entry.title.trim() &&
+      typeof entry.url === 'string' && /^https?:\\/\\//i.test(entry.url)).length,
+    unlinked: sourceEntries.filter(entry => !(entry && typeof entry === 'object' &&
+      typeof entry.title === 'string' && entry.title.trim() &&
+      typeof entry.url === 'string' && /^https?:\\/\\//i.test(entry.url))).length
+  };
+  const sourceFlags = sourceAudit.unlinked ? ['unlinked-source-references:' + sourceAudit.unlinked] : [];
+
   const repetitions = [];
   const lengths = {};
   for (const [field, getter] of TEXT_FIELDS) {
@@ -127,7 +139,9 @@ function analyzeNovena(item, catalogName) {
     prayerType: item.prayerStructure?.type || null,
     dailyPrayerFields: item.prayerStructure?.dailyPrayerFields || [],
     commonPrayers: item.prayerStructure?.closingPrayers || [],
-    sourceCount: Array.isArray(source.sources) ? source.sources.length : 0,
+    sourceCount: sourceEntries.length,
+    sourceAudit,
+    sourceFlags,
     repetitions,
     qualitySignals,
     structuralIssues,
@@ -168,6 +182,7 @@ function main() {
     structuralReviewRequired: records.filter(item => item.status === 'structural-review-required').length,
     editorialReviewRequired: records.filter(item => item.status === 'editorial-review-required').length,
     manualEditorialReviewPending: records.length,
+    sourceReviewRequired: records.filter(item => item.sourceFlags?.length).length,
     blocked: records.filter(item => item.status === 'blocked').length,
     shortContentSignals: records.reduce((total, item) => total + (item.qualitySignals?.length || 0), 0),
     catalogErrors,
@@ -182,6 +197,7 @@ function main() {
     structuralReviewRequired: report.structuralReviewRequired,
     editorialReviewRequired: report.editorialReviewRequired,
     manualEditorialReviewPending: report.manualEditorialReviewPending,
+    sourceReviewRequired: report.sourceReviewRequired,
     shortContentSignals: report.shortContentSignals,
     blocked: report.blocked,
     catalogErrors: report.catalogErrors,
@@ -194,6 +210,8 @@ function main() {
       status: item.status,
       structuralIssues: item.structuralIssues,
       editorialFlags: item.editorialFlags,
+      sourceFlags: item.sourceFlags,
+      sourceAudit: item.sourceAudit,
       repetitions: item.repetitions,
       qualitySignals: item.qualitySignals
     }))
