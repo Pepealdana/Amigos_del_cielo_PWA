@@ -1,6 +1,18 @@
 const { test, expect } = require("@playwright/test");
 
 test.describe("Recordatorios web", () => {
+    async function simularPermisoConcedido(page) {
+        await page.evaluate(() => {
+            const NotificacionPrueba = function () {};
+            NotificacionPrueba.permission = "granted";
+            NotificacionPrueba.requestPermission = async () => "granted";
+            Object.defineProperty(window, "Notification", {
+                configurable: true,
+                value: NotificacionPrueba
+            });
+        });
+    }
+
     test("muestra la configuración de recordatorios y explica el alcance de esta versión", async ({ page }) => {
         await page.goto("/");
         await page.evaluate(() => navegar("configuracion"));
@@ -33,10 +45,9 @@ test.describe("Recordatorios web", () => {
         expect(result.guardado).toEqual({ habilitados: true, hora: "19:00" });
     });
 
-    test("permite activar el recordatorio y guardar la hora cuando el permiso está concedido", async ({ page, context, browserName }) => {
-        test.skip(browserName !== "chromium", "La concesión automatizada del permiso se valida en Chromium.");
-        await context.grantPermissions(["notifications"]);
+    test("permite activar el recordatorio y guardar la hora cuando el permiso está concedido", async ({ page }) => {
         await page.goto("/");
+        await simularPermisoConcedido(page);
         await page.evaluate(() => navegar("configuracion"));
 
         const enabled = page.locator("#reminder-enabled");
@@ -54,10 +65,9 @@ test.describe("Recordatorios web", () => {
         await expect(page.locator("#reminder-time")).toHaveValue("20:15");
     });
 
-    test("envía un único aviso cuando existe una novena en curso", async ({ page, context, browserName }) => {
-        test.skip(browserName !== "chromium", "La concesión automatizada del permiso se valida en Chromium.");
-        await context.grantPermissions(["notifications"]);
+    test("envía un único aviso cuando existe una novena en curso", async ({ page }) => {
         await page.goto("/");
+        await simularPermisoConcedido(page);
         const resultado = await page.evaluate(async () => {
             state.catalogo = [{ id: "san-jose", name: "San José" }];
             state.progreso = {
@@ -99,10 +109,9 @@ test.describe("Recordatorios web", () => {
         expect(resultado.aviso.options.body).toContain("Día 2");
     });
 
-    test("no envía avisos si no hay ninguna novena en curso", async ({ page, context, browserName }) => {
-        test.skip(browserName !== "chromium", "La concesión automatizada del permiso se valida en Chromium.");
-        await context.grantPermissions(["notifications"]);
+    test("no envía avisos si no hay ninguna novena en curso", async ({ page }) => {
         await page.goto("/");
+        await simularPermisoConcedido(page);
         const resultado = await page.evaluate(async () => {
             state.progreso = {};
             state.configuracion.recordatorios = { habilitados: true, hora: "19:00" };
