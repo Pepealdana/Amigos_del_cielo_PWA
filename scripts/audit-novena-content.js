@@ -78,10 +78,10 @@ function analyzeNovena(item, catalogName) {
     total: sourceEntries.length,
     linked: sourceEntries.filter(entry => entry && typeof entry === 'object' &&
       typeof entry.title === 'string' && entry.title.trim() &&
-      typeof entry.url === 'string' && /^https?:\\/\\//i.test(entry.url)).length,
+      typeof entry.url === 'string' && (entry.url.startsWith('https://') || entry.url.startsWith('http://'))).length,
     unlinked: sourceEntries.filter(entry => !(entry && typeof entry === 'object' &&
       typeof entry.title === 'string' && entry.title.trim() &&
-      typeof entry.url === 'string' && /^https?:\\/\\//i.test(entry.url))).length
+      typeof entry.url === 'string' && (entry.url.startsWith('https://') || entry.url.startsWith('http://')))).length
   };
   const sourceFlags = sourceAudit.unlinked ? ['unlinked-source-references:' + sourceAudit.unlinked] : [];
 
