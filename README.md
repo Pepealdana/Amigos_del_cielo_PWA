@@ -10,7 +10,7 @@ La aplicación reúne contenidos de oración y formación en una experiencia ins
 
 - **Versión de la aplicación:** 1.9.5 (fuente: `js/config/appConfig.js`).
 - **Novenas disponibles:** 121.
-- **Service Worker:** caché `amigos-del-cielo-v501`.
+- **Service Worker:** caché `amigos-del-cielo-v508`.
 - **Estado de desarrollo:** etapa 1.9.5 integrada en `main`; mantenimiento correctivo y mejoras futuras se gestionan mediante PR.
 - **Plataforma:** GitHub Pages.
 - **Idioma principal:** español.
