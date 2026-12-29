@@ -9,7 +9,8 @@
     "month": 8,
     "text": "2 de agosto",
     "movable": false,
-    "note": "El 2 de agosto se celebra la Solemnidad de Nuestra Señora de los Ángeles, Patrona de Costa Rica, según la Conferencia Episcopal de Costa Rica. El rango se limita al calendario propio costarricense."
+    "note": "El 2 de agosto se celebra la Solemnidad de Nuestra Señora de los Ángeles, Patrona de Costa Rica, según la Conferencia Episcopal de Costa Rica. El rango se limita al calendario propio costarricense.",
+    "liturgicalRank": "Solemnidad"
   },
   "liturgicalRank": "Solemnidad",
   "quote": null,
@@ -295,5 +296,29 @@
     }
   ],
   "status": "published",
-  "category": "María"
+  "category": "María",
+  "calendarEvents": [
+    {
+      "id": "nuestra-senora-de-los-angeles-cr-solemnity",
+      "type": "liturgical",
+      "label": "Solemnidad de Nuestra Señora de los Ángeles en Costa Rica",
+      "dateRule": {
+        "type": "fixed",
+        "day": 2,
+        "month": 8
+      },
+      "scope": {
+        "type": "particular",
+        "country": "CR",
+        "region": "Costa Rica",
+        "authority": "Conferencia Episcopal de Costa Rica"
+      },
+      "rank": "Solemnidad",
+      "sourceIds": [
+        "cecosta-angeles-solemnity-2023"
+      ],
+      "displayInCalendar": true,
+      "schedulesNovena": true
+    }
+  ]
 }
