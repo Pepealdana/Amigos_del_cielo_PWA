@@ -56,7 +56,7 @@ self.addEventListener("message", event => {
 ========================================== */
 
 const CACHE_PREFIX = "amigos-del-cielo-";
-const CACHE_NAME = "amigos-del-cielo-v506";
+const CACHE_NAME = "amigos-del-cielo-v507";
 const MAX_RUNTIME_IMAGE_CACHE_ENTRIES = 160;
 let runtimeImageCacheWriteQueue = Promise.resolve();
 
@@ -102,7 +102,7 @@ const APP_SHELL = [
     "./css/36-inspiracion-pulido-final.css?v=2",
     "./css/37-accesibilidad-wcag.css?v=12",
     "./css/38-ios-layout-stability.css?v=1",
-    "./css/39-pwa-status.css?v=1",
+    "./css/39-pwa-status.css?v=2",
     "./js/services/headerMotion.js?v=428",
     "./js/services/scrollReveal.js?v=3",
     "./js/services/lecturasBiblicasService.js?v=378",
