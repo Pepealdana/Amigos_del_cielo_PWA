@@ -9,10 +9,9 @@
     "month": 4,
     "text": "27 de abril",
     "movable": false,
-    "note": "La fiesta de Nuestra Señora de Montserrat se celebra el 27 de abril; es una advocación especialmente vinculada al santuario de Montserrat, en Cataluña, España.",
+    "note": "Solemnidad propia de Nuestra Señora de Montserrat, Patrona de las diócesis catalanas, celebrada el 27 de abril; no es una solemnidad universal.",
     "liturgicalRank": "Solemnidad"
   },
-  "liturgicalRank": "Solemnidad",
   "quote": null,
   "patronages": [
     "Cataluña",
@@ -280,7 +279,7 @@
     "language": "es",
     "author": "Amigos del Cielo",
     "license": "CC BY-NC-SA 4.0",
-    "updated": "2026-12-25",
+    "updated": "2026-12-29",
     "editorialReview": "Lote 88-97: diferenciación de aprendizaje y acción diaria",
     "editorialUpdated": "2026-12-25"
   },
@@ -314,8 +313,38 @@
       "organization": "Abadía de Montserrat",
       "url": "https://abadiamontserrat.cat/agenda?veure=969-2026-4-27",
       "type": "official"
+    },
+    {
+      "title": "Solemnitat de la Mare de Déu de Montserrat, Patrona de Catalunya — horarios litúrgicos",
+      "organization": "Abadía de Montserrat",
+      "url": "https://abadiamontserrat.cat/wp-content/uploads/2021/04/SolemnitatMareDeuMontserrat-horaris.pdf#page=2",
+      "type": "official"
     }
   ],
   "status": "published",
-  "category": "María"
+  "category": "María",
+  "calendarEvents": [
+    {
+      "id": "montserrat-catalonia-solemnity-apr-27",
+      "type": "liturgical",
+      "label": "Solemnidad de Nuestra Señora de Montserrat, Patrona de las diócesis catalanas",
+      "dateRule": {
+        "type": "fixed",
+        "day": 27,
+        "month": 4
+      },
+      "scope": {
+        "type": "particular",
+        "country": "ES",
+        "region": "Diócesis de Cataluña",
+        "authority": "Abadía de Montserrat y diócesis catalanas"
+      },
+      "rank": "Solemnidad",
+      "sourceIds": [
+        "montserrat-abbey-solemnity-2021"
+      ],
+      "displayInCalendar": true,
+      "schedulesNovena": true
+    }
+  ]
 }
