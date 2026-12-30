@@ -111,3 +111,10 @@ El registro queda en 8/119 novenas (72/1.071 jornadas; 6,72 %), con cero aprobac
 Se completaron nueve jornadas conservando temas e intenciones originales. No se atribuyeron escritos propios ni frases populares sin fuente primaria verificable; se emplearon pasajes bíblicos y la homilía de canonización de Juan XXIII (6-05-1962) como fuente de contraste eclesial. El cotejo literal frente a las 72 propuestas anteriores no detectó repeticiones. Se distinguió la tradición iconográfica de los datos históricos y se evitó confundir humildad con aceptación de discriminación. La RVR1909 requiere cotejo literal final. Las nueve filas del CSV v2 están en `PROPUESTA_PREPARADA`, no aprobadas. No se modificaron JSON, servicios ni `main`.
 
 El registro queda en 9/119 novenas (81/1.071 jornadas; 7,56 %), con cero aprobaciones editoriales v2. San Martín de Porres inicia el bloque 3. La siguiente novena según el orden real de `data/novenas.json` es San Pío de Pietrelcina.
+
+
+## San Pío de Pietrelcina — propuestas preparadas (30 de diciembre de 2026)
+
+Se completaron nueve jornadas conservando temas e intenciones originales. Se priorizaron cartas del *Epistolario* y documentos pontificios, distinguiendo las palabras propias de Pío de las de Juan Pablo II y de las citas bíblicas. Se evitó repetir Mt 25,36, ya utilizado en San Martín, sustituyéndolo por Lc 10,33. El cotejo literal frente a las 81 propuestas anteriores no detectó repeticiones. Las traducciones de cartas y documentos modernos, y la literalidad de RVR1909, requieren cotejo final. Las nueve filas están en `PROPUESTA_PREPARADA`, no aprobadas. No se modificaron JSON, servicios ni `main`.
+
+El registro queda en 10/119 novenas (90/1.071 jornadas; 8,40 %), con cero aprobaciones editoriales v2. San Pío completa el bloque 3. La siguiente novena según el orden real de `data/novenas.json` es San Pedro Claver.
