@@ -15,8 +15,8 @@ Auditar y preparar el contenido de «Lectura y reflexión del día» de cada nov
 Cada jornada estándar debe presentar, en este orden:
 
 1. **Lectura y reflexión del día** — encabezado de la sección.
-2. **Palabra para meditar** — una cita o fragmento breve, con atribución visible: autor y obra/documento; numeral, capítulo o localización cuando exista.
-3. **Para meditar** — una pregunta concreta derivada de la cita y del tema de la jornada.
+2. **Cita breve sin encabezado adicional** — texto para meditar, seguido de autor y obra/documento; numeral, capítulo o localización cuando exista.
+3. **Para meditar** — una sola pregunta concreta derivada de la cita y del tema de la jornada.
 4. **Intención del día** — petición breve, específica y pastoralmente clara.
 5. **Compromiso del día** — acción concreta, realista y relacionada con la enseñanza.
 6. **Oración del día** — oración breve dirigida al santo, beato, advocación o devoción correspondiente, relacionada con el tema y la intención.
@@ -26,6 +26,10 @@ Después de «Oración del día» continúan las oraciones comunes que ya existe
 ### Texto de transición
 
 No añadir transiciones genéricas entre cada bloque. Se eliminan las frases que repiten que llevemos la enseñanza a la vida, unamos la oración o presentemos la súplica cuando esa función ya está expresada por la pregunta, intención, compromiso u oración.
+
+### Títulos visibles permitidos
+
+Usar únicamente los títulos indicados por el usuario: «Lectura y reflexión del día», «Para meditar», «Intención del día», «Compromiso del día» y «Oración del día». La cita y su atribución van directamente bajo «Lectura y reflexión del día», sin crear un título extra como «Palabra para meditar». «Para meditar» aparece una sola vez y corresponde a la pregunta. No agregar subtítulos visibles adicionales.
 
 ### Reglas de contenido
 
@@ -41,7 +45,7 @@ No añadir transiciones genéricas entre cada bloque. Se eliminan las frases que
 ## 3. Exclusiones y alcance
 
 - Navidad / Novena de Aguinaldos y Divina Misericordia: quedan fuera de esta normalización; preservar su estructura y textos.
-- Santo Niño de Atocha: ficha complementaria, fuera del denominador estándar, según la decisión de alcance vigente.
+- Santo Niño de Atocha: forma parte del universo estándar de 119 y se coteja en igualdad de condiciones con las demás novenas.
 - Universo de trabajo declarado: 119 novenas × 9 jornadas = 1.071 jornadas. **Hay una discrepancia pendiente de conciliación:** el CSV de inventario consultado en `main` contiene 121 fichas; al excluir Navidad, Divina Misericordia y Santo Niño de Atocha quedan 118 fichas identificadas, no 119. El registro incluye nueve filas provisionales `INVENTARIO_PENDIENTE`; no representan una novena real ni pueden auditarse hasta identificar la ficha faltante. No inventar el nombre ni contarla como revisada.
 
 ## 4. Estados permitidos
