@@ -367,3 +367,8 @@ Avance CSV verificado: 39/119 novenas con nueve jornadas preparadas (351/1.071 j
 ### Corrección de duplicado literal — Nuestra Señora de Guadalupe (30-12-2026)
 
 El cotejo transversal inicial detectó que Mt 28,19 propuesto para el día 8 repetía literalmente una cita ya registrada en otra novena. Para evitar la repetición se sustituyó por 1 Pe 3,15: «estad siempre aparejados para responder con mansedumbre y reverencia», pasaje pertinente al tema de compartir la fe con respeto. Se actualizó la fila del CSV y la tabla de la matriz. Tras la sustitución, no hay duplicados literales normalizados internos ni frente a las 340 citas no vacías que había antes de preparar Guadalupe. La revisión semántica sigue pendiente. El avance permanece en 39/119 novenas (351/1.071 jornadas; 32,77 %), con cero aprobaciones.
+
+
+### Hallazgos de duplicación heredados en el CSV — 30-12-2026
+
+Al ampliar la comparación literal normalizada sobre todo el CSV después del cotejo de Guadalupe, aparecieron dos pares duplicados en propuestas anteriores, no introducidos por esta novena: (1) San José, día 5 / Divino Niño Jesús, día 7 («tomó al niño y á su madre de noche, y se fue á Egipto»); (2) Beata Clara Fey, día 3 / Divino Niño Jesús, día 6 («Dejad los niños venir, y no se lo estorbéis…»). Estos pares contradicen las afirmaciones históricas de ausencia total de duplicados en algunos cortes anteriores. Quedan registrados para corrección transversal antes de aprobar el corpus; no se modificaron sus filas en esta actualización porque el cotejo en curso corresponde a Guadalupe. Las nueve citas de Guadalupe no coinciden literalmente con ninguna cita anterior ni entre sí. El CSV global conserva 351 filas PROPUESTA_PREPARADA; 39 novenas completas.
