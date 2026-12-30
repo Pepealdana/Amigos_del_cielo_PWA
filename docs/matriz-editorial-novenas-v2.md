@@ -486,3 +486,50 @@ No se atribuyeron escritos propios ni frases populares no verificadas a Martín 
 - Las nueve filas del CSV están en `PROPUESTA_PREPARADA`, no aprobadas.
 
 **Fuentes consultadas:** [Juan XXIII, homilía de canonización de Martín de Porres, 6-05-1962](https://www.vatican.va/content/john-xxiii/es/homilies/1962/documents/hf_j-xxiii_hom_19620506_martino-porres.html); [Orden de Predicadores, San Martín de Porres](https://es.op.org/saints/s-martini-de-porres/); [Vatican News, San Martín de Porres](https://www.vaticannews.va/es/santos/11/03/s--martin-de-porres--religioso-dominico.html); [Reina-Valera 1909](https://www.biblegateway.com/versions/Reina-Valera-1909-RVR1909-Biblia/).
+
+
+## San Pío de Pietrelcina — nueve propuestas preparadas (30 de diciembre de 2026)
+
+Se completaron nueve propuestas respetando la secuencia temática e intenciones de la ficha original: comienzos y vocación, formación, oración, reconciliación, enfermos, pruebas y cruz, humildad, Eucaristía y legado.
+
+### Criterio de fuentes y atribución
+
+Se priorizaron cartas auténticas del *Epistolario* y documentos pontificios que identifican explícitamente las palabras del santo. No se usaron como citas de Pío frases devocionales populares sin localización comprobable. Se distinguen:
+- Palabras propias de Pío en cartas: carta a fray Agostino, 24-10-1913 (*Epistolario* I), y carta al obispo Angelo Poli, 1-02-1922 (referida por la Fondazione Voce di Padre Pio).
+- Palabras de Pío citadas por Juan Pablo II en la homilía de canonización: la expresión sobre ser «un pobre franciscano que reza» y la referencia de la carta del 15-08-1914, *Epistolario* II, p. 155.
+- Palabras de Juan Pablo II en su homilía, que no se atribuyen al santo.
+- Pasajes bíblicos, identificados como palabras de Jesús o del texto bíblico.
+
+### Selección de citas
+
+| Día | Fuente | Localización |
+|---:|---|---|
+| 1 | Carta de Pío a fray Agostino | 24-10-1913; *Epistolario* I |
+| 2 | Carta de Pío al obispo Angelo Poli | 1-02-1922; *Epistolario* |
+| 3 | Juan Pablo II, homilía de canonización | 16-06-2002, n.º 4 |
+| 4 | Juan Pablo II, homilía de canonización | 16-06-2002, n.º 3 |
+| 5 | Evangelio según san Lucas | Lc 10,33; RVR1909 |
+| 6 | Carta de Pío citada por Juan Pablo II | 15-08-1914; *Epistolario* II, p. 155 |
+| 7 | Juan Pablo II, homilía de canonización | 16-06-2002, n.º 4 |
+| 8 | Evangelio según san Juan | Jn 14,1; RVR1909 |
+| 9 | Juan Pablo II, homilía de canonización | 16-06-2002, n.º 4 |
+
+### Cotejo transversal y observaciones
+
+- Se cotejaron las nueve citas con las 81 propuestas anteriores. No se detectaron repeticiones literales.
+- Se detectó que Mt 25,36 («estuve enfermo, y me visitasteis») ya había sido usado en San Martín de Porres; se sustituyó por Lc 10,33 para evitar duplicación.
+- Se evita repetir la cita de la ficha general («Quiero ser sólo un pobre fraile que reza») como cita diaria.
+- La jornada sobre la cruz no presenta el dolor como algo que deba buscarse ni como justificación para soportar abusos. Se enfatiza la esperanza, la prudencia y la búsqueda de apoyo.
+- La jornada sobre los enfermos vincula caridad y atención sanitaria competente; no sugiere que la oración sustituya la medicina.
+- Las experiencias místicas y los estigmas no se presentan como requisito de santidad ni como hechos que deban imitarse.
+
+### Pendientes editoriales y de derechos
+
+- Las dos cartas de Pío se consultaron en el portal de la Fondazione Voce di Padre Pio, que identifica fechas, destinatarios y volumen del *Epistolario*. Las traducciones propuestas son de trabajo; cotejar con una edición castellana autorizada antes de aprobar.
+- La cita del *Epistolario* II, p. 155 se conoce por la referencia explícita de Juan Pablo II. Cotejar con el original italiano y una edición verificable.
+- Las citas tomadas de la homilía vaticana requieren verificar los derechos de la traducción castellana; algunas traducciones de trabajo parten del original inglés.
+- Las dos citas bíblicas usan RVR1909, de dominio público, pendientes de cotejo literal definitivo.
+- No modificar `data/san-pio-de-pietrelcina.json`, `data/escritos.json`, servicios ni contenido visible de `main`.
+- Las nueve filas del CSV están en `PROPUESTA_PREPARADA`, no aprobadas.
+
+**Fuentes consultadas:** [Juan Pablo II, homilía de canonización, 16-06-2002](https://www.vatican.va/content/john-paul-ii/es/homilies/2002/documents/hf_jp-ii_hom_20020616_padre-pio.html); [Fondazione Voce di Padre Pio, carta del 24-10-1913](https://www.padrepio.it/le-agonie-dello-spirito-di-padre-pio/); [Fondazione Voce di Padre Pio, cartas misioneras de 1921 y 1922](https://www.padrepio.it/the-missionary-spirit-of-padre-pio/); [Fondazione Voce di Padre Pio, historia de la correspondencia](https://www.padrepio.it/le-lettere-di-padre-pio/); [Juan Pablo II, homilía de beatificación, 2-05-1999](https://www.vatican.va/content/john-paul-ii/es/homilies/1999/documents/hf_jp-ii_hom_02051999_padre-pio.html).
