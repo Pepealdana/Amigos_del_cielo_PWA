@@ -1833,3 +1833,89 @@ La ficha presenta misericordia, libertad, caridad, familia, perdón, esperanza, 
 | 9 | Entrega | Caminar hacia Cristo, verdadera libertad | Por la Iglesia, por quienes sufren y por todos los que necesitan experimentar la misericordia de Dios. | Pendiente de auditoría |
 
 **Balance del bloque:** 8 novenas y 72 jornadas adicionales inspeccionadas. El avance acumulado de esta matriz queda en **88/119 novenas (792/1.071 jornadas)**; restan **31 novenas (279 jornadas)**. El avance es estructural y no equivale a aprobación doctrinal, bibliográfica o de derechos. No se modificó ningún JSON ni contenido visible de la PWA. Pendiente: añadir referencias bíblicas apropiadas y cotejadas, completar enlaces documentales, inspeccionar la lectura pontificia dinámica de cada día y revisar los desajustes señalados en las intenciones y reflexiones.
+
+
+## Bloque 11 — Advocaciones marianas (filas CSV 90–97)
+
+**Criterio de cómputo:** se incorporan cuatro novenas nuevas al cotejo de jornadas. Las filas 92, 93, 95 y 97 ya constan en el inventario como revisión humana completada (9/9); se reconocen como trabajo previo y no se vuelven a contar. Se inspeccionaron directamente los JSON de las filas nuevas 90, 91, 94 y 96 en la rama principal. El cotejo examina la estructura y correspondencia de los campos visibles; no certifica todavía la pertinencia de la lectura dinámica seleccionada por el servicio ni la autorización de reproducción de cada fuente.
+
+### Nuestra Señora de la Altagracia — fila CSV 90
+
+La ficha sitúa la solemnidad del 21 de enero en el calendario propio de República Dominicana y diferencia la documentación histórica de las tradiciones sobre el origen de la imagen. Las fuentes incluyen dos actos de san Juan Pablo II de 1992 y dos enlaces de Vatican News, uno de ellos a la carta pastoral episcopal de 2024. Conviene completar URL directa para los actos pontificios citados sin enlace y añadir datos bibliográficos completos para los artículos de 2021 y 2022. Las referencias bíblicas están en un listado general, no asociadas individualmente a las jornadas. No se registran fragmentos diarios de escritos marianos o pontificios en la ficha.
+
+| Día | Tema | Título | Intención | Observación del cotejo |
+|---:|---|---|---|---|
+| 1 | Fe | Confiar en Dios | Por la República Dominicana y todos sus habitantes. | Correspondencia temática clara; la reflexión y oración son generales y no aportan una referencia específica a la advocación. |
+| 2 | Esperanza | Permanecer firmes en la dificultad | Por quienes atraviesan momentos de dificultad. | Correspondencia clara; acompañamiento pastoral general, sin fuente diaria identificada. |
+| 3 | Familia | Cuidar el hogar | Por las familias dominicanas. | Correspondencia clara entre tema, reflexión, intención y acción. |
+| 4 | Caridad | Amar y servir al prójimo | Por los pobres, enfermos y afligidos. | Correspondencia clara con obras de misericordia; sin cita fuente diaria. |
+| 5 | Comunión | Construir unidad | Por la unidad del pueblo dominicano. | Correspondencia clara; la aplicación comunitaria es general. |
+| 6 | Evangelización | Llevar a Cristo a los demás | Por la evangelización de la República Dominicana. | Correspondencia clara; revisar si la lectura dinámica seleccionada aporta fundamento específico. |
+| 7 | Perseverancia | Seguir caminando con María | Por quienes peregrinan y buscan renovar su fe. | Coherencia temática; la peregrinación se relaciona con Higüey, aunque el texto no cita fuente concreta del día. |
+| 8 | Reconciliación | Buscar la paz | Por las familias y comunidades divididas. | Correspondencia clara; la reflexión propone reparación y diálogo. |
+| 9 | Entrega | Caminar siempre hacia Jesucristo | Por la Iglesia, las familias y todo el pueblo dominicano. | Cierre coherente con la orientación cristológica de la advocación. |
+
+**Hallazgo:** las nueve jornadas son coherentes en su secuencia devocional, pero la mayor parte del contenido es una aplicación pastoral genérica y no una lectura documentada de escritos propios. No confundir las referencias bíblicas globales con citas asignadas a cada día. Estado operativo: **Pendiente de auditoría**; no se asigna B/C/D/E sin verificar la lectura realmente renderizada.
+
+### Nuestra Señora de Copacabana — fila CSV 91
+
+La ficha recoge la tradición de Francisco Tito Yupanqui, la historia del santuario y los reconocimientos eclesiales. La fuente litúrgica directa indicada es el Calendario Litúrgico Propio de Bolivia, que registra el 2 de febrero como Fiesta; la ficha aclara que el 5 de agosto se conserva como celebración devocional local sin rango propio. Mantener esta distinción y no extender el calendario boliviano a otros territorios. El listado contiene cinco referencias bíblicas generales, no distribuidas por día. Las fuentes pontificias están identificadas por título y fecha, pero varias carecen de enlace directo. No hay fragmentos diarios de escritos propios.
+
+| Día | Tema | Título | Intención | Observación del cotejo |
+|---:|---|---|---|---|
+| 1 | Fe | Confiar en Dios | Por Bolivia y todos sus habitantes. | Correspondencia general; la reflexión no incorpora referencia bíblica concreta. |
+| 2 | Esperanza | Permanecer firmes | Por quienes atraviesan momentos difíciles. | La historia de Tito Yupanqui se conecta con perseverancia y talento, aunque la intención es más amplia; relación aceptable, pero indirecta. |
+| 3 | Familia | Cuidar el hogar | Por las familias bolivianas. | **Desajuste:** la narración y el aprendizaje se centran en la creatividad y el trabajo artístico de Tito Yupanqui; la reflexión y la acción se refieren a la familia. La conexión con el tema familiar no queda explicada. |
+| 4 | Amor | Servir con generosidad | Por los pobres, enfermos y necesitados. | La historia del crecimiento del templo no fundamenta directamente la caridad; la reflexión y la acción sí son coherentes con la intención. |
+| 5 | Justicia | Defender la dignidad humana | Por quienes sufren injusticia o exclusión. | El aprendizaje catequético sobre veneración y adoración es correcto en orientación, pero no desarrolla suficientemente justicia ni dignidad; la reflexión y la acción tampoco corresponden bien al título. |
+| 6 | Unidad | Construir fraternidad | Por la unidad del pueblo boliviano. | **Desajuste:** la historia de la patrona de la Armada y el aprendizaje sobre seguridad en viajes no fundamentan la unidad; la acción trata prudencia en viajes y no fraternidad. |
+| 7 | Peregrinación | Caminar con perseverancia | Por todos los peregrinos de Copacabana. | **Desajuste interno:** el aprendizaje se centra en la familia y el hogar, mientras el título y la intención tratan peregrinación. |
+| 8 | Servicio | Poner la fe en obras | Por quienes sirven a los más vulnerables. | Correspondencia adecuada entre aprendizaje, reflexión, intención y acción; la narración histórica sobre peregrinación no es fuente directa de la enseñanza. |
+| 9 | Entrega | Caminar hacia Cristo | Por Bolivia, su Iglesia y todas sus familias. | Cierre coherente y cristológico; mantener el vínculo con la realidad boliviana. |
+
+**Hallazgo:** se observan desajustes concretos en las jornadas 3, 5, 6 y 7, especialmente entre narración histórica, aprendizaje, título, reflexión e intención. Requieren revisión editorial posterior; no se modifica el JSON en esta fase. Completar enlaces primarios de los actos pontificios y revisar las fuentes históricas de la biografía de Tito Yupanqui. Estado operativo: **Pendiente de auditoría**.
+
+### Nuestra Señora de los Ángeles — fila CSV 94
+
+La ficha identifica el 2 de agosto como solemnidad en el calendario propio de Costa Rica y enlaza a la Conferencia Episcopal costarricense. La narración del hallazgo de 1635 está expresamente atribuida a la tradición recogida por la Iglesia, distinción que debe conservarse. Las referencias bíblicas son globales, no diarias. Seis fuentes pontificias se citan con fecha y título, pero sin enlaces directos individuales; completar esos enlaces permitiría cotejar el contexto y la correspondencia real. No hay fragmentos diarios de escritos propios.
+
+| Día | Tema | Título | Intención | Observación del cotejo |
+|---:|---|---|---|---|
+| 1 | Fe | Confiar en Dios | Por Costa Rica y todos sus habitantes. | Correspondencia general; la oración y el aprendizaje son marianos y cristocéntricos, sin lectura específica. |
+| 2 | Esperanza | Mantener la esperanza | Por quienes atraviesan dificultades y necesitan esperanza. | La distinción entre tradición y documentación es valiosa; la reflexión e intención son coherentes. |
+| 3 | Familia | Cuidar a quienes Dios nos confía | Por las familias y comunidades. | Correspondencia adecuada; la acción de acercarse a alguien con quien no se conversa amplía el tema hacia la acogida comunitaria. |
+| 4 | Unidad | Construir fraternidad | Por la unidad de las familias y comunidades. | Correspondencia clara; el santuario y la peregrinación funcionan como contexto, no como fuente doctrinal. |
+| 5 | Caridad | Acercarnos a quien sufre | Por los pobres, enfermos y necesitados. | La enseñanza sobre veneración y adoración es doctrinalmente pertinente, pero se relaciona de manera indirecta con caridad; la reflexión y acción sí corresponden a la intención. |
+| 6 | Confianza | Caminar con María hacia Cristo | Por quienes viven preocupaciones o incertidumbre. | Correspondencia general; el aprendizaje sobre justicia, cuidado y servicio amplía el tema sin desarrollarlo de forma específica. |
+| 7 | Perseverancia | Permanecer firmes en la fe | Por peregrinos y quienes buscan renovar su fe. | Correspondencia adecuada entre perseverancia, oración e intención. |
+| 8 | Servicio | Poner la fe en obras | Por quienes sirven a los demás y por las necesidades de Costa Rica. | Correspondencia clara con el bien común y el servicio. |
+| 9 | Entrega | Seguir caminando con Jesucristo | Por Costa Rica, su Iglesia y todos sus hijos. | Cierre coherente con la orientación cristológica y la caridad cotidiana. |
+
+**Hallazgo:** secuencia generalmente coherente. El día 5 introduce una explicación catequética pertinente sobre veneración, aunque su relación con la caridad podría ser más explícita. Completar los enlaces de las fuentes pontificias y verificar que las citas dinámicas seleccionadas sean realmente pertinentes a cada jornada. Estado operativo: **Pendiente de auditoría**.
+
+### Inmaculada Concepción de la Santísima Virgen María — fila CSV 96
+
+La ficha presenta de forma sustancialmente correcta la definición dogmática de *Ineffabilis Deus* (1854): preservación del pecado original desde el primer instante de la concepción, por gracia singular y en previsión de los méritos de Jesucristo. Distingue expresamente esta solemnidad universal de la devoción nicaragüense de La Purísima, que tiene ficha independiente. La estructura de nueve jornadas tiene mayor anclaje bíblico y doctrinal que las otras fichas de este bloque: cita Génesis 3,15, Lucas 1,28.38.46-49, Efesios 1,3-5 y el Catecismo §§ 490–493. Sin embargo, las referencias están principalmente en el listado general y en el cuerpo de algunas jornadas; no hay objetos days.bible con pasaje asignado por día. Las fuentes se citan sin URL directa en el JSON; añadir el enlace oficial a *Ineffabilis Deus* y al Catecismo para permitir cotejo verificable. No se incluyen escritos diarios de autores propios.
+
+| Día | Tema | Título | Intención | Observación del cotejo |
+|---:|---|---|---|---|
+| 1 | Gracia | Reconocer la iniciativa de Dios | Por quienes necesitan descubrir el amor gratuito de Dios. | Coherencia doctrinal; aprendizaje sobre la gracia y reflexión se corresponden. |
+| 2 | Promesa | La esperanza anunciada desde el comienzo | Por quienes viven sufrimiento y desaliento. | Relación con Gn 3,15 presentada como lectura de la tradición cristiana; conservar esta formulación interpretativa y no presentarla como cita explícita del dogma. |
+| 3 | Plenitud de gracia | Acoger el saludo del ángel | Por quienes buscan discernir su vocación. | Correspondencia directa con Lc 1,28; distinguir el saludo bíblico de su desarrollo dogmático posterior. |
+| 4 | Inmaculada | Contemplar la obra de la redención | Por la Iglesia, llamada a vivir en santidad. | Núcleo doctrinal correctamente centrado en la redención de Cristo; referencia al Catecismo §491. |
+| 5 | Fe | El sí confiado de María | Por quienes atraviesan decisiones difíciles. | Correspondencia directa con Lc 1,38 y con la respuesta libre de María. |
+| 6 | Humildad | La grandeza de servir | Por quienes sirven en silencio y sin reconocimiento. | Correspondencia con el Magníficat; la aplicación al servicio es coherente. |
+| 7 | Esperanza | María, signo de consuelo | Por enfermos, ancianos y quienes están solos. | Aplicación pastoral coherente; la referencia bíblica podría quedar más precisa en la ficha diaria. |
+| 8 | Caridad | Una fe que se vuelve servicio | Por las familias y las personas necesitadas. | Correspondencia con la Visitación; el servicio de María a Isabel fundamenta la aplicación. |
+| 9 | Entrega | Caminar con María hacia Cristo | Por la fidelidad de todos los bautizados. | Cierre doctrinal correcto: María no se separa de Cristo y su privilegio se entiende desde la redención. |
+
+**Hallazgo:** es la ficha más sólidamente anclada en el tema doctrinal dentro de este bloque. Requiere completar enlaces directos y asociar las referencias bíblicas a cada jornada para que la lectura sea verificable y no dependa solo del listado general. Estado operativo: **Pendiente de auditoría**.
+
+### Registros previamente completados en este tramo del inventario
+
+- **Fila 92 — Santa María la Antigua:** el CSV ya registra revisión humana completada de 9/9 jornadas y oraciones, enlaces oficiales de la Arquidiócesis y la Santa Sede, patronazgo nacional y evento litúrgico propio del 9 de septiembre. No se vuelve a contar.
+- **Fila 93 — Nuestra Señora Reina de la Paz:** el CSV registra revisión humana completada de 9/9, corrección histórica de 1682 a 1692 conforme a la Diócesis de San Miguel, rango de solemnidad y evento propio de El Salvador. No se vuelve a contar.
+- **Fila 95 — La Purísima:** el CSV registra revisión humana completada de 9/9 y seis referencias oficiales de la Santa Sede; se distingue la devoción nicaragüense de la solemnidad universal de la Inmaculada. No se vuelve a contar.
+- **Fila 97 — Nuestra Señora de la Divina Providencia:** el CSV registra revisión humana completada de 9/9 y cinco fuentes oficiales/institucionales, incluida la carta apostólica de Pablo VI de 1969 y documentación sobre el traslado de la celebración al 19 de noviembre. El inventario conserva la aprobación final pendiente; no se vuelve a contar ni se presenta como aprobación definitiva.
+
+**Balance del bloque 11:** cuatro novenas nuevas y 36 jornadas inspeccionadas. Las otras cuatro filas del tramo ya tenían revisión humana registrada en el inventario. El avance acumulado queda en **92/119 novenas (828/1.071 jornadas)**; restan **27 novenas (243 jornadas)**. Este avance es estructural y documental; no equivale a aprobación doctrinal, bibliográfica ni de derechos. No se modificaron JSON ni contenido visible de la PWA.
