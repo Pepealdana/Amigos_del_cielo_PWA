@@ -18,11 +18,11 @@
 | Indicador | Estado |
 |---|---:|
 | Novenas en el universo de auditoría | 119 |
-| Novenas con propuestas preparadas | 8 |
-| Novenas restantes | 111 |
+| Novenas con propuestas preparadas | 9 |
+| Novenas restantes | 110 |
 | Jornadas previstas | 1.071 |
-| Jornadas con propuestas preparadas | 72 |
-| Avance de novenas | 6,72 % |
+| Jornadas con propuestas preparadas | 81 |
+| Avance de novenas | 7,56 % |
 | Aprobaciones editoriales v2 | 0 |
 | Bloques completados | 2 |
 
@@ -68,3 +68,8 @@ Se completaron 9/9 jornadas en estado `PROPUESTA_PREPARADA`. Todas las citas pro
 ### Actualización de avance — San Juan Bosco
 
 Se completaron 9/9 jornadas en estado `PROPUESTA_PREPARADA`. Se priorizaron el *Sistema Preventivo*, la *Carta de Roma* y la Escritura. Se documentó que la versión extensa de la Carta de Roma fue materialmente redactada por Juan Bautista Lemoyne a partir de un esquema dictado por Don Bosco; sus diálogos no se presentarán como transcripciones autógrafas. El cotejo literal frente a las 63 propuestas anteriores no detectó repeticiones. Se registró no duplicar el lema «Da mihi animas, cetera tolle» si se conserva en la ficha general. Ediciones, traducciones y licencias castellanas pendientes de identificación; RVR1909 requiere cotejo literal final. No se modificaron JSON, servicios ni `main`.
+
+
+### Actualización de avance — San Martín de Porres
+
+Se completaron 9/9 jornadas en estado `PROPUESTA_PREPARADA`. No se atribuyeron escritos ni frases populares no verificadas a Martín; se usaron pasajes bíblicos y la homilía de canonización de Juan XXIII (6-05-1962) como fuente de contraste eclesial. El cotejo literal frente a las 72 propuestas anteriores no detectó repeticiones. La RVR1909 queda pendiente de cotejo literal final. No se modificaron JSON, servicios ni `main`.
