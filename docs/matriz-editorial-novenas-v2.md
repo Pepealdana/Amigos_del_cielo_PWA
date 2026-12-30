@@ -1233,3 +1233,22 @@ Las nueve citas fueron comparadas con las 243 jornadas ya preparadas. No se dete
 - Nueve filas CSV en `PROPUESTA_PREPARADA`, pendientes de aprobación.
 
 **Universo oficial:** 121 novenas totales, 2 excepciones no editables (Navidad y Divina Misericordia), 119 novenas estándar auditables = 1.071 jornadas. Avance CSV: **28/119 (252/1.071; 23.53 %)**, cero aprobaciones. Bloque 8: 1/4.
+
+
+## Revisión correctiva — Santa Gemma Galgani (30 de diciembre de 2026)
+
+A petición del usuario se corrigió la selección de citas de Santa Gemma. La primera propuesta tenía nueve citas bíblicas pese a que Gemma dejó autobiografía, diario y 285 cartas conservadas. Se incorporan ahora dos citas directas de su *Autobiografía*, con ubicación contextual: (1) sección «Propósitos para el año nuevo», en el pasaje que recuerda sus propósitos de 1896: «Todas mis aspiraciones, todos mis afectos han de ser vuestros»; (2) sección «Los propósitos de la Primera Comunión», punto 2: «Visitaré a menudo a Jesús Sacramentado, en especial cuando esté afligida». Los días restantes mantienen citas bíblicas, pendientes de explorar más fragmentos propios si aportan mayor pertinencia y no fuerzan el texto.
+
+Fuente de la transcripción castellana consultada: https://www.stgemmagalgani.com/2009/03/autobiografia-de-santa-gema-en-espanol.html. La página declara que su publicación se hizo con permiso del Postulador General de los Pasionistas. Ese permiso para publicar en dicho sitio no equivale a una licencia general de reutilización. La edición, el traductor y la autorización para reproducción en la PWA siguen pendientes de verificar. No marcar citas como legalmente aprobadas todavía.
+
+Fuentes de contexto y corpus: https://en.gemmagalgani.de/publications/ (identifica autobiografía 1901, diario 1900 y 285 cartas conservadas) y https://en.gemmagalgani.de/publications/vorwort/ (indica que la traducción disponible sigue la edición crítica). No se cambió código ni JSON.
+
+### Hallazgos de auditoría retroactiva
+
+La revisión de las novenas ya preparadas muestra que Santa Gemma no es el único caso que merece revisión:
+- **Santa Faustina Kowalska:** sus nueve propuestas usan citas bíblicas, aunque existe un *Diario* extenso y la propia biografía oficial del Vaticano cita directamente los nn. 1107, 1242, 1588 y 1693. Debe revisarse como segundo caso prioritario, preservando la distinción respecto de la Novena de la Divina Misericordia (excepción no editable).
+- **Santa Catalina de Siena:** la propuesta contiene una cita directa del *Diálogo* en el día 4, pero usa citas bíblicas en la mayoría de los días pese a disponer de *Diálogo*, *Epistolario* y oraciones. No es un caso de ausencia total como Gemma/Faustina, pero sí de posible subutilización y merece cotejo complementario.
+- **San Antonio de Padua, San Agustín, San Benito, San Francisco de Asís, San Ignacio de Loyola, San Juan Bosco y Santa Teresa del Niño Jesús** ya incorporan citas de sus obras propias en varias jornadas, aunque algunos conservan citas bíblicas pertinentes.
+- **San José, Santa Eduviges y Santa Filomena** no cuentan con un corpus de escritos propios auténticos y pertinentes comparable; no deben forzarse citas personales.
+
+La revisión se basa en los autores/obras y observaciones del CSV actual; el barrido completo de los 28 casos debe continuar para detectar cualquier otro santo o beato con corpus propio insuficientemente representado. Regla editorial permanente: si el santo, santa o beato dejó escritos auténticos y hay fragmentos pertinentes para la jornada, priorizar sus palabras con localización precisa; recurrir a la Biblia cuando no exista un fragmento propio pertinente. La verificación final de edición, traducción y derechos se mantiene para la etapa posterior a la aprobación de los textos.
