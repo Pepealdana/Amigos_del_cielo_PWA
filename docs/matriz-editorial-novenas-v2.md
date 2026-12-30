@@ -1634,3 +1634,41 @@ Se completaron las nueve filas vacías preexistentes del CSV. No hay repeticione
 **Fuentes oficiales y bíblicas:** Catecismo de la Iglesia Católica, nn. 328–336: https://press.vatican.va/archive/catechism_sp/p1s2c1p5_sp.html. Directorio sobre la piedad popular y la liturgia, n. 215: https://press.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20020513_vers-direttorio_en.html. RV1909: Ap 12 https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/Apocalipsis/12; Dn 10 https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/Daniel/10; Lc 1 https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/Lucas/1; Hb 1 https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/Hebreos/1; Sal 91 https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/Salmos/91; Jn 1 https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/Juan/1. Biblia CEE para Tobías: Tb 5 https://www.bibliacomapocrifos.com/es/biblia-cee/tb/5/ y Tb 12 https://www.widercanon.com/biblia-cee/tb/12/15/.
 
 No se modificaron JSON, servicios ni contenido visible de `main`. La ficha es inline; la revisión se limita a cotejo documental. Derechos y licencias se reservan para la revisión global y no bloquean esta preparación.
+
+
+## Santos Cosme y Damián — 9/9 propuestas preparadas (30-12-2026)
+
+**Ficha revisada:** `data/santos-cosme-y-damian.json`, SHA `75cbceb8e2ba1dd1d8c677061277adfe5dd75363`. La ficha presenta nueve jornadas inline y se conservaron literalmente las nueve intenciones originales. No se identificó un corpus de escritos propios atribuibles con seguridad a Cosme y Damián; por tanto, no se inventaron citas ni se les atribuyeron fórmulas devocionales posteriores.
+
+### Propuestas de lectura y atribución
+
+| Día | Cita breve | Autoría correcta | Localización y edición |
+|---:|---|---|---|
+| 1 | «Y llegándose, vendó sus heridas» | Narrador del Evangelio según san Lucas | Lc 10,34 — RV1909 |
+| 2 | «á cada uno le es dada manifestación del Espíritu para provecho» | San Pablo | 1 Co 12,7 — RV1909 |
+| 3 | «de gracia recibisteis, dad de gracia» | Jesús, en el envío de los Doce | Mt 10,8 — RV1909 |
+| 4 | «Llorad con los que lloran» | San Pablo | Rm 12,15 — RV1909 |
+| 5 | «Cercano está Jehová á los quebrantados de corazón» | Salmista | Sal 34,18 — RV1909 |
+| 6 | «Honra al médico por los servicios que presta, que también a él lo creó el Señor» | Ben Sirá | Eclo 38,1 — Biblia CEE 2011 |
+| 7 | «vuestro trabajo en el Señor no es vano» | San Pablo | 1 Co 15,58 — RV1909 |
+| 8 | «En esto conocerán todos que sois mis discípulos, si tuviereis amor los unos con los otros» | Jesús, según Juan | Jn 13,35 — RV1909 |
+| 9 | «Las almas de los justos están en las manos de Dios» | Autor sapiencial anónimo | Sab 3,1 — leccionario español USCCB para la memoria |
+
+La selección incluye Eclesiástico 38,1, texto especialmente pertinente porque reconoce el valor del médico y su oficio; el contexto inmediato (Eclo 38,1-15) también recomienda recurrir al médico. Sabiduría 3,1 forma parte de la lectura litúrgica propuesta para su memoria. No se presenta como promesa de curación física: habla de la esperanza de los justos ante la muerte.
+
+### Contexto histórico y cautelas
+
+- La memoria litúrgica los reconoce como mártires; fuentes de historia antigua sitúan la expansión de su culto ya en los siglos V-VI. Los relatos hagiográficos no son uniformes: existen tradiciones diferentes sobre origen, lugar y circunstancias del martirio. Los detalles extraordinarios de sus pasiones no deben exponerse como datos históricos comprobados.
+- La tradición los recuerda como médicos anárgiros, es decir, que no cobraban por sus servicios. Se presenta como tradición hagiográfica, no como dato biográfico probado en todos sus detalles.
+- Mt 10,8 pertenece al envío misionero de los Doce. La gratuidad inspira generosidad, pero no autoriza a exigir trabajo sanitario gratuito, desconocer salarios justos ni explotar a profesionales de la salud.
+- Eclo 38 valora el conocimiento médico y recomienda acudir al médico; la oración no sustituye diagnóstico, tratamiento ni atención profesional.
+- La perseverancia de 1 Co 15,58 no debe usarse para normalizar agotamiento: descansar, pedir ayuda y proteger la propia salud también son responsabilidades.
+- La esperanza de Sab 3 no promete que todo enfermo se recuperará ni que la fe evite el sufrimiento.
+
+### Duplicados y estado
+
+Se completaron las nueve filas vacías existentes del CSV. No hay duplicados literales normalizados internos ni frente a las 322 citas no vacías anteriores. La revisión semántica transversal sigue pendiente. Las nueve filas quedan en `PROPUESTA_PREPARADA`, no aprobadas. Derechos de las traducciones contemporáneas CEE/USCCB pendientes de verificación global; no bloquean la preparación documental.
+
+**Fuentes:** Vaticano, Estado de la Ciudad del Vaticano, “September 26: Saints Cosmas and Damian, Martyrs”: https://www.vaticanstate.va/en/component/content/article/september-26-saints-cosmas-and-damian-martyrs.html. Enciclopedia del cristianismo antiguo, entrada “Cosmas and Damian, Saints”: https://ccdl.claremont.edu/digital/api/collection/cce/id/533/download. USCCB, memoria opcional y lecturas en español: https://bible.usccb.org/es/bible/lecturas/0926-memoria.cfm. Eclo 38,1, Biblia CEE 2011: https://apps.idteologia.org/index.php?book=70&chapter=38&db=cee.db&r=sagradaEscritura. RV1909: Lc 10 https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/Lucas/10; 1 Co 12 https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/1_Corintios/12; Mt 10 https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/Mateo/10; Rm 12 https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/Romanos/12; Sal 34 https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/Salmos/34; 1 Co 15 https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/1_Corintios/15; Jn 13 https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/Juan/13.
+
+**Alcance técnico:** no se modificaron JSON, servicios ni contenido visible de `main`; la ficha es inline. El trabajo se limita al cotejo y registro documental.
