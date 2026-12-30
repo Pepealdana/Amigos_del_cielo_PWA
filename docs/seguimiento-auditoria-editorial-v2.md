@@ -18,11 +18,11 @@
 | Indicador | Estado |
 |---|---:|
 | Novenas en el universo de auditoría | 119 |
-| Novenas con propuestas preparadas | 12 |
-| Novenas restantes | 107 |
+| Novenas con propuestas preparadas | 13 |
+| Novenas restantes | 106 |
 | Jornadas previstas | 1.071 |
-| Jornadas con propuestas preparadas | 108 |
-| Avance de novenas | 10,08 % |
+| Jornadas con propuestas preparadas | 117 |
+| Avance de novenas | 10,92 % |
 | Aprobaciones editoriales v2 | 0 |
 | Bloques completados | 2 |
 
@@ -90,3 +90,10 @@ Se completaron 9/9 jornadas en estado `PROPUESTA_PREPARADA`. Se utilizó una car
 Se completaron 9/9 jornadas en estado `PROPUESTA_PREPARADA`. Se priorizó el mensaje de Juan Pablo II a los Camilos del 15-05-2000, que documenta la conversión de 1575, el hospital San Giacomo, las Reglas de 1584 y el servicio con competencia y humanidad. Se incluyó una cita de las Reglas transmitida por el Papa, distinguiéndola de la formulación pontificia. El cotejo frente a las 99 propuestas anteriores no detectó duplicados literales. Pendientes edición crítica de las Reglas, derechos de traducciones modernas y cotejo literal RVR1909. No se modificaron JSON, servicios ni `main`.
 
 **Corrección de secuencia:** el catálogo `data/novenas.json` sitúa después de San Pedro Claver a San Camilo de Lelis y luego a San Carlo Acutis. La referencia anterior a Santo Domingo de Guzmán no corresponde al orden de este catálogo; no se abrió esa novena.
+
+
+### Actualización de avance — San Carlo Acutis
+
+Se completaron 9/9 jornadas en estado `PROPUESTA_PREPARADA`. Se priorizaron la biografía del Dicasterio para las Causas de los Santos, la homilía de canonización de León XIV (7-09-2025) y el mensaje de Francisco para la XXXIX Jornada Mundial de la Juventud (2024). Se emplean dos citas breves atribuidas a Carlo y transmitidas por documentos pontificios; las demás son citas bíblicas. El cotejo frente a las 108 propuestas anteriores no detectó duplicados literales. Pendientes cotejo literal RVR1909 —especialmente Dt 15,11— y revisión de derechos de traducciones castellanas modernas. No se modificaron JSON, servicios ni `main`.
+
+Según `data/novenas.json`, la siguiente novena es San Cayetano.
