@@ -603,3 +603,21 @@ El universo acordado se mantiene: 121 novenas totales, dos excepciones no editab
 PR #243 continúa abierto y en borrador; no fusionar sin autorización expresa. No se modificaron JSON, servicios ni `main`.
 
 Identificadores del corte Santiago: CSV SHA `9dcac47d0963d75d7fe25b709137895759d04a8e`; commit de preparación del CSV `269edfcdc44cae2992223c2a54ab4aab605184fe`; ficha JSON sin cambios SHA `1b7b6335225204957cd9232ba9adf80254722c82`; catálogo sin cambios SHA `3479f70ed8689a23f594a29cd0ae7cd0471b5694`.
+
+## Actualización de continuidad — San Juan Diego (30-12-2026)
+
+**Orden validado:** `data/novenas.json` contiene 120 entradas; Santiago Apóstol ocupa la posición 63 y San Juan Diego la posición 64. La siguiente ficha es `san-juan-diego`, archivo `data/san-juan-diego.json`.
+
+**Fuentes inspeccionadas:** ficha San Juan Diego SHA `e831cf6de482daa98b682365cc968e43c06bd389`; servicio genérico de acompañamiento SHA `6e9215f236598ec4ae3093c8866e0db67dff6d64`. La ficha usa `content.mode: inline`; no se encontró una sustitución específica del servicio para este santo.
+
+**Cotejo documental:** se completaron las nueve filas reservadas en `docs/registro-cotejo-novenas-v2.csv` como `PROPUESTA_PREPARADA`. No se marcó ninguna como aprobada ni implementada. La selección combina Biblia RVR1909, dos fragmentos breves de la catequesis de Francisco del 23-08-2023 y un fragmento del Nican Mopohua. Este último se atribuye a Juan Diego solo como diálogo que el relato pone en su boca; el Nican Mopohua se atribuye tradicionalmente a Antonio Valeriano y la traducción castellana consultada es de Mario Rojas Sánchez. Los derechos de esta traducción quedan pendientes de verificación.
+
+**Hallazgo de fidelidad:** el campo `quote` de la ficha actual contiene «Te doy gracias, Padre, Señor del cielo y de la tierra» para Mt 11,25, pero esa redacción no coincide con RVR1909. Si se fija esa edición, la forma literal es «Te alabo, Padre, Señor del cielo y de la tierra». No modificar el JSON durante esta fase documental.
+
+**Duplicados:** las nueve citas propuestas no presentan duplicados literales internos ni coincidencias literales con las 556 citas anteriores. Este resultado no sustituye el análisis semántico. Dos candidatas iniciales (Hch 10,34 y Mt 5,16) se descartaron al detectar que sus fragmentos exactos ya estaban registrados; se reemplazaron por Sant 2,9 y 2 Co 5,20.
+
+**Conteo tras preparar San Juan Diego:** 63/119 novenas preparadas (567/1.071 jornadas); 565 citas textuales registradas; cero grupos de duplicados literales exactos; cero aprobaciones editoriales definitivas. Restan 56 novenas y 504 jornadas. Siguiente novena según el orden del catálogo: verificar San José Sánchez del Río en `data/novenas.json` antes del siguiente lote.
+
+**Alcance del cambio:** solo se actualizó el CSV y este documento de continuidad. No se modificaron JSON, servicios, catálogo ni `main`. PR #243 debe permanecer abierto y en Draft; no fusionar sin autorización expresa.
+
+**CSV actualizado:** blob SHA `bc4913ea4d8a978f59c373f772e239089a42e78c`; commit de actualización `258216b80ca48c124b671eee2b114c259f9b15f7`.
