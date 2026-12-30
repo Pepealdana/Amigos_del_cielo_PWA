@@ -367,3 +367,6 @@ Cautelas: el día 1 contiene una fórmula de disponibilidad que Javier propone a
 No se detectaron duplicados literales normalizados internos ni frente a las 459 jornadas previamente preparadas. El cotejo semántico transversal queda pendiente. Las nueve filas permanecen en PROPUESTA_PREPARADA, no aprobadas. No se modificaron JSON, servicios ni main.
 
 Conteo CSV verificado: 52/119 novenas preparadas (468/1.071 jornadas; 43,70 %), cero aprobaciones editoriales definitivas. Restan 67 novenas / 603 jornadas. Última preparada: San Francisco Javier (san-francisco-javier). Siguiente según el catálogo: San Luis Gonzaga (san-luis-gonzaga). PR #243 continúa abierto y en borrador; no fusionar sin autorización expresa.
+
+
+Identificadores del corte San Francisco Javier: CSV SHA `9362a8488e6e863805489f9dfd9daf9c0a9c25ac`; ficha JSON sin cambios SHA `d9a45ba350dac380f75a8ea36f7443a078e684b9`; PR #243 head tras la corrección de intenciones `abee8ed178f23d75630ccc70942416da0a89ce2e`.
