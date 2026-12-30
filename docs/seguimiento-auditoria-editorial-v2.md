@@ -199,3 +199,10 @@ Cierre transversal del bloque 6 (Santa Rita, Santa Rosa, Santa Teresa de Ávila 
 9/9 propuestas preparadas, conservando las nueve intenciones originales. Importante: esta es la novena de la santa, distinta de la Novena de la Divina Misericordia, que sigue siendo excepción no editable. Las citas visibles son bíblicas RVR1909; no se atribuyen a Faustina. El *Diario* se usa como fuente primaria contextual (nn. 1107, 1242, 1577–1578, 1588 y 1693), sin copiar traducciones modernas. Fuentes eclesiales: biografía oficial de la Santa Sede, homilía de canonización y decreto de 2020. Cotejo frente a 225 jornadas: sin duplicados literales exactos. No se modificaron JSON, servicios ni main.
 
 Universo: 121 novenas totales, 2 excepciones (Navidad y Divina Misericordia), 119 auditables = 1.071 jornadas. Avance CSV: 26/119 (234/1.071; 21.85 %), cero aprobaciones. Bloque 7: 3/4. Siguiente: Santa Filomena.
+
+
+### Santa Filomena y cierre del bloque 7
+
+9/9 propuestas preparadas. Se mantiene la distinción histórica entre el hallazgo de restos en 1802 y el culto posterior, frente a la identificación de Filomena y su biografía detallada, que no están históricamente demostradas. Las nueve citas son bíblicas RVR1909. Cotejo transversal bloque 7 (Santa Catalina, Santa Eduviges, Santa Faustina, Santa Filomena): 36 jornadas entre sí y frente a 234 anteriores, sin duplicados literales exactos. Se registra discrepancia de fecha: JSON 11 de agosto, Vatican News 13 de agosto; revisar metadatos en fase posterior. Sin cambios a JSON, servicios o main.
+
+Universo oficial: 121 totales, 2 excepciones, 119 auditables = 1.071 jornadas. Avance CSV 27/119 (243/1.071; 22.69 %), cero aprobaciones. Bloque 7: 4/4. Siguiente: Santa Gemma Galgani.
