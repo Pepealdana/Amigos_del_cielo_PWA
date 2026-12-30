@@ -167,3 +167,10 @@ El registro queda en 16/119 novenas (144/1.071 jornadas; 13,45 %), con cero apro
 Se completaron nueve jornadas conservando temas e intenciones originales. Se priorizaron escritos identificables en escriva.org: `Camino`, `Forja`, `Surco` y `Cartas I`; la homilía de canonización de Juan Pablo II se usó para contextualizar la frase sobre la cruz. La jornada 2 utiliza una síntesis editorial expresamente identificada como no textual, para no fabricar una cita. El cotejo frente a las 144 jornadas anteriores no detectó duplicados literales. Pendiente verificar permisos de reproducción de obras modernas y derechos de traducciones. Las nueve filas están en `PROPUESTA_PREPARADA`, no aprobadas. No se modificaron JSON, servicios ni `main`.
 
 El registro queda en 17/119 novenas (153/1.071 jornadas; 14,29 %), con cero aprobaciones editoriales v2. Según `data/novenas.json`, la siguiente novena es San Judas Tadeo. El catálogo contiene 120 entradas, aunque el alcance editorial acordado sigue siendo 119; la entrada excluida debe identificarse antes del cierre de la matriz.
+
+
+## San Judas Tadeo — propuestas preparadas (30 de diciembre de 2026)
+
+Se completaron nueve jornadas conservando los temas e intenciones originales. La fuente principal fue la audiencia general de Benedicto XVI del 11-10-2006. Se distingue la evidencia neotestamentaria de las tradiciones posteriores sobre predicación y martirio; la atribución de la Carta de Judas al apóstol no se presenta como certeza. La devoción por causas difíciles se identifica como desarrollo de la piedad popular. El cotejo frente a las 153 jornadas anteriores no detectó duplicados literales. Pendiente cotejo literal RVR1909. Las nueve filas están en `PROPUESTA_PREPARADA`, no aprobadas. No se modificaron JSON, servicios ni `main`.
+
+El registro queda en 18/119 novenas (162/1.071 jornadas; 15,13 %), con cero aprobaciones editoriales v2. Según `data/novenas.json`, la siguiente novena es San Pier Giorgio Frassati. El catálogo contiene 120 entradas, aunque el alcance editorial acordado sigue siendo 119; la entrada excluida debe identificarse antes del cierre de la matriz.
