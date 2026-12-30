@@ -262,4 +262,4 @@ Las nueve propuestas aprovechan escritos propios; no se usaron atribuciones dudo
 
 No se modificaron JSON, servicios ni contenido visible de `main`. Las nueve filas quedan en `PROPUESTA_PREPARADA`, no aprobadas.
 
-**Avance CSV verificado:** 31/119 novenas preparadas (279/1.071 jornadas; **26.05 %**), cero aprobaciones editoriales v2. Restan 88 novenas (792 jornadas) por preparar. Próxima novena según el orden de `data/novenas.json`: pendiente de confirmar tras este registro, siguiendo el catálogo de `main`.
+**Avance CSV verificado:** 31/119 novenas preparadas (279/1.071 jornadas; **26.05 %**), cero aprobaciones editoriales v2. Restan 88 novenas (792 jornadas) por preparar. Próxima novena según el orden de `data/novenas.json` en `main`: **Beata Clara Fey**.
