@@ -19,10 +19,10 @@
 |---|---:|
 | Novenas en el universo de auditoría | 119 |
 | Novenas con propuestas preparadas | 4 |
-| Novenas restantes | 115 |
+| Novenas restantes | 114 |
 | Jornadas previstas | 1.071 |
-| Jornadas con propuestas preparadas | 36 |
-| Avance de novenas | 3,36 % |
+| Jornadas con propuestas preparadas | 45 |
+| Avance de novenas | 4,20 % |
 | Aprobaciones editoriales v2 | 0 |
 | Bloques completados | 1 |
 
@@ -36,18 +36,22 @@ El porcentaje mide propuestas documentadas, no textos aprobados ni implementados
 | 1 | San Antonio de Padua | 9/9 | Preparada | Realizado; repetición D1/D5 corregida | Pendiente |
 | 1 | San Agustín de Hipona | 9/9 | Preparada | Realizado; atribución D5 corregida y pendientes documentados | Pendiente |
 | 1 | San Benito Abad | 9/9 | Preparada | Realizado; repetición D1/D2 corregida y pendientes documentados | Pendiente |
-| 2 | San Francisco de Asís | 0/9 | Pendiente | Se hará al terminar esta novena | Pendiente |
+| 2 | San Francisco de Asís | 9/9 | Preparada | Realizado; sin citas literales repetidas frente a las 36 anteriores | Pendiente |
 | 2 | San Ignacio de Loyola | 0/9 | Pendiente | Se hará al terminar esta novena | Pendiente |
 | 2 | San Juan Bautista | 0/9 | Pendiente | Se hará al terminar esta novena | Pendiente |
 | 2 | San Juan Bosco | 0/9 | Pendiente | Se hará al terminar esta novena | Pendiente |
 
-## Próximo bloque: cuatro novenas
+## Próximas novenas del bloque 2
 
-1. **San Francisco de Asís** — revisar especialmente sus escritos auténticos, *Cántico de las criaturas*, admoniciones, cartas y fuentes biográficas franciscanas.
-2. **San Ignacio de Loyola** — priorizar *Ejercicios espirituales*, *Autobiografía*, cartas y documentos de la Compañía de Jesús.
+1. **San Ignacio de Loyola** — priorizar *Ejercicios espirituales*, *Autobiografía*, cartas y documentos de la Compañía de Jesús.
 3. **San Juan Bautista** — priorizar los Evangelios, fuentes bíblicas y tradición litúrgica; no atribuirle escritos que no se conservan.
 4. **San Juan Bosco** — revisar escritos, cartas, memorias y fuentes salesianas fiables; distinguir textos propios de frases populares atribuidas sin fuente.
 
 ## Regla para avanzar
 
 Al cerrar cada novena: (1) completar nueve jornadas; (2) comparar citas y temas con las novenas ya preparadas; (3) corregir repeticiones y atribuciones; (4) registrar hallazgos y estado; (5) solo entonces pasar a la siguiente novena. Al cerrar las cuatro del bloque, actualizar el resumen de avance.
+
+
+### Actualización de avance — San Francisco de Asís
+
+Se completaron 9/9 jornadas en estado `PROPUESTA_PREPARADA`. Las citas se basan en Lucas 12,34; el *Testamento*; la *Regla bulada*; las *Admoniciones*; el *Testamento de Siena*; el *Cántico del Hermano Sol* y la *Oración ante el Crucifijo de San Damián*. Se realizó cotejo literal frente a las 36 propuestas del primer grupo: no se detectaron citas repetidas. Las traducciones castellanas de escritos franciscanos y sus derechos/licencias siguen pendientes de identificación; la cita bíblica RVR1909 requiere cotejo final. No se modificaron JSON, servicios ni `main`.
