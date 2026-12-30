@@ -18,7 +18,7 @@
 | Indicador | Estado |
 |---|---:|
 | Novenas en el universo de auditoría | 119 |
-| Novenas con propuestas preparadas | 4 |
+| Novenas con propuestas preparadas | 5 |
 | Novenas restantes | 114 |
 | Jornadas previstas | 1.071 |
 | Jornadas con propuestas preparadas | 45 |
