@@ -2002,3 +2002,57 @@ Las nueve propuestas se compararon mediante normalización literal frente a las 
 El texto original italiano de 1859/1878 es de dominio público. La transcripción y la edición digital contemporáneas, las notas de Aldo Giraudo y las traducciones modernas pueden tener derechos propios. Las traducciones al español de esta propuesta se marcan como editoriales provisionales desde el italiano y requieren revisión lingüística y filológica antes de publicación. Esta preparación documental no equivale a autorización para reproducir una edición moderna.
 
 No se modificaron JSON, servicios ni contenido visible de `main`. Las nueve filas permanecen en `PROPUESTA_PREPARADA`, pendientes de aprobación editorial.
+
+
+## San Juan Pablo II — 9 jornadas preparadas (30-12-2026)
+
+### Criterio de selección
+
+Se priorizaron textos escritos por el propio Juan Pablo II, en documentos oficiales de la Santa Sede, para cubrir las nueve intenciones originales sin depender exclusivamente de frases populares. La selección recorre su comienzo de pontificado, vocación cristiana, espiritualidad mariana, juventud, familia, misericordia, sufrimiento, misión y dignidad humana.
+
+### Propuestas de lectura — nueve jornadas
+
+| Día | Cita breve | Documento | Localización |
+|---:|---|---|---|
+| 1 | «¡No tengáis miedo!» | Homilía en el comienzo de su pontificado | 22-10-1978, §5 |
+| 2 | «El amor es por tanto la vocación fundamental e innata de todo ser humano» | *Familiaris consortio* | 22-11-1981, §11 |
+| 3 | «Estas dos palabras expresan la pertenencia total a Jesús por medio de María» | Carta a la familia monfortana | 13-01-2004; explicación de Totus Tuus |
+| 4 | «el don de la juventud» | Mensaje para la XVI Jornada Mundial de la Juventud | 15-02-2001, §1 |
+| 5 | «La familia es el camino de la Iglesia» | *Gratissimam sane*, Carta a las familias | 02-02-1994, §2 |
+| 6 | «el perdón no anula las objetivas exigencias de la justicia» | *Dives in misericordia* | 30-11-1980, §14 |
+| 7 | «un singular desafío a la comunión y la solidaridad» | *Salvifici doloris* | 11-02-1984, §8 |
+| 8 | «¡La fe se fortalece dándola!» | *Redemptoris missio* | 07-12-1990, §2 |
+| 9 | «el hombre es el camino primero y fundamental de la Iglesia» | *Redemptor hominis* | 04-03-1979, §14 |
+
+### Fuentes principales
+
+- Juan Pablo II, **Homilía en el comienzo de su pontificado**, 22-10-1978: https://www.vatican.va/content/john-paul-ii/es/homilies/1978/documents/hf_jp-ii_hom_19781022_inizio-pontificato.html
+- Juan Pablo II, **Familiaris consortio**, 22-11-1981: https://www.vatican.va/content/john-paul-ii/es/apost_exhortations/documents/hf_jp-ii_exh_19811122_familiaris-consortio.html
+- Juan Pablo II, **Carta a la familia monfortana**, 13-01-2004: https://www.vatican.va/content/john-paul-ii/es/letters/2004/documents/hf_jp-ii_let_20040113_famiglie-monfortane.html
+- Juan Pablo II, **Mensaje para la XVI Jornada Mundial de la Juventud**, 15-02-2001: https://www.vatican.va/content/john-paul-ii/es/messages/youth/documents/hf_jp-ii_mes_20010215_xvi-world-youth-day.html
+- Juan Pablo II, **Gratissimam sane — Carta a las familias**, 02-02-1994: https://www.vatican.va/content/john-paul-ii/es/letters/1994/documents/hf_jp-ii_let_02021994_families.html
+- Juan Pablo II, **Dives in misericordia**, 30-11-1980: https://www.vatican.va/content/john-paul-ii/es/encyclicals/documents/hf_jp-ii_enc_30111980_dives-in-misericordia.html
+- Juan Pablo II, **Salvifici doloris**, 11-02-1984: https://www.vatican.va/content/john-paul-ii/es/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html
+- Juan Pablo II, **Redemptoris missio**, 07-12-1990: https://www.vatican.va/content/john-paul-ii/es/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html
+- Juan Pablo II, **Redemptor hominis**, 04-03-1979: https://www.vatican.va/content/john-paul-ii/es/encyclicals/documents/hf_jp-ii_enc_04031979_redemptor-hominis.html
+- Como referencia complementaria de esperanza y perseverancia: Juan Pablo II, **Novo millennio ineunte**, 06-01-2001: https://www.vatican.va/content/john-paul-ii/es/apost_letters/2001/documents/hf_jp-ii_apl_20010106_novo-millennio-ineunte.html
+
+### Cautelas de interpretación
+
+- «No tengáis miedo» no minimiza riesgos reales ni pide permanecer en situaciones peligrosas.
+- La vocación al amor se aplica a toda persona y a la diversidad de estados de vida; no se reduce a matrimonio o sacerdocio.
+- El día 3 cita una explicación de Juan Pablo II sobre el lema Totus Tuus. El Papa reconoce que la fórmula y la espiritualidad se inspiran en san Luis María Grignion de Montfort; la frase seleccionada es del Papa, no de Montfort.
+- La referencia a los jóvenes no los idealiza ni elimina la necesidad de escucha, protección y participación real.
+- La familia como camino de la Iglesia no idealiza todos los hogares ni justifica violencia intrafamiliar.
+- El perdón no anula justicia, reparación ni protección de las víctimas.
+- La reflexión sobre el sufrimiento no romantiza el dolor ni sustituye la atención médica y psicológica.
+- La misión no justifica coerción, manipulación o presión religiosa; debe respetar la libertad de conciencia.
+- La dignidad humana se entiende en el contexto cristológico de la Encarnación y Redención de *Redemptor hominis*.
+
+### Duplicados, derechos y alcance
+
+Las nueve citas se compararon mediante normalización literal frente a las 387 propuestas anteriores y entre sí. No se detectaron duplicados literales. La revisión semántica transversal queda pendiente.
+
+Los documentos pontificios se consultaron en sus versiones oficiales en español de la Santa Sede. Se usan fragmentos breves con atribución, fecha, sección y URL. Verificar las condiciones de reutilización digital en la auditoría global; no reproducir documentos completos.
+
+No se modificaron JSON, servicios ni contenido visible de `main`. Las nueve filas permanecen en `PROPUESTA_PREPARADA`, pendientes de aprobación editorial.
