@@ -46,7 +46,7 @@ Usar únicamente los títulos indicados por el usuario: «Lectura y reflexión d
 
 - Navidad / Novena de Aguinaldos y Divina Misericordia: quedan fuera de esta normalización; preservar su estructura y textos.
 - Santo Niño de Atocha: forma parte del universo estándar de 119 y se coteja en igualdad de condiciones con las demás novenas.
-- Universo de trabajo declarado: 119 novenas × 9 jornadas = 1.071 jornadas. **Hay una discrepancia pendiente de conciliación:** el CSV de inventario consultado en `main` contiene 121 fichas; al excluir Navidad, Divina Misericordia y Santo Niño de Atocha quedan 118 fichas identificadas, no 119. El registro incluye nueve filas provisionales `INVENTARIO_PENDIENTE`; no representan una novena real ni pueden auditarse hasta identificar la ficha faltante. No inventar el nombre ni contarla como revisada.
+- Universo de trabajo declarado: 119 novenas × 9 jornadas = 1.071 jornadas. El inventario contiene 121 fichas: 119 novenas estándar más Navidad/Aguinaldos y Divina Misericordia. Santo Niño de Atocha está incluido entre las 119; no es una ficha adicional ni una exclusión.
 
 ## 4. Estados permitidos
 
