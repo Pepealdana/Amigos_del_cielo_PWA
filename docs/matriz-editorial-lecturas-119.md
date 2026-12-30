@@ -1422,3 +1422,140 @@ El banco identifica el *Epistolario* y una edición bilingüe BAC, pero no conti
 | 9 | Compartir la fe | Compartir la fe | Por la intención particular con la que realizo esta novena. | Pendiente de auditoría |
 
 **Balance del bloque:** 8/119 novenas adicionales y 72/1.071 jornadas adicionales inspeccionadas estructuralmente. El avance acumulado queda en **64/119 novenas (576/1.071 jornadas)**; restan **55 novenas (495 jornadas)**. No se aprueba ninguna lectura ni se modifica contenido visible de la aplicación. Sigue pendiente inspeccionar el texto dinámico efectivamente renderizado por `acompanamientoEspiritualService.js` para cada jornada y cotejar autoría, traducción, edición, derechos y correspondencia temática.
+
+
+### Bloque 8 — ocho novenas (72 jornadas): cotejo estructural
+
+**Archivos inspeccionados en `main`:** `san-john-henry-newman.json`, `san-juan-maria-vianney.json`, `san-nicolas-de-tolentino.json`, `beata-clara-fey.json`, `beata-chiara-luce-badano.json`, `beato-michael-mcgivney.json`, `beato-padre-marianito.json`, `beato-ceferino-namuncura.json`.
+
+**Resultado común:** ninguna de las ocho fichas incluye `days[].bible` con referencia y texto diario completo. Las preguntas de reflexión son orientadoras y no sustituyen una lectura. Se inspeccionaron las nueve jornadas de cada ficha; quedan en **Pendiente de auditoría** hasta cotejar el contenido dinámico, fuentes, derechos y correspondencia temática. Se señalan además incoherencias internas cuando las intenciones y reflexiones no corresponden a los títulos.
+
+#### San John Henry Newman
+
+El banco de escritos identifica sermones, ensayos y cartas, pero no incorpora fragmentos diarios. El estado es candidato y exige bibliografía específica. Las fuentes oficiales registran su condición de doctor de la Iglesia y su incorporación al Calendario Romano General; revisar el decreto y su fecha con atención, y cotejar la cronología de su proclamación como doctor. Para los temas de conciencia, verdad y relación fe-razón, priorizar textos de Newman con referencia exacta, sin convertir paráfrasis en citas.
+
+| Día | Tema | Título | Intención | Estado |
+|---:|---|---|---|---|
+| 1 | Buscar la verdad con sinceridad | Buscar la verdad con sinceridad | Por quienes buscan a Dios y desean comprender el sentido de su vida. | Pendiente de auditoría |
+| 2 | Escuchar la conciencia | Escuchar la conciencia | Por quienes atraviesan procesos de conversión y necesitan fortaleza. | Pendiente de auditoría |
+| 3 | Dar pasos de conversión | Dar pasos de conversión | Por estudiantes, docentes y personas que buscan la verdad. | Pendiente de auditoría |
+| 4 | Caminar a la luz de Dios | Caminar a la luz de Dios | Por quienes ponen sus capacidades al servicio de los demás. | Pendiente de auditoría |
+| 5 | Unir fe y razón | Unir fe y razón | Por quienes necesitan ordenar su vida y encontrar paz interior. | Pendiente de auditoría |
+| 6 | Buscar la comunión | Buscar la comunión | Por quienes viven dificultades y necesitan humildad para pedir ayuda. | Pendiente de auditoría |
+| 7 | Discernir la vocación | Discernir la vocación | Por enfermos, pobres y personas que necesitan acompañamiento. | Pendiente de auditoría |
+| 8 | Vivir con esperanza | Vivir con esperanza | Por quienes perseveran en una vocación o servicio difícil. | Pendiente de auditoría |
+| 9 | Permanecer fiel | Permanecer fiel | Por la intención particular con la que realizo esta novena. | Pendiente de auditoría |
+
+#### San Juan María Vianney
+
+Las fuentes vaticanas y del Dicasterio para el Clero aportan biografía y contexto pastoral. No hay perfil ni fragmentos propios en el banco de escritos. La novena contiene nueve preguntas de reflexión repetidas en una plantilla temática que parece ajena a la intención concreta de cada día; además, las intenciones siguen una secuencia genérica y no guardan correspondencia clara con los títulos del Cura de Ars. Es un hallazgo editorial importante: requiere revisión específica de las 9 intenciones y reflexiones, sin asignar aún C hasta inspeccionar el texto dinámico y el resto del contenido.
+
+| Día | Tema | Título | Intención | Estado |
+|---:|---|---|---|---|
+| 1 | Una vocación entre dificultades | Una vocación entre dificultades | Por quienes buscan a Dios y desean comprender el sentido de su vida. | Pendiente de auditoría |
+| 2 | Perseverar en el llamado | Perseverar en el llamado | Por quienes atraviesan procesos de conversión y necesitan fortaleza. | Pendiente de auditoría |
+| 3 | Hacer de la oración el fundamento | Hacer de la oración el fundamento | Por estudiantes, docentes y personas que buscan la verdad. | Pendiente de auditoría |
+| 4 | Acoger la misericordia | Acoger la misericordia | Por quienes ponen sus capacidades al servicio de los demás. | Pendiente de auditoría |
+| 5 | Acompañar el sufrimiento | Acompañar el sufrimiento | Por quienes necesitan ordenar su vida y encontrar paz interior. | Pendiente de auditoría |
+| 6 | Servir sin buscar reconocimiento | Servir sin buscar reconocimiento | Por quienes viven dificultades y necesitan humildad para pedir ayuda. | Pendiente de auditoría |
+| 7 | Anunciar el Evangelio | Anunciar el Evangelio | Por enfermos, pobres y personas que necesitan acompañamiento. | Pendiente de auditoría |
+| 8 | Ser fiel en lo cotidiano | Ser fiel en lo cotidiano | Por quienes perseveran en una vocación o servicio difícil. | Pendiente de auditoría |
+| 9 | Orar por los sacerdotes | Orar por los sacerdotes | Por la intención particular con la que realizo esta novena. | Pendiente de auditoría |
+
+#### San Nicolás de Tolentino
+
+Solo se registra una fuente institucional de la Orden de San Agustín y no hay entrada de Nicolás de Tolentino en el banco. Las nueve intenciones y preguntas de reflexión repiten el patrón genérico de la ficha anterior y no se alinean de manera consistente con los temas (oración, caridad, enfermos, difuntos, comunidad). Requiere revisar la coherencia interna de cada jornada y ampliar fuentes históricas y litúrgicas. El tema de oración por difuntos exige fuente propia y no debe basarse únicamente en atribuciones devocionales.
+
+| Día | Tema | Título | Intención | Estado |
+|---:|---|---|---|---|
+| 1 | La oración y la vida interior | La oración y la vida interior | Por quienes buscan a Dios y desean comprender el sentido de su vida. | Pendiente de auditoría |
+| 2 | La caridad con los necesitados | La caridad con los necesitados | Por quienes atraviesan procesos de conversión y necesitan fortaleza. | Pendiente de auditoría |
+| 3 | Cuidar a los enfermos | Cuidar a los enfermos | Por estudiantes, docentes y personas que buscan la verdad. | Pendiente de auditoría |
+| 4 | La compasión | La compasión | Por quienes ponen sus capacidades al servicio de los demás. | Pendiente de auditoría |
+| 5 | La vida comunitaria | La vida comunitaria | Por quienes necesitan ordenar su vida y encontrar paz interior. | Pendiente de auditoría |
+| 6 | La fidelidad cotidiana | La fidelidad cotidiana | Por quienes viven dificultades y necesitan humildad para pedir ayuda. | Pendiente de auditoría |
+| 7 | Orar por los difuntos | Orar por los difuntos | Por enfermos, pobres y personas que necesitan acompañamiento. | Pendiente de auditoría |
+| 8 | Acompañar con esperanza | Acompañar con esperanza | Por quienes perseveran en una vocación o servicio difícil. | Pendiente de auditoría |
+| 9 | Unir oración y obras | Unir oración y obras | Por la intención particular con la que realizo esta novena. | Pendiente de auditoría |
+
+#### Beata Clara Fey
+
+El banco documenta un corpus considerable de Clara Fey: memorias, cartas, conferencias, meditaciones y escritos espirituales. Sin embargo, no hay fragmentos diarios cargados. Las referencias archivísticas y bibliográficas identifican materiales, pero no autorizan automáticamente su reproducción. Por la relación de la fundadora con las Hermanas del Niño Jesús Pobre, conviene cotejar las jornadas con documentos primarios y ediciones identificables; verificar también la expresión latina «Manete in me» y su contexto bíblico/doctrinal.
+
+| Día | Tema | Título | Intención | Estado |
+|---:|---|---|---|---|
+| 1 | Una mirada sensible ante la necesidad | Ver al que necesita ayuda | Por los niños y jóvenes que viven situaciones de pobreza, abandono o vulnerabilidad. | Pendiente de auditoría |
+| 2 | Educar para transformar | Acompañar el crecimiento de los demás | Por maestros, familias, educadores y estudiantes. | Pendiente de auditoría |
+| 3 | Conducir los niños a Jesús | Educar desde la fe | Por los niños y jóvenes que buscan sentido y orientación. | Pendiente de auditoría |
+| 4 | Manete in me | Permanecer en Jesús | Por quienes desean fortalecer su vida de oración. | Pendiente de auditoría |
+| 5 | La Eucaristía | Vivir unidos a Jesús | Por quienes desean profundizar su vida eucarística y de oración. | Pendiente de auditoría |
+| 6 | Todo por Jesús, por Jesús solo | Orientar cada tarea hacia Cristo | Por quienes desean vivir su fe con mayor coherencia en el trabajo, estudio y hogar. | Pendiente de auditoría |
+| 7 | Perseverar en la misión | Continuar cuando aparecen dificultades | Por quienes atraviesan dificultades y necesitan fuerza para continuar. | Pendiente de auditoría |
+| 8 | Ver a Jesús en los demás | Servir con respeto y dignidad | Por quienes viven en pobreza y por quienes trabajan para acompañarlos. | Pendiente de auditoría |
+| 9 | Una vida entregada a Jesús | Hacer de la vida una ofrenda | Por todas las intenciones presentadas durante esta novena y por la misión de las Hermanas del Niño Jesús Pobre. | Pendiente de auditoría |
+
+#### Beata Chiara Luce Badano
+
+Las fuentes oficiales de la Santa Sede y del Movimiento de los Focolares permiten documentar su vida y beatificación. No hay escritos propios en el banco. Las intenciones y reflexiones muestran correspondencia general con la espiritualidad de Chiara (Evangelio, unidad, enfermedad, alegría y entrega), pero las frases biográficas o testimonios deben rastrearse a testimonios identificados y no atribuirse directamente a ella sin fuente. La jornada sobre sufrimiento debe conservar un lenguaje pastoral prudente, sin sugerir que el dolor deba buscarse o que la enfermedad se cure por la fe.
+
+| Día | Tema | Título | Intención | Estado |
+|---:|---|---|---|---|
+| 1 | Descubrir a Dios en la vida cotidiana | Una fe que empieza a crecer | Por los niños y jóvenes que están descubriendo su fe. | Pendiente de auditoría |
+| 2 | Vivir el Evangelio | Pasar de conocer a vivir | Por quienes desean vivir su fe con mayor coherencia. | Pendiente de auditoría |
+| 3 | La unidad | Construir comunión con los demás | Por las familias, amistades y comunidades que necesitan recuperar la unidad. | Pendiente de auditoría |
+| 4 | Escuchar y amar | Dar Jesús con la vida | Por quienes se sienten solos y necesitan ser escuchados. | Pendiente de auditoría |
+| 5 | La enfermedad | Confiar en medio de la prueba | Por las personas enfermas, sus familias y quienes trabajan en su cuidado. | Pendiente de auditoría |
+| 6 | Ofrecer el sufrimiento | Unir la prueba a Cristo | Por quienes viven dolores físicos, emocionales o espirituales. | Pendiente de auditoría |
+| 7 | Alegría | La esperanza no depende de tener una vida fácil | Por quienes han perdido la esperanza y necesitan recuperar motivos para seguir adelante. | Pendiente de auditoría |
+| 8 | Vivir para los demás | Convertir la vida en un regalo | Por los jóvenes que desean descubrir su vocación y por quienes buscan servir a los demás. | Pendiente de auditoría |
+| 9 | Una vida iluminada por Cristo | Elegir el amor cada día | Por todas las intenciones presentadas durante esta novena, especialmente por los jóvenes, los enfermos y sus familias. | Pendiente de auditoría |
+
+#### Beato Michael McGivney
+
+Las fuentes oficiales de la Santa Sede, los Caballeros de Colón y la Arquidiócesis de Hartford contextualizan su sacerdocio y la fundación de los Caballeros de Colón. No hay perfil ni fragmentos propios en el banco. Las jornadas sobre ayuda mutua, familias y caridad son temáticamente coherentes con su obra; se debe distinguir documentación institucional de fuentes biográficas independientes y evitar atribuirle frases o intenciones que procedan de materiales conmemorativos posteriores.
+
+| Día | Tema | Título | Intención | Estado |
+|---:|---|---|---|---|
+| 1 | La vocación sacerdotal | Servir a Cristo en la comunidad | Por los sacerdotes y por quienes están discerniendo su vocación. | Pendiente de auditoría |
+| 2 | La vida parroquial | Una fe cercana a las personas | Por nuestras parroquias, comunidades y grupos cristianos. | Pendiente de auditoría |
+| 3 | La caridad concreta | La fe que se convierte en ayuda | Por las personas que viven pobreza, necesidad o exclusión. | Pendiente de auditoría |
+| 4 | Las familias | Cuidar el hogar y sus necesidades | Por las familias que atraviesan enfermedad, dificultades económicas o duelo. | Pendiente de auditoría |
+| 5 | La ayuda mutua | No caminar solos | Por las comunidades que trabajan para que ninguna familia quede sola ante la dificultad. | Pendiente de auditoría |
+| 6 | Evangelización y servicio | Anunciar el Evangelio con obras | Por quienes anuncian el Evangelio mediante la palabra, el servicio y el testimonio. | Pendiente de auditoría |
+| 7 | Perseverar en la prueba | Fidelidad cuando llegan las dificultades | Por los enfermos, los cuidadores y quienes atraviesan pruebas prolongadas. | Pendiente de auditoría |
+| 8 | Laicos y comunidad | Colaborar para el bien común | Por los laicos que sirven en parroquias, movimientos, familias y obras de caridad. | Pendiente de auditoría |
+| 9 | Caridad y esperanza | Hacer del amor una forma de vida | Por todas las intenciones presentadas durante esta novena y por quienes necesitan experimentar el apoyo de una comunidad. | Pendiente de auditoría |
+
+#### Beato Padre Marianito
+
+Las fuentes pontificias y la Diócesis de Santa Rosa de Osos documentan su vida y beatificación. No hay entrada ni fragmentos propios en el banco. La novena incluye intenciones explícitas por Colombia y la reconciliación; cotejar con la biografía oficial y fuentes diocesanas. Evitar presentar relatos populares o favores atribuidos como hechos históricos comprobados. No se han identificado escritos personales concretos que permitan citas diarias.
+
+| Día | Tema | Título | Intención | Estado |
+|---:|---|---|---|---|
+| 1 | Encuentro con Dios | La oración como raíz de la vida | Por quienes desean recuperar o fortalecer su vida de oración. | Pendiente de auditoría |
+| 2 | Fidelidad sacerdotal | Servir donde Dios nos ha puesto | Por los sacerdotes que acompañan comunidades y por quienes disciernen su vocación. | Pendiente de auditoría |
+| 3 | Evangelización | Anunciar a Cristo con sencillez | Por los catequistas, evangelizadores, maestros y familias que transmiten la fe. | Pendiente de auditoría |
+| 4 | Cercanía con los necesitados | Ver a Cristo en quien necesita ayuda | Por los pobres, las personas solas y quienes carecen de apoyo. | Pendiente de auditoría |
+| 5 | Niños y formación | Educar en la fe y en el bien | Por los niños y jóvenes, sus familias y quienes los educan. | Pendiente de auditoría |
+| 6 | Austeridad y desprendimiento | Vivir con sencillez | Por quienes padecen carencias materiales y por quienes necesitan aprender a compartir. | Pendiente de auditoría |
+| 7 | Paz y reconciliación | Servir a la paz desde el perdón | Por Colombia y por todas las personas y comunidades que necesitan reconciliación. | Pendiente de auditoría |
+| 8 | Perseverancia en la dificultad | Permanecer fieles en tiempos difíciles | Por quienes atraviesan enfermedad, duelo, dificultades económicas o momentos de incertidumbre. | Pendiente de auditoría |
+| 9 | Entrega y esperanza | Entregar la vida a Dios | Por nuestra intención particular y por la gracia de vivir y morir unidos a Cristo. | Pendiente de auditoría |
+
+#### Beato Ceferino Namuncurá
+
+Las fuentes de la Santa Sede documentan la vida y beatificación de Ceferino. No hay entrada ni fragmentos propios en el banco. Las jornadas sobre educación, identidad indígena, vocación, Eucaristía y servicio requieren fuentes históricas y salesianas pertinentes; cuidar que la representación de los pueblos originarios no sea paternalista ni reduzca su identidad a un motivo devocional. Diferenciar los testimonios biográficos contemporáneos de las interpretaciones posteriores.
+
+| Día | Tema | Título | Intención | Estado |
+|---:|---|---|---|---|
+| 1 | Alegría y amistad con Jesús | Caminar con Cristo con alegría | Por los jóvenes que atraviesan tristeza, soledad o incertidumbre. | Pendiente de auditoría |
+| 2 | Estudio y formación | Prepararse para servir | Por los estudiantes y por quienes tienen dificultades para acceder a una educación adecuada. | Pendiente de auditoría |
+| 3 | Vocación | Descubrir para qué Dios nos llama | Por los jóvenes que disciernen su vocación y por quienes los acompañan. | Pendiente de auditoría |
+| 4 | Identidad y servicio | Servir sin olvidar nuestras raíces | Por los pueblos originarios y por quienes trabajan por su dignidad y desarrollo integral. | Pendiente de auditoría |
+| 5 | Eucaristía y vida espiritual | Encontrar a Cristo en la oración | Por quienes desean acercarse nuevamente a la vida sacramental y de oración. | Pendiente de auditoría |
+| 6 | Ayuda a los demás | Servir incluso en nuestras propias dificultades | Por los enfermos, sus familias y quienes los acompañan. | Pendiente de auditoría |
+| 7 | Perseverancia | Cumplir el deber con fidelidad | Por quienes están cansados de sus responsabilidades y necesitan renovar su esperanza. | Pendiente de auditoría |
+| 8 | Enfermedad y esperanza | Mantener la confianza en el sufrimiento | Por los enfermos y por quienes enfrentan enfermedades prolongadas o difíciles. | Pendiente de auditoría |
+| 9 | Entrega al servicio | Poner la vida al servicio de los demás | Por nuestra intención particular y por todos los jóvenes que desean construir una vida con sentido. | Pendiente de auditoría |
+
+**Balance del bloque:** 8 novenas y 72 jornadas adicionales inspeccionadas. El avance acumulado de esta matriz queda en **72/119 novenas (648/1.071 jornadas)**; restan **47 novenas (423 jornadas)**. Este avance es estructural: no significa que las lecturas estén aprobadas ni que las 9 jornadas tengan textos bíblicos propios. No se modifica contenido visible de la aplicación. La revisión de la selección dinámica de `acompanamientoEspiritualService.js` sigue siendo necesaria.
