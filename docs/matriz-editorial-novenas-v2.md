@@ -533,3 +533,46 @@ Se priorizaron cartas auténticas del *Epistolario* y documentos pontificios que
 - Las nueve filas del CSV están en `PROPUESTA_PREPARADA`, no aprobadas.
 
 **Fuentes consultadas:** [Juan Pablo II, homilía de canonización, 16-06-2002](https://www.vatican.va/content/john-paul-ii/es/homilies/2002/documents/hf_jp-ii_hom_20020616_padre-pio.html); [Fondazione Voce di Padre Pio, carta del 24-10-1913](https://www.padrepio.it/le-agonie-dello-spirito-di-padre-pio/); [Fondazione Voce di Padre Pio, cartas misioneras de 1921 y 1922](https://www.padrepio.it/the-missionary-spirit-of-padre-pio/); [Fondazione Voce di Padre Pio, historia de la correspondencia](https://www.padrepio.it/le-lettere-di-padre-pio/); [Juan Pablo II, homilía de beatificación, 2-05-1999](https://www.vatican.va/content/john-paul-ii/es/homilies/1999/documents/hf_jp-ii_hom_02051999_padre-pio.html).
+
+
+## San Pedro Claver — nueve propuestas preparadas (30 de diciembre de 2026)
+
+Se completaron nueve jornadas siguiendo los temas e intenciones de la ficha original: comienzos, llamada a servir, Cartagena, dignidad, servicio concreto, fe y acompañamiento, valentía ante la injusticia, perseverancia y legado.
+
+### Fuentes y selección de citas
+
+Se utilizó una carta auténtica de Pedro Claver a su superior, fechada el 31 de mayo de 1627, conservada en el *Epistolario* y citada en el Oficio de Lectura a partir de la edición castellana de Ángel Valtierra, S.I., *San Pedro Claver. El santo que libertó una raza* (Cartagena, 1964), pp. 140–141. El fragmento elegido describe la llegada con alimentos para atender a personas africanas recién desembarcadas. La transcripción se conoce por una fuente litúrgica secundaria; cotejar con ejemplar impreso antes de aprobarla.
+
+Las otras ocho citas proceden de la Escritura (RVR1909), identificadas como palabras de Jesús o de los autores bíblicos. No se presentan como palabras de Claver. Se evitó repetir el lema de la ficha general «Esclavo de los negros para siempre».
+
+| Día | Fuente | Localización |
+|---:|---|---|
+| 1 | Carta de Pedro Claver a su superior | 31-05-1627; *Epistolario*, ed. Ángel Valtierra, pp. 140–141 |
+| 2 | Evangelio según san Juan | Jn 7,17; RVR1909 |
+| 3 | Evangelio según san Mateo | Mt 25,35; RVR1909 |
+| 4 | Primera carta a los Corintios | 1 Cor 12,13; RVR1909 |
+| 5 | Primera carta de san Juan | 1 Jn 3,18; RVR1909 |
+| 6 | Carta a los Gálatas | Gál 3,28; RVR1909 |
+| 7 | Libro de los Proverbios | Prov 31,8; RVR1909 |
+| 8 | Carta a los Gálatas | Gál 6,2; RVR1909 |
+| 9 | Evangelio según san Mateo | Mt 9,13; RVR1909 |
+
+### Cotejo transversal y precisión histórica
+
+- Se cotejaron las nueve citas con las 90 propuestas anteriores. No se detectaron repeticiones literales.
+- Se evitó Hch 10,34 porque ya se había utilizado en San Martín de Porres; se eligió 1 Cor 12,13 para la jornada sobre dignidad e igualdad.
+- No se presenta a Claver como abolicionista moderno sin evidencia suficiente. Su servicio a personas esclavizadas fue real y significativo, pero se desarrolló dentro de una sociedad colonial esclavista; la novena debe reconocer tanto su atención a las víctimas como los límites y contradicciones históricas de su contexto.
+- Se evita describir la trata como un contexto neutral: fue una estructura de violencia, captura, venta y explotación de seres humanos.
+- Se reconoce a las personas africanas esclavizadas como sujetos de historia, dignidad y agencia, no solo como destinatarios pasivos de ayuda.
+- No se afirma que Claver haya logrado abolir ni transformar por sí solo el sistema esclavista. La valentía se vincula con la defensa actual de personas vulnerables y con acciones responsables contra la explotación.
+- La fecha de muerte se consigna como 1654; algunas fuentes difieren entre el 8 y el 9 de septiembre. La memoria litúrgica se celebra el 9 de septiembre.
+
+### Pendientes editoriales y de derechos
+
+- Cotejar el fragmento de la carta del 31-05-1627 con la edición impresa de Ángel Valtierra (1964), pp. 140–141; confirmar titularidad y permiso de reproducción de la traducción.
+- Las citas RVR1909 son de dominio público como traducción histórica; cotejar literalmente cada fragmento con un ejemplar fiable antes de aprobación.
+- La homilía de Francisco en Cartagena (10-09-2017) recuerda la labor de Pedro Claver, Alonso de Sandoval, Nicolás González y colaboradores cartageneros en favor del buen trato y la libertad; conviene mantener ese marco colectivo en futuras ampliaciones.
+- No modificar `data/san-pedro-claver.json`, `data/escritos.json`, servicios ni contenido visible de `main`.
+- Las nueve filas del CSV están en `PROPUESTA_PREPARADA`, no aprobadas.
+
+**Fuentes consultadas:** [Jesuits.org, San Pedro Claver](https://www.jesuits.org/es/stories/la-compania-de-jesus-celebra-la-fiesta-de-san-pedro-claver-sj/); [Vatican News, San Pedro Claver](https://www.vaticannews.va/es/iglesia/news/2020-09/memoria-san-pedro-claver.html); [Francisco, homilía en Cartagena, 10-09-2017](https://www.vatican.va/content/francesco/es/homilies/2017/documents/papa-francesco_20170910_omelia-viaggioapostolico-colombiacartagena.html); [Juan Pablo II, homilía en Cartagena, 6-07-1986](https://www.vatican.va/content/john-paul-ii/es/homilies/1986/documents/hf_jp-ii_hom_19860706_cartagena.html); [Oficio de Lectura, carta de 31-05-1627, edición Valtierra 1964](https://www.diocesisdearecibo.org/docs/documentos/calendario%20liturgico%20-%20pastoral%20-%20ordo%202016.pdf).
