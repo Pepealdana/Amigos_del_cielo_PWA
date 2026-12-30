@@ -18,11 +18,11 @@
 | Indicador | Estado |
 |---|---:|
 | Novenas en el universo de auditoría | 119 |
-| Novenas con propuestas preparadas | 9 |
-| Novenas restantes | 110 |
+| Novenas con propuestas preparadas | 10 |
+| Novenas restantes | 109 |
 | Jornadas previstas | 1.071 |
-| Jornadas con propuestas preparadas | 81 |
-| Avance de novenas | 7,56 % |
+| Jornadas con propuestas preparadas | 90 |
+| Avance de novenas | 8,40 % |
 | Aprobaciones editoriales v2 | 0 |
 | Bloques completados | 2 |
 
@@ -73,3 +73,8 @@ Se completaron 9/9 jornadas en estado `PROPUESTA_PREPARADA`. Se priorizaron el *
 ### Actualización de avance — San Martín de Porres
 
 Se completaron 9/9 jornadas en estado `PROPUESTA_PREPARADA`. No se atribuyeron escritos ni frases populares no verificadas a Martín; se usaron pasajes bíblicos y la homilía de canonización de Juan XXIII (6-05-1962) como fuente de contraste eclesial. El cotejo literal frente a las 72 propuestas anteriores no detectó repeticiones. La RVR1909 queda pendiente de cotejo literal final. No se modificaron JSON, servicios ni `main`.
+
+
+### Actualización de avance — San Pío de Pietrelcina
+
+Se completaron 9/9 jornadas en estado `PROPUESTA_PREPARADA`. Se priorizaron cartas del *Epistolario* y documentos pontificios; se distinguieron las palabras propias de Pío de las de Juan Pablo II y de las citas bíblicas. Se evitó repetir Mt 25,36, ya usado en San Martín, sustituyéndolo por Lc 10,33. El cotejo literal frente a las 81 propuestas anteriores no detectó duplicados. Las traducciones de cartas y documentos modernos, así como la literalidad de RVR1909, siguen pendientes de verificación. No se modificaron JSON, servicios ni `main`.
