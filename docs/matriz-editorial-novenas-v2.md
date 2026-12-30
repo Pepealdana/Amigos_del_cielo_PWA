@@ -1252,3 +1252,33 @@ La revisión de las novenas ya preparadas muestra que Santa Gemma no es el únic
 - **San José, Santa Eduviges y Santa Filomena** no cuentan con un corpus de escritos propios auténticos y pertinentes comparable; no deben forzarse citas personales.
 
 La revisión se basa en los autores/obras y observaciones del CSV actual; el barrido completo de los 28 casos debe continuar para detectar cualquier otro santo o beato con corpus propio insuficientemente representado. Regla editorial permanente: si el santo, santa o beato dejó escritos auténticos y hay fragmentos pertinentes para la jornada, priorizar sus palabras con localización precisa; recurrir a la Biblia cuando no exista un fragmento propio pertinente. La verificación final de edición, traducción y derechos se mantiene para la etapa posterior a la aprobación de los textos.
+
+
+
+## Revisión correctiva de escritos propios — Santa Faustina, Santa Catalina y Santa Gemma (30 de diciembre de 2026)
+
+### Santa Faustina Kowalska — 9/9 revisadas
+
+Se sustituyó la propuesta anterior, que usaba nueve citas bíblicas pese a existir un Diario extenso, por una selección que incorpora cuatro fragmentos del Diario (nn. 1242, 1107, 1588 y 1693) y cinco citas bíblicas cuando no se requiere forzar otro fragmento. Se distingue la voz propia de Faustina de las palabras atribuidas a Jesús que ella registra en sus experiencias. Los cuatro fragmentos reproducidos de la biografía oficial de la Santa Sede suman 20 palabras; la edición castellana del Diario y los derechos de reproducción en PWA quedan pendientes de la revisión final. El Diario español consultado corresponde a la edición autorizada de los Padres Marianos, 4.ª edición, 2001; no se asume que la autorización de esa edición permita su reproducción digital en la app.
+
+### Santa Catalina de Siena — 9/9 revisadas
+
+Se sustituyeron las citas mayoritariamente bíblicas por nueve fragmentos del *Diálogo de la Divina Providencia*, con localización por introducción/capítulo/tratado. Fuente: *Diálogos de Santa Catalina de Sena*, traducción castellana de la Comunidad del Convento de Nuestra Señora la Real de Atocha, Madrid, Imprenta Real, 1797 (facsímil digital). Se identifica como traducción histórica de dominio público. El *Diálogo* es un texto dictado por Catalina y estructurado como conversación espiritual; las intervenciones dialogadas no se describen como transcripción histórica literal de una conversación verificable. La obra contiene 167 capítulos y se complementa con cartas y oraciones.
+
+### Corrección de Santa Gemma Galgani
+
+Se rectifica el registro para que los días 1 y 5 utilicen dos frases propias de su *Autobiografía*: «Todas mis aspiraciones, todos mis afectos han de ser vuestros» (propósitos para el año nuevo de 1896) y «Visitaré a menudo a Jesús Sacramentado, en especial cuando esté afligida» (propósitos de la Primera Comunión, punto 2). Se consultó una transcripción castellana en línea; edición impresa y traductor exactos aún no identificados. No se deben publicar hasta resolver la procedencia de la traducción y sus derechos.
+
+### Cotejo transversal de las 252 jornadas preparadas
+
+La comparación literal normalizada de las 252 citas detectó cinco coincidencias exactas entre novenas distintas. Se corrigieron sustituyendo una cita en una de las jornadas implicadas, conservando la pertinencia temática:
+
+- San Martín de Porres D2 / San Judas Tadeo D6: Gál 5,13 → Mc 10,45.
+- San Martín de Porres D4 / San Pier Giorgio Frassati D4: Lc 16,10 → Pr 16,3.
+- San Martín de Porres D8 / San Carlo Acutis D3: 1 Tes 5,17 → Mt 6,6.
+- San José Gregorio Hernández D9 / Santa Faustina D5: 2 Co 5,17 → Is 43,19.
+- Santa Eduviges D4 / Santa Faustina D7: Mt 5,7 → Lc 10,37.
+
+Tras los cambios, el cotejo automatizado de las 252 jornadas no detecta duplicados literales exactos. Esto no sustituye el cotejo semántico, que sigue siendo editorial y contextual.
+
+**No se modificaron JSON, servicios ni contenido visible de main.** Las propuestas siguen en PROPUESTA_PREPARADA, no aprobadas. La revisión de traducciones y derechos se mantiene para la fase final posterior a la aprobación de todos los textos.
