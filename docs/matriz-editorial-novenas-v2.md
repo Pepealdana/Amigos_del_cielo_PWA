@@ -2213,3 +2213,54 @@ Las nueve propuestas se compararon mediante normalización literal frente a las 
 Los documentos y transcripciones del Santuario de Lourdes y de la Congregación de Nevers no se deben asumir como recursos de licencia abierta. Las traducciones españolas de las cartas son de trabajo desde el francés; verificar edición y derechos de las transcripciones y solicitar permiso cuando corresponda. El material de 2019 que reproduce el manuscrito de la oración indica referencia de archivo 6J1/CNI, pero su reproducción editorial también requiere verificar derechos. La preparación no equivale a autorización de publicación.
 
 No se modificaron JSON, servicios ni contenido visible de `main`. Las nueve filas permanecen en `PROPUESTA_PREPARADA`, pendientes de aprobación editorial y resolución de derechos.
+
+
+## Santa Clara de Asís — 9 jornadas preparadas (30-12-2026)
+
+### Criterio de selección
+
+Se priorizaron escritos propios de Clara: el *Testamento*, la *Regla*, las cartas I, II y III a santa Inés de Praga y la *Bendición*. Se evita atribuirle a Clara palabras de san Francisco que ella incorpora o cita en su Testamento y Regla. La selección se concentra en su voz como autora, fundadora y responsable de comunidad.
+
+### Propuestas de lectura — nueve jornadas
+
+| Día | Cita breve | Fuente | Localización |
+|---:|---|---|---|
+| 1 | «El Hijo de Dios se ha hecho para nosotras camino» | Santa Clara | *Testamento*, §5; Clara presenta a Cristo como camino y reconoce que Francisco lo mostró con palabra y ejemplo |
+| 2 | «¡Oh bienaventurada pobreza, que da riquezas eternas a quienes la aman y abrazan!» | Santa Clara | Primera carta a Inés de Praga, §15 |
+| 3 | «retengas lo que tienes, hagas lo que haces, y no lo dejes» | Santa Clara | Segunda carta a Inés, §11; consejo sobre perseverar en su propósito |
+| 4 | «fija tu mente en el espejo de la eternidad» | Santa Clara | Tercera carta a Inés, §12; contemplación de Cristo |
+| 5 | «adhiérete a su Madre dulcísima» | Santa Clara | Tercera carta a Inés, §18; exhortación mariana cristocéntrica |
+| 6 | «la abadesa sea sierva de todas las hermanas» | Santa Clara | *Regla*, capítulo X, §5; autoridad como servicio |
+| 7 | «nuestra carne no es de bronce, ni nuestra fortaleza es la de la roca» | Santa Clara, con eco bíblico de Job 6,12 | Tercera carta a Inés, §38; contexto inmediato: advertencia contra una austeridad indiscreta |
+| 8 | «mostrad exteriormente por las obras el amor que tenéis interiormente» | Santa Clara | *Testamento*, §59; caridad fraterna expresada en obras |
+| 9 | «sed siempre amantes de Dios y de vuestras almas y de todas vuestras hermanas» | Santa Clara | *Bendición*, §14; exhortación a las hermanas presentes y futuras |
+
+### Fuente textual y edición
+
+- Directorio Franciscano, **Escritos completos de Santa Clara de Asís**, traducción de Joaquín M. Beltrán, O.F.M.; incluye Bendición, cuatro cartas a Inés de Praga, carta a Ermentrudis, Regla y Testamento: https://franciscanos.org/esscl/escritossc.html
+- Índice de la edición y traductor: https://www.franciscanos.org/esscl/menud2.html
+- Capuchin Franciscan Friars Australia, **Writings of Clare of Assisi**, traducción inglesa desde el latín y aparato de fuentes adaptado de Claudio Leonardi, *La letteratura francescana*, vol. I (2004). Su edición indica referencias críticas para las cartas: https://www.capdox.capuchin.org.au/francescanea/writings-of-clare-of-assisi/
+- Columbia University, Epistolae, **cartas de Clara a Inés de Praga**, con metadatos de remitente, destinataria y fechas: https://epistolae.ctl.columbia.edu/letter/569.html y https://epistolae.ctl.columbia.edu/letter/572.html
+- Benedicto XVI, **Audiencia general: Clara de Asís**, 15-09-2010; resume fuentes históricas, amistad con Francisco, pobreza y escritos de Clara: https://www.vatican.va/content/benedict-xvi/es/audiences/2010/documents/hf_ben-xvi_aud_20100915.html
+- San Juan Pablo II, **Carta a las Religiosas Clarisas en el VIII Centenario del nacimiento de Santa Clara**, 11-08-1993: https://www.vatican.va/content/john-paul-ii/es/letters/1993/documents/hf_jp-ii_let_11081993_viii-cent-st-clare.html
+- San Juan Pablo II, **Mensaje a las Clarisas por el 750 aniversario de la muerte de Santa Clara**, 09-08-2003: https://www.vatican.va/content/john-paul-ii/es/messages/pont_messages/2003/documents/hf_jp-ii_mes_20030811_santa-chiara.html
+
+### Cautelas de interpretación y atribución
+
+- El día 1 es formulación de Clara en su Testamento; la continuación reconoce que Francisco mostró y enseñó el camino de Cristo. No atribuir la frase a Francisco.
+- El día 2 elogia la pobreza evangélica libremente elegida por Inés. No romantizar la pobreza material, la precariedad, el hambre ni la falta de vivienda.
+- El día 3 aconseja a Inés sobre su propósito vocacional. No convertir la perseverancia en obligación de permanecer en situaciones abusivas, injustas o dañinas.
+- El día 4 utiliza la imagen medieval del espejo para contemplar a Cristo; no es una invitación a evasión del mundo.
+- El día 5 muestra cómo Clara integra la devoción mariana en una espiritualidad centrada en Cristo; no atribuir las palabras a María.
+- El día 6 define la autoridad de la abadesa como servicio. No usar la obediencia religiosa para justificar abuso ni para evitar rendición de cuentas.
+- El día 7 contiene una imagen que remite a Job 6,12; el contexto de la carta es especialmente importante: Clara advierte a Inés contra una abstinencia indiscreta e imposible. No promover ayunos extremos ni daño a la salud.
+- El día 8 vincula la caridad interior con obras concretas. La caridad no exige encubrir injusticias ni renunciar a proteger a las personas vulnerables.
+- El día 9 procede de la Bendición escrita por Clara para sus hermanas. El amor a Dios, a la propia alma y a las hermanas aparece unido, sin despreciar el cuidado personal.
+
+### Duplicados y derechos
+
+Las nueve propuestas se compararon mediante normalización literal frente a las 421 citas anteriores y entre sí. No se detectaron duplicados literales. La revisión semántica transversal queda pendiente.
+
+Los escritos medievales de Clara son obras históricas, pero la traducción española de Joaquín M. Beltrán, O.F.M. y la transcripción digital del Directorio Franciscano no deben asumirse como dominio público ni licencia abierta. El uso en la PWA requiere verificar titularidad y permisos de reproducción de la traducción; se registran las referencias como material de cotejo, no como autorización de publicación. Las versiones críticas y traducciones modernas consultadas también tienen derechos editoriales. Los documentos pontificios se usan como fuentes de contexto y atribución.
+
+No se modificaron JSON, servicios ni contenido visible de `main`. Las nueve filas permanecen en `PROPUESTA_PREPARADA`, pendientes de aprobación editorial y resolución de derechos.
