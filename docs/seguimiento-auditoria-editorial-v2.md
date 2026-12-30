@@ -494,3 +494,22 @@ Cautelas: *Confesiones* es una obra autobiográfica y teológica escrita por Agu
 No se detectaron duplicados literales normalizados internos ni frente a las 405 propuestas anteriores. El análisis semántico queda pendiente. Derechos: obra antigua, pero traducciones españolas modernas y transcripciones digitales pueden tener derechos propios. Identificar traductor, edición y licencia o conseguir autorización antes de publicar. Las nueve filas permanecen en `PROPUESTA_PREPARADA`, no aprobadas. No se modificaron JSON, servicios ni contenido visible de `main`.
 
 **Conteo CSV verificado:** 46/119 novenas con nueve jornadas preparadas (414/1.071 jornadas; 38,66 %), cero aprobaciones editoriales v2. Restan 73 novenas (657 jornadas). Siguiente entrada del catálogo: **Santa Bernardita Soubirous**.
+
+
+### Santa Bernardita Soubirous — nueve jornadas preparadas (30-12-2026)
+
+Se cotejó explícitamente la novena de Santa Bernardita con la novena de Nuestra Señora de Lourdes. La segunda ya trabaja oración, conversión, penitencia, confianza, enfermos, Inmaculada Concepción, esperanza, servicio y perseverancia desde la advocación. Para Bernardita se evitó repetir frases de Lourdes y se centró la selección en su historia personal: primera comunión, discernimiento vocacional, servicio a pobres y enfermos, correspondencia con monseñor Laurence, llegada y vida en Nevers, profesión religiosa, interioridad y amor cotidiano.
+
+Fuentes seleccionadas:
+- *Cuaderno de notas íntimas*, especialmente la reflexión sobre la primera comunión, reproducida por el Santuario de Lourdes.
+- Material pastoral del Santuario «Bernadette, un chemin de vie», que incluye cartas de Bernardita a monseñor Laurence (26-06-1866, 21-08-1866 y 13-02-1868) y una frase de discernimiento vocacional.
+- Página institucional «Sus palabras» de la Congregación de las Hermanas de la Caridad de Nevers, que recopila expresiones sobre su elección de vida, vida interior, servicio y últimos días.
+- Referencia archivística Nevers Museo © Archivio, 6J1/CNI, para una oración de Bernardita reproducida en boletín CUI 515 (2019), pendiente de cotejo directo con el manuscrito.
+
+Se distingue la autenticidad de cada propuesta: las cartas de 1866 y 1868 tienen fecha y destinatario; el apunte sobre la Eucaristía procede de una transcripción del cuaderno; otras frases son atribuciones institucionales sin folio ni fecha primaria. No se presentan todas como citas autógrafas verificadas.
+
+Cautelas: no confundir la vida de Bernardita con la advocación de Lourdes; no romantizar su enfermedad ni el sufrimiento; la obediencia religiosa no justifica abusos; discernir una vocación implica libertad y acompañamiento. La expresión «No olvidaré a nadie» no se rotula como últimas palabras literales, pues la fuente solo dice «algunos días antes de su muerte».
+
+No se detectaron duplicados literales normalizados internos ni frente a las 414 propuestas anteriores. También se cotejó con la novena de Lourdes para evitar reutilizar sus frases. Análisis semántico global pendiente. Derechos: las páginas y transcripciones institucionales no son automáticamente de licencia abierta; las traducciones son de trabajo y deben revisarse. Las nueve filas están en `PROPUESTA_PREPARADA`, no aprobadas. No se modificaron JSON, servicios ni contenido visible de `main`.
+
+**Conteo CSV verificado:** 47/119 novenas con nueve jornadas preparadas (423/1.071 jornadas; 39,50 %), cero aprobaciones editoriales v2. Restan 72 novenas (648 jornadas). Siguiente entrada del catálogo: **Santa Clara de Asís**.
