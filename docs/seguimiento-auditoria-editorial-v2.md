@@ -362,3 +362,8 @@ Se completaron las nueve filas vacías del CSV en estado PROPUESTA_PREPARADA. No
 No se modificaron JSON, servicios ni contenido visible de main. Las nueve propuestas no están aprobadas.
 
 Avance CSV verificado: 39/119 novenas con nueve jornadas preparadas (351/1.071 jornadas; 32,77 %), cero aprobaciones editoriales v2. Restan 80 novenas (720 jornadas) por preparar. La siguiente novena estándar según el orden de data/novenas.json es Virgen del Carmen.
+
+
+### Corrección de duplicado literal — Nuestra Señora de Guadalupe (30-12-2026)
+
+El cotejo transversal inicial detectó que Mt 28,19 propuesto para el día 8 repetía literalmente una cita ya registrada en otra novena. Para evitar la repetición se sustituyó por 1 Pe 3,15: «estad siempre aparejados para responder con mansedumbre y reverencia», pasaje pertinente al tema de compartir la fe con respeto. Se actualizó la fila del CSV y la tabla de la matriz. Tras la sustitución, no hay duplicados literales normalizados internos ni frente a las 340 citas no vacías que había antes de preparar Guadalupe. La revisión semántica sigue pendiente. El avance permanece en 39/119 novenas (351/1.071 jornadas; 32,77 %), con cero aprobaciones.
