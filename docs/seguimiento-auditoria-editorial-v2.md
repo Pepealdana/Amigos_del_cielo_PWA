@@ -307,3 +307,14 @@ Se diligenciaron las nueve filas existentes del CSV con fuente, autoría, locali
 Los derechos de la traducción/digitalización de *Haurietis aquas* y las condiciones de publicación de las transcripciones quedan para la revisión global; no bloquean la preparación. No se modificaron JSON, servicios ni contenido visible de `main`. Las nueve propuestas quedan en `PROPUESTA_PREPARADA`, no aprobadas.
 
 **Conteo CSV verificado:** 34/119 novenas con nueve jornadas preparadas (306/1.071 jornadas; **28.57 %**), cero aprobaciones editoriales v2. Restan 85 novenas (765 jornadas) por preparar. La siguiente novena estándar según el catálogo es **Divino Niño Jesús**.
+
+
+### Divino Niño Jesús — 9/9 propuestas preparadas (30-12-2026)
+
+Se prepararon las nueve jornadas de la devoción al Divino Niño Jesús, conservando literalmente los temas e intenciones originales de la ficha. Las citas se escogieron por su relación directa con la infancia, la vida oculta, la protección de los niños y el misterio de la Encarnación: Lc 2,11; Mt 18,4; Lc 2,40; Lc 2,51; CIC 531; Mc 10,14; Mt 2,14; Lc 2,19 y Ga 4,4. Se diferenciaron las palabras de Jesús, el anuncio del ángel, la narración evangélica, la actitud de María, la afirmación de san Pablo y la enseñanza del Catecismo. No se atribuyeron todas las citas al Niño Jesús.
+
+Se documentaron cautelas para que humildad y obediencia no justifiquen abuso o desprotección; la huida a Egipto se relacionó con la situación de familias desplazadas sin romantizarla. No hay duplicados literales internos ni coincidencias exactas con las citas previas del CSV; el análisis semántico sigue pendiente. Nueve filas en `PROPUESTA_PREPARADA`, sin aprobación. La revisión de edición, traducción y derechos queda para la auditoría global, sin bloquear la preparación.
+
+La ficha está en modo inline; se inspeccionaron los servicios de lecturas bíblicas y acompañamiento. La selección dinámica por palabras clave puede mostrar una lectura genérica y deberá verificarse en la fase de implementación. No se modificaron JSON, servicios ni contenido visible de `main`.
+
+**Conteo CSV verificado:** 35/119 novenas con nueve jornadas preparadas (315/1.071 jornadas; **29,41 %**), cero aprobaciones editoriales v2. Restan 84 novenas (756 jornadas) por preparar. La siguiente novena estándar según `data/novenas.json` es **Santos Arcángeles Miguel, Gabriel y Rafael**.
