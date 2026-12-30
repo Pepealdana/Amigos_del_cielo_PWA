@@ -14,7 +14,7 @@ La sección diaria debe usar este orden: «Lectura y reflexión del día» (la c
 
 ## Alcance y cautelas
 
-Navidad/Aguinaldos y Divina Misericordia quedan excluidas y preservadas. Santo Niño de Atocha es ficha complementaria fuera del universo estándar. El universo declarado es 119 novenas/1.071 días, pero el inventario CSV en main arroja 118 fichas identificadas tras excluir esas tres fichas; hay nueve filas provisionales de inventario pendientes. Resolver esta diferencia antes de asignar una novena a ese espacio. No inventar datos ni inflar contadores.
+Navidad/Aguinaldos y Divina Misericordia quedan excluidas y preservadas. Santo Niño de Atocha forma parte del universo estándar de 119 novenas. El inventario contiene 121 fichas: 119 novenas estándar más las dos excluidas. El registro operativo tiene exactamente 1.071 jornadas y no contiene filas provisionales.
 
 ## Cómo continuar en un chat nuevo
 
@@ -40,4 +40,4 @@ Navidad/Aguinaldos y Divina Misericordia quedan excluidas y preservadas. Santo N
 
 ## Punto de partida
 
-**Estado al crear esta versión:** estructura y registro preparados; auditoría editorial v2 aún no iniciada. Primera tarea: conciliar el inventario de 119 novenas con el CSV de 121 fichas y localizar la novena faltante respecto al alcance declarado. Después iniciar por la primera novena estándar del inventario conciliado.
+**Estado actual:** estructura y registro preparados; auditoría editorial v2 aún no iniciada. El universo está conciliado: 119 novenas estándar, incluida Santo Niño de Atocha, y 1.071 jornadas. Comenzar por la primera novena estándar del inventario.
