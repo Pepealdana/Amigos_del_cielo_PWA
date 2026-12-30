@@ -2306,3 +2306,81 @@ El apunte anterior de nueve referencias bíblicas de San José queda clasificado
 ### Regla de preservación
 
 No modificar JSON, servicios ni contenido visible hasta completar el cotejo documental de las novenas y presentar un conjunto de cambios respaldado. Al terminar, las propuestas de reemplazo deben conservar la intención espiritual original y evitar atribuciones inventadas, repeticiones o citas sin localización verificable.
+
+
+## 12. Fase 2 — cotejo textual por lotes
+
+### Lote 1: San Martín de Porres, San Pedro Claver, San Camilo de Lelis y San Carlo Acutis
+
+Fecha: 29 de diciembre de 2026. Se inspeccionaron los campos estáticos de las 36 jornadas. No se considera cerrada ninguna de las cuatro novenas: falta mapear la salida exacta de los servicios dinámicos, verificar fuentes primarias, traducciones y derechos, y resolver las propuestas editoriales.
+
+| Novena | JSON en main — blob SHA |
+|---|---|
+| San Martín de Porres | data/san-martin-de-porres.json — 8400c86164f53fea58e1ab8d15b3314a78516c1d |
+| San Pedro Claver | data/san-pedro-claver.json — 156721eccfcb73846b7b18920eb2ef6de9f752c4 |
+| San Camilo de Lelis | data/san-camilo-de-lelis.json — 4760789a8b98cba4115dbd84e507a4289e814f27 |
+| San Carlo Acutis | data/san-carlo-acutis.json — 3fe49fcabb9f13af750fb17ef786b2b86c3bb380 |
+
+#### Registro de los 36 días: tema, título, intención y reflexión
+
+| Novena | Día | Tema / título | Intención exacta | Reflexión actual |
+|---|---:|---|---|---|
+| San Martín de Porres | 1 | Los comienzos — Una vida marcada por las diferencias | Por familias y personas que enfrentan dificultades económicas o sociales. | ¿Qué circunstancia de mi vida puedo convertir en una oportunidad para servir? |
+| San Martín de Porres | 2 | El trabajo — Los dones puestos al servicio | Por trabajadores, aprendices y quienes buscan empleo digno. | ¿Qué conocimiento u oficio puedo poner al servicio de otra persona? |
+| San Martín de Porres | 3 | La vocación — Entrar al convento para servir | Por quienes buscan su vocación y por religiosos y religiosas. | ¿Qué responsabilidad sencilla estoy llamado a cumplir mejor? |
+| San Martín de Porres | 4 | La escoba — La humildad de servir en lo pequeño | Por quienes realizan trabajos humildes y necesarios para la vida de otros. | ¿Me cuesta realizar tareas que no reciben reconocimiento? |
+| San Martín de Porres | 5 | Los enfermos — Cuidar al que sufre | Por enfermos, cuidadores, médicos, enfermeros y trabajadores de la salud. | ¿Cómo reacciono ante las necesidades de una persona enferma o vulnerable? |
+| San Martín de Porres | 6 | Sin distinciones — Reconocer la dignidad de todos | Por quienes sufren racismo, discriminación o exclusión. | ¿Qué prejuicio necesito revisar en mi manera de tratar a los demás? |
+| San Martín de Porres | 7 | Reconciliación — Unir lo que estaba dividido | Por familias y comunidades que viven conflictos o divisiones. | ¿Hay una relación en la que puedo dar hoy un primer paso hacia la paz? |
+| San Martín de Porres | 8 | La oración — Servir desde una vida interior | Por quienes sirven a los demás y necesitan fortaleza interior. | ¿Qué lugar ocupa la oración en mi manera de servir? |
+| San Martín de Porres | 9 | El legado — Una caridad que permanece | Por todas las personas presentadas durante estos nueve días y por quienes necesitan ayuda. | ¿Qué forma concreta de servicio quiero mantener después de esta novena? |
+| San Pedro Claver | 1 | Los comienzos — Una vocación que fue tomando forma | Por quienes buscan descubrir su vocación y el sentido de su vida. | ¿Qué experiencias y personas han ayudado a orientar mi vida hacia el bien? |
+| San Pedro Claver | 2 | La llamada a servir — Dejar que la fe oriente las decisiones | Por quienes deben tomar decisiones importantes sobre su futuro. | ¿Qué decisión concreta puedo orientar hoy hacia el servicio de los demás? |
+| San Pedro Claver | 3 | Cartagena — Encontrarse con una realidad que interpela | Por quienes viven situaciones de abandono, exclusión o sufrimiento. | ¿A qué sufrimiento cercano me estoy acostumbrando sin detenerme a ayudar? |
+| San Pedro Claver | 4 | La dignidad — Ver a la persona antes que la condición | Por quienes sufren discriminación, racismo o desprecio. | ¿Cómo trato a las personas que tienen menos oportunidades o que son diferentes de mí? |
+| San Pedro Claver | 5 | Servir con las manos — La caridad también se vuelve acción | Por enfermos, heridos, cuidadores y personas que sufren. | ¿Qué puedo hacer hoy para aliviar de manera concreta una necesidad? |
+| San Pedro Claver | 6 | Fe y acompañamiento — Anunciar a Cristo con paciencia | Por misioneros, catequistas, sacerdotes y personas que acompañan procesos de fe. | ¿Cómo puedo compartir mi fe sin imponerla y mostrando primero respeto y servicio? |
+| San Pedro Claver | 7 | Valentía ante la injusticia — No permanecer indiferente | Por quienes sufren abusos, explotación o formas de esclavitud contemporánea. | ¿Ante qué situación de injusticia o maltrato puedo actuar de forma responsable y prudente? |
+| San Pedro Claver | 8 | Perseverar — Servir durante años sin abandonar la misión | Por quienes sirven durante largos períodos en contextos difíciles. | ¿Qué compromiso bueno necesito retomar o sostener aunque no vea resultados inmediatos? |
+| San Pedro Claver | 9 | Una vida entregada — La caridad que permanece | Por quienes necesitan recuperar la esperanza y por nuestra intención particular. | ¿Qué huella quiero dejar en las personas que encuentro cada día? |
+| San Camilo de Lelis | 1 | Los comienzos — Una vida que necesitaba un nuevo rumbo | Por quienes desean superar hábitos que les hacen daño. | ¿Qué aspecto de mi vida necesita hoy un cambio de dirección? |
+| San Camilo de Lelis | 2 | La conversión — Cuando una decisión cambia la vida | Por quienes buscan una nueva oportunidad. | ¿Creo que es posible cambiar, incluso después de haber cometido errores? |
+| San Camilo de Lelis | 3 | El hospital — Una herida que se convirtió en experiencia de servicio | Por los enfermos y por quienes se sienten solos durante una enfermedad. | ¿Cómo cambia mi manera de mirar el sufrimiento cuando me acerco realmente a quien lo vive? |
+| San Camilo de Lelis | 4 | La misericordia — Cuidar a la persona, no solo la enfermedad | Por cuidadores, médicos, enfermeros y familiares. | ¿Escucho realmente a las personas cuando necesitan ayuda o intento resolverlo todo rápidamente? |
+| San Camilo de Lelis | 5 | Servir con competencia — La caridad también exige responsabilidad | Por profesionales y estudiantes del área de la salud. | ¿Qué conocimiento o habilidad necesito mejorar para servir mejor a los demás? |
+| San Camilo de Lelis | 6 | El enfermo como hermano — Descubrir a Cristo en quien sufre | Por enfermos, personas mayores, personas con discapacidad y quienes sufren abandono. | ¿A quién me cuesta mirar con paciencia o compasión? |
+| San Camilo de Lelis | 7 | La cruz — Una vida sostenida por Cristo | Por quienes viven enfermedades graves o prolongadas. | ¿Qué hago cuando una situación de sufrimiento supera lo que puedo solucionar? |
+| San Camilo de Lelis | 8 | La perseverancia — Servir incluso cuando cuesta | Por quienes cuidan durante largos períodos a un familiar enfermo. | ¿Qué compromiso de cuidado necesito sostener aunque me resulte difícil? |
+| San Camilo de Lelis | 9 | Una misión que continúa — Servir a Cristo en quien sufre | Por todos los enfermos, sus familias y quienes trabajan por su cuidado. | ¿Qué puedo hacer para que mi manera de cuidar a otros sea más humana y constante? |
+| San Carlo Acutis | 1 | Los comienzos — Una fe que creció desde la infancia | Por los niños y jóvenes que están descubriendo la fe. | ¿Qué lugar ocupa Dios en mis actividades cotidianas? |
+| San Carlo Acutis | 2 | La Eucaristía — Jesús en el centro | Por quienes desean acercarse nuevamente a la Eucaristía. | ¿Cómo vivo la Eucaristía: como costumbre, obligación o encuentro con Jesús? |
+| San Carlo Acutis | 3 | La oración — Una amistad que se cultiva | Por quienes tienen dificultades para encontrar un espacio de silencio y oración. | ¿Qué momento del día puedo reservar para estar en silencio ante Dios? |
+| San Carlo Acutis | 4 | La tecnología — Usar los talentos para el bien | Por jóvenes y familias que buscan un uso equilibrado de internet y las redes. | ¿La manera en que uso la tecnología me ayuda a crecer o me distrae de lo importante? |
+| San Carlo Acutis | 5 | La evangelización — Comunicar la fe con los medios de nuestro tiempo | Por quienes anuncian el Evangelio en internet y en los medios de comunicación. | ¿Cómo puedo comunicar mis convicciones sin imponerlas y con respeto hacia los demás? |
+| San Carlo Acutis | 6 | La caridad — La fe se vuelve concreta | Por las personas pobres, solas o que necesitan ayuda. | ¿A quién puedo ayudar hoy de una manera concreta y discreta? |
+| San Carlo Acutis | 7 | La conversión — Mirar hacia Dios | Por quienes desean dejar atrás un hábito o conducta que les hace daño. | ¿Qué necesito reconocer, corregir o entregar a Dios? |
+| San Carlo Acutis | 8 | La enfermedad — Amar también en medio de la prueba | Por los enfermos, sus familias y quienes atraviesan tratamientos difíciles. | ¿Dónde necesito hoy una esperanza que vaya más allá de mis circunstancias? |
+| San Carlo Acutis | 9 | La santidad cotidiana — Hacer de la vida una obra de amor | Por los jóvenes de todo el mundo y por nuestra propia vocación a la santidad. | ¿Qué cambio concreto puedo mantener después de terminar esta novena? |
+
+#### Aprendizajes actuales: hallazgos y correspondencia
+
+- **San Martín de Porres:** los aprendizajes de los días 3, 6, 7 y 8 presentan desajustes. Día 3 repite dignidad/discriminación en lugar de desarrollar vocación y obediencia; día 6 trata organización de ayuda sin abordar directamente racismo y exclusión; día 7 introduce cautela sobre tradiciones extraordinarias en lugar de desarrollar reconciliación; día 8 trata memoria comunitaria y exclusión, no oración. Propuesta: reemplazar o reubicar esos cuatro aprendizajes con material específico y fuentes documentadas. Días 1, 2, 4, 5 y 9: correspondencia razonable, pendiente de cotejo de fuentes y lectura visible.
+- **San Pedro Claver:** los nueve aprendizajes se corresponden en términos generales con vocación, servicio, compasión, dignidad, caridad, evangelización, justicia, perseverancia y legado. No hay bloque de escritos propios en el JSON.
+- **San Camilo de Lelis:** secuencia coherente desde conversión hasta cuidado competente y perseverancia. Mantener la precisión de que la oración acompaña, pero no sustituye atención sanitaria profesional. No hay bloque de escritos propios en el JSON.
+- **San Carlo Acutis:** secuencia coherente con infancia, Eucaristía, oración, tecnología, evangelización digital, caridad, conversión, enfermedad y santidad cotidiana. No hay bloque de escritos propios en el JSON; verificar datos biográficos y no convertir frases populares en citas del santo sin fuente primaria.
+
+#### Duplicados y semejanzas entre estas novenas
+
+- San Pedro Claver día 5 («La caridad cristiana puede expresarse mediante acciones sencillas y concretas») y San Carlo Acutis día 6 («La fe puede expresarse en gestos sencillos de servicio...») son próximos semánticamente, aunque no literales. Particularizar el segundo al testimonio documentado de Carlo o mantenerlo como síntesis editorial claramente reconocida.
+- San Camilo día 5 («La caridad responsable también requiere preparación y competencia») y San Carlo día 4 (tecnología al servicio de las personas y fines buenos) comparten la estructura conceptual de poner capacidades al servicio; semejanza leve.
+- San Pedro Claver día 8 y San Camilo día 8 comparten perseverancia en el servicio/cuidado. Es una coincidencia temática legítima, pero el texto dinámico no debe duplicarse sin justificación.
+- Las preguntas de reflexión son formulaciones editoriales, no citas literales atribuidas a los santos.
+
+#### Lecturas y acompañamiento dinámicos
+
+Las cuatro fichas carecen de bloque escritos del santo. En consecuencia, el acompañamiento espiritual recurre al selector de fragmentos pontificios por palabras clave. Este método no garantiza adecuación a la intención concreta de cada jornada. El servicio bíblico usa la lectura específica de cada santo solo en el día 1; para los días 2–9 selecciona una lectura genérica por palabras clave o el fallback Juan 15,1-11. Aún falta calcular y registrar el resultado exacto de ambos servicios para cada una de las 36 jornadas y cotejarlo con el texto fuente oficial.
+
+#### Estado de lote
+
+San Martín: desajuste parcial preliminar en aprendizajes 3, 6, 7 y 8. San Pedro Claver, San Camilo y San Carlo: correspondencia estática general adecuada. Las cuatro permanecen **Cotejo parcial — no cerradas**; no se asignan aún categorías B/C/D/E definitivas porque no se ha verificado la lectura visible completa ni su fuente.
+
