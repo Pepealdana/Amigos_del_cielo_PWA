@@ -69,3 +69,10 @@ Se revisaron las 36 propuestas del primer grupo (San José, San Antonio de Padua
 **Hallazgo técnico:** el renderizador de `acompanamientoEspiritualService.js` añade títulos, fuente, notas, guía y pregunta opcional que pueden duplicar la nueva estructura; no garantiza consumir pregunta, intención, compromiso y oración específicos. `lecturasBiblicasService.js` usa la lectura específica del santo solo el día 1; los demás días se asignan por palabras clave o fallback. Debe existir una fase técnica posterior para hacer explícita la lectura de cada jornada y respetar exactamente la estructura aprobada. No se modificaron servicios ni JSON en esta auditoría.
 
 **Resultado:** dos repeticiones corregidas en las propuestas, una atribución corregida y cuatro URL/atribuciones bíblicas de San José corregidas en el registro. No se modificó `main`; el PR #243 permanece en Draft y sin fusionar. El siguiente paso no es comenzar otro grupo, sino resolver los bloqueos señalados y obtener aprobación editorial del primer grupo.
+
+
+## Seguimiento por bloques — 29 de diciembre de 2026
+
+Se estableció un método de trabajo en bloques de cuatro novenas. Al terminar cada novena se hará el cotejo transversal inmediato contra todas las ya trabajadas, antes de pasar a la siguiente; no se dejará una auditoría acumulada para el final. La verificación definitiva de traducciones aceptadas, edición, permisos y derechos se realizará una vez que todos los textos estén aprobados. La implementación de JSON/servicios/código se reserva para cuando la matriz completa esté terminada y aprobada.
+
+Se creó `docs/seguimiento-auditoria-editorial-v2.md` como registro de avance. Corte actual: 4 de 119 novenas con propuestas preparadas (36 de 1.071 jornadas; 3,36 %), cero aprobaciones editoriales v2. Bloque 1: San José, San Antonio de Padua, San Agustín de Hipona y San Benito Abad, 9/9 jornadas cada uno. Bloque 2: San Francisco de Asís, San Ignacio de Loyola, San Juan Bautista y San Juan Bosco, aún sin iniciar.
