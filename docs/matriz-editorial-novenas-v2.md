@@ -707,3 +707,44 @@ Se utilizó además una carta de Cayetano a sus primos Fernando y Jerónimo, fec
 - Las nueve filas del CSV están en `PROPUESTA_PREPARADA`, no aprobadas.
 
 **Fuentes:** [Juan Pablo II, carta por el V centenario de San Cayetano, 7-08-1980](https://www.vatican.va/content/john-paul-ii/es/messages/pont_messages/1980/documents/hf_jp-ii_mes_19800807_centenario-thiene.html); [Teatinos, San Cayetano](https://teatinos.org/san-cayetano/); [Teatinos, *Dejaré correr la barca*, carta del 22-08-1524](https://teatinos.org/wp-content/uploads/2019/01/Dejar%C3%A9-correr-la-Barca-San-Cayetano.pdf); [Francisco, discurso a los Teatinos, 14-09-2024](https://www.vatican.va/content/francesco/es/speeches/2024/september/documents/20240914-teatini.pdf).
+
+
+## San Expedito — nueve propuestas preparadas (30 de diciembre de 2026)
+
+Se completaron nueve jornadas conservando los temas e intenciones originales: urgencias, decisión, disciplina, trabajo, estudio, justicia, familia, valentía y compromiso.
+
+### Criterio histórico y devocional
+
+La fuente académica consultada es la tesis de licenciatura de la Universidad Nacional de San Martín sobre el culto a San Expedito y su construcción en el imaginario argentino contemporáneo. El trabajo muestra la importancia de distinguir los escasos testimonios hagiográficos de la expansión moderna de la devoción, las estampas, relatos y peregrinaciones. La Arquidiócesis de Bogotá recoge la tradición del mártir de Melitene y la leyenda del cuervo, pero esta última debe presentarse como tradición, no como episodio históricamente comprobado.
+
+No se atribuyen a Expedito frases, escritos, detalles familiares, biografía militar concreta ni escenas de conversión como hechos demostrados. La imagen del soldado, la cruz «Hodie» y el cuervo «Cras» se explican como iconografía y tradición devocional. Las citas de las nueve jornadas son bíblicas y se atribuyen a sus autores, nunca al santo.
+
+| Día | Fuente | Localización |
+|---:|---|---|
+| 1 | Evangelio según san Mateo | Mt 6,34; RVR1909 |
+| 2 | Carta a los Efesios | Ef 5,15-16; RVR1909 |
+| 3 | Carta de Santiago | St 1,22; RVR1909 |
+| 4 | Carta a los Romanos | Rom 12,11; RVR1909 |
+| 5 | Eclesiastés | Ec 9,10; RVR1909 |
+| 6 | Libro de Isaías | Is 1,17; RVR1909 |
+| 7 | Carta a los Romanos | Rom 15,2; RVR1909 |
+| 8 | Carta a los Gálatas | Gál 6,9; RVR1909 |
+| 9 | Carta a los Filipenses | Flp 4,6; RVR1909 |
+
+### Cotejo transversal y precisión
+
+- Se cotejaron las nueve citas frente a las 126 jornadas anteriores; no se detectaron duplicados literales.
+- No se usó la leyenda del cuervo como fuente de una cita textual ni como biografía histórica.
+- La intercesión por causas urgentes se identifica como devoción popular; no se prometen soluciones automáticas ni se sustituye asesoría médica, jurídica o laboral.
+- «Hodie» se usa como símbolo para discernir y actuar responsablemente, no como invitación a precipitarse.
+- No se afirma un patronazgo universal formal ni se inventa una biografía detallada.
+
+### Pendientes editoriales y de derechos
+
+- Cotejar literalmente los pasajes bíblicos con un ejemplar fiable de Reina-Valera 1909; confirmar ortografía, puntuación y delimitación exacta de cada versículo.
+- Revisar la edición y los derechos de la traducción castellana bíblica en la implementación; RVR1909 es una traducción histórica de dominio público.
+- La novena no utiliza citas directas atribuidas a San Expedito, porque no se identificaron escritos auténticos ni frases históricas verificables.
+- No modificar `data/san-expedito.json`, `data/escritos.json`, servicios ni contenido visible de `main`.
+- Las nueve filas del CSV están en `PROPUESTA_PREPARADA`, no aprobadas.
+
+**Fuentes:** [Universidad Nacional de San Martín — *San Expedito, de la imagen al culto*](https://ri.unsam.edu.ar/bitstream/123456789/151/1/TMAG_IDAES_2012_LMR.pdf); [Arquidiócesis de Bogotá — San Expedito mártir](https://arquibogota.org.co/centro-de-informacion/articulos/santo-19-de-abril-de-2021); [ACI Prensa — San Expedito y la tradición de «Hodie»](https://www.aciprensa.com/noticias/55205/cada-19-de-abril-se-celebra-a-san-expedito-que-nos-ensena-a-no-dejar-lo-importante-para-despues).
