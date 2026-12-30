@@ -1435,4 +1435,47 @@ La ficha publicada `data/beata-clara-fey.json` contiene 9/9 jornadas completas e
 
 Se identificó *Die «Übung» der Mutter Klara Fey*, obra publicada por Herder al menos desde 1913, con ediciones posteriores (incluida la consultada de 1931). La edición y la traducción alemana-española necesitan cotejo. Los derechos de edición, digitalización y traducción quedan para la revisión global al terminar las 119 novenas; no bloquean el registro de las propuestas ni la preparación editorial de la aplicación en esta fase.
 
-**Resultado:** 9/9 jornadas diligenciadas en el CSV, todas en estado `PROPUESTA_PREPARADA`, no aprobadas. No se modificaron JSON, servicios ni contenido visible de `main`.
+**Resultado:** 9/9 jornadas diligenciadas en el CSV, todas en estado `PROPUESTA_PREPARADA`, no aprobadas. No se modificaron JSON, servicios ni contenido visible de `main`.## Beata Clara Fey — cotejo complementario de las frases publicadas por COLSME (30 de diciembre de 2026)
+
+### Fuente institucional localizada
+
+Se localizó el contenido dentro del repositorio público `Pepealdana/WEB_Responsive_School_SME`, archivo [`madreclara.html`](https://github.com/Pepealdana/WEB_Responsive_School_SME/blob/main/madreclara.html), en la sección «Palabras de la Madre Clara» y el arreglo JavaScript `const frases`. No existe un archivo independiente de frases en ese repositorio: las 21 entradas están embebidas en la página.
+
+### Resultado del cotejo de las 21 entradas
+
+- **Respaldadas en un texto identificable:** las imágenes de los dos ojos y las dos manos aparecen en alemán en una reproducción secundaria que cita *Die «Übung» der Mutter Klara Fey*, Herder, Freiburg im Breisgau, 1931. Se proponen como dos fragmentos distintos para los días 4 y 8, con traducciones de trabajo revisadas desde el alemán. No se ha cotejado un ejemplar físico ni se conoce la página impresa.
+- **Cita bíblica, no palabras originales de Clara:** «Permaneced en mí» corresponde a Jn 15,4; la frase «Miren, yo estoy con ustedes hasta el fin del mundo» corresponde a Mt 28,20.
+- **Lema tradicional, no cita autógrafa verificada:** «Todo por Jesús, por Jesús solo». Se conserva como lema asociado a la fundadora y a la congregación, sin presentarlo como transcripción de un escrito personal.
+- **Meditación del 30-08-1846:** la web institucional del SME atribuye el texto sobre los niños pobres a una meditación de Clara Fey. La primera oración («El que recibe a un niño así en mi nombre, a mí me recibe») es Mt 18,5; la reflexión posterior sobre los niños pobres es la parte atribuida a Clara. Se mantiene como propuesta, pero la traducción castellana, el manuscrito alemán y su localización archivística siguen pendientes.
+- **Sin localización primaria suficiente:** las demás frases del arreglo sobre ver a Jesús en el prójimo, la comunión, el amor al prójimo, la sed de santidad, la misericordia, la gratitud, la alegría interior, María y José, y la presencia de Dios no incluyen obra, fecha, página ni signatura. No se elevan a citas literales verificadas. Pueden orientar temas de reflexión, pero no deben publicarse entre comillas como palabras propias de Clara sin localizar su fuente.
+
+### Ajustes propuestos a la matriz diaria
+
+| Día | Lectura revisada | Fuente y decisión |
+|---:|---|---|
+| 1 | «Los pobres, especialmente los niños pobres, son los mejores amigos de Jesús» | Se conserva provisionalmente la reflexión atribuida a la meditación del 30-08-1846. Se excluye de la cita propia la frase inicial de Mt 18,5. |
+| 4 | «Tienes dos ojos: con el izquierdo debes atender tus ocupaciones y trabajos; el derecho, en cambio, debe contemplar sin apartarse al Esposo» | Fragmento de *Die «Übung» der Mutter Klara Fey*, traducción de trabajo desde el alemán reproducido; página pendiente. |
+| 8 | «Tienes dos manos: una debe obrar por amor, al servicio del amor; con la otra debes aferrarte al Señor y apoyarte en Él sin desfallecer» | Fragmento del mismo texto, traducción de trabajo revisada; página pendiente. |
+
+Los días 2, 3, 5, 6, 7 y 9 conservan sus citas bíblicas RVR09. La sustitución de Jn 15,4 en el día 4 no cambia la centralidad doctrinal de «Manete in me»: el pasaje bíblico permanece como referencia de contexto, pero no se presenta como frase propia de Clara.
+
+### Cautelas de fidelidad y doctrina
+
+- El texto de los dos ojos y el de las dos manos son imágenes contiguas en el mismo pasaje de *Die Übung*. Aunque se asignan a jornadas diferentes por su matiz (atención interior y unión de oración/servicio), debe revisarse la redundancia semántica final.
+- La página institucional del SME constituye una fuente de transmisión importante para la comunidad educativa, pero no reemplaza el manuscrito o una edición crítica.
+- «Manete in me» procede del Evangelio de Juan; «Todo por Jesús, por Jesús solo» se registra como lema tradicional; Mt 18,5 y Mt 28,20 se identifican como Escritura.
+- Las frases sin localización no se atribuyen como citas auténticas. No se descartan como posibles paráfrasis de enseñanzas de Clara, pero no se pueden certificar con la evidencia actual.
+- La espiritualidad de Clara integra contemplación y acción. Las metáforas no justifican descuidar obligaciones, ni convierten el servicio en una práctica sin límites o sin discernimiento.
+
+### Fuentes consultadas
+
+- Repositorio del Colegio Santa María de la Esperanza, `madreclara.html`: https://github.com/Pepealdana/WEB_Responsive_School_SME/blob/main/madreclara.html
+- Reproducción del pasaje alemán de *Die «Übung» der Mutter Klara Fey*, con referencia a Herder 1931: https://antimodernist.org/2023/09/02/die-sonntage-des-alten-und-neuen-bundes
+- Biografía espiritual alemana que reproduce la imagen del ojo y resume la «Übung»: https://www.heiligen-legende.de/klara-fey/
+- Registro bibliográfico histórico de una edición Herder de *Die Übung der Mutter Klara Fey*: https://img.sub.uni-hamburg.de/kitodo/PPN102701349X_1919_20/PDF/00000073.pdf
+
+### Derechos y estado
+
+Las citas se mantienen como propuestas preparadas. Los derechos de traducción, edición y digitalización se revisarán globalmente al terminar las 119 novenas y no bloquean esta fase. No se modificaron `data/beata-clara-fey.json`, servicios ni contenido visible de `main`.
+
+**Resultado complementario:** se refuerzan dos citas propias (días 4 y 8), se conserva con cautela la meditación del día 1, y se clasifican las otras frases para evitar atribuciones no demostradas. Las nueve jornadas siguen en `PROPUESTA_PREPARADA`, no aprobadas.
