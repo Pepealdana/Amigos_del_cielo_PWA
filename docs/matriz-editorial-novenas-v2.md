@@ -963,3 +963,33 @@ La fuente eclesial principal es la audiencia de Juan Pablo II a los devotos de S
 - Las nueve filas del CSV están en `PROPUESTA_PREPARADA`, no aprobadas.
 
 **Fuentes:** [Juan Pablo II, audiencia a los devotos de Santa Rita, 20-05-2000](https://www.vatican.va/content/john-paul-ii/es/speeches/2000/apr-jun/documents/hf_jp-ii_spe_20000520_santa-rita.html); [Vatican News, Santa Rita de Casia](https://www.vaticannews.va/es/santos/05/22/s--rita-de-casia--religiosa-agustina.html); [Estado de la Ciudad del Vaticano, 22 de mayo: Santa Rita de Casia](https://vaticanstate.va/es/component/content/article/22-de-mayo-santa-rita-de-casia.html).
+
+
+## Santa Rosa de Lima — propuestas preparadas (30 de diciembre de 2026)
+
+Se prepararon nueve jornadas en estado `PROPUESTA_PREPARADA`, conservando las nueve intenciones de la ficha. La revisión distingue su condición de laica terciaria dominica (no monja de clausura), la oración vivida en su casa, el trabajo familiar, la atención a enfermos y necesitados, el deseo de misión y el legado eclesial. Se consultaron fuentes dominicanas y estudios históricos de la Universidad Ricardo Palma y la UNAM.
+
+### Fuentes y citas
+
+- Se priorizó una fuente primaria manuscrita en la jornada 7: fragmento «para consuelo de muchas almas», de la inscripción del pliego conocido como *Mercedes o heridas del alma*. La existencia de los manuscritos autógrafos hallados en 1923 está documentada por la Universidad Ricardo Palma. La transcripción del fragmento se consultó en una publicación del Arzobispado de Lima. **Pendiente cotejo paleográfico con el facsímil y comprobación de edición/transcripción antes de aprobar.**
+- Las otras ocho jornadas usan citas bíblicas de Reina-Valera 1909, identificadas por referencia y autor bíblico; no se atribuyen a Santa Rosa.
+- Citas seleccionadas: Sal 27,8; Sal 16,11; Mc 1,35; Pr 31,13; Mt 25,40; 2 Co 12,9; manuscrito *Mercedes o heridas del alma*; Hch 1,8; 1 Co 13,13.
+
+### Cotejo transversal y fidelidad
+
+- Se cotejaron las nueve citas contra las 180 jornadas anteriores registradas; no se detectaron repeticiones literales exactas. Mt 25,36 aparece en San Martín de Porres, por lo que se eligió Mt 25,40, versículo distinto.
+- No se detectaron repeticiones literales dentro de las nueve propuestas.
+- La biografía diferencia hechos históricos y relatos hagiográficos; evita presentar como certeza detalles de la infancia o experiencias extraordinarias que proceden de tradición.
+- Se evita romantizar penitencias físicas o recomendar prácticas lesivas para la salud.
+- Se presenta a Rosa como laica terciaria dominica y no como religiosa de clausura.
+
+### Pendientes editoriales y de derechos
+
+- Cotejar literalmente las ocho citas bíblicas con RVR1909 y fijar la forma ortográfica definitiva.
+- Cotejar el fragmento manuscrito con el facsímil y una edición crítica; la obra original del siglo XVII es de dominio público, pero la transcripción/edición moderna debe identificarse.
+- No modificar `data/santa-rosa-de-lima.json`, `data/escritos.json`, servicios ni contenido visible de `main`.
+- Las nueve filas del CSV están en `PROPUESTA_PREPARADA`, no aprobadas.
+
+**Fuentes:** [Dominicos, Santa Rosa de Lima](https://www.dominicos.org/quienes-somos/grandes-figuras/santa-rosa-de-lima/); [Universidad Ricardo Palma, *Rosa de Lima, la primera santa del Nuevo Mundo*](https://www.urp.edu.pe/pdf/id/14621/n/3-rosa-de-lima-.pdf); [Arzobispado de Lima, *Rosa de Lima: enraizamiento y misticismo*](https://www.arzobispadodelima.org/wp-content/uploads/2019/08/003-Carlos-Castillo-Rosa-de-Lima-17-74.pdf); [UNAM, Elio Vélez Marquina, *El infierno americano: los enemigos de la fe en la leyenda santarrosina*](https://historicas.unam.mx/publicaciones/publicadigital/libros/731/731_05_06_infiernoamericano.pdf).
+
+**Nota de conciliación del registro:** el CSV anterior no contenía las nueve propuestas de Santa Rita, aunque la matriz y la continuidad mencionaban su preparación. Por tanto, no se contará Santa Rita como novena registrada hasta reconstruir y verificar sus nueve filas en el CSV. El avance verificable en el CSV después de esta actualización es 20/119 novenas (180/1.071 jornadas), con cero aprobaciones editoriales v2. El bloque 6 tiene 1/4 novenas registradas en el CSV (Santa Rosa); antes de continuar a Santa Teresa se debe regularizar Santa Rita.
