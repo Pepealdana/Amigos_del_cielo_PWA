@@ -1,6 +1,32 @@
 # Matriz editorial de lecturas y reflexiones — 119 novenas
 
 **Actualización:** 29 de diciembre de 2026  
+**Fuente única de verdad — estado consolidado al 29 de diciembre de 2026**
+
+> **Este bloque prevalece sobre todos los porcentajes históricos que aparecen en los registros de bloques anteriores.** No sumar entre sí los indicadores históricos: algunos son cortes intermedios acumulados y otros describen una fase distinta.
+
+| Indicador | Estado vigente | Qué significa |
+|---|---:|---|
+| Universo estándar | **119 novenas / 1.071 jornadas** | Total objetivo; Navidad y Divina Misericordia están excluidas. |
+| Inspección estructural histórica | **104/119 novenas / 936/1.071 jornadas** | Antecedente de revisión de estructura, temas, títulos, intenciones y campos. No acredita cotejo de lecturas. |
+| Cotejo textual estático iniciado en fase 2 | **8/119 novenas / 72/1.071 jornadas** | Se transcribieron y compararon temas, intenciones, preguntas de reflexión y aprendizajes de dos lotes. Es una revisión parcial, no cierre integral. |
+| Novenas integralmente cotejadas | **0/119** | Ninguna ha completado todos los controles de texto visible, fuente, fidelidad, pertinencia, duplicados, decisión editorial y derechos. |
+| Jornadas integralmente cotejadas | **0/1.071** | Ninguna jornada tiene aún expediente completo con todos los controles. |
+| Novenas excluidas | **2** | Novena de Aguinaldos/Navidad y Divina Misericordia. No se alteran sus estructuras ni textos. |
+| Ficha complementaria fuera del universo | **Santo Niño de Atocha** | Se conserva como apéndice; no se suma al denominador 119. |
+
+**Aclaración sobre el 16/119:** ese valor aparece en el apartado histórico del plan de avance (sección 6) como un corte inicial de inspección estructural. Es un registro antiguo y quedó superado por los bloques posteriores que documentan 24, 32, 40… hasta 104/119. **No es el avance vigente y no debe volver a comunicarse como tal.** Se conserva como historial, no como indicador actual.
+
+**Aclaración sobre 104/119:** tampoco significa que 104 novenas estén editorialmente cotejadas. Es únicamente el antecedente estructural. La fase textual integral está en 0/119 cierres; la fase 2 ha comenzado con 8 fichas parcialmente inspeccionadas.
+
+**Lotes de fase 2 ya registrados:**
+- Lote 1: San Martín de Porres, San Pedro Claver, San Camilo de Lelis y San Carlo Acutis.
+- Lote 2: San Cayetano, San Expedito, San José Gregorio Hernández y San Judas Tadeo.
+- Las ocho fichas permanecen **parciales / no cerradas**; las lecturas dinámicas exactas y su verificación documental no están completadas.
+
+**Regla para todos los chats y agentes:** antes de informar progreso, leer este bloque y continuar desde el primer registro pendiente del índice maestro. No reconstruir el avance desde un porcentaje aislado ni sumar bloques históricos. Todo avance nuevo debe actualizar primero el registro por novena y día, luego este resumen. No se permite incrementar el contador de cierres sin evidencia de los nueve controles de cierre.
+
+
 **Base de inventario:** `docs/registro-auditoria-novenas.csv` en `main`, blob `514c3178ddb2a0fd312d9d24f8b35dc406a60ba8`.  
 **Alcance:** cotejo literal de la sección «Lectura y reflexión del día» / «Para meditar», incluido el contenido bíblico y los textos dinámicos que realmente muestra la PWA.  
 **Universo estándar:** 119 novenas × 9 días = **1.071 jornadas**.  
