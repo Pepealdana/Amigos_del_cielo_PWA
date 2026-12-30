@@ -338,3 +338,14 @@ Se documentó la diferencia entre la memoria litúrgica de los mártires y los d
 Nueve filas en `PROPUESTA_PREPARADA`, no aprobadas. Los derechos de traducciones CEE/USCCB quedan para revisión global, sin bloquear esta fase. No se modificaron JSON, servicios ni contenido visible de `main`.
 
 **Avance CSV verificado:** 37/119 novenas con nueve jornadas preparadas (333/1.071 jornadas; **31.09 %**), cero aprobaciones editoriales v2. Restan 82 novenas (738 jornadas) por preparar. La siguiente entrada del catálogo después de Cosme y Damián es **Señor de los Milagros de Buga**.
+
+
+### Actualización — Señor de los Milagros de Buga (30-12-2026)
+
+Se cotejó `data/senor-de-los-milagros-de-buga.json` en `main` (9/9 jornadas inline), conservando temas, intenciones diarias y nueve intenciones generales. Se prepararon nueve lecturas RV1909: Jn 19,30; Mc 1,15; Lc 15,24; Mt 18,22; Is 53,4; Rm 8,38-39; Mt 25,35; Hb 12,2 y Ga 2,20. Se atribuyeron correctamente los diálogos: Lc 15,24 corresponde al padre de la parábola; Hb es de autor anónimo; Is 53 se registró como texto del libro profético.
+
+**Derechos:** la página de la Basílica declara ©2024 y “Todos los Derechos Reservados”. El PDF temático institucional 2024 y la novena Redentorista 2021 no exhiben licencia abierta localizada. La Ley colombiana 23 de 1982 protege obras escritas y reserva reproducción/adaptación. Se consultaron los materiales para contexto, temas y fuentes bíblicas, sin copiar plegarias, gozos ni reflexiones. Para reproducirlos o adaptar de cerca se requerirá autorización escrita de titulares; la mera publicación gratuita no concede ese permiso. Los temas e ideas generales se pueden estudiar y desarrollar con redacción original. Las citas RV1909 se registran aparte como texto bíblico de edición histórica de dominio público.
+
+La novena temática PDF 2024 se centra en la oración y tiene una secuencia que no coincide punto por punto con la ficha de Amigos del Cielo; se utiliza como contexto pastoral, no como plantilla textual. No se detectaron duplicados literales normalizados internos ni frente a 331 citas previas; similitud semántica pendiente. Nueve filas en `PROPUESTA_PREPARADA`, no aprobadas. No se modificaron JSON, servicios ni contenido visible de `main`.
+
+**Avance CSV verificado:** 38/119 novenas con nueve jornadas preparadas (342/1.071 jornadas; **31.93 %**), cero aprobaciones editoriales v2. Restan 81 novenas (729 jornadas). Siguiente según `data/novenas.json`: **Virgen de Guadalupe**.
