@@ -155,3 +155,10 @@ El catálogo y el CSV confirman que San Juan Bosco ya estaba preparado (9/9) ant
 Se completaron 9/9 propuestas y se registraron las nueve filas en el CSV con estado `PROPUESTA_PREPARADA`. Fuentes: Dominicos, Universidad Ricardo Palma, Arzobispado de Lima y UNAM. Se utilizó un fragmento del manuscrito autógrafo *Mercedes o heridas del alma* para la jornada 7, pendiente cotejo paleográfico y editorial; las otras ocho citas son bíblicas (RVR1909). Cotejo transversal contra 180 jornadas anteriores: sin duplicados literales exactos ni internos. Se distinguió su condición de laica terciaria dominica y se evitó romantizar las penitencias físicas. No se modificaron JSON, servicios ni `main`.
 
 **Conciliación obligatoria:** la matriz/continuidad anterior indicaba Santa Rita como preparada, pero las nueve filas de Santa Rita en el CSV siguen vacías. No se debe contabilizar esa novena hasta reconstruir y verificar sus nueve filas. Conteo comprobado del CSV tras Santa Rosa: 20/119 novenas (180/1.071 jornadas; 16,81 %), cero aprobaciones editoriales v2. Bloque 6: 1/4 novenas registradas. Próximo trabajo: regularizar Santa Rita antes de pasar a Santa Teresa de Ávila.
+
+
+### Corrección de conciliación del CSV — 30 de diciembre de 2026
+
+La comprobación posterior detectó que el CSV sí contiene las nueve filas de Santa Rita en estado `PROPUESTA_PREPARADA`; la consulta anterior había interpretado mal el resultado y la nota de discrepancia era incorrecta. Se elimina esa advertencia. También se retiraron nueve filas vacías antiguas de Santa Rosa que quedaron duplicadas al incorporar las propuestas; el CSV vuelve a tener exactamente nueve filas para Santa Rosa.
+
+Conteo verificado tras la limpieza: **21/119 novenas preparadas (189/1.071 jornadas; 17,65 %)**, cero aprobaciones editoriales v2. Bloque 6: **2/4** (Santa Rita y Santa Rosa). La siguiente novena es Santa Teresa de Ávila.
