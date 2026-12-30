@@ -409,3 +409,30 @@ Las nueve citas nuevas no repiten literalmente ninguna de las 475 citas textuale
 Conteo CSV verificado: 54/119 novenas preparadas (486/1.071 jornadas; 45,38 %), cero aprobaciones editoriales definitivas. Restan 65 novenas / 585 jornadas. Última preparada: Santa Lucía de Siracusa (santa-lucia-de-siracusa). Siguiente según el orden vigente de data/novenas.json: Santa Cecilia (santa-cecilia). PR #243 sigue abierto y en borrador; no fusionar sin autorización expresa.
 
 Identificadores del corte Santa Lucía: CSV SHA `19aa5246c0cda91a57eb0ed9a9bd6870919089c8`; commit CSV `e8c4be8570040d437d4b12305a25e77143cb5a7d`; ficha JSON sin cambios SHA `ebefc425855dc358b58e6e7d9ebb155b98db5fa5`; PR #243 continúa abierto y en borrador; consultar su head vigente directamente en GitHub, pues cada actualización documental genera un nuevo commit.
+
+
+### Corrección transversal de citas repetidas y Santa Cecilia — 30-12-2026
+
+Se corrigieron cuatro grupos de citas textuales duplicadas detectadas en el cotejo transversal del catálogo:
+- Mt 2,14: se conserva en San José (día 5); se sustituye en Divino Niño Jesús (día 7) por Deut 10,18-19, sobre justicia hacia personas vulnerables y acogida del extranjero.
+- 1 Pe 4,10: se conserva en Santa Marta (día 2); se sustituye en San Cayetano (día 1) por Rom 12,6, sobre los dones recibidos y la vocación.
+- Flp 4,6: se conserva en Santa Marta (día 6); se sustituye en San Expedito (día 9) por 2 Tes 3,13, sobre perseverar en el bien.
+- Mc 10,14: se conserva en Divino Niño Jesús (día 6); se sustituye en Beata Clara Fey (día 3) por Deut 6,7, sobre la transmisión cotidiana de la fe a los hijos.
+
+Al validar las nuevas propuestas apareció una coincidencia adicional: 1 Cor 12,4 ya estaba en Espíritu Santo (día 9). Se reemplazó en Santa Cecilia (día 1) por Stg 1,17. Se ejecutó de nuevo la normalización de las 493 citas registradas: **cero grupos de duplicado literal exacto** en el CSV.
+
+Criterio de control: comparar texto de cita normalizado (acentos, mayúsculas, signos y espacios) entre todas las novenas, no solo dentro de la ficha en curso. Las coincidencias de referencia bíblica con fragmentos distintos deben analizarse semánticamente y no declararse duplicados literales de forma automática; quedan sujetas al cotejo de pertinencia y similitud temática. No se alteraron JSON, oraciones, servicios ni main.
+
+### Santa Cecilia — 9/9 propuestas preparadas (30-12-2026)
+
+Se completaron las nueve filas reservadas de Santa Cecilia (santa-cecilia), conservando exactamente temas, intenciones, preguntas de reflexión, oraciones y acciones de data/santa-cecilia.json. No se modificó la ficha JSON ni el código. Como no se conocen escritos propios conservados de Cecilia, ninguna frase se le atribuye; las nueve lecturas son bíblicas RVR1909.
+
+Lecturas: día 1 Stg 1,17 (dones como dádiva de Dios); día 2 Sal 150,6 (alabanza); día 3 Jn 14,21 (fidelidad a Cristo); día 4 Hch 5,29 (conciencia y obediencia a Dios); día 5 Flp 4,8 (integridad y pureza interior); día 6 1 Cor 10,31 (orientar la creatividad y las acciones a la gloria de Dios); día 7 Ef 5,19 (canto y oración comunitaria); día 8 Is 40,31 (esperanza); día 9 1 Tes 5,18 (gratitud y entrega).
+
+Cautela histórica importante: la asociación de Cecilia con la música no debe presentarse como un dato biográfico probado. El estudio de John A. Rice, *Saint Cecilia in the Renaissance: The Emergence of a Musical Icon* (University of Chicago Press, 2022), explica que la asociación se desarrolló mediante liturgia, arte y tradiciones posteriores; hasta el siglo XV no aparece como figura vinculada a la música. Por ello se presenta como patronazgo y tradición, no como evidencia de que tocara instrumentos o cantara históricamente. Los relatos detallados de su pasión también se distinguen de los datos firmes sobre su culto.
+
+Cautelas pastorales: Hch 5,29 se contextualiza como testimonio de conciencia y libertad religiosa, sin justificar coacción o violencia; Flp 4,8 se interpreta sin moralismo ni vergüenza corporal; Is 40,31 no se utiliza para glorificar el sufrimiento; 1 Tes 5,18 no obliga a agradecer abusos o injusticias. Las nueve filas quedan en PROPUESTA_PREPARADA, no aprobadas. RVR1909 es texto de dominio público; los enlaces son localizadores.
+
+Conteo CSV verificado: 55/119 novenas preparadas (495/1.071 jornadas; 46,22 %), cero aprobaciones editoriales definitivas. Restan 64 novenas / 576 jornadas. Última preparada: Santa Cecilia (santa-cecilia). Siguiente según data/novenas.json: Santa Bárbara (santa-barbara). PR #243 sigue abierto y en borrador; no fusionar sin autorización expresa.
+
+Identificadores del corte Santa Cecilia: CSV SHA `3056d834b2150aa452c9c73b58a82bd06b6da020`; commit de preparación `ca31dae409747a6e18f22b5a4bb9f31e3df67294`; commit de corrección adicional de la jornada 1 `58181df61843795f78459f36bcc5b285cf0a6eca`; ficha JSON sin cambios SHA `2b6b3a9a9dcad52d74e98d0da2e20225e1e3ff8b`.
