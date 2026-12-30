@@ -1721,3 +1721,55 @@ Se completaron las nueve filas vacías existentes. No se detectaron duplicados l
 **Fuentes bíblicas:** Jn 19 https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/Juan/19; Mc 1 https://www.bible.com/es/bible/1718/MRK.1.RVR09; Lc 15 https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/Lucas/15; Mt 18 https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/Mateo/18; Is 53 https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/Isaias/53; Rm 8 https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/Romanos/8; Mt 25 https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/Mateo/25; Hb 12 https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/Hebreos/12; Ga 2 https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/G%C3%A1latas/2.
 
 **Alcance técnico:** no se modificaron JSON, servicios ni contenido visible de `main`; la ficha es inline. El trabajo se limita al cotejo y registro documental.
+
+
+## Nuestra Señora de Guadalupe — 9 jornadas preparadas (30-12-2026)
+
+### Naturaleza de la devoción y criterio de atribución
+
+Nuestra Señora de Guadalupe es una advocación mariana, no una autora individual con escritos propios verificables. No se presentan como citas autógrafas suyas frases del Nican Mopohua ni formulaciones devocionales posteriores. Se prepararon nueve pasajes bíblicos conectados con los temas ya presentes en la ficha: Lc 1,38 (María en la Anunciación), Lc 1,48 (María en el Magníficat), Is 41,10 (oráculo transmitido por Isaías), Jn 2,5 (María en Caná), Jos 24,15 (Josué), Ef 2,14 (san Pablo, referido a Cristo), Hb 12,1 (autor anónimo de Hebreos), Mt 28,19 (Jesús en la misión a los discípulos) y Jn 19,27 (Jesús al discípulo amado). Se distingue quién habla y quién narra.
+
+Las nueve filas vacías preexistentes del CSV se diligenciaron conservando temas e intenciones. Las citas proceden de Reina-Valera 1909 (RV1909), edición histórica; se registran como citas bíblicas, no como palabras propias de María de Guadalupe. Al ser una traducción protestante, su uso queda identificado con precisión; no se incorporaron libros deuterocanónicos.
+
+### Tradición guadalupana y cautela histórica
+
+El Nican Mopohua es un texto náhuatl fundamental de la tradición guadalupana, pero su datación y autoría no deben expresarse como consenso cerrado. Rodrigo Martínez Baracs, del Instituto de Investigaciones Históricas de la UNAM, recuerda que el relato náhuatl se publicó en 1649 dentro del Huei tlamahuiçoltica de Luis Lasso de la Vega y que la primera narración impresa en castellano de Miguel Sánchez apareció en 1648. Otros estudios debaten la autoría, fecha de composición y transmisión textual. Por tanto, se describe como relato fundamental de la tradición, con autoría atribuida/discutida, no como testimonio autógrafo de Juan Diego ni como fuente de datación indiscutida.
+
+Fuentes académicas y de contexto:
+- Rodrigo Martínez Baracs, “Notas sobre la elaboración del Nican Mopohua”, Instituto de Investigaciones Históricas, UNAM: https://historicas.unam.mx/publicaciones/publicadigital/libros/homenaje/04_14_notas_elaboracion.pdf
+- Frances Karttunen, “Nahua Humanism and Ethnohistory: Antonio Valeriano and a Letter…”, Estudios de Cultura Náhuatl 52 (2016): https://nahuatl.historicas.unam.mx/index.php/ecn/article/download/77806/68855/228738
+- Timothy Matovina, “The First Guadalupan Pastoral Manual: Luis Laso de la Vega’s Huei Tlamahuiçoltica (1649)”, Horizons 40/2 (2013): https://www.cambridge.org/core/journals/horizons/article/abs/first-guadalupan-pastoral-manual-luis-laso-de-vegas-huei-tlamahuicoltica-1649/E8C15B56F13CE2460D6DAA2A86524EFF
+- Basílica de Santa María de Guadalupe, “Documentos históricos” (fuente institucional que sostiene la atribución tradicional a Valeriano; se lee junto con el debate académico): https://virgendeguadalupe.org.mx/documentos-historicos/
+
+### Propuestas de lectura bíblica
+
+| Día | Cita breve | Autoría / voz | Localización |
+|---:|---|---|---|
+| 1 | «He aquí la sierva del Señor; hágase á mí conforme á tu palabra» | María, según Lucas | Lc 1,38 — RV1909 |
+| 2 | «ha mirado á la bajeza de su criada» | María, Magníficat | Lc 1,48 — RV1909 |
+| 3 | «No temas, porque yo soy contigo» | Oráculo divino transmitido por Isaías | Is 41,10 — RV1909 |
+| 4 | «Haced todo lo que os dijere» | María, en Caná | Jn 2,5 — RV1909 |
+| 5 | «yo y mi casa serviremos á Jehová» | Josué | Jos 24,15 — RV1909 |
+| 6 | «él es nuestra paz» | San Pablo, referido a Cristo | Ef 2,14 — RV1909 |
+| 7 | «corramos con paciencia la carrera que nos es propuesta» | Autor anónimo de Hebreos | Hb 12,1 — RV1909 |
+| 8 | «id, y doctrinad á todos los Gentiles» | Jesús, según Mateo | Mt 28,19 — RV1909 |
+| 9 | «He ahí tu madre» | Jesús, desde la cruz | Jn 19,27 — RV1909 |
+
+### Cautelas de interpretación
+
+- La Anunciación y el Magníficat presentan a María como discípula que escucha y responde; no se deben convertir sus palabras evangélicas en citas de una obra autógrafa.
+- La frase de Caná señala a Jesús y su palabra; la devoción mariana conserva así su orientación cristológica.
+- Jos 24,15 no debe emplearse para imponer prácticas religiosas ni encubrir conflictos o abusos familiares.
+- Ef 2,14 habla de reconciliación en Cristo; unidad no significa negar injusticias ni exigir reconciliación sin verdad, protección y reparación.
+- Hb 12,1 invita a perseverar, no a tolerar violencia, abandonar tratamientos ni aceptar agotamiento dañino.
+- Mt 28,19 no legitima coacción, discriminación ni imposición cultural; la misión cristiana respeta la libertad y dignidad de las personas.
+- Jn 19,27 es una palabra de Jesús al discípulo amado. La lectura mariana posterior no debe borrar el contexto de la cruz ni presentarla como frase pronunciada por María.
+- El Nican Mopohua se utiliza como fuente para estudiar la tradición; no se copian traducciones ni se reproducen frases protegidas de ediciones contemporáneas.
+
+### Duplicados, derechos y alcance
+
+Cotejo literal normalizado: coincidencias: «id, y doctrinad á todos los Gentiles» La revisión de similitud semántica transversal queda pendiente. Las nueve filas quedan PROPUESTA_PREPARADA, no aprobadas.
+
+Los textos RV1909 se registran como edición histórica; se conserva atribución y se distingue la edición bíblica de los archivos digitales modernos, cuyas condiciones deben comprobarse antes de reutilizar materiales editoriales. Las traducciones contemporáneas del Nican Mopohua, fotografías, notas y estudios no se consideran de libre reproducción por estar disponibles en línea. No se copian oraciones ni reflexiones de la Basílica.
+
+Alcance técnico: no se modificaron JSON, servicios ni contenido visible de main; la ficha es inline. El trabajo se limita al cotejo y registro documental.
