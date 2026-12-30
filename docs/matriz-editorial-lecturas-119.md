@@ -1696,3 +1696,140 @@ Las nueve jornadas incluyen referencias bíblicas: Lucas 11,1-4; Marcos 1,14-15;
 | 9 | Perseverancia | Caminar con María hacia Cristo | Hebreos 12,1-3 | Pendiente de auditoría |
 
 **Balance del bloque:** 8 novenas y 72 jornadas adicionales inspeccionadas. El avance acumulado de esta matriz queda en **80/119 novenas (720/1.071 jornadas)**; restan **39 novenas (351 jornadas)**. El avance es estructural y no equivale a aprobación doctrinal, bibliográfica o de derechos. No se modificó ningún JSON ni contenido visible de la PWA. Quedan pendientes el cotejo directo de las citas bíblicas con una edición de traducción identificada, la inspección visual de cada lectura dinámica y la verificación de fuentes primarias y derechos de reproducción.
+
+
+### Bloque 10 — ocho novenas marianas (72 jornadas): cotejo estructural
+
+**Archivos inspeccionados en `main`:** `virgen-de-lujan.json`, `virgen-de-chiquinquira.json`, `virgen-de-coromoto.json`, `virgen-de-suyapa.json`, `virgen-de-la-caridad-del-cobre.json`, `virgen-de-el-quinche.json`, `virgen-de-caacupe.json`, `virgen-de-la-merced.json`. Se cotejaron las nueve jornadas por ficha, el inventario CSV, `data/escritos.json` y `js/services/acompanamientoEspiritualService.js`.
+
+**Resultado común:** ninguna de las ocho fichas contiene `days[].bible`; las jornadas no registran referencias bíblicas directas en su estructura. Tampoco hay entradas de estas advocaciones en el banco de escritos propios, que está orientado a autores santos y beatos. En consecuencia, el acompañamiento visible depende de la selección dinámica de textos pontificios por palabras clave; debe verificarse la cita concreta que resulta para cada día y su correspondencia temática. No se asignan categorías B/C/D/E sin inspección de la lectura renderizada y cotejo de la fuente exacta.
+
+#### Nuestra Señora de Luján
+
+La ficha presenta fe, confianza, peregrinación, familia, esperanza, oración, caridad, paz y entrega. La intención del día 8 menciona Argentina e Hispanoamérica, por lo que la novena tiene una orientación nacional explícita; debe evitarse universalizar el rango litúrgico de Argentina, ya que el inventario advierte que la solemnidad está verificada para ese calendario y no se extrapola a otros países. Las fuentes actualmente consignadas en el JSON son referencias bibliográficas en texto plano y no enlaces documentales completos, por lo que falta una ruta verificable para cada afirmación histórica y litúrgica.
+
+| Día | Tema | Título | Intención | Estado |
+|---:|---|---|---|---|
+| 1 | Fe | Decir sí a Dios | Por quienes atraviesan una crisis de fe o necesitan recuperar la esperanza. | Pendiente de auditoría |
+| 2 | Confianza | Poner nuestras preocupaciones en Dios | Por quienes viven ansiedad, incertidumbre o dificultades familiares. | Pendiente de auditoría |
+| 3 | Peregrinación | Caminar con perseverancia | Por los peregrinos y por quienes buscan una nueva dirección para su vida. | Pendiente de auditoría |
+| 4 | Familia | Cuidar a los nuestros | Por las familias, especialmente aquellas que atraviesan conflictos, enfermedad o separación. | Pendiente de auditoría |
+| 5 | Esperanza | Mirar hacia adelante | Por quienes han perdido la esperanza y por quienes atraviesan duelo o grandes cambios. | Pendiente de auditoría |
+| 6 | Oración | Aprender a permanecer con Dios | Por quienes están alejados de la oración y por quienes necesitan encontrar momentos de silencio. | Pendiente de auditoría |
+| 7 | Caridad | Servir a quienes sufren | Por enfermos, pobres, personas solas y quienes atraviesan situaciones de vulnerabilidad. | Pendiente de auditoría |
+| 8 | Paz | Ser instrumentos de reconciliación | Por la paz de Argentina, de Hispanoamérica y del mundo. | Pendiente de auditoría |
+| 9 | Entrega | Caminar siempre hacia Cristo | Por todas las intenciones presentadas durante esta novena y por quienes peregrinan buscando a Dios. | Pendiente de auditoría |
+
+#### Nuestra Señora del Rosario de Chiquinquirá
+
+La secuencia abarca fe, Rosario, esperanza, unidad, paz, servicio, familia, evangelización y entrega. La orientación colombiana aparece de forma explícita en las jornadas 4, 5 y 9. Las fuentes están descritas de forma genérica (Conferencia Episcopal, diócesis y homilía de 1986), sin URL individual en el JSON; completar referencias documentales exactas. Cotejar la historia de la imagen y su reconocimiento eclesial con fuentes del santuario y de la diócesis, distinguiendo tradición devocional y documentación histórica. El contenido es temáticamente coherente como novena mariana general, pero aún no hay lecturas bíblicas específicas registradas.
+
+| Día | Tema | Título | Intención | Estado |
+|---:|---|---|---|---|
+| 1 | Fe | Creer y confiar en Dios | Por quienes atraviesan una crisis de fe o necesitan recuperar la esperanza. | Pendiente de auditoría |
+| 2 | Rosario | Contemplar a Cristo con María | Por las familias que rezan el Rosario y por quienes desean aprender a orar. | Pendiente de auditoría |
+| 3 | Esperanza | Permanecer firmes en la dificultad | Por enfermos, familias en crisis y personas que viven situaciones de incertidumbre. | Pendiente de auditoría |
+| 4 | Unidad | Construir comunión | Por la unidad de las familias, comunidades y de todo el pueblo colombiano. | Pendiente de auditoría |
+| 5 | Paz | Ser instrumentos de reconciliación | Por Colombia y por todos los lugares donde existen violencia, división o conflicto. | Pendiente de auditoría |
+| 6 | Servicio | Servir a los demás | Por quienes trabajan al servicio de la Iglesia y por quienes ayudan a personas vulnerables. | Pendiente de auditoría |
+| 7 | Familia | Cuidar el hogar | Por las familias, especialmente aquellas que viven enfermedad, pobreza, separación o conflictos. | Pendiente de auditoría |
+| 8 | Evangelización | Llevar a Cristo a los demás | Por sacerdotes, religiosos, catequistas, misioneros y familias evangelizadoras. | Pendiente de auditoría |
+| 9 | Entrega | Caminar siempre hacia Cristo | Por todas las intenciones presentadas durante esta novena y por Colombia. | Pendiente de auditoría |
+
+#### Nuestra Señora de Coromoto
+
+La ficha incorpora fe, conversión, esperanza, familia, unidad, servicio, pueblos y culturas, evangelización y entrega. El día 7 es especialmente relevante: debe documentarse la relación de la advocación con el pueblo indígena y el contexto histórico, sin presentar una narración tradicional como si todos sus detalles estuvieran corroborados por fuentes contemporáneas. Las fuentes pontificias citadas ofrecen contexto eclesial, pero deben añadirse enlaces directos y comprobar los documentos. La intención por Venezuela y sus hijos dentro y fuera del país está claramente expresada.
+
+| Día | Tema | Título | Intención | Estado |
+|---:|---|---|---|---|
+| 1 | Fe | Acoger a Dios con confianza | Por quienes atraviesan dudas, dificultades o crisis de fe. | Pendiente de auditoría |
+| 2 | Conversión | Abrir el corazón a Cristo | Por quienes buscan a Dios y por quienes desean comenzar de nuevo. | Pendiente de auditoría |
+| 3 | Esperanza | Permanecer firmes en la dificultad | Por los enfermos, las familias en crisis y quienes viven situaciones de incertidumbre. | Pendiente de auditoría |
+| 4 | Familia | Cuidar el hogar | Por las familias, especialmente las que viven enfermedad, separación, pobreza o conflictos. | Pendiente de auditoría |
+| 5 | Unidad | Construir fraternidad | Por la unidad de las familias, comunidades y de todo el pueblo venezolano. | Pendiente de auditoría |
+| 6 | Servicio | Servir con caridad | Por quienes sirven a la Iglesia y por quienes acompañan a personas vulnerables. | Pendiente de auditoría |
+| 7 | Pueblos y culturas | Reconocer la dignidad de cada pueblo | Por los pueblos indígenas y por quienes trabajan por su dignidad y bienestar. | Pendiente de auditoría |
+| 8 | Evangelización | Llevar a Cristo a los demás | Por sacerdotes, religiosos, catequistas, misioneros y familias evangelizadoras. | Pendiente de auditoría |
+| 9 | Entrega | Caminar siempre hacia Cristo | Por todas las intenciones presentadas durante esta novena, por Venezuela y por sus hijos dentro y fuera del país. | Pendiente de auditoría |
+
+#### Nuestra Señora de Suyapa
+
+Las jornadas recorren fe, misericordia, familia, unidad, esperanza, caridad, evangelización, paz y entrega, con intenciones nacionales hondureñas. La ficha cita discursos pontificios y documentación de la Iglesia en Honduras, incluido un misal propio. El rango litúrgico de solemnidad del 3 de febrero ya figura como verificado en el inventario, pero la auditoría de las nueve jornadas sigue pendiente. Revisar que las referencias históricas a la imagen, su hallazgo y el desarrollo de la devoción procedan de fuentes eclesiales/históricas identificables y que el calendario local no se generalice a la Iglesia universal.
+
+| Día | Tema | Título | Intención | Estado |
+|---:|---|---|---|---|
+| 1 | Fe | Confiar en Dios | Por quienes atraviesan dudas o dificultades de fe. | Pendiente de auditoría |
+| 2 | Misericordia | Acoger el amor de Dios | Por enfermos, personas solas y quienes necesitan experimentar misericordia. | Pendiente de auditoría |
+| 3 | Familia | Cuidar el hogar | Por las familias, especialmente las que viven enfermedad, separación o conflictos. | Pendiente de auditoría |
+| 4 | Unidad | Construir fraternidad | Por la unidad de las familias, comunidades y del pueblo hondureño. | Pendiente de auditoría |
+| 5 | Esperanza | Permanecer firmes en la dificultad | Por quienes viven enfermedad, pobreza, duelo o incertidumbre. | Pendiente de auditoría |
+| 6 | Caridad | Servir a los demás | Por quienes sirven a la Iglesia y acompañan a personas vulnerables. | Pendiente de auditoría |
+| 7 | Evangelización | Llevar a Cristo a los demás | Por sacerdotes, religiosos, catequistas, misioneros y familias evangelizadoras. | Pendiente de auditoría |
+| 8 | Paz | Ser instrumentos de reconciliación | Por Honduras y por todos los lugares donde existen violencia, división o conflicto. | Pendiente de auditoría |
+| 9 | Entrega | Caminar siempre hacia Cristo | Por todas las intenciones presentadas durante esta novena y por Honduras. | Pendiente de auditoría |
+
+#### Nuestra Señora de la Caridad del Cobre
+
+La ficha incluye intenciones con contexto cubano y de la diáspora: convivencia, dignidad, autoridades y bien común, unidad nacional, peregrinos, enfermos, reconciliación familiar, cuidado de personas vulnerables e Iglesia en Cuba. El día 3 tiene una intención dirigida a autoridades y responsables del bien común, mientras que su reflexión pregunta por la atención a la familia; hay un desajuste claro entre intención y reflexión que debe revisarse en una fase editorial posterior. El día 4 pide libertad, paz y fraternidad; mantener el lenguaje en clave de dignidad humana y reconciliación, sin convertir la novena en un posicionamiento partidista. Las fuentes vaticanas son directas y pertinentes, pero debe revisarse la fecha/titularidad de la fuente diocesana de 2026.
+
+| Día | Tema | Título | Intención | Estado |
+|---:|---|---|---|---|
+| 1 | Fe | Creer y confiar en Dios | Por quienes buscan mantener la fe en medio de la incertidumbre, especialmente en Cuba y entre las familias que viven lejos de su tierra. | Pendiente de auditoría |
+| 2 | Caridad | Vivir el amor al prójimo | Por la convivencia entre personas de distintos orígenes, generaciones y maneras de pensar; para que prevalezcan el respeto y la dignidad. | Pendiente de auditoría |
+| 3 | Familia | Cuidar el hogar | Por las autoridades y los responsables del bien común, para que trabajen con justicia y busquen condiciones de vida dignas para todos. | Pendiente de auditoría |
+| 4 | Unidad | Construir fraternidad | Por Cuba y por todos sus hijos, dentro y fuera de la isla, para que encuentren caminos de encuentro, libertad, paz y fraternidad. | Pendiente de auditoría |
+| 5 | Esperanza | Permanecer firmes en la dificultad | Por los peregrinos, los enfermos y quienes atraviesan pérdidas o dificultades, para que reciban compañía y consuelo. | Pendiente de auditoría |
+| 6 | Reconciliación | Sanar heridas y buscar la paz | Por las familias divididas por conflictos, distancia o resentimientos, para que puedan avanzar hacia una reconciliación verdadera y prudente. | Pendiente de auditoría |
+| 7 | Servicio | Servir a los demás | Por los hogares, los niños, los jóvenes, los ancianos y las personas enfermas o solas, para que reciban protección y cuidado. | Pendiente de auditoría |
+| 8 | Evangelización | Llevar a Cristo a los demás | Por la Iglesia en Cuba, sus pastores, comunidades, catequistas y misioneros, para que anuncien el Evangelio con fidelidad y caridad. | Pendiente de auditoría |
+| 9 | Entrega | Caminar siempre hacia Cristo | Por la intención particular presentada en esta novena y por todos los cubanos que piden a María fortaleza, esperanza y paz. | Pendiente de auditoría |
+
+#### Nuestra Señora de El Quinche
+
+La novena aborda fe, perseverancia, servicio, comunión, esperanza, reconciliación, evangelización, misión y entrega. La intención del día 8 menciona expresamente a los pueblos indígenas y a quienes viven en las periferias, por lo que requiere fuentes que expliquen el contexto cultural y eclesial del santuario sin homogeneizar a las comunidades indígenas. Hay dos referencias al Ángelus de Juan Pablo II de 12 de julio de 1992 en el listado de fuentes; depurar duplicación y enlazar una sola referencia primaria. Varias fuentes están en texto plano y necesitan URL o datos bibliográficos completos. No hay citas bíblicas diarias registradas.
+
+| Día | Tema | Título | Intención | Estado |
+|---:|---|---|---|---|
+| 1 | Fe | Confiar en Dios | Por Ecuador y todos sus habitantes. | Pendiente de auditoría |
+| 2 | Perseverancia | Caminar sin abandonar la misión | Por las familias y comunidades que peregrinan con fe. | Pendiente de auditoría |
+| 3 | Servicio | Poner nuestros dones al servicio de los demás | Por quienes buscan reconciliación, consuelo y esperanza. | Pendiente de auditoría |
+| 4 | Comunión | Construir una Iglesia que acoge | Por la Iglesia y sus comunidades. | Pendiente de auditoría |
+| 5 | Esperanza | Mantener la esperanza en la dificultad | Por quienes atraviesan momentos de sufrimiento. | Pendiente de auditoría |
+| 6 | Reconciliación | Buscar la paz y sanar heridas | Por las familias y comunidades divididas. | Pendiente de auditoría |
+| 7 | Evangelización | Llevar a Cristo a los demás | Por quienes anuncian el Evangelio. | Pendiente de auditoría |
+| 8 | Misión | Salir al encuentro de los demás | Por los pueblos indígenas y por quienes viven en las periferias. | Pendiente de auditoría |
+| 9 | Entrega | Caminar siempre hacia Jesucristo | Por Ecuador, sus peregrinos y toda la Iglesia. | Pendiente de auditoría |
+
+#### Nuestra Señora de Caacupé
+
+La ficha se organiza alrededor de fe, esperanza, familia, unidad, evangelización, perseverancia, servicio, reconciliación y entrega, con intenciones por Paraguay y sus habitantes. El inventario señala que la solemnidad se celebra en el calendario paraguayo; no debe extenderse ese rango a otros territorios sin una fuente propia. El listado de fuentes combina homilías pontificias, documentos eclesiales, cultura, turismo y una narración tradicional. Separar las fuentes doctrinales/litúrgicas de las fuentes turísticas y de los relatos de origen; estos últimos pueden aportar contexto, pero no tienen el mismo peso probatorio. No hay referencias bíblicas diarias en el JSON.
+
+| Día | Tema | Título | Intención | Estado |
+|---:|---|---|---|---|
+| 1 | Fe | Confiar en Dios | Por Paraguay y todos sus habitantes. | Pendiente de auditoría |
+| 2 | Esperanza | Permanecer firmes en la dificultad | Por quienes atraviesan dificultades. | Pendiente de auditoría |
+| 3 | Familia | Cuidar el hogar y la comunidad | Por las familias paraguayas. | Pendiente de auditoría |
+| 4 | Unidad | Construir fraternidad | Por la unidad y la paz del pueblo paraguayo. | Pendiente de auditoría |
+| 5 | Evangelización | Llevar a Cristo a los demás | Por la evangelización del Paraguay. | Pendiente de auditoría |
+| 6 | Perseverancia | Seguir caminando con María | Por quienes peregrinan y buscan renovar su fe. | Pendiente de auditoría |
+| 7 | Servicio | Poner la fe en obras | Por los pobres, enfermos y personas que sufren. | Pendiente de auditoría |
+| 8 | Reconciliación | Sanar heridas y buscar la paz | Por las familias y comunidades divididas. | Pendiente de auditoría |
+| 9 | Entrega | Caminar siempre hacia Jesucristo | Por Paraguay, su Iglesia y todos sus hijos. | Pendiente de auditoría |
+
+#### Nuestra Señora de la Merced
+
+La ficha presenta misericordia, libertad, caridad, familia, perdón, esperanza, servicio, justicia y entrega. La relación con la Orden de la Merced y su carisma histórico de redención de cautivos debe ocupar un lugar documental explícito; las fuentes pontificias citadas sobre la Orden y su aniversario son pertinentes, pero se necesita enlazar y cotejar los textos completos. La novena actual aplica el tema de libertad a personas privadas de libertad y sus familias, lo que es coherente con el carisma mercedario, siempre que se mantenga el respeto a la dignidad de las personas privadas de libertad y se evite reducirlas a su situación penal. La jornada 4 tiene una intención concreta sobre las familias de personas privadas de libertad, pero su reflexión pregunta de forma genérica por la propia familia; valorar si responde de manera suficiente a la intención.
+
+| Día | Tema | Título | Intención | Estado |
+|---:|---|---|---|---|
+| 1 | Misericordia | Mirar el sufrimiento con compasión | Por quienes viven situaciones de sufrimiento y abandono. | Pendiente de auditoría |
+| 2 | Libertad | Buscar la libertad que Cristo ofrece | Por quienes viven alguna forma de esclavitud interior o exterior. | Pendiente de auditoría |
+| 3 | Caridad | Servir a quien necesita ayuda | Por las personas vulnerables y necesitadas. | Pendiente de auditoría |
+| 4 | Familia | Acompañar a quienes sufren | Por las familias de las personas privadas de libertad. | Pendiente de auditoría |
+| 5 | Perdón | Abrir caminos de reconciliación | Por quienes buscan reconciliarse y reconstruir sus vidas. | Pendiente de auditoría |
+| 6 | Esperanza | No perder la confianza en Dios | Por quienes viven momentos de desesperanza. | Pendiente de auditoría |
+| 7 | Servicio | Poner la fe al servicio de los demás | Por quienes trabajan al servicio de personas privadas de libertad. | Pendiente de auditoría |
+| 8 | Justicia | Defender la dignidad humana | Por una sociedad que respete la dignidad y los derechos de todos. | Pendiente de auditoría |
+| 9 | Entrega | Caminar hacia Cristo, verdadera libertad | Por la Iglesia, por quienes sufren y por todos los que necesitan experimentar la misericordia de Dios. | Pendiente de auditoría |
+
+**Balance del bloque:** 8 novenas y 72 jornadas adicionales inspeccionadas. El avance acumulado de esta matriz queda en **88/119 novenas (792/1.071 jornadas)**; restan **31 novenas (279 jornadas)**. El avance es estructural y no equivale a aprobación doctrinal, bibliográfica o de derechos. No se modificó ningún JSON ni contenido visible de la PWA. Pendiente: añadir referencias bíblicas apropiadas y cotejadas, completar enlaces documentales, inspeccionar la lectura pontificia dinámica de cada día y revisar los desajustes señalados en las intenciones y reflexiones.
