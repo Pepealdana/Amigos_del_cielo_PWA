@@ -664,3 +664,46 @@ Se seleccionaron dos citas breves atribuidas a Carlo y transmitidas por document
 - Las nueve filas del CSV están en `PROPUESTA_PREPARADA`, no aprobadas.
 
 **Fuentes:** [Dicasterio para las Causas de los Santos — Carlo Acutis](https://www.causesanti.va/it/santi-e-beati/carlo-acutis.html); [León XIV — Homilía de canonización, 7-09-2025](https://www.vatican.va/content/leo-xiv/es/homilies/2025/documents/20250907-omelia-frassati-acutis.html); [Francisco — Mensaje para la XXXIX Jornada Mundial de la Juventud, 2024](https://www.vatican.va/content/francesco/es/messages/youth/documents/papa-francesco_20240829_messaggio-giovani_2024.html).
+
+
+## San Cayetano de Thiene — nueve propuestas preparadas (30 de diciembre de 2026)
+
+Se completaron nueve jornadas conservando los temas e intenciones originales: vocación y talentos, renovación interior, pobreza evangélica, fundación teatina, caridad efectiva, trabajo digno, Providencia, servicio y perseverancia.
+
+### Fuentes y selección de citas
+
+La fuente eclesial principal es la carta de Juan Pablo II por el V centenario del nacimiento de San Cayetano (7-08-1980). Documenta su nacimiento en Vicenza en octubre de 1480, formación en Padua, trabajo en la Curia, servicio en el Oratorio del Divino Amor y hospitales, profesión de los votos con sus compañeros el 14-09-1524 y fundación de los Clérigos Regulares. El Papa recuerda que su espiritualidad unía oración, sacramentos y caridad hacia pobres y enfermos, y lo presenta como testigo de la pobreza evangélica y de la confianza en la Providencia.
+
+Se utilizó además una carta de Cayetano a sus primos Fernando y Jerónimo, fechada en Roma el 22-08-1524, conocida aquí por la transcripción castellana publicada por los Teatinos en *Dejaré correr la barca*, sección V. La frase «Veo a Cristo pobre, y a mí rico» se atribuye a esa carta, pero debe cotejarse con el original conservado en Vicenza y con la edición crítica antes de aprobarla. También se incluye la frase sobre el «fervor del efecto», que Juan Pablo II atribuye expresamente a Cayetano en su carta de 1980; debe verificarse su fuente anterior en la colección de escritos.
+
+| Día | Fuente | Localización |
+|---:|---|---|
+| 1 | Primera carta de san Pedro | 1 Pe 4,10; RVR1909 |
+| 2 | Carta de Cayetano a sus primos | Roma, 22-08-1524; transcripción teatina, sección V |
+| 3 | Cayetano, citado por Juan Pablo II | Carta por el V centenario, 7-08-1980 |
+| 4 | Hechos de los Apóstoles | Hch 2,44; RVR1909 |
+| 5 | Libro de los Proverbios | Prov 14,31; RVR1909 |
+| 6 | Deuteronomio | Dt 24,14; RVR1909 |
+| 7 | Carta a los Hebreos | Heb 13,16; RVR1909 |
+| 8 | Segunda carta a los Corintios | 2 Cor 9,7; RVR1909 |
+| 9 | Primera carta a Timoteo | 1 Tim 6,18; RVR1909 |
+
+### Cotejo transversal y precisión devocional
+
+- Se cotejaron las nueve citas frente a las 117 propuestas anteriores. No se detectaron repeticiones literales.
+- Se sustituyó Mt 6,33 porque ya es el lema de la ficha general de San Cayetano; la jornada 1 usa 1 Pe 4,10 para tratar la vocación y el servicio de los talentos.
+- La asociación popular de San Cayetano con el pan y el trabajo se presenta como devoción especialmente arraigada en Argentina, no como patronazgo universal formal ni como garantía de conseguir empleo.
+- La confianza en la Providencia no se presenta como pasividad: se vincula con el trabajo responsable, la justicia laboral, la solidaridad y la ayuda concreta.
+- Se evita describir su vida como una conversión dramática a partir de un pecado personal no documentado; se habla de renovación interior y opción evangélica.
+- La pobreza evangélica se explica como desprendimiento y solidaridad, sin despreciar el sustento legítimo de las familias.
+
+### Pendientes editoriales y de derechos
+
+- Cotejar la carta del 22-08-1524 con el original conservado en Vicenza y documentar edición, folio y titularidad de la traducción castellana.
+- Localizar la frase «Las almas se purifican…» en los escritos de Cayetano y verificar su texto y contexto antes de aprobar.
+- Cotejar literalmente los siete pasajes bíblicos con un ejemplar fiable de Reina-Valera 1909; confirmar ortografía y puntuación.
+- La traducción castellana de la carta de Juan Pablo II es moderna; revisar derechos antes de reproducir fragmentos en la aplicación.
+- No modificar `data/san-cayetano.json`, `data/escritos.json`, servicios ni contenido visible de `main`.
+- Las nueve filas del CSV están en `PROPUESTA_PREPARADA`, no aprobadas.
+
+**Fuentes:** [Juan Pablo II, carta por el V centenario de San Cayetano, 7-08-1980](https://www.vatican.va/content/john-paul-ii/es/messages/pont_messages/1980/documents/hf_jp-ii_mes_19800807_centenario-thiene.html); [Teatinos, San Cayetano](https://teatinos.org/san-cayetano/); [Teatinos, *Dejaré correr la barca*, carta del 22-08-1524](https://teatinos.org/wp-content/uploads/2019/01/Dejar%C3%A9-correr-la-Barca-San-Cayetano.pdf); [Francisco, discurso a los Teatinos, 14-09-2024](https://www.vatican.va/content/francesco/es/speeches/2024/september/documents/20240914-teatini.pdf).
