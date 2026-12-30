@@ -1723,53 +1723,49 @@ Se completaron las nueve filas vacías existentes. No se detectaron duplicados l
 **Alcance técnico:** no se modificaron JSON, servicios ni contenido visible de `main`; la ficha es inline. El trabajo se limita al cotejo y registro documental.
 
 
-## Nuestra Señora de Guadalupe — 9 jornadas preparadas (30-12-2026)
+## Nuestra Señora de Guadalupe — revisión complementaria con fuentes pontificias (30-12-2026)
 
-### Naturaleza de la devoción y criterio de atribución
+### Naturaleza de la advocación y criterio de selección
 
-Nuestra Señora de Guadalupe es una advocación mariana, no una autora individual con escritos propios verificables. No se presentan como citas autógrafas suyas frases del Nican Mopohua ni formulaciones devocionales posteriores. Se prepararon nueve pasajes bíblicos conectados con los temas ya presentes en la ficha: Lc 1,38 (María en la Anunciación), Lc 1,48 (María en el Magníficat), Is 41,10 (oráculo transmitido por Isaías), Jn 2,5 (María en Caná), Jos 24,15 (Josué), Ef 2,14 (san Pablo, referido a Cristo), Hb 12,1 (autor anónimo de Hebreos), 1 Pe 3,15 (exhortación epistolar atribuida a san Pedro) y Jn 19,27 (Jesús al discípulo amado). Se distingue quién habla y quién narra.
+Guadalupe es una advocación mariana, no una autora individual con escritos propios verificables. Se conserva la distinción entre palabras bíblicas puestas en labios de María, voces de otros personajes evangélicos, tradición guadalupana y reflexión magisterial. No se presentan frases del Nican Mopohua como citas autógrafas de la Virgen ni como transcripciones históricas indiscutidas.
 
-Las nueve filas vacías preexistentes del CSV se diligenciaron conservando temas e intenciones. Las citas proceden de Reina-Valera 1909 (RV1909), edición histórica; se registran como citas bíblicas, no como palabras propias de María de Guadalupe. Al ser una traducción protestante, su uso queda identificado con precisión; no se incorporaron libros deuterocanónicos.
+A partir del criterio transversal para las advocaciones marianas, se enriqueció la propuesta anterior con fuentes pontificias dedicadas específicamente a Guadalupe. Se conservaron cuatro citas bíblicas que aportan elementos evangélicos propios (Anunciación, Caná y perseverancia) y se sustituyeron cinco pasajes bíblicos genéricos por fragmentos breves de Juan Pablo II y Francisco. La selección se concentra en Juan Diego, la esperanza del Tepeyac, la familia, la inculturación, la evangelización de América y el discipulado de María.
 
-### Tradición guadalupana y cautela histórica
+### Propuestas de lectura — nueve jornadas
 
-El Nican Mopohua es un texto náhuatl fundamental de la tradición guadalupana, pero su datación y autoría no deben expresarse como consenso cerrado. Rodrigo Martínez Baracs, del Instituto de Investigaciones Históricas de la UNAM, recuerda que el relato náhuatl se publicó en 1649 dentro del Huei tlamahuiçoltica de Luis Lasso de la Vega y que la primera narración impresa en castellano de Miguel Sánchez apareció en 1648. Otros estudios debaten la autoría, fecha de composición y transmisión textual. Por tanto, se describe como relato fundamental de la tradición, con autoría atribuida/discutida, no como testimonio autógrafo de Juan Diego ni como fuente de datación indiscutida.
-
-Fuentes académicas y de contexto:
-- Rodrigo Martínez Baracs, “Notas sobre la elaboración del Nican Mopohua”, Instituto de Investigaciones Históricas, UNAM: https://historicas.unam.mx/publicaciones/publicadigital/libros/homenaje/04_14_notas_elaboracion.pdf
-- Frances Karttunen, “Nahua Humanism and Ethnohistory: Antonio Valeriano and a Letter…”, Estudios de Cultura Náhuatl 52 (2016): https://nahuatl.historicas.unam.mx/index.php/ecn/article/download/77806/68855/228738
-- Timothy Matovina, “The First Guadalupan Pastoral Manual: Luis Laso de la Vega’s Huei Tlamahuiçoltica (1649)”, Horizons 40/2 (2013): https://www.cambridge.org/core/journals/horizons/article/abs/first-guadalupan-pastoral-manual-luis-laso-de-vegas-huei-tlamahuicoltica-1649/E8C15B56F13CE2460D6DAA2A86524EFF
-- Basílica de Santa María de Guadalupe, “Documentos históricos” (fuente institucional que sostiene la atribución tradicional a Valeriano; se lee junto con el debate académico): https://virgendeguadalupe.org.mx/documentos-historicos/
-
-### Propuestas de lectura bíblica
-
-| Día | Cita breve | Autoría / voz | Localización |
+| Día | Cita breve | Autoría / fuente | Localización |
 |---:|---|---|---|
 | 1 | «He aquí la sierva del Señor; hágase á mí conforme á tu palabra» | María, según Lucas | Lc 1,38 — RV1909 |
-| 2 | «ha mirado á la bajeza de su criada» | María, Magníficat | Lc 1,48 — RV1909 |
-| 3 | «No temas, porque yo soy contigo» | Oráculo divino transmitido por Isaías | Is 41,10 — RV1909 |
-| 4 | «Haced todo lo que os dijere» | María, en Caná | Jn 2,5 — RV1909 |
-| 5 | «yo y mi casa serviremos á Jehová» | Josué | Jos 24,15 — RV1909 |
-| 6 | «él es nuestra paz» | San Pablo, referido a Cristo | Ef 2,14 — RV1909 |
+| 2 | «Juan Diego, el confidente de la dulce Señora del Tepeyac» | San Juan Pablo II | Homilía de beatificación de Juan Diego, 6-05-1990, §2 |
+| 3 | «el corazón materno que da vida y esperanza a todo México» | San Juan Pablo II | Homilía de beatificación de Juan Diego, 6-05-1990, §1 |
+| 4 | «Haced todo lo que os dijere» | María, según Juan | Jn 2,5 — RV1909 |
+| 5 | «protege a nuestras familias» | San Juan Pablo II | Oración a la Virgen de Guadalupe, 25-01-1979 |
+| 6 | «símbolo de la inculturación de la evangelización» | San Juan Pablo II | *Ecclesia in America*, 22-01-1999, §70 |
 | 7 | «corramos con paciencia la carrera que nos es propuesta» | Autor anónimo de Hebreos | Hb 12,1 — RV1909 |
-| 8 | «estad siempre aparejados para responder con mansedumbre y reverencia» | San Pedro, en la primera carta | 1 Pe 3,15 — RV1909 |
-| 9 | «He ahí tu madre» | Jesús, desde la cruz | Jn 19,27 — RV1909 |
+| 8 | «Madre y Evangelizadora de América» | San Juan Pablo II | *Ecclesia in America*, 22-01-1999, §11 |
+| 9 | «Fiel a su Maestro, que es su Hijo, el único Redentor» | Papa Francisco | Homilía por la fiesta de Guadalupe, 12-12-2019 |
+
+### Fuentes oficiales de la Santa Sede
+
+- Juan Pablo II, homilía en la beatificación de Juan Diego y otros siervos de Dios, Ciudad de México, 6 de mayo de 1990: https://www.vatican.va/content/john-paul-ii/es/homilies/1990/documents/hf_jp-ii_hom_19900506_citta-del-messico.html
+- Juan Pablo II, oración a la Virgen de Guadalupe, México, 25 de enero de 1979: https://www.vatican.va/content/john-paul-ii/es/speeches/1979/january/documents/hf_jp-ii_spe_19790125_preghiera-guadalupe.html
+- Juan Pablo II, exhortación apostólica postsinodal *Ecclesia in America*, 22 de enero de 1999, especialmente §§11 y 70: https://www.vatican.va/content/john-paul-ii/es/apost_exhortations/documents/hf_jp-ii_exh_22011999_ecclesia-in-america.html
+- Francisco, homilía en la Santa Misa por la fiesta litúrgica de Nuestra Señora de Guadalupe, 12 de diciembre de 2019: https://press.vatican.va/content/salastampa/es/bollettino/pubblico/2019/12/12/guadali.html
 
 ### Cautelas de interpretación
 
-- La Anunciación y el Magníficat presentan a María como discípula que escucha y responde; no se deben convertir sus palabras evangélicas en citas de una obra autógrafa.
-- La frase de Caná señala a Jesús y su palabra; la devoción mariana conserva así su orientación cristológica.
-- Jos 24,15 no debe emplearse para imponer prácticas religiosas ni encubrir conflictos o abusos familiares.
-- Ef 2,14 habla de reconciliación en Cristo; unidad no significa negar injusticias ni exigir reconciliación sin verdad, protección y reparación.
-- Hb 12,1 invita a perseverar, no a tolerar violencia, abandonar tratamientos ni aceptar agotamiento dañino.
-- Mt 28,19 no legitima coacción, discriminación ni imposición cultural; la misión cristiana respeta la libertad y dignidad de las personas.
-- Jn 19,27 es una palabra de Jesús al discípulo amado. La lectura mariana posterior no debe borrar el contexto de la cruz ni presentarla como frase pronunciada por María.
-- El Nican Mopohua se utiliza como fuente para estudiar la tradición; no se copian traducciones ni se reproducen frases protegidas de ediciones contemporáneas.
+- Las citas de Juan Pablo II y Francisco son palabras de los pontífices, no de María ni de Juan Diego. La homilía de 1990 se refiere a Juan Diego como confidente de la Señora del Tepeyac; no convierte cada detalle de la tradición en hecho histórico demostrado.
+- La expresión sobre el corazón materno del Tepeyac es una imagen pastoral de Juan Pablo II, no una garantía de que los devotos estén libres de enfermedad, duelo o dificultades.
+- La oración por las familias no debe emplearse para ocultar violencia ni para exigir que alguien permanezca en un entorno inseguro.
+- La inculturación exige respeto a las culturas y dignidad de los pueblos; no debe idealizar ni simplificar los procesos históricos de evangelización y mestizaje en América.
+- «Madre y Evangelizadora de América» es una expresión magisterial recogida por Juan Pablo II al establecer la fiesta continental; no es una frase pronunciada por la Virgen.
+- Francisco presenta a María como discípula de Cristo y reafirma que Jesús es el único Redentor. La devoción guadalupana conserva así su orientación cristológica.
+- Las citas bíblicas se identifican como RV1909; no son escritos autógrafos de María.
 
 ### Duplicados, derechos y alcance
 
-Cotejo literal normalizado: coincidencias: «id, y doctrinad á todos los Gentiles» La revisión de similitud semántica transversal queda pendiente. Las nueve filas quedan PROPUESTA_PREPARADA, no aprobadas.
+Se compararon las cinco nuevas citas pontificias con las propuestas no guadalupanas existentes en el CSV: no se detectó coincidencia literal normalizada. Las cuatro citas bíblicas restantes tampoco repiten las propuestas del corpus según el cotejo registrado; la similitud semántica transversal sigue pendiente.
 
-Los textos RV1909 se registran como edición histórica; se conserva atribución y se distingue la edición bíblica de los archivos digitales modernos, cuyas condiciones deben comprobarse antes de reutilizar materiales editoriales. Las traducciones contemporáneas del Nican Mopohua, fotografías, notas y estudios no se consideran de libre reproducción por estar disponibles en línea. No se copian oraciones ni reflexiones de la Basílica.
+Los documentos pontificios se consultaron en los portales oficiales de la Santa Sede. Se utilizan fragmentos breves con identificación precisa de autor, obra, fecha y apartado. Las condiciones de reproducción de traducciones y archivos digitales se revisarán en la auditoría global, sin bloquear la preparación editorial. El Nican Mopohua y sus ediciones modernas se mantienen como fuentes de estudio histórico y tradición, sin reproducir traducciones protegidas.
 
-Alcance técnico: no se modificaron JSON, servicios ni contenido visible de main; la ficha es inline. El trabajo se limita al cotejo y registro documental.
+No se modificaron JSON, servicios ni contenido visible de `main`. Las nueve jornadas permanecen en `PROPUESTA_PREPARADA`, pendientes de aprobación editorial del usuario.
