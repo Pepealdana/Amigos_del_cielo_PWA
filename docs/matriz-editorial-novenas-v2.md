@@ -833,3 +833,50 @@ La jornada 2 no contiene cita de Josemaría: se usa una síntesis editorial iden
 - Las nueve filas del CSV están en `PROPUESTA_PREPARADA`, no aprobadas.
 
 **Fuentes:** [escriva.org, biblioteca de obras de San Josemaría](https://escriva.org/es/); [Opus Dei, presentación de escriva.org y sus ediciones críticas](https://opusdei.org/es-es/article/obras-san-josemaria/); [Juan Pablo II, homilía de canonización, 6-10-2002](https://www.vatican.va/content/john-paul-ii/es/homilies/2002/documents/hf_jp-ii_hom_20021006_escriva.html); [Instituto Histórico San Josemaría Escrivá, bibliografía](https://www.isje.org/es/bibliografia-opus-dei/libros-de-san-josemaria/).
+
+
+## San Judas Tadeo — nueve propuestas preparadas (30 de diciembre de 2026)
+
+Se completaron nueve jornadas conservando los temas e intenciones originales: llamada, pregunta a Jesús, presencia de Dios, fe, esperanza, servicio, martirio, intercesión y perseverancia.
+
+### Fuentes y criterio histórico
+
+La fuente eclesial principal es la audiencia general de Benedicto XVI del 11-10-2006, dedicada a Simón el Cananeo y Judas Tadeo. La catequesis confirma que:
+- Mateo y Marcos lo llaman Tadeo; Lucas lo nombra Judas de Santiago (Lc 6,16; Hch 1,13).
+- El origen del sobrenombre Tadeo es incierto.
+- San Juan conserva su pregunta durante la última Cena (Jn 14,22).
+- El Nuevo Testamento ofrece pocos datos biográficos y la Carta de Judas se le atribuye, pero no se usa esa atribución como certeza histórica.
+- La respuesta de Jesús (Jn 14,23) habla de la morada de Dios en quien lo ama y guarda su palabra.
+
+La novena distingue la evidencia bíblica de las tradiciones posteriores sobre su predicación y martirio. La intercesión en causas difíciles se identifica como devoción popular, no como un dato del Nuevo Testamento ni una garantía de resultados.
+
+| Día | Tema | Fuente | Localización |
+|---:|---|---|---|
+| 1 | La llamada | Lucas | Lc 6,13; RVR1909 |
+| 2 | Una pregunta | Juan | Jn 14,22; RVR1909 |
+| 3 | La presencia de Dios | Juan | Jn 14,23; RVR1909 |
+| 4 | La fe | Carta de Judas | Jds 1,20; RVR1909 |
+| 5 | La esperanza | Romanos | Rom 15,13; RVR1909 |
+| 6 | El servicio | Gálatas | Gál 5,13; RVR1909 |
+| 7 | El martirio | Apocalipsis | Ap 2,10; RVR1909 |
+| 8 | La intercesión | Hebreos | Heb 4,16; RVR1909 |
+| 9 | La perseverancia | Carta de Judas | Jds 1,24; RVR1909 |
+
+### Cotejo transversal y fidelidad
+
+- Se cotejaron las nueve citas frente a las 153 jornadas anteriores; no se detectaron duplicados literales.
+- La Carta de Judas no se presenta como autógrafo demostrado del apóstol. Las citas de Jds 1,20 y 1,24 se atribuyen al autor de la carta.
+- La tradición sobre su martirio se reconoce como tradición litúrgica y hagiográfica; no se inventan lugar, instrumentos ni secuencia de su muerte.
+- La devoción por causas difíciles se explica como desarrollo de la piedad popular. No se promete intervención automática ni solución garantizada.
+- La pregunta de Jn 14,22 y la respuesta de Jn 14,23 se contextualizan en la última Cena.
+- No se atribuyen al santo frases bíblicas que pertenecen a Jesús, Pablo, otros autores o al autor de la Carta de Judas.
+
+### Pendientes editoriales y de derechos
+
+- Cotejar literalmente los nueve fragmentos con un ejemplar fiable de Reina-Valera 1909; confirmar ortografía, puntuación y límites exactos.
+- RVR1909 es una traducción histórica de dominio público; conservar la identificación de versión en la app.
+- Si se incorporan textos de la audiencia de Benedicto XVI, verificar condiciones de reproducción y derechos de la traducción castellana. En las propuestas se usa como fuente de contexto y no se reproducen fragmentos extensos.
+- No modificar `data/san-judas-tadeo.json`, `data/escritos.json`, servicios ni contenido visible de `main`.
+- Las nueve filas del CSV están en `PROPUESTA_PREPARADA`, no aprobadas.
+
+**Fuente principal:** [Benedicto XVI, audiencia general sobre Simón el Cananeo y Judas Tadeo, 11-10-2006](https://www.vatican.va/content/benedict-xvi/es/audiences/2006/documents/hf_ben-xvi_aud_20061011.html).
