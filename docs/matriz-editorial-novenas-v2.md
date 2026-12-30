@@ -790,3 +790,46 @@ Para la canonización se consultó la celebración oficial presidida por León X
 - Las nueve filas del CSV están en `PROPUESTA_PREPARADA`, no aprobadas.
 
 **Fuentes:** [Francisco, audiencia general sobre José Gregorio Hernández, 13-09-2023](https://www.vatican.va/content/francesco/es/audiences/2023/documents/20230913-udienza-generale.html); [León XIV, homilía de canonización, 19-10-2025](https://www.vatican.va/content/leo-xiv/es/homilies/2025/documents/20251019-canonizzazioni.html); [Vaticano, librito de la celebración de canonización, 19-10-2025](https://www.vatican.va/news_services/liturgy/libretti/2025/20251019-libretto-canonizzazione.pdf).
+
+
+## San Josemaría Escrivá — nueve propuestas preparadas (30 de diciembre de 2026)
+
+Se completaron nueve jornadas conservando los temas e intenciones originales: llamada, sacerdocio, misión, trabajo, oración, familia, cruz, servicio y legado.
+
+### Fuentes y selección de textos
+
+La fuente primaria para los escritos es **escriva.org**, biblioteca digital que reúne obras de Josemaría en más de veinte idiomas y ofrece textos como *Camino*, *Surco*, *Forja*, *Es Cristo que pasa*, *Amigos de Dios*, *Santo Rosario*, *Via Crucis*, *Cartas* y *En diálogo con el Señor*. El Instituto Histórico San Josemaría Escrivá prepara ediciones críticas que contextualizan los textos. Se consultó además la homilía de canonización de Juan Pablo II del 6-10-2002.
+
+| Día | Tema | Fuente y localización |
+|---:|---|---|
+| 1 | La llamada | *Camino*, n.º 1 |
+| 2 | El sacerdocio | Síntesis editorial sobre la formación; no se presenta como cita |
+| 3 | Una misión | *Forja*, n.º 362 |
+| 4 | El trabajo | *Forja*, n.º 618 |
+| 5 | La oración | *Camino*, n.º 82; también citado por Juan Pablo II |
+| 6 | La familia | *Surco*, n.º 22 |
+| 7 | La cruz | Homilía de canonización, n.º 4; frase atribuida a Josemaría por Juan Pablo II |
+| 8 | El servicio | *Cartas I*, carta n.º 1, §10 |
+| 9 | El legado | *Forja*, n.º 61 |
+
+La jornada 2 no contiene cita de Josemaría: se usa una síntesis editorial identificada explícitamente como tal, para evitar fabricar una frase textual. La frase sobre la cruz del día 7 se atribuye a Josemaría únicamente como la transmite Juan Pablo II en la homilía de canonización.
+
+### Cotejo transversal y fidelidad
+
+- Se cotejaron las nueve entradas frente a las 144 jornadas anteriores; no se detectaron duplicados literales.
+- Las citas textuales se vinculan a obras y puntos identificables. No se usan recopilaciones de frases sin procedencia.
+- Se conserva la distinción entre la experiencia biográfica de las huellas del carmelita en la nieve y una prueba documental de la vocación; se presenta como episodio referido por la tradición biográfica del santo.
+- La enseñanza sobre la santidad en la vida ordinaria se explica en relación con la vocación bautismal, el trabajo, la familia y el servicio.
+- La referencia a la familia en *Surco*, n.º 22, se contextualiza para no presentar la entrega vocacional como imposición sobre los hijos.
+- La cruz se trata como perseverancia y esperanza, nunca como invitación a buscar sufrimiento o soportar abusos.
+- No se atribuyen al santo las citas bíblicas ni las síntesis editoriales.
+
+### Pendientes editoriales y de derechos
+
+- Las obras de Josemaría son textos del siglo XX; no se debe asumir dominio público. Verificar permisos y condiciones de reproducción de fragmentos en la PWA, incluso cuando el original castellano esté disponible gratuitamente en escriva.org.
+- Confirmar las referencias y la edición crítica correspondiente, especialmente *Cartas I*, carta n.º 1, §10, y los puntos de *Camino*, *Surco* y *Forja*.
+- La frase sobre la cruz está citada en la traducción castellana de una homilía vaticana; revisar derechos de traducción y reproducción antes de implementarla.
+- No modificar `data/san-josemaria-escriva.json`, `data/escritos.json`, servicios ni contenido visible de `main`.
+- Las nueve filas del CSV están en `PROPUESTA_PREPARADA`, no aprobadas.
+
+**Fuentes:** [escriva.org, biblioteca de obras de San Josemaría](https://escriva.org/es/); [Opus Dei, presentación de escriva.org y sus ediciones críticas](https://opusdei.org/es-es/article/obras-san-josemaria/); [Juan Pablo II, homilía de canonización, 6-10-2002](https://www.vatican.va/content/john-paul-ii/es/homilies/2002/documents/hf_jp-ii_hom_20021006_escriva.html); [Instituto Histórico San Josemaría Escrivá, bibliografía](https://www.isje.org/es/bibliografia-opus-dei/libros-de-san-josemaria/).
