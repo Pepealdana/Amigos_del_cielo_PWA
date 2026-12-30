@@ -635,3 +635,18 @@ Identificadores del corte Santiago: CSV SHA `9dcac47d0963d75d7fe25b709137895759d
 **Bloqueo de avance:** no iniciar San José Sánchez del Río ni nuevas novenas hasta fijar la edición católica de referencia y ejecutar la auditoría de sustitución de las 310 citas Reina-Valera, además de revisar las citas bíblicas sin edición declarada. El trabajo ya documentado se conserva, pero los textos bíblicos afectados quedan pendientes de corrección y no deben pasar a aprobación ni implementación. PR #243 continúa abierto y en Draft; no fusionar.
 
 **Fuentes consultadas para esta decisión:** Editorial Verbo Divino, fichas oficiales de *La Biblia Latinoamérica* y *La Biblia. Libro del Pueblo de Dios*; edición de *Libro del Pueblo de Dios* con Nihil obstat/Imprimatur y aviso de derechos; fuente eclesial sobre el carácter católico de la Biblia Latinoamericana.
+
+## Política obligatoria de citas bíblicas — 30-12-2026
+
+- Traducción principal: **Biblia Latinoamericana** (edición concreta identificada en cada registro).
+- Traducción alternativa autorizada: **Biblia. Libro del Pueblo de Dios** (Levoratti–Trusso; edición concreta identificada).
+- Quedan excluidas las traducciones de tradición no católica, incluida Reina-Valera, como fuente de citas bíblicas.
+- No basta con cambiar la etiqueta de versión: cada fragmento debe cotejarse literalmente contra la traducción católica indicada, con referencia, edición y enlace verificables.
+- Toda cita con traducción desconocida, pendiente de cotejo o derechos sin aclarar queda sin aprobación y no se publica.
+- Tras cada sustitución se ejecuta nuevamente el control de duplicados textuales y semánticos entre todas las novenas.
+
+## Inventario de incompatibilidades detectadas — 30-12-2026
+
+El barrido del CSV detectó **310 registros** cuya edición, localización o URL identifica Reina-Valera, distribuidos en **43 novenas**. Todos fueron marcados CORRECCION_BIBLICA_PENDIENTE y con decisión de no aprobación, para impedir que se interpreten como citas listas para publicar. Esta marca es una cuarentena editorial, **no una corrección textual**.
+
+Además, hay citas bíblicas con traducción/edición sin identificar o pendiente de cotejo; deben pasar por la misma verificación antes de aprobarse. No se avanzará a nuevas novenas hasta completar el cotejo y la sustitución del corpus bíblico afectado.
