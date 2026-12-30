@@ -209,3 +209,16 @@ Conteo verificado tras la limpieza: **21/119 novenas preparadas (189/1.071 jorna
 Se completaron nueve propuestas en estado `PROPUESTA_PREPARADA`, respetando las nueve intenciones originales. Se priorizaron escritos propios: *Libro de la vida*, *Camino de perfección*, *Las moradas*, *Fundaciones* y el poema «Nada te turbe». Fuente de consulta: Biblioteca Virtual Miguel de Cervantes, edición digital basada en Madrid, 1851. Cotejo transversal frente a 189 jornadas: sin duplicados literales exactos. Se registró proximidad de fuente entre días 1 y 5 (mismo capítulo, fragmentos distintos) y días 8 y 9 (mismo poema, versos distintos). La frase «la obediencia da fuerzas» del día 6 queda pendiente de localización exacta en *Fundaciones*; el poema requiere confirmar atribución/variantes en edición crítica. No se modificaron JSON, servicios ni `main`.
 
 El CSV queda en 22/119 novenas preparadas (198/1.071 jornadas; 18,49 %), cero aprobaciones editoriales v2. El bloque 6 lleva 3/4 novenas (Santa Rita, Santa Rosa y Santa Teresa). Según `data/novenas.json`, la siguiente es Santa Teresita de Lisieux.
+
+
+## Santa Teresita de Lisieux — propuestas preparadas y cierre de bloque 6 (30-12-2026)
+
+Se completaron 9/9 propuestas en el CSV, respetando las nueve intenciones originales. Se consultaron los Manuscritos A, B y C, la carta 197, la carta 244 y *Novissima verba*, junto con *Divini Amoris Scientia* de Juan Pablo II, Carmel en France y el Santuario de Alençon. Se distinguió la cita bíblica de Mc 3,13 leída por Teresa, las citas propias y las formulaciones del documento pontificio. El día 4 es una síntesis editorial, no una cita literal y no debe presentarse entre comillas en la app. Las traducciones españolas y las referencias exactas requieren cotejo con edición crítica/facsímil y revisión de derechos.
+
+### Cierre transversal del bloque 6
+
+Grupo: Santa Rita de Casia, Santa Rosa de Lima, Santa Teresa de Ávila y Santa Teresita de Lisieux. Se hizo conciliación transversal de las 36 jornadas del bloque y cotejo de citas frente a las 207 jornadas preparadas del registro. No se detectaron duplicados literales exactos dentro del bloque. Los temas comunes de oración, confianza, caridad, perseverancia y misión se tratan desde fuentes y episodios propios. Las propuestas quedan pendientes de aprobación del usuario; no se modificó código, JSON ni `main`.
+
+Conteo CSV: 23/119 novenas preparadas (207/1.071 jornadas; 19,33 %), cero aprobaciones editoriales v2. Bloque 6: 4/4 completado. Próximo bloque: iniciar bloque 7 según el orden vigente del catálogo, comenzando por la siguiente novena posterior a Santa Teresita de Lisieux.
+
+**Nota de control del catálogo:** la lectura actual de `data/novenas.json` en `main` devolvió 120 registros, mientras el alcance documental acordado sigue siendo 119 novenas estándar. Antes de fijar el denominador definitivo del porcentaje, conciliar esa diferencia y confirmar qué registro queda fuera del universo auditado. El avance absoluto de 23 novenas / 207 jornadas sí se mantiene.
