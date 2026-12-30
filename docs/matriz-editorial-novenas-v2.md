@@ -576,3 +576,46 @@ Las otras ocho citas proceden de la Escritura (RVR1909), identificadas como pala
 - Las nueve filas del CSV están en `PROPUESTA_PREPARADA`, no aprobadas.
 
 **Fuentes consultadas:** [Jesuits.org, San Pedro Claver](https://www.jesuits.org/es/stories/la-compania-de-jesus-celebra-la-fiesta-de-san-pedro-claver-sj/); [Vatican News, San Pedro Claver](https://www.vaticannews.va/es/iglesia/news/2020-09/memoria-san-pedro-claver.html); [Francisco, homilía en Cartagena, 10-09-2017](https://www.vatican.va/content/francesco/es/homilies/2017/documents/papa-francesco_20170910_omelia-viaggioapostolico-colombiacartagena.html); [Juan Pablo II, homilía en Cartagena, 6-07-1986](https://www.vatican.va/content/john-paul-ii/es/homilies/1986/documents/hf_jp-ii_hom_19860706_cartagena.html); [Oficio de Lectura, carta de 31-05-1627, edición Valtierra 1964](https://www.diocesisdearecibo.org/docs/documentos/calendario%20liturgico%20-%20pastoral%20-%20ordo%202016.pdf).
+
+
+## San Camilo de Lelis — nueve propuestas preparadas (30 de diciembre de 2026)
+
+Se completaron nueve jornadas siguiendo los temas e intenciones originales: comienzos, conversión, experiencia hospitalaria, misericordia, competencia en el cuidado, dignidad del enfermo, cruz y esperanza, perseverancia de quienes cuidan y continuidad de la misión.
+
+### Fuentes y selección de citas
+
+La fuente eclesial principal es el mensaje de Juan Pablo II a los Camilos del 15 de mayo de 2000. El documento confirma la conversión de Camilo en 1575, su experiencia en el hospital San Giacomo, las *Disposiciones y modos que se deben seguir en los hospitales para servir a los pobres enfermos* de 1584 y la importancia de unir competencia técnica con humanidad. También cita una regla de Camilo sobre el «afecto materno hacia el prójimo». Esta última se incluye como cita del santo transmitida por el Papa, no como una frase aislada sin contexto.
+
+Se utilizaron además pasajes bíblicos de RVR1909, atribuidos a sus autores o a Jesús, no a Camilo. Se evitó usar como citas diarias frases populares sin localización verificable.
+
+| Día | Fuente | Localización |
+|---:|---|---|
+| 1 | Evangelio según san Lucas | Lc 5,31; RVR1909 |
+| 2 | Apocalipsis | Ap 21,5; RVR1909 |
+| 3 | Evangelio según san Lucas | Lc 10,34; RVR1909 |
+| 4 | Regla de los Ministros de los Enfermos, citada por Juan Pablo II | Mensaje a los Camilos, 15-05-2000, n.º 2 |
+| 5 | Juan Pablo II | Mensaje a los Camilos, 15-05-2000, n.º 2 |
+| 6 | Evangelio según san Mateo | Mt 25,40; RVR1909 |
+| 7 | Segunda carta a los Corintios | 2 Cor 1,4; RVR1909 |
+| 8 | Carta a los Gálatas | Gál 6,2; RVR1909 |
+| 9 | Salmo 41 | Sal 41,1; RVR1909 |
+
+### Cotejo transversal y observaciones
+
+- Se cotejaron las nueve citas con las 99 propuestas anteriores. No se detectaron repeticiones literales.
+- Se priorizó la cita de las Reglas transmitida por Juan Pablo II para aportar una fuente propia de Camilo; se distingue claramente de la formulación pontificia «con amor y competencia».
+- La atención integral se presenta respetando la autonomía y la dignidad del paciente, sin paternalismo ni infantilización.
+- La competencia profesional se presenta como parte de la caridad, no como sustituto de ella.
+- La oración y la fe se proponen como acompañamiento espiritual, nunca como reemplazo de diagnóstico, tratamiento o atención profesional.
+- No se idealiza el sufrimiento ni se recomienda soportar dolor o abusos como prueba de santidad.
+- Se reconoce que el cuidado prolongado necesita redes, equipos, formación y descanso para los cuidadores.
+
+### Pendientes editoriales y de derechos
+
+- Verificar la cita de las Reglas con una edición crítica de los escritos de Camilo; el mensaje pontificio aporta referencia institucional, pero la edición concreta debe documentarse.
+- Las traducciones de documentos vaticanos modernos y los derechos de reproducción de sus versiones castellanas deben verificarse antes de la aprobación final.
+- Las citas de RVR1909 son de una traducción histórica de dominio público; realizar cotejo literal contra un ejemplar fiable antes de aprobar.
+- No modificar `data/san-camilo-de-lelis.json`, `data/escritos.json`, servicios ni contenido visible de `main`.
+- Las nueve filas del CSV están en `PROPUESTA_PREPARADA`, no aprobadas.
+
+**Fuentes consultadas:** [Juan Pablo II, mensaje a los Camilos, 15-05-2000](https://www.vatican.va/content/john-paul-ii/es/speeches/2000/apr-jun/documents/hf_jp-ii_spe_20000515_camilliani.html); [Juan Pablo II, visita al hospital San Giacomo, 21-12-1980](https://www.vatican.va/content/john-paul-ii/es/speeches/1980/december/documents/hf_jp-ii_spe_19801221_ospedale-sangiacomo.html); [Juan Pablo II, Ángelus 14-07-2002](https://www.vatican.va/content/john-paul-ii/es/angelus/2002/documents/hf_jp-ii_ang_20020714.html); [Estudio sobre las fuentes históricas de Camilo y las Reglas de 1584](https://www.claretianum.eu/tesi/German_Sanchez.pdf#page=81).
