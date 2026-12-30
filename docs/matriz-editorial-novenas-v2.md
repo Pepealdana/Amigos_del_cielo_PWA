@@ -2289,3 +2289,28 @@ Se completaron 9/9 propuestas respetando los temas, intenciones y acciones origi
 **Cautelas y hallazgos:** la oración siríaca «O Padre de la Verdad» recordada en el relato de su agonía es una oración litúrgica, no una composición atribuible a Chárbel. No se identifica una advocación mariana específica que requiera cotejo cruzado con una novena propia; la devoción mariana de su contexto familiar y monástico no debe convertirse en una aparición o advocación inexistente. La ficha actual señala que el ataque durante la liturgia ocurrió el 16-12-1898; la cronología oficial de la Orden consultada lo sitúa en la semana anterior a Navidad, sin precisar ese día. Mantener la fecha exacta como pendiente de verificación, sin modificar el JSON.
 
 **Derechos:** las citas se proponen desde la Reina-Valera 1909, texto histórico. Verificar la literalidad final y las condiciones aplicables a la transcripción antes de publicar. Las URLs de consulta no equivalen a licencia de reproducción. No se modificaron JSON, servicios ni contenido visible de `main`. Las nueve filas quedan en `PROPUESTA_PREPARADA`, pendientes de aprobación editorial y verificación final.
+
+
+## Santa Marta de Betania — nueve jornadas cotejadas (30-12-2026)
+
+**Fuente primaria y criterio de citas.** Marta de Betania es una figura bíblica; no se dispone de un corpus independiente de escritos personales. Por ello, se priorizan sus palabras tal como aparecen en los Evangelios, distinguiéndolas de las palabras de Jesús y de los demás autores bíblicos. En particular, Jn 11,27 conserva su profesión de fe: «Sí, Señor; yo he creído que tú eres el Cristo, el Hijo de Dios, que has venido al mundo» (RVR1909). No se presenta como una obra escrita por Marta, sino como su intervención en el relato evangélico. Se evita repetir la frase Jn 11,21 que ya figura en el campo `quote` del JSON.
+
+| Día | Tema original | Lectura propuesta | Pertinencia |
+|---:|---|---|---|
+| 1 | Hospitalidad | Rom 12,9-13 | Incluye la práctica explícita de la hospitalidad. |
+| 2 | Servicio | 1 Pe 4,8-11 | Los dones recibidos se ponen al servicio de los demás. |
+| 3 | Escucha | Lc 10,38-42 | Relato propio de Marta y María; equilibrar servicio y escucha. |
+| 4 | Fe | Jn 11,17-27 | Profesión de fe pronunciada por Marta ante Jesús. |
+| 5 | Familia | Col 3,12-17 | Misericordia, paciencia, perdón y caridad en los vínculos. |
+| 6 | Confianza | Flp 4,6-7 | Presentar las preocupaciones a Dios sin negar la necesidad de ayuda. |
+| 7 | Servicio y oración | Jn 12,1-8 | Marta sirve en Betania; María unge a Jesús. No confundir a las hermanas. |
+| 8 | Esperanza | Jn 11,28-44 | Lázaro, el duelo y la resurrección; Jesús también llora. |
+| 9 | Amistad con Jesús | Jn 15,9-17 | Permanecer en el amor de Cristo y vivir la amistad como caridad. |
+
+**Cotejo transversal:** las nueve referencias no aparecen en las 441 jornadas preparadas anteriormente. No se detectaron coincidencias literales de referencia dentro de esta novena. El cotejo semántico global sigue pendiente.
+
+**Contexto litúrgico y mariano:** el decreto de la Congregación para el Culto Divino del 26-01-2021 establece la memoria conjunta de los santos Marta, María y Lázaro el 29 de julio y destaca hospitalidad, escucha, fe en la resurrección y amistad de Betania. No se identificó una advocación mariana particular asociada a Marta que justifique cruces de citas con una novena mariana; no forzar una asociación devocional. Evitar confundir a María de Betania con María Magdalena o con la mujer pecadora de Lc 7.
+
+**Fuentes primarias y oficiales:** Biblia en español de la Santa Sede, Lc 10: https://www.vatican.va/content/bibbia/es/nuovo-testamento/vangeli/luca/capitolo-10.index.html ; Biblia en español de la Santa Sede, Jn 11: https://www.vatican.va/content/bibbia/es/nuovo-testamento/vangeli/giovanni/capitolo-11.index.html ; decreto litúrgico del 26-01-2021: https://www.vatican.va/content/dam/wss/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20210126_decreto-santi_sp.html ; Vatican News, «s. Marta, discípula del Señor»: https://www.vaticannews.va/es/santos/07/29/s--marta--discipula-del-senor.html . Para cotejo de literalidad de Jn 11,27 en RVR1909: https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/Juan/11 y https://biblias.com.co/biblia-online/r09/juan/11/27/ .
+
+**Derechos:** se identifican las citas como RVR1909 y se verifica su literalidad en transcripciones históricas; confirmar condiciones de reproducción antes de publicar. Las páginas de consulta no equivalen a licencia de uso. No se modificó el JSON ni servicios ni contenido visible de `main`. Las nueve filas permanecen en `PROPUESTA_PREPARADA`, pendientes de aprobación editorial.
