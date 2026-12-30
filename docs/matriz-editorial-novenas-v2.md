@@ -1162,3 +1162,38 @@ Las nueve citas se compararon con las 225 jornadas preparadas anteriores. No se 
 - Nueve filas en `PROPUESTA_PREPARADA`; pendientes de aprobación del usuario.
 
 **Universo oficial:** 121 novenas totales, 2 excepciones no editables (Navidad y Divina Misericordia), 119 novenas auditables = 1.071 jornadas. Avance CSV: **26/119 (234/1.071; 21.85 %)**, cero aprobaciones. Bloque 7: 3/4.
+
+
+## Santa Filomena — nueve propuestas preparadas y cierre transversal del bloque 7 (30 de diciembre de 2026)
+
+Se completaron nueve propuestas respetando las nueve intenciones originales. La novena mantiene una distinción histórica esencial: los restos hallados en las catacumbas de Priscila en 1802 y el posterior desarrollo del culto están documentados; la identificación de los restos con una mártir llamada Filomena, la reconstrucción de la inscripción como «Pax tecum Filumena» y la biografía detallada de la joven no están demostradas históricamente. Los relatos de torturas y martirio proceden de una tradición devocional posterior y no se presentan como hechos comprobados.
+
+Las nueve citas propuestas son bíblicas RVR1909, no frases atribuidas a Filomena. Se corrigieron en cotejo final las referencias y transcripciones de Sal 31,24, Sal 46,1 y Sal 9,10. Las referencias seleccionadas no aparecen en las 234 jornadas anteriores.
+
+| Día | Tema | Cita bíblica |
+|---:|---|---|
+| 1 | Buscar la verdad con humildad | Sal 119,105 |
+| 2 | La paz en medio de la incertidumbre | Is 41,10 |
+| 3 | Acompañar a niños y jóvenes | 1 Tim 4,12 |
+| 4 | Fortaleza ante las pruebas | Jos 1,9 |
+| 5 | Cuidar y proteger a los más pequeños | Mt 18,5 |
+| 6 | Esperanza junto a quienes sufren | Sal 46,1 |
+| 7 | Perseverar en la esperanza | Sal 31,24 |
+| 8 | Una devoción que conduce a Cristo | 1 Cor 16,13 |
+| 9 | Vivir con fe y esperanza | Sal 9,10 |
+
+### Cotejo transversal del bloque 7
+
+Bloque: Santa Catalina de Siena, Santa Eduviges de Silesia, Santa Faustina Kowalska y Santa Filomena. Se compararon las 36 propuestas de este bloque entre sí y contra las 234 jornadas que ya estaban preparadas antes de comenzar el bloque. No se detectaron duplicados literales exactos entre las 36 propuestas ni en el cotejo contra el registro anterior. Los temas de esperanza, fortaleza, oración y cuidado de los vulnerables aparecen en otras novenas, pero se desarrollan desde contextos distintos. La revisión se hizo antes de pasar al siguiente bloque, según la directriz del usuario.
+
+### Fuentes y estado del culto
+
+- Santuario de Ars, «Saint Philomena»: https://www.arsnet.org/en/ars-great-witnesses/saint-philomena/. Presenta el hallazgo de 1802, la controversia sobre la identificación arqueológica, el origen de la biografía devocional, la autorización del culto en el siglo XIX y la eliminación de la fiesta del calendario romano en la revisión de 1961.
+- Vatican News, «Santa Filomena»: https://www.vaticannews.va/es/santos/08/13/santa-filomena-.html. Explica que el culto se mantuvo después de la retirada del calendario.
+- Hippolyte Delehaye, *The Legends of the Saints*, extracto disponible en Fordham University: https://sourcebooks.fordham.edu/basis/delehaye-legends.asp. Referencia crítica sobre la elaboración legendaria de biografías a partir de inscripciones funerarias.
+- La retirada del calendario litúrgico romano no equivale a una prohibición de la devoción popular; tampoco permite afirmar una biografía histórica no demostrada.
+- La ficha JSON actual usa el 11 de agosto como fiesta; Vatican News muestra el 13 de agosto. Registrar discrepancia de fecha litúrgica para revisión en fase de metadatos, sin cambiar ahora el JSON ni el código.
+- No se modificaron JSON, servicios ni contenido visible de `main`.
+- Las nueve filas están en `PROPUESTA_PREPARADA`, no aprobadas.
+
+**Universo oficial:** 121 novenas totales, 2 excepciones no editables (Navidad y Divina Misericordia), 119 novenas estándar auditables = 1.071 jornadas. Avance CSV: **27/119 (243/1.071; 22.69 %)**, cero aprobaciones. Bloque 7: 4/4.
