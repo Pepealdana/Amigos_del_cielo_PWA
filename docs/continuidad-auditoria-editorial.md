@@ -242,3 +242,10 @@ Se completaron 9/9 propuestas, conservando las ocho intenciones originales; la o
 Universo oficial confirmado: 121 novenas totales; 2 excepciones no editables (Navidad y Divina Misericordia); 119 auditables = 1.071 jornadas. El dato de 120 fue una lectura errónea del catálogo y queda anulado.
 
 Conteo CSV: 25/119 novenas preparadas (225/1.071 jornadas; 21.01 %), cero aprobaciones. Bloque 7: 2/4. Siguiente novena en el orden del catálogo: Santa Faustina Kowalska.
+
+
+## Santa Faustina Kowalska — propuestas preparadas (30-12-2026)
+
+Se completaron 9/9 propuestas conservando las nueve intenciones originales. Esta novena de Santa Faustina es distinta de la Novena de la Divina Misericordia, que permanece como excepción no editable; no se modifica esa novena. Las nueve citas propuestas son bíblicas RVR1909 y no se atribuyen a Faustina. El *Diario* se usa como fuente primaria contextual con referencias 1107, 1242, 1577–1578, 1588 y 1693; no se reproducen traducciones modernas. Fuentes eclesiales: biografía oficial de la Santa Sede, homilía de canonización de Juan Pablo II y decreto de 2020 de inscripción en el Calendario Romano General. Cotejo transversal frente a 225 jornadas: sin duplicados literales exactos. No se modificaron JSON, servicios ni `main`.
+
+Universo oficial: 121 novenas totales; 2 excepciones no editables (Navidad y Divina Misericordia); 119 auditables = 1.071 jornadas. Avance CSV: 26/119 (234/1.071; 21.85 %), cero aprobaciones. Bloque 7: 3/4. Siguiente novena en el orden del catálogo: Santa Filomena.
