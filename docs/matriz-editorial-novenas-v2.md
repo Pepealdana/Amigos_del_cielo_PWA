@@ -1792,7 +1792,7 @@ Se priorizaron:
 | 2 | «Imitad a María y considerad qué tal debe ser la grandeza de esta Señora y el bien de tenerla por Patrona» | Santa Teresa de Jesús | *Castillo interior*, III, 1, 3 |
 | 3 | «modelo del contemplativo sensible a la escucha y a la meditación de la Palabra de Dios» | San Juan Pablo II | Ángelus, 24-07-1988, §2 |
 | 4 | «También nosotros debemos recibir a Dios en nuestro corazón, llevarlo dentro de nuestro corazón» | Beato Tito Brandsma | Relación en Congreso Mariológico de Tongerloo, agosto de 1936; citada en mensaje de Juan Pablo II, 25-03-2001, §3 |
-| 5 | «Estrella de los mares e imploran de Ella que sea su guía y protectora» | Conferencia Episcopal de Colombia | «Devoción a la Virgen del Carmen», 15-07-2021 |
+| 5 | «Estrella de los mares» | Conferencia Episcopal de Colombia | «Devoción a la Virgen del Carmen», 15-07-2021 |
 | 6 | «recuerda la primacía de la vida espiritual y la necesidad de la oración» | Congregación para el Culto Divino | *Directorio sobre la piedad popular y la liturgia*, 2002, n. 205 |
 | 7 | «sufrió intensamente con su Hijo y se unió a su sacrificio con corazón de Madre» | Concilio Vaticano II | *Lumen gentium*, 21-11-1964, §58 |
 | 8 | «corríjanse con caridad» | San Alberto de Jerusalén | Regla carmelitana, cap. 15 |
@@ -1808,7 +1808,7 @@ Se priorizaron:
 - Conferencia Episcopal de Colombia, **Devoción a la Virgen del Carmen**, 15 de julio de 2021: https://www.cec.org.co/index.php/sistema-informativo/opinion/devocion-la-virgen-del-carmen
 - Provincia Carmelita de San Juan de la Cruz, **San Simón Stock y el don del Santo Escapulario**: https://www.carmelitas.es/rincon-carmelita/san-simon-stock-y-el-don-del-santo-escapulario
 - Provincia Carmelita de San Juan de la Cruz, **Flos Carmeli**: https://www.carmelitas.es/multimedia/multimedia-flor-del-carmelo-ricky-manalo-cps
-- Richard Copsey, estudio sobre san Simón Stock, *Carmelus* 49 (2002), pp. 1–82; se usa para cautela histórica, no como texto devocional: https://carmelus.com/index.php/carmelus/issue/download/1/1
+- Richard Copsey, “Simon Stock and the Scapular Vision”, *Carmelus* 49 (2002); se usa para cautela histórica, no como texto devocional: https://carmelus.com/index.php/carmelus/issue/download/1/1
 
 ### Cautelas de interpretación
 
