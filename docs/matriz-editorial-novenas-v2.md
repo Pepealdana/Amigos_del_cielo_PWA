@@ -993,3 +993,10 @@ Se prepararon nueve jornadas en estado `PROPUESTA_PREPARADA`, conservando las nu
 **Fuentes:** [Dominicos, Santa Rosa de Lima](https://www.dominicos.org/quienes-somos/grandes-figuras/santa-rosa-de-lima/); [Universidad Ricardo Palma, *Rosa de Lima, la primera santa del Nuevo Mundo*](https://www.urp.edu.pe/pdf/id/14621/n/3-rosa-de-lima-.pdf); [Arzobispado de Lima, *Rosa de Lima: enraizamiento y misticismo*](https://www.arzobispadodelima.org/wp-content/uploads/2019/08/003-Carlos-Castillo-Rosa-de-Lima-17-74.pdf); [UNAM, Elio Vélez Marquina, *El infierno americano: los enemigos de la fe en la leyenda santarrosina*](https://historicas.unam.mx/publicaciones/publicadigital/libros/731/731_05_06_infiernoamericano.pdf).
 
 **Nota de conciliación del registro:** el CSV anterior no contenía las nueve propuestas de Santa Rita, aunque la matriz y la continuidad mencionaban su preparación. Por tanto, no se contará Santa Rita como novena registrada hasta reconstruir y verificar sus nueve filas en el CSV. El avance verificable en el CSV después de esta actualización es 20/119 novenas (180/1.071 jornadas), con cero aprobaciones editoriales v2. El bloque 6 tiene 1/4 novenas registradas en el CSV (Santa Rosa); antes de continuar a Santa Teresa se debe regularizar Santa Rita.
+
+
+### Corrección de conciliación del CSV — 30 de diciembre de 2026
+
+La comprobación posterior detectó que el CSV sí contiene las nueve filas de Santa Rita en estado `PROPUESTA_PREPARADA`; la consulta anterior había interpretado mal el resultado y la nota de discrepancia era incorrecta. Se elimina esa advertencia. También se retiraron nueve filas vacías antiguas de Santa Rosa que quedaron duplicadas al incorporar las propuestas; el CSV vuelve a tener exactamente nueve filas para Santa Rosa.
+
+Conteo verificado tras la limpieza: **21/119 novenas preparadas (189/1.071 jornadas; 17,65 %)**, cero aprobaciones editoriales v2. Bloque 6: **2/4** (Santa Rita y Santa Rosa). La siguiente novena es Santa Teresa de Ávila.
