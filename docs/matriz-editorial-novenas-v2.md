@@ -1035,3 +1035,36 @@ Se completaron nueve propuestas respetando las nueve intenciones originales. La 
 - Las nueve filas del CSV están en `PROPUESTA_PREPARADA`, no aprobadas.
 
 **Fuentes:** [Biblioteca Virtual Miguel de Cervantes, Obras de Santa Teresa de Jesús, tomo I, edición digital basada en Madrid, 1851](https://www.cervantesvirtual.com/obra/obras-de-santa-teresa-de-jesus-tomo-i--0/); [visor de Vida y Camino de perfección](https://www.cervantesvirtual.com/obra-visor/obras-de-santa-teresa-de-jesus-tomo-i--0/html/); [Las moradas](https://www.cervantesvirtual.com/obra-visor/las-moradas--0/html/ff0e7ddc-82b1-11df-acc7-002185ce6064_1.html); [Benedicto XVI, audiencia general sobre Santa Teresa, 2-02-2011](https://www.vatican.va/content/benedict-xvi/es/audiences/2011/documents/hf_ben-xvi_aud_20110202.html).
+
+
+## Santa Teresita de Lisieux — nueve propuestas preparadas (30 de diciembre de 2026)
+
+Se prepararon nueve jornadas respetando las nueve intenciones originales de la novena. Las fuentes principales son los Manuscritos autobiográficos A, B y C, la carta 197, la carta 244 y los testimonios de las últimas conversaciones. Se consultaron la carta apostólica *Divini Amoris Scientia* de Juan Pablo II (19-10-1997), el sitio de Carmel en France con el Manuscrito B y el Santuario de Alençon con el Manuscrito A.
+
+| Día | Tema | Fuente y localización | Observación |
+|---:|---|---|---|
+| 1 | Los comienzos | Manuscrito A, comienzo | Cita del inicio del relato; cotejar traducción. |
+| 2 | El crecimiento | Manuscrito A, episodio «Yo lo escojo todo» | Confirmar que la frase es texto y no encabezado editorial. |
+| 3 | La vocación | Manuscrito A; Mc 3,13 | Es cita bíblica leída por Teresa, no frase propia. |
+| 4 | La vida cotidiana | Síntesis del caminito | No es cita textual; debe quitarse el entrecomillado en la versión final o sustituirse por un fragmento cotejado. |
+| 5 | El caminito | Carta 197 a María del Sagrado Corazón | Traducción castellana pendiente de cotejo con original francés. |
+| 6 | La misión | Manuscrito B, 3v | «Mi vocación es el amor», cita localizada por Juan Pablo II. |
+| 7 | La prueba de la fe | Manuscrito C; *Divini Amoris Scientia*, n.º 6 | La expresión utilizada es del documento pontificio, no de Teresa. |
+| 8 | El amor | *Novissima verba*, últimas palabras, 30-09-1897 | Cotejar con edición crítica de las últimas conversaciones. |
+| 9 | El legado | Carta 244 a Maurice Bellière | Cita identificada por Juan Pablo II; traducción pendiente de cotejo. |
+
+### Cotejo transversal del bloque 6
+
+Se completó la revisión transversal al terminar cada santo, y se hizo una conciliación final del bloque (Santa Rita de Casia, Santa Rosa de Lima, Santa Teresa de Ávila y Santa Teresita de Lisieux). Se cotejaron las citas propuestas frente a las 36 jornadas del bloque y frente a las 207 jornadas preparadas en el registro. No se detectaron duplicados literales exactos entre las propuestas de este bloque. Hay temas comunes —oración, confianza, caridad, perseverancia y misión—, pero se presentan desde fuentes y episodios propios de cada santo. La repetición de pasajes bíblicos o temas generales se debe evitar en próximos grupos mediante el registro transversal.
+
+### Fidelidad, derechos y pendientes
+
+- Se distinguen los textos de Teresa, la cita bíblica de Mc 3,13 que ella incorpora en Ms A y las descripciones de Juan Pablo II.
+- La frase del día 4 es síntesis editorial, no cita literal; no debe mostrarse como cita textual en la aplicación.
+- Las traducciones castellanas de manuscritos y cartas requieren identificar edición, traductor y derechos. El original francés del siglo XIX es de dominio público, pero eso no libera automáticamente traducciones modernas.
+- Cotejar las citas de Ms A, Ms B, carta 197, carta 244 y *Novissima verba* con facsímil o edición crítica antes de aprobar. Confirmar en especial la frase del día 2 y las últimas palabras del día 8.
+- La carta apostólica pontificia es fuente eclesial secundaria para identificar la obra, la doctrina y algunas citas; no sustituye el cotejo de los manuscritos.
+- No modificar JSON, servicios ni contenido visible de `main` durante esta fase.
+- Las nueve filas quedan como `PROPUESTA_PREPARADA`, no aprobadas.
+
+**Fuentes:** [Juan Pablo II, *Divini Amoris Scientia*](https://www.vatican.va/content/john-paul-ii/es/apost_letters/1997/documents/hf_jp-ii_apl_19101997_divini-amoris.html); [Carmel en France, Manuscrito B](https://www.carmel.asso.fr/-Manuscrit-B-373-.html); [Santuario de Alençon, Primer manuscrito](https://sanctuaire-louisetzelie.com/es/ecrits-de-therese/premier-manuscrit/); [Archivos del Carmelo de Lisieux](https://archives.carmeldelisieux.fr/es/la-vie-de-sainte-therese-de-lisieux/sainte-therese-de-lisieux/).
