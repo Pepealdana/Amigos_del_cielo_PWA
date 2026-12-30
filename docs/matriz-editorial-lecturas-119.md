@@ -1,3 +1,5 @@
+> **AVISO DE VIGENCIA (29-12-2026):** Esta matriz es un antecedente histórico de la auditoría anterior. La estructura editorial vigente y el registro oficial de la nueva auditoría están en [matriz-editorial-novenas-v2.md](./matriz-editorial-novenas-v2.md), [registro-cotejo-novenas-v2.csv](./registro-cotejo-novenas-v2.csv) y [continuidad-auditoria-editorial.md](./continuidad-auditoria-editorial.md). No usar sus indicadores históricos como avance de la auditoría v2. Mantener este documento como respaldo; no borrar hallazgos.
+
 # Matriz editorial de lecturas y reflexiones — 119 novenas
 
 **Actualización:** 29 de diciembre de 2026  
