@@ -365,3 +365,43 @@ Se mantuvieron fragmentos deliberadamente breves. El total de palabras citadas d
 - Se mantienen los hallazgos técnicos transversales del renderizador de acompañamiento y del servicio de lecturas bíblicas; la fase de implementación deberá garantizar que la lectura y la estructura de cada jornada sean explícitas.
 
 **Fuentes consultadas:** [Jesuitas Global, Ejercicios Espirituales](https://www.jesuits.global/es/espiritualidad/ejercicios-espirituales/); [PDF de los Ejercicios, Loyola Global](https://loyola.global/es/descargas/send/2-textos/76-ejercicios-espirituales-de-san-ignacio-de-loyola); [Autobiografía, edición digital jesuita](https://jesuitaszaragoza.es/wp-content/uploads/2024/01/DIGITAL_JJB-Autobiografia-Ignacio.pdf); [Jesuitas Global, San Ignacio](https://www.jesuits.global/es/espiritualidad/san-ignacio/); [Francisco, catequesis sobre Ignacio y el discernimiento, 7-09-2022](https://www.vatican.va/content/francesco/es/audiences/2022/documents/20220907-udienza-generale.html).
+
+
+## San Juan Bautista — nueve propuestas preparadas (30 de diciembre de 2026)
+
+Se conservaron los nueve ejes de la ficha: llamado, desierto, conversión, reconocimiento de Cristo, humildad, verdad, prueba, testimonio y legado. Las nueve jornadas contienen reflexión, cita bíblica breve, pregunta, intención, compromiso y oración. Todas las citas proceden de los Evangelios; no se atribuye a Juan Bautista ningún escrito propio, porque no se conservan obras redactadas por él.
+
+### Fuentes y selección de citas
+
+| Día | Fuente | Localización | Fragmento propuesto (RVR1909) |
+|---:|---|---|---|
+| 1 | Evangelio según san Lucas | Lc 1,13 | «tu oración ha sido oída» |
+| 2 | Evangelio según san Lucas | Lc 1,80 | «estuvo en los desiertos hasta el día que se mostró á Israel» |
+| 3 | Evangelio según san Lucas | Lc 3,8 | «Haced, pues, frutos dignos de arrepentimiento» |
+| 4 | Evangelio según san Juan | Jn 1,23 | «Yo soy la voz del que clama en el desierto» |
+| 5 | Evangelio según san Juan | Jn 1,29 | «He aquí el Cordero de Dios» |
+| 6 | Evangelio según san Lucas | Lc 3,11 | «El que tiene dos túnicas, dé al que no tiene» |
+| 7 | Evangelio según san Mateo | Mt 14,4 | «No te es lícito tenerla» |
+| 8 | Evangelio según san Juan | Jn 3,30 | «A él conviene crecer, mas á mí menguar» |
+| 9 | Evangelio según san Lucas | Lc 1,17 | «para aparejar al Señor un pueblo apercibido» |
+
+Las citas se presentan como palabras del ángel o de Juan dentro del relato evangélico, según corresponda. No son frases de autoría literaria independiente de Juan. La traducción de trabajo se identifica como Reina-Valera 1909; se hará cotejo literal final antes de aprobar y publicar.
+
+### Cotejo transversal
+
+- Se compararon las nueve citas con las 54 propuestas anteriores (36 del primer grupo, 9 de San Francisco y 9 de San Ignacio).
+- No se detectaron repeticiones literales de las citas seleccionadas.
+- La ficha general de San Juan ya contiene Jn 3,30 en otra traducción. La propuesta de la jornada 8 se normalizó a RVR1909 y se registró que la interfaz no debe mostrar ambas versiones como contenido duplicado.
+- Se evitó inventar un proceso de conversión personal de Juan que los Evangelios no narran; su trayectoria se presenta como vocación y misión.
+- Se distinguieron las palabras de Juan, las palabras del ángel a Zacarías y la narración del evangelista.
+- La valentía ante Herodes se presenta con prudencia, sin glorificar el conflicto ni la violencia.
+
+### Pendientes editoriales y de derechos
+
+- La literalidad de cada fragmento debe cotejarse con una copia fiable de RVR1909 antes de aprobar; se ha identificado esta versión de dominio público como traducción de trabajo.
+- La ficha general de Jn 3,30 utiliza una traducción distinta. En la fase de implementación se debe decidir una sola presentación y evitar duplicación.
+- No hay escritos propios conservados de Juan Bautista: no incorporar una ficha de autor ni atribuirle textos no bíblicos.
+- No se modifican `data/san-juan-bautista.json`, servicios ni contenido visible de `main`. La fase de implementación deberá garantizar que cada jornada reciba su lectura/cita explícita y que el renderizador no duplique títulos ni preguntas.
+- Las nueve filas del CSV permanecen en `PROPUESTA_PREPARADA`, no aprobadas.
+
+**Fuentes consultadas:** [Santa Sede, Evangelio según san Lucas, capítulo 3](https://www.vatican.va/content/bibbia/es/nuovo-testamento/vangeli/luca/capitolo-3.index.html); [Benedicto XVI, audiencia sobre el martirio de San Juan Bautista, 29-08-2012](https://www.vatican.va/content/benedict-xvi/es/audiences/2012/documents/hf_ben-xvi_aud_20120829.html); [Directorio sobre la piedad popular y la liturgia, Santa Sede](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20020513_vers-direttorio_sp.html); [Reina-Valera 1909](https://www.biblegateway.com/versions/Reina-Valera-1909-RVR1909-Biblia/).
