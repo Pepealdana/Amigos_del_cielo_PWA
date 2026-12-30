@@ -1405,3 +1405,34 @@ La ficha publicada `data/santo-tomas-de-aquino.json` contiene 9/9 jornadas compl
 Se consultaron los volúmenes digitales de la *Suma de Teología* publicados por Dominicos y editados por la Biblioteca de Autores Cristianos. El portal identifica las traducciones y colaboradores por volumen y advierte que la edición digital protege derechos de edición y de autores. Las obras originales de Tomás son medievales, pero no se presume que las traducciones, introducciones, notas ni digitalizaciones estén libres de derechos. Se registra la verificación de derechos como pendiente de la revisión global al terminar las 119 novenas; **no constituye un bloqueo para completar el cotejo ni para preparar la carga de contenidos en esta fase**.
 
 **Resultado:** 9/9 jornadas diligenciadas en el CSV, todas en estado `PROPUESTA_PREPARADA`, no aprobadas. No se modificaron JSON, servicios ni contenido visible de `main`.
+
+
+## Beata Clara Fey — cotejo de las nueve jornadas (30-12-2026)
+
+La ficha publicada `data/beata-clara-fey.json` contiene 9/9 jornadas completas en su estructura biográfica y devocional. Se conserva sin cambios. Clara Fey sí dejó enseñanzas espirituales transmitidas mediante meditaciones, conferencias y cartas; la Congregación señala que no escribió un tratado sistemático, sino que compartió su camino de «La Práctica» con sus hermanas. Se priorizaron dos fragmentos breves de escritos atribuidos a ella y se completó con citas bíblicas cuando resultaba más prudente:
+
+| Día | Tema | Lectura | Fuente/localización |
+|---:|---|---|---|
+| 1 | Sensibilidad ante la necesidad | «Los pobres, especialmente los niños pobres, son los mejores amigos de Jesús» | Meditación del 30-08-1846; transcripción institucional COLSME; manuscrito original por cotejar. |
+| 2 | Educación | «Instruye al niño en su carrera…» | Pr 22,6, RVR09. |
+| 3 | Conducir los niños a Jesús | «Dejad los niños venir…» | Mc 10,14, RVR09. |
+| 4 | Permanecer en Jesús | «Estad en mí, y yo en vosotros» | Jn 15,4, RVR09. |
+| 5 | Eucaristía | «La copa de bendición que bendecimos…» | 1 Co 10,16, RVR09. |
+| 6 | Todo por Jesús | «Y todo lo que hagáis, hacedlo de ánimo…» | Col 3,23, RVR09. |
+| 7 | Perseverar en la misión | «No nos cansemos, pues, de hacer bien…» | Gál 6,9, RVR09. |
+| 8 | Ver a Jesús en los demás | «Una mano debe obrar por amor…» | Traducción de trabajo de *Die Übung der Mutter Klara Fey*, edición Herder, 1931; página impresa por cotejar. |
+| 9 | Entrega y esperanza | «Estando confiado de esto…» | Flp 1,6, RVR09. |
+
+### Autenticidad y cautelas
+
+- La página del Colegio Santa María de la Esperanza atribuye a una meditación de Clara Fey del 30 de agosto de 1846 la reflexión sobre los niños pobres como amigos de Jesús. Es una transcripción castellana institucional, pero no identifica traductor ni signatura del manuscrito alemán. Se registra como propuesta de cita propia con verificación pendiente, no como transcripción crítica definitiva.
+- La frase del día 8 procede de *Die «Übung» der Mutter Klara Fey*. La publicación consultada reproduce el pasaje alemán y cita la edición Herder de 1931. Se ofrece una traducción de trabajo, no una traducción publicada; falta cotejar el ejemplar y la página impresa.
+- «Manete in me» es una cita de Jn 15,4 y no se atribuye como frase original de Clara. «Todo por Jesús, por Jesús solo» se conserva como lema tradicional asociado a la fundadora y a la congregación, sin afirmar que se haya verificado en un manuscrito autógrafo.
+- Las siete citas restantes son bíblicas RVR09; no se atribuyen a Clara Fey.
+- La espiritualidad de Clara integra contemplación y acción. El servicio no debe reducir a los niños a receptores pasivos de ayuda: debe respetar su dignidad, libertad y desarrollo integral.
+
+### Edición, traducción y derechos
+
+Se identificó *Die «Übung» der Mutter Klara Fey*, obra publicada por Herder al menos desde 1913, con ediciones posteriores (incluida la consultada de 1931). La edición y la traducción alemana-española necesitan cotejo. Los derechos de edición, digitalización y traducción quedan para la revisión global al terminar las 119 novenas; no bloquean el registro de las propuestas ni la preparación editorial de la aplicación en esta fase.
+
+**Resultado:** 9/9 jornadas diligenciadas en el CSV, todas en estado `PROPUESTA_PREPARADA`, no aprobadas. No se modificaron JSON, servicios ni contenido visible de `main`.
