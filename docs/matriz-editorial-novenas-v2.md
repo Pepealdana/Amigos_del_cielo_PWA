@@ -1068,3 +1068,28 @@ Se completó la revisión transversal al terminar cada santo, y se hizo una conc
 - Las nueve filas quedan como `PROPUESTA_PREPARADA`, no aprobadas.
 
 **Fuentes:** [Juan Pablo II, *Divini Amoris Scientia*](https://www.vatican.va/content/john-paul-ii/es/apost_letters/1997/documents/hf_jp-ii_apl_19101997_divini-amoris.html); [Carmel en France, Manuscrito B](https://www.carmel.asso.fr/-Manuscrit-B-373-.html); [Santuario de Alençon, Primer manuscrito](https://sanctuaire-louisetzelie.com/es/ecrits-de-therese/premier-manuscrit/); [Archivos del Carmelo de Lisieux](https://archives.carmeldelisieux.fr/es/la-vie-de-sainte-therese-de-lisieux/sainte-therese-de-lisieux/).
+
+
+## Santa Catalina de Siena — propuestas preparadas (30 de diciembre de 2026)
+
+Se completaron nueve propuestas para Santa Catalina, conservando sus ocho intenciones originales y utilizando la octava también como intención de cierre del día noveno. La propuesta se apoya en el *Diálogo de la Divina Providencia*, el *Epistolario* y las fuentes pontificias. Benedicto XVI confirma que la enseñanza de Catalina está contenida en el *Diálogo*, las cartas y las oraciones, y documenta su pertenencia a las Mantellate, su servicio a los enfermos y su trabajo por la Iglesia. Se consultó la audiencia general del 24-11-2010. El fragmento del *Diálogo* del día 4 («Por misericordia nos has lavado en la sangre») se cita según la versión española reproducida por la Santa Sede, cap. 30, pp. 79–80; debe identificarse/cotejarse la edición castellana antes de publicación. Las otras ocho citas son bíblicas RVR1909, sin atribuirlas a Catalina.
+
+### Cotejo transversal
+
+Se cotejaron las nueve propuestas frente a las 207 jornadas preparadas anteriores: no se detectaron duplicados literales exactos. Se seleccionaron referencias bíblicas no utilizadas previamente en el registro: Mc 3,13; Jn 4,24; 1 Jn 3,16; Mt 5,9; Flp 4,6; Jn 19,26; Pr 15,1 y Jn 15,5. La novena propuesta del día 9 utiliza una de las ocho intenciones originales como cierre; no se inventó una novena intención temática diferente.
+
+### Fuentes y pendientes
+
+- Benedicto XVI, audiencia general sobre Santa Catalina, 24-11-2010: https://www.vatican.va/content/benedict-xvi/es/audiences/2010/documents/hf_ben-xvi_aud_20101124.html
+- Pontificia Universidad Urbaniana, extracto del *Diálogo* sobre la variedad de dones en la Iglesia: https://press.vatican.va/spirit/documents/spirit_20010126_caterina_en.html
+- Carta 206 a Gregorio XI, edición italiana de Niccolò Tommaseo (1860): https://www.ilpalio.siena.it/SantaCaterina/lettera/206
+- La carta 206 contiene una exhortación a trabajar por la pacificación; la traducción castellana debe identificarse y verificarse antes de usar citas literales.
+- No se deben presentar como hechos documentales todas las experiencias místicas transmitidas por fuentes hagiográficas; diferenciar tradición y documentación histórica.
+- No modificar JSON, servicios ni contenido visible de `main` durante esta fase.
+- Las nueve filas están en `PROPUESTA_PREPARADA`, no aprobadas.
+
+### Corrección del universo y denominador (confirmación del usuario, 30-12-2026)
+
+El universo correcto es **121 novenas totales**, de las cuales **2 son excepciones no editables** (Navidad y Divina Misericordia), por lo que el universo auditable es **119 novenas estándar = 1.071 jornadas**. La nota anterior que infería 120 registros a partir de una lectura de `data/novenas.json` fue errónea y queda anulada. No usar el conteo de ese archivo para redefinir el alcance acordado.
+
+Avance CSV comprobado tras Santa Catalina: **24/119 novenas preparadas (216/1.071 jornadas; 20.17 %)**, cero aprobaciones. Bloque 7: 1/4.
