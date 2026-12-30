@@ -18,13 +18,13 @@
 | Indicador | Estado |
 |---|---:|
 | Novenas en el universo de auditoría | 119 |
-| Novenas con propuestas preparadas | 7 |
-| Novenas restantes | 112 |
+| Novenas con propuestas preparadas | 8 |
+| Novenas restantes | 111 |
 | Jornadas previstas | 1.071 |
-| Jornadas con propuestas preparadas | 63 |
-| Avance de novenas | 5,88 % |
+| Jornadas con propuestas preparadas | 72 |
+| Avance de novenas | 6,72 % |
 | Aprobaciones editoriales v2 | 0 |
-| Bloques completados | 1 |
+| Bloques completados | 2 |
 
 El porcentaje mide propuestas documentadas, no textos aprobados ni implementados.
 
@@ -39,11 +39,11 @@ El porcentaje mide propuestas documentadas, no textos aprobados ni implementados
 | 2 | San Francisco de Asís | 9/9 | Preparada | Realizado; sin citas literales repetidas frente a las 36 anteriores | Pendiente |
 | 2 | San Ignacio de Loyola | 9/9 | Preparada | Realizado; sin citas literales repetidas frente a las 45 anteriores | Pendiente |
 | 2 | San Juan Bautista | 9/9 | Preparada | Realizado; sin citas literales repetidas frente a las 54 anteriores | Pendiente |
-| 2 | San Juan Bosco | 0/9 | Pendiente | Se hará al terminar esta novena | Pendiente |
+| 2 | San Juan Bosco | 9/9 | Preparada | Realizado; sin citas literales repetidas frente a las 63 anteriores | Pendiente |
 
 ## Próximas novenas del bloque 2
 
-1. **San Juan Bosco** — revisar escritos, cartas, memorias y fuentes salesianas fiables; distinguir textos propios de frases populares atribuidas sin fuente.
+
 
 ## Regla para avanzar
 
@@ -63,3 +63,8 @@ Se completaron 9/9 jornadas en estado `PROPUESTA_PREPARADA`. Se priorizaron los 
 ### Actualización de avance — San Juan Bautista
 
 Se completaron 9/9 jornadas en estado `PROPUESTA_PREPARADA`. Todas las citas proceden de los Evangelios y se identifican como palabras del ángel o de Juan dentro del relato bíblico, según corresponda. No se atribuyeron escritos propios a Juan Bautista. El cotejo literal frente a las 54 propuestas anteriores no detectó repeticiones. Se registró que Jn 3,30 ya aparece en la ficha general en otra traducción; evitar mostrar ambas versiones. La literalidad de RVR1909 queda pendiente de cotejo final. No se modificaron JSON, servicios ni `main`.
+
+
+### Actualización de avance — San Juan Bosco
+
+Se completaron 9/9 jornadas en estado `PROPUESTA_PREPARADA`. Se priorizaron el *Sistema Preventivo*, la *Carta de Roma* y la Escritura. Se documentó que la versión extensa de la Carta de Roma fue materialmente redactada por Juan Bautista Lemoyne a partir de un esquema dictado por Don Bosco; sus diálogos no se presentarán como transcripciones autógrafas. El cotejo literal frente a las 63 propuestas anteriores no detectó repeticiones. Se registró no duplicar el lema «Da mihi animas, cetera tolle» si se conserva en la ficha general. Ediciones, traducciones y licencias castellanas pendientes de identificación; RVR1909 requiere cotejo literal final. No se modificaron JSON, servicios ni `main`.
