@@ -195,3 +195,10 @@ Se completaron nueve jornadas en estado `PROPUESTA_PREPARADA`. La fuente eclesia
 Se completaron nueve propuestas en estado `PROPUESTA_PREPARADA`. Se mantuvieron las nueve intenciones originales. Se consultaron fuentes dominicanas, la Universidad Ricardo Palma y la UNAM. Se identificó un manuscrito autógrafo de Santa Rosa (*Mercedes o heridas del alma*) y se propuso un fragmento breve para la jornada 7 («para consuelo de muchas almas»), pendiente de cotejo paleográfico con el facsímil y de identificación de la edición/transcripción. Las otras ocho citas proceden de RVR1909 y se atribuyen a sus autores bíblicos, no a la santa. Cotejo transversal frente a las 180 jornadas anteriores: sin duplicados literales exactos; no hay repeticiones internas. Se evitó Mt 25,36, ya usado en San Martín de Porres, y se eligió Mt 25,40. Se distinguió a Rosa como laica terciaria dominica y se evitó romantizar las penitencias físicas. No se modificaron JSON, servicios ni `main`.
 
 **Hallazgo de integridad:** el CSV no contenía las nueve filas de Santa Rita, pese a que matriz/continuidad la marcaban como preparada. No se la contabiliza hasta reconstruir y verificar esas filas. Tras incorporar Santa Rosa, el CSV contiene 20 novenas preparadas (180/1.071 jornadas), cero aprobaciones editoriales v2. El bloque 6 registra 1/4 novenas en el CSV; antes de pasar a Santa Teresa se debe regularizar Santa Rita.
+
+
+### Corrección de conciliación del CSV — 30 de diciembre de 2026
+
+La comprobación posterior detectó que el CSV sí contiene las nueve filas de Santa Rita en estado `PROPUESTA_PREPARADA`; la consulta anterior había interpretado mal el resultado y la nota de discrepancia era incorrecta. Se elimina esa advertencia. También se retiraron nueve filas vacías antiguas de Santa Rosa que quedaron duplicadas al incorporar las propuestas; el CSV vuelve a tener exactamente nueve filas para Santa Rosa.
+
+Conteo verificado tras la limpieza: **21/119 novenas preparadas (189/1.071 jornadas; 17,65 %)**, cero aprobaciones editoriales v2. Bloque 6: **2/4** (Santa Rita y Santa Rosa). La siguiente novena es Santa Teresa de Ávila.
