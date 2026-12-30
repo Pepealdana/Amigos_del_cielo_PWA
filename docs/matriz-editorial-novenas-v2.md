@@ -1808,7 +1808,7 @@ Se priorizaron:
 - Conferencia Episcopal de Colombia, **Devoción a la Virgen del Carmen**, 15 de julio de 2021: https://www.cec.org.co/index.php/sistema-informativo/opinion/devocion-la-virgen-del-carmen
 - Provincia Carmelita de San Juan de la Cruz, **San Simón Stock y el don del Santo Escapulario**: https://www.carmelitas.es/rincon-carmelita/san-simon-stock-y-el-don-del-santo-escapulario
 - Provincia Carmelita de San Juan de la Cruz, **Flos Carmeli**: https://www.carmelitas.es/multimedia/multimedia-flor-del-carmelo-ricky-manalo-cps
-- Richard Copsey, estudio sobre san Simón Stock, *Carmelus* 49 (2002), pp. 1–something; se usa para cautela histórica, no como texto devocional: https://carmelus.com/index.php/carmelus/issue/download/1/1
+- Richard Copsey, estudio sobre san Simón Stock, *Carmelus* 49 (2002), pp. 1–82; se usa para cautela histórica, no como texto devocional: https://carmelus.com/index.php/carmelus/issue/download/1/1
 
 ### Cautelas de interpretación
 
