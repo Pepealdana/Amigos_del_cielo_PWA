@@ -2056,3 +2056,56 @@ Las nueve citas se compararon mediante normalización literal frente a las 387 p
 Los documentos pontificios se consultaron en sus versiones oficiales en español de la Santa Sede. Se usan fragmentos breves con atribución, fecha, sección y URL. Verificar las condiciones de reutilización digital en la auditoría global; no reproducir documentos completos.
 
 No se modificaron JSON, servicios ni contenido visible de `main`. Las nueve filas permanecen en `PROPUESTA_PREPARADA`, pendientes de aprobación editorial.
+
+
+## San Maximiliano María Kolbe — 9 jornadas preparadas (30-12-2026)
+
+### Criterio de selección y autoría
+
+Se priorizaron escritos y documentos vinculados directamente a Kolbe, diferenciando manuscritos, cartas conservadas en archivo, apuntes de conferencias, textos programáticos y testimonios posteriores. No todas las frases tienen idéntico grado de autenticidad documental.
+
+### Propuestas de lectura — nueve jornadas
+
+| Día | Cita breve | Autoría / fuente | Localización |
+|---:|---|---|---|
+| 1 | «vivimos una sola vez, hay que dar esta vida, ofrecerla desinteresadamente» | San Maximiliano Kolbe | Carta al hermano Juliusz Grzybowski, Mugenzai no Sono, 04-02-1935; documento 544, manuscrito de archivo |
+| 2 | «hacerse cada día más de la Inmaculada» | San Maximiliano Kolbe | Misma carta, párrafo sobre la vida espiritual de Niepokalanów |
+| 3 | «el apostolado mediante el ejemplo, la palabra y los medios de comunicación» | San Maximiliano Kolbe | Estatutos originales de la Milicia de la Inmaculada, apartado III, punto 2; texto programático de 1917 |
+| 4 | «yo debo ya combatir, salvar» | San Maximiliano Kolbe | Carta a miembros de la MI en Roma, Cracovia, 27–29-03-1920, documento 28d, párrafo final |
+| 5 | «el buen Dios está en todo lugar y piensa con gran amor en todos y en todo» | San Maximiliano Kolbe | Última carta conservada a su madre, Auschwitz, 15-06-1941, documento 839; manuscrito alemán |
+| 6 | «La perfección en Niepokalanów es la consagración a Ella siempre, de día y de noche» | Kolbe, según apuntes del hermano Caesarius Koperski | Conferencia espiritual n.º 195, 24-11-1938; notas de oyente |
+| 7 | «El odio no es una fuerza creativa: lo es sólo el amor» | Frase atribuida a Kolbe por Benedicto XVI | Audiencia general, 13-08-2008; el Papa dice expresamente «se le atribuyen» |
+| 8 | «No es soberbia querer ser lo más santos posible y santificar el mayor número posible de almas» | San Maximiliano Kolbe | *Escritos de Maximiliano Kolbe*, Città di Vita, Florencia 1978, t. II, p. 715; cita reproducida por Juan Pablo II el 18-10-1981, §3 |
+| 9 | «una victoria mediante la fe y el amor» | San Juan Pablo II, sobre el testimonio de Kolbe | Homilía en Auschwitz-Birkenau, 07-06-1979, §1; no es frase de Kolbe |
+
+### Fuentes principales
+
+- Archivo de escritos de san Maximiliano, **Carta al hermano Juliusz Grzybowski**, documento 544, 04-02-1935: https://pisma.niepokalanow.pl/544-do-juliusza-grzybowskiego
+- Militia of the Immaculata, **The Original Charter of the MI**, presentada como redactada por san Maximiliano Kolbe: https://militiaoftheimmaculata.org/the-original-charter-of-the-mi
+- Archivo de escritos de san Maximiliano, **Carta a miembros de la MI del Colegio Internacional Seráfico de Roma**, documento 28d, 27–29-03-1920: https://pisma.niepokalanow.pl/28d-do-czlonkow-mi-w-miedzynarodowym-kolegium-serafickim-w-rzymie
+- Archivo de escritos de san Maximiliano, **Carta a Maria Kolbe**, documento 839, Auschwitz, 15-06-1941: https://pisma.niepokalanow.pl/839-do-marii-kolbe
+- Matthias M. Sasko F.I., **Silence and Recollection**, transcripción de la conferencia n.º 195, 24-11-1938, con identificación de las notas tomadas por el hermano Caesarius Koperski: https://saintmaximiliankolbe.com/silence-and-recollection/
+- Benedicto XVI, **Audiencia general**, 13-08-2008: https://www.vatican.va/content/benedict-xvi/es/audiences/2008/documents/hf_ben-xvi_aud_20080813.html
+- San Juan Pablo II, **A los miembros de la Milicia de la Inmaculada**, 18-10-1981: https://www.vatican.va/content/john-paul-ii/es/speeches/1981/october/documents/hf_jp-ii_spe_19811018_milizia-immacolata.html
+- San Juan Pablo II, **Misa en Auschwitz-Birkenau**, 07-06-1979: https://www.vatican.va/content/john-paul-ii/es/homilies/1979/documents/hf_jp-ii_hom_19790607_polonia-brzezinka.html
+- Dicasterio para los Laicos, la Familia y la Vida, **Milicia de la Inmaculada**, historia e identidad: https://www.laici.va/content/laici/es/sezioni/associazioni/repertorio/milizia-dell_immacolata.html
+
+### Cautelas de interpretación y crítica
+
+- La consagración a la Inmaculada, para Kolbe, es una forma de pertenecer más plenamente a Cristo; no sustituye la centralidad de Jesús ni elimina la libertad personal.
+- La frase «yo debo ya combatir, salvar» procede de una carta en contexto apostólico. «Combatir» se entiende como esfuerzo espiritual y misionero, nunca como violencia o coacción.
+- El documento programático de la MI refleja también el lenguaje polémico de su época. No reproducir sus referencias a grupos religiosos o sociales como legitimación de hostilidad. La evangelización respeta la conciencia y la libertad.
+- La última carta conservada a su madre fue escrita desde Auschwitz. Su confianza en Dios no debe usarse para exigir resignación ante la violencia, la detención injusta o el peligro.
+- La conferencia n.º 195 se conoce por apuntes de un oyente, no por manuscrito autógrafo.
+- Benedicto XVI presenta la frase sobre el odio como palabras que «se le atribuyen» a Kolbe; no elevarla a cita autógrafa sin hallar fuente primaria.
+- La cita del día 8 se conoce mediante Juan Pablo II, quien aporta una referencia bibliográfica concreta a *Escritos de Maximiliano Kolbe*, t. II, p. 715; el cotejo físico de esa edición queda pendiente.
+- El día 9 contiene una valoración de Juan Pablo II sobre Kolbe, no palabras del santo.
+- El sacrificio de Kolbe no debe convertirse en mandato de buscar la muerte ni en expectativa exigible a las víctimas. La memoria de Auschwitz exige denunciar el crimen y afirmar la dignidad de todas las víctimas.
+
+### Duplicados, derechos y alcance
+
+Las nueve propuestas se compararon mediante normalización literal frente a las 396 propuestas anteriores y entre sí. No se detectaron duplicados literales. La revisión semántica transversal queda pendiente.
+
+**Restricción de derechos relevante:** el archivo digital de los escritos de Niepokalanów indica que su versión web puede utilizarse solo para uso privado y prohíbe reproducir, copiar o duplicar sin autorización del editor. Por tanto, aunque los documentos históricos sean antiguos, no se debe copiar su transcripción web en la PWA sin autorización. Se requiere revisar titularidad de manuscritos, edición crítica, traducciones y obtener permiso o preparar una transcripción propia autorizada. Los fragmentos breves aquí anotados son material de cotejo, no una licencia de publicación.
+
+No se modificaron JSON, servicios ni contenido visible de `main`. Las nueve filas permanecen en `PROPUESTA_PREPARADA`, pendientes de aprobación editorial y de resolución de derechos.
