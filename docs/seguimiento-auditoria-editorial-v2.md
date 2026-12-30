@@ -206,3 +206,10 @@ Universo: 121 novenas totales, 2 excepciones (Navidad y Divina Misericordia), 11
 9/9 propuestas preparadas. Se mantiene la distinción histórica entre el hallazgo de restos en 1802 y el culto posterior, frente a la identificación de Filomena y su biografía detallada, que no están históricamente demostradas. Las nueve citas son bíblicas RVR1909. Cotejo transversal bloque 7 (Santa Catalina, Santa Eduviges, Santa Faustina, Santa Filomena): 36 jornadas entre sí y frente a 234 anteriores, sin duplicados literales exactos. Se registra discrepancia de fecha: JSON 11 de agosto, Vatican News 13 de agosto; revisar metadatos en fase posterior. Sin cambios a JSON, servicios o main.
 
 Universo oficial: 121 totales, 2 excepciones, 119 auditables = 1.071 jornadas. Avance CSV 27/119 (243/1.071; 22.69 %), cero aprobaciones. Bloque 7: 4/4. Siguiente: Santa Gemma Galgani.
+
+
+### Actualización — Santa Gemma Galgani
+
+9/9 propuestas preparadas, conservando las nueve intenciones. Se distinguen biografía y fenómenos místicos; no se presentan estos últimos como condición de santidad. Gemma dejó diario, autobiografía y cartas; las traducciones modernas requieren cotejo de edición y derechos. Nueve citas bíblicas RVR1909. La cita del JSON («No quiero de Jesús otra cosa que a Jesús») queda pendiente de cotejo. Cotejo frente a 243 jornadas: sin duplicados literales exactos. No se modificaron JSON, servicios ni main.
+
+Universo: 121 totales, 2 excepciones, 119 auditables = 1.071 jornadas. Avance CSV 28/119 (252/1.071; 23.53 %), cero aprobaciones. Bloque 8: 1/4. Siguiente: Santa Laura Montoya.
