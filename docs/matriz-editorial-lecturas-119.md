@@ -5,8 +5,8 @@
 **Alcance:** cotejo literal de la sección «Lectura y reflexión del día» / «Para meditar», incluido el contenido bíblico y los textos dinámicos que realmente muestra la PWA.  
 **Universo estándar:** 119 novenas × 9 días = **1.071 jornadas**.  
 **Avance estructural histórico:** 104/119 novenas (936/1.071 jornadas) inspeccionadas; este indicador NO acredita que sus lecturas o frases hayan sido verificadas.  
-**Avance del cotejo literal de lecturas:** 1/119 novenas (9/1.071 jornadas) revisadas en esta fase; San José.  
-**Pendiente de cotejo literal:** 118 novenas (1.062 jornadas).  
+**Cotejo editorial integral de frases/lecturas:** pendiente de consolidación por lotes; el apunte de San José añadido al final es una revisión preliminar de sus referencias bíblicas, no una auditoría cerrada de frases repetidas ni una validación completa de fuentes.  
+**Pendiente de consolidación:** cotejar por lote las frases visibles y las lecturas estáticas/dinámicas, reutilizando los hallazgos previos y sin reiniciar la inspección estructural.  
 **Exclusiones:** `divina-misericordia` y `novena-de-aguinaldos` (Navidad). Se preservan sus estructuras y textos protegidos; cualquier auditoría de citas deberá respetar esa excepción.
 
 > Documento vivo de trabajo. Los datos de intención y tema se transcriben o resumen solo cuando se han inspeccionado en el JSON de la novena. «Pendiente de extracción» no significa que la novena carezca de contenido: significa que todavía no se ha cotejado su jornada. No completar vacíos por inferencia.
@@ -2252,7 +2252,7 @@ Registrar por separado:
 - **Derechos:** dominio público de la obra original no implica dominio público de una traducción o edición moderna.
 - **Resultado:** conservar, completar, corregir transcripción, sustituir o dejar pendiente; no editar el JSON durante esta auditoría.
 
-**Estado de esta fase al 29 de diciembre de 2026:** 1/119 novenas y 9/1.071 jornadas cotejadas: San José. Restan 118 novenas y 1.062 jornadas. El avance estructural de 104/119 permanece como indicador separado.
+**Estado de esta fase:** en curso, sin porcentaje cerrado todavía. La revisión preliminar de San José no se cuenta como novena integralmente aprobada. El avance estructural previo de 104/119 se conserva íntegro como antecedente y no se repite.
 
 ### Cotejo literal — San José (san-jose)
 
@@ -2278,3 +2278,31 @@ Registrar por separado:
 - Francisco, Patris corde (2020), nn. 1–2, para contraste contextual de la figura de José y los relatos evangélicos: https://www.vatican.va/content/francesco/es/apost_letters/documents/papa-francesco-lettera-ap_20201208_patris-corde.html
 
 **No se modificó** data/san-jose.json, las preguntas de reflexión ni el contenido visible de la PWA. Este registro documenta el cotejo; cualquier ajuste editorial se tramitará después de completar la revisión de fuentes y derechos.
+
+
+## Alcance editorial corregido — no reiniciar la auditoría
+
+La fase de frases y lecturas no reemplaza ni invalida los bloques estructurales 1–14. Debe reutilizar todos sus hallazgos, incluidas las correcciones de repeticiones que ya se documentaron en las auditorías de catálogo (por ejemplo, aprendizajes/acciones repetidos en Santa María la Antigua, Copacabana, Caacupé, Altagracia, Treinta y Tres y otros lotes). No volver a contar esas novenas como si no se hubieran inspeccionado.
+
+### Qué debe cotejarse por cada novena
+
+1. **Texto realmente visible:** recuperar el contenido del JSON y todo lo que el renderizador añade desde servicios dinámicos. No basta con leer únicamente `days[].bible`.
+2. **Frases y reflexiones:** detectar duplicados exactos y casi duplicados dentro de una novena y entre novenas; marcar fórmulas genéricas que podrían intercambiarse sin cambiar el sentido.
+3. **Pertinencia diaria:** comprobar que la frase, lectura, explicación y pregunta correspondan al santo/advocación/devoción y al tema e intención específicos de cada uno de los nueve días.
+4. **Atribución y fidelidad:** distinguir cita literal, paráfrasis, síntesis editorial y texto original de Amigos del Cielo. Toda cita literal necesita fuente, obra/documento, localización y edición/traducción.
+5. **Decisión editorial:** conservar; conservar con precisión; reubicar; reemplazar; o redactar texto original. Cuando se recomiende reemplazo, proponer texto alternativo y su fuente/atribución, sin aplicarlo aún al JSON en esta fase.
+6. **Control de repetición transversal:** construir un índice de frases normalizadas para identificar reutilizaciones entre novenas y evitar que una misma reflexión genérica se asigne a múltiples días sin una razón pastoral concreta.
+
+### Hallazgo transversal confirmado en el renderizador
+
+En `main`, `js/services/lecturasBiblicasService.js` (blob `25205cbf6b030dce748db146ac0eed95853b0d36`) contiene una colección de lecturas genéricas seleccionadas por coincidencia de palabras clave. El mapa `LECTURAS_POR_SANTO` aporta una lectura específica únicamente cuando `dia.day === 1`; para los demás días, el servicio busca una coincidencia genérica y, si no encuentra ninguna, recurre a Juan 15,1-11. Por tanto, la lectura que aparece en pantalla puede no estar almacenada en el JSON y puede repetirse o no corresponder con la intención particular de la jornada. Este mecanismo debe auditarse como parte de cada novena y no debe confundirse con nueve lecturas individualizadas.
+
+También debe cotejarse `js/services/acompanamientoEspiritualService.js`, que selecciona fragmentos pontificios/escritos mediante palabras clave. Los resultados dinámicos se registran por día, incluyendo el texto exacto seleccionado, autor, documento, numeral, URL y correspondencia con la intención. Una coincidencia de palabras clave no constituye por sí misma una correspondencia editorial.
+
+### Estado de San José en esta fase
+
+El apunte anterior de nueve referencias bíblicas de San José queda clasificado como **revisión preliminar de referencias**, no como novena completamente cotejada. No se debe usar para inflar el indicador de cierre. Falta comparar las frases de reflexión entre sí y con el resto del catálogo, inspeccionar las lecturas dinámicas que renderiza la PWA y confirmar las fuentes externas de cada pasaje. No se invalida la inspección estructural previa de San José ni se borra ningún hallazgo anterior.
+
+### Regla de preservación
+
+No modificar JSON, servicios ni contenido visible hasta completar el cotejo documental de las novenas y presentar un conjunto de cambios respaldado. Al terminar, las propuestas de reemplazo deben conservar la intención espiritual original y evitar atribuciones inventadas, repeticiones o citas sin localización verificable.
