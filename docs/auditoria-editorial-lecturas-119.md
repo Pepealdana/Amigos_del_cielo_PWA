@@ -180,3 +180,13 @@ La auditoría editorial no se considerará terminada hasta que:
 La base actual permite construir una sección espiritual mucho más rica, pero **todavía no está lista para cerrar la auditoría editorial**. El principal déficit es la ausencia de lecturas propias por jornada, la cobertura mínima de escritos auténticos y el uso de una selección pontificia automática que genera repeticiones.
 
 Este documento registra el diagnóstico y los criterios de publicación. No introduce citas nuevas ni declara autorizadas las traducciones pendientes. La siguiente etapa debe consistir en completar la matriz de lecturas de las 1.071 jornadas con fuentes primarias y litúrgicas verificadas, empezando por los autores con obras auténticas disponibles y utilizando Escritura y Magisterio en los casos restantes.
+
+## 10. Límite de alcance acordado para la implementación
+
+La intervención posterior **no reescribirá ni modificará el contenido de las novenas**: no cambiará consideraciones, oraciones, gozos, estructura, orden de jornadas, títulos ni intenciones. Se trabajará exclusivamente en la sección de acompañamiento/lectura del día y en los datos y componentes técnicos estrictamente necesarios para mostrarla.
+
+Cada frase de un santo, santa, beato o beata debe corresponder a esa misma persona. No se trasladarán frases de un autor a otro ni se asignarán citas por semejanza temática. Si no hay una fuente auténtica y comprobable, se usará Escritura, salmos, Magisterio o estudios eclesiales sobre el santo o la virtud del día, indicando claramente la procedencia.
+
+Las frases pueden ser breves. La longitud no sustituye la verificación: cada una debe conservar autor, obra, localización, edición/traducción y URL o referencia bibliográfica. Las publicaciones en redes sociales sirven como pistas para localizar una cita, pero no como prueba primaria de autoría si no conducen a una fuente fiable.
+
+Los libros personales compartidos por el usuario se tratarán como material de investigación para identificar obras y localizar pasajes. La disponibilidad del archivo no se interpretará como permiso para reproducirlo. Antes de publicar cada fragmento se comprobará si la obra y, por separado, su traducción o edición permiten ese uso.
