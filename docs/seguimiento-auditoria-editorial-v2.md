@@ -691,4 +691,4 @@ Conciliación del universo: `data/novenas.json` contiene 120 entradas (119 noven
 
 PR #243 continúa abierto y en borrador; no fusionar sin autorización expresa. No se modificaron JSON, servicios ni `main`.
 
-Identificadores del corte Santa Bárbara: CSV SHA `39780072b780914109ea2eaecb92801796f9c4a7`; commit de actualización del CSV `888cecb874842c43814e6d14593f701231b45383`; ficha JSON sin cambios SHA `b36d8d61149b9492b6409c74d41cb664517d9725`; catálogo sin cambios SHA `3479f70ed8689a23f594a29cd0ae7cd0471b5694`.
+Identificadores del corte Santa Bárbara: CSV SHA `73f5b908c98415efaf97639b6407e610596352cb`; commit de actualización del CSV `bab742222e3941f7525c63332490aa0d0cfe7d44`; ficha JSON sin cambios SHA `b36d8d61149b9492b6409c74d41cb664517d9725`; catálogo sin cambios SHA `3479f70ed8689a23f594a29cd0ae7cd0471b5694`.
