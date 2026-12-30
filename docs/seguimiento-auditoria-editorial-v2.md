@@ -396,3 +396,18 @@ El cotejo literal normalizado frente a las 351 propuestas anteriores no detectó
 **Criterio mariano ampliado aplicado:** además de documentos pontificios y fuentes oficiales eclesiales, investigar escritos y testimonios de santos/beatos que hayan difundido la advocación o formado parte de su tradición espiritual. Distinguir autoría directa, cita transmitida por un tercero y atribución tradicional discutida. No usar la pertenencia a una orden como justificación para atribuir a un santo frases genéricas o no verificadas.
 
 **Conteo CSV verificado:** 40/119 novenas con nueve jornadas preparadas (360/1.071 jornadas; 33,61 %), cero aprobaciones editoriales v2. Restan 79 novenas (711 jornadas). Siguiente entrada del catálogo: **Virgen de Fátima**.
+
+
+### Nuestra Señora de Fátima — nueve jornadas preparadas (30-12-2026)
+
+Se completaron nueve propuestas respetando temas e intenciones originales. La selección combina el testimonio escrito de sor Lucía (relatos de las apariciones y carta a Pío XII de 2-12-1940), recuerdos de san Francisco y santa Jacinta transmitidos por sor Lucía y por Juan Pablo II, una oración y homilía del papa Francisco, la audiencia de Benedicto XVI del 19-05-2010, la homilía de Juan Pablo II del 13-05-2000 y la presentación de la Congregación para la Doctrina de la Fe en *El mensaje de Fátima* (26-06-2000).
+
+Se distinguió entre: texto escrito por sor Lucía; palabras que las memorias atribuyen al Ángel o a Nuestra Señora; recuerdos atribuidos a Francisco y Jacinta; y reflexión magisterial de los papas y de la Congregación. No se presentaron como autógrafas las palabras de la aparición ni como escritos personales de los pastorcitos las frases transmitidas por terceros.
+
+Cautelas: penitencia no equivale a autolesión ni aceptación de abuso; la pregunta de Jacinta sobre el infierno se trata sin alarmismo ni escrupulosidad; la reparación se orienta a conversión y caridad; los secretos no se usan para predicciones apocalípticas o políticas. La presentación de la Congregación para la Doctrina de la Fe orienta la lectura hacia el corazón del Evangelio y la centralidad de Cristo.
+
+No se detectaron duplicados literales normalizados internos ni frente a las 360 propuestas anteriores. El cotejo semántico transversal queda pendiente. Derechos de ediciones modernas, traducciones y cartas pendientes de revisión global. Las nueve filas permanecen en `PROPUESTA_PREPARADA`, no aprobadas. No se modificaron JSON, servicios ni contenido visible de `main`.
+
+**Conteo CSV verificado:** 41/119 novenas con nueve jornadas preparadas (369/1.071 jornadas; 34,45 %), cero aprobaciones editoriales v2. Restan 78 novenas (702 jornadas). Siguiente entrada del catálogo: **Virgen de Lourdes**.
+
+**Criterio mariano ampliado:** junto a documentos pontificios y oficiales, buscar escritos, cartas, testimonios y fuentes primarias de santos y beatos vinculados a la advocación. Registrar siempre si la frase es autógrafa, un recuerdo biográfico, una cita transmitida por un tercero o palabras atribuidas a una aparición según un testigo. No confundir estas categorías.
