@@ -192,3 +192,10 @@ Cierre transversal del bloque 6 (Santa Rita, Santa Rosa, Santa Teresa de Ávila 
 9/9 propuestas preparadas, respetando las ocho intenciones originales; la octava se reutiliza como intención personal de cierre del día noveno. No se conocen escritos propios de Eduviges: las nueve citas son bíblicas RVR1909 y no se le atribuyen. Fuentes biográficas: homilía de Juan Pablo II del 5-06-1979 y biografía litúrgica de Vatican News. Cotejo transversal frente a 216 jornadas: sin duplicados literales exactos. No se modificaron JSON, servicios ni main.
 
 **Universo oficial:** 121 novenas totales; 2 excepciones no editables (Navidad y Divina Misericordia); 119 auditables (1.071 jornadas). La referencia anterior a 120 queda anulada por error de interpretación del catálogo. Avance CSV: 25/119 (225/1.071; 21.01 %), cero aprobaciones. Bloque 7: 2/4. Siguiente: Santa Faustina Kowalska.
+
+
+### Actualización — Santa Faustina Kowalska
+
+9/9 propuestas preparadas, conservando las nueve intenciones originales. Importante: esta es la novena de la santa, distinta de la Novena de la Divina Misericordia, que sigue siendo excepción no editable. Las citas visibles son bíblicas RVR1909; no se atribuyen a Faustina. El *Diario* se usa como fuente primaria contextual (nn. 1107, 1242, 1577–1578, 1588 y 1693), sin copiar traducciones modernas. Fuentes eclesiales: biografía oficial de la Santa Sede, homilía de canonización y decreto de 2020. Cotejo frente a 225 jornadas: sin duplicados literales exactos. No se modificaron JSON, servicios ni main.
+
+Universo: 121 novenas totales, 2 excepciones (Navidad y Divina Misericordia), 119 auditables = 1.071 jornadas. Avance CSV: 26/119 (234/1.071; 21.85 %), cero aprobaciones. Bloque 7: 3/4. Siguiente: Santa Filomena.
