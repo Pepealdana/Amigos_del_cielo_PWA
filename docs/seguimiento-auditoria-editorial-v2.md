@@ -607,3 +607,17 @@ Conteo comprobado: 52/119 novenas; 468/1.071 jornadas (43,70 %); 0 aprobaciones 
 
 
 Identificadores del corte San Francisco Javier: CSV SHA `9362a8488e6e863805489f9dfd9daf9c0a9c25ac`; ficha JSON sin cambios SHA `d9a45ba350dac380f75a8ea36f7443a078e684b9`; PR #243 head tras la corrección de intenciones `abee8ed178f23d75630ccc70942416da0a89ce2e`.
+
+### San Luis Gonzaga — 9/9 propuestas preparadas (30-12-2026)
+
+Se completaron las nueve filas reservadas para San Luis Gonzaga (san-luis-gonzaga), conservando exactamente los nueve temas, intenciones, preguntas de reflexión, oraciones diarias y acciones originales de data/san-luis-gonzaga.json. No se modificó la ficha JSON, servicios ni main.
+
+Se priorizaron dos fragmentos de escritos propios: la carta a su madre del 11-12-1587, en la que pide oración para perseverar en sus votos y avanzar en la vocación recibida; y la carta a su madre del 10-06-1591, de la que se toma la petición del don del Espíritu Santo y consuelo. Las otras siete jornadas emplean referencias bíblicas RVR1909: 1 Tim 4,12; 1 Cor 6,19-20; 2 Tim 2,15; 1 Jn 3,18; Mt 6,21; Rom 5,3-5; 1 Pe 4,10. No se usó como cita verificada la oración mariana ni los fragmentos de «Reglas para sí mismo» divulgados en páginas devocionales, porque falta localizar su procedencia exacta en una edición crítica.
+
+Las traducciones castellanas de las cartas son provisionales. La edición histórica de O'Connor (1891) y el Santuario de San Luis Gonzaga ofrecen transcripciones útiles para localizar los textos, pero todavía falta cotejar el original y la edición crítica de *Luigi Gonzaga, lettere e scritti* (ed. G. Giachi). No se reutilizan literalmente las traducciones modernas de la Arquidiócesis de Bogotá ni del Santuario. Las dos citas propias quedan con bloqueo de publicación hasta confirmar edición, traducción, titularidad y permisos. El RVR1909 también queda pendiente de cotejo literal final.
+
+Cautelas editoriales: la jornada 4 presenta el cuidado del cuerpo desde su dignidad, sin vergüenza ni control moralizante; la jornada 8 no debe glorificar la enfermedad o el sufrimiento ni recomendar abandonar tratamientos o soportar daños. No se detectaron duplicados literales normalizados dentro de las nueve propuestas ni frente a las 468 jornadas anteriores; cotejo semántico transversal pendiente. Las nueve filas quedan en PROPUESTA_PREPARADA, no aprobadas.
+
+Conteo CSV verificado: 53/119 novenas preparadas (477/1.071 jornadas; 44,54 %), cero aprobaciones editoriales definitivas. Restan 66 novenas / 594 jornadas. Última preparada: San Luis Gonzaga (san-luis-gonzaga). Siguiente según data/novenas.json: Santa Lucía de Siracusa (santa-lucia-de-siracusa). PR #243 sigue abierto y en borrador; no fusionar sin autorización expresa.
+
+Identificadores del corte San Luis Gonzaga: CSV SHA `24f0f1dd8b68be2e1c37b074a78cf652d38254ec`; ficha JSON sin cambios SHA `6a62fe9a3b7d558b65f90d8f172bc95b432cbd16`; commit CSV `2ae694cdde8398c3b711651db8321f4dea6b0caa`.
