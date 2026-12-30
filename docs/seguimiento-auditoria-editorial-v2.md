@@ -604,3 +604,6 @@ Leer `data/santa-teresa-de-calcuta.json` y conservar exactamente sus nueve temas
 - No se modificaron JSON, servicios ni main. Las propuestas siguen sin aprobación.
 
 Conteo comprobado: 52/119 novenas; 468/1.071 jornadas (43,70 %); 0 aprobaciones definitivas. Restan 67 novenas (603 jornadas). Siguiente según el catálogo: San Luis Gonzaga (san-luis-gonzaga).
+
+
+Identificadores del corte San Francisco Javier: CSV SHA `9362a8488e6e863805489f9dfd9daf9c0a9c25ac`; ficha JSON sin cambios SHA `d9a45ba350dac380f75a8ea36f7443a078e684b9`; PR #243 head tras la corrección de intenciones `abee8ed178f23d75630ccc70942416da0a89ce2e`.
