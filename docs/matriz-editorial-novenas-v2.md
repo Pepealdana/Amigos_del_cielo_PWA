@@ -196,3 +196,41 @@ San Agustín dejó una producción extensa. Para esta novena se prioriza *Confes
 - Las nueve filas están en `PROPUESTA_PREPARADA`, pendientes de aprobación editorial, cotejo transversal y resolución de traducciones/derechos. No se modificaron JSON, servicios ni contenido visible de `main`.
 
 **Fuentes principales:** [Benedicto XVI, audiencia sobre San Agustín, 9-01-2008](https://www.vatican.va/content/benedict-xvi/es/audiences/2008/documents/hf_ben-xvi_aud_20080109.html); [Benedicto XVI, audiencia sobre las conversiones, 27-02-2008](https://www.vatican.va/content/benedict-xvi/es/audiences/2008/documents/hf_ben-xvi_aud_20080227.html); [*Confesiones*, edición Gredos 2010, PDF consultado](https://bdigital.uvhm.edu.mx/wp-content/uploads/2020/07/san-Agustin-Confesiones.pdf); [*Confesiones* X, 29, 40, texto consultado](https://basesparaunafefirme.com/san-agustin/01-autobiograficas/las-confesiones/libro-10).
+
+
+## 12. Cuarto del primer grupo — San Benito Abad
+
+**Fuente primaria inspeccionada:** `data/san-benito-abad.json` (SHA `4689026c4332627d4cfee2d121895e84c3487781`). **Fuentes de la Regla:** Biblioteca de la Abadía de Santo Domingo de Silos, Abadía de Los Toldos y Monasterio de Santa María de Huerta; se identificaron capítulos y numerales relevantes. **Servicio dinámico inspeccionado:** `js/services/acompanamientoEspiritualService.js` (SHA `6e9215f236598ec4ae3093c8866e0db67dff6d64`). Nueve propuestas completas se registran en el CSV v2.
+
+### Escritos y fuentes
+
+San Benito es autor de la *Regla de los monjes*, fuente primaria central para su espiritualidad y organización comunitaria. Para esta novena se utilizaron el Prólogo y los capítulos 3, 4, 48, 64 y 72, según la pertinencia temática. La Regla permite abordar escucha, búsqueda de Dios, lucha interior, respeto, organización, trabajo, discernimiento, cuidado comunitario y primacía de Cristo. Para los datos biográficos y la tradición hagiográfica se cuenta con la audiencia de Benedicto XVI del 9-04-2008, que identifica el libro II de los *Diálogos* de san Gregorio Magno como fuente principal sobre la vida de Benito. Es importante distinguir el texto normativo de la Regla de los relatos hagiográficos de Gregorio.
+
+**Traducciones:** se consultaron versiones castellanas publicadas en páginas de monasterios (Silos, Los Toldos y Huerta), pero no todas exponen de forma visible los datos de traductor, editor y licencia. Por ello, las citas quedan como propuestas localizadas, no autorizadas para implementación todavía. La versión digital inglesa de Regula Benedicti Trust declara licencia CC BY 4.0 para su traducción inglesa y dominio público para el latín; esa licencia no se extiende automáticamente a las traducciones castellanas consultadas.
+
+### Fuentes y decisiones por jornada
+
+| Día | Tema original | Fuente y localización | Criterio editorial |
+|---:|---|---|---|
+| 1 | La búsqueda de Dios | *Regla*, Prólogo, 1 | La invitación a escuchar con el corazón enlaza con la decisión de Benito de buscar a Dios; no convertir el retiro en desprecio del mundo. |
+| 2 | La soledad que forma | *Regla*, Prólogo, 1; Gregorio Magno, *Diálogos* II | El silencio de Subiaco se presenta como etapa de formación; los detalles biográficos pertenecen a la tradición de Gregorio. |
+| 3 | La lucha interior | *Regla*, cap. 4, instrumento 21 | La primacía del amor de Cristo ofrece criterio para ordenar deseos; la cita ya aparece en la ficha general y se debe evitar duplicación. |
+| 4 | La comunidad | *Regla*, cap. 4, instrumento 8 | El respeto a todas las personas fundamenta una convivencia fraterna concreta. |
+| 5 | La Regla | *Regla*, cap. 3, §§1–13 | El consejo comunitario, la escucha y el discernimiento muestran que la disciplina no equivale a rigidez. |
+| 6 | Oración y trabajo | *Regla*, cap. 48, §1 y desarrollo del capítulo | La jornada organiza trabajo manual y lectura; «ora et labora» es un lema posterior, no una cita textual de la Regla. |
+| 7 | Escuchar y obedecer | *Regla*, cap. 3, §3 | El abad debe escuchar incluso al más joven; la autoridad se ejerce con humildad y responsabilidad. |
+| 8 | La paz y la protección | *Regla*, cap. 64, §19 | Se aborda el cuidado y la prudencia del abad. No prometer protección mágica ni asociar la medalla con un amuleto. |
+| 9 | Perseverancia y legado | *Regla*, cap. 72, §11 | La conclusión de la Regla reúne caridad fraterna y primacía de Cristo, adecuada para el cierre. |
+
+### Observaciones de auditoría
+
+- Las nueve propuestas conservan los temas e intenciones originales de la ficha y añaden reflexión, pregunta, intención, compromiso y oración diaria.
+- La cita general de la ficha («No anteponer nada al amor de Cristo», Regla 4,21) coincide temáticamente con la propuesta del día 3 y con el cierre del capítulo 72. Evitar que se repita visualmente como cita de cabecera y lectura diaria. La propuesta del día 9 utiliza el capítulo 72,11, cuya formulación castellana varía según traducción.
+- La expresión «ora et labora» no aparece como lema literal en la Regla; es una síntesis posterior de la tradición benedictina. No atribuirla directamente a Benito como cita textual.
+- El capítulo 3 enseña que el abad convoca a la comunidad y escucha el consejo, incluso el de los más jóvenes. Esta enseñanza no debe utilizarse para justificar obediencia ciega ni abuso de autoridad: el mismo capítulo exige probidad y justicia al abad.
+- La vida de Benito se conoce principalmente por el libro II de los *Diálogos* de Gregorio Magno, fuente hagiográfica del siglo VI, no por una autobiografía. Los episodios extraordinarios deben presentarse como tradición transmitida por Gregorio, no como datos comprobados por la Regla.
+- La ficha menciona la medalla de San Benito; en la propuesta de la novena no se le atribuyen poderes automáticos. La Confederación Benedictina advierte que no debe usarse como amuleto ni entenderse mágicamente.
+- Las traducciones castellanas consultadas requieren identificar traductor/edición/licencia. No asumir que una página monástica autoriza la reproducción de su traducción.
+- Las nueve filas están en estado `PROPUESTA_PREPARADA`, pendientes de aprobación editorial, cotejo transversal y resolución de derechos. No se modificaron JSON, servicios ni contenido visible de `main`.
+
+**Fuentes principales:** [Benedicto XVI, audiencia general sobre San Benito, 9-04-2008](https://www.vatican.va/content/benedict-xvi/es/audiences/2008/documents/hf_ben-xvi_aud_20080409.html); [Biblioteca de la Abadía de Silos, Regla de San Benito](https://www.bibliotecadesilos.es/es/contenido/index.asp?iddoc=22); [Abadía de Los Toldos, San Benito: la Regla de los monjes](https://www.abadialostoldos.org/content/san-benito-regla-monjes); [Monasterio de Huerta, Regla de San Benito](https://monasteriohuerta.org/regla-san-benito/); [Confederación Benedictina, La Medalla de San Benito](https://osb.org/es/la-medalla-de-san-benito/).
