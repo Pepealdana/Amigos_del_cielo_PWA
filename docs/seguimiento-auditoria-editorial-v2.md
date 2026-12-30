@@ -1,0 +1,53 @@
+# Seguimiento de auditoría editorial v2
+
+**Proyecto:** Amigos del Cielo PWA  
+**Rama documental:** `editorial/auditoria-lecturas-espirituales-119`  
+**PR:** [#243](https://github.com/Pepealdana/Amigos_del_cielo_PWA/pull/243)  
+**Corte de seguimiento:** 29 de diciembre de 2026
+
+## Método de trabajo
+
+- Trabajar en bloques de **cuatro novenas**. Cada novena se desarrolla completa (nueve jornadas) y, al terminar, se hace inmediatamente el cotejo transversal contra todas las novenas ya trabajadas antes de comenzar la siguiente.
+- No acumular una auditoría transversal general para el final: detectar y corregir repeticiones, duplicados, atribuciones y problemas de pertinencia al cierre de cada santo/devoción.
+- Registrar cada jornada como `PROPUESTA_PREPARADA` hasta que el usuario la apruebe expresamente. Preparada no significa aprobada.
+- La verificación definitiva de traducciones aceptadas, edición, permisos y derechos de reproducción se realizará cuando todos los textos estén aprobados. Si aparece una duda textual que impida verificar la autenticidad de la cita, se documenta como pendiente de cotejo, sin anticipar la auditoría jurídica final.
+- No modificar JSON, servicios ni contenido visible de `main` durante la fase editorial. La implementación técnica se hará cuando la matriz completa esté terminada y aprobada, seguida de pruebas funcionales y de regresión.
+
+## Resumen de avance
+
+| Indicador | Estado |
+|---|---:|
+| Novenas en el universo de auditoría | 119 |
+| Novenas con propuestas preparadas | 4 |
+| Novenas restantes | 115 |
+| Jornadas previstas | 1.071 |
+| Jornadas con propuestas preparadas | 36 |
+| Avance de novenas | 3,36 % |
+| Aprobaciones editoriales v2 | 0 |
+| Bloques completados | 1 |
+
+El porcentaje mide propuestas documentadas, no textos aprobados ni implementados.
+
+## Registro de bloques
+
+| Bloque | Novena | Jornadas | Propuesta | Cotejo transversal | Aprobación editorial |
+|---:|---|---:|---|---|---|
+| 1 | San José | 9/9 | Preparada | Realizado; correcciones registradas | Pendiente |
+| 1 | San Antonio de Padua | 9/9 | Preparada | Realizado; repetición D1/D5 corregida | Pendiente |
+| 1 | San Agustín de Hipona | 9/9 | Preparada | Realizado; atribución D5 corregida y pendientes documentados | Pendiente |
+| 1 | San Benito Abad | 9/9 | Preparada | Realizado; repetición D1/D2 corregida y pendientes documentados | Pendiente |
+| 2 | San Francisco de Asís | 0/9 | Pendiente | Se hará al terminar esta novena | Pendiente |
+| 2 | San Ignacio de Loyola | 0/9 | Pendiente | Se hará al terminar esta novena | Pendiente |
+| 2 | San Juan Bautista | 0/9 | Pendiente | Se hará al terminar esta novena | Pendiente |
+| 2 | San Juan Bosco | 0/9 | Pendiente | Se hará al terminar esta novena | Pendiente |
+
+## Próximo bloque: cuatro novenas
+
+1. **San Francisco de Asís** — revisar especialmente sus escritos auténticos, *Cántico de las criaturas*, admoniciones, cartas y fuentes biográficas franciscanas.
+2. **San Ignacio de Loyola** — priorizar *Ejercicios espirituales*, *Autobiografía*, cartas y documentos de la Compañía de Jesús.
+3. **San Juan Bautista** — priorizar los Evangelios, fuentes bíblicas y tradición litúrgica; no atribuirle escritos que no se conservan.
+4. **San Juan Bosco** — revisar escritos, cartas, memorias y fuentes salesianas fiables; distinguir textos propios de frases populares atribuidas sin fuente.
+
+## Regla para avanzar
+
+Al cerrar cada novena: (1) completar nueve jornadas; (2) comparar citas y temas con las novenas ya preparadas; (3) corregir repeticiones y atribuciones; (4) registrar hallazgos y estado; (5) solo entonces pasar a la siguiente novena. Al cerrar las cuatro del bloque, actualizar el resumen de avance.
