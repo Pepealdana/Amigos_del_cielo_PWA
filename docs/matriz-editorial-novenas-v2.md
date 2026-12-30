@@ -2264,3 +2264,28 @@ Las nueve propuestas se compararon mediante normalización literal frente a las 
 Los escritos medievales de Clara son obras históricas, pero la traducción española de Joaquín M. Beltrán, O.F.M. y la transcripción digital del Directorio Franciscano no deben asumirse como dominio público ni licencia abierta. El uso en la PWA requiere verificar titularidad y permisos de reproducción de la traducción; se registran las referencias como material de cotejo, no como autorización de publicación. Las versiones críticas y traducciones modernas consultadas también tienen derechos editoriales. Los documentos pontificios se usan como fuentes de contexto y atribución.
 
 No se modificaron JSON, servicios ni contenido visible de `main`. Las nueve filas permanecen en `PROPUESTA_PREPARADA`, pendientes de aprobación editorial y resolución de derechos.
+
+
+## San Chárbel Makhlouf — nueve jornadas preparadas (30-12-2026)
+
+Se completaron 9/9 propuestas respetando los temas, intenciones y acciones originales de la novena. La fuente decisiva para el criterio de citas es la carta apostólica de canonización de Pablo VI, *Quamvis Libanus* (09-10-1977): el documento afirma expresamente que Chárbel no dejó escritos ni cartas («nullo scripto relicto aut litteris»). Por tanto, no se le atribuyen frases devocionales difundidas en Internet ni se inventa un corpus personal. Las nueve lecturas propuestas son bíblicas RVR1909, identificadas como tales y vinculadas a cada jornada.
+
+| Día | Tema original | Lectura propuesta | Pertinencia editorial |
+|---:|---|---|---|
+| 1 | La llamada | Mc 10,28-30 | Seguimiento de Cristo y discernimiento vocacional, sin imponer renuncias. |
+| 2 | Silencio | 1 R 19,11-13 | El encuentro de Elías con Dios en el silbo apacible; silencio no equivale a aislamiento. |
+| 3 | Eucaristía | Lc 22,19-20 | Institución de la Eucaristía, centro de la vida sacerdotal y eremítica de Chárbel. |
+| 4 | Trabajo | 1 Ts 4,11-12 | Trabajo cotidiano, responsabilidad y testimonio. |
+| 5 | Pobreza | 2 Co 8,9 | La pobreza de Cristo y la generosidad; no romantizar la pobreza involuntaria. |
+| 6 | Sufrimiento | 2 Co 1,3-4 | Dios como fuente de consuelo y llamado a acompañar a quienes sufren. |
+| 7 | Obediencia | 1 Pe 2,21-23 | Cristo como modelo; no justificar obediencia ciega ni abusos. |
+| 8 | Paz | Jn 14,27 | La paz de Cristo aplicada al Líbano y a los pueblos en conflicto. |
+| 9 | Entrega | Jn 12,24 | La entrega de Cristo y la fecundidad de una vida de fe, sin glorificar el daño. |
+
+**Cotejo transversal:** las nueve referencias seleccionadas no aparecen en las 432 jornadas previamente registradas. No se detectaron duplicados literales de referencia dentro del bloque. El análisis semántico global sigue pendiente y no se declara cerrado por una comparación de referencias solamente.
+
+**Fuentes biográficas primarias:** Pablo VI, *Quamvis Libanus*, carta apostólica de canonización (09-10-1977), que documenta la vida monástica y declara que no dejó escritos ni cartas: https://www.vatican.va/content/paul-vi/la/apost_letters/documents/hf_p-vi_apl_19771009_quamvis-libanus.html ; Orden Libanesa Maronita, cronología oficial de San Chárbel: https://olm.org.lb/en/saints/1/%D8%A7%D9%84%D9%82%D8%AF%D9%8D%D8%B3-%D8%B4%D8%B1%D8%A8%D9%84 ; Dicasterio para las Causas de los Santos, ficha oficial y memoria litúrgica del 24 de julio: https://www.causesanti.va/it/santi-e-beati/charbel-makhluf.html .
+
+**Cautelas y hallazgos:** la oración siríaca «O Padre de la Verdad» recordada en el relato de su agonía es una oración litúrgica, no una composición atribuible a Chárbel. No se identifica una advocación mariana específica que requiera cotejo cruzado con una novena propia; la devoción mariana de su contexto familiar y monástico no debe convertirse en una aparición o advocación inexistente. La ficha actual señala que el ataque durante la liturgia ocurrió el 16-12-1898; la cronología oficial de la Orden consultada lo sitúa en la semana anterior a Navidad, sin precisar ese día. Mantener la fecha exacta como pendiente de verificación, sin modificar el JSON.
+
+**Derechos:** las citas se proponen desde la Reina-Valera 1909, texto histórico. Verificar la literalidad final y las condiciones aplicables a la transcripción antes de publicar. Las URLs de consulta no equivalen a licencia de reproducción. No se modificaron JSON, servicios ni contenido visible de `main`. Las nueve filas quedan en `PROPUESTA_PREPARADA`, pendientes de aprobación editorial y verificación final.
