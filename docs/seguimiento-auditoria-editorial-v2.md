@@ -18,11 +18,11 @@
 | Indicador | Estado |
 |---|---:|
 | Novenas en el universo de auditoría | 119 |
-| Novenas con propuestas preparadas | 15 |
-| Novenas restantes | 104 |
+| Novenas con propuestas preparadas | 16 |
+| Novenas restantes | 103 |
 | Jornadas previstas | 1.071 |
-| Jornadas con propuestas preparadas | 135 |
-| Avance de novenas | 12,61 % |
+| Jornadas con propuestas preparadas | 144 |
+| Avance de novenas | 13,45 % |
 | Aprobaciones editoriales v2 | 0 |
 | Bloques completados | 2 |
 
@@ -111,3 +111,10 @@ Según `data/novenas.json`, la siguiente novena es San Expedito.
 Se completaron 9/9 jornadas en estado `PROPUESTA_PREPARADA`. Se consultó una investigación académica de la Universidad Nacional de San Martín sobre la formación y expansión del culto, junto con material de la Arquidiócesis de Bogotá. Se distingue la escasa documentación hagiográfica de la leyenda del cuervo y de la iconografía Hodie/Cras. No se atribuyen frases o escritos no verificados al santo. El cotejo frente a las 126 propuestas anteriores no detectó duplicados literales. Pendiente cotejo literal RVR1909. No se modificaron JSON, servicios ni `main`.
 
 El bloque 4 queda completo (4/4 novenas; 36 jornadas preparadas). Consultar `data/novenas.json` para determinar la primera novena del siguiente bloque.
+
+
+### Actualización de avance — San José Gregorio Hernández
+
+Se completaron 9/9 jornadas en estado `PROPUESTA_PREPARADA`. La fuente principal fue la audiencia general de Francisco del 13-09-2023; se verificó también la celebración oficial de canonización presidida por León XIV el 19-10-2025. Las nueve citas son bíblicas y no se atribuyen al santo. El cotejo frente a las 135 jornadas anteriores no detectó duplicados literales. Pendiente cotejo literal de RVR1909, especialmente Mc 1,35 y Heb 10,36. No se modificaron JSON, servicios ni `main`.
+
+Según `data/novenas.json`, la siguiente novena es San Josemaría Escrivá.
