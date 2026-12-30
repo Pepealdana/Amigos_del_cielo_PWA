@@ -2384,3 +2384,70 @@ Las cuatro fichas carecen de bloque escritos del santo. En consecuencia, el acom
 
 San Martín: desajuste parcial preliminar en aprendizajes 3, 6, 7 y 8. San Pedro Claver, San Camilo y San Carlo: correspondencia estática general adecuada. Las cuatro permanecen **Cotejo parcial — no cerradas**; no se asignan aún categorías B/C/D/E definitivas porque no se ha verificado la lectura visible completa ni su fuente.
 
+
+
+### Lote 2: San Cayetano, San Expedito, San José Gregorio Hernández y San Judas Tadeo
+
+Fecha: 29 de diciembre de 2026. Se cotejaron los 36 días de los cuatro JSON de main. SHA de origen: San Cayetano 2c9520aa51f28cab3f7b691093f4d6f3838452b9; San Expedito 9e238e83ad09700a9ffc8065ff5fac00a903700c; San José Gregorio Hernández bcc65f1cced7d1499301dd697b92c8d402bbb80b; San Judas Tadeo 26a7a8249ab5b44a70e145420a93a9aa7e5d2c53. El lote no se cierra: las salidas dinámicas, fuentes, ediciones/traducciones y derechos siguen pendientes.
+
+| Novena | Día | Tema — título | Intención exacta | Reflexión actual |
+|---|---:|---|---|---|
+| San Cayetano | 1 | Los comienzos — Una vocación nacida en tiempos difíciles | Por quienes buscan descubrir su vocación y propósito. | ¿Cómo puedo poner mis capacidades al servicio de algo que vaya más allá de mi propio beneficio? |
+| San Cayetano | 2 | La renovación interior — Cambiar desde el corazón | Por quienes desean corregir un camino y comenzar de nuevo. | ¿Qué aspecto de mi vida necesita una renovación sincera? |
+| San Cayetano | 3 | La pobreza evangélica — Soltar seguridades para confiar en Dios | Por quienes viven incertidumbre económica y necesitan esperanza. | ¿Qué seguridad material o preocupación ocupa demasiado espacio en mi corazón? |
+| San Cayetano | 4 | Los Teatinos — Una comunidad para servir | Por nuestras familias, comunidades y grupos de servicio. | ¿Cómo puedo contribuir a que mi familia, comunidad o grupo sea un espacio de servicio y apoyo? |
+| San Cayetano | 5 | La caridad — Acercarse a quien necesita ayuda | Por las personas pobres, enfermas o abandonadas. | ¿Qué necesidad cercana estoy viendo pero todavía no he atendido? |
+| San Cayetano | 6 | El trabajo y el pan — Pedir trabajo también es pedir dignidad | Por quienes buscan empleo y por las familias que dependen de un trabajo para sostenerse. | ¿Cómo puedo valorar y respetar el trabajo de otras personas, especialmente el de quienes realizan labores poco reconocidas? |
+| San Cayetano | 7 | La Providencia — Confiar sin dejar de actuar | Por quienes viven angustia ante necesidades económicas o familiares. | ¿Qué preocupación necesito poner hoy en manos de Dios mientras hago responsablemente lo que sí puedo hacer? |
+| San Cayetano | 8 | El servicio — Buscar primero el Reino de Dios | Por quienes dedican su vida al servicio de los demás. | ¿Qué puedo hacer para que mi fe se traduzca en una ayuda concreta a los demás? |
+| San Cayetano | 9 | La perseverancia — Una vida entregada hasta el final | Por quienes necesitan perseverancia para afrontar sus dificultades y por nuestra propia fidelidad a Dios. | ¿Qué compromiso de servicio, fe o responsabilidad quiero mantener después de terminar esta novena? |
+| San Expedito | 1 | La urgencia — Reconocer lo que no puede seguir esperando | Por quienes enfrentan una necesidad urgente. | ¿Qué asunto importante estoy evitando o aplazando sin una razón válida? |
+| San Expedito | 2 | Hoy — Hodie: comenzar sin aplazar | Por quienes necesitan valentía para tomar una decisión responsable. | ¿Qué buena decisión sé que debo tomar y sigo retrasando? |
+| San Expedito | 3 | La disciplina — Vencer la postergación | Por quienes necesitan recuperar orden y disciplina. | ¿Qué hábito de postergación está afectando mi vida? |
+| San Expedito | 4 | El trabajo — Responder con responsabilidad | Por quienes buscan empleo y por quienes atraviesan dificultades en su trabajo. | ¿Qué paso concreto puedo dar para mejorar mi situación laboral? |
+| San Expedito | 5 | El estudio — Cumplir hoy con nuestros deberes | Por estudiantes que enfrentan exámenes, tareas o decisiones sobre su futuro. | ¿Qué responsabilidad académica necesito atender antes de distraerme con otras cosas? |
+| San Expedito | 6 | Las causas justas — Actuar sin perder la prudencia | Por quienes enfrentan procesos, conflictos o situaciones en las que necesitan justicia. | ¿Estoy buscando solamente que se resuelva mi problema o también procuro actuar justamente con los demás? |
+| San Expedito | 7 | La familia — Atender lo importante en casa | Por las familias que atraviesan dificultades. | ¿Qué relación necesita hoy una conversación, una disculpa o un gesto de cuidado? |
+| San Expedito | 8 | La valentía — Dar el paso que corresponde | Por quienes necesitan valor para enfrentar una situación difícil. | ¿Qué acción correcta estoy evitando por miedo? |
+| San Expedito | 9 | El compromiso — No dejar para mañana el bien posible | Por nuestra propia fidelidad al bien que Dios nos invita a realizar. | ¿Qué compromiso concreto voy a comenzar hoy y mantener después de esta novena? |
+| San José Gregorio Hernández | 1 | La fe recibida — Una vida guiada por la caridad | Por nuestras familias y por quienes nos han enseñado a vivir con fe y generosidad. | ¿Qué personas han ayudado a formar mi manera de vivir la fe y de tratar a los demás? |
+| San José Gregorio Hernández | 2 | La vocación — Descubrir cómo servir | Por quienes buscan descubrir su vocación y por quienes desean trabajar con sentido. | ¿Cómo puedo convertir mi estudio, trabajo u oficio en una forma concreta de servir? |
+| San José Gregorio Hernández | 3 | La ciencia — Buscar la verdad para servir mejor | Por estudiantes, investigadores, docentes y profesionales que buscan la verdad con responsabilidad. | ¿Estoy aprovechando mis oportunidades de estudio y formación para crecer y aportar algo bueno? |
+| San José Gregorio Hernández | 4 | Los pobres — Ver a Cristo en quien necesita ayuda | Por las personas que viven en pobreza, soledad o necesidad. | ¿Qué necesidad concreta de una persona cercana puedo atender hoy? |
+| San José Gregorio Hernández | 5 | Los enfermos — Acompañar el sufrimiento | Por los enfermos y por quienes los cuidan día tras día. | ¿Hay alguien que necesite hoy más mi presencia y escucha que mis consejos? |
+| San José Gregorio Hernández | 6 | La oración — Unir trabajo y vida interior | Por quienes desean recuperar o profundizar su vida de oración. | ¿Qué lugar ocupa realmente Dios en medio de mis responsabilidades diarias? |
+| San José Gregorio Hernández | 7 | La paz — Ofrecer la vida por la paz | Por la paz en nuestras familias, comunidades y países. | ¿Qué conflicto cercano necesita de mí una actitud diferente para comenzar a sanar? |
+| San José Gregorio Hernández | 8 | La fidelidad — Servir hasta el final | Por quienes sirven a otros y necesitan fortaleza para perseverar. | ¿Qué compromiso de servicio necesito asumir con mayor constancia? |
+| San José Gregorio Hernández | 9 | El legado — Fe, ciencia y caridad | Por la intención particular con la que realizamos esta novena y por nuestra fidelidad al bien que podemos hacer. | Después de esta novena, ¿qué don, conocimiento o responsabilidad quiero poner más claramente al servicio de los demás? |
+| San Judas Tadeo | 1 | La llamada — Ser elegido para seguir a Cristo | Por quienes buscan descubrir su vocación y su camino de vida. | ¿Qué significa para mí seguir a Jesús en las circunstancias concretas de mi vida? |
+| San Judas Tadeo | 2 | Una pregunta — Buscar comprender la voluntad de Dios | Por quienes atraviesan dudas, incertidumbre o decisiones difíciles. | ¿Qué pregunta importante necesito presentar a Dios en lugar de quedarme solo con mi preocupación? |
+| San Judas Tadeo | 3 | La presencia de Dios — Dejar que Cristo habite en nosotros | Por quienes desean recuperar una vida de oración y cercanía con Dios. | ¿Qué espacio real estoy dejando en mi día para escuchar a Dios? |
+| San Judas Tadeo | 4 | La fe — Permanecer firmes | Por quienes atraviesan crisis de fe o desean volver a acercarse a Dios. | ¿Qué práctica concreta puede ayudarme a fortalecer mi fe? |
+| San Judas Tadeo | 5 | La esperanza — Cuando una situación parece imposible | Por quienes atraviesan situaciones que consideran especialmente difíciles. | ¿Qué situación estoy considerando sin salida y necesito entregar a Dios mientras busco caminos concretos? |
+| San Judas Tadeo | 6 | El servicio — La fe que se convierte en ayuda | Por quienes viven en necesidad, soledad o sufrimiento. | ¿Quién necesita hoy de mi ayuda más que de mis palabras? |
+| San Judas Tadeo | 7 | El martirio — Permanecer fiel hasta el final | Por quienes sufren persecución o dificultades por causa de su fe. | ¿Qué convicción buena necesito defender con mayor coherencia, sin perder el respeto por los demás? |
+| San Judas Tadeo | 8 | La intercesión — Presentar nuestras necesidades a Dios | Por nuestra intención particular y por quienes necesitan ayuda para afrontar una dificultad. | ¿Estoy buscando solamente una solución inmediata o también estoy dispuesto a recibir orientación y hacer mi parte? |
+| San Judas Tadeo | 9 | La perseverancia — Seguir esperando y haciendo el bien | Por la intención particular con la que realizo esta novena y por nuestra perseverancia en la fe. | ¿Qué compromiso quiero mantener después de terminar esta novena, incluso si mi situación todavía no ha cambiado? |
+
+#### Diagnóstico de aprendizajes y adecuación
+
+- **San Cayetano:** los días 1, 2, 4, 5, 7 y 9 presentan relación razonable con sus temas. Los días 3 y 6 son más generales: el día 3 habla de vida espiritual cotidiana sin desarrollar suficientemente pobreza evangélica; el día 6 se desplaza hacia adaptación del servicio, no al trabajo digno. El día 8 se titula «Buscar primero el Reino de Dios», pero el aprendizaje habla de perseverancia, cansancio y límites: desajuste temático que debe corregirse. Prioridad de revisión: días 3, 6 y 8.
+- **San Expedito:** los aprendizajes de los días 1, 2 y 3 son notas metodológicas sobre documentación, tradiciones e iconografía, no reflexiones espirituales que respondan a urgencia, decisión y disciplina. Día 7 introduce peregrinación sin relación suficiente con familia. Días 4, 5, 6, 8 y 9 tienen correspondencia más clara. Prioridad alta de reemplazo: días 1, 2, 3 y 7. Las cautelas históricas deben trasladarse a la sección documental, no ocupar la meditación del día.
+- **San José Gregorio Hernández:** secuencia consistente y bien particularizada en familia, vocación, ciencia, servicio a los pobres, medicina, oración, paz y fidelidad. Conviene respaldar con fuentes primarias la integración de fe, ciencia y profesión médica, y no presentar síntesis editoriales como citas del santo.
+- **San Judas Tadeo:** secuencia temática consistente. El día 7 requiere especial cuidado histórico: el martirio de Judas Tadeo y los detalles de su muerte pertenecen a tradición hagiográfica, no deben formularse como hechos documentados con certeza si la fuente no lo permite. La carta canónica de Judas no debe atribuirse sin matices al apóstol. Los aprendizajes son síntesis editoriales, no citas textuales.
+
+#### Duplicados y semejanzas transversales con el lote 1
+
+- San Cayetano día 5 («La caridad no es solo un sentimiento: se organiza, reconoce necesidades y busca respuestas concretas») se aproxima a los aprendizajes de San Pedro Claver día 5 y San Carlo Acutis día 6. Hay repetición semántica de la fórmula «caridad/fe que se vuelve acción». Requiere particularización por el testimonio histórico de cada santo.
+- San Cayetano día 8 tiene un aprendizaje sobre perseverancia y límites que se parece a San Camilo día 8, pero está desalineado con el tema «El servicio». Se debe reemplazar por una reflexión centrada en servicio comunitario y Reino de Dios.
+- San Expedito día 9 comparte con San Judas Tadeo día 9 la estructura de compromiso posterior a la novena y perseverancia. La idea es legítima, pero conviene diferenciar el énfasis: prontitud para hacer el bien en Expedito; perseverancia confiada en Judas Tadeo.
+- San José Gregorio día 2 y San Cayetano día 1 comparten vocación y uso de capacidades para servir; similitud temática moderada, no duplicado literal.
+- No se identifican en los campos revisados citas literales atribuidas a estos cuatro santos.
+
+#### Acompañamiento y lectura bíblica dinámica
+
+Ninguna de las cuatro fichas incorpora un bloque escritos que permita seleccionar automáticamente fragmentos de sus obras. El acompañamiento visible recurre al banco pontificio y a su selector por palabras clave. La lectura bíblica específica del santo, si existe en el servicio, solo se utiliza en el día 1; los días 2–9 pasan por coincidencias genéricas o por Juan 15,1-11. Se debe extraer y verificar el resultado concreto por jornada antes de asignar categoría editorial o aprobar una fuente.
+
+#### Estado del lote
+
+San Cayetano: revisión parcial, con desajustes prioritarios en días 3, 6 y 8. San Expedito: revisión parcial, con desajustes prioritarios en días 1, 2, 3 y 7. San José Gregorio Hernández y San Judas Tadeo: coherencia estática general, con verificaciones históricas y de fuentes pendientes. Las cuatro permanecen **Cotejo parcial — no cerradas**. No se asignan todavía categorías B/C/D/E definitivas.
