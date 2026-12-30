@@ -249,3 +249,12 @@ Conteo CSV: 25/119 novenas preparadas (225/1.071 jornadas; 21.01 %), cero aproba
 Se completaron 9/9 propuestas conservando las nueve intenciones originales. Esta novena de Santa Faustina es distinta de la Novena de la Divina Misericordia, que permanece como excepción no editable; no se modifica esa novena. Las nueve citas propuestas son bíblicas RVR1909 y no se atribuyen a Faustina. El *Diario* se usa como fuente primaria contextual con referencias 1107, 1242, 1577–1578, 1588 y 1693; no se reproducen traducciones modernas. Fuentes eclesiales: biografía oficial de la Santa Sede, homilía de canonización de Juan Pablo II y decreto de 2020 de inscripción en el Calendario Romano General. Cotejo transversal frente a 225 jornadas: sin duplicados literales exactos. No se modificaron JSON, servicios ni `main`.
 
 Universo oficial: 121 novenas totales; 2 excepciones no editables (Navidad y Divina Misericordia); 119 auditables = 1.071 jornadas. Avance CSV: 26/119 (234/1.071; 21.85 %), cero aprobaciones. Bloque 7: 3/4. Siguiente novena en el orden del catálogo: Santa Filomena.
+
+
+## Santa Filomena y cierre transversal del bloque 7 (30-12-2026)
+
+Se completaron 9/9 propuestas respetando las nueve intenciones originales. La ficha distingue los datos documentados (hallazgo de restos en 1802 y desarrollo posterior del culto) de las afirmaciones no demostradas (identificación definitiva como Filomena y biografía detallada de martirio). Las nueve citas son bíblicas RVR1909 y no se atribuyen a la santa. Cotejo transversal del bloque 7 (Santa Catalina, Santa Eduviges, Santa Faustina y Santa Filomena): 36 jornadas comparadas entre sí y frente a 234 anteriores; no se encontraron duplicados literales exactos. La revisión se realizó antes de iniciar el siguiente bloque.
+
+Fuentes: Santuario de Ars (estudio histórico del culto), Vatican News (retiro del calendario y continuidad de la devoción popular) y Delehaye/Fordham (crítica de leyendas hagiográficas). La ficha JSON da 11 de agosto como fiesta mientras Vatican News publica 13 de agosto: registrar discrepancia para revisión de metadatos, sin cambiar ahora JSON/código.
+
+Universo oficial: 121 novenas totales; 2 excepciones no editables; 119 auditables = 1.071 jornadas. Avance CSV: 27/119 (243/1.071; 22.69 %), cero aprobaciones. Bloque 7: 4/4. Siguiente novena según orden de catálogo: Santa Gemma Galgani.
