@@ -252,3 +252,14 @@ Se verificaron localizaciones en la edición digital de *Vida y Obras completas*
 No se modificaron JSON, servicios ni contenido visible de `main`. Las nueve filas quedan en `PROPUESTA_PREPARADA`, no aprobadas.
 
 **Avance CSV verificado:** 30/119 novenas preparadas (270/1.071 jornadas; **25,21 %**), cero aprobaciones editoriales v2. Restan 89 novenas (801 jornadas) por preparar. Próxima novena: **Santo Tomás de Aquino**, según el orden de `data/novenas.json`.
+
+
+### Actualización de avance — Santo Tomás de Aquino (30-12-2026)
+
+Se cotejó `data/santo-tomas-de-aquino.json`: contiene 9/9 jornadas completas en su estructura biográfica y devocional. Se prepararon las nueve lecturas con fragmentos breves de la *Suma de Teología*, todos localizados por parte, cuestión y artículo: estudiosidad (II-II, q.166, a.1), libertad de elección (I-II, q.13, a.6), verdad (I, q.16, a.1), relación entre gracia y naturaleza (I, q.1, a.8, ad 2), humildad (II-II, q.161, a.2), oración (II-II, q.83, a.3), perseverancia (II-II, q.137, a.4), caridad (II-II, q.23, a.6) y bienaventuranza (I-II, q.3, a.8).
+
+Las nueve propuestas aprovechan escritos propios; no se usaron atribuciones dudosas de oraciones populares. Se registran matices para evitar lecturas incorrectas: libertad referida a bienes particulares; humildad sin autodesprecio; perseverancia sin obstinación; y distinción entre la explicación de Tomás y las autoridades que cita. La edición castellana consultada corresponde a la *Suma de Teología* de la Biblioteca de Autores Cristianos, difundida digitalmente por Dominicos. Los derechos de traducción, notas, edición y digitalización quedan pendientes para la revisión global al terminar las 119 novenas, sin bloquear esta fase de cotejo ni la preparación editorial de la aplicación.
+
+No se modificaron JSON, servicios ni contenido visible de `main`. Las nueve filas quedan en `PROPUESTA_PREPARADA`, no aprobadas.
+
+**Avance CSV verificado:** 31/119 novenas preparadas (279/1.071 jornadas; **26.05 %**), cero aprobaciones editoriales v2. Restan 88 novenas (792 jornadas) por preparar. Próxima novena según el orden de `data/novenas.json`: pendiente de confirmar tras este registro, siguiendo el catálogo de `main`.
