@@ -1285,3 +1285,140 @@ Las fuentes registradas son el santuario de Montpellier, Nominis de la Conferenc
 | 9 | Entrega | Una vida puesta al servicio | Por todas las intenciones presentadas durante la novena y por quienes sufren a causa de la enfermedad. | Pendiente de auditoría |
 
 **Balance del bloque:** 8/119 novenas adicionales y 72/1.071 jornadas adicionales con tema, título e intención inspeccionados. No se aprueba ninguna lectura ni se modifica contenido de la aplicación. Los datos son estructurales; falta inspeccionar la selección dinámica que efectivamente presenta «Para meditar».
+
+
+### Bloque 7 — ocho novenas (72 jornadas): cotejo estructural
+
+**Archivos inspeccionados en `main`:** `san-pancracio.json`, `san-patricio.json`, `san-pedro-apostol.json`, `san-pablo-apostol.json`, `santiago-apostol.json`, `santo-domingo-savio.json`, `san-alfonso-maria-de-ligorio.json`, `san-jeronimo.json`.
+
+**Resultado común:** las ocho fichas contienen nueve jornadas con tema, título e intención. Ninguna incluye `days[].bible` con referencia y texto diario completo. Las preguntas de reflexión son preguntas orientadoras, no lecturas. Se mantienen las 72 jornadas como **Pendiente de auditoría**; no se asigna B/C/D/E sin revisar la selección dinámica que el usuario ve en «Para meditar» y comprobar la fuente concreta.
+
+#### San Pancracio
+
+Las fuentes registradas son institucionales (Santa Sede/Pontificia Academia Cultorum Martyrum, Diócesis de Roma y Nominis). Sirven para documentar culto, memoria y tradición, pero no aportan por sí solas escritos personales del mártir. No existe entrada propia en el banco de escritos. La novena tiene una intención marcada de trabajo y necesidades económicas; evitar convertir la devoción en promesa de conseguir empleo, dinero o resultados materiales. Conviene distinguir la intercesión de la superstición, como ya hace el título del día 5.
+
+| Día | Tema | Título | Intención | Estado |
+|---:|---|---|---|---|
+| 1 | Fe | Creer con firmeza | Por los jóvenes que desean conocer y vivir su fe con mayor profundidad. | Pendiente de auditoría |
+| 2 | Valentía | No esconder las convicciones | Por quienes sufren presión o rechazo por vivir sus convicciones cristianas. | Pendiente de auditoría |
+| 3 | Juventud | Dar sentido al futuro | Por estudiantes, jóvenes trabajadores y quienes buscan una vocación. | Pendiente de auditoría |
+| 4 | Trabajo | Buscar con responsabilidad | Por las personas desempleadas y por quienes buscan mejores oportunidades laborales. | Pendiente de auditoría |
+| 5 | Necesidades | Confiar sin convertir la fe en superstición | Por quienes viven dificultades económicas y necesitan ayuda material. | Pendiente de auditoría |
+| 6 | Familia | Cuidar el sustento del hogar | Por familias que enfrentan desempleo, deudas o incertidumbre económica. | Pendiente de auditoría |
+| 7 | Generosidad | Compartir lo recibido | Por personas en situación de pobreza y por quienes tienen capacidad de ayudar. | Pendiente de auditoría |
+| 8 | Esperanza | Perseverar cuando no llega la respuesta | Por quienes llevan mucho tiempo buscando trabajo, estabilidad o una respuesta a sus necesidades. | Pendiente de auditoría |
+| 9 | Entrega | Poner la vida al servicio del bien | Por todas las intenciones presentadas y por quienes necesitan trabajo, estabilidad, orientación o esperanza. | Pendiente de auditoría |
+
+#### San Patricio
+
+El banco incluye la *Confessio* y la *Epistola ad Coroticum*, con un fragmento cargado para el día 1: «Desde que lo conocí, creció en mí el amor de Dios y el temor de Él», atribuido a *Confessio*, §2, traducción propia desde el latín y enlazado a confessio.ie. Es candidato pertinente para la jornada sobre la llamada, pero falta cotejar el latín, la traducción y la edición. No trasladar el fragmento a otros días sin análisis. Las fuentes vaticanas y la USCCB complementan la contextualización.
+
+| Día | Tema | Título | Intención | Estado |
+|---:|---|---|---|---|
+| 1 | Llamado | Reconocer la gracia | Por quienes buscan discernir la voluntad de Dios para su vida. | Pendiente de auditoría |
+| 2 | Oración | Buscar a Dios en la dificultad | Por quienes atraviesan situaciones de sufrimiento, cautiverio, soledad o incertidumbre. | Pendiente de auditoría |
+| 3 | Perdón | No dejarse gobernar por el resentimiento | Por quienes necesitan avanzar hacia el perdón y la reconciliación. | Pendiente de auditoría |
+| 4 | Misión | Anunciar con generosidad | Por misioneros, catequistas, sacerdotes, religiosos y laicos evangelizadores. | Pendiente de auditoría |
+| 5 | Perseverancia | Continuar a pesar de las dificultades | Por quienes atraviesan dificultades prolongadas y necesitan fortaleza. | Pendiente de auditoría |
+| 6 | Vocación | Servir desde los dones recibidos | Por quienes están discerniendo su vocación y por quienes ya ejercen un servicio pastoral. | Pendiente de auditoría |
+| 7 | Juventud | Formar una fe con raíces | Por adolescentes y jóvenes que necesitan acompañamiento, formación y buenos referentes. | Pendiente de auditoría |
+| 8 | Iglesia | Construir comunidad | Por nuestras parroquias, comunidades y por la unidad de todos los cristianos. | Pendiente de auditoría |
+| 9 | Entrega | Ser testigos del Evangelio | Por todas las intenciones presentadas durante esta novena y por los misioneros del mundo entero. | Pendiente de auditoría |
+
+#### San Pedro Apóstol
+
+Las fuentes son audiencias y homilías pontificias y una ficha litúrgica de la USCCB. No hay perfil ni fragmentos propios de san Pedro en el banco (la entrada de san Pedro Claver no corresponde a este apóstol). Los relatos evangélicos del llamado, la confesión, la negación, el perdón y el encargo pastoral, junto con Hechos y 1–2 Pedro, son candidatos de primer orden para cotejar cada jornada; no se debe confundir texto bíblico con palabras históricas directas del apóstol.
+
+| Día | Tema | Título | Intención | Estado |
+|---:|---|---|---|---|
+| 1 | Llamado | Dejar las redes | Por quienes están discerniendo una vocación o un nuevo camino de vida. | Pendiente de auditoría |
+| 2 | Fe | Confesar a Cristo | Por quienes buscan fortalecer su fe o atraviesan dudas. | Pendiente de auditoría |
+| 3 | Humildad | Reconocer la propia fragilidad | Por quienes cargan con culpa, vergüenza o arrepentimiento. | Pendiente de auditoría |
+| 4 | Perdón | Volver después de la caída | Por quienes necesitan reconciliarse con Dios, consigo mismos o con otra persona. | Pendiente de auditoría |
+| 5 | Servicio | Apacentar con amor | Por quienes ejercen responsabilidades en la Iglesia, la familia, el trabajo o la sociedad. | Pendiente de auditoría |
+| 6 | Comunidad | Fortalecer a los hermanos | Por nuestras comunidades cristianas y por quienes se sienten solos dentro de ellas. | Pendiente de auditoría |
+| 7 | Perseverancia | Dar testimonio | Por cristianos perseguidos y por quienes anuncian el Evangelio en contextos difíciles. | Pendiente de auditoría |
+| 8 | Unidad | Servir a una Iglesia unida | Por la unidad de la Iglesia y por todos los cristianos. | Pendiente de auditoría |
+| 9 | Entrega | Hasta el final | Por el Papa, los pastores de la Iglesia, todos los cristianos y por quienes necesitan recuperar la esperanza. | Pendiente de auditoría |
+
+#### San Pablo Apóstol
+
+El JSON incorpora audiencias pontificias sobre la conversión, misión y martirio. No se encontró entrada propia de san Pablo en el banco de escritos. Las cartas auténticas del corpus paulino y Hechos son fuentes primarias para las jornadas de conversión, fe, misión, caridad, perseverancia y unidad. Es indispensable identificar la carta, capítulo y versículos y distinguir cartas de autoría paulina discutida cuando se utilicen.
+
+| Día | Tema | Título | Intención | Estado |
+|---:|---|---|---|---|
+| 1 | Conversión | Dejar que Cristo transforme la vida | Por quienes desean cambiar de vida y por quienes buscan reconciliarse con Dios. | Pendiente de auditoría |
+| 2 | Fe | Encontrarse con Cristo | Por quienes buscan una relación más profunda con Jesús. | Pendiente de auditoría |
+| 3 | Misión | Anunciar el Evangelio | Por misioneros, catequistas, sacerdotes, religiosos y laicos evangelizadores. | Pendiente de auditoría |
+| 4 | Palabra | Conocer y comunicar la verdad | Por catequistas, teólogos, profesores, escritores y comunicadores cristianos. | Pendiente de auditoría |
+| 5 | Caridad | La fe que se convierte en amor | Por familias y comunidades donde existen conflictos o divisiones. | Pendiente de auditoría |
+| 6 | Perseverancia | Continuar en medio de las pruebas | Por quienes atraviesan dificultades prolongadas y necesitan fortaleza. | Pendiente de auditoría |
+| 7 | Unidad | Construir una Iglesia reconciliada | Por la unidad de la Iglesia y por los cristianos que viven divisiones. | Pendiente de auditoría |
+| 8 | Esperanza | Vivir con la mirada puesta en Cristo | Por quienes atraviesan duelo, enfermedad, incertidumbre o miedo ante el futuro. | Pendiente de auditoría |
+| 9 | Entrega | Correr hasta la meta | Por todas las intenciones presentadas durante esta novena y por quienes anuncian el Evangelio en todo el mundo. | Pendiente de auditoría |
+
+#### Santiago Apóstol
+
+Las fuentes registradas son audiencias pontificias, homilía de Juan Pablo II y recursos de la Conferencia Episcopal Española y la Catedral de Santiago. No hay entrada de escritos propios en el banco. Para el cotejo, usar primero los pasajes evangélicos sobre el llamado de Santiago, su relación con Jesús y el servicio; distinguir los datos bíblicos de la tradición jacobea y de las tradiciones medievales de peregrinación. No atribuirle frases personales sin fuente.
+
+| Día | Tema | Título | Intención | Estado |
+|---:|---|---|---|---|
+| 1 | Llamado | Dejar las redes | Por quienes están discerniendo un nuevo camino de vida. | Pendiente de auditoría |
+| 2 | Cercanía | Caminar con Cristo | Por quienes desean fortalecer su vida de oración y su relación con Jesús. | Pendiente de auditoría |
+| 3 | Humildad | Aprender a servir | Por quienes tienen responsabilidades familiares, laborales, comunitarias o eclesiales. | Pendiente de auditoría |
+| 4 | Misión | Anunciar con valentía | Por misioneros, catequistas y todos los que anuncian el Evangelio. | Pendiente de auditoría |
+| 5 | Martirio | Permanecer fieles | Por los cristianos perseguidos y por quienes sufren por sus convicciones religiosas. | Pendiente de auditoría |
+| 6 | Peregrinación | Caminar con propósito | Por peregrinos, caminantes y viajeros. | Pendiente de auditoría |
+| 7 | Esperanza | Seguir cuando hay cansancio | Por quienes atraviesan cansancio físico, emocional o espiritual. | Pendiente de auditoría |
+| 8 | Fraternidad | Caminar con otros | Por las familias, comunidades y grupos que necesitan fortalecer sus vínculos. | Pendiente de auditoría |
+| 9 | Entrega | Llegar hasta la meta | Por todos los peregrinos, por la Iglesia y por quienes buscan a Dios en los caminos de su vida. | Pendiente de auditoría |
+
+#### Santo Domingo Savio
+
+El banco no contiene perfil ni fragmentos propios. Las fuentes salesianas registradas ofrecen biografía y formulario litúrgico; para una auditoría rigurosa se debe identificar qué afirmaciones proceden de documentos contemporáneos, de la biografía escrita por Don Bosco y de tradición hagiográfica posterior. La intención sobre acoso, aislamiento y acompañamiento juvenil requiere cotejo pastoral específico y no debe presentarse como episodio biográfico de Domingo sin evidencia.
+
+| Día | Tema | Título | Intención | Estado |
+|---:|---|---|---|---|
+| 1 | La infancia | Crecer en la fe desde lo cotidiano | Por los niños y jóvenes que crecen en familias sencillas, para que encuentren acompañamiento, educación y espacios donde desarrollar sus dones. | Pendiente de auditoría |
+| 2 | La escuela de Don Bosco | Aprender a vivir la santidad | Por quienes buscan orientación para discernir su camino, y por los educadores que acompañan a los jóvenes con paciencia y responsabilidad. | Pendiente de auditoría |
+| 3 | La alegría | Una santidad vivida con alegría | Por los jóvenes que atraviesan tristeza, soledad o desánimo, para que encuentren en Cristo una alegría profunda y personas que los sostengan. | Pendiente de auditoría |
+| 4 | La amistad | Hacer el bien a los compañeros | Por los estudiantes que sufren rechazo, acoso o aislamiento, para que encuentren compañeros solidarios y aprendan a cuidar a quien está solo. | Pendiente de auditoría |
+| 5 | El estudio | Cumplir bien los deberes | Por los estudiantes, docentes y trabajadores, para que cumplan sus responsabilidades con honestidad, constancia y espíritu de servicio. | Pendiente de auditoría |
+| 6 | El corazón | Cuidar la vida interior | Por los jóvenes que luchan con sus decisiones y hábitos, para que reciban fortaleza, orientación y la gracia de vivir con un corazón libre y sincero. | Pendiente de auditoría |
+| 7 | La oración | Permanecer cerca de Cristo | Por quienes se preparan para recibir los sacramentos y por las comunidades que ayudan a los jóvenes a crecer en la amistad con Jesús. | Pendiente de auditoría |
+| 8 | La vocación | Responder al bien que Dios inspira | Por los grupos juveniles y comunidades que promueven la fe y el servicio, para que trabajen unidos y no busquen protagonismo. | Pendiente de auditoría |
+| 9 | La perseverancia | Una vida breve entregada al Señor | Por los jóvenes, sus familias y educadores, para que el ejemplo de Domingo anime a vivir una santidad alegre, concreta y perseverante. | Pendiente de auditoría |
+
+#### San Alfonso María de Ligorio
+
+El banco sí identifica *Práctica del amor a Jesucristo* y *Las glorias de María*. Tiene un fragmento para el día 1: «Toda la santidad y toda la perfección consiste en amar a Jesucristo, nuestro Dios, nuestro soberano bien y nuestro Salvador», *Práctica del amor a Jesucristo*, cap. I, §1; se declara cotejado con la tercera edición castellana de 1845, traducción de Joaquim Roca y Cornet, alojada en verbo.vozcatolica.com. Es candidato para el día 1, pero la ficha aún marca verificación de fuente/edición y de derechos de traducción/reproducción. No asumir que el original es de dominio público que toda traducción digital lo sea.
+
+| Día | Tema | Título | Intención | Estado |
+|---:|---|---|---|---|
+| 1 | Discernir un nuevo rumbo | Discernir un nuevo rumbo | Por quienes buscan a Dios y desean comprender el sentido de su vida. | Pendiente de auditoría |
+| 2 | Servir a los más necesitados | Servir a los más necesitados | Por quienes atraviesan procesos de conversión y necesitan fortaleza. | Pendiente de auditoría |
+| 3 | Responder a una vocación | Responder a una vocación | Por estudiantes, docentes y personas que buscan la verdad. | Pendiente de auditoría |
+| 4 | Formar la conciencia | Formar la conciencia | Por quienes ponen sus capacidades al servicio de los demás. | Pendiente de auditoría |
+| 5 | Vivir la oración | Vivir la oración | Por quienes necesitan ordenar su vida y encontrar paz interior. | Pendiente de auditoría |
+| 6 | Actuar con prudencia | Actuar con prudencia | Por quienes viven dificultades y necesitan humildad para pedir ayuda. | Pendiente de auditoría |
+| 7 | Acompañar desde la misericordia | Acompañar desde la misericordia | Por enfermos, pobres y personas que necesitan acompañamiento. | Pendiente de auditoría |
+| 8 | Confiar en María | Confiar en María | Por quienes perseveran en una vocación o servicio difícil. | Pendiente de auditoría |
+| 9 | Poner los dones al servicio | Poner los dones al servicio | Por la intención particular con la que realizo esta novena. | Pendiente de auditoría |
+
+#### San Jerónimo
+
+El banco identifica el *Epistolario* y una edición bilingüe BAC, pero no contiene fragmentos diarios. El enlace de catálogo bibliográfico permite localizar una edición, no verificar por sí solo el texto ni sus derechos. Sus cartas y comentarios bíblicos son fuentes potenciales para las jornadas sobre Escritura, estudio, humildad, oración y servicio eclesial; cada fragmento requiere carta/obra, destinatario, fecha, numeral o página y control de la traducción.
+
+| Día | Tema | Título | Intención | Estado |
+|---:|---|---|---|---|
+| 1 | Buscar la verdad | Buscar la verdad | Por quienes buscan a Dios y desean comprender el sentido de su vida. | Pendiente de auditoría |
+| 2 | Reconocer los errores | Reconocer los errores | Por quienes atraviesan procesos de conversión y necesitan fortaleza. | Pendiente de auditoría |
+| 3 | Amar la Palabra de Dios | Amar la Palabra de Dios | Por estudiantes, docentes y personas que buscan la verdad. | Pendiente de auditoría |
+| 4 | Cultivar el estudio | Cultivar el estudio | Por quienes ponen sus capacidades al servicio de los demás. | Pendiente de auditoría |
+| 5 | Aprender con humildad | Aprender con humildad | Por quienes necesitan ordenar su vida y encontrar paz interior. | Pendiente de auditoría |
+| 6 | Hacer silencio y orar | Hacer silencio y orar | Por quienes viven dificultades y necesitan humildad para pedir ayuda. | Pendiente de auditoría |
+| 7 | Servir a la Iglesia con el conocimiento | Servir a la Iglesia con el conocimiento | Por enfermos, pobres y personas que necesitan acompañamiento. | Pendiente de auditoría |
+| 8 | Perseverar en la misión | Perseverar en la misión | Por quienes perseveran en una vocación o servicio difícil. | Pendiente de auditoría |
+| 9 | Compartir la fe | Compartir la fe | Por la intención particular con la que realizo esta novena. | Pendiente de auditoría |
+
+**Balance del bloque:** 8/119 novenas adicionales y 72/1.071 jornadas adicionales inspeccionadas estructuralmente. El avance acumulado queda en **64/119 novenas (576/1.071 jornadas)**; restan **55 novenas (495 jornadas)**. No se aprueba ninguna lectura ni se modifica contenido visible de la aplicación. Sigue pendiente inspeccionar el texto dinámico efectivamente renderizado por `acompanamientoEspiritualService.js` para cada jornada y cotejar autoría, traducción, edición, derechos y correspondencia temática.
