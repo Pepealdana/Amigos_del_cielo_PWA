@@ -1531,3 +1531,30 @@ Las citas se mantienen como propuestas preparadas. Los derechos de traducción, 
 **Fuentes institucionales:** Catecismo de la Iglesia Católica, nn. 731–741 (`https://www.vatican.va/archive/catechism_sp/p1s2c3a8_sp.html`), nn. 1830–1832 (`https://www.vatican.va/archive/catechism_sp/p3s1c1a7_sp.html`) y n. 2671 (`https://press.vatican.va/archive/catechism_sp/p4s1c2a2_sp.html`). Las nueve referencias bíblicas apuntan a la edición RVR1909 en Bible.com; literalidad, puntuación y condiciones de reproducción quedan para el cotejo final. La preparación no se bloquea por esta revisión de derechos.
 
 No se modificaron JSON, servicios ni contenido visible de `main`. Las nueve propuestas permanecen en `PROPUESTA_PREPARADA`, no aprobadas.
+
+
+## Sagrado Corazón de Jesús — cotejo de nueve jornadas (30-12-2026)
+
+Se revisó `data/sagrado-corazon-de-jesus.json` en `main` (SHA `721c1b6bda6f0292bbb277e1682c03a563f5c113`). La ficha contiene nueve jornadas completas y presenta una devoción cristológica, no una novena de un santo individual. No se inventan escritos ni se atribuyen a Jesús palabras fuera de los Evangelios. Se aprovechan la Escritura y la encíclica de Pío XII *Haurietis aquas* (15-05-1956), documento magisterial dedicado al culto al Sagrado Corazón.
+
+| Día | Tema | Cita | Fuente/localización | Marco doctrinal |
+|---:|---|---|---|---|
+| 1 | El amor de Cristo | «Mas Dios encarece su caridad para con nosotros» | Carta a los Romanos, Rm 5,8; RVR1909 | Pío XII, Haurietis aquas, §§2 y 15. |
+| 2 | La confianza | «manso y humilde de corazón» | Evangelio según san Mateo, Mt 11,29; RVR1909 | Pío XII, Haurietis aquas, §§17–18. |
+| 3 | La conversión | «fué movido á misericordia» | Evangelio según san Lucas, Lc 15,20; RVR1909 | Pío XII, Haurietis aquas, §§9–10 y 24. |
+| 4 | La humildad | «este sentir que hubo también en Cristo Jesús» | Carta a los Filipenses, Flp 2,5; RVR1909 | Pío XII, Haurietis aquas, §18. |
+| 5 | La reparación | «actos de amor y de reparación» | Encíclica Haurietis aquas, §28; texto oficial en español | Pío XII, Haurietis aquas, §§28 y 36. |
+| 6 | La misericordia | «él nos amó á nosotros» | Primera carta de san Juan, 1 Jn 4,10; RVR1909 | Pío XII, Haurietis aquas, §§10 y 24. |
+| 7 | La Eucaristía y la adoración | «salió sangre y agua» | Evangelio según san Juan, Jn 19,34; RVR1909 | Pío XII, Haurietis aquas, §21. |
+| 8 | La caridad | «debemos también nosotros amarnos unos á otros» | Primera carta de san Juan, 1 Jn 4,11; RVR1909 | Pío XII, Haurietis aquas, §§2 y 36. |
+| 9 | Entrega y misión | «escuela eficacísima de caridad divina» | Encíclica Haurietis aquas, §36; texto oficial en español | Pío XII, Haurietis aquas, §36. |
+
+**Criterio teológico e histórico.** *Haurietis aquas* recuerda que la devoción no nació de una sola persona: tuvo precursores en la tradición y un desarrollo histórico amplio. La encíclica explica el Corazón de Cristo como símbolo de su amor divino y humano y sitúa la devoción en la Escritura, la Tradición y la liturgia. No se presenta a santa Margarita María como creadora única ni se usan revelaciones privadas como fundamento doctrinal exclusivo.
+
+**Cautelas pastorales.** La reparación responde al amor de Cristo con conversión, justicia y acciones concretas; no completa una redención insuficiente ni exige soportar abusos. El perdón no obliga a negar el daño, abandonar la justicia o restablecer una relación insegura. La confianza no reemplaza la ayuda humana, profesional o comunitaria. La devoción eucarística permanece unida a la liturgia y a la caridad.
+
+**Duplicados.** Se cotejaron las nueve citas contra las 295 citas no vacías del CSV antes de esta actualización. No se detectaron duplicados literales exactos internos ni transversales. La revisión semántica completa sigue pendiente.
+
+**Fuentes oficiales:** Pío XII, *Haurietis aquas* (15 de mayo de 1956), §§2, 9–10, 15, 17–18, 21, 24, 28–29 y 36: `https://www.vatican.va/content/pius-xii/es/encyclicals/documents/hf_p-xii_enc_15051956_haurietis-aquas.html`. Se consultaron transcripciones RVR09 de Romanos 5,8, Mateo 11,29, Lucas 15,20, Filipenses 2,5, 1 Juan 4,10–11 y Juan 19,34 en Bible.com. La edición RVR09 aparece identificada allí como dominio público; confirmar condiciones de publicación final. Los derechos de traducción/digitalización de la encíclica quedan para revisión global, sin bloquear la preparación.
+
+No se modificaron JSON, servicios ni contenido visible de `main`. Las nueve propuestas quedan en `PROPUESTA_PREPARADA`, no aprobadas.
