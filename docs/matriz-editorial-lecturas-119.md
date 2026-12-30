@@ -2,9 +2,12 @@
 
 **Actualización:** 29 de diciembre de 2026  
 **Base de inventario:** `docs/registro-auditoria-novenas.csv` en `main`, blob `514c3178ddb2a0fd312d9d24f8b35dc406a60ba8`.  
-**Alcance:** exclusivamente la sección «Lectura y reflexión del día» / «Para meditar».  
-**Cobertura total:** 119 novenas × 9 días = **1.071 jornadas**.  
-**Exclusiones:** `divina-misericordia` y `novena-de-aguinaldos` (Navidad). Sus contenidos no se intervienen.
+**Alcance:** cotejo literal de la sección «Lectura y reflexión del día» / «Para meditar», incluido el contenido bíblico y los textos dinámicos que realmente muestra la PWA.  
+**Universo estándar:** 119 novenas × 9 días = **1.071 jornadas**.  
+**Avance estructural histórico:** 104/119 novenas (936/1.071 jornadas) inspeccionadas; este indicador NO acredita que sus lecturas o frases hayan sido verificadas.  
+**Avance del cotejo literal de lecturas:** 1/119 novenas (9/1.071 jornadas) revisadas en esta fase; San José.  
+**Pendiente de cotejo literal:** 118 novenas (1.062 jornadas).  
+**Exclusiones:** `divina-misericordia` y `novena-de-aguinaldos` (Navidad). Se preservan sus estructuras y textos protegidos; cualquier auditoría de citas deberá respetar esa excepción.
 
 > Documento vivo de trabajo. Los datos de intención y tema se transcriben o resumen solo cuando se han inspeccionado en el JSON de la novena. «Pendiente de extracción» no significa que la novena carezca de contenido: significa que todavía no se ha cotejado su jornada. No completar vacíos por inferencia.
 
@@ -74,7 +77,7 @@ El servicio actual selecciona algunos textos pontificios mediante coincidencias 
 
 ### 4.4 Jornadas conocidas en esta etapa
 
-Se inspeccionaron estructuralmente 16 novenas (144 jornadas), pero **no se ha completado la clasificación editorial individual de esas 144 jornadas**. Para ocho novenas del segundo bloque se dispone del resumen de las nueve temáticas/intenciones; para las otras ocho se han identificado los archivos y estructura, pero falta incorporar aquí el cotejo literal jornada por jornada. Por ello no se declara ninguna de las 144 como aprobada.
+La matriz contiene bloques de inspección estructural acumulados hasta 104/119 novenas (936/1.071 jornadas). Ese trabajo permitió registrar temas, títulos, intenciones, estructura, fuentes disponibles y algunos desajustes; **no equivale al cotejo literal de las frases y lecturas que ve el usuario en la sección «Lectura y reflexión del día»**. A partir del 29 de diciembre de 2026 se abre una segunda fase independiente: cotejo textual jornada por jornada, incluyendo referencias y transcripciones bíblicas, escritos de santos, fragmentos magisteriales y textos generados dinámicamente. Hasta completar esta fase, ninguna lectura se considera aprobada por el solo hecho de aparecer en los bloques estructurales.
 
 **Bloque de ocho novenas con temas e intenciones resumidos:**
 
@@ -2236,3 +2239,42 @@ La historia de la ficha contiene cautelas útiles: no reduce la vida del santo a
 Fuentes consignadas en el JSON: [Santa Sede, biografía para la canonización](https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_20020616_padre-pio_sp.html); [Juan Pablo II, homilía de canonización (2002)](https://www.vatican.va/content/john-paul-ii/es/homilies/2002/documents/hf_jp-ii_hom_20020616_padre-pio.html); [Juan Pablo II, homilía de beatificación (1999)](https://www.vatican.va/content/john-paul-ii/es/homilies/1999/documents/hf_jp-ii_hom_02051999_padre-pio.html); [Santa Sede, visita pastoral de 2018](https://press.vatican.va/content/salastampa/es/bollettino/pubblico/2018/03/17/pio.html); [Arquidiócesis de Bogotá, Padre Pío de Pietrelcina](https://www.arquibogota.org.co/centro-de-informacion/articulos/padre-pio-de-pietrelcina-23-de-septiembre).
 
 **Nota de control:** esta entrada documenta una revisión complementaria de San Pío de Pietrelcina. No se cambia el total acumulado de 104/119 hasta reconciliar el denominador con el inventario y los bloques anteriores; tampoco se modifica el JSON ni el servicio de acompañamiento.
+
+## Fase 2 — Cotejo literal de «Lectura y reflexión del día»
+
+### Regla de avance y control
+
+Esta fase es independiente del avance estructural de los bloques 1–14. Cada jornada se considera cotejada solo cuando se han inspeccionado el texto que realmente renderiza la PWA, la referencia completa, su correspondencia con tema/intención y la fuente primaria o edición identificable. Una referencia bíblica sin transcripción, una cita sin localización o una reflexión genérica no se consideran verificación suficiente.
+
+Registrar por separado:
+- **Estructura inspeccionada:** tema, título, intención, reflexión, oración y campos presentes.
+- **Lectura literal cotejada:** texto visible, fuente, localización, fidelidad de transcripción, traducción/edición y adecuación temática.
+- **Derechos:** dominio público de la obra original no implica dominio público de una traducción o edición moderna.
+- **Resultado:** conservar, completar, corregir transcripción, sustituir o dejar pendiente; no editar el JSON durante esta auditoría.
+
+**Estado de esta fase al 29 de diciembre de 2026:** 1/119 novenas y 9/1.071 jornadas cotejadas: San José. Restan 118 novenas y 1.062 jornadas. El avance estructural de 104/119 permanece como indicador separado.
+
+### Cotejo literal — San José (san-jose)
+
+**Fuente inspeccionada:** data/san-jose.json en main, blob 0d2b5379616a539cd61851eca700d8260835a1a8. La ficha contiene nueve pasajes bíblicos transcritos de la traducción de Félix Torres Amat (edición histórica indicada como 1836), además de una pregunta de reflexión original para cada jornada. Se cotejaron las transcripciones con los textos de Mateo y Lucas publicados en Wikisource, identificados allí como edición de 1836 de Félix Torres Amat. La referencia y la traducción están declaradas en cada objeto days[].bible.
+
+| Día | Lectura actual | Cotejo literal y correspondencia | Resultado operativo |
+|---:|---|---|---|
+| 1 | Mateo 1,19 | La transcripción coincide con el texto de Torres Amat. El versículo identifica a José como justo y recoge su decisión de no exponer públicamente a María. La pregunta sobre verdad, prudencia y misericordia corresponde al pasaje y a la intención por quienes deben decidir en conflictos. | Conservar. Verificación textual y temática satisfactoria. |
+| 2 | Mateo 1,20 | El pasaje coincide sustancialmente con la edición cotejada; la ficha usa «á María» donde la transcripción consultada presenta «a María», diferencia ortográfica menor que debe uniformarse si se adopta transcripción diplomática estricta. El llamado a José y la misión que recibe corresponden al tema vocacional. | Conservar con normalización ortográfica coherente; no cambiar el sentido. |
+| 3 | Mateo 1,24 | La transcripción coincide con la edición consultada. Presenta la respuesta concreta de José después del sueño; es adecuada para obediencia y acción. | Conservar. Verificación textual y temática satisfactoria. |
+| 4 | Lucas 2,7 | La transcripción coincide con la edición consultada. El texto relata el nacimiento y la falta de lugar en el alojamiento, pero no menciona explícitamente a José ni describe una acción suya de acogida. La relación con el tema «La acogida» es indirecta y debe explicitarse como contexto de la Sagrada Familia, no atribuir al versículo una acción que no narra. | Parcial: conservar solo si la reflexión explica el contexto; considerar un pasaje complementario más directo sobre acogida/protección. |
+| 5 | Mateo 2,14 | La transcripción coincide con la edición consultada. El versículo presenta a José tomando al niño y a su madre y huyendo a Egipto; corresponde directamente a protección y desplazamiento. | Conservar. Verificación textual y temática satisfactoria. |
+| 6 | Lucas 2,51-52 | La transcripción coincide sustancialmente con la edición consultada. El texto reúne la vuelta a Nazaret, la obediencia de Jesús a sus padres y su crecimiento. Es pertinente para la vida cotidiana y la familia; la mención de María conservando las cosas en su corazón debe mantenerse atribuida a María, no a José. | Conservar con atribución explícita y fidelidad al texto. |
+| 7 | Mateo 13,55 | La transcripción coincide con la edición consultada. La pregunta de los habitantes de Nazaret identifica a Jesús como hijo del artesano/carpintero. Es una referencia indirecta al oficio de José, suficiente para introducir el trabajo, pero no desarrolla por sí sola la dignidad laboral ni las condiciones de los trabajadores. | Parcial: añadir un texto bíblico o magisterial complementario específico sobre trabajo digno, sin atribuirlo a Mateo 13,55. |
+| 8 | Lucas 2,19 | La transcripción coincide con la edición consultada. El versículo se refiere expresamente a María, no a José. La nota de la ficha ya advierte correctamente esta distinción y presenta el pasaje como marco contemplativo de la familia, no como palabra/acción josefina. La relación con silencio y contemplación es válida, aunque indirecta respecto de José. | Conservar con la nota aclaratoria actual; no atribuir el versículo a José. |
+| 9 | Lucas 2,16 | La transcripción coincide con la edición consultada. El versículo describe a los pastores encontrando a María, José y al Niño. La escena sitúa a José en la Sagrada Familia, pero no desarrolla por sí misma la intercesión ni la esperanza. La pregunta final es original y funciona como examen de vida tras la novena. | Parcial: conservar como cierre narrativo y complementar la reflexión con una fuente explícita sobre confianza/esperanza en Dios. |
+
+**Conclusión de San José:** las nueve referencias y transcripciones se cotejaron con la edición histórica identificada. No se detectaron citas inventadas ni errores sustanciales de transcripción en esta muestra. Sí hay correspondencias indirectas en los días 4, 7, 8 y 9; la nota del día 8 evita una atribución incorrecta a José. Las preguntas de reflexión son formulaciones editoriales de Amigos del Cielo, no citas atribuidas. No se recomienda sustituir pasajes automáticamente: los complementos deben seleccionarse y verificarse en una siguiente etapa editorial.
+
+**Fuentes primarias de cotejo:**
+- Félix Torres Amat, La Sagrada Biblia, edición histórica de 1836, Evangelio según san Mateo, especialmente Mt 1,19-24; 2,14; 13,55: https://es.wikisource.org/wiki/La_Sagrada_Biblia_(XIII)/Mateo
+- Félix Torres Amat, La Sagrada Biblia, edición histórica de 1836, Evangelio según san Lucas, especialmente Lc 2,7.16.19.51-52: https://es.wikisource.org/wiki/La_Sagrada_Biblia_(XIII)/Lucas
+- Francisco, Patris corde (2020), nn. 1–2, para contraste contextual de la figura de José y los relatos evangélicos: https://www.vatican.va/content/francesco/es/apost_letters/documents/papa-francesco-lettera-ap_20201208_patris-corde.html
+
+**No se modificó** data/san-jose.json, las preguntas de reflexión ni el contenido visible de la PWA. Este registro documenta el cotejo; cualquier ajuste editorial se tramitará después de completar la revisión de fuentes y derechos.
