@@ -1027,3 +1027,132 @@ Se cotejaron los nueve días de cada archivo JSON de `main`: tema, título, inte
 8. No se asignan B/C/D/E definitivas sin inspeccionar el resultado dinámico concreto y verificar fuente, autoría, contexto, edición, traducción y derechos.
 
 **Progreso acumulado:** 40 de 119 novenas con cotejo estructural (360/1.071 jornadas). Restan 79 novenas (711 jornadas). Este número refleja inspección de datos y no dictámenes editoriales definitivos.
+
+
+### Bloque 5 — ocho novenas (72 jornadas): cotejo estructural
+
+**Archivos inspeccionados en `main`:** `san-jose-gabriel-del-rosario-brochero.json`, `santa-carmen-rendiles-martinez.json`, `san-juan-pablo-ii.json`, `san-maximiliano-maria-kolbe.json`, `santa-monica.json`, `santa-bernardita-soubirous.json`, `santa-clara-de-asis.json` y `san-charbel-makhlouf.json`.
+
+**Resultado común:** los ocho archivos contienen nueve jornadas con tema, título, intención y pregunta de reflexión. Ninguno incorpora un objeto `days[].bible` diario con referencia y texto. La pregunta `reflection` no es una lectura bíblica ni reemplaza el contenido que el servicio dinámico muestra en «Para meditar». Por tanto, las 72 jornadas permanecen **Pendiente de auditoría**; no se asigna B/C/D/E sin inspeccionar el contenido efectivamente renderizado y su fuente.
+
+#### San José Gabriel del Rosario Brochero
+Fuentes registradas: librito de canonización (Santa Sede, 2016), carta de Francisco por la beatificación (2013), meditación del Jubileo de los sacerdotes (2016), homilía de canonización (2016) y ficha del Gobierno de Argentina. Son fuentes institucionales pertinentes para biografía, caridad pastoral y servicio; no se cargan fragmentos diarios de obras propias. No atribuirle frases sin fuente primaria y localización precisa.
+
+| Día | Tema | Título | Intención | Estado |
+|---:|---|---|---|---|
+| 1 | Caridad pastoral | Salir al encuentro del prójimo | Por quienes se sienten solos, olvidados o alejados de la Iglesia. | Pendiente de auditoría |
+| 2 | Oración | Buscar a Dios antes de servir | Por quienes desean volver a una vida de oración y por quienes buscan a Dios. | Pendiente de auditoría |
+| 3 | Evangelización | Llevar el Evangelio con un lenguaje cercano | Por misioneros, catequistas, evangelizadores y familias que transmiten la fe. | Pendiente de auditoría |
+| 4 | Misericordia | Acercarse a quien sufre | Por los enfermos, cuidadores y familias que atraviesan situaciones de sufrimiento. | Pendiente de auditoría |
+| 5 | Servicio | Trabajar por el bien de la comunidad | Por las comunidades con necesidades materiales, educativas o de infraestructura. | Pendiente de auditoría |
+| 6 | Cercanía | Conocer a las personas por su nombre y su historia | Por las familias, vecinos y comunidades que necesitan acompañamiento. | Pendiente de auditoría |
+| 7 | Fortaleza | Perseverar en medio de la enfermedad | Por quienes viven enfermedades prolongadas, discapacidad o situaciones que limitan su vida cotidiana. | Pendiente de auditoría |
+| 8 | Humildad | Aceptar que la obra también pertenece a Dios | Por quienes trabajan mucho y se sienten frustrados porque no ven terminada su obra. | Pendiente de auditoría |
+| 9 | Perseverancia | Seguir caminando con Cristo | Por todas las intenciones presentadas durante esta novena y por quienes necesitan renovar su esperanza. | Pendiente de auditoría |
+
+#### Santa Carmen Rendiles Martínez
+Fuentes registradas: tres referencias de la Santa Sede vinculadas a su canonización y decretos, más una nota de Vatican News. Las referencias están consignadas como texto bibliográfico, sin URL directa en el JSON; la trazabilidad requiere localizar y enlazar cada documento. El archivo no contiene citas diarias de escritos de la santa. No se debe confundir el registro biográfico con una fuente textual para las jornadas.
+
+| Día | Tema | Título | Intención | Estado |
+|---:|---|---|---|---|
+| 1 | Vocación | Responder a Dios con perseverancia | Por quienes están discerniendo su vocación y por quienes necesitan fortaleza para perseverar. | Pendiente de auditoría |
+| 2 | Eucaristía | Vivir centrados en Cristo | Por quienes participan en la celebración eucarística y por quienes desean acercarse nuevamente a Cristo. | Pendiente de auditoría |
+| 3 | Servicio a los sacerdotes | Servir a quienes sirven a la Iglesia | Por el Papa, los obispos, sacerdotes, diáconos y seminaristas. | Pendiente de auditoría |
+| 4 | Fortaleza | Vivir las limitaciones con fe | Por las personas con discapacidad, enfermedad o limitaciones físicas y por quienes las acompañan. | Pendiente de auditoría |
+| 5 | Alegría cristiana | Llevar la cruz con esperanza | Por quienes viven situaciones de dolor, duelo, enfermedad o incertidumbre. | Pendiente de auditoría |
+| 6 | Educación y catequesis | Transmitir la fe con servicio | Por catequistas, docentes, padres de familia y todos quienes acompañan la formación cristiana. | Pendiente de auditoría |
+| 7 | Caridad | Servir a quienes más lo necesitan | Por personas pobres, solas, enfermas o necesitadas de acompañamiento. | Pendiente de auditoría |
+| 8 | Vida comunitaria | Construir una comunidad que sirve | Por las comunidades religiosas, parroquias, familias y grupos que buscan vivir unidos en el servicio. | Pendiente de auditoría |
+| 9 | Santidad | Perseverar hasta el encuentro con Dios | Por todas las intenciones presentadas durante esta novena y por la perseverancia de todos los cristianos en la fe. | Pendiente de auditoría |
+
+#### San Juan Pablo II
+El banco `data/escritos.json` contiene un fragmento de `Redemptor hominis`, n.º 10, para el día 1. El fragmento y la versión española deben cotejarse con la fuente oficial y con los derechos aplicables antes de aprobar reproducción. También se identifican `Dives in misericordia` y `Fides et ratio`, pero no hay fragmentos diarios cargados de esas obras. Las fuentes del JSON incluyen biografía, homilía inaugural, documentación sobre `Totus Tuus` y calendario litúrgico.
+
+| Día | Tema | Título | Intención | Estado |
+|---:|---|---|---|---|
+| 1 | Abrir el corazón a Cristo | No tener miedo de acercarse a Jesús | Por quienes viven con miedo, incertidumbre o desánimo. | Pendiente de auditoría |
+| 2 | La vocación | Responder a la llamada de Dios | Por jóvenes que buscan su vocación y por quienes los acompañan en el discernimiento. | Pendiente de auditoría |
+| 3 | María | Totus Tuus: caminar con la Madre de Jesús | Por quienes desean crecer en la vida de oración y en el amor a María. | Pendiente de auditoría |
+| 4 | Los jóvenes | Acompañar a quienes buscan su camino | Por adolescentes y jóvenes, especialmente quienes se sienten solos, confundidos o sin rumbo. | Pendiente de auditoría |
+| 5 | La familia | Cuidar la dignidad y el amor | Por matrimonios, familias, padres, hijos y personas que atraviesan conflictos familiares. | Pendiente de auditoría |
+| 6 | Misericordia | Recibir y ofrecer el perdón | Por quienes necesitan perdón, reconciliación o una nueva oportunidad. | Pendiente de auditoría |
+| 7 | La prueba | Perseverar en medio del sufrimiento | Por enfermos, personas mayores, cuidadores y quienes viven procesos prolongados de sufrimiento. | Pendiente de auditoría |
+| 8 | Evangelización | Anunciar a Cristo con la vida | Por la Iglesia, los misioneros, catequistas y todos los cristianos llamados a anunciar el Evangelio. | Pendiente de auditoría |
+| 9 | Esperanza | Confiar la vida a Cristo | Por todas las intenciones presentadas durante esta novena y por la intención particular de cada persona que la reza. | Pendiente de auditoría |
+
+#### San Maximiliano María Kolbe
+El banco identifica una colección de escritos (cartas, artículos y textos formativos), pero no aporta fragmentos diarios, volumen, edición ni página. Estado de la obra: revisión requerida. Las fuentes del JSON son documentos oficiales sobre beatificación/canonización y discursos pontificios; pueden orientar el contexto, pero no equivalen a escritos propios del santo.
+
+| Día | Tema | Título | Intención | Estado |
+|---:|---|---|---|---|
+| 1 | La llamada | Responder a Dios con generosidad | Por quienes buscan discernir su vocación. | Pendiente de auditoría |
+| 2 | La Inmaculada | Caminar con María hacia Cristo | Por quienes desean crecer en la vida cristiana y en el amor a María. | Pendiente de auditoría |
+| 3 | Evangelización | Usar los dones para anunciar el Evangelio | Por evangelizadores, comunicadores, catequistas y quienes anuncian la fe. | Pendiente de auditoría |
+| 4 | La misión | Salir al encuentro de otros pueblos | Por misioneros y por los pueblos que reciben el anuncio del Evangelio. | Pendiente de auditoría |
+| 5 | La prueba | Permanecer fiel cuando llegan las dificultades | Por quienes sufren persecución, violencia, guerra o injusticia. | Pendiente de auditoría |
+| 6 | La caridad | Dar la vida por el hermano | Por las familias y por quienes viven situaciones de violencia o injusticia. | Pendiente de auditoría |
+| 7 | El perdón | Responder al mal sin reproducirlo | Por quienes tienen heridas profundas y necesitan un camino de reconciliación. | Pendiente de auditoría |
+| 8 | La esperanza | Orar cuando todo parece perdido | Por quienes atraviesan situaciones que parecen no tener salida. | Pendiente de auditoría |
+| 9 | El legado | Amar hasta el final | Por todas las intenciones presentadas durante esta novena y por la intención particular de cada persona que la reza. | Pendiente de auditoría |
+
+#### Santa Mónica
+Las fuentes registradas son dos Ángelus de Benedicto XVI y una referencia de lecturas de la USCCB. No se identifica un corpus de escritos propios ni fragmentos diarios en el banco. La fuente litúrgica puede servir para contexto de la memoria, pero debe verificarse su correspondencia con cada intención antes de seleccionarla.
+
+| Día | Tema | Título | Intención | Estado |
+|---:|---|---|---|---|
+| 1 | La fe recibida | Cuidar la semilla de la fe | Por las familias que desean crecer juntas en la fe. | Pendiente de auditoría |
+| 2 | La oración | Perseverar sin perder la esperanza | Por quienes llevan mucho tiempo orando por un ser querido. | Pendiente de auditoría |
+| 3 | La familia | Amar también cuando hay dificultades | Por familias que atraviesan conflictos o etapas de distancia. | Pendiente de auditoría |
+| 4 | El acompañamiento | Acompañar sin abandonar | Por padres, madres y familiares que acompañan a seres queridos en momentos de dificultad. | Pendiente de auditoría |
+| 5 | La conversión | Esperar un nuevo comienzo | Por quienes se han alejado de la fe y por quienes esperan su regreso. | Pendiente de auditoría |
+| 6 | La maternidad espiritual | Educar con el ejemplo | Por madres, padres, educadores y acompañantes que buscan transmitir la fe. | Pendiente de auditoría |
+| 7 | El sufrimiento | Presentar el dolor ante Dios | Por quienes sufren por un familiar enfermo, distante o en dificultad. | Pendiente de auditoría |
+| 8 | La confianza | Dejar los resultados en manos de Dios | Por quienes viven una espera larga y necesitan aprender a confiar. | Pendiente de auditoría |
+| 9 | El encuentro con Dios | Vivir con esperanza hasta el final | Por todas las intenciones presentadas durante la novena y por quienes necesitan renovar su esperanza. | Pendiente de auditoría |
+
+#### Santa Bernardita Soubirous
+Las fuentes registradas incluyen el Santuario de Lourdes (biografía y decreto de reconocimiento de las apariciones) y una homilía de Benedicto XVI y un discurso de Juan Pablo II sobre los enfermos. No se identifica en el banco un fragmento diario de escritos de Bernardita. Las fuentes institucionales sirven para contexto biográfico y pastoral; cada cita deberá localizarse y cotejarse.
+
+| Día | Tema | Título | Intención | Estado |
+|---:|---|---|---|---|
+| 1 | La sencillez | Acoger a Dios con un corazón sencillo | Por quienes viven en pobreza, exclusión o situaciones que los hacen sentirse olvidados. | Pendiente de auditoría |
+| 2 | La oración | Permanecer en la presencia de Dios | Por quienes desean recuperar una vida de oración y por quienes atraviesan una sequedad espiritual. | Pendiente de auditoría |
+| 3 | María | Caminar con María hacia Cristo | Por quienes buscan acercarse a Cristo mediante una auténtica devoción mariana. | Pendiente de auditoría |
+| 4 | Conversión | Responder a la llamada al cambio | Por quienes desean reconciliarse con Dios y comenzar de nuevo. | Pendiente de auditoría |
+| 5 | Penitencia | Aprender a ofrecer y reparar | Por la conversión de los pecadores y por quienes necesitan reconciliación. | Pendiente de auditoría |
+| 6 | El sufrimiento | Vivir la prueba con esperanza | Por los enfermos, los cuidadores y todas las personas que viven un sufrimiento prolongado. | Pendiente de auditoría |
+| 7 | La vocación | Responder a Dios después de una experiencia fuerte | Por las personas que disciernen una vocación y por quienes ya viven una vocación de servicio. | Pendiente de auditoría |
+| 8 | El testimonio | Decir la verdad con humildad | Por quienes anuncian su fe y por quienes necesitan encontrar testigos creíbles del Evangelio. | Pendiente de auditoría |
+| 9 | Fidelidad | Permanecer con Dios hasta el final | Por todas las intenciones presentadas durante la novena y por la perseverancia en la vida cristiana. | Pendiente de auditoría |
+
+#### Santa Clara de Asís
+El banco registra la Regla, el Testamento y las cartas a Inés de Praga. Hay dos fragmentos diarios (día 1 y día 2) procedentes del Directorio Franciscano, con traducción castellana identificada. Ambos quedan pendientes de verificar edición/traducción y derechos; además, debe comprobarse si corresponden a la intención concreta de cada jornada. Las obras originales pueden ser antiguas, pero eso no resuelve automáticamente los derechos de la traducción.
+
+| Día | Tema | Título | Intención | Estado |
+|---:|---|---|---|---|
+| 1 | La llamada | Escuchar la vocación de Dios | Por quienes buscan discernir su vocación y por quienes necesitan valentía para responder a Dios. | Pendiente de auditoría |
+| 2 | Desprendimiento | Elegir lo esencial | Por quienes viven dificultades materiales y por quienes necesitan libertad interior frente a las posesiones. | Pendiente de auditoría |
+| 3 | Pobreza evangélica | Confiar en la Providencia | Por quienes viven incertidumbre económica y por quienes necesitan confiar en Dios sin abandonar sus responsabilidades. | Pendiente de auditoría |
+| 4 | Contemplación | Mirar a Cristo | Por quienes necesitan recuperar espacios de silencio y oración. | Pendiente de auditoría |
+| 5 | María | Aprender de la disponibilidad de María | Por quienes desean aprender de María a vivir con fe y disponibilidad. | Pendiente de auditoría |
+| 6 | Fraternidad | Construir una comunidad de caridad | Por las familias, comunidades religiosas y grupos cristianos que necesitan crecer en unidad. | Pendiente de auditoría |
+| 7 | Fortaleza | Permanecer firmes en la prueba | Por los enfermos y por quienes atraviesan pruebas prolongadas. | Pendiente de auditoría |
+| 8 | Fidelidad | Defender con serenidad lo esencial | Por quienes tienen responsabilidades dentro de la Iglesia y por quienes deben perseverar en una misión difícil. | Pendiente de auditoría |
+| 9 | Entrega | Vivir para Cristo hasta el final | Por todas las intenciones presentadas durante la novena y por la perseverancia de cada cristiano en su vocación. | Pendiente de auditoría |
+
+#### San Chárbel Makhlouf
+Las fuentes registradas son documentos pontificios sobre beatificación, canonización y la Iglesia maronita. No hay fragmentos diarios propios en el banco. Por su identidad monástica maronita, las fuentes deben respetar su tradición eclesial y no reducir su espiritualidad a citas genéricas de silencio o contemplación.
+
+| Día | Tema | Título | Intención | Estado |
+|---:|---|---|---|---|
+| 1 | La llamada | Responder a Dios con generosidad | Por quienes buscan discernir su vocación y por quienes necesitan valentía para responder. | Pendiente de auditoría |
+| 2 | Silencio | Encontrar a Dios en el silencio | Por quienes viven con ansiedad, dispersión o dificultad para encontrar espacios de calma. | Pendiente de auditoría |
+| 3 | Eucaristía | Poner a Cristo en el centro | Por quienes desean crecer en su amor a la Eucaristía y por las comunidades que celebran la fe. | Pendiente de auditoría |
+| 4 | Trabajo | Santificar lo cotidiano | Por trabajadores, estudiantes, cuidadores y quienes sostienen diariamente a sus familias. | Pendiente de auditoría |
+| 5 | Pobreza | Vivir con libertad interior | Por quienes sufren pobreza y por quienes necesitan aprender a compartir sus bienes. | Pendiente de auditoría |
+| 6 | Sufrimiento | Atravesar la prueba con esperanza | Por los enfermos, sus familias, cuidadores y profesionales de la salud. | Pendiente de auditoría |
+| 7 | Obediencia | Servir sin buscar protagonismo | Por quienes tienen responsabilidades de servicio y por quienes deben aprender a trabajar en comunidad. | Pendiente de auditoría |
+| 8 | Paz | Orar por quienes sufren | Por el Líbano, Oriente Medio y todos los pueblos que necesitan paz y reconciliación. | Pendiente de auditoría |
+| 9 | Entrega | Buscar a Dios hasta el final | Por todas las intenciones presentadas durante la novena y por la perseverancia en la vida cristiana. | Pendiente de auditoría |
+
+**Balance del bloque:** 8/119 novenas adicionales y 72/1.071 jornadas adicionales con tema, título e intención inspeccionados. No se aprueba ninguna lectura ni se modifica contenido de la aplicación. Los datos de las jornadas son estructurales; falta inspeccionar la selección dinámica que efectivamente presenta «Para meditar».
