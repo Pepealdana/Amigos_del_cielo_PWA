@@ -1442,6 +1442,34 @@ Se identificó *Die «Übung» der Mutter Klara Fey*, obra publicada por Herder 
 Se localizó el contenido dentro del repositorio público `Pepealdana/WEB_Responsive_School_SME`, archivo [`madreclara.html`](https://github.com/Pepealdana/WEB_Responsive_School_SME/blob/main/madreclara.html), en la sección «Palabras de la Madre Clara» y el arreglo JavaScript `const frases`. No existe un archivo independiente de frases en ese repositorio: las 21 entradas están embebidas en la página.
 
 ### Resultado del cotejo de las 21 entradas
+### Inventario individual de las 21 frases
+
+| N.º | Entrada publicada por COLSME (identificación abreviada) | Resultado del cotejo |
+|---:|---|---|
+| 1 | «Todo por Jesús, por Jesús solo» | Lema tradicional asociado a Clara y a la congregación; no se localizó aquí como cita autógrafa. No usar como cita literal personal. |
+| 2 | «Servir al amor con una mano…» | Respaldada por la comparación de las dos manos en *Die Übung*; se propone traducción revisada para el día 8. |
+| 3 | «Mirar con el ojo izquierdo…» | Respaldada por la comparación de los dos ojos en *Die Übung*; se propone traducción revisada para el día 4. |
+| 4 | «Permaneced en mí» | Jn 15,4. Texto bíblico, no frase original de Clara. |
+| 5 | «Ver siempre a Jesús en el prójimo» | Sin obra, fecha o localización primaria identificada; no certificar como cita literal. |
+| 6 | «El Señor nos regala en la Sagrada comunión su sangre…» | Sin localización primaria identificada; no certificar como cita literal. |
+| 7 | «Si practicamos el amor al prójimo…» | Sin localización primaria identificada; no certificar como cita literal. |
+| 8 | «El Señor quiere que nos tengamos un amor sincero y cordial…» | Sin localización primaria identificada; no certificar como cita literal. |
+| 9 | «¡Jesús me ama! Con este solo pensamiento…» | Sin localización primaria identificada; no certificar como cita literal. |
+| 10 | «Pero tú, Señor, lo puedes todo…» | Sin localización primaria identificada; no certificar como cita literal. |
+| 11 | «Si el Señor ve en un alma la sed de santidad…» | Sin localización primaria identificada; no certificar como cita literal. |
+| 12 | «Si vamos a Él y suplicamos misericordia…» | Sin localización primaria identificada; no certificar como cita literal. |
+| 13 | «El mismo Señor y Dios que se nos dio a través de María…» | Sin localización primaria identificada; no certificar como cita literal. |
+| 14 | «Tendríamos que estar más agradecidos…» | Sin localización primaria identificada; no certificar como cita literal. |
+| 15 | «Dichoso quien acoge con corazón fiel la gracia de Dios…» | Sin localización primaria identificada; no certificar como cita literal. |
+| 16 | «Miren, yo estoy con ustedes hasta el fin del mundo» | Mt 28,20. Texto bíblico, no frase original de Clara. |
+| 17 | «Piensa cuántos años lleva el Señor contigo…» | Sin localización primaria identificada; no certificar como cita literal. |
+| 18 | «Nuestra alegría ha de ser una alegría interior…» | Sin localización primaria identificada; no certificar como cita literal. |
+| 19 | «Aquí deberemos preguntar muchas veces a la Santísima Madre de Dios y a San José…» | Sin localización primaria identificada; no certificar como cita literal. |
+| 20 | «La Eucaristía es para mí el centro de todo…» | Sin localización primaria identificada; no certificar como cita literal. |
+| 21 | «Nada hay más grande que vivir en la presencia del Señor…» | Sin localización primaria identificada; no certificar como cita literal. |
+
+«Sin localización primaria identificada» no significa que la frase sea necesariamente falsa o ajena a Clara; significa que la página web no aporta datos suficientes para atribuirla con rigor. Para reabrir cualquiera de estas entradas se necesita obra, fecha, página/capítulo o signatura, y cotejo con el original o una edición fiable.
+
 
 - **Respaldadas en un texto identificable:** las imágenes de los dos ojos y las dos manos aparecen en alemán en una reproducción secundaria que cita *Die «Übung» der Mutter Klara Fey*, Herder, Freiburg im Breisgau, 1931. Se proponen como dos fragmentos distintos para los días 4 y 8, con traducciones de trabajo revisadas desde el alemán. No se ha cotejado un ejemplar físico ni se conoce la página impresa.
 - **Cita bíblica, no palabras originales de Clara:** «Permaneced en mí» corresponde a Jn 15,4; la frase «Miren, yo estoy con ustedes hasta el fin del mundo» corresponde a Mt 28,20.
