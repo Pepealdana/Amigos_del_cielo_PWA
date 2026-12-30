@@ -285,3 +285,14 @@ La meditación del 30-08-1846 publicada por COLSME se conserva como propuesta de
 Las jornadas 4 y 8 usan fragmentos contiguos del mismo pasaje, con matices distintos (atención interior y unión entre oración/servicio); revisar redundancia semántica en la aprobación final. Se mantienen nueve filas `PROPUESTA_PREPARADA`, sin aprobación. No se modificaron JSON, servicios ni `main`. Los derechos de edición, traducción y digitalización quedan para la revisión global y no bloquean esta fase.
 
 **Avance sin cambios:** 32/119 novenas (288/1.071 jornadas; 26,89 %), cero aprobaciones. Se corrige la referencia de siguiente novena: tras omitir Divina Misericordia, corresponde **Espíritu Santo**.
+
+
+### Actualización — Espíritu Santo (30-12-2026)
+
+Se cotejó `data/espiritu-santo.json` en `main`: nueve jornadas completas, con la promesa del Espíritu, los siete dones y el envío misionero. Al no tratarse de un santo individual ni existir escritos personales que deban atribuirse, se prepararon nueve lecturas bíblicas pertinentes (Hch 1,14; Is 11,2; Jn 16,13; 1 Co 2,10; Rm 8,14; Hch 4,31; Rm 8,15; Pr 8,13; 1 Co 12,4), contextualizadas con el Catecismo de la Iglesia Católica. No se atribuyeron frases humanas al Espíritu Santo.
+
+Se diligenciaron las nueve filas existentes del CSV como `PROPUESTA_PREPARADA`, con fuentes, localizaciones, preguntas, intenciones, compromisos, oraciones y cautelas. No se detectaron duplicados literales exactos internos ni frente a las 286 citas no vacías que constaban al iniciar el cotejo; el análisis semántico transversal y la literalidad final de RVR1909 siguen pendientes. Se aclaró que temor de Dios no significa terror, y que fortaleza no exige soportar abusos ni negar el sufrimiento.
+
+No se modificaron JSON, servicios ni contenido visible de `main`. Los derechos de transcripción/edición quedan para la revisión global, sin bloquear esta fase. Las nueve propuestas no están aprobadas.
+
+**Conteo CSV verificado tras actualizar:** 33/119 novenas con nueve jornadas preparadas (297/1.071 jornadas; **27.73 %**), cero aprobaciones editoriales v2. Restan 86 novenas (774 jornadas) por preparar. La siguiente novena estándar, siguiendo el orden del catálogo y omitiendo las dos excepciones, es **Sagrado Corazón de Jesús**.
