@@ -1197,3 +1197,39 @@ Bloque: Santa Catalina de Siena, Santa Eduviges de Silesia, Santa Faustina Kowal
 - Las nueve filas están en `PROPUESTA_PREPARADA`, no aprobadas.
 
 **Universo oficial:** 121 novenas totales, 2 excepciones no editables (Navidad y Divina Misericordia), 119 novenas estándar auditables = 1.071 jornadas. Avance CSV: **27/119 (243/1.071; 22.69 %)**, cero aprobaciones. Bloque 7: 4/4.
+
+
+## Santa Gemma Galgani — nueve propuestas preparadas (30 de diciembre de 2026)
+
+Se completaron nueve propuestas conservando las nueve intenciones originales. La reflexión se apoya en la vida documentada de Gemma: nacimiento en 1878 cerca de Lucca, orfandad, enfermedad, acogida por la familia Giannini, deseo no realizado de ingresar en las religiosas pasionistas, dirección espiritual del P. Germano Ruoppolo, muerte en 1903 y canonización en 1940. Se distingue la biografía de las experiencias místicas narradas por las fuentes, sin convertir estas últimas en requisito de santidad ni invitar a buscar fenómenos extraordinarios.
+
+Gemma dejó escritos personales: diario (1900), autobiografía (1901) y cartas. Se consultó el material de la Familia Pasionista y el estudio introductorio de la edición crítica moderna. Las traducciones modernas de estos textos requieren identificación de traductor, edición y derechos antes de reproducirse. Por prudencia, las nueve citas propuestas son bíblicas de Reina-Valera 1909, no atribuidas a Gemma. La cita ya presente en el JSON («No quiero de Jesús otra cosa que a Jesús») queda señalada para cotejo con la edición exacta y derechos antes de decidir si se conserva.
+
+| Día | Tema | Cita bíblica |
+|---:|---|---|
+| 1 | Buscar a Dios desde la juventud | Flp 3,8 |
+| 2 | Confiar en medio del sufrimiento | Rom 12,12 |
+| 3 | Permanecer cerca de Cristo | 2 Co 12,9 |
+| 4 | Descubrir la vocación en la vida cotidiana | Col 3,14 |
+| 5 | Cultivar la oración y la vida interior | Sal 63,2 |
+| 6 | Discernir con humildad | 1 Co 13,7 |
+| 7 | Orar por la conversión y el bien de los demás | Sal 25,4 |
+| 8 | Perseverar en la prueba | Ef 6,18 |
+| 9 | Entregar la vida a Cristo mediante la caridad | 1 Pe 4,8 |
+
+### Cotejo transversal
+
+Las nueve citas fueron comparadas con las 243 jornadas ya preparadas. No se detectaron duplicados literales exactos. Los temas de sufrimiento, oración, perseverancia y conversión son compartidos con otras novenas, pero se presentan aquí desde la vocación laical, la espiritualidad pasionista y los escritos personales de Gemma. El bloque 8 acaba de comenzar; el cotejo completo del bloque se hará al terminar sus cuatro novenas.
+
+### Fuentes
+
+- Familia Pasionista, biografía de Santa Gemma: https://www.passiochristi.org/santa-gema-galgani/?lang=es.
+- Santa Sede, carta del Card. Jean Villot en nombre de Pablo VI con motivo del centenario de su nacimiento, 12-03-1978: https://www.vatican.va/roman_curia/secretariat_state/archivio/documents/rc_seg-st_19780312_villot-galgani_sp.html. Destaca la centralidad de Cristo crucificado por encima de fenómenos extraordinarios.
+- Juan Pablo II, carta a los Pasionistas por el 50.º aniversario de la canonización, 16-10-1990: https://www.vatican.va/content/john-paul-ii/it/letters/1990/documents/hf_jp-ii_let_19901016_padre-augustin.html.
+- Vatican News, biografía litúrgica: https://www.vaticannews.va/es/santos/04/11/s--gema-galgani--virgen--terciaria-pasionista.html.
+- Escritos primarios y bibliografía: https://en.gemmagalgani.de/publications/ y https://en.gemmagalgani.de/publications/vorwort/. Identifican diario, autobiografía y cartas; la nueva traducción se basa en la edición crítica de Fabiano Giorgini CP, *Lettere e scritti personali*, 2004.
+- Passionist Proper Offices, extractos de los escritos con referencias a ediciones impresas: https://www.passiochristi.org/wp-content/uploads/2019/08/PASSIONIST-PROPER-OFFICES-OCR.pdf.
+- No se modificaron JSON, servicios ni contenido visible de `main`.
+- Nueve filas CSV en `PROPUESTA_PREPARADA`, pendientes de aprobación.
+
+**Universo oficial:** 121 novenas totales, 2 excepciones no editables (Navidad y Divina Misericordia), 119 novenas estándar auditables = 1.071 jornadas. Avance CSV: **28/119 (252/1.071; 23.53 %)**, cero aprobaciones. Bloque 8: 1/4.
