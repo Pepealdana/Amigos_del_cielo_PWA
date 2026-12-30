@@ -2161,3 +2161,55 @@ Las nueve propuestas se compararon mediante normalización literal frente a las 
 *Confesiones* es una obra antigua, pero las traducciones españolas modernas, ediciones críticas y transcripciones digitales pueden tener derechos propios. La traducción consultada en sitios digitales no se debe asumir automáticamente de dominio público ni reutilizar sin identificar traductor, edición y licencia. Se requiere seleccionar una traducción española de dominio público comprobable o gestionar permiso para los fragmentos. Los documentos pontificios se citan brevemente con atribución y enlace oficial.
 
 No se modificaron JSON, servicios ni contenido visible de `main`. Las nueve filas permanecen en `PROPUESTA_PREPARADA`, pendientes de aprobación editorial y de resolución de derechos de traducción.
+
+
+## Santa Bernardita Soubirous — 9 jornadas preparadas (30-12-2026)
+
+### Criterio específico frente a la novena de Nuestra Señora de Lourdes
+
+Se cotejó la novena de Santa Bernardita con `data/virgen-de-lourdes.json`. La novena mariana ya trabaja oración, conversión, penitencia, confianza, enfermedad, Inmaculada Concepción, esperanza, servicio y perseverancia desde el mensaje de Lourdes. Para Bernardita se evitaron repetir sus textos marianos y se desplazó el foco a su camino personal: primera comunión, discernimiento vocacional, decisión de entrar en Nevers, correspondencia con el obispo, profesión religiosa, vida interior y amor en las tareas cotidianas.
+
+Se conservan los temas e intenciones originales de la novena de Bernardita. La coincidencia temática en oración, servicio y fidelidad es inevitable por su vida espiritual, pero las fuentes y el enfoque son biográficos y no vuelven a narrar el mensaje de la advocación.
+
+### Propuestas de lectura — nueve jornadas
+
+| Día | Cita breve | Autoría / fuente | Localización |
+|---:|---|---|---|
+| 1 | «Jesús me da su corazón» | Santa Bernardita | *Cuaderno de notas íntimas*, reflexión sobre su primera comunión (03-06-1858), reproducida en el itinerario pastoral del Santuario de Lourdes |
+| 2 | «Sé que debo ser religiosa, pero no sé dónde; la Santísima Virgen no me lo ha dicho: espero» | Bernardita, según relato pastoral del Santuario | *Bernadette, un chemin de vie*, apartado «Le discernement de Bernadette»; no localizado como manuscrito |
+| 3 | «Me gusta cuidar a los pobres y a los enfermos; me quedaré con las Hermanas de Nevers» | Bernardita, según Congregación de Nevers | Página institucional «Sus palabras», apartado de su elección de vida |
+| 4 | «quiero procurar hacerme cada vez más digna» | Santa Bernardita | Carta a monseñor Laurence, obispo de Tarbes, Lourdes, 26-06-1866; párrafo de agradecimiento |
+| 5 | «donde disfruto de la alegría más dulce y más pura» | Santa Bernardita | Carta a monseñor Laurence, Nevers, 21-08-1866; párrafo inicial |
+| 6 | «la alegría de mi alma desde el día en que tuve la dicha de hacer mi profesión religiosa» | Santa Bernardita | Carta a monseñor Laurence, 13-02-1868; escrita después de su profesión religiosa |
+| 7 | «Dios habla al corazón sin ningún ruido de palabras» | Bernardita, según Congregación de Nevers | Apartado sobre su vida interior; sin fecha ni folio proporcionados |
+| 8 | «No viviré un instante de mi vida sin amar» | Bernardita, según Congregación de Nevers | Apartado sobre su vida cotidiana como hermana; localización primaria pendiente |
+| 9 | «No olvidaré a nadie» | Bernardita, según Congregación de Nevers | Palabras recogidas de algunos días antes de su muerte; sin fecha ni testigo individualizado |
+
+### Fuentes principales
+
+- Congregación de las Hermanas de la Caridad de Nevers, **Sus palabras**, versión española: https://congregation-soeurs-charite-nevers.fr/es/pages/bernardita/sus-palabras/
+- Congregación de las Hermanas de la Caridad de Nevers, **Ses mots**, versión francesa: https://congregation-soeurs-charite-nevers.fr/fr/pages/bernadette/ses-mots/
+- Santuario de Nuestra Señora de Lourdes, **Bernadette, un chemin de vie**, itinerario pastoral con transcripciones de cartas y notas íntimas: https://www.lourdes-france.com/wp-content/uploads/2023/03/Parcours-Bernadette-un-chemin-de-vie.pdf
+- Santuario de Lourdes, **Bernadette Soubirous**, biografía y testimonio: https://www.lourdes-france.org/en/bernadette-soubirous/
+- Archivo/congregación de Nevers, **Prière d'une pauvre mendiante à Jésus**, reproducción fotográfica y referencia de archivo Nevers Museo © Archivio, 6J1/CNI, publicada en el boletín CUI 515, diciembre de 2019: https://www.dehoniani.it/wp-content/uploads/2019/12/CUI515.pdf
+
+### Cautelas de interpretación y autenticidad
+
+- La fuente institucional de Nevers afirma que Bernardita aprendió a leer y escribir a los catorce años y que, entre sus escritos conservados, se cuentan el *carnet de notes intimes* de 1873–1874, apuntes dispersos y correspondencia familiar. No atribuirle diarios extensos ni discursos no localizados.
+- El día 1 se cita desde una transcripción del cuaderno íntimo reproducida por el Santuario; verificar el manuscrito y la edición antes de publicación definitiva.
+- El día 2 es una frase que el material pastoral atribuye a Bernardita en su proceso de discernimiento; la fuente no la identifica como autógrafa. Mantener esa reserva.
+- El día 3 es una frase transmitida por la Congregación de Nevers, sin fecha o localización manuscrita en la página.
+- Los días 4, 5 y 6 se basan en cartas fechadas y dirigidas a monseñor Laurence; son los testimonios documentales más localizables de esta selección. Las traducciones españolas son de trabajo desde el francés.
+- Los días 7, 8 y 9 se recogen en la página institucional de Nevers, pero esta no da folio ni fecha exacta. Mantener atribución institucional provisional.
+- El día 9 no debe denominarse «últimas palabras» ni «frase de agonía»: la fuente dice solamente que fue pronunciada algunos días antes de su muerte.
+- No confundir la vida de Bernardita con la advocación de Lourdes. Su santidad se reconoce también por su vida religiosa posterior, el discernimiento, la Eucaristía, la caridad cotidiana y su respuesta personal a la vocación.
+- No convertir el sufrimiento de Bernardita en ideal de enfermedad ni exigir a los enfermos soportar dolor sin tratamiento. La enfermedad no es mérito por sí misma y el cuidado sanitario sigue siendo necesario.
+- La obediencia religiosa y el respeto expresado en sus cartas no justifican sumisión ante abusos ni eliminan el discernimiento personal.
+
+### Duplicados, derechos y alcance
+
+Las nueve propuestas se compararon mediante normalización literal frente a las 414 propuestas anteriores y entre sí. No se detectaron duplicados literales. También se cotejaron con las lecturas de la novena de Nuestra Señora de Lourdes para evitar repetir frases de la advocación. La revisión semántica global queda pendiente.
+
+Los documentos y transcripciones del Santuario de Lourdes y de la Congregación de Nevers no se deben asumir como recursos de licencia abierta. Las traducciones españolas de las cartas son de trabajo desde el francés; verificar edición y derechos de las transcripciones y solicitar permiso cuando corresponda. El material de 2019 que reproduce el manuscrito de la oración indica referencia de archivo 6J1/CNI, pero su reproducción editorial también requiere verificar derechos. La preparación no equivale a autorización de publicación.
+
+No se modificaron JSON, servicios ni contenido visible de `main`. Las nueve filas permanecen en `PROPUESTA_PREPARADA`, pendientes de aprobación editorial y resolución de derechos.
