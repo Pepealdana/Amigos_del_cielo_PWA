@@ -921,3 +921,45 @@ La fuente documental principal es el expediente biográfico y el decreto del Dic
 - Las nueve filas del CSV están en `PROPUESTA_PREPARADA`, no aprobadas.
 
 **Fuentes:** [Dicasterio para las Causas de los Santos, expediente de Pier Giorgio Frassati](https://www.causesanti.va/it/santi-e-beati/pier-giorgio-frassati.html); [Santa Sede, librito de canonización, 7-09-2025](https://www.vatican.va/news_services/liturgy/libretti/2025/20250907-libretto-canonizzazione.pdf); [León XIV, homilía de canonización](https://www.vatican.va/content/leo-xiv/es/homilies/2025/documents/20250907-omelia-frassati-acutis.html); [Comité de canonización, biografía](https://www.piergiorgiofrassati.net/conosci-pier-giorgio/biografia).
+
+
+## Santa Rita de Casia — nueve propuestas preparadas (30 de diciembre de 2026)
+
+Se completaron nueve jornadas respetando los temas e intenciones de la ficha: fe, vida familiar, perdón, perseverancia, oración, cruz, reconciliación, esperanza y caridad.
+
+### Fuentes y cautelas históricas
+
+La fuente eclesial principal es la audiencia de Juan Pablo II a los devotos de Santa Rita del 20-05-2000. El Papa la presenta como mujer de paz y repasa su itinerario como esposa, madre, viuda y religiosa agustina. Se consultaron también las reseñas de Vatican News y del portal del Estado de la Ciudad del Vaticano. La documentación de sus primeros años es limitada y varias escenas biográficas se transmiten por tradición hagiográfica; por eso no se presentan como hechos comprobados del mismo modo que su canonización o su pertenencia a la comunidad agustiniana.
+
+| Día | Tema | Fuente | Localización |
+|---:|---|---|---|
+| 1 | Una mujer de fe | Salmos | Sal 34,14; RVR1909 |
+| 2 | La vida familiar | Romanos | Rom 12,18; RVR1909 |
+| 3 | El perdón | Efesios | Ef 4,32; RVR1909 |
+| 4 | La perseverancia | 1 Corintios | 1 Cor 15,58; RVR1909 |
+| 5 | La vida de oración | Mateo | Mt 6,6; RVR1909 |
+| 6 | El estigma y la cruz | 2 Corintios | 2 Cor 1,3-4; RVR1909 |
+| 7 | La reconciliación | Isaías | Is 32,17; RVR1909 |
+| 8 | La esperanza | Salmos | Sal 55,22; RVR1909 |
+| 9 | Una vida de caridad | Romanos | Rom 15,13; RVR1909 |
+
+### Cotejo transversal y fidelidad
+
+- Se cotejaron las nueve citas frente a las 171 jornadas anteriores; no se detectaron duplicados literales.
+- No se repiten citas dentro de las nueve jornadas.
+- Se evitó Mt 5,9, ya utilizado en San Martín de Porres, y se seleccionaron pasajes distintos para las jornadas sobre paz y reconciliación.
+- La biografía diferencia los hechos documentados de tradiciones sobre el martirio del esposo, el deseo de venganza de los hijos, el ingreso al monasterio, el estigma y la rosa.
+- El perdón no se presenta como obligación de reconciliarse con quien continúa ejerciendo violencia. Se aclara que la paz requiere verdad, justicia, prudencia y protección.
+- El sufrimiento no se romantiza ni se sugiere abandonar la atención médica o el apoyo humano.
+- La devoción a Santa Rita como intercesora en causas difíciles se presenta como piedad popular, no como garantía de resultados.
+- No se atribuyen escritos ni frases populares a Rita. Las citas diarias proceden de la Biblia y se atribuyen a sus autores o personajes correspondientes.
+
+### Pendientes editoriales y de derechos
+
+- Cotejar literalmente los nueve fragmentos con un ejemplar fiable de Reina-Valera 1909; confirmar ortografía, puntuación y delimitación.
+- RVR1909 es una traducción histórica de dominio público; conservar identificación de versión en la PWA.
+- No incorporar traducciones modernas de documentos pontificios ni textos agustinianos sin identificar edición y condiciones de reproducción.
+- No modificar `data/santa-rita-de-casia.json`, `data/escritos.json`, servicios ni contenido visible de `main`.
+- Las nueve filas del CSV están en `PROPUESTA_PREPARADA`, no aprobadas.
+
+**Fuentes:** [Juan Pablo II, audiencia a los devotos de Santa Rita, 20-05-2000](https://www.vatican.va/content/john-paul-ii/es/speeches/2000/apr-jun/documents/hf_jp-ii_spe_20000520_santa-rita.html); [Vatican News, Santa Rita de Casia](https://www.vaticannews.va/es/santos/05/22/s--rita-de-casia--religiosa-agustina.html); [Estado de la Ciudad del Vaticano, 22 de mayo: Santa Rita de Casia](https://vaticanstate.va/es/component/content/article/22-de-mayo-santa-rita-de-casia.html).
