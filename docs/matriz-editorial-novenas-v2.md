@@ -1672,3 +1672,52 @@ Se completaron las nueve filas vacías existentes del CSV. No hay duplicados lit
 **Fuentes:** Vaticano, Estado de la Ciudad del Vaticano, “September 26: Saints Cosmas and Damian, Martyrs”: https://www.vaticanstate.va/en/component/content/article/september-26-saints-cosmas-and-damian-martyrs.html. Enciclopedia del cristianismo antiguo, entrada “Cosmas and Damian, Saints”: https://ccdl.claremont.edu/digital/api/collection/cce/id/533/download. USCCB, memoria opcional y lecturas en español: https://bible.usccb.org/es/bible/lecturas/0926-memoria.cfm. Eclo 38,1, Biblia CEE 2011: https://apps.idteologia.org/index.php?book=70&chapter=38&db=cee.db&r=sagradaEscritura. RV1909: Lc 10 https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/Lucas/10; 1 Co 12 https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/1_Corintios/12; Mt 10 https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/Mateo/10; Rm 12 https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/Romanos/12; Sal 34 https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/Salmos/34; 1 Co 15 https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/1_Corintios/15; Jn 13 https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/Juan/13.
 
 **Alcance técnico:** no se modificaron JSON, servicios ni contenido visible de `main`; la ficha es inline. El trabajo se limita al cotejo y registro documental.
+
+
+## Señor de los Milagros de Buga — 9/9 propuestas preparadas (30-12-2026)
+
+**Ficha revisada:** `data/senor-de-los-milagros-de-buga.json`, SHA `721c1b6bda6f0292bbb277e1682c03a563f5c113`. La ficha inline conserva sus nueve temas, nueve intenciones diarias y las nueve intenciones generales originales. La novena publicada por la Basílica se consultó como referencia contextual y no se copió ni se adaptó de forma cercana.
+
+### Derechos y materiales institucionales consultados
+
+1. La página oficial “Novena al Señor de los Milagros” (https://www.milagrosodebuga.com/novena-al-senor-de-los-milagros/) contiene una oración común, gozos, consagración, plegarias y prácticas diarias. El pie del sitio declara “© 2024 Milagroso de Buga. Todos los Derechos Reservados”. No se localizó licencia abierta ni permiso general de reproducción.
+2. El PDF “Temas de la Novena al Milagroso” (https://www.milagrosodebuga.com/wp-content/uploads/2024/08/temas-de-la-novena-al-Milagroso-Digital2.pdf) está alojado por la Basílica y lleva su identificación institucional. Incluye reflexiones y textos con atribuciones a colaboradores y publicaciones externas (por ejemplo, Robin Degrands / Revista Misión Juvenil y Sandra B. Lindo Simonín / Semanario Alégrate). No se localizó licencia Creative Commons ni autorización de reutilización.
+3. Los Redentoristas publicaron además una novena temática de 2021, preparada por su Comisión Teológica y organizada por el P. Pedro Pablo Zamora (https://www.redentoristasdecolombia.com/novena-al-senor-de-los-milagros-2021/). Es una publicación identificada con responsable editorial; tampoco se encontró licencia abierta en la página.
+4. La Ley 23 de 1982 de Colombia protege las obras literarias y reserva a los titulares la reproducción y adaptación (arts. 1, 2 y 12): https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=3431. La disponibilidad gratuita en línea no constituye licencia de reutilización.
+
+**Decisión editorial y jurídica preventiva:** se permite consultar los materiales para estudiar la devoción, comparar temas, identificar referencias bíblicas y comprobar el contexto. No se copiarán plegarias, gozos, reflexiones ni se hará una paráfrasis demasiado cercana para publicarla en la PWA sin autorización expresa del titular. Las ideas generales, temas y hechos no se monopolizan por derecho de autor; las formulaciones concretas sí pueden estar protegidas. Si más adelante se desea incluir una oración o los gozos oficiales, se solicitará permiso escrito a la Basílica/autor o titular correspondiente, especificando reproducción digital en una PWA y licencia de Amigos del Cielo. La novena actual de Amigos del Cielo mantiene sus textos originales.
+
+El PDF 2024 presenta una secuencia de temas centrada en la oración (oración personal, sanación, caridad, dignidad, discernimiento, bienaventuranzas, María, familia y fe). Esa secuencia no coincide punto por punto con los nueve temas de la ficha de Amigos del Cielo (cruz, conversión, misericordia, perdón, sufrimiento, esperanza, caridad, peregrinación y entrega). Se toma como referencia pastoral y contextual, no como plantilla que deba copiarse.
+
+### Propuestas de lectura bíblica
+
+| Día | Cita breve | Autoría | Localización / edición |
+|---:|---|---|---|
+| 1 | «Consumado es» | Jesús, según Juan | Jn 19,30 — RV1909 |
+| 2 | «arrepentíos, y creed al evangelio» | Jesús, según Marcos | Mc 1,15 — RV1909 |
+| 3 | «este mi hijo muerto era, y ha revivido; habíase perdido, y es hallado» | Padre de la parábola narrada por Jesús | Lc 15,24 — RV1909 |
+| 4 | «No te digo hasta siete, mas aun hasta setenta veces siete» | Jesús, según Mateo | Mt 18,22 — RV1909 |
+| 5 | «Ciertamente llevó él nuestras enfermedades, y sufrió nuestros dolores» | Libro de Isaías | Is 53,4 — RV1909 |
+| 6 | «ni la muerte, ni la vida, ni ángeles, ni principados» | San Pablo | Rm 8,38-39 — RV1909 |
+| 7 | «tuve hambre, y me disteis de comer; tuve sed, y me disteis de beber» | Jesús, en la escena del juicio narrada por Mateo | Mt 25,35 — RV1909 |
+| 8 | «Puestos los ojos en el autor y consumador de la fe, en Jesús» | Autor anónimo de Hebreos | Hb 12,2 — RV1909 |
+| 9 | «Con Cristo estoy juntamente crucificado, y vivo, no ya yo, mas vive Cristo en mí» | San Pablo | Ga 2,20 — RV1909 |
+
+Las nueve citas se tomaron de Reina-Valera 1909, edición histórica de dominio público según la fuente de consulta; se conserva la referencia y la atribución. Se evitaron citas textuales repetidas frente a las 331 entradas previas del CSV.
+
+### Cautelas de interpretación
+
+- Mt 18,22 enseña la amplitud del perdón; no exige mantener contacto con quien agrede, tolerar violencia, renunciar a justicia ni omitir medidas de protección.
+- Is 53,4 se interpreta en el contexto del poema del siervo sufriente y de la lectura cristológica; no debe usarse para prometer curación física ni culpabilizar al enfermo.
+- Rm 8,38-39 sostiene que nada separa del amor de Dios, sin negar el sufrimiento ni las necesidades materiales.
+- Mt 25,35 subraya la caridad concreta; la devoción a la imagen no puede separarse del cuidado de personas vulnerables.
+- Hb 12,2 invita a mirar a Jesús, no a buscar el dolor ni a legitimar sufrimiento impuesto.
+- La tradición del origen de la imagen se distingue de la historia documental; no se presentan todos los detalles devocionales como hechos independientemente probados.
+
+### Duplicados y estado
+
+Se completaron las nueve filas vacías existentes. No se detectaron duplicados literales normalizados internos ni frente a las 331 citas previas no vacías. El análisis semántico transversal queda pendiente. Nueve filas en `PROPUESTA_PREPARADA`, no aprobadas. No se reutiliza texto protegido de la Basílica ni del material redentorista; no hace falta permiso para las formulaciones originales de Amigos del Cielo y los pasajes RV1909 se documentan por separado.
+
+**Fuentes bíblicas:** Jn 19 https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/Juan/19; Mc 1 https://www.bible.com/es/bible/1718/MRK.1.RVR09; Lc 15 https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/Lucas/15; Mt 18 https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/Mateo/18; Is 53 https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/Isaias/53; Rm 8 https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/Romanos/8; Mt 25 https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/Mateo/25; Hb 12 https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/Hebreos/12; Ga 2 https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/G%C3%A1latas/2.
+
+**Alcance técnico:** no se modificaron JSON, servicios ni contenido visible de `main`; la ficha es inline. El trabajo se limita al cotejo y registro documental.
