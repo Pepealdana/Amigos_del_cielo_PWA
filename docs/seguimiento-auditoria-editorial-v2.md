@@ -18,11 +18,11 @@
 | Indicador | Estado |
 |---|---:|
 | Novenas en el universo de auditoría | 119 |
-| Novenas con propuestas preparadas | 5 |
-| Novenas restantes | 114 |
+| Novenas con propuestas preparadas | 6 |
+| Novenas restantes | 113 |
 | Jornadas previstas | 1.071 |
-| Jornadas con propuestas preparadas | 45 |
-| Avance de novenas | 4,20 % |
+| Jornadas con propuestas preparadas | 54 |
+| Avance de novenas | 5,04 % |
 | Aprobaciones editoriales v2 | 0 |
 | Bloques completados | 1 |
 
@@ -37,15 +37,14 @@ El porcentaje mide propuestas documentadas, no textos aprobados ni implementados
 | 1 | San Agustín de Hipona | 9/9 | Preparada | Realizado; atribución D5 corregida y pendientes documentados | Pendiente |
 | 1 | San Benito Abad | 9/9 | Preparada | Realizado; repetición D1/D2 corregida y pendientes documentados | Pendiente |
 | 2 | San Francisco de Asís | 9/9 | Preparada | Realizado; sin citas literales repetidas frente a las 36 anteriores | Pendiente |
-| 2 | San Ignacio de Loyola | 0/9 | Pendiente | Se hará al terminar esta novena | Pendiente |
+| 2 | San Ignacio de Loyola | 9/9 | Preparada | Realizado; sin citas literales repetidas frente a las 45 anteriores | Pendiente |
 | 2 | San Juan Bautista | 0/9 | Pendiente | Se hará al terminar esta novena | Pendiente |
 | 2 | San Juan Bosco | 0/9 | Pendiente | Se hará al terminar esta novena | Pendiente |
 
 ## Próximas novenas del bloque 2
 
-1. **San Ignacio de Loyola** — priorizar *Ejercicios espirituales*, *Autobiografía*, cartas y documentos de la Compañía de Jesús.
-3. **San Juan Bautista** — priorizar los Evangelios, fuentes bíblicas y tradición litúrgica; no atribuirle escritos que no se conservan.
-4. **San Juan Bosco** — revisar escritos, cartas, memorias y fuentes salesianas fiables; distinguir textos propios de frases populares atribuidas sin fuente.
+1. **San Juan Bautista** — priorizar los Evangelios, fuentes bíblicas y tradición litúrgica; no atribuirle escritos que no se conservan.
+2. **San Juan Bosco** — revisar escritos, cartas, memorias y fuentes salesianas fiables; distinguir textos propios de frases populares atribuidas sin fuente.
 
 ## Regla para avanzar
 
@@ -55,3 +54,8 @@ Al cerrar cada novena: (1) completar nueve jornadas; (2) comparar citas y temas 
 ### Actualización de avance — San Francisco de Asís
 
 Se completaron 9/9 jornadas en estado `PROPUESTA_PREPARADA`. Las citas se basan en Lucas 12,34; el *Testamento*; la *Regla bulada*; las *Admoniciones*; el *Testamento de Siena*; el *Cántico del Hermano Sol* y la *Oración ante el Crucifijo de San Damián*. Se realizó cotejo literal frente a las 36 propuestas del primer grupo: no se detectaron citas repetidas. Las traducciones castellanas de escritos franciscanos y sus derechos/licencias siguen pendientes de identificación; la cita bíblica RVR1909 requiere cotejo final. No se modificaron JSON, servicios ni `main`.
+
+
+### Actualización de avance — San Ignacio de Loyola
+
+Se completaron 9/9 jornadas en estado `PROPUESTA_PREPARADA`. Se priorizaron los *Ejercicios Espirituales* (nn. 1, 22, 23, 230, 233 y 235) y la *Autobiografía* (n.º 5 y autodenominación «el peregrino»). El cotejo literal frente a las 45 propuestas previas no detectó citas repetidas. Se registró que «En todo amar y servir» ya aparece en la ficha general y no debe duplicarse en la jornada 7. Traducciones, edición y licencia pendientes de verificación. No se modificaron JSON, servicios ni `main`.
