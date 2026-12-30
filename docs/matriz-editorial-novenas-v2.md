@@ -323,3 +323,45 @@ La selección prioriza escritos auténticos de Francisco. La jornada 1 utiliza L
 - El servicio de acompañamiento y el servicio bíblico mantienen los problemas transversales ya documentados: estructura dinámica que puede duplicar títulos/preguntas y asignación bíblica no explícita para todos los días. La implementación futura debe corregirlos sin alterar la estructura aprobada.
 
 **Fuentes consultadas:** [Benedicto XVI, audiencia sobre San Francisco, 27-01-2010](https://www.vatican.va/content/benedict-xvi/es/audiences/2010/documents/hf_ben-xvi_aud_20100127.html); [OFM, Testamento de San Francisco](https://ofm.org/es/testamento.html); [Directorio Franciscano, escritos completos de San Francisco](https://www.franciscanos.org/esfa/escritossf.html); [OFM, fuentes franciscanas tempranas](https://ofm.org/en/complete-english-translations-of-early-franciscan-sources-now-online.html).
+
+
+## San Ignacio de Loyola — nueve propuestas preparadas (29 de diciembre de 2026)
+
+Se conservaron los nueve temas e intenciones originales: deseo de una vida grande, herida, conversión, peregrinación, Ejercicios, compañeros, misión, encontrar a Dios en todas las cosas y amar/servir. Cada jornada tiene reflexión, cita breve, pregunta, intención, compromiso y oración. Las nueve filas del CSV v2 están en `PROPUESTA_PREPARADA`, no aprobadas.
+
+### Fuentes y selección de citas
+
+| Día | Fuente | Localización | Fragmento propuesto |
+|---:|---|---|---|
+| 1 | *Ejercicios Espirituales* | n.º 23, Principio y fundamento | «reverenciar y servir» |
+| 2 | *Autobiografía* | n.º 5 | «los libros de caballerías» |
+| 3 | *Ejercicios Espirituales* | n.º 1, Anotación primera | «conciencia» |
+| 4 | *Autobiografía* | prólogo y forma de autodenominación | «el peregrino» |
+| 5 | *Ejercicios Espirituales* | n.º 22, Presupuesto | «al prójimo» |
+| 6 | *Ejercicios Espirituales* | n.º 230, Contemplación para alcanzar amor | «amor en obras» |
+| 7 | *Ejercicios Espirituales* | n.º 233 | «amar y servir» |
+| 8 | *Ejercicios Espirituales* | n.º 235 | «Dios habita» |
+| 9 | *Ejercicios Espirituales* | n.º 233 | «bien recibido» |
+
+Se mantuvieron fragmentos deliberadamente breves. El total de palabras citadas de la traducción de los *Ejercicios* en este bloque se limita a menos de 25; los fragmentos de la *Autobiografía* proceden de otra edición digital y también son muy breves. Esto no sustituye la identificación de traductor, edición y licencia para la publicación en la aplicación.
+
+### Cotejo transversal
+
+- Se compararon las nueve citas con las 45 propuestas ya preparadas (36 del primer grupo y 9 de San Francisco).
+- No se detectaron repeticiones literales.
+- La cita «En todo amar y servir» ya aparece en la ficha general de San Ignacio. Se registró que no debe repetirse en la jornada 7: mostrarla en un solo lugar de la interfaz.
+- La jornada 2 no presenta la herida como un bien en sí mismo ni romantiza el sufrimiento.
+- La jornada 5 interpreta el Presupuesto n.º 22 como disposición de buena voluntad, sin convertirlo en aceptación acrítica ni renuncia a la verdad.
+- La jornada 8 distingue la presencia de Dios en las criaturas de cualquier lectura panteísta.
+- Se mantiene la diferencia entre el texto autobiográfico dictado por Ignacio y la biografía institucional escrita por terceros.
+
+### Pendientes editoriales y de derechos
+
+- El PDF de los *Ejercicios* alojado por Loyola Global permite localizar los números citados, pero debe identificarse la traducción, edición y licencia antes de reproducir texto en la PWA.
+- La *Autobiografía* consultada en edición digital jesuita identifica la tradición editorial del texto y la traducción de Cándido de Dalmases, SJ para parte del relato; confirmar los datos específicos del pasaje y derechos/licencia de reproducción.
+- Las obras originales del siglo XVI son de dominio público; esto no convierte automáticamente sus traducciones modernas en libres.
+- La frase «En todo amar y servir» ya existe en la ficha general; evitar duplicación entre ficha y jornada.
+- No se modifican `data/san-ignacio-de-loyola.json`, `data/escritos.json`, servicios ni contenido visible de `main`. Si se aprueba la propuesta, incorporar la ficha del autor y el corpus pertinente a `data/escritos.json` en la fase de implementación.
+- Se mantienen los hallazgos técnicos transversales del renderizador de acompañamiento y del servicio de lecturas bíblicas; la fase de implementación deberá garantizar que la lectura y la estructura de cada jornada sean explícitas.
+
+**Fuentes consultadas:** [Jesuitas Global, Ejercicios Espirituales](https://www.jesuits.global/es/espiritualidad/ejercicios-espirituales/); [PDF de los Ejercicios, Loyola Global](https://loyola.global/es/descargas/send/2-textos/76-ejercicios-espirituales-de-san-ignacio-de-loyola); [Autobiografía, edición digital jesuita](https://jesuitaszaragoza.es/wp-content/uploads/2024/01/DIGITAL_JJB-Autobiografia-Ignacio.pdf); [Jesuitas Global, San Ignacio](https://www.jesuits.global/es/espiritualidad/san-ignacio/); [Francisco, catequesis sobre Ignacio y el discernimiento, 7-09-2022](https://www.vatican.va/content/francesco/es/audiences/2022/documents/20220907-udienza-generale.html).
