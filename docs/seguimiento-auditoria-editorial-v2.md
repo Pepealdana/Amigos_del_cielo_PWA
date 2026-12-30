@@ -18,11 +18,11 @@
 | Indicador | Estado |
 |---|---:|
 | Novenas en el universo de auditoría | 119 |
-| Novenas con propuestas preparadas | 11 |
-| Novenas restantes | 108 |
+| Novenas con propuestas preparadas | 12 |
+| Novenas restantes | 107 |
 | Jornadas previstas | 1.071 |
-| Jornadas con propuestas preparadas | 99 |
-| Avance de novenas | 9,24 % |
+| Jornadas con propuestas preparadas | 108 |
+| Avance de novenas | 10,08 % |
 | Aprobaciones editoriales v2 | 0 |
 | Bloques completados | 2 |
 
@@ -83,3 +83,10 @@ Se completaron 9/9 jornadas en estado `PROPUESTA_PREPARADA`. Se priorizaron cart
 ### Actualización de avance — San Pedro Claver
 
 Se completaron 9/9 jornadas en estado `PROPUESTA_PREPARADA`. Se utilizó una carta a su superior del 31-05-1627, citada en el Oficio de Lectura a partir de la edición castellana de Ángel Valtierra (1964), pp. 140–141, y ocho pasajes bíblicos. Se evitó repetir Hch 10,34, ya usado en San Martín, y el lema de la ficha general. El cotejo frente a las 90 propuestas anteriores no detectó duplicados. Se incorporó una lectura histórica crítica: Claver no se presenta sin matices como abolicionista moderno y la esclavitud se nombra como estructura de violencia. Pendientes: cotejar la carta con el ejemplar impreso y confirmar derechos de traducción; cotejo literal RVR1909. No se modificaron JSON, servicios ni `main`.
+
+
+### Actualización de avance — San Camilo de Lelis
+
+Se completaron 9/9 jornadas en estado `PROPUESTA_PREPARADA`. Se priorizó el mensaje de Juan Pablo II a los Camilos del 15-05-2000, que documenta la conversión de 1575, el hospital San Giacomo, las Reglas de 1584 y el servicio con competencia y humanidad. Se incluyó una cita de las Reglas transmitida por el Papa, distinguiéndola de la formulación pontificia. El cotejo frente a las 99 propuestas anteriores no detectó duplicados literales. Pendientes edición crítica de las Reglas, derechos de traducciones modernas y cotejo literal RVR1909. No se modificaron JSON, servicios ni `main`.
+
+**Corrección de secuencia:** el catálogo `data/novenas.json` sitúa después de San Pedro Claver a San Camilo de Lelis y luego a San Carlo Acutis. La referencia anterior a Santo Domingo de Guzmán no corresponde al orden de este catálogo; no se abrió esa novena.
