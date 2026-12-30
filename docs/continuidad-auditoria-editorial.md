@@ -455,3 +455,24 @@ Conciliación del universo: `data/novenas.json` contiene 120 entradas (119 noven
 PR #243 continúa abierto y en borrador; no fusionar sin autorización expresa. No se modificaron JSON, servicios ni `main`.
 
 Identificadores del corte Santa Bárbara: CSV SHA `73f5b908c98415efaf97639b6407e610596352cb`; commit de actualización del CSV `bab742222e3941f7525c63332490aa0d0cfe7d44`; ficha JSON sin cambios SHA `b36d8d61149b9492b6409c74d41cb664517d9725`; catálogo sin cambios SHA `3479f70ed8689a23f594a29cd0ae7cd0471b5694`.
+
+
+### San Roque — 9/9 propuestas preparadas (30-12-2026)
+
+Se completaron las nueve filas reservadas de San Roque (san-roque), conservando exactamente temas, intenciones, preguntas de reflexión, oraciones y compromisos de `data/san-roque.json`. No se modificó la ficha JSON, el catálogo ni el código. No se conocen escritos propios verificables de San Roque; no se le atribuyen frases. Las nueve lecturas son bíblicas RVR1909.
+
+Lecturas: día 1 Is 58,7 (caridad que comparte y acoge); día 2 Gál 6,10 (hacer el bien a todos); día 3 Mc 1,41 (Jesús se acerca con misericordia al hombre con una afección cutánea); día 4 Sal 121,8 (confianza durante la peregrinación y los desplazamientos); día 5 Stg 5,14 (oración comunitaria por el enfermo); día 6 1 Tes 5,11 (consuelo y apoyo mutuo); día 7 1 Pe 4,9 (hospitalidad); día 8 Rom 12,10 (honrar a los demás y servir sin buscar prestigio); día 9 Hch 20,35 (generosidad; enseñanza de Jesús transmitida por Pablo).
+
+Cotejo transversal: las nueve referencias no aparecen entre las 504 referencias registradas antes de San Roque. Tras incorporarlas, el CSV contiene 513 jornadas preparadas y 511 citas textuales (dos jornadas de San Ignacio están registradas como síntesis editoriales, no como citas literales). La normalización de acentos, mayúsculas, puntuación, comillas y espacios dio **cero grupos de duplicado literal exacto** en las 511 citas. Las nueve referencias son distintas entre sí y no se repiten en el registro previo. Se revisó proximidad temática: los pasajes se distribuyen entre justicia social, servicio, compasión, peregrinación, oración, consuelo, hospitalidad, humildad y generosidad.
+
+Cautela histórica: la Biblioteca Nacional de Francia indica que la cronología biográfica no puede establecerse y que las primeras vidas latinas conservadas son tardías (Acta breviora, después de 1430; vida de Francesco Diedo, 1478). La BnF sitúa el culto en Montpellier hacia 1420; sin embargo, el historiador Pierre Bolle, en *Études Héraultaises* (2009), cuestiona que exista una mención inequívoca del culto en Montpellier antes de 1505 y documenta una referencia en Pamiers en 1407. Por tanto, la relación tradicional con Montpellier debe distinguirse de la cronología biográfica y de los debates sobre los primeros testimonios locales del culto. No se presenta como comprobada la secuencia biográfica detallada, el episodio del perro ni la curación milagrosa. No se conocen escritos propios del santo.
+
+Cautelas pastorales: Mc 1,41 no permite equiparar automáticamente la afección bíblica llamada lepra con la enfermedad de Hansen actual; el contacto físico debe respetar la voluntad y las medidas sanitarias. Stg 5,14 no sustituye atención médica ni promete curación automática. Sal 121,8 no garantiza ausencia de accidentes ni reemplaza prevención. La caridad incluye justicia y solidaridad; el servicio no exige descuidar límites personales ni dar más allá de las propias posibilidades.
+
+Conteo CSV verificado: **57/119 novenas preparadas (513/1.071 jornadas; 47,90 %)**, cero aprobaciones editoriales definitivas. Restan 62 novenas / 558 jornadas. Última preparada: San Roque (san-roque). Siguiente según `data/novenas.json`: San Pancracio (san-pancracio).
+
+El universo acordado se mantiene: 121 novenas totales, dos excepciones no editables (Navidad y Divina Misericordia) y 119 novenas estándar auditables. `data/novenas.json` contiene 120 entradas porque Navidad se gestiona fuera de ese catálogo.
+
+PR #243 continúa abierto y en borrador; no fusionar sin autorización expresa. No se modificaron JSON, servicios ni `main`.
+
+Identificadores del corte San Roque: CSV SHA `870197500da997f3f75f80ab833259fc70dc4713`; commit de preparación del CSV `d9e369b64e8d133a0c024e2ba6a963ff937b90cc`; ficha JSON sin cambios SHA `659fe3769b7a59bcf89b231bfc90ceaed6b4ac97`; catálogo sin cambios SHA `3479f70ed8689a23f594a29cd0ae7cd0471b5694`.
