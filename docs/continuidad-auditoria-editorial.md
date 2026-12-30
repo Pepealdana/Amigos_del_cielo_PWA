@@ -352,3 +352,18 @@ Se completaron las nueve filas reservadas en el CSV, conservando exactamente los
 Cotejo literal frente a las 450 jornadas anteriores: no se detectaron duplicados exactos entre las nueve citas. Se registraron fuentes compartidas entre los días 5 y 8 (mismo discurso de 1982, fragmentos distintos), sin repetir el fragmento textual. El cotejo semántico de todo el catálogo y la verificación final de ediciones, traducciones y permisos siguen pendientes. No se modificó JSON, servicios ni main.
 
 Conteo CSV verificado: **51/119 novenas preparadas (459/1.071 jornadas; 42,86 %)**, 0 aprobaciones editoriales definitivas. Quedan 68 novenas / 612 jornadas. La siguiente según el catálogo es **San Francisco Javier** (san-francisco-javier).
+
+
+### San Francisco Javier — 9/9 propuestas preparadas (30-12-2026)
+
+Se completaron las nueve filas reservadas para San Francisco Javier (san-francisco-javier), conservando exactamente los nueve temas y las nueve intenciones originales de data/san-francisco-javier.json. No se modificó la ficha JSON, las oraciones originales ni los servicios.
+
+Se priorizó correspondencia del propio Javier: carta 15 a sus compañeros en Roma (Goa, 20-09-1542); carta 96 a sus compañeros de Europa (Cochín, 29-01-1552); carta 90 a sus compañeros en Goa (Kagoshima, 05-11-1549); carta 129 a Diego Pereira (Singapur, 22-07-1552); y carta 125 al P. Gaspar Barzeo (Singapur, 21-07-1552). Los fragmentos seleccionados se vinculan con discernimiento, oración, organización comunitaria, atención a enfermos, aprendizaje lingüístico, perseverancia, valentía prudente, difusión intercultural y esperanza cristiana.
+
+La selección digital de Fundación GRATIS DATE declara que su texto y numeración siguen la edición de José Luis Sempere, S.I. (1956), basada en la publicación de Félix Zubillaga, S.I. (1953). Se debe cotejar con la edición crítica de Zubillaga (BAC, 1980), confirmar traductor y localizar la fuente textual precisa de cada pasaje antes de aprobar. La web consultada muestra copyright © 2026: no se asume que la transcripción ni su traducción sean de dominio público. Las nueve filas registran bloqueo de publicación hasta resolver edición, titularidad y permisos.
+
+Cautelas: el día 1 contiene una fórmula de disponibilidad que Javier propone a universitarios, no una oración autógrafa aislada. Los días 5 y 8 contextualizan la misión en el Japón del siglo XVI, pero la aplicación contemporánea debe promover escucha, diálogo y libertad de conciencia, sin coerción ni desvalorización de otras culturas. El día 7 expresa una esperanza de entrar en China que no llegó a realizarse; no glorificar el riesgo ni la imprudencia. El servicio a enfermos no sustituye la atención sanitaria ni el respeto a la autonomía.
+
+No se detectaron duplicados literales normalizados internos ni frente a las 459 jornadas previamente preparadas. El cotejo semántico transversal queda pendiente. Las nueve filas permanecen en PROPUESTA_PREPARADA, no aprobadas. No se modificaron JSON, servicios ni main.
+
+Conteo CSV verificado: 52/119 novenas preparadas (468/1.071 jornadas; 43,70 %), cero aprobaciones editoriales definitivas. Restan 67 novenas / 603 jornadas. Última preparada: San Francisco Javier (san-francisco-javier). Siguiente según el catálogo: San Luis Gonzaga (san-luis-gonzaga). PR #243 continúa abierto y en borrador; no fusionar sin autorización expresa.
