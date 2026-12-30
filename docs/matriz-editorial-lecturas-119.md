@@ -2182,3 +2182,30 @@ La ficha distingue el origen histórico de la pintura de los relatos tradicional
 Fuentes externas cotejadas: [Biblioteca Nacional del Perú, materiales referentes al Señor de los Milagros](https://www.bnp.gob.pe/bnp-atesora-materiales-referentes-al-senor-de-los-milagros/); [Conferencia Episcopal Peruana, historia y devoción](https://noticias.iglesia.org.pe/senor-de-los-milagros-una-historia-de-fe-y-devocion/).
 
 **Balance del bloque 14:** seis novenas nuevas y 54 jornadas inspeccionadas. El avance acumulado pasa a **104/119 novenas (936/1.071 jornadas)**; restan **15 novenas (135 jornadas)**. Se excluyen del cómputo estándar la Divina Misericordia y la Novena de Aguinaldos por sus estructuras protegidas. Este avance es estructural y documental; no equivale a aprobación doctrinal, bibliográfica ni de derechos. No se modificaron JSON ni contenido visible de la PWA.
+
+
+## Revisión complementaria — Santo Niño de Atocha (fila CSV 121; fuera del denominador estándar)
+
+La ficha de Santo Niño de Atocha figura como incorporación nueva en el inventario, con revisión editorial y fuentes pendientes. Se inspeccionaron sus nueve jornadas para dejar una primera evaluación documental, pero **no se suma a las 119 novenas estándar ni a las 1.071 jornadas** del indicador del PR #243. La Novena de Aguinaldos (fila 120) continúa excluida por su estructura tradicional protegida.
+
+La ficha se refiere específicamente a la devoción vinculada al Santuario de Plateros, en Fresnillo, Zacatecas, México. El JSON atribuye al INAH la documentación de la relación histórica con Nuestra Señora de Atocha y del desarrollo de la imagen del Niño peregrino. La investigación académica de Anna María Fernández Poncela aporta una segunda fuente pertinente para estudiar origen, función y actualidad de la devoción. Los relatos de auxilios a viajeros, personas privadas de libertad, mineros y enfermos se identifican correctamente como tradición devocional, no como hechos históricos individualmente demostrados. La fecha del 25 de diciembre debe mantenerse como celebración tradicional de la devoción, sin presentarla como fiesta litúrgica universal propia de esta advocación.
+
+Las nueve jornadas tienen referencias bíblicas explícitas y los textos se presentan como composición original de Amigos del Cielo. No se detectan citas literales atribuidas a autores o santos. El itinerario es temáticamente coherente y conecta la imagen del Niño peregrino con la infancia de Jesús, el camino, la hospitalidad, la libertad, el cuidado de enfermos, el trabajo digno, la familia, la caridad y el seguimiento de Cristo.
+
+| Día | Tema | Título | Intención | Observación del cotejo |
+|---:|---|---|---|---|
+| 1 | Jesús se hace pequeño | Acoger la sencillez de Jesús | Niños en pobreza, abandono o vulnerabilidad. | Lucas 2,1-7 corresponde directamente al nacimiento de Jesús; aplicación a la humildad y al cuidado de los pequeños es adecuada. |
+| 2 | Jesús, compañero del camino | Caminar con confianza | Viajeros, peregrinos y personas en caminos difíciles. | Lucas 24,13-35 respalda la imagen de Cristo que acompaña; la aplicación no promete ausencia de dificultades. |
+| 3 | La hospitalidad | Reconocer a Cristo en quien llega | Migrantes, desplazados y familias separadas. | Mateo 25,35-40 ofrece relación directa entre acogida al forastero y servicio a Cristo. |
+| 4 | La libertad y la dignidad | No perder la esperanza en la prueba | Personas privadas de libertad, sus familias y quienes buscan justicia. | Lucas 4,16-21 es pertinente; se evita idealizar la privación de libertad y se mantiene la dignidad humana. |
+| 5 | El cuidado de los enfermos | Acompañar el sufrimiento | Enfermos, cuidadores y personal sanitario. | Marcos 1,29-34 corresponde a la cercanía de Jesús con los enfermos; se evita prometer curación automática. |
+| 6 | El sustento y el trabajo | Confiar y trabajar con dignidad | Trabajadores, mineros, jornaleros y personas sin empleo. | Mateo 6,25-34 respalda confianza en la providencia; la reflexión aclara que confiar no reemplaza el trabajo ni la responsabilidad. |
+| 7 | La familia que espera | Sostener los vínculos del amor | Familias separadas por distancia, migración, conflictos o enfermedad. | Lucas 15,20-24 es adecuado para la misericordia y el reencuentro; la aplicación familiar es pastoral. |
+| 8 | La caridad que se hace servicio | Ser ayuda para el prójimo | Servidores de peregrinos, pobres, migrantes, enfermos y vulnerables. | Lucas 10,30-37 conecta directamente compasión y acción concreta. |
+| 9 | Seguir a Jesús por el camino del Evangelio | Continuar el camino con fe | Perseverancia en la fe y quienes necesitan esperanza. | Juan 14,1-6 es un cierre cristológico claro; la imagen de peregrino queda subordinada al seguimiento de Cristo. |
+
+**Hallazgo:** estructura diaria completa y coherente, con nueve pasajes bíblicos individualizados, intenciones y acciones relacionadas, y autoría original declarada. La principal tarea pendiente es completar la verificación bibliográfica de la cronología concreta de la imagen y del desarrollo de la devoción en Plateros, con páginas específicas del INAH y contraste con el estudio académico. Revisar también si la fecha del 25 de diciembre es una celebración local documentada o una fecha devocional tradicional más amplia; no elevarla a rango litúrgico. Estado operativo: **Pendiente de auditoría editorial y bibliográfica**.
+
+Fuentes citadas en la ficha: [INAH, Santuario de Plateros](https://lugares.inah.gob.mx/es/node/4649); [Anna María Fernández Poncela, “El santo Niño de Atocha: origen, función y actualidad”, Cuicuilco / INAH](https://revistas.inah.gob.mx/index.php/cuicuilco/article/view/386); [Catecismo de la Iglesia Católica, misterios de la infancia y vida oculta de Jesús](https://www.vatican.va/archive/catechism_sp/p122a3p3_sp.html).
+
+**Nota de cómputo:** esta revisión complementaria no altera el balance de la auditoría estándar: **104/119 novenas y 936/1.071 jornadas**, con 15 novenas estándar pendientes. Santo Niño de Atocha queda registrado como ficha adicional fuera del denominador; no se modificó su JSON ni el contenido visible de la PWA.
