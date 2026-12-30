@@ -274,3 +274,17 @@ Santa Gemma: se sustituyó la selección exclusivamente bíblica por dos fragmen
 Auditoría retrospectiva: Santa Faustina también requiere revisión prioritaria: nueve citas bíblicas pese a contar con el *Diario* y citas directas del mismo recogidas en la biografía oficial del Vaticano (nn. 1107, 1242, 1588, 1693). Santa Catalina requiere cotejo complementario: usa una cita del *Diálogo*, pero el corpus de *Diálogo*, *Epistolario* y oraciones parece infrautilizado. San Antonio, Agustín, Benito, Francisco, Ignacio, Juan Bosco y Teresa del Niño Jesús ya incluyen escritos propios. San José, Eduviges y Filomena no tienen corpus personal comparable. Continuar el barrido de los 28 casos para descartar otros.
 
 Regla permanente: priorizar escritos auténticos y pertinentes del santo/beato, con localización precisa; usar la Biblia cuando no haya fragmento propio pertinente. Derechos de traducción se verifican tras aprobación editorial. No se modificó JSON ni código.
+
+
+
+## Revisión correctiva — Faustina, Catalina y Gemma (30-12-2026)
+
+**Santa Faustina:** 9/9 jornadas revisadas. Se integraron cuatro fragmentos de su Diario (nn. 1242, 1107, 1588 y 1693) y se conservaron citas bíblicas en las jornadas restantes cuando no era pertinente forzar otro fragmento. Se diferencia la voz de Faustina de las palabras que ella registra como atribuidas a Jesús. Los cuatro fragmentos del perfil oficial del Vaticano suman 20 palabras; edición castellana del Diario (Padres Marianos, 4.ª ed., 2001) y derechos de reproducción digital pendientes de verificación final.
+
+**Santa Catalina:** 9/9 jornadas revisadas. Se integraron nueve fragmentos del *Diálogo de la Divina Providencia*, con localización por capítulo/tratado. Fuente de consulta: traducción castellana de 1797, facsímil digital. Se registra que el *Diálogo* es dictado por Catalina en forma de conversación espiritual, no transcripción histórica literal.
+
+**Santa Gemma:** se rectifica CSV: D1 «Todas mis aspiraciones, todos mis afectos han de ser vuestros» (Autobiografía, propósitos para el año nuevo de 1896); D5 «Visitaré a menudo a Jesús Sacramentado, en especial cuando esté afligida» (propósitos de Primera Comunión, punto 2). Transcripción web castellana; edición/traductor y derechos pendientes.
+
+**Cotejo transversal 252 jornadas:** cinco coincidencias literales corregidas: San Martín D2/San Judas D6 (Gál 5,13 → Mc 10,45); San Martín D4/San Pier Giorgio D4 (Lc 16,10 → Pr 16,3); San Martín D8/San Carlo D3 (1 Tes 5,17 → Mt 6,6); San José Gregorio D9/Santa Faustina D5 (2 Co 5,17 → Is 43,19); Santa Eduviges D4/Santa Faustina D7 (Mt 5,7 → Lc 10,37). Tras la corrección, cotejo literal automatizado sin duplicados exactos. No sustituye cotejo semántico.
+
+No se modificaron JSON, servicios ni main. Estados PROPUESTA_PREPARADA, no aprobados. La verificación jurídica final se hará cuando todos los textos estén aprobados.
