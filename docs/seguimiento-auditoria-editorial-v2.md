@@ -645,4 +645,4 @@ El cotejo literal de las nueve referencias frente a las 475 citas textuales regi
 
 Conteo CSV verificado: 54/119 novenas preparadas (486/1.071 jornadas; 45,38 %), cero aprobaciones editoriales definitivas. Restan 65 novenas / 585 jornadas. Última preparada: Santa Lucía de Siracusa (santa-lucia-de-siracusa). Siguiente según el orden vigente de data/novenas.json: Santa Cecilia (santa-cecilia). PR #243 sigue abierto y en borrador; no fusionar sin autorización expresa.
 
-Identificadores del corte Santa Lucía: CSV SHA `19aa5246c0cda91a57eb0ed9a9bd6870919089c8`; commit CSV `e8c4be8570040d437d4b12305a25e77143cb5a7d`; ficha JSON sin cambios SHA `ebefc425855dc358b58e6e7d9ebb155b98db5fa5`; PR #243 head final tras actualizar los documentos de continuidad/seguimiento: `3ea37200c06b8b70aff5441c74c89aa6db24096b`.
+Identificadores del corte Santa Lucía: CSV SHA `19aa5246c0cda91a57eb0ed9a9bd6870919089c8`; commit CSV `e8c4be8570040d437d4b12305a25e77143cb5a7d`; ficha JSON sin cambios SHA `ebefc425855dc358b58e6e7d9ebb155b98db5fa5`; PR #243 continúa abierto y en borrador; consultar su head vigente directamente en GitHub, pues cada actualización documental genera un nuevo commit.
