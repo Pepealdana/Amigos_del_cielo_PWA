@@ -233,3 +233,12 @@ Se completaron 9/9 propuestas conservando las ocho intenciones originales; la oc
 Confirmación expresa del usuario: **121 novenas totales**, con **2 excepciones no editables** (Navidad y Divina Misericordia), por tanto **119 novenas auditables y 1.071 jornadas**. La nota previa que mencionaba 120 registros por una lectura de `data/novenas.json` era un error de interpretación y queda anulada. El denominador oficial no se infiere del conteo de ese archivo; se mantiene el universo confirmado de 119 estándar.
 
 Conteo CSV tras Santa Catalina: **24/119 novenas preparadas (216/1.071 jornadas; 20.17 %)**, cero aprobaciones. Bloque 7: 1/4. Siguiente novena según el orden de catálogo: Santa Eduviges de Silesia.
+
+
+## Santa Eduviges de Silesia — propuestas preparadas (30-12-2026)
+
+Se completaron 9/9 propuestas, conservando las ocho intenciones originales; la octava se reutiliza como intención personal de cierre del día noveno. No se conocen escritos propios de Eduviges que permitan citarla directamente; las nueve citas son bíblicas RVR1909, claramente identificadas. Se consultó la homilía de Juan Pablo II del 5-06-1979, que confirma los principales hitos biográficos, y la biografía litúrgica de Vatican News. Cotejo transversal frente a 216 jornadas: sin duplicados literales exactos. No se modificaron JSON, servicios ni `main`.
+
+Universo oficial confirmado: 121 novenas totales; 2 excepciones no editables (Navidad y Divina Misericordia); 119 auditables = 1.071 jornadas. El dato de 120 fue una lectura errónea del catálogo y queda anulado.
+
+Conteo CSV: 25/119 novenas preparadas (225/1.071 jornadas; 21.01 %), cero aprobaciones. Bloque 7: 2/4. Siguiente novena en el orden del catálogo: Santa Faustina Kowalska.
