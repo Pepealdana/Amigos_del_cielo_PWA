@@ -169,3 +169,12 @@ Conteo verificado tras la limpieza: **21/119 novenas preparadas (189/1.071 jorna
 Se completaron 9/9 propuestas en el CSV con estado `PROPUESTA_PREPARADA`, respetando las nueve intenciones originales. Se priorizaron *Libro de la vida*, *Camino de perfección*, *Las moradas*, *Fundaciones* y el poema «Nada te turbe», consultados en la edición digital de Cervantes Virtual basada en Madrid, 1851. Cotejo transversal frente a 189 jornadas: sin duplicados literales exactos. Se anotó proximidad de fuente entre días 1 y 5 (mismo capítulo, fragmentos distintos) y días 8 y 9 (mismo poema, versos distintos). La frase «la obediencia da fuerzas» del día 6 queda pendiente de localización exacta en *Fundaciones*; el poema requiere verificar atribución y variantes en edición crítica. No se modificaron JSON, servicios ni `main`.
 
 **Conteo CSV verificado:** 22/119 novenas preparadas (198/1.071 jornadas; 18,49 %), cero aprobaciones editoriales v2. Bloque 6: 3/4. Siguiente según `data/novenas.json`: Santa Teresita de Lisieux.
+
+
+### Santa Teresita de Lisieux y cierre transversal del bloque 6 — 30-12-2026
+
+Se prepararon 9/9 jornadas, respetando las nueve intenciones originales. Fuentes: Manuscritos A, B y C, carta 197, carta 244, *Novissima verba*, *Divini Amoris Scientia*, Carmel en France y Santuario de Alençon. Se distingue la cita bíblica de Mc 3,13 leída por Teresa, las citas propias y las expresiones del documento pontificio. La frase del día 4 es síntesis editorial y no debe publicarse como cita literal. Traducciones y localizaciones exactas pendientes de cotejo con edición crítica/facsímil y revisión de derechos.
+
+Cierre transversal del bloque 6 (Santa Rita, Santa Rosa, Santa Teresa de Ávila y Santa Teresita): 36 jornadas cotejadas; sin duplicados literales exactos dentro del bloque ni contra las 207 jornadas preparadas del registro. No se modificaron JSON, servicios ni main.
+
+**Avance absoluto verificado:** 23/119 novenas propuestas (207/1.071 jornadas; 19,33 %), cero aprobaciones. Bloque 6: 4/4. **Control pendiente:** `data/novenas.json` en main contiene 120 registros, aunque el alcance acordado sigue siendo 119 novenas estándar. Conciliar el registro extra antes de fijar el denominador definitivo del porcentaje. Siguiente: bloque 7, según orden del catálogo después de Santa Teresita.
