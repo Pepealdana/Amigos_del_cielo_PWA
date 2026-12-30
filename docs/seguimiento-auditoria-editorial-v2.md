@@ -411,3 +411,18 @@ No se detectaron duplicados literales normalizados internos ni frente a las 360 
 **Conteo CSV verificado:** 41/119 novenas con nueve jornadas preparadas (369/1.071 jornadas; 34,45 %), cero aprobaciones editoriales v2. Restan 78 novenas (702 jornadas). Siguiente entrada del catálogo: **Virgen de Lourdes**.
 
 **Criterio mariano ampliado:** junto a documentos pontificios y oficiales, buscar escritos, cartas, testimonios y fuentes primarias de santos y beatos vinculados a la advocación. Registrar siempre si la frase es autógrafa, un recuerdo biográfico, una cita transmitida por un tercero o palabras atribuidas a una aparición según un testigo. No confundir estas categorías.
+
+
+### Nuestra Señora de Lourdes — nueve jornadas preparadas (30-12-2026)
+
+Se prepararon nueve jornadas conservando los temas e intenciones originales. Se priorizaron testimonios de santa Bernardita (interrogatorios, vida religiosa en Nevers, carta al Papa citada por el Santuario y *Carnet de notes intimes*), palabras atribuidas a la Señora según el testimonio de Bernardita y dos documentos de san Juan Pablo II sobre Lourdes y la Jornada Mundial del Enfermo.
+
+Se distingue entre las frases propias de Bernardita y los relatos de palabras de la aparición. La frase «Yo soy la Inmaculada Concepción» se registra como testimonio de Bernardita de la decimosexta aparición del 25-03-1858; el dogma fue definido por Pío IX en 1854. Se documenta como contexto la Archicofradía de la Inmaculada Concepción en Lourdes y la participación histórica de Pío IX, León XIII y san Pío X, sin forzar citas no localizadas de esos pontífices.
+
+Cautelas: penitencia se interpreta como conversión, no autoflagelación; no romantizar enfermedad ni sufrimiento; no prometer curación física; respetar autonomía y atención sanitaria; no usar la esperanza escatológica para justificar violencia o desprotección. La frase de Bernardita sobre su carta al Papa carece de fecha y signatura en la fuente institucional, por lo que queda pendiente cotejo del original. El *Carnet de notes intimes* se cita mediante Juan Pablo II, pendiente de cotejar edición francesa.
+
+No se detectaron duplicados literales normalizados internos ni frente a las 369 propuestas anteriores. El análisis semántico transversal queda pendiente. Derechos de traducciones y ediciones modernas pendientes de revisión global. Las nueve filas están en `PROPUESTA_PREPARADA`, no aprobadas. No se modificaron JSON, servicios ni contenido visible de `main`.
+
+**Conteo CSV verificado:** 42/119 novenas con nueve jornadas preparadas (378/1.071 jornadas; 35,29 %), cero aprobaciones editoriales v2. Restan 77 novenas (693 jornadas). Siguiente entrada del catálogo: **Santo Domingo Savio**.
+
+**Criterio mariano ampliado:** además de documentos pontificios y fuentes oficiales, investigar escritos y testimonios de santos vinculados a la advocación, con especial atención a fuentes primarias. Separar citas autógrafas, testimonios biográficos y palabras atribuidas a apariciones. No forzar citas de santos que no tengan vínculo documental específico.
