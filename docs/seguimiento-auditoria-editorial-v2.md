@@ -241,3 +241,14 @@ El cotejo literal contra las 252 jornadas previamente preparadas no detectó dup
 No se modificaron JSON, servicios ni contenido visible de `main`. Las nueve filas quedan en `PROPUESTA_PREPARADA`, no aprobadas.
 
 **Avance CSV verificado:** 29/119 novenas preparadas (261/1.071 jornadas; **24,37 %**), cero aprobaciones editoriales v2. Restan 90 novenas (810 jornadas) por preparar. Próxima novena según el orden de `data/novenas.json`: **Santa Margarita María de Alacoque**.
+
+
+### Actualización de avance — Santa Margarita María de Alacoque (30-12-2026)
+
+Se cotejó `data/santa-margarita-maria-alacoque.json`: la novena contiene 9/9 jornadas estructuralmente completas, pero no asignaba lecturas/citas diarias de sus escritos. La matriz v2 tenía nueve filas vacías; se diligenciaron todas con nueve fragmentos de la voz propia de Margarita, tomados de la Memoria autobiográfica, resoluciones y ejercicios espirituales. Se evitó atribuirle las palabras que el relato presenta como locuciones de Jesucristo.
+
+Se verificaron localizaciones en la edición digital de *Vida y Obras completas*: pp. 4, 131, 136, 137, 170 y 171. La página exacta del día 9 debe confirmarse en ejemplar impreso. El catálogo bibliográfico registra una edición de la *Autobiografía* de 1890, traducción de Ángel Sánchez Teruel. No se presume que la traducción ni la edición digital consultada estén libres de derechos: la reproducción en la PWA queda pendiente de verificación jurídica/editorial. Los días 6 y 7 comparten bloque de resoluciones y requieren un último control de redundancia semántica.
+
+No se modificaron JSON, servicios ni contenido visible de `main`. Las nueve filas quedan en `PROPUESTA_PREPARADA`, no aprobadas.
+
+**Avance CSV verificado:** 30/119 novenas preparadas (270/1.071 jornadas; **25,21 %**), cero aprobaciones editoriales v2. Restan 89 novenas (801 jornadas) por preparar. Próxima novena: **Santo Tomás de Aquino**, según el orden de `data/novenas.json`.
