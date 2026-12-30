@@ -650,3 +650,9 @@ Identificadores del corte Santiago: CSV SHA `9dcac47d0963d75d7fe25b709137895759d
 El barrido del CSV detectó **310 registros** cuya edición, localización o URL identifica Reina-Valera, distribuidos en **43 novenas**. Todos fueron marcados CORRECCION_BIBLICA_PENDIENTE y con decisión de no aprobación, para impedir que se interpreten como citas listas para publicar. Esta marca es una cuarentena editorial, **no una corrección textual**.
 
 Además, hay citas bíblicas con traducción/edición sin identificar o pendiente de cotejo; deben pasar por la misma verificación antes de aprobarse. No se avanzará a nuevas novenas hasta completar el cotejo y la sustitución del corpus bíblico afectado.
+
+## Inicio de sustitución de citas bíblicas — 30-12-2026
+
+Se inicia la corrección por lotes, manteniendo suspendido el avance a San José Sánchez del Río. Primera sustitución realizada en San José, día 1, Mt 1,19: el fragmento Reina-Valera se reemplazó por el texto cotejado en Biblia Latinoamericana (traducción de Bernardo Hurault). Estado: `TEXTO_SUSTITUIDO_DERECHOS_PENDIENTES`; no se considera aprobado para publicación hasta confirmar edición exacta y permiso/condiciones de reproducción digital. Fuente de cotejo: https://www.biblialatinoamericana.com/versiculo/47/1/19. La editorial Verbo Divino confirma que Bernardo Hurault es el traductor de Biblia Latinoamérica y describe su traducción desde los textos originales. La primera sustitución es un piloto del procedimiento, no una aprobación global ni una corrección completa de la novena.
+
+Siguiente paso: continuar con las tres citas bíblicas restantes de San José (Mt 1,24; Mt 2,14; Lc 2,52), una por una, con el mismo protocolo y sin alterar reflexiones salvo que el nuevo texto lo exija.
