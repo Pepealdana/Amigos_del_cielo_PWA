@@ -1093,3 +1093,37 @@ Se cotejaron las nueve propuestas frente a las 207 jornadas preparadas anteriore
 El universo correcto es **121 novenas totales**, de las cuales **2 son excepciones no editables** (Navidad y Divina Misericordia), por lo que el universo auditable es **119 novenas estándar = 1.071 jornadas**. La nota anterior que infería 120 registros a partir de una lectura de `data/novenas.json` fue errónea y queda anulada. No usar el conteo de ese archivo para redefinir el alcance acordado.
 
 Avance CSV comprobado tras Santa Catalina: **24/119 novenas preparadas (216/1.071 jornadas; 20.17 %)**, cero aprobaciones. Bloque 7: 1/4.
+
+
+## Santa Eduviges de Silesia — nueve propuestas preparadas (30 de diciembre de 2026)
+
+Se completaron nueve propuestas respetando las ocho intenciones originales; la octava se utiliza nuevamente como intención personal de cierre del día noveno, sin inventar una intención distinta. No se conocen escritos propios de Eduviges que permitan citarla directamente. Por ello, las nueve citas son bíblicas de Reina-Valera 1909, identificadas como tales. Las reflexiones se apoyan en su trayectoria como esposa, madre, duquesa, viuda y mujer vinculada a la abadía de Trzebnica, sin reducir su vida a una sola etapa.
+
+| Día | Tema | Cita | Localización |
+|---:|---|---|---|
+| 1 | Una vida recibida como llamada | Deuteronomio 10,18 | RVR1909 |
+| 2 | La fe en la familia | Salmo 82,3 | RVR1909 |
+| 3 | La caridad que se hace obra | Santiago 2,15 | RVR1909 (leer con 2,16) |
+| 4 | Cuando llega la pérdida | Mateo 5,7 | RVR1909 |
+| 5 | La reconciliación | Colosenses 3,13 | RVR1909 |
+| 6 | Entregar la vida después de una pérdida | Miqueas 6,8 | RVR1909 |
+| 7 | La oración sostenida | Lucas 6,36 | RVR1909 |
+| 8 | Servir desde la responsabilidad | Proverbios 31,20 | RVR1909 |
+| 9 | Una vida entregada a Dios | Salmo 146,9 | RVR1909 |
+
+### Cotejo transversal
+
+Se compararon las nueve propuestas con las 216 jornadas preparadas anteriormente. No se encontraron duplicados literales exactos en las citas seleccionadas. Se escogieron pasajes bíblicos que no figuraban previamente en el registro. Los temas de caridad, familia, duelo, oración y reconciliación coinciden con otras novenas por ser temas cristianos compartidos, pero se contextualizan con episodios propios de Eduviges.
+
+### Fuentes y fidelidad histórica
+
+- Juan Pablo II, homilía a los peregrinos de Baja Silesia y Silesia, 5-06-1979: https://www.vatican.va/content/john-paul-ii/es/homilies/1979/documents/hf_jp-ii_hom_19790605_polonia-jasna-gora-slesia.html. Confirma su origen bávaro, matrimonio con Enrique el Barbudo, muerte de su hijo Enrique el Pío en Legnica, viudez, ingreso en la abadía de Trzebnica, muerte en 1243 y canonización en 1267; también destaca su papel como figura de reconciliación entre pueblos.
+- Vatican News, biografía litúrgica: https://www.vaticannews.va/es/santos/10/16/s--eduviges--duquesa-de-polonia--religiosa.html.
+- No se atribuyen a Eduviges las citas bíblicas. No se conocen escritos propios suyos que permitan fundamentar citas directas.
+- La biografía distingue los hechos confirmados por la homilía pontificia de las tradiciones devocionales más amplias.
+- No se modificaron JSON, servicios ni contenido visible de `main`.
+- Las nueve filas del CSV están en `PROPUESTA_PREPARADA`, pendientes de aprobación.
+
+**Universo oficial:** 121 novenas totales, 2 excepciones no editables (Navidad y Divina Misericordia), 119 novenas estándar auditables = 1.071 jornadas. El dato previo de 120 fue un error de interpretación del catálogo y queda anulado.
+
+Avance CSV: **25/119 novenas preparadas (225/1.071 jornadas; 21.01 %)**, cero aprobaciones. Bloque 7: 2/4.
