@@ -178,3 +178,10 @@ Se prepararon 9/9 jornadas, respetando las nueve intenciones originales. Fuentes
 Cierre transversal del bloque 6 (Santa Rita, Santa Rosa, Santa Teresa de Ávila y Santa Teresita): 36 jornadas cotejadas; sin duplicados literales exactos dentro del bloque ni contra las 207 jornadas preparadas del registro. No se modificaron JSON, servicios ni main.
 
 **Avance absoluto verificado:** 23/119 novenas propuestas (207/1.071 jornadas; 19,33 %), cero aprobaciones. Bloque 6: 4/4. **Control pendiente:** `data/novenas.json` en main contiene 120 registros, aunque el alcance acordado sigue siendo 119 novenas estándar. Conciliar el registro extra antes de fijar el denominador definitivo del porcentaje. Siguiente: bloque 7, según orden del catálogo después de Santa Teresita.
+
+
+### Actualización de avance — Santa Catalina de Siena y corrección del universo
+
+9/9 propuestas preparadas, conservando las ocho intenciones originales; la octava se reutiliza como intención de cierre del día noveno. Fuentes: *Diálogo de la Divina Providencia*, *Epistolario*, audiencia general de Benedicto XVI (24-11-2010) y carta 206 a Gregorio XI. La traducción española del fragmento del *Diálogo* en el día 4 queda pendiente de identificar edición/traductor y verificar derechos. Las demás citas son bíblicas RVR1909. Cotejo transversal frente a 207 jornadas: sin duplicados literales exactos. No se modificaron JSON, servicios ni main.
+
+**Universo corregido por confirmación del usuario:** 121 novenas totales; 2 excepciones no editables (Navidad y Divina Misericordia); 119 novenas estándar auditables = 1.071 jornadas. La nota previa de 120 registros se anula: fue una lectura equivocada de `data/novenas.json` y no redefine el universo. Conteo CSV: 24/119 (216/1.071; 20.17 %), cero aprobaciones. Bloque 7: 1/4. Siguiente: Santa Eduviges de Silesia.
