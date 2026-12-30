@@ -619,3 +619,48 @@ Se utilizaron además pasajes bíblicos de RVR1909, atribuidos a sus autores o a
 - Las nueve filas del CSV están en `PROPUESTA_PREPARADA`, no aprobadas.
 
 **Fuentes consultadas:** [Juan Pablo II, mensaje a los Camilos, 15-05-2000](https://www.vatican.va/content/john-paul-ii/es/speeches/2000/apr-jun/documents/hf_jp-ii_spe_20000515_camilliani.html); [Juan Pablo II, visita al hospital San Giacomo, 21-12-1980](https://www.vatican.va/content/john-paul-ii/es/speeches/1980/december/documents/hf_jp-ii_spe_19801221_ospedale-sangiacomo.html); [Juan Pablo II, Ángelus 14-07-2002](https://www.vatican.va/content/john-paul-ii/es/angelus/2002/documents/hf_jp-ii_ang_20020714.html); [Estudio sobre las fuentes históricas de Camilo y las Reglas de 1584](https://www.claretianum.eu/tesi/German_Sanchez.pdf#page=81).
+
+
+## San Carlo Acutis — nueve propuestas preparadas (30 de diciembre de 2026)
+
+Se completaron nueve jornadas conservando los temas e intenciones originales: comienzos y vida familiar, Eucaristía, oración, informática y uso responsable de la tecnología, evangelización, caridad, conversión cotidiana, enfermedad y esperanza, y santidad juvenil.
+
+### Fuentes y selección
+
+Se priorizaron tres fuentes eclesiales:
+- Dicasterio para las Causas de los Santos, biografía oficial de Carlo Acutis. Documenta su primera Comunión, participación frecuente en la Misa, uso de informática para proyectos parroquiales y exposición de milagros eucarísticos, catequesis y ayuda a personas pobres.
+- León XIV, homilía de canonización del 7-09-2025. Resume la integración de oración, deporte, estudio y caridad, y cita expresiones atribuidas a Carlo.
+- Francisco, Mensaje para la XXXIX Jornada Mundial de la Juventud 2024. Reproduce la conocida expresión de Carlo sobre la Eucaristía como autopista hacia el cielo.
+
+Se seleccionaron dos citas breves atribuidas a Carlo y transmitidas por documentos pontificios. El resto son pasajes bíblicos, atribuidos a sus autores o a Jesús, nunca a Carlo. Se evitó usar 1 Jn 3,18 porque ya estaba registrado en San Pedro Claver, y Sal 41,1 porque ya aparecía en San Camilo. Para la jornada de caridad se eligió Dt 15,11; su literalidad exacta en RVR1909 debe cotejarse antes de aprobar.
+
+| Día | Fuente | Localización |
+|---:|---|---|
+| 1 | Carlo Acutis, citado por León XIV | Homilía de canonización, 7-09-2025 |
+| 2 | Carlo Acutis, citado por Francisco | Mensaje para la XXXIX JMJ, 2024 |
+| 3 | Primera carta a los Tesalonicenses | 1 Tes 5,17; RVR1909 |
+| 4 | Carta a los Colosenses | Col 3,23; RVR1909 |
+| 5 | Evangelio según san Mateo | Mt 5,16; RVR1909 |
+| 6 | Deuteronomio | Dt 15,11; RVR1909 |
+| 7 | Carta a los Romanos | Rom 12,2; RVR1909 |
+| 8 | Segunda carta a los Corintios | 2 Cor 4,16; RVR1909 |
+| 9 | Primera carta a Timoteo | 1 Tim 4,12; RVR1909 |
+
+### Cotejo transversal y observaciones
+
+- Se cotejaron las nueve citas contra las 108 jornadas anteriores. No se detectaron duplicados literales.
+- Se excluyeron 1 Jn 3,18 y Sal 41,1 por estar ya utilizados en propuestas previas.
+- Se evita inventar una conversión dramática: las fuentes describen en Carlo un crecimiento sostenido en la fe desde la infancia.
+- La tecnología se presenta como herramienta para el servicio, la comunicación y la catequesis, no como sustituto de la vida comunitaria, los sacramentos o las relaciones personales.
+- La enfermedad se trata sin romantizar el sufrimiento ni insinuar que la fe reemplaza la atención sanitaria.
+- No se afirma un patronazgo universal formal no documentado.
+
+### Pendientes editoriales y de derechos
+
+- Cotejar las citas bíblicas con un ejemplar fiable de Reina-Valera 1909, especialmente Dt 15,11, y confirmar la puntuación y ortografía exactas.
+- Las traducciones castellanas modernas de la homilía de León XIV y del mensaje de Francisco requieren revisión de derechos antes de su reproducción en la aplicación. La atribución de las frases a Carlo está documentada por esos textos oficiales, pero no equivale a tener autorización automática de reproducción.
+- Las citas breves de Carlo se han limitado para no exceder el uso textual razonable; en fase final se valorará si basta con paráfrasis atribuidas.
+- No modificar `data/san-carlo-acutis.json`, `data/escritos.json`, servicios ni contenido visible de `main`.
+- Las nueve filas del CSV están en `PROPUESTA_PREPARADA`, no aprobadas.
+
+**Fuentes:** [Dicasterio para las Causas de los Santos — Carlo Acutis](https://www.causesanti.va/it/santi-e-beati/carlo-acutis.html); [León XIV — Homilía de canonización, 7-09-2025](https://www.vatican.va/content/leo-xiv/es/homilies/2025/documents/20250907-omelia-frassati-acutis.html); [Francisco — Mensaje para la XXXIX Jornada Mundial de la Juventud, 2024](https://www.vatican.va/content/francesco/es/messages/youth/documents/papa-francesco_20240829_messaggio-giovani_2024.html).
