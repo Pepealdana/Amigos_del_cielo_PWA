@@ -880,3 +880,44 @@ La novena distingue la evidencia bíblica de las tradiciones posteriores sobre s
 - Las nueve filas del CSV están en `PROPUESTA_PREPARADA`, no aprobadas.
 
 **Fuente principal:** [Benedicto XVI, audiencia general sobre Simón el Cananeo y Judas Tadeo, 11-10-2006](https://www.vatican.va/content/benedict-xvi/es/audiences/2006/documents/hf_ben-xvi_aud_20061011.html).
+
+
+## San Pier Giorgio Frassati — nueve propuestas preparadas (30 de diciembre de 2026)
+
+Se completaron nueve jornadas conservando temas e intenciones originales: fe cotidiana, Eucaristía, caridad, estudio y trabajo, amistad, compromiso social, montaña y alegría, enfermedad y esperanza, y orientación hacia Dios.
+
+### Fuentes y selección
+
+La fuente documental principal es el expediente biográfico y el decreto del Dicasterio para las Causas de los Santos, junto con el librito oficial de canonización de 7-09-2025 y la homilía de León XIV. Se consultó además el portal oficial de la causa de canonización, que conserva biografía y documentos. Estos recursos confirman su vida eucarística, su pertenencia a las Conferencias de San Vicente de Paúl, sus estudios de Ingeniería de Minas, su actividad en asociaciones católicas, su amistad y su afición al alpinismo. La frase «Hacia lo alto» aparece documentada como inscripción en una fotografía de una de sus últimas ascensiones y fue retomada por León XIV.
+
+| Día | Tema | Fuente | Localización |
+|---:|---|---|---|
+| 1 | Una fe que crece en lo cotidiano | Colosenses | Col 3,23; RVR1909 |
+| 2 | La Eucaristía como centro | Juan | Jn 6,35; RVR1909 |
+| 3 | La caridad concreta | 1 Juan | 1 Jn 4,11; RVR1909 |
+| 4 | Responsabilidad y estudio | Lucas | Lc 16,10; RVR1909 |
+| 5 | Amistad y fraternidad | Proverbios | Prov 17,17; RVR1909 |
+| 6 | Fe comprometida en la sociedad | Hebreos | Heb 12,14; RVR1909 |
+| 7 | La montaña y la alegría | Filipenses | Flp 4,4; RVR1909 |
+| 8 | Enfermedad y entrega | Salmos | Sal 46,1; RVR1909 |
+| 9 | Vivir orientados hacia Dios | Juan | Jn 14,4; RVR1909 |
+
+### Cotejo transversal y fidelidad
+
+- Se cotejaron las nueve citas frente a las 162 jornadas anteriores; no se detectaron duplicados literales. Se descartó 1 Jn 3,18 porque ya estaba utilizado y se sustituyó por 1 Jn 4,11.
+- No se presenta la vida de Frassati como conversión súbita de un pecado concreto: la documentación muestra una maduración progresiva de la fe.
+- La ayuda a pobres y enfermos se vincula con su pertenencia a las Conferencias de San Vicente y con las fuentes del proceso de canonización.
+- Su compromiso social se sitúa en la Italia de posguerra y del fascismo, sin reducir su testimonio a una etiqueta política.
+- «Hacia lo alto» se identifica como inscripción documentada en una fotografía, no como lema inventado ni como una cita bíblica.
+- La enfermedad y la muerte no se romantizan ni se convierten en invitación a buscar sufrimiento; se destaca la compañía y la esperanza.
+- No se inventan citas textuales del santo. Las propuestas diarias utilizan citas bíblicas con atribución correcta.
+
+### Pendientes editoriales y de derechos
+
+- Cotejar literalmente los nueve pasajes con un ejemplar fiable de Reina-Valera 1909; confirmar ortografía, puntuación y delimitación exacta.
+- RVR1909 es una traducción histórica de dominio público; conservar identificación de versión en la PWA.
+- Si se incorporan fragmentos de cartas o documentos de Frassati en futuras revisiones, verificar transcripción, edición y derechos antes de reproducirlos. La disponibilidad en páginas de la causa no implica automáticamente licencia de reutilización.
+- No modificar `data/san-pier-giorgio-frassati.json`, `data/escritos.json`, servicios ni contenido visible de `main`.
+- Las nueve filas del CSV están en `PROPUESTA_PREPARADA`, no aprobadas.
+
+**Fuentes:** [Dicasterio para las Causas de los Santos, expediente de Pier Giorgio Frassati](https://www.causesanti.va/it/santi-e-beati/pier-giorgio-frassati.html); [Santa Sede, librito de canonización, 7-09-2025](https://www.vatican.va/news_services/liturgy/libretti/2025/20250907-libretto-canonizzazione.pdf); [León XIV, homilía de canonización](https://www.vatican.va/content/leo-xiv/es/homilies/2025/documents/20250907-omelia-frassati-acutis.html); [Comité de canonización, biografía](https://www.piergiorgiofrassati.net/conosci-pier-giorgio/biografia).
