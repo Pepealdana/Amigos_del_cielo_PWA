@@ -2109,3 +2109,55 @@ Las nueve propuestas se compararon mediante normalización literal frente a las 
 **Restricción de derechos relevante:** el archivo digital de los escritos de Niepokalanów indica que su versión web puede utilizarse solo para uso privado y prohíbe reproducir, copiar o duplicar sin autorización del editor. Por tanto, aunque los documentos históricos sean antiguos, no se debe copiar su transcripción web en la PWA sin autorización. Se requiere revisar titularidad de manuscritos, edición crítica, traducciones y obtener permiso o preparar una transcripción propia autorizada. Los fragmentos breves aquí anotados son material de cotejo, no una licencia de publicación.
 
 No se modificaron JSON, servicios ni contenido visible de `main`. Las nueve filas permanecen en `PROPUESTA_PREPARADA`, pendientes de aprobación editorial y de resolución de derechos.
+
+
+## Santa Mónica — 9 jornadas preparadas (30-12-2026)
+
+### Criterio de selección y autoría
+
+La fuente principal es san Agustín, *Confesiones*, especialmente los libros III y IX. Mónica no dejó un corpus de escritos personales conocido que permita atribuirle citas autógrafas. Las frases pronunciadas por ella se presentan como discurso directo **según el relato de su hijo**, no como documentos escritos por Mónica. Las descripciones y reflexiones de Agustín se atribuyen al propio autor. Se añade una referencia de Benedicto XVI para mostrar la recepción eclesial de su testimonio.
+
+### Propuestas de lectura — nueve jornadas
+
+| Día | Cita breve | Autoría / fuente | Localización |
+|---:|---|---|---|
+| 1 | «mi madre, tu fiel sierva, lloraba por mí ante ti más de lo que lloran las madres la muerte del cuerpo» | San Agustín | *Confesiones*, III, 11, §19; oración de Mónica por su hijo, narrada retrospectivamente |
+| 2 | «donde tú estás, allí también él» | Santa Mónica, según Agustín | *Confesiones*, III, 11, §20; respuesta de Mónica a la interpretación que Agustín hace de su sueño |
+| 3 | «que allí donde estéis os acordéis de mí ante el altar del Señor» | Santa Mónica, según Agustín | *Confesiones*, IX, 11, §27; última petición a sus hijos |
+| 4 | «Nada hay lejos para Dios; ni debo temer que ignore el lugar donde ha de resucitarme al fin del mundo» | Santa Mónica, según Agustín | *Confesiones*, IX, 11, §28; respuesta sobre morir lejos de su tierra |
+| 5 | «Una sola cosa había por la que deseaba detenerme un poco más en esta vida: verte cristiano católico antes de morir» | Santa Mónica, según Agustín | *Confesiones*, IX, 10, §26; conversación en Ostia |
+| 6 | «predicándote con su conducta» | San Agustín | *Confesiones*, IX, 9, §19; descripción del testimonio de Mónica en su matrimonio |
+| 7 | «Enterrad este cuerpo donde sea; no os preocupe su cuidado» | Santa Mónica, según Agustín | *Confesiones*, IX, 11, §27; palabras durante su última enfermedad |
+| 8 | «mi madre me había engendrado dos veces» | San Agustín, según la síntesis de Benedicto XVI | Ángelus de Benedicto XVI, 27-08-2006; referencia a la maternidad corporal y espiritual |
+| 9 | «buscábamos juntos, en presencia de la Verdad, cuál sería la vida eterna de los santos» | San Agustín | *Confesiones*, IX, 10, §23; diálogo espiritual de Ostia |
+
+### Fuentes principales
+
+- San Agustín, **Confesiones, libro III, capítulo XI**, texto castellano: https://eltestigofiel.org/index.php?idu=pa_19653
+- San Agustín, **Confesiones, libro IX, capítulos X–XI**, texto castellano: https://eltestigofiel.org/index.php?idu=pa_19659
+- San Agustín, **Confesiones, libro IX**, traducción inglesa histórica en New Advent, útil para cotejar el texto latino y la identificación del discurso directo: https://www.newadvent.org/fathers/110109.htm
+- Benedicto XVI, **Ángelus del 27 de agosto de 2006**, memoria de santa Mónica: https://www.vatican.va/content/benedict-xvi/es/angelus/2006/documents/hf_ben-xvi_ang_20060827.html
+- Benedicto XVI, **Ángelus del 30 de agosto de 2009**, Mónica como modelo y patrona de las madres cristianas: https://www.vatican.va/content/benedict-xvi/es/angelus/2009/documents/hf_ben-xvi_ang_20090830.html
+- Vatican News, **Santa Mónica, madre de san Agustín**, síntesis biográfica: https://www.vaticannews.va/es/santos/08/27/s--monica--madre-de-s--agustin--obispo.html
+- San Juan Pablo II, **Augustinum Hipponensem**, carta apostólica sobre san Agustín, 26-08-1986: https://www.vatican.va/content/john-paul-ii/es/apost_letters/1986/documents/hf_jp-ii_apl_26081986_augustinum-hipponensem.html
+
+### Cautelas de interpretación y contexto
+
+- Las *Confesiones* son una obra autobiográfica y teológica de Agustín, escrita años después de los hechos. No son un diario contemporáneo de Mónica. Sus palabras llegan mediadas por la memoria, selección y propósito espiritual de su hijo.
+- Los días 2, 3, 4, 5 y 7 son discursos directos que Agustín atribuye a Mónica; no se conservan como cartas ni escritos autógrafos.
+- El día 1 y el día 6 son descripciones de Agustín, no citas de Mónica.
+- El día 8 es una formulación de Agustín resumida por Benedicto XVI; no es una frase pronunciada por Mónica.
+- El sueño del día 2 no se presenta como profecía general ni como método para conocer el futuro. Agustín destaca la interpretación lúcida de su madre.
+- La perseverancia de Mónica no puede convertirse en exigencia de que una madre sea responsable de la conversión o las decisiones de sus hijos. La fe requiere libertad y un proceso personal.
+- El relato de la vida matrimonial de Mónica refleja las estructuras sociales de la Antigüedad tardía. No usarlo para justificar infidelidad, maltrato, violencia conyugal ni sumisión ante abusos.
+- La oración por un ser querido no garantiza un resultado concreto ni permite juzgar a quienes no viven la conversión que esperan sus familias.
+- La confianza ante la muerte no elimina el duelo ni desprecia los ritos funerarios, el cuerpo o la necesidad de acompañamiento.
+- La conversación de Ostia presenta a Mónica como interlocutora espiritual de Agustín, no solo como madre preocupada por su hijo.
+
+### Duplicados, traducciones y derechos
+
+Las nueve propuestas se compararon mediante normalización literal frente a las 405 propuestas anteriores y entre sí. No se detectaron duplicados literales. La revisión semántica transversal queda pendiente.
+
+*Confesiones* es una obra antigua, pero las traducciones españolas modernas, ediciones críticas y transcripciones digitales pueden tener derechos propios. La traducción consultada en sitios digitales no se debe asumir automáticamente de dominio público ni reutilizar sin identificar traductor, edición y licencia. Se requiere seleccionar una traducción española de dominio público comprobable o gestionar permiso para los fragmentos. Los documentos pontificios se citan brevemente con atribución y enlace oficial.
+
+No se modificaron JSON, servicios ni contenido visible de `main`. Las nueve filas permanecen en `PROPUESTA_PREPARADA`, pendientes de aprobación editorial y de resolución de derechos de traducción.
