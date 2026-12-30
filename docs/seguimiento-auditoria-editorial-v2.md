@@ -274,3 +274,14 @@ Se distingue «Manete in me», que procede de Jn 15,4, de las palabras propias d
 No se modificaron JSON, servicios ni contenido visible de `main`. Las nueve filas quedan en `PROPUESTA_PREPARADA`, no aprobadas.
 
 **Avance CSV verificado:** 32/119 novenas preparadas (288/1.071 jornadas; **26.89 %**), cero aprobaciones editoriales v2. Restan 87 novenas (783 jornadas) por preparar. La siguiente entrada del catálogo es Divina Misericordia, una de las dos excepciones excluidas del universo de 119 novenas estándar; se omite sin auditar ni modificar. La siguiente novena estándar es **${list[i+1]?.name}**.
+
+
+### Cotejo complementario — Beata Clara Fey y archivo de frases de COLSME (30-12-2026)
+
+Se localizó el conjunto de 21 frases dentro de `madreclara.html` del repositorio `Pepealdana/WEB_Responsive_School_SME`, no en un archivo separado. Dos imágenes espirituales tienen respaldo textual identificable en alemán en una reproducción secundaria que cita *Die «Übung» der Mutter Klara Fey*, Herder 1931: la comparación de los dos ojos y la de las dos manos. Se revisaron las traducciones de trabajo y se actualizaron las propuestas de los días 4 y 8 del CSV. La página impresa y el cotejo con ejemplar físico siguen pendientes.
+
+La meditación del 30-08-1846 publicada por COLSME se conserva como propuesta del día 1, pero se separa Mt 18,5 (cita bíblica) de la reflexión atribuida a Clara sobre los niños pobres. «Permaneced en mí» se identifica como Jn 15,4; «Miren, yo estoy con ustedes…» como Mt 28,20. «Todo por Jesús, por Jesús solo» queda clasificado como lema tradicional, no cita autógrafa verificada. Las restantes frases de la lista no tienen localización primaria suficiente y no se incorporan como citas literales.
+
+Las jornadas 4 y 8 usan fragmentos contiguos del mismo pasaje, con matices distintos (atención interior y unión entre oración/servicio); revisar redundancia semántica en la aprobación final. Se mantienen nueve filas `PROPUESTA_PREPARADA`, sin aprobación. No se modificaron JSON, servicios ni `main`. Los derechos de edición, traducción y digitalización quedan para la revisión global y no bloquean esta fase.
+
+**Avance sin cambios:** 32/119 novenas (288/1.071 jornadas; 26,89 %), cero aprobaciones. Se corrige la referencia de siguiente novena: tras omitir Divina Misericordia, corresponde **Espíritu Santo**.
