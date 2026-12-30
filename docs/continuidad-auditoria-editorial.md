@@ -83,3 +83,10 @@ Se creó `docs/seguimiento-auditoria-editorial-v2.md` como registro de avance. C
 Se completaron las nueve jornadas respetando los temas e intenciones de la ficha original. Se priorizaron escritos auténticos: *Testamento*, *Regla bulada*, *Admoniciones*, *Testamento de Siena*, *Cántico del Hermano Sol* y *Oración ante el Crucifijo de San Damián*, junto con Lc 12,34 para la jornada inicial. Las nueve filas del CSV v2 están en `PROPUESTA_PREPARADA`, no aprobadas. Se cotejaron las citas con las 36 propuestas del primer grupo y no se detectaron repeticiones literales. Las traducciones castellanas modernas requieren identificación de edición, traductor y licencia; la cita RVR1909 requiere cotejo literal final. No se modificaron JSON, servicios ni `main`.
 
 El registro de avance se actualizó a 5/119 novenas (45/1.071 jornadas; 4,20 %), con cero aprobaciones editoriales v2. San Francisco queda completado como primera novena del bloque 2. La siguiente es San Ignacio de Loyola.
+
+
+## San Ignacio de Loyola — propuestas preparadas (29 de diciembre de 2026)
+
+Se completaron las nueve jornadas conservando los temas e intenciones de la ficha original. Se priorizaron los *Ejercicios Espirituales* (números 1, 22, 23, 230, 233 y 235) y la *Autobiografía* (n.º 5 y el nombre «el peregrino»). Las nueve filas del CSV v2 están en `PROPUESTA_PREPARADA`, no aprobadas. El cotejo literal frente a las 45 propuestas previas no detectó repeticiones. Se registró que «En todo amar y servir» ya aparece en la ficha general y no debe duplicarse en la jornada 7. Traducciones, edición y licencia siguen pendientes de identificación. No se modificaron JSON, servicios ni `main`.
+
+El registro queda en 6/119 novenas (54/1.071 jornadas; 5,04 %), con cero aprobaciones editoriales v2. San Ignacio queda completado como segunda novena del bloque 2. La siguiente es San Juan Bautista.
