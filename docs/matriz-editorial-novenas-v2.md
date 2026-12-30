@@ -1727,7 +1727,7 @@ Se completaron las nueve filas vacías existentes. No se detectaron duplicados l
 
 ### Naturaleza de la devoción y criterio de atribución
 
-Nuestra Señora de Guadalupe es una advocación mariana, no una autora individual con escritos propios verificables. No se presentan como citas autógrafas suyas frases del Nican Mopohua ni formulaciones devocionales posteriores. Se prepararon nueve pasajes bíblicos conectados con los temas ya presentes en la ficha: Lc 1,38 (María en la Anunciación), Lc 1,48 (María en el Magníficat), Is 41,10 (oráculo transmitido por Isaías), Jn 2,5 (María en Caná), Jos 24,15 (Josué), Ef 2,14 (san Pablo, referido a Cristo), Hb 12,1 (autor anónimo de Hebreos), Mt 28,19 (Jesús en la misión a los discípulos) y Jn 19,27 (Jesús al discípulo amado). Se distingue quién habla y quién narra.
+Nuestra Señora de Guadalupe es una advocación mariana, no una autora individual con escritos propios verificables. No se presentan como citas autógrafas suyas frases del Nican Mopohua ni formulaciones devocionales posteriores. Se prepararon nueve pasajes bíblicos conectados con los temas ya presentes en la ficha: Lc 1,38 (María en la Anunciación), Lc 1,48 (María en el Magníficat), Is 41,10 (oráculo transmitido por Isaías), Jn 2,5 (María en Caná), Jos 24,15 (Josué), Ef 2,14 (san Pablo, referido a Cristo), Hb 12,1 (autor anónimo de Hebreos), 1 Pe 3,15 (exhortación epistolar atribuida a san Pedro) y Jn 19,27 (Jesús al discípulo amado). Se distingue quién habla y quién narra.
 
 Las nueve filas vacías preexistentes del CSV se diligenciaron conservando temas e intenciones. Las citas proceden de Reina-Valera 1909 (RV1909), edición histórica; se registran como citas bíblicas, no como palabras propias de María de Guadalupe. Al ser una traducción protestante, su uso queda identificado con precisión; no se incorporaron libros deuterocanónicos.
 
@@ -1752,7 +1752,7 @@ Fuentes académicas y de contexto:
 | 5 | «yo y mi casa serviremos á Jehová» | Josué | Jos 24,15 — RV1909 |
 | 6 | «él es nuestra paz» | San Pablo, referido a Cristo | Ef 2,14 — RV1909 |
 | 7 | «corramos con paciencia la carrera que nos es propuesta» | Autor anónimo de Hebreos | Hb 12,1 — RV1909 |
-| 8 | «id, y doctrinad á todos los Gentiles» | Jesús, según Mateo | Mt 28,19 — RV1909 |
+| 8 | «estad siempre aparejados para responder con mansedumbre y reverencia» | San Pedro, en la primera carta | 1 Pe 3,15 — RV1909 |
 | 9 | «He ahí tu madre» | Jesús, desde la cruz | Jn 19,27 — RV1909 |
 
 ### Cautelas de interpretación
