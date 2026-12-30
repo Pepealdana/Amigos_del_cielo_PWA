@@ -1326,3 +1326,50 @@ El cotejo literal de las 252 jornadas ya preparadas no detectó repetición exac
 - En el día 8 no se presenta la enfermedad o la discapacidad como virtud obligatoria ni se romantiza el sufrimiento.
 
 **Resultado:** 9/9 jornadas diligenciadas en el CSV, estado `PROPUESTA_PREPARADA`; cinco fragmentos de escritos propios y cuatro citas bíblicas. Ninguna propuesta está aprobada para publicación. No se modificaron JSON, servicios ni contenido visible de `main`.
+
+
+## Santa Margarita María de Alacoque — cotejo de las nueve jornadas (30 de diciembre de 2026)
+
+### Estado de la ficha publicada
+
+Se revisó `data/santa-margarita-maria-alacoque.json` en `main`. La ficha contiene nueve jornadas completas con tema, título, contexto biográfico, aprendizaje, virtud, reflexión, intención, oración y acción. Incluye referencias bíblicas y documentos eclesiales, pero no asignaba citas de los escritos de Margarita a las jornadas. No se modificó el JSON publicado.
+
+### Corpus propio y criterio de atribución
+
+Se identificó un corpus amplio: autobiografía, memorias, cartas, avisos a novicias, oraciones, cánticos y resoluciones de ejercicios espirituales. La edición consultada explica que los escritos fueron reunidos por las Salesas de Paray y que Mons. Gauthey preparó una edición crítica cotejada con autógrafos o copias autorizadas; también advierte que ediciones anteriores pudieron corregir expresiones originales. La traducción castellana se atribuye al P. Ángel Sánchez Teruel, S. I., y fue cotejada con el francés para la edición consultada.
+
+Fuentes:
+- Catálogo de la *Autobiografía* de 1890, traducción de Ángel Sánchez Teruel: https://www.euskariana.euskadi.eus/euskadibib/es/bib/2057557.do
+- Edición digital consultada de *Vida y Obras completas de Santa Margarita María de Alacoque*: https://www.noticiasdelcorazonanawin.com/libros/Vida%20y%20obras%20completas%20de%20Santa%20Margarita%20Maria%20de%20Alacoque.pdf
+- Memoria autobiográfica en transcripción web: https://corazondejesus.es/espiritualidad/vida-obras-santa-margarita-ma-alacoquexv/
+
+### Resultado del cotejo día por día
+
+Se diligenciaron las nueve filas que ya existían vacías en la matriz. Las nueve jornadas incorporan fragmentos de la voz propia de Margarita, procedentes de su prólogo/autobiografía, memoria autobiográfica y resoluciones de ejercicios espirituales. No se usaron como palabras propias de la santa las frases que el texto presenta como locuciones atribuidas a Jesucristo; estas se distinguen expresamente en las observaciones.
+
+| Día | Tema original | Fuente propuesta | Localización |
+|---:|---|---|---|
+| 1 | El amor de Cristo | Reflexión propia sobre el corazón y el amor divino | Prólogo, p. 4; atribución confirmada por el editor |
+| 2 | La Eucaristía y la oración | Memoria autobiográfica | p. 136 |
+| 3 | Confiar en medio de la prueba | Memoria autobiográfica | p. 136 |
+| 4 | La humildad y la obediencia | Puntos de oración propios | pp. 131–132 |
+| 5 | Amor y reparación | Memoria autobiográfica: respuesta personal de Margarita | p. 131 |
+| 6 | El perdón y la misericordia | Resoluciones de ejercicios espirituales | p. 171 |
+| 7 | La caridad concreta | Resoluciones de ejercicios espirituales | p. 171 |
+| 8 | Perseverar en la vida espiritual | Memoria autobiográfica | p. 137 |
+| 9 | Una vida centrada en Cristo | Ejercicios espirituales | p. 170; confirmar página impresa exacta |
+
+### Cautelas editoriales y doctrinales
+
+- En el día 1, el prólogo aclara expresamente que la frase es de Margarita «por su cuenta», distinguiéndola de las locuciones que el editor atribuye a Jesucristo.
+- En el día 5, se cita la respuesta narrada por Margarita, no la enseñanza interior que ella atribuye a Cristo. La distinción de voces es esencial.
+- En los días 6 y 7 se usan dos fragmentos distintos del mismo bloque de resoluciones. Debe revisarse la posible redundancia semántica entre ambas jornadas.
+- En el día 4, la obediencia debe presentarse desde la conciencia, la dignidad y el discernimiento; nunca como aceptación de abuso o vulneración.
+- En el día 6, la caridad no debe interpretarse como encubrir violencia o daños: puede exigir protección e intervención.
+- En el día 8, el deseo personal de silencio de Margarita no se convierte en norma universal ni en desvalorización de la vida comunitaria.
+
+### Derechos y edición
+
+El catálogo bibliográfico registra una *Autobiografía* publicada en Bilbao en 1890, traducida por Ángel Sánchez Teruel. La obra original y esa traducción histórica pueden tener un estatus distinto de las ediciones críticas y de las digitalizaciones posteriores. No se presume que el PDF consultado sea de dominio público ni que su disponibilidad autorice la reproducción en la PWA. Verificar la edición concreta, titularidad, plazo legal y derechos de reproducción digital antes de publicar las citas.
+
+**Resultado:** 9/9 jornadas diligenciadas en el CSV; nueve fragmentos de escritos propios. No se incorporaron citas bíblicas porque se encontraron escritos propios pertinentes para todos los temas. Todas las propuestas permanecen en `PROPUESTA_PREPARADA`, no aprobadas. No se modificaron JSON, servicios ni contenido visible de `main`.
