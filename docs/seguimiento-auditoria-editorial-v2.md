@@ -220,3 +220,13 @@ Universo: 121 totales, 2 excepciones, 119 auditables = 1.071 jornadas. Avance CS
 Se incorporan dos citas directas de la *Autobiografía* de Gemma: «Todas mis aspiraciones, todos mis afectos han de ser vuestros» (propósitos de 1896) y «Visitaré a menudo a Jesús Sacramentado, en especial cuando esté afligida» (propósitos de Primera Comunión, punto 2). Fuente castellana consultada: stgemmagalgani.com; derechos/edición/traductor para PWA pendientes. Se detecta segundo caso prioritario: Santa Faustina (nueve citas bíblicas pese a existir el *Diario*). Santa Catalina requiere revisión complementaria por posible subutilización del *Diálogo* y *Epistolario*. Otros casos ya usan escritos propios: Antonio, Agustín, Benito, Francisco, Ignacio, Juan Bosco y Teresa del Niño Jesús. San José, Eduviges y Filomena no tienen corpus propio comparable. Seguir barriendo los 28 casos.
 
 Regla permanente: priorizar escritos auténticos y pertinentes de santos/beatos, con localización precisa; Biblia cuando no haya texto propio pertinente. Derechos de traducción se verifican después de aprobación. Sin cambios a JSON/código.
+
+
+
+### Corrección de escritos propios y cotejo transversal — 30-12-2026
+
+- Santa Faustina: 9/9 revisadas; cuatro fragmentos de Diario nn. 1242, 1107, 1588, 1693 y cinco citas bíblicas pertinentes. Se distingue la voz de Faustina de las palabras que registra atribuidas a Jesús. Traducción castellana del Diario (Padres Marianos, 4.ª ed., 2001) y derechos digitales pendientes de verificación final.
+- Santa Catalina: 9/9 revisadas; nueve fragmentos de *Diálogo de la Divina Providencia*, traducción castellana de 1797 (facsímil digital), con localización por capítulos y tratados. Explicar el género de diálogo espiritual dictado, no transcripción literal.
+- Santa Gemma: CSV corregido con dos citas de su Autobiografía (propósitos de 1896 y propósitos de Primera Comunión). Edición/traductor castellanos y derechos pendientes.
+- Cotejo literal de 252 jornadas: cinco duplicados exactos corregidos: San Martín D2/San Judas D6; San Martín D4/San Pier Giorgio D4; San Martín D8/San Carlo D3; San José Gregorio D9/Santa Faustina D5; Santa Eduviges D4/Santa Faustina D7. Después de correcciones no hay duplicados literales exactos.
+- No se modificaron JSON, servicios ni main. Todas las filas continúan en estado PROPUESTA_PREPARADA, sin aprobaciones.
