@@ -1282,3 +1282,47 @@ La comparación literal normalizada de las 252 citas detectó cinco coincidencia
 Tras los cambios, el cotejo automatizado de las 252 jornadas no detecta duplicados literales exactos. Esto no sustituye el cotejo semántico, que sigue siendo editorial y contextual.
 
 **No se modificaron JSON, servicios ni contenido visible de main.** Las propuestas siguen en PROPUESTA_PREPARADA, no aprobadas. La revisión de traducciones y derechos se mantiene para la fase final posterior a la aprobación de todos los textos.
+
+
+## Santa Laura Montoya — cotejo de las nueve jornadas (30 de diciembre de 2026)
+
+### Estado de la ficha publicada
+
+Se inspeccionó `data/santa-laura-montoya.json` en `main`. La ficha contiene nueve jornadas numeradas 1–9, cada una con tema, relato de vida, aprendizaje, virtud, reflexión, intención, oración y acción. **Ninguna jornada contiene un campo de cita/lectura propia**; el apartado de recursos menciona la *Autobiografía*, pero no enlaza una lectura diaria. La ficha está publicada y no se modificó en esta fase.
+
+### Corpus propio identificado
+
+La investigación archivística de la Universidad de Antioquia confirma que Laura Montoya dejó un corpus amplio: autobiografía, correspondencia, prosa teológica, poesía, apuntes espirituales y textos misionológicos. Entre las obras identificadas están *Historia de las misericordias de Dios en un alma*, *Lampos de luz*, *Voces místicas de la naturaleza*, *Destellos del alma*, *Cartas misionales* y *Apuntes espirituales*. El Archivo de Santa Laura conserva alrededor de 28.000 páginas; el artículo académico describe más de dos mil cartas oficiales y el proceso de recuperación documental.
+
+Fuentes:
+- Archivo y corpus: https://revistas.udea.edu.co/index.php/RIB/article/view/340516
+- Autobiografía, edición de Nancy López Peña, Editorial Pontificia Universidad Javeriana, 2017: https://www.jstor.org/stable/j.ctv893hp1
+- *Voces místicas de la naturaleza*, segunda edición anotada, Universidad Católica de Oriente, 2023: https://repositorio.uco.edu.co/server/api/core/bitstreams/9095ae48-3c85-45b8-8335-8f3c7525fa4e/content
+
+### Resultado del cotejo día por día
+
+Se diligenciaron las nueve filas existentes en el CSV. Se proponen cinco fragmentos breves de la *Autobiografía* (días 1, 2, 3, 4 y 6) y cuatro pasajes bíblicos (días 5, 7, 8 y 9), porque no se deben forzar escritos propios donde la pertinencia o la localización no están suficientemente demostradas.
+
+| Día | Tema original | Fuente propuesta | Estado de localización |
+|---:|---|---|---|
+| 1 | Una infancia marcada por la fe | *Autobiografía*, p. 40 | Referencia de página corroborada en la presentación de la edición anotada; cotejar ejemplar |
+| 2 | La vocación de educadora | *Autobiografía*, apartado sobre el colegio y las discípulas, pp. 115–160 | Fragmento visible; página exacta pendiente |
+| 3 | El encuentro con Dios | *Autobiografía*, apertura «Reverendo padre», pp. 25–32 | Apartado y pasaje identificados |
+| 4 | Una llamada misionera | *Autobiografía*, apartado sobre Dabeiba, pp. 297–324 | Apartado identificado; página exacta pendiente |
+| 5 | La dignidad de cada persona | Gal 3,28 | Pasaje bíblico; no se atribuye a Laura |
+| 6 | La misión en Dabeiba | *Autobiografía*, recuerdos de San Miguel/Antadó, pp. 446–480 | Fragmento visible; página exacta pendiente |
+| 7 | La pedagogía del amor | Ef 2,10 | Pasaje bíblico; no se atribuye a Laura |
+| 8 | Perseverar en la enfermedad | 2 Co 4,16 | Pasaje bíblico; se evita romantizar la enfermedad |
+| 9 | Una vida entregada a Dios | Mt 28,19 | Pasaje bíblico; se contextualiza el mandato misionero desde el respeto a la dignidad y cultura de cada pueblo |
+
+El cotejo literal de las 252 jornadas ya preparadas no detectó repetición exacta en las nueve propuestas de Laura. La revisión semántica transversal queda pendiente.
+
+### Derechos y cautelas editoriales
+
+- La *Autobiografía* se consultó en la edición crítica de 2017 de la Editorial Pontificia Universidad Javeriana. No se presume que la consulta en JSTOR autorice su reproducción en la PWA. Verificar titularidad, plazo legal y permiso digital antes de publicar los fragmentos.
+- La segunda edición anotada de *Voces místicas de la naturaleza* (UCO, 2023) indica expresamente que la reproducción total o parcial requiere autorización escrita de la Congregación de Hermanas Lauritas y de la Universidad Católica de Oriente. Por eso se identifica como corpus pertinente, pero no se copian fragmentos de esa edición en estas propuestas.
+- Los días 2, 4 y 6 necesitan confirmar página exacta en un ejemplar de la *Autobiografía*. Todas las citas propias requieren revisión de derechos antes de implementación.
+- En el día 5 se evita presentar la evangelización histórica como justificación de imposición cultural; se reconoce la dignidad de los pueblos y su identidad.
+- En el día 8 no se presenta la enfermedad o la discapacidad como virtud obligatoria ni se romantiza el sufrimiento.
+
+**Resultado:** 9/9 jornadas diligenciadas en el CSV, estado `PROPUESTA_PREPARADA`; cinco fragmentos de escritos propios y cuatro citas bíblicas. Ninguna propuesta está aprobada para publicación. No se modificaron JSON, servicios ni contenido visible de `main`.
