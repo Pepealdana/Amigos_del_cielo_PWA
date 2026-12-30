@@ -298,3 +298,47 @@ Se completaron 9/9 propuestas de lectura. Se conserva el tema, la intención, la
 ## Santa Marta de Betania — continuidad (30-12-2026)
 
 Se prepararon nueve propuestas respetando tema, intención, oración y acción de cada día del JSON. Marta es una figura bíblica, no se dispone de un corpus independiente de escritos personales; se priorizan sus palabras en el Evangelio cuando son pertinentes. Jn 11,27 contiene su profesión de fe en RVR1909, sin repetir Jn 11,21 que ya está en el campo quote general. Las otras lecturas se atribuyen a sus autores reales: Rom 12,9-13; 1 Pe 4,8-11; Lc 10,38-42; Col 3,12-17; Flp 4,6-7; Jn 12,1-8; Jn 11,28-44; Jn 15,9-17. No aparecen en las 441 jornadas previas; cotejo semántico pendiente. El decreto de 26-01-2021 establece la memoria conjunta de Marta, María y Lázaro el 29 de julio. No se identificó advocación mariana particular que justifique cruces devocionales. No confundir a María de Betania con María Magdalena ni con la mujer pecadora de Lc 7. No se modificó JSON, servicios ni main. Las nueve filas quedan PROPUESTA_PREPARADA, no aprobadas.
+
+
+---
+
+## CONTINUIDAD OPERATIVA OBLIGATORIA — CORTE 30-12-2026
+
+**Esta sección prevalece sobre cualquier cifra, “siguiente novena” o estado histórico anterior dentro de este documento.** Al abrir un chat nuevo, leer primero esta sección y después comprobar el CSV en la rama indicada.
+
+### Fuente de verdad y reglas de recuperación
+
+1. Rama de trabajo: `editorial/auditoria-lecturas-espirituales-119`.
+2. Registro jornada por jornada: `docs/registro-cotejo-novenas-v2.csv`. Es la fuente de verdad para decidir si una novena está preparada: debe tener exactamente nueve filas, días 1–9, todas en `PROPUESTA_PREPARADA`.
+3. Orden de catálogo: `data/novenas.json`. Recorrerlo en orden y saltar las dos excepciones (Navidad y Divina Misericordia) y todas las novenas que ya tengan nueve filas preparadas.
+4. Resumen de avance: este documento y `docs/seguimiento-auditoria-editorial-v2.md`; si discrepan del CSV, prevalece el CSV y se corrigen los resúmenes antes de avanzar.
+5. No comenzar una novena solo porque figure como “siguiente” en un resumen antiguo. Verificar siempre el identificador `novena_id` en el CSV.
+6. “Preparada” no significa aprobada, implementada ni jurídicamente despejada. Las aprobaciones definitivas se cuentan por separado.
+7. No modificar JSON, servicios ni contenido visible de `main` durante esta fase. No fusionar PR sin petición expresa del usuario y validación completa.
+
+### Corte comprobado
+
+- Universo editorial confirmado por el usuario: 121 novenas totales, menos Navidad y Divina Misericordia = **119 novenas auditables**, 1.071 jornadas.
+- CSV: **50 novenas completas**, 450/1.071 jornadas; **42,02 %** de propuestas preparadas.
+- Novenas restantes: **69**, 621 jornadas.
+- Aprobaciones editoriales definitivas: **0**.
+- Última novena preparada según el recorrido: **Santa Marta de Betania** (`santa-marta-de-betania`).
+- **Siguiente novena pendiente: Santa Teresa de Calcuta** (`santa-teresa-de-calcuta`), número 52 en el catálogo que incluye la excepción Divina Misericordia. No volver a Santa Mónica.
+
+### Conciliación explícita de Santa Mónica
+
+Santa Mónica (`santa-monica`) ya tiene nueve jornadas en el CSV, todas `PROPUESTA_PREPARADA`. Las citas se seleccionaron principalmente de san Agustín, *Confesiones*, libros III y IX, donde Agustín transmite palabras y episodios de su madre. No atribuir a Mónica la autoría de las *Confesiones*: identificar esos fragmentos como palabras de Mónica **recogidas por Agustín**. El día 8 remite al Ángelus de Benedicto XVI (27-08-2006). Pendientes de la propuesta: cotejar edición y traducción castellana exactas, literalidad de los fragmentos y derechos de reproducción. No rehacer ni reemplazar las citas sin una razón textual documentada.
+
+### Secuencia inmediata y protocolo
+
+Retomar Santa Teresa de Calcuta leyendo primero `data/santa-teresa-de-calcuta.json`; conservar los nueve temas, intenciones, preguntas, acciones y oraciones originales. Investigar fuentes primarias auténticas y pertinentes (cartas, discursos, textos de la fundadora y documentos de las Misioneras de la Caridad); no asumir que una frase popular atribuida a Teresa es una cita literal. Registrar autoría, obra, fecha, localización, edición/traducción y derechos. Si una traducción moderna no puede verificarse, documentar la limitación y usar una cita bíblica o eclesial pertinente, sin fabricar citas.
+
+Al terminar cada novena: nueve filas completas, cotejo interno y transversal frente a todas las jornadas previas, comprobación de atribuciones y fuentes, actualización del CSV y de ambos documentos de continuidad, y verificación del siguiente identificador en el catálogo. Mantener estado `PROPUESTA_PREPARADA` hasta aprobación expresa del usuario.
+
+### Identificadores técnicos comprobados en este corte
+
+- CSV SHA: `a567f5815579750a1222ceba06d143c1d7cd206a`.
+- JSON Santa Teresa de Calcuta SHA al iniciar el trabajo: `8db8ff0efa47a6cf8bd1f3ed1c8d1ec7d4ccedb8`.
+- PR #243: https://github.com/Pepealdana/Amigos_del_cielo_PWA/pull/243
+- Head SHA comprobado: `1173e6e2afe0fc98e73665651b2937935bf383e9`.
+- El PR sigue abierto; no fusionar en esta fase.
