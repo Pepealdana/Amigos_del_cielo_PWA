@@ -222,3 +222,14 @@ Grupo: Santa Rita de Casia, Santa Rosa de Lima, Santa Teresa de Ávila y Santa T
 Conteo CSV: 23/119 novenas preparadas (207/1.071 jornadas; 19,33 %), cero aprobaciones editoriales v2. Bloque 6: 4/4 completado. Próximo bloque: iniciar bloque 7 según el orden vigente del catálogo, comenzando por la siguiente novena posterior a Santa Teresita de Lisieux.
 
 **Nota de control del catálogo:** la lectura actual de `data/novenas.json` en `main` devolvió 120 registros, mientras el alcance documental acordado sigue siendo 119 novenas estándar. Antes de fijar el denominador definitivo del porcentaje, conciliar esa diferencia y confirmar qué registro queda fuera del universo auditado. El avance absoluto de 23 novenas / 207 jornadas sí se mantiene.
+
+
+## Santa Catalina de Siena — propuestas preparadas (30-12-2026)
+
+Se completaron 9/9 propuestas conservando las ocho intenciones originales; la octava se utiliza como intención de cierre del día noveno. Se consultaron el *Diálogo de la Divina Providencia*, el *Epistolario*, la audiencia general de Benedicto XVI del 24-11-2010 y fuentes sobre la carta 206 a Gregorio XI. El fragmento del *Diálogo* del día 4 se toma de la traducción española citada por la Santa Sede (cap. 30, pp. 79–80); queda pendiente identificar edición/traductor y verificar derechos. Las otras ocho citas son bíblicas RVR1909. Cotejo transversal contra 207 jornadas: sin duplicados literales exactos; referencias bíblicas nuevas para el registro. No se modificaron JSON, servicios ni `main`.
+
+### Corrección definitiva del universo de auditoría
+
+Confirmación expresa del usuario: **121 novenas totales**, con **2 excepciones no editables** (Navidad y Divina Misericordia), por tanto **119 novenas auditables y 1.071 jornadas**. La nota previa que mencionaba 120 registros por una lectura de `data/novenas.json` era un error de interpretación y queda anulada. El denominador oficial no se infiere del conteo de ese archivo; se mantiene el universo confirmado de 119 estándar.
+
+Conteo CSV tras Santa Catalina: **24/119 novenas preparadas (216/1.071 jornadas; 20.17 %)**, cero aprobaciones. Bloque 7: 1/4. Siguiente novena según el orden de catálogo: Santa Eduviges de Silesia.
