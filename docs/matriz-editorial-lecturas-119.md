@@ -631,3 +631,147 @@ Los siguientes datos se extrajeron de los archivos JSON de `main` y se cotejaron
 ## 12. Próximo bloque pendiente
 
 El siguiente bloque debe extraer de los 103 archivos restantes (119 menos estas 16 novenas) los nueve campos `theme`, `title` e `intention.text`, y revisar las propiedades que realmente alimentan «Para meditar». No convertir automáticamente ausencia de `days[].bible` en D definitiva. A continuación se asignará B/C/D/E solo después de verificar la salida visible y las fuentes actuales.
+
+
+## 12. Bloque 2 — cotejo estructural de 8 novenas (72 jornadas)
+
+Se inspeccionaron directamente los JSON de `main` y se cotejaron los nueve campos `theme`, `title`, `intention.text` y `reflection` de cada novena. También se comprobó la presencia de `days[].bible`, el banco `data/escritos.json`, las fuentes/intervenciones declaradas y el servicio que genera la sección visible «Lectura y reflexión del día».
+
+| Novena | Días cotejados | Lectura bíblica en JSON | Escritos propios disponibles en el banco | Estado operativo |
+|---|---:|---|---|---|
+| San Josemaría Escrivá | 9/9 | No | Obras identificadas (*Camino*, *Surco*, *Forja*, *Es Cristo que pasa*), sin fragmentos diarios; reproducción requiere autorización | Pendiente de asignación específica |
+| San Pier Giorgio Frassati | 9/9 | No | No hay autor registrado en `escritos.json`; sí existen fuentes oficiales de canonización y biográficas | Pendiente de investigación primaria |
+| Santa Rita de Casia | 9/9 | No | No hay autora registrada en `escritos.json`; existen fuentes agustinianas y de la Santa Sede | Pendiente de investigación |
+| Santa Rosa de Lima | 9/9 | No | No hay autora registrada en `escritos.json`; existen fuentes dominicanas, litúrgicas y pontificias | Pendiente de investigación |
+| Santa Teresa de Ávila | 9/9 | No | *Libro de la vida*, *Camino de perfección*, *Las moradas*; 2 fragmentos diarios (días 1 y 2) | Verificar correspondencia, edición y derechos |
+| Santa Teresita de Lisieux | 9/9 | No | *Historia de un alma / Manuscritos autobiográficos*; 1 fragmento diario (día 4) | Verificar correspondencia, edición y derechos |
+| Santa Catalina de Siena | 9/9 | No | *El diálogo*, cartas y epistolario; sin fragmentos diarios cargados | Pendiente de seleccionar pasajes y verificar traducción |
+| Santa Eduviges | 9/9 | No | No hay autora registrada en `escritos.json`; fuentes biográficas oficiales localizadas | Pendiente de investigación |
+
+### Registro de las 72 jornadas
+
+#### San Josemaría Escrivá
+| Día | Tema | Título | Intención |
+|---:|---|---|---|
+| 1 | La llamada | Escuchar una inquietud interior | Quienes buscan descubrir su vocación y propósito. |
+| 2 | El sacerdocio | Prepararse para servir | Sacerdotes, seminaristas y quienes se preparan para servir a la Iglesia. |
+| 3 | Una misión | Descubrir que todos pueden ser santos | Cristianos que buscan vivir su fe en sus responsabilidades. |
+| 4 | El trabajo | Santificar lo cotidiano | Trabajadores, estudiantes y quienes buscan empleo. |
+| 5 | La oración | Encontrar a Dios en medio del día | Quienes desean recuperar o profundizar la oración. |
+| 6 | La familia | Amar en las relaciones de cada día | Familias y quienes desean mejorar sus relaciones. |
+| 7 | La cruz | Perseverar en las dificultades | Quienes atraviesan pruebas, pérdidas o dificultades prolongadas. |
+| 8 | El servicio | Llevar la fe a los ambientes | Laicos que desean servir a Dios en su profesión y sociedad. |
+| 9 | El legado | Una vida ordinaria vivida con Dios | Intención particular y perseverancia cristiana. |
+
+#### San Pier Giorgio Frassati
+| Día | Tema | Título | Intención |
+|---:|---|---|---|
+| 1 | Una fe que crece en lo cotidiano | Una juventud abierta a Dios | Jóvenes que buscan su camino y comunidades que los ayuden a crecer en fe y responsabilidad. |
+| 2 | La Eucaristía como centro | Encontrar a Cristo en la oración | Quienes han dejado de orar o se sienten lejos de Dios. |
+| 3 | La caridad concreta | Servir a los pobres y enfermos | Personas en pobreza, enfermedad, soledad o abandono y quienes las acompañan. |
+| 4 | Responsabilidad y estudio | La santidad también se estudia y se trabaja | Estudiantes, trabajadores y quienes buscan profesión honesta y de servicio. |
+| 5 | Amistad y fraternidad | Caminar con otros | Amistades y personas que viven soledad o conflictos relacionales. |
+| 6 | Fe comprometida en la sociedad | Un laico que no se desentendió del mundo | Quienes trabajan por el bien común, la justicia y la dignidad de vulnerables. |
+| 7 | La montaña y la alegría | Hacia lo alto | Jóvenes que han perdido esperanza o alegría. |
+| 8 | Enfermedad y entrega | Seguir amando en medio de la prueba | Enfermos, cuidadores y familias en sufrimiento o incertidumbre. |
+| 9 | Vivir orientados hacia Dios | Una vida que apunta hacia lo alto | Intención personal y jóvenes de la familia, comunidad y país. |
+
+#### Santa Rita de Casia
+| Día | Tema | Título | Intención |
+|---:|---|---|---|
+| 1 | Una mujer de fe | Aprender a confiar en Dios | Familias ante cambios, conflictos o situaciones imprevistas. |
+| 2 | La vida familiar | Amar en medio de las dificultades | Matrimonios y familias con conflictos, violencia, duelo o dificultad para perdonarse. |
+| 3 | El perdón | Romper el ciclo de la violencia | Personas y familias afectadas por violencia, venganza o resentimiento. |
+| 4 | La perseverancia | No abandonar el camino del bien | Quienes esperan una oportunidad, respuesta o cambio. |
+| 5 | La vida de oración | Buscar a Dios en el silencio | Personas agotadas, angustiadas o alejadas de Dios. |
+| 6 | El estigma y la cruz | Permanecer unidos a Cristo | Enfermos, personas que sufren y familiares cuidadores. |
+| 7 | La reconciliación | Ser constructores de paz | Familias y comunidades en conflicto y quienes trabajan por reconciliación. |
+| 8 | La esperanza | Confiar cuando parece imposible | Personas en situaciones que parecen no tener salida. |
+| 9 | Una vida de caridad | Seguir sembrando paz y esperanza | Intención particular y relaciones que necesitan paz. |
+
+#### Santa Rosa de Lima
+| Día | Tema | Título | Intención |
+|---:|---|---|---|
+| 1 | Los comienzos | Una joven que busca a Dios | Jóvenes que buscan vocación y sentido de vida. |
+| 2 | La vocación | Encontrar a Dios en la vida cotidiana | Quienes disciernen vocación o una decisión importante. |
+| 3 | La oración | Una ermita en medio del hogar | Quienes desean recuperar la oración y fortalecer su vida espiritual. |
+| 4 | Trabajo y familia | Servir también con las manos | Familias con dificultades económicas y quienes sostienen su hogar. |
+| 5 | Misericordia | Ver al que necesita ayuda | Pobres, enfermos y personas abandonadas o necesitadas. |
+| 6 | La penitencia y la cruz | Perseverar en medio de la prueba | Quienes atraviesan sufrimiento o desánimo espiritual. |
+| 7 | La experiencia mística | Un corazón entregado a Cristo | Quienes profundizan su relación con Dios o viven sequedad espiritual. |
+| 8 | La misión | Una fe que quiere salir al encuentro | Anunciadores del Evangelio y comunidades que necesitan esperanza. |
+| 9 | El legado | Oración que se convierte en servicio | Personas y situaciones presentadas durante la novena. |
+
+#### Santa Teresa de Ávila
+| Día | Tema | Título | Intención |
+|---:|---|---|---|
+| 1 | Los comienzos | Una niña que quiere conocer a Dios | Niños y jóvenes que descubren vocación y sentido de vida. |
+| 2 | La vocación | Elegir un camino de entrega | Quienes disciernen vocación o una decisión importante. |
+| 3 | La prueba | Perseverar cuando cuesta orar | Quienes viven enfermedad, cansancio o desánimo espiritual. |
+| 4 | El encuentro con Cristo | Mirar a Cristo con un corazón nuevo | Quienes desean acercarse a Cristo y recuperar esperanza. |
+| 5 | La oración | Orar como quien trata con un amigo | Quienes desean fortalecer su oración. |
+| 6 | La reforma | Una renovación nacida de la oración | Iglesia, comunidades y quienes trabajan por su renovación. |
+| 7 | Amistad y misión | Caminar con otros | Amistades, familias y comunidades como espacios de apoyo. |
+| 8 | La perseverancia | Nada te turbe | Quienes atraviesan pruebas y necesitan fortaleza. |
+| 9 | El legado | Una vida entregada a la Iglesia | Intenciones de la novena y quienes buscan cercanía con Dios. |
+
+#### Santa Teresita de Lisieux
+| Día | Tema | Título | Intención |
+|---:|---|---|---|
+| 1 | Los comienzos | Una niña que aprende a confiar | Personas que vivieron pérdidas familiares durante infancia o juventud. |
+| 2 | El crecimiento | Madurar en el amor | Jóvenes que necesitan afrontar emociones y responsabilidades. |
+| 3 | La vocación | Un deseo que se convierte en camino | Quienes buscan vocación o esperan una respuesta. |
+| 4 | La vida cotidiana | La santidad en las cosas pequeñas | Familias, comunidades y lugares de estudio o trabajo. |
+| 5 | El caminito | Pequeños pasos de confianza | Quienes se sienten insuficientes o creen no poder hacer algo valioso. |
+| 6 | La misión | Ser misionera desde la oración | Misioneros, sacerdotes, religiosos y laicos evangelizadores. |
+| 7 | La prueba de la fe | Seguir confiando en la oscuridad | Quienes viven dudas de fe, oscuridad interior o sufrimiento. |
+| 8 | El amor | Mi vocación es el amor | Familias, amigos, comunidades y personas solas. |
+| 9 | El legado | Una pequeña vida con una misión universal | Intenciones presentadas y misión de la Iglesia. |
+
+#### Santa Catalina de Siena
+| Día | Tema | Título | Intención |
+|---:|---|---|---|
+| 1 | Una joven que buscó a Dios | El deseo de entregar la vida a Dios | Quienes buscan vocación y claridad para orientar su vida. |
+| 2 | La oración que transforma | Cultivar una vida interior profunda | Quienes tienen dificultad para orar o viven sequedad espiritual. |
+| 3 | La caridad concreta | Servir a Cristo en quien sufre | Enfermos, cuidadores, personas solas, pobres y abandonados. |
+| 4 | Amor a la Iglesia | Servir desde la fidelidad y la verdad | Iglesia, pastores, comunidades y quienes trabajan por la unidad. |
+| 5 | Una mensajera de paz | Trabajar por la reconciliación | Familias y comunidades divididas y quienes trabajan por la paz. |
+| 6 | La misión en tiempos difíciles | Perseverar cuando todo parece incierto | Quienes afrontan decisiones difíciles, pruebas o incertidumbre. |
+| 7 | Cristo en el centro | Contemplar a Cristo crucificado | Personas con enfermedades, duelos o sufrimientos profundos. |
+| 8 | La sabiduría al servicio | Hablar con verdad y caridad | Líderes, docentes y acompañantes espirituales. |
+| 9 | Una vida entregada hasta el final | Vivir para Dios y para los demás | Intención personal y necesidades de las personas por quienes se ha rezado. |
+
+#### Santa Eduviges
+| Día | Tema | Título | Intención |
+|---:|---|---|---|
+| 1 | Una vida recibida como llamada | Aprender a reconocer la presencia de Dios | Familias y quienes buscan vivir su fe en sus responsabilidades diarias. |
+| 2 | La fe en la familia | Construir un hogar desde la fe | Matrimonios, padres, hijos y familias con dificultades. |
+| 3 | La caridad que se hace obra | Servir a quienes necesitan ayuda | Personas en pobreza, enfermedad, soledad o abandono. |
+| 4 | Cuando llega la pérdida | Permanecer en la fe en medio del dolor | Personas en duelo y quienes perdieron recientemente a un ser querido. |
+| 5 | La reconciliación | Buscar la paz en medio de las divisiones | Familias, comunidades y pueblos en conflicto. |
+| 6 | Entregar la vida después de una pérdida | Descubrir un nuevo camino | Quienes comienzan una etapa después de una pérdida o cambio inesperado. |
+| 7 | La oración sostenida | Hacer de la oración un apoyo cotidiano | Quienes viven cansancio espiritual, dudas o dificultad para orar. |
+| 8 | Servir desde la responsabilidad | Poner nuestras capacidades al servicio | Personas con responsabilidades de liderazgo, administración o servicio. |
+| 9 | Una vida entregada a Dios | Convertir la fe en servicio | Intención personal y personas por quienes se ha rezado. |
+
+### Hallazgos del renderizado y la fuente dinámica
+
+1. En las 72 jornadas de este bloque no existe objeto `days[].bible` con referencia y texto; por tanto, el renderizador bíblico no añade una lectura bíblica diaria desde esos JSON.
+2. Esto **no** equivale a «sin lectura/reflexión visible». El servicio `acompanamientoEspiritualService.js` genera siempre «Lectura y reflexión del día»: primero busca un fragmento en `novena.escritos.dailyTexts`; si no lo encuentra, selecciona una cita pontificia mediante coincidencias de palabras clave y devuelve guía y pregunta.
+3. San Josemaría no tiene fragmentos diarios cargados; sus obras están marcadas con derechos restringidos y requieren autorización para reproducir. Santa Teresa de Ávila tiene fragmentos en días 1 y 2; Santa Teresita en día 4; Santa Catalina tiene obras identificadas, pero ningún fragmento diario cargado. Los restantes cuatro no tienen entrada de autor en el banco actual.
+4. La selección pontificia no es una asignación editorial explícita por jornada: puntúa coincidencias de palabras en nombre/título/tema/intención/reflexión y elige el primer máximo; si no encuentra coincidencias, usa la primera fuente del arreglo. Por tanto, una cita puede ser genérica o no corresponder a la intención precisa.
+5. **No se asigna B/C/D/E de forma automática a estas 72 jornadas.** El estado de este bloque es «cotejo estructural completado; pertinencia del acompañamiento dinámico pendiente de evaluación jornada por jornada». Los fragmentos de autores también quedan pendientes de cotejo de fuente, traducción, edición y derechos.
+6. Las fuentes enlazadas en cada JSON son pistas documentales, no prueba suficiente de que una cita concreta proceda de ellas. Se debe comprobar cada pasaje contra el documento y su contexto antes de aprobarlo.
+
+### Fuentes candidatas verificables registradas en los JSON
+
+- San Josemaría Escrivá: canonización y homilía de canonización de la Santa Sede; biografía y vocación en Opus Dei. Sus obras principales están marcadas como restringidas en el banco.
+- San Pier Giorgio Frassati: homilía y libreto de canonización de la Santa Sede (2025), Orden de Predicadores y Arquidiócesis de Turín. Priorizar documentación de canonización y fuentes dominicanas.
+- Santa Rita: Orden de San Agustín, memoria litúrgica USCCB y discursos/carta de Juan Pablo II.
+- Santa Rosa: Orden de Predicadores, memoria litúrgica USCCB, documentos pontificios y estudio dominicano sobre su experiencia mística.
+- Santa Teresa de Ávila: audiencias, proclamación como Doctora de la Iglesia y homilía de Pablo VI; para escritos, cotejar *Libro de la vida*, *Camino de perfección* y *Las moradas*.
+- Santa Teresita: biografía y archivos del Carmelo de Lisieux, *Divini Amoris Scientia* y homilía de proclamación como Doctora de la Iglesia; verificar edición de *Historia de un alma*.
+- Santa Catalina de Siena: audiencia de Benedicto XVI, *Amantissima Providentia* y homilía de Juan Pablo II; seleccionar pasajes identificables de *El diálogo* o cartas.
+- Santa Eduviges: biografía de Vatican News y documentos pontificios sobre su memoria; investigar fuentes históricas y hagiográficas antes de atribuirle palabras.
+
+**Progreso acumulado:** 24 de 119 novenas con cotejo estructural de jornadas (216/1.071). Restan 95 novenas (855 jornadas) por inspeccionar. Este avance no representa 216 dictámenes editoriales definitivos.
