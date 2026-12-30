@@ -1949,3 +1949,56 @@ Las nueve citas se compararon mediante normalización literal con las 369 propue
 Los derechos de traducciones y ediciones modernas, el original francés del *Carnet de notes intimes* y la carta al Papa requieren cotejo global. La fuente institucional no da signatura ni fecha de esta última. Se conservan fragmentos breves y localizaciones disponibles; esta preparación documental no autoriza la reproducción extensa.
 
 No se modificaron JSON, servicios ni contenido visible de `main`. Las nueve filas permanecen en `PROPUESTA_PREPARADA`, pendientes de aprobación editorial.
+
+
+## Santo Domingo Savio — 9 jornadas preparadas (30-12-2026)
+
+### Fuente biográfica principal y criterio crítico
+
+La fuente principal es **san Juan Bosco, *Vita del giovanetto Savio Domenico allievo dell'Oratorio di San Francesco di Sales***. Se publicó por primera vez en 1859, menos de dos años después de la muerte de Domingo, y Don Bosco preparó varias ediciones; la quinta edición de 1878 fue la última revisada por él. La edición digital italiana de los Salesianos presenta el texto de esa quinta edición cotejado con las anteriores y añade la introducción y notas históricas de Aldo Giraudo (LAS, Roma). La versión española disponible en la web salesiana contiene errores evidentes de traducción automática; por eso las nueve traducciones de esta matriz se identifican como traducciones editoriales provisionales desde el italiano, no como citas de una traducción española cotejada.
+
+Distinción crítica:
+- Solo los cuatro recuerdos de la primera comunión son presentados por Don Bosco como escritos personales de Domingo en 1849 y conservados en su libro de devoción.
+- La mayoría de las demás frases son discursos directos que Don Bosco atribuye a Domingo y recoge en una biografía edificante. Deben citarse como «Domingo, según el relato de san Juan Bosco», no como escritos autógrafos ni como transcripciones taquigráficas.
+- La frase del día 5 procede de una carta de Giovanni Battista Zucca, capellán de Morialdo, a Don Bosco (6-05-1857), conservada en ASC A4920130; no es una frase de Domingo.
+- El estudio de Arthur J. Lenti, *Don Bosco's Second Great Hagiographical Essay: The Life of Young Dominic Savio*, *Journal of Salesian Studies* XII/1 (primavera de 2001), advierte el carácter hagiográfico y pedagógico de la obra. La biografía es una fuente temprana relevante, pero Don Bosco seleccionó y organizó materiales con una finalidad formativa; se debe conservar esta mediación.
+
+### Propuestas de lectura — nueve jornadas
+
+| Día | Cita breve | Autoría / fuente | Localización |
+|---:|---|---|---|
+| 1 | «Quiero santificar los días festivos» | Santo Domingo Savio | Recuerdos autógrafos de primera comunión, 1849; *Vita*, cap. III |
+| 2 | «Entonces yo soy la tela; usted sea el sastre» | Domingo, según Don Bosco | *Vita*, cap. VII; encuentro con Don Bosco, 2-10-1854 |
+| 3 | «La santidad consiste en estar muy alegres» | Domingo, según Don Bosco | *Vita*, cap. XVIII; conversación con Camillo Gavio; leer con el contexto de deberes y piedad |
+| 4 | «Ayudémonos mutuamente a hacer el bien por el alma» | Domingo, según Don Bosco | *Vita*, cap. XIX; diálogo con Giovanni Massaglia |
+| 5 | «Era muy diligente en el cumplimiento de sus deberes» | Giovanni Battista Zucca, capellán de Morialdo | Carta a Don Bosco, 6-05-1857; *Vita*, cap. II; ASC A4920130 |
+| 6 | «No puedo hacer cosas grandes, pero lo que puedo, quiero hacerlo para mayor gloria de Dios» | Domingo, según Don Bosco | *Vita*, cap. XVII; servicios cotidianos a sus compañeros |
+| 7 | «¿Qué me falta para ser feliz? Nada en este mundo» | Domingo, según Don Bosco | *Vita*, cap. XIII; vida eucarística |
+| 8 | «Si pudiera ganar para Dios a todos mis compañeros, ¡qué feliz sería!» | Domingo, según Don Bosco | *Vita*, cap. XI, celo apostólico |
+| 9 | «No basta decir que queremos ser eclesiásticos; debemos trabajar para adquirir las virtudes necesarias» | Domingo, según Don Bosco | *Vita*, cap. XIX; conversación con Giovanni Massaglia sobre la vocación |
+
+### Fuentes principales
+
+- San Juan Bosco, **Vida del jovencito Domingo Savio** (transcripción española de SDB.org): https://www.sdb.org/es/Don_Bosco/Scritti/Escritos/Vita_Domenico_Savio_es
+- San Juan Bosco, **Vita del giovanetto Savio Domenico**, edición italiana crítica/digital basada en la V edición de 1878 y cotejada con las anteriores, con introducción y notas históricas de Aldo Giraudo: https://www.sdb.org/it/Don_Bosco/Biografiche/Documenti/Domenico_Savio_Magone_Besucco
+- Salesianos de Don Bosco, **Santo Domingo Savio**: https://www.sdb.org/es/Santidad_Salesiana/Santos/Domingo_Savio
+- Arthur J. Lenti, SDB, **Don Bosco's Second Great Hagiographical Essay: The Life of Young Dominic Savio**, *Journal of Salesian Studies*, vol. XII, n.º 1, primavera de 2001: https://journal.salesianstudies.org/wp-content/uploads/2014/06/Lenti-Don_Boscos_Second_Great_Hagiographical_Essay-The_Life_of_Young_Dominic_Savio-Journal_Salesian_Studies-Vol12_No1-Spring2001.pdf
+- Aldo Giraudo, introducción y notas históricas a **Giovanni Bosco, Vite di giovani**, LAS, Roma; edición reproducida en el portal oficial salesiano.
+
+### Cautelas de interpretación
+
+- La alegría cristiana no es euforia obligatoria ni negación de la tristeza, la enfermedad o el duelo.
+- La frase sobre la santidad alegre debe conservar el contexto completo: evitar el pecado, cumplir los deberes y cultivar la piedad.
+- Las prácticas ascéticas de Domingo se deben contextualizar históricamente. No se propone imitar ayunos severos, falta de descanso, autolesión o prácticas que Don Bosco mismo moderó por la edad y salud del muchacho.
+- El servicio humilde no justifica explotación ni trabajo no remunerado impuesto. Debe respetar capacidades y límites.
+- La vocación sacerdotal de Domingo no se presenta como superior a las demás vocaciones cristianas.
+- La amistad espiritual debe basarse en respeto y libertad, no en control, presión o dependencia.
+- La frase sobre la felicidad eucarística no significa despreciar las necesidades materiales, los vínculos humanos o la búsqueda legítima de justicia y bienestar.
+
+### Duplicados, traducciones y derechos
+
+Las nueve propuestas se compararon mediante normalización literal frente a las 378 propuestas anteriores y entre sí. No se detectaron coincidencias literales. El análisis semántico transversal queda pendiente.
+
+El texto original italiano de 1859/1878 es de dominio público. La transcripción y la edición digital contemporáneas, las notas de Aldo Giraudo y las traducciones modernas pueden tener derechos propios. Las traducciones al español de esta propuesta se marcan como editoriales provisionales desde el italiano y requieren revisión lingüística y filológica antes de publicación. Esta preparación documental no equivale a autorización para reproducir una edición moderna.
+
+No se modificaron JSON, servicios ni contenido visible de `main`. Las nueve filas permanecen en `PROPUESTA_PREPARADA`, pendientes de aprobación editorial.
