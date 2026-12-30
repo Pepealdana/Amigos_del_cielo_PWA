@@ -1522,7 +1522,7 @@ Las citas se mantienen como propuestas preparadas. Los derechos de traducción, 
 | 6 | Don de fortaleza | Hch 4,31; RVR1909 — «todos fueron llenos del Espíritu Santo» | Catecismo de la Iglesia Católica, nn. 736 y 1831 | Cita bíblica; no atribuirla al Espíritu Santo como voz humana. |
 | 7 | Don de piedad | Rm 8,15; RVR1909 — «habéis recibido el espíritu de adopción» | Catecismo de la Iglesia Católica, n. 742 | Cita bíblica; no atribuirla al Espíritu Santo como voz humana. |
 | 8 | Don de temor de Dios | Pr 8,13; RVR1909 — «el temor de Jehová es aborrecer el mal» | Catecismo de la Iglesia Católica, nn. 1830–1831 | Cita bíblica; no atribuirla al Espíritu Santo como voz humana. |
-| 9 | María, oración y misión | 1 Co 12,4; RVR1909 — «hay repartimiento de dones; mas el mismo Espíritu es» | Catecismo de la Iglesia Católica, nn. 737–741 | Cita bíblica; no atribuirla al Espíritu Santo como voz humana. |
+| 9 | María, oración y misión | 1 Co 12,4; RVR1909 — «Empero hay repartimiento de dones; mas el mismo Espíritu es» | Catecismo de la Iglesia Católica, nn. 737–741 | Cita bíblica; no atribuirla al Espíritu Santo como voz humana. |
 
 **Resultado del cotejo.** Se completaron las nueve filas preexistentes del CSV con cita, autoría/fuente, localización, traducción, URL, pregunta, intención, compromiso, oración, reflexión y observaciones. El cotejo automático de igualdad literal no encontró repeticiones internas ni frente a las 286 citas no vacías existentes en el CSV al iniciar esta revisión. Esto no sustituye el cotejo semántico: quedan por revisar posibles solapamientos de sentido y la literalidad final de cada transcripción RVR1909.
 
