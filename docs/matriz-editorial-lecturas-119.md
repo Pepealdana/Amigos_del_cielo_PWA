@@ -775,3 +775,136 @@ Se inspeccionaron directamente los JSON de `main` y se cotejaron los nueve campo
 - Santa Eduviges: biografía de Vatican News y documentos pontificios sobre su memoria; investigar fuentes históricas y hagiográficas antes de atribuirle palabras.
 
 **Progreso acumulado:** 24 de 119 novenas con cotejo estructural de jornadas (216/1.071). Restan 95 novenas (855 jornadas) por inspeccionar. Este avance no representa 216 dictámenes editoriales definitivos.
+
+
+## 13. Bloque 3 — cotejo estructural de 8 novenas (72 jornadas)
+
+Se inspeccionaron los JSON de `main` para las siguientes novenas. Se cotejaron tema, título, intención y pregunta de reflexión por jornada, presencia real de texto bíblico, fuentes declaradas e intervenciones. Santa Faustina Kowalska se incluye porque esta es su novena propia; la novena de la Divina Misericordia continúa excluida del alcance.
+
+| Novena | Días cotejados | Lectura bíblica en JSON | Banco de escritos | Estado operativo |
+|---|---:|---|---|---|
+| Santa Faustina Kowalska | 9/9 | No | *Diario* identificado; sin fragmentos diarios. El banco marca reproducción digital como requiere autorización | Pendiente; no reproducir el Diario sin permiso |
+| Santa Filomena | 9/9 | No | Sin autora registrada en el banco | Pendiente de verificación histórica/hagiográfica |
+| Santa Gemma Galgani | 9/9 | No | Sin autora registrada en el banco | Pendiente de cotejo con fuentes pasionistas y proceso histórico |
+| Santa Laura Montoya | 9/9 | No | Sin autora registrada en el banco | Pendiente de investigar escritos propios y fuentes colombianas |
+| Santa Margarita María de Alacoque | 9/9 | No | Sin autora registrada en el banco | Pendiente de identificar escritos y fuentes del Sagrado Corazón |
+| Santo Tomás de Aquino | 9/9 | No | Sin autor registrado en el banco | Pendiente de seleccionar pasajes de obras y verificar traducción |
+| Santos Cosme y Damián | 9/9 | Referencias en los 9 días, pero sin texto bíblico | Sin autores registrados en el banco | Pendiente: el renderizador actual no muestra referencia sola |
+| San Juan Diego | 9/9 | No | Sin autor registrado en el banco | Pendiente de cotejar fuentes guadalupanas e históricas |
+
+### Registro de las 72 jornadas
+
+#### Santa Faustina Kowalska
+| Día | Tema | Título | Intención |
+|---:|---|---|---|
+| 1 | Una llamada que nace temprano | El deseo de buscar a Dios | Quienes disciernen vocación o buscan sentido de vida. |
+| 2 | Una vida sencilla | Fidelidad en lo cotidiano | Quienes realizan trabajos sencillos y sienten que sus esfuerzos pasan desapercibidos. |
+| 3 | Confiar en la misericordia | Una espiritualidad de confianza | Quienes viven miedo, angustia o incertidumbre. |
+| 4 | La misericordia se vuelve acción | Mirar al prójimo con compasión | Personas que sufren soledad, pobreza, rechazo o abandono. |
+| 5 | La oración en medio de la prueba | Permanecer con Dios | Enfermos, personas en tratamientos difíciles y cuidadores. |
+| 6 | Una misión escrita | Guardar y compartir lo recibido | Quienes anuncian el Evangelio y quienes necesitan esperanza. |
+| 7 | La misericordia que perdona | Reconciliación y paz | Familias y comunidades divididas por conflictos y heridas antiguas. |
+| 8 | No buscar lo extraordinario | La santidad en la unión con Dios | Quienes buscan orientación y discernimiento espiritual. |
+| 9 | Un corazón que confía | Vivir y transmitir la misericordia | Intenciones personales y quienes necesitan experimentar la misericordia de Dios. |
+
+#### Santa Filomena
+| Día | Tema | Título | Intención |
+|---:|---|---|---|
+| 1 | Lo que conocemos y lo que no sabemos | Una devoción nacida de un sepulcro | Quienes buscan la verdad y una fe acompañada de honestidad. |
+| 2 | La paz en medio de la incertidumbre | Pax tecum | Quienes viven incertidumbre, miedo o decisiones difíciles. |
+| 3 | Una juventud entregada a Dios | Crecer en la fe | Niños y jóvenes en ambientes difíciles o sin apoyo. |
+| 4 | La fortaleza ante la prueba | No rendirse ante la dificultad | Quienes atraviesan pruebas prolongadas. |
+| 5 | El cuidado de los más pequeños | Proteger y acompañar | Niños que sufren violencia, abandono, enfermedad o pobreza. |
+| 6 | Esperanza para quien sufre | Acompañar el dolor | Enfermos y quienes esperan recuperación o fortaleza. |
+| 7 | Esperanza que persevera | Seguir confiando | Quienes están desanimados. |
+| 8 | Una fe que se vuelve vida | La devoción no sustituye el Evangelio | Devotos de los santos, para que su devoción los acerque a Cristo. |
+| 9 | Vivir con fe y esperanza | Un camino que continúa | Intenciones personales y personas encomendadas. |
+
+#### Santa Gemma Galgani
+| Día | Tema | Título | Intención |
+|---:|---|---|---|
+| 1 | Una vida orientada hacia Dios | Aprender a buscar a Dios desde joven | Quienes desean comenzar o recomenzar un camino de fe. |
+| 2 | La prueba y la confianza | Dios también está presente en el sufrimiento | Quienes viven enfermedad, duelo o prueba prolongada. |
+| 3 | La Eucaristía y Cristo crucificado | Permanecer cerca de Jesús | Quienes desean acercarse a la Eucaristía y vida sacramental. |
+| 4 | Una vocación vivida en el mundo | La santidad también se vive en la vida cotidiana | Quienes disciernen vocación y viven su fe en responsabilidades cotidianas. |
+| 5 | Oración y vida interior | Aprender a permanecer en silencio ante Dios | Quienes desean aprender a orar o viven sequedad espiritual. |
+| 6 | Los fenómenos místicos | Discernir con humildad | Quienes necesitan discernimiento y acompañamiento espiritual. |
+| 7 | Orar por los demás | Entregar la vida por la conversión | Alejados de Dios y quienes necesitan misericordia. |
+| 8 | La cruz y la perseverancia | Permanecer fiel en la prueba | Quienes están cansados y necesitan fortaleza. |
+| 9 | Una vida entregada a Cristo | Buscar la santidad en lo cotidiano | Intenciones presentadas y petición particular. |
+
+#### Santa Laura Montoya
+| Día | Tema | Título | Intención |
+|---:|---|---|---|
+| 1 | Una infancia marcada por la fe | Aprender a confiar en Dios desde la dificultad | Familias con pobreza, duelo o conflictos que afectan a niños y jóvenes. |
+| 2 | La vocación de educadora | Educar también es servir | Maestros, estudiantes, familias y comunidades educativas. |
+| 3 | El encuentro con Dios | Buscar a Dios con un corazón sincero | Quienes desean acercarse a Dios o viven sequedad y dudas. |
+| 4 | Una llamada misionera | Descubrir dónde podemos servir | Quienes buscan vocación, especialmente jóvenes. |
+| 5 | La dignidad de cada persona | Mirar al otro con respeto | Pueblos indígenas, comunidades afrodescendientes y personas discriminadas. |
+| 6 | La misión en Dabeiba | Servir con valentía y sencillez | Misioneros y personas que sirven en lugares con grandes necesidades. |
+| 7 | La pedagogía del amor | Evangelizar con la vida | Familias y comunidades cristianas que anuncian el Evangelio con caridad. |
+| 8 | Perseverar en la enfermedad | Seguir sirviendo en medio de la fragilidad | Enfermos, personas con discapacidad y cuidadores. |
+| 9 | Una vida entregada a Dios | Convertir la fe en misión | Intención particular y comunidades que necesitan esperanza, dignidad y educación. |
+
+#### Santa Margarita María de Alacoque
+| Día | Tema | Título | Intención |
+|---:|---|---|---|
+| 1 | El amor de Cristo | Dejarse amar por Jesús | Quienes necesitan descubrir que son amados por Dios. |
+| 2 | La Eucaristía y la oración | Buscar a Cristo en el silencio | Quienes desean recuperar el hábito de la oración. |
+| 3 | Confiar en medio de la prueba | Entregar a Dios aquello que no puedo controlar | Quienes viven enfermedad, duelo, incertidumbre o dificultades familiares. |
+| 4 | La humildad y la obediencia | Servir sin buscar protagonismo | Responsables en Iglesia, familia y sociedad. |
+| 5 | Amor y reparación | Responder al amor con el bien | Personas heridas por rechazo, violencia, injusticia o indiferencia. |
+| 6 | El perdón y la misericordia | No devolver el mal con el mal | Quienes viven conflictos familiares o dificultad para perdonar. |
+| 7 | La caridad concreta | Convertir la devoción en servicio | Personas pobres, solas, enfermas o necesitadas de acompañamiento. |
+| 8 | Perseverar en la vida espiritual | Continuar cuando no sentimos consuelo | Quienes se sienten cansados o desanimados en la fe. |
+| 9 | Una vida centrada en Cristo | Hacer del amor de Jesús una forma de vida | Intenciones presentadas y gracia de vivir en el amor de Dios. |
+
+#### Santo Tomás de Aquino
+| Día | Tema | Título | Intención |
+|---:|---|---|---|
+| 1 | Vocación y estudio | Poner los dones al servicio | Jóvenes que descubren su vocación. |
+| 2 | Discernimiento | Elegir con libertad | Quienes enfrentan decisiones sobre su futuro. |
+| 3 | Búsqueda de la verdad | Estudiar con honestidad | Estudiantes y profesores. |
+| 4 | Fe y razón | No tener miedo a las preguntas | Quienes tienen dudas de fe y buscan respuestas. |
+| 5 | Humildad | Aprender también significa reconocer lo que no sabemos | Maestros, profesores y estudiantes. |
+| 6 | Oración | Unir estudio y vida interior | Quienes sienten cansancio o presión ante sus responsabilidades. |
+| 7 | Perseverancia | No abandonar ante la dificultad | Quienes han perdido motivación y atraviesan dificultades. |
+| 8 | Servicio | Convertir el conocimiento en bien | Estudiantes, profesionales e investigadores. |
+| 9 | Entrega | Orientar la vida hacia la verdad | Intenciones presentadas durante la novena. |
+
+#### Santos Cosme y Damián
+| Día | Tema | Título | Intención |
+|---:|---|---|---|
+| 1 | La caridad que se acerca al que sufre | Mirar al enfermo con compasión | No hay campo `intention.text` en el JSON de este día; la reflexión invita a reconocer dignidad y cuidado. |
+| 2 | La medicina como servicio | Poner los dones al servicio | No hay campo `intention.text`; reflexión sobre poner habilidades al servicio. |
+| 3 | Servir sin calcular la recompensa | La generosidad que no busca pago | No hay campo `intention.text`; reflexión sobre hacer el bien sin reconocimiento. |
+| 4 | Acompañar el dolor | No dejar solo al que sufre | No hay campo `intention.text`; reflexión sobre acompañar sin tener soluciones. |
+| 5 | Fe en medio de la prueba | Confiar cuando la enfermedad asusta | No hay campo `intention.text`; reflexión sobre presentar el miedo a Dios. |
+| 6 | La salud integral | Cuidar cuerpo, mente y espíritu | No hay campo `intention.text`; reflexión sobre hábitos y ayuda profesional. |
+| 7 | Perseverar en el bien | Servir incluso cuando cuesta | No hay campo `intention.text`; reflexión sobre perseverar en el servicio. |
+| 8 | La fe que se hace testimonio | Anunciar con la vida | No hay campo `intention.text`; reflexión sobre testimonio cristiano. |
+| 9 | Fidelidad hasta el final | Permanecer firmes en el amor | No hay campo `intention.text`; reflexión sobre mantener el compromiso de servicio. |
+
+#### San Juan Diego
+| Día | Tema | Título | Intención |
+|---:|---|---|---|
+| 1 | La sencillez | Dios mira el corazón sencillo | Personas que se sienten pequeñas, ignoradas o poco valoradas. |
+| 2 | La escucha | Un corazón dispuesto a escuchar | Personas que necesitan ser escuchadas y acompañadas. |
+| 3 | La confianza | Confiar aun cuando aparecen dificultades | Quienes enfrentan obstáculos en familia, trabajo, estudios o fe. |
+| 4 | El servicio | Ser mensajero sin buscar protagonismo | Voluntarios, catequistas y servidores parroquiales. |
+| 5 | La dignidad | Una fe que no borra la identidad | Pueblos indígenas y comunidades que buscan conservar su identidad y vivir su fe. |
+| 6 | La perseverancia | Volver a intentarlo | Quienes atraviesan procesos largos, enfermedades o dificultades familiares/vocacionales. |
+| 7 | María conduce a Cristo | El mensajero señala a la Madre | Quienes buscan a Dios y descubrir a Cristo en sus circunstancias. |
+| 8 | La evangelización | Llevar una buena noticia | Misioneros, sacerdotes, religiosos, catequistas y laicos evangelizadores. |
+| 9 | La fidelidad | Permanecer cerca de Dios | México, América e intenciones personales. |
+
+### Hallazgos técnicos y editoriales del bloque 3
+
+1. **Santos Cosme y Damián:** los nueve días contienen `bible.reference` y `bible.title`, pero no `bible.text`. El renderizador `renderLecturaBiblicaDelDia` exige tanto `reference` como `text`; por tanto, estas referencias no producen actualmente una lectura bíblica visible. Es un hallazgo técnico/editorial concreto, no una clasificación D definitiva.
+2. **Santa Faustina:** aunque su novena se audita, la política de derechos del banco advierte que no se debe transcribir el *Diario* digitalmente sin autorización. Se deben preferir fuentes pontificias oficiales, textos bíblicos o reflexión original claramente identificada mientras no haya permiso.
+3. **Santa Filomena:** el propio día 1 reconoce límites de conocimiento histórico. Las dos fuentes incluidas en el JSON son secundarias; no bastan para atribuir detalles biográficos o palabras. Mantener cautela y no presentar leyendas como hechos documentados.
+4. **Santa Laura Montoya:** el JSON incluye fuentes oficiales de la Santa Sede, Arquidiócesis de Bogotá y Conferencia Episcopal de Colombia. Son candidatas sólidas para verificar biografía y misión, pero cualquier cita de sus escritos debe localizarse en obra y edición concretas.
+5. **Santo Tomás de Aquino:** el JSON contiene temas e intenciones pero no fragmentos propios registrados; sus obras pueden aportar material, sujeto a identificación exacta de obra, parte, cuestión/artículo y traducción.
+6. En este bloque no se encontraron objetos `days[].bible` con texto completo. No se asignan B/C/D/E automáticamente: la sección dinámica puede aportar contenido pontificio, cuya correspondencia debe juzgarse jornada por jornada.
+
+**Progreso acumulado:** 32 de 119 novenas con cotejo estructural de jornadas (288/1.071). Restan 87 novenas (783 jornadas). El progreso sigue siendo estructural; no equivale a dictámenes editoriales definitivos.
