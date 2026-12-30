@@ -1919,3 +1919,72 @@ La ficha presenta de forma sustancialmente correcta la definición dogmática de
 - **Fila 97 — Nuestra Señora de la Divina Providencia:** el CSV registra revisión humana completada de 9/9 y cinco fuentes oficiales/institucionales, incluida la carta apostólica de Pablo VI de 1969 y documentación sobre el traslado de la celebración al 19 de noviembre. El inventario conserva la aprobación final pendiente; no se vuelve a contar ni se presenta como aprobación definitiva.
 
 **Balance del bloque 11:** cuatro novenas nuevas y 36 jornadas inspeccionadas. Las otras cuatro filas del tramo ya tenían revisión humana registrada en el inventario. El avance acumulado queda en **92/119 novenas (828/1.071 jornadas)**; restan **27 novenas (243 jornadas)**. Este avance es estructural y documental; no equivale a aprobación doctrinal, bibliográfica ni de derechos. No se modificaron JSON ni contenido visible de la PWA.
+
+
+## Bloque 12 — Advocaciones marianas (filas CSV 98–105)
+
+**Criterio de cómputo:** se cotejaron tres novenas nuevas: filas 98, 99 y 102. Las filas 100, 101, 103, 104 y 105 ya constan en el CSV como revisión humana completada de 9/9 jornadas y oraciones; se reconocen como trabajo previo y no se vuelven a contar. Los tres JSON nuevos se inspeccionaron directamente en la rama principal. La revisión documenta estructura, contenido diario, fuentes y correspondencia temática; no equivale a aprobación doctrinal o de derechos ni sustituye la comprobación de las lecturas dinámicas que realmente presenta el servicio.
+
+### Virgen de los Treinta y Tres — fila CSV 98
+
+La ficha recoge la advocación uruguaya, la proclamación como Patrona del Uruguay atribuida a san Juan XXIII en 1961 y la visita de san Juan Pablo II a Florida en 1988. La fuente litúrgica enlazada es la *Liturgia de las Horas* aprobada por el Consejo Permanente de la Conferencia Episcopal del Uruguay en 1992. Hay una **inconsistencia interna de calendario** que debe resolverse antes de validar: el campo feast fija el 8 de noviembre como solemnidad, mientras que el texto histórico y la nota de la ficha mencionan la fiesta tradicional el segundo domingo de noviembre y la peregrinación nacional en esa fecha. No se debe confundir la fecha litúrgica fija con la peregrinación móvil. Las referencias bíblicas están en un listado general, no asignadas a cada día. Las fuentes pontificias e institucionales se citan sin URL directa, salvo el documento litúrgico.
+
+| Día | Tema | Título | Intención | Observación del cotejo |
+|---:|---|---|---|---|
+| 1 | Fe | Confiar en Dios | Por Uruguay y todos sus habitantes. | Correspondencia general; el aprendizaje mariano-cristológico es adecuado, pero no se identifica lectura bíblica diaria. |
+| 2 | Esperanza | Mirar el futuro con confianza | Por quienes atraviesan dificultades o incertidumbre. | Buen criterio al distinguir tradición popular y dato histórico; la intención es general y la acción se enfoca en discernir memoria y documentación. |
+| 3 | Unidad | Construir fraternidad | Por la unidad de las familias y del pueblo uruguayo. | Correspondencia clara entre tema, aprendizaje, reflexión e intención. |
+| 4 | Libertad | Vivir la libertad con responsabilidad | Por quienes trabajan por la paz y el bien común. | Coherencia entre libertad responsable, dignidad y bien común; el contexto del santuario funciona como marco, no como fuente específica del tema. |
+| 5 | Familia | Cuidar el hogar | Por las familias uruguayas. | La narración se centra en el patronazgo nacional; el aprendizaje sobre responsabilidad ciudadana no desarrolla directamente la familia. Reflexión, oración y acción sí corresponden a la intención. |
+| 6 | Caridad | Servir al necesitado | Por los pobres, enfermos y personas necesitadas. | Correspondencia adecuada entre caridad, reflexión, intención y acción; la visita pontificia aporta contexto, pero falta cita concreta del texto de 1988. |
+| 7 | Perseverancia | Permanecer firmes | Por quienes atraviesan pruebas prolongadas. | Correspondencia clara entre discipulado, perseverancia y servicio. |
+| 8 | Paz | Ser instrumentos de reconciliación | Por la paz y la reconciliación en Uruguay y en el mundo. | Correspondencia clara; la peregrinación se conecta con reconciliación y gestos concretos de paz. |
+| 9 | Entrega | Caminar con María hacia Cristo | Por Uruguay, su Iglesia y todos sus hijos. | Cierre coherente, con énfasis en fraternidad, justicia y orientación cristológica. |
+
+**Hallazgo:** secuencia diaria generalmente coherente. El problema prioritario es la inconsistencia entre el 8 de noviembre y el segundo domingo de noviembre; separar claramente solemnidad litúrgica y peregrinación nacional. Completar enlaces directos de las fuentes históricas y pontificias. Estado operativo: **Pendiente de auditoría**.
+
+### Nuestra Señora del Pilar — fila CSV 99
+
+La ficha distingue adecuadamente la tradición local sobre la manifestación de María al apóstol Santiago de los datos históricos documentados: indica que el relato escrito más antiguo conocido se conserva en un códice relacionado con el archivo del Pilar y fue puesto por escrito a finales del siglo XIII. También atribuye a san Juan Pablo II la caracterización de la tradición como local y antigua. El 12 de octubre se registra como Fiesta en el calendario propio de España, sin presentarlo como solemnidad universal. Las referencias bíblicas globales incluyen Lucas 1, Juan 2 y Hechos 1 y 8, pero no están asignadas a cada jornada salvo la mención explícita de Lucas 1,38 en la acción del día 9. Las cinco fuentes citadas carecen de enlaces directos en el JSON; completar las URLs oficiales y la referencia archivística del códice. No hay fragmentos diarios de escritos propios.
+
+| Día | Tema | Título | Intención | Observación del cotejo |
+|---:|---|---|---|---|
+| 1 | Fe | Permanecer firmes en la fe | Por España, Aragón y Zaragoza. | Correspondencia clara; el aprendizaje sobre memoria e identidad espiritual es pertinente. |
+| 2 | Esperanza | Confiar en la ayuda de Dios | Por quienes atraviesan momentos de incertidumbre. | Adecuada distinción entre tradición y hecho documentado; la reflexión y la oración se corresponden con la intención. |
+| 3 | Evangelización | Anunciar a Cristo | Por la evangelización de los pueblos. | Correspondencia sólida entre memoria histórica, rigor en las fuentes y transmisión de la fe. |
+| 4 | Perseverancia | No abandonar el camino | Por quienes se sienten cansados o desanimados. | La imagen de la columna se utiliza como símbolo de perseverancia; la aplicación cristológica es coherente. |
+| 5 | Familia | Cuidar a quienes amamos | Por las familias y sus necesidades. | La narración sobre el santuario y la peregrinación no desarrolla directamente la vida familiar; aprendizaje y acción sí orientan hacia la acogida y el hogar. |
+| 6 | Caridad | Servir al hermano | Por los pobres, enfermos y personas necesitadas. | Correspondencia clara entre reflexión, intención y acción; el contexto pontificio no se documenta con cita textual. |
+| 7 | Unidad | Construir comunión | Por la unidad de la Iglesia y de las comunidades. | Correspondencia adecuada con la proyección de la advocación a pueblos de lengua española; evitar identificar unidad cultural con uniformidad. |
+| 8 | Confianza | Poner nuestra vida en manos de Dios | Por quienes buscan consuelo y fortaleza. | Coherencia entre confianza, oración y aplicación pastoral; la referencia a la tradición debe conservar su carácter de tradición. |
+| 9 | Entrega | Caminar siempre hacia Cristo | Por España, los pueblos hispánicos, la Iglesia y todos sus hijos. | Cierre cristológico coherente; Lucas 1,38 aparece en la acción, aunque convendría integrarlo como lectura del día. |
+
+**Hallazgo:** buena coherencia general y cuidado explícito al distinguir tradición de documentación. El principal pendiente es bibliográfico: enlaces directos a los discursos pontificios y a la fuente archivística del relato medieval. Revisar también que la referencia a la Hispanidad no se convierta en una afirmación histórica o cultural simplificadora. Estado operativo: **Pendiente de auditoría**.
+
+### Nuestra Señora de la Candelaria — fila CSV 102
+
+La ficha se refiere específicamente a la advocación venerada en el Cerro de La Popa, Cartagena de Indias. Es importante conservar la precisión litúrgica que ya contiene: el 2 de febrero es la Fiesta de la Presentación del Señor; la advocación se celebra ese día en distintas iglesias particulares, pero la ficha no le atribuye un rango mariano independiente. La historia recoge la visita de san Juan Pablo II a Cartagena el 6 de julio de 1986 y la coronación de la imagen, así como la carta apostólica *Quantum Beatissimam* del 20 de agosto de 1986. Las fuentes están identificadas por título y fecha, pero no contienen enlaces directos. El listado de seis referencias bíblicas es global; algunas jornadas sí citan pasajes en el cuerpo, como Lucas 2,22-32 en el día 3. No hay fragmentos diarios de escritos propios.
+
+| Día | Tema | Título | Intención | Observación del cotejo |
+|---:|---|---|---|---|
+| 1 | Luz | Acoger a Cristo | Por quienes viven en oscuridad, angustia o desesperanza. | Correspondencia temática clara y centrada en Cristo, luz de las naciones. La acción de encender una vela requiere recordar que debe hacerse en lugar seguro. |
+| 2 | Fe | Confiar en Dios | Por quienes atraviesan pruebas de fe. | Correspondencia adecuada; el aprendizaje sobre el santuario como lugar de oración es general. |
+| 3 | Esperanza | Caminar hacia adelante | Por las personas que sufren y necesitan consuelo. | Correspondencia bíblica directa con la Presentación del Señor y Simeón; el pasaje indicado es pertinente. |
+| 4 | Familia | Construir unidad | Por las familias de Cartagena y Colombia. | Correspondencia clara entre familia, diálogo, perdón e intención. |
+| 5 | Caridad | Servir al necesitado | Por los pobres y quienes carecen de apoyo. | **Desajuste parcial:** el aprendizaje se concentra en la diferencia entre veneración y adoración y en la coronación de la imagen, sin desarrollar suficientemente la caridad; reflexión y acción sí corresponden. |
+| 6 | Evangelización | Llevar la luz del Evangelio | Por la Iglesia y quienes anuncian el Evangelio. | Correspondencia clara entre misión, testimonio y anuncio de Cristo. |
+| 7 | Unidad | Vivir como hermanos | Por la unidad de las comunidades cristianas. | Correspondencia clara; el aprendizaje añade formación cristiana y caridad como condiciones de una piedad popular fecunda. |
+| 8 | Perseverancia | Mantenerse fiel | Por quienes están cansados o desanimados. | Correspondencia clara entre renovación espiritual y servicio cotidiano. |
+| 9 | Entrega | Presentar la vida a Dios | Por Cartagena, Colombia y todos los peregrinos que acuden a María. | Cierre coherente con la advocación y con la imagen de Cristo como luz del mundo. |
+
+**Hallazgo:** estructura globalmente coherente y con referencias bíblicas pertinentes, aunque no todas están individualizadas. Revisar el día 5 para que el aprendizaje explique cómo la veneración mariana conduce a la caridad concreta. Completar enlaces oficiales a la homilía de 1986 y a *Quantum Beatissimam*. Estado operativo: **Pendiente de auditoría**.
+
+### Registros previamente completados en este tramo del inventario
+
+- **Fila 100 — Nuestra Señora de la Almudena:** el CSV registra revisión humana completada de 9/9 jornadas y oraciones, cinco fuentes oficiales y corrección de la fecha de coronación (10 de noviembre de 1948; 1908 corresponde al patronazgo de Madrid por Pío X). No se vuelve a contar.
+- **Fila 101 — Nuestra Señora de los Desamparados:** el CSV registra revisión humana completada de 9/9, siete fuentes oficiales/institucionales y distinción entre la fiesta popular del segundo domingo de mayo y la solemnidad litúrgica local del programa de 2025. No se vuelve a contar.
+- **Fila 103 — Nuestra Señora de Las Lajas:** el CSV registra revisión humana completada de 9/9, cotejo de discrepancias entre fuentes de 2022 y programa local de 2026, y distinción entre la fecha tradicional del 15 y la celebración patronal local del 16, sin rango litúrgico técnico acreditado. No se vuelve a contar.
+- **Fila 104 — Nuestra Señora del Valle:** el CSV registra revisión humana completada de 9/9, cuatro fuentes oficiales y corrección de 1541 a 1542 para el episodio del huracán según la Conferencia Episcopal Venezolana, además de la verificación de coronación, patronazgo y celebración local. No se vuelve a contar.
+- **Fila 105 — Nuestra Señora del Rosario de Chiquinquirá de Maracaibo:** el CSV registra revisión humana completada de 9/9 y cinco fuentes; se conserva el relato de 1709 como tradición y se modeló la solemnidad local del 18 de noviembre. La fuente primaria del decreto de 1920 sigue sin localizarse. No se vuelve a contar ni se presenta ese punto como verificación definitiva.
+
+**Balance del bloque 12:** tres novenas nuevas y 27 jornadas inspeccionadas. Las otras cinco filas del tramo ya tenían revisión humana registrada en el inventario. El avance acumulado queda en **95/119 novenas (855/1.071 jornadas)**; restan **24 novenas (216 jornadas)**. Este avance es estructural y documental; no equivale a aprobación doctrinal, bibliográfica ni de derechos. No se modificaron JSON ni contenido visible de la PWA.
