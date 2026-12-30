@@ -1559,3 +1559,140 @@ Las fuentes de la Santa Sede documentan la vida y beatificación de Ceferino. No
 | 9 | Entrega al servicio | Poner la vida al servicio de los demás | Por nuestra intención particular y por todos los jóvenes que desean construir una vida con sentido. | Pendiente de auditoría |
 
 **Balance del bloque:** 8 novenas y 72 jornadas adicionales inspeccionadas. El avance acumulado de esta matriz queda en **72/119 novenas (648/1.071 jornadas)**; restan **47 novenas (423 jornadas)**. Este avance es estructural: no significa que las lecturas estén aprobadas ni que las 9 jornadas tengan textos bíblicos propios. No se modifica contenido visible de la aplicación. La revisión de la selección dinámica de `acompanamientoEspiritualService.js` sigue siendo necesaria.
+
+
+### Bloque 9 — ocho novenas (72 jornadas): cotejo estructural
+
+**Archivos inspeccionados en `main`:** `beata-ana-de-los-angeles-monteagudo.json`, `beata-laura-vicuna.json`, `beata-guadalupe-ortiz-de-landazuri.json`, `beato-fulton-j-sheen.json`, `virgen-de-guadalupe.json`, `virgen-del-carmen.json`, `virgen-de-fatima.json`, `virgen-de-lourdes.json`. Se cotejó el inventario CSV, las nueve jornadas de cada ficha, `data/escritos.json` y el servicio `js/services/acompanamientoEspiritualService.js`.
+
+**Hallazgo técnico transversal:** las cuatro novenas marianas sí incluyen referencia bíblica por jornada (36 referencias en total), pero los JSON solo almacenan referencia y título, no el texto bíblico completo. Las cuatro novenas de beatas/beato no incluyen `days[].bible`. El acompañamiento visible se resuelve dinámicamente: si la novena no tiene un fragmento propio coincidente en el banco, el servicio selecciona una cita pontificia por coincidencia de palabras clave y, si no encuentra coincidencia, usa la primera entrada como alternativa. Por tanto, no se puede afirmar que cada jornada tenga una lectura específica del santo ni que la cita seleccionada sea necesariamente la más pertinente. La auditoría de este bloque es estructural; las categorías B/C/D/E no se asignan todavía.
+
+#### Beata Ana de los Ángeles Monteagudo
+
+Las fuentes incluidas son la homilía de beatificación, la carta apostólica *Exoptatus quidem* y una ficha de la Orden de Predicadores. No hay perfil ni fragmentos diarios de Ana en `data/escritos.json`. Las jornadas recorren contemplación, vocación, servicio, discernimiento, caridad, cuidado, reconciliación, oración por difuntos y perseverancia. La secuencia es internamente coherente como itinerario espiritual general, pero falta demostrar su relación específica con escritos, decisiones y hechos documentados de Ana. La jornada 8 requiere apoyo doctrinal/litúrgico propio para la oración por los difuntos; no basta la biografía.
+
+| Día | Tema | Título | Intención | Estado |
+|---:|---|---|---|---|
+| 1 | Buscar a Dios en la contemplación | Hacer espacio para Dios | Por quienes desean profundizar su vida de oración. | Pendiente de auditoría |
+| 2 | Fidelidad a la vocación | Responder con generosidad a la llamada | Por quienes disciernen su vocación y por quienes acompañan ese proceso. | Pendiente de auditoría |
+| 3 | Obediencia y servicio | Servir también en lo pequeño | Por quienes sirven silenciosamente en sus familias, comunidades e iglesias. | Pendiente de auditoría |
+| 4 | Consejo y discernimiento | Acompañar con sabiduría | Por quienes necesitan orientación para tomar decisiones importantes. | Pendiente de auditoría |
+| 5 | Caridad con los necesitados | Abrir el corazón al pobre | Por las personas que viven pobreza, soledad o necesidades materiales. | Pendiente de auditoría |
+| 6 | Consuelo y cuidado | Acompañar el sufrimiento | Por los enfermos, las personas que sufren y quienes los cuidan. | Pendiente de auditoría |
+| 7 | Perdón y reconciliación | Elegir la misericordia | Por las familias y comunidades heridas por conflictos, divisiones o resentimientos. | Pendiente de auditoría |
+| 8 | Oración por los difuntos | Recordar a quienes nos precedieron | Por nuestros familiares y amigos difuntos y por quienes nadie recuerda en la oración. | Pendiente de auditoría |
+| 9 | Perseverar en la prueba | Permanecer unidos a Cristo | Por quienes atraviesan pruebas prolongadas y necesitan fortaleza para perseverar. | Pendiente de auditoría |
+
+#### Beata Laura Vicuña
+
+Las fuentes registradas son la homilía de beatificación y documentación de la Santa Sede. No hay entrada de Laura Vicuña ni fragmentos suyos en el banco de escritos; la entrada de Santa Laura Montoya que existe allí es una persona distinta y no debe confundirse. Los temas cubren fe juvenil, Eucaristía, dignidad, familia, sufrimiento, enfermedad, vocación, libertad y fidelidad. Es importante revisar con especial cuidado la formulación histórica de «pureza» y sacrificio: no debe sugerir culpabilización de víctimas, aceptación pasiva de violencia o que el sufrimiento sea deseable. La intención del día 3, centrada en protección frente a violencia y abuso, es pastoralmente valiosa y debe conservar esa orientación protectora.
+
+| Día | Tema | Título | Intención | Estado |
+|---:|---|---|---|---|
+| 1 | Alegría de una fe joven | Crecer cerca de Jesús | Por los jóvenes que buscan sentido y dirección para su vida. | Pendiente de auditoría |
+| 2 | Eucaristía y oración | Permanecer cerca de Cristo | Por quienes desean recuperar una vida de oración más constante. | Pendiente de auditoría |
+| 3 | Pureza y dignidad | Cuidar el corazón | Por quienes viven situaciones de violencia, abuso o presión y necesitan protección y apoyo. | Pendiente de auditoría |
+| 4 | Amor a la familia | Buscar el bien de quienes amamos | Por las familias heridas por conflictos, separaciones o dificultades. | Pendiente de auditoría |
+| 5 | Entrega y sacrificio | Ofrecer el dolor con esperanza | Por quienes atraviesan sufrimientos que no pueden resolver por sí mismos. | Pendiente de auditoría |
+| 6 | Perseverancia en la enfermedad | Mantener la esperanza | Por los enfermos, sus familias y quienes los cuidan. | Pendiente de auditoría |
+| 7 | Vocación y servicio | Descubrir una llamada | Por quienes disciernen una vocación y por quienes los acompañan. | Pendiente de auditoría |
+| 8 | Amor que busca el bien | Servir sin dominar | Por quienes acompañan a familiares que atraviesan crisis de fe o de vida. | Pendiente de auditoría |
+| 9 | Fidelidad hasta el final | Permanecer en Cristo | Por quienes necesitan fortaleza para permanecer fieles en medio de las pruebas. | Pendiente de auditoría |
+
+#### Beata Guadalupe Ortiz de Landázuri
+
+Las fuentes oficiales registradas documentan la beatificación y su vida. No hay perfil ni fragmentos diarios propios en el banco de escritos. La novena presenta correspondencia temática clara con actividades y rasgos biográficos que deben documentarse: santidad en lo cotidiano, vida sacramental, estudio y ciencia, educación, misión, alegría, trabajo, acogida y perseverancia. No convertir esa correspondencia temática en prueba de que las formulaciones actuales procedan de Guadalupe. Las jornadas 3 y 4 necesitan fuentes concretas para la relación entre formación científica, docencia y servicio; el día 5 requiere contexto histórico de su labor apostólica.
+
+| Día | Tema | Título | Intención | Estado |
+|---:|---|---|---|---|
+| 1 | Buscar a Dios en lo cotidiano | La santidad también se vive cada día | Por quienes desean encontrar a Dios en sus actividades diarias. | Pendiente de auditoría |
+| 2 | Oración y vida sacramental | Poner a Cristo en el centro | Por quienes desean recuperar una vida espiritual más constante. | Pendiente de auditoría |
+| 3 | Estudio y ciencia | Buscar la verdad con responsabilidad | Por estudiantes, investigadores, científicos y profesores. | Pendiente de auditoría |
+| 4 | Educación y formación | Ayudar a otros a crecer | Por profesores, educadores, estudiantes y quienes acompañan procesos de formación. | Pendiente de auditoría |
+| 5 | Servicio y misión | Poner los talentos al servicio | Por quienes sirven en contextos nuevos o lejos de su lugar de origen. | Pendiente de auditoría |
+| 6 | Alegría en la dificultad | Transformar las pruebas en ocasión de fe | Por quienes atraviesan situaciones familiares, económicas o personales difíciles. | Pendiente de auditoría |
+| 7 | Trabajo y responsabilidad | Trabajar con sentido | Por trabajadores, profesionales, estudiantes y personas que buscan empleo. | Pendiente de auditoría |
+| 8 | Acogida y servicio a los demás | Ser un don para otros | Por las personas que se sienten solas, poco comprendidas o necesitadas de apoyo. | Pendiente de auditoría |
+| 9 | Perseverancia y entrega | Caminar con los pies en la tierra y la mirada en Dios | Por quienes necesitan fortaleza para perseverar en una vocación, trabajo, estudio o compromiso. | Pendiente de auditoría |
+
+#### Beato Fulton J. Sheen
+
+La ficha registra fuentes de Vatican News, del Dicasterio para las Causas de los Santos y de la fundación dedicada a Sheen. No hay perfil ni fragmentos diarios de Sheen en el banco de escritos. La ficha presenta un hallazgo automático de repetición; debe cotejarse el contenido exacto de los campos repetidos antes de clasificarlo como defecto editorial. Los temas sobre verdad, conversión, formación, enseñanza y comunicación del Evangelio guardan relación general con su ministerio, pero hay desajustes visibles: las intenciones de los días 5 y 6 no reflejan directamente los títulos sobre medios y Eucaristía, y la del día 7 tampoco concreta la enseñanza eclesial. Revisar cada intención y reflexión en conjunto, sin alterar el contenido durante esta fase.
+
+| Día | Tema | Título | Intención | Estado |
+|---:|---|---|---|---|
+| 1 | Una inteligencia al servicio de la verdad | Una inteligencia al servicio de la verdad | Por quienes buscan a Dios y desean comprender el sentido de su vida. | Pendiente de auditoría |
+| 2 | Descubrir la vocación | Descubrir la vocación | Por quienes atraviesan procesos de conversión y necesitan fortaleza. | Pendiente de auditoría |
+| 3 | Formarse para anunciar el Evangelio | Formarse para anunciar el Evangelio | Por estudiantes, docentes y personas que buscan la verdad. | Pendiente de auditoría |
+| 4 | La enseñanza como servicio | La enseñanza como servicio | Por quienes ponen sus capacidades al servicio de los demás. | Pendiente de auditoría |
+| 5 | Comunicar el Evangelio en los medios | Comunicar el Evangelio en los medios | Por quienes necesitan ordenar su vida y encontrar paz interior. | Pendiente de auditoría |
+| 6 | La oración y la Eucaristía | La oración y la Eucaristía | Por quienes viven dificultades y necesitan humildad para pedir ayuda. | Pendiente de auditoría |
+| 7 | Acompañar a la Iglesia | Acompañar a la Iglesia | Por enfermos, pobres y personas que necesitan acompañamiento. | Pendiente de auditoría |
+| 8 | Comunicar con claridad y caridad | Comunicar con claridad y caridad | Por quienes perseveran en una vocación o servicio difícil. | Pendiente de auditoría |
+| 9 | Perseverar en la misión | Perseverar en la misión | Por la intención particular con la que realizo esta novena. | Pendiente de auditoría |
+
+#### Nuestra Señora de Guadalupe
+
+Las jornadas incluyen nueve referencias bíblicas: Lucas 1,26-38; Lucas 1,46-55; Isaías 41,10; Juan 2,1-11; Josué 24,15; Efesios 2,13-18; Hebreos 12,1-3; Mateo 28,19-20; Juan 19,25-27. La secuencia se relaciona con la Anunciación, el Magníficat, la confianza, la mediación de María hacia Cristo, la familia, la unidad, la peregrinación, la misión y el discipulado. Las fuentes institucionales incluyen el decreto de la Santa Sede, documentos sobre san Juan Diego y recursos de la Basílica sobre el *Nican Mopohua*. La auditoría debe distinguir el texto histórico del *Nican Mopohua*, su transmisión y las interpretaciones devocionales posteriores; no presentar automáticamente cada detalle narrativo como dato histórico de idéntico grado de certeza. Confirmar que las citas bíblicas se reproduzcan desde una traducción con derechos compatibles.
+
+| Día | Tema | Título | Referencia bíblica | Estado |
+|---:|---|---|---|---|
+| 1 | María escucha y acoge | Abrir el corazón a Dios | Lucas 1,26-38 | Pendiente de auditoría |
+| 2 | La humildad de Juan Diego | Dios mira a los pequeños | Lucas 1,46-55 | Pendiente de auditoría |
+| 3 | No tengas miedo | Confiar en el cuidado de Dios | Isaías 41,10 | Pendiente de auditoría |
+| 4 | María lleva a Cristo | Ser presencia que consuela | Juan 2,1-11 | Pendiente de auditoría |
+| 5 | Una casita sagrada | Hacer de la familia un lugar de encuentro | Josué 24,15 | Pendiente de auditoría |
+| 6 | Una madre para los pueblos | Construir unidad | Efesios 2,13-18 | Pendiente de auditoría |
+| 7 | Peregrinar con esperanza | Caminar aunque no veamos todo claro | Hebreos 12,1-3 | Pendiente de auditoría |
+| 8 | Llevar el Evangelio con respeto | Servir a los demás | Mateo 28,19-20 | Pendiente de auditoría |
+| 9 | María nos conduce a Cristo | Vivir como discípulos | Juan 19,25-27 | Pendiente de auditoría |
+
+#### Nuestra Señora del Carmen
+
+Las nueve jornadas incluyen referencias bíblicas: 1 Reyes 18,36-39; Lucas 2,19; Lucas 1,38; Juan 2,1-11; Salmo 121,1-8; Gálatas 3,27; Juan 19,25-27; Hechos 1,12-14; Hebreos 12,1-3. La secuencia articula espiritualidad carmelitana, escucha de la Palabra, respuesta vocacional, seguimiento de Cristo, protección de viajeros, escapulario, compasión, comunidad y perseverancia. Es necesario reforzar la relación entre el día 1 y la tradición del Carmelo/Elías; el pasaje de 1 Reyes es pertinente al profeta, pero la conexión histórica y espiritual debe explicarse sin sugerir que el texto bíblico menciona directamente la advocación mariana. Para el escapulario, usar fuentes oficiales de la Iglesia y formularlo como signo de compromiso cristiano, no como garantía automática de salvación o protección. Las fuentes de la Conferencia Episcopal de Colombia y la Santa Sede dan contexto pastoral y devocional.
+
+| Día | Tema | Título | Referencia bíblica | Estado |
+|---:|---|---|---|---|
+| 1 | El Carmelo: buscar a Dios | Subir al monte de la oración | 1 Reyes 18,36-39 | Pendiente de auditoría |
+| 2 | María escucha la Palabra | Guardar la palabra en el corazón | Lucas 2,19 | Pendiente de auditoría |
+| 3 | María dice sí | Confiar y responder | Lucas 1,38 | Pendiente de auditoría |
+| 4 | María conduce a Cristo | Hacer lo que Él nos diga | Juan 2,1-11 | Pendiente de auditoría |
+| 5 | María acompaña los caminos | Caminar con prudencia y esperanza | Salmo 121,1-8 | Pendiente de auditoría |
+| 6 | El escapulario como compromiso | Vestir la fe con la vida | Gálatas 3,27 | Pendiente de auditoría |
+| 7 | María junto al que sufre | Acompañar con compasión | Juan 19,25-27 | Pendiente de auditoría |
+| 8 | María y la comunidad | Servir y construir fraternidad | Hechos 1,12-14 | Pendiente de auditoría |
+| 9 | Llegar a Cristo | Perseverar en el camino | Hebreos 12,1-3 | Pendiente de auditoría |
+
+#### Nuestra Señora de Fátima
+
+Las nueve jornadas incluyen referencias bíblicas: Lucas 11,1-4; Marcos 1,14-15; Lucas 2,19; Romanos 12,1-2; Romanos 12,21; Filipenses 4,8-9; Romanos 5,3-5; Mateo 5,9; Hebreos 12,1-3. La secuencia recoge oración, conversión, Rosario, penitencia, reparación, vida interior, esperanza, paz y perseverancia. Hay correspondencia temática general con el mensaje de Fátima, pero debe verificarse cada vínculo con la documentación oficial del Santuario y el texto del Mensaje de Fátima. En especial, evitar que penitencia y sacrificio se interpreten como búsqueda del dolor, y explicar reparación con lenguaje cristiano claro, sin atribuciones apócrifas a los videntes. El pasaje de Romanos 12,1-2 debe leerse en su contexto de vida ofrecida a Dios y transformación, no como legitimación del sufrimiento impuesto.
+
+| Día | Tema | Título | Referencia bíblica | Estado |
+|---:|---|---|---|---|
+| 1 | Oración | Aprender a orar con confianza | Lucas 11,1-4 | Pendiente de auditoría |
+| 2 | Conversión | Dejar que Dios transforme el corazón | Marcos 1,14-15 | Pendiente de auditoría |
+| 3 | Rosario | Contemplar a Cristo con María | Lucas 2,19 | Pendiente de auditoría |
+| 4 | Penitencia | Ofrecer el sacrificio con amor | Romanos 12,1-2 | Pendiente de auditoría |
+| 5 | Reparación | Responder al mal con amor | Romanos 12,21 | Pendiente de auditoría |
+| 6 | Inmaculado Corazón | Guardar a Dios en el corazón | Filipenses 4,8-9 | Pendiente de auditoría |
+| 7 | Esperanza | Confiar en medio de las dificultades | Romanos 5,3-5 | Pendiente de auditoría |
+| 8 | Paz | Ser constructores de paz | Mateo 5,9 | Pendiente de auditoría |
+| 9 | Perseverancia | Caminar con esperanza hacia Cristo | Hebreos 12,1-3 | Pendiente de auditoría |
+
+#### Nuestra Señora de Lourdes
+
+Las nueve jornadas incluyen referencias bíblicas: Lucas 11,1-4; Marcos 1,14-15; Romanos 12,1-2; Juan 14,27; Romanos 12,15; Lucas 1,46-49; Romanos 5,3-5; 2 Corintios 1,3-4; Hebreos 12,1-3. La secuencia aborda oración, conversión, penitencia, confianza, enfermos, Inmaculada Concepción, esperanza, servicio y perseverancia. Las fuentes del Santuario de Lourdes documentan a Bernardita, las apariciones y el reconocimiento eclesial; el cotejo debe mantener separados los hechos documentados, el testimonio de Bernardita, la interpretación eclesial y las prácticas devocionales. La oración por enfermos debe evitar cualquier promesa de curación física y destacar acompañamiento, dignidad, atención sanitaria y esperanza. El día 6 requiere revisar la conexión entre la Inmaculada Concepción y Lucas 1,46-49: el pasaje es mariano, pero no es por sí mismo el relato de la definición dogmática ni de la aparición.
+
+| Día | Tema | Título | Referencia bíblica | Estado |
+|---:|---|---|---|---|
+| 1 | Oración | Aprender a orar con sencillez | Lucas 11,1-4 | Pendiente de auditoría |
+| 2 | Conversión | Dejar que Dios transforme el corazón | Marcos 1,14-15 | Pendiente de auditoría |
+| 3 | Penitencia | Ofrecer con amor | Romanos 12,1-2 | Pendiente de auditoría |
+| 4 | Confianza | No tener miedo | Juan 14,27 | Pendiente de auditoría |
+| 5 | Los enfermos | Acompañar al que sufre | Romanos 12,15 | Pendiente de auditoría |
+| 6 | La Inmaculada Concepción | Cuidar la vida interior | Lucas 1,46-49 | Pendiente de auditoría |
+| 7 | Esperanza | Esperar aun en la dificultad | Romanos 5,3-5 | Pendiente de auditoría |
+| 8 | Servicio | Ser consuelo para otros | 2 Corintios 1,3-4 | Pendiente de auditoría |
+| 9 | Perseverancia | Caminar con María hacia Cristo | Hebreos 12,1-3 | Pendiente de auditoría |
+
+**Balance del bloque:** 8 novenas y 72 jornadas adicionales inspeccionadas. El avance acumulado de esta matriz queda en **80/119 novenas (720/1.071 jornadas)**; restan **39 novenas (351 jornadas)**. El avance es estructural y no equivale a aprobación doctrinal, bibliográfica o de derechos. No se modificó ningún JSON ni contenido visible de la PWA. Quedan pendientes el cotejo directo de las citas bíblicas con una edición de traducción identificada, la inspección visual de cada lectura dinámica y la verificación de fuentes primarias y derechos de reproducción.
