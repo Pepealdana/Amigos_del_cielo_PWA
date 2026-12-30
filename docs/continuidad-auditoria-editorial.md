@@ -49,3 +49,7 @@ Navidad/Aguinaldos y Divina Misericordia quedan excluidas y preservadas. Santo N
 **Siguiente paso:** revisar San Antonio de Padua. Su ficha y sus fuentes oficiales deben cotejarse, prestando atención a sus sermones y escritos auténticos. Después continuar con San Agustín de Hipona y San Benito Abad, revisando respectivamente sus obras y la Regla de san Benito cuando sean pertinentes.
 
 El universo sigue siendo 119 novenas estándar, incluida Santo Niño de Atocha, y 1.071 jornadas. Ninguna novena está todavía aprobada editorialmente bajo v2; las nueve propuestas de San José no se contabilizan como aprobaciones.
+
+**San Antonio de Padua:** nueve propuestas preparadas en el CSV v2. Se identificaron sus escritos auténticos (*Sermones Dominicales* y *Sermones Festivos*); cuatro fragmentos muy breves se documentaron con volumen/página mediante la audiencia de Benedicto XVI de 10-02-2010. Las traducciones castellanas requieren cotejo y verificación de derechos antes de implementar. También se registró que `data/escritos.json` no tiene todavía ficha de San Antonio y que el servicio dinámico no selecciona sus sermones. Las nueve filas están en `PROPUESTA_PREPARADA`, no aprobadas.
+
+**Siguiente paso:** San Agustín de Hipona. Priorizar *Confesiones* y otros escritos auténticos según el tema de cada jornada; verificar edición y traducción. Después, San Benito Abad y su *Regla de los monjes*.
