@@ -394,3 +394,240 @@ notas:
 ```
 
 **Fin del registro inicial.** Este documento debe actualizarse en cada bloque de auditoría para que el trabajo sea recuperable entre conversaciones.
+
+## 10. Cotejo literal de temas e intenciones — bloque 1 (16 novenas)
+
+Los siguientes datos se extrajeron de los archivos JSON de `main` y se cotejaron con sus nueve objetos `days[]`. Los resúmenes de intención conservan el sentido de `intention.text`; para la sustitución editorial se deberá consultar el texto literal del JSON. La columna «estado editorial» no fuerza una categoría B/C/D/E si no se ha inspeccionado la salida real del renderizador «Para meditar».
+
+### San José
+| Día | Tema | Título | Intención (resumen fiel) | Estado editorial |
+|---:|---|---|---|---|
+| 1 | La justicia | Un hombre justo ante Dios | Personas en conflictos familiares, laborales o personales que necesitan prudencia. | B: lectura Mt 1,19 con texto; cotejar correspondencia y fuente de traducción. |
+| 2 | La vocación | Llamado a una misión | Discernimiento vocacional, matrimonios y responsabilidades familiares. | B: Mt 1,20 con texto. |
+| 3 | La obediencia | Escuchar y actuar | Quienes buscan orientación y fidelidad a la fe. | B: Mt 1,24 con texto. |
+| 4 | La acogida | Recibir y proteger | Familias que reciben un miembro, acogida de niños y hogares seguros. | B: Lc 2,7 con texto. |
+| 5 | La protección | Custodiar en la dificultad | Niños, familias desplazadas, migrantes, refugiados y personas que necesitan protección. | B: Mt 2,14 con texto. |
+| 6 | La vida cotidiana | La familia de Nazaret | Familias que buscan unidad y bienestar del hogar. | B: Lc 2,51-52 con texto. |
+| 7 | El trabajo | Trabajar con dignidad | Desempleados, trabajadores y personas con condiciones laborales difíciles. | B: Mt 13,55 con texto. |
+| 8 | El silencio y la búsqueda de Dios | Guardar y meditar en el corazón | Personas con ansiedad, incertidumbre o confusión. | B: Lc 2,19 con texto. |
+| 9 | La custodia y la esperanza | Confiar nuestras necesidades a San José | Iglesia, familias e intenciones personales. | B: Lc 2,16 con texto. |
+
+### San Antonio de Padua
+| Día | Tema | Título | Intención (resumen fiel) | Estado editorial |
+|---:|---|---|---|---|
+| 1 | La búsqueda de Dios | Un joven que buscó al Señor | Quienes buscan a Dios, dudan o se han alejado de la fe. | D provisional: no hay objeto bible diario; verificar acompañamiento dinámico. |
+| 2 | La formación | La Palabra de Dios como alimento | Estudiantes, docentes, catequistas y buscadores de sabiduría. | D provisional |
+| 3 | La vocación | De Fernando a Antonio | Quienes disciernen vocación y se preparan para servir. | D provisional |
+| 4 | La providencia | Cuando el camino cambia | Quienes afrontan cambios inesperados, enfermedad o proyectos frustrados. | D provisional |
+| 5 | La predicación | Anunciar el Evangelio | Sacerdotes, catequistas, misioneros y evangelizadores. | D provisional |
+| 6 | La enseñanza | La fe que se estudia y se comparte | Quienes enseñan, estudian y forman a otros. | D provisional |
+| 7 | La oración | El silencio que abre el corazón | Quienes viven ansiedad, preocupación o cansancio interior. | D provisional |
+| 8 | La caridad | La fe que se convierte en servicio | Personas con necesidades materiales o espirituales y quienes las ayudan. | D provisional |
+| 9 | La perseverancia | Permanecer fiel hasta el final | Quienes necesitan perseverar e intención particular. | D provisional |
+
+### San Agustín de Hipona
+| Día | Tema | Título | Intención (resumen fiel) | Estado editorial |
+|---:|---|---|---|---|
+| 1 | La inquietud del corazón | Un joven que buscaba la verdad | Quienes buscan respuestas sobre Dios, la fe y el sentido de la vida. | D provisional |
+| 2 | Las búsquedas que no llenan | Reconocer lo que nos aleja | Quienes desean abandonar hábitos dañinos y cambiar. | D provisional |
+| 3 | La búsqueda de la verdad | Cuando la inteligencia también busca a Dios | Estudiantes, docentes, investigadores y buscadores honestos de la verdad. | D provisional |
+| 4 | La conversión | Un corazón que decide cambiar | Quienes desean reconciliarse con Dios y convertirse. | D provisional |
+| 5 | La gracia y la compañía | Mónica, Ambrosio y una nueva vida | Familias y padres/madres que oran por sus hijos. | D provisional |
+| 6 | El servicio | Del deseo de retirarse al llamado a pastorear | Sacerdotes, religiosos, obispos y personas al servicio de la Iglesia. | D provisional |
+| 7 | La caridad pastoral | Una vida entregada a los demás | Servidores de comunidades y obras de ayuda. | D provisional |
+| 8 | La vida interior | Un corazón que aprende a descansar en Dios | Personas con inquietud, soledad, confusión o cansancio. | D provisional |
+| 9 | La perseverancia y el legado | Seguir buscando hasta el final | Quienes perseveran en un cambio y todas las intenciones presentadas. | D provisional |
+
+### San Benito Abad
+| Día | Tema | Título | Intención (resumen fiel) | Estado editorial |
+|---:|---|---|---|---|
+| 1 | La búsqueda de Dios | Un joven que decidió apartarse | Quienes comienzan de nuevo su vida espiritual y necesitan claridad. | D provisional |
+| 2 | La soledad que forma | Aprender en el silencio | Quienes necesitan silencio, oración y alivio del cansancio/confusión. | D provisional |
+| 3 | La lucha interior | Vencer lo que desordena el corazón | Quienes luchan contra hábitos, impulsos o decisiones que quieren superar. | D provisional |
+| 4 | La comunidad | De la soledad al servicio de otros | Familias, comunidades, lugares de estudio y trabajo. | D provisional |
+| 5 | La Regla | Un camino concreto para vivir | Quienes necesitan orden y constancia personal, familiar, académica o laboral. | D provisional |
+| 6 | Oración y trabajo | Santificar lo cotidiano | Estudiantes, trabajadores, cuidadores y quienes sostienen a sus comunidades. | D provisional |
+| 7 | Escuchar y obedecer | Aprender a recibir consejo | Líderes familiares, laborales, comunitarios y eclesiales. | D provisional |
+| 8 | La paz y la protección | Permanecer firmes en la dificultad | Quienes afrontan conflictos, amenazas, tentaciones o miedo. | D provisional |
+| 9 | Perseverancia y legado | Poner el amor de Cristo por encima de todo | Quienes perseveran en un cambio y comunidades cristianas. | D provisional |
+
+### San Francisco de Asís
+| Día | Tema | Título | Intención (resumen fiel) | Estado editorial |
+|---:|---|---|---|---|
+| 1 | La búsqueda | Un joven que buscaba su camino | Jóvenes y adultos que buscan camino, vocación o decisión. | D provisional |
+| 2 | La conversión | Aprender a mirar de otra manera | Enfermos, vulnerables, pobres y personas excluidas. | D provisional |
+| 3 | El Evangelio | Reconstruir la vida desde Cristo | Quienes buscan vocación cristiana o un nuevo propósito. | D provisional |
+| 4 | La pobreza evangélica | Elegir la sencillez | Personas con necesidades materiales y quienes buscan sencillez. | D provisional |
+| 5 | La fraternidad | Hermanos que caminan juntos | Familias, comunidades y grupos de estudio/trabajo. | D provisional |
+| 6 | La paz | Encontrar caminos de encuentro | Personas, familias y comunidades en conflicto. | D provisional |
+| 7 | La creación | Alabar al Creador en sus criaturas | Personas que cuidan el ambiente y comunidades afectadas. | D provisional |
+| 8 | La cruz | Un amor que se entrega | Enfermos y personas con dolor físico o espiritual. | D provisional |
+| 9 | La alegría y el legado | Vivir el Evangelio con sencillez | Todas las intenciones presentadas y quienes buscan fidelidad evangélica. | D provisional |
+
+### San Ignacio de Loyola
+| Día | Tema | Título | Intención (resumen fiel) | Estado editorial |
+|---:|---|---|---|---|
+| 1 | El deseo de una vida grande | Un joven que buscaba honor | Jóvenes que buscan camino y quienes necesitan propósito. | D provisional |
+| 2 | La herida | Cuando los planes cambian | Personas con enfermedad, accidentes, pérdidas o cambios no elegidos. | D provisional |
+| 3 | La conversión | Descubrir otros deseos | Quienes necesitan distinguir deseos pasajeros de decisiones buenas. | D provisional |
+| 4 | El peregrino | Manresa y una nueva manera de vivir | Personas en discernimiento que necesitan paciencia y claridad. | D provisional |
+| 5 | Los Ejercicios | Aprender a discernir | Quienes buscan orientación espiritual o realizan retiros. | D provisional |
+| 6 | Los compañeros | Amigos en el Señor | Amistades, familias, comunidades y grupos de estudio/trabajo. | D provisional |
+| 7 | La misión | Poner los dones al servicio | Quienes buscan vocación de servicio o se adaptan a nuevos caminos. | D provisional |
+| 8 | Encontrar a Dios en todas las cosas | Una vida orientada al servicio | Trabajadores, estudiantes, cuidadores y responsables. | D provisional |
+| 9 | En todo amar y servir | Una vida entregada a Dios | Todas las intenciones y quienes desean vivir su vocación con generosidad. | D provisional |
+
+### San Juan Bautista
+| Día | Tema | Título | Intención (resumen fiel) | Estado editorial |
+|---:|---|---|---|---|
+| 1 | El llamado | Una vida marcada por una misión | Quienes buscan vocación y propósito. | D provisional |
+| 2 | El desierto | Aprender a escuchar a Dios | Quienes necesitan silencio y oración ante el ruido/ansiedad. | D provisional |
+| 3 | La conversión | Dar frutos de una vida nueva | Quienes desean reconciliarse con Dios y comenzar de nuevo. | D provisional |
+| 4 | El Jordán | Reconocer a Cristo | Catecúmenos y quienes renuevan su vida cristiana. | D provisional |
+| 5 | La humildad | Que Cristo crezca | Responsables que necesitan evitar orgullo y protagonismo. | D provisional |
+| 6 | La verdad | No callar ante la injusticia | Víctimas de injusticia y quienes defienden la dignidad. | D provisional |
+| 7 | La prueba | Permanecer fiel en la dificultad | Personas perseguidas o que sufren por sus convicciones y fe. | D provisional |
+| 8 | El testimonio | Señalar el camino hacia Jesús | Padres, educadores, catequistas y acompañantes. | D provisional |
+| 9 | El legado | Una vida que prepara el camino | Todas las intenciones y quienes desean acercarse a Dios. | D provisional |
+
+### San Juan Bosco
+| Día | Tema | Título | Intención (resumen fiel) | Estado editorial |
+|---:|---|---|---|---|
+| 1 | Los comienzos | Una infancia marcada por la fe | Familias y educadores de hijos en dificultades económicas o personales. | D provisional |
+| 2 | El sueño de los nueve años | Una misión que se fue comprendiendo con el tiempo | Jóvenes que buscan camino y paciencia para discernir vocación. | D provisional |
+| 3 | La vocación | Convertir un deseo en servicio | Sacerdotes, religiosos y jóvenes en discernimiento. | D provisional |
+| 4 | Los jóvenes | Un lugar donde sentirse acogidos | Niños y jóvenes solos, excluidos o sin oportunidades. | D provisional |
+| 5 | El Sistema Preventivo | Educar desde la razón, la religión y la amabilidad | Educadores, docentes, padres y acompañantes de niños/jóvenes. | D provisional |
+| 6 | Educación y trabajo | Preparar para una vida digna | Estudiantes, aprendices y jóvenes que buscan formación y trabajo. | D provisional |
+| 7 | La esperanza | No abandonar a quien está empezando | Jóvenes que han cometido errores o necesitan nueva oportunidad. | D provisional |
+| 8 | María Auxiliadora | Confiar y trabajar | Familias y comunidades que necesitan esperanza y protección. | D provisional |
+| 9 | El legado | Padre y maestro de la juventud | Jóvenes, educadores, familias y personas presentadas en la novena. | D provisional |
+
+### San Martín de Porres
+| Día | Tema | Título | Intención (resumen fiel) | Estado editorial |
+|---:|---|---|---|---|
+| 1 | Los comienzos | Una vida marcada por las diferencias | Familias/personas con dificultades económicas o sociales. | D provisional |
+| 2 | El trabajo | Los dones puestos al servicio | Trabajadores, aprendices y quienes buscan empleo digno. | D provisional |
+| 3 | La vocación | Entrar al convento para servir | Quienes buscan vocación y religiosos/religiosas. | D provisional |
+| 4 | La escoba | La humildad de servir en lo pequeño | Personas que realizan trabajos humildes y necesarios. | D provisional |
+| 5 | Los enfermos | Cuidar al que sufre | Enfermos, cuidadores y trabajadores de la salud. | D provisional |
+| 6 | Sin distinciones | Reconocer la dignidad de todos | Personas que sufren racismo, discriminación o exclusión. | D provisional |
+| 7 | Reconciliación | Unir lo que estaba dividido | Familias y comunidades en conflicto. | D provisional |
+| 8 | La oración | Servir desde una vida interior | Personas que sirven y necesitan fortaleza interior. | D provisional |
+| 9 | El legado | Una caridad que permanece | Personas presentadas y quienes necesitan ayuda. | D provisional |
+
+### San Pedro Claver
+| Día | Tema | Título | Intención (resumen fiel) | Estado editorial |
+|---:|---|---|---|---|
+| 1 | Los comienzos | Una vocación que fue tomando forma | Quienes buscan vocación y sentido de vida. | D provisional |
+| 2 | La llamada a servir | Dejar que la fe oriente las decisiones | Quienes toman decisiones importantes sobre su futuro. | D provisional |
+| 3 | Cartagena | Encontrarse con una realidad que interpela | Personas abandonadas, excluidas o que sufren. | D provisional |
+| 4 | La dignidad | Ver a la persona antes que la condición | Personas que sufren discriminación, racismo o desprecio. | D provisional |
+| 5 | Servir con las manos | La caridad también se vuelve acción | Enfermos, heridos, cuidadores y personas que sufren. | D provisional |
+| 6 | Fe y acompañamiento | Anunciar a Cristo con paciencia | Misioneros, catequistas, sacerdotes y acompañantes de fe. | D provisional |
+| 7 | Valentía ante la injusticia | No permanecer indiferente | Víctimas de abusos, explotación y esclavitud contemporánea. | D provisional |
+| 8 | Perseverar | Servir durante años sin abandonar la misión | Personas que sirven durante largos períodos en contextos difíciles. | D provisional |
+| 9 | Una vida entregada | La caridad que permanece | Quienes necesitan esperanza e intención particular. | D provisional |
+
+### San Camilo de Lelis
+| Día | Tema | Título | Intención (resumen fiel) | Estado editorial |
+|---:|---|---|---|---|
+| 1 | Los comienzos | Una vida que necesitaba un nuevo rumbo | Quienes desean superar hábitos dañinos. | D provisional |
+| 2 | La conversión | Cuando una decisión cambia la vida | Quienes buscan una nueva oportunidad. | D provisional |
+| 3 | El hospital | Una herida que se convirtió en experiencia de servicio | Enfermos y personas solas durante una enfermedad. | D provisional |
+| 4 | La misericordia | Cuidar a la persona, no solo la enfermedad | Cuidadores, médicos, enfermeros y familiares. | D provisional |
+| 5 | Servir con competencia | La caridad también exige responsabilidad | Profesionales y estudiantes de salud. | D provisional |
+| 6 | El enfermo como hermano | Descubrir a Cristo en quien sufre | Enfermos, mayores, personas con discapacidad y abandonadas. | D provisional |
+| 7 | La cruz | Una vida sostenida por Cristo | Personas con enfermedades graves o prolongadas. | D provisional |
+| 8 | La perseverancia | Servir incluso cuando cuesta | Cuidadores de familiares enfermos por largo tiempo. | D provisional |
+| 9 | Una misión que continúa | Servir a Cristo en quien sufre | Enfermos, familias y trabajadores del cuidado. | D provisional |
+
+### San Carlo Acutis
+| Día | Tema | Título | Intención (resumen fiel) | Estado editorial |
+|---:|---|---|---|---|
+| 1 | Los comienzos | Una fe que creció desde la infancia | Niños y jóvenes que descubren la fe. | D provisional |
+| 2 | La Eucaristía | Jesús en el centro | Quienes desean acercarse de nuevo a la Eucaristía. | D provisional |
+| 3 | La oración | Una amistad que se cultiva | Quienes tienen dificultad para hallar silencio y oración. | D provisional |
+| 4 | La tecnología | Usar los talentos para el bien | Jóvenes y familias que buscan equilibrio digital. | D provisional |
+| 5 | La evangelización | Comunicar la fe con los medios de nuestro tiempo | Evangelizadores en internet y medios. | D provisional |
+| 6 | La caridad | La fe se vuelve concreta | Personas pobres, solas o necesitadas. | D provisional |
+| 7 | La conversión | Mirar hacia Dios | Quienes desean abandonar conductas dañinas. | D provisional |
+| 8 | La enfermedad | Amar también en medio de la prueba | Enfermos, familias y personas en tratamientos difíciles. | D provisional |
+| 9 | La santidad cotidiana | Hacer de la vida una obra de amor | Jóvenes y quienes buscan vivir la vocación a la santidad. | D provisional |
+
+### San Cayetano
+| Día | Tema | Título | Intención (resumen fiel) | Estado editorial |
+|---:|---|---|---|---|
+| 1 | Los comienzos | Una vocación nacida en tiempos difíciles | Quienes buscan vocación y propósito. | D provisional |
+| 2 | La renovación interior | Cambiar desde el corazón | Quienes desean corregir el camino y comenzar de nuevo. | D provisional |
+| 3 | La pobreza evangélica | Soltar seguridades para confiar en Dios | Personas con incertidumbre económica. | D provisional |
+| 4 | Los Teatinos | Una comunidad para servir | Familias, comunidades y grupos de servicio. | D provisional |
+| 5 | La caridad | Acercarse a quien necesita ayuda | Pobres, enfermos y abandonados. | D provisional |
+| 6 | El trabajo y el pan | Pedir trabajo también es pedir dignidad | Desempleados y familias que dependen del trabajo. | D provisional |
+| 7 | La Providencia | Confiar sin dejar de actuar | Personas con angustia económica o familiar. | D provisional |
+| 8 | El servicio | Buscar primero el Reino de Dios | Personas dedicadas al servicio. | D provisional |
+| 9 | La perseverancia | Una vida entregada hasta el final | Quienes necesitan perseverar en dificultades y fidelidad a Dios. | D provisional |
+
+### San Expedito
+| Día | Tema | Título | Intención (resumen fiel) | Estado editorial |
+|---:|---|---|---|---|
+| 1 | La urgencia | Reconocer lo que no puede seguir esperando | Personas con necesidades urgentes. | D provisional |
+| 2 | Hoy | Hodie: comenzar sin aplazar | Quienes necesitan valentía para decidir responsablemente. | D provisional |
+| 3 | La disciplina | Vencer la postergación | Quienes necesitan orden y disciplina. | D provisional |
+| 4 | El trabajo | Responder con responsabilidad | Desempleados y personas con dificultades laborales. | D provisional |
+| 5 | El estudio | Cumplir hoy con nuestros deberes | Estudiantes con exámenes, tareas o decisiones de futuro. | D provisional |
+| 6 | Las causas justas | Actuar sin perder la prudencia | Personas en procesos, conflictos o situaciones que requieren justicia. | D provisional |
+| 7 | La familia | Atender lo importante en casa | Familias que atraviesan dificultades. | D provisional |
+| 8 | La valentía | Dar el paso que corresponde | Personas que necesitan valor para afrontar dificultades. | D provisional |
+| 9 | El compromiso | No dejar para mañana el bien posible | Quienes buscan fidelidad al bien que Dios invita a realizar. | D provisional |
+
+### San José Gregorio Hernández
+| Día | Tema | Título | Intención (resumen fiel) | Estado editorial |
+|---:|---|---|---|---|
+| 1 | La fe recibida | Una vida guiada por la caridad | Familias y quienes enseñaron fe y generosidad. | D provisional |
+| 2 | La vocación | Descubrir cómo servir | Quienes buscan vocación y trabajo con sentido. | D provisional |
+| 3 | La ciencia | Buscar la verdad para servir mejor | Estudiantes, investigadores, docentes y profesionales. | D provisional |
+| 4 | Los pobres | Ver a Cristo en quien necesita ayuda | Personas en pobreza, soledad o necesidad. | D provisional |
+| 5 | Los enfermos | Acompañar el sufrimiento | Enfermos y cuidadores. | D provisional |
+| 6 | La oración | Unir trabajo y vida interior | Quienes quieren recuperar/profundizar la oración. | D provisional |
+| 7 | La paz | Ofrecer la vida por la paz | Familias, comunidades y países que necesitan paz. | D provisional |
+| 8 | La fidelidad | Servir hasta el final | Personas que sirven y necesitan perseverar. | D provisional |
+| 9 | El legado | Fe, ciencia y caridad | Intención particular y fidelidad al bien posible. | D provisional |
+
+### San Judas Tadeo
+| Día | Tema | Título | Intención (resumen fiel) | Estado editorial |
+|---:|---|---|---|---|
+| 1 | La llamada | Ser elegido para seguir a Cristo | Quienes buscan vocación y camino de vida. | D provisional |
+| 2 | Una pregunta | Buscar comprender la voluntad de Dios | Personas con dudas, incertidumbre o decisiones difíciles. | D provisional |
+| 3 | La presencia de Dios | Dejar que Cristo habite en nosotros | Quienes buscan recuperar oración y cercanía con Dios. | D provisional |
+| 4 | La fe | Permanecer firmes | Personas en crisis de fe o que desean volver a Dios. | D provisional |
+| 5 | La esperanza | Cuando una situación parece imposible | Personas en situaciones especialmente difíciles. | D provisional |
+| 6 | El servicio | La fe que se convierte en ayuda | Personas necesitadas, solas o que sufren. | D provisional |
+| 7 | El martirio | Permanecer fiel hasta el final | Personas perseguidas o que sufren por su fe. | D provisional |
+| 8 | La intercesión | Presentar nuestras necesidades a Dios | Intención particular y quienes necesitan ayuda. | D provisional |
+| 9 | La perseverancia | Seguir esperando y haciendo el bien | Intención particular y perseverancia en la fe. | D provisional |
+
+**Cautela sobre la etiqueta D provisional:** para los 15 días de las 16 novenas distintas de San José, el JSON no contiene objeto `days[].bible` con texto de lectura diaria. Sin embargo, antes de confirmar D se debe inspeccionar la experiencia renderizada y el servicio de acompañamiento. La etiqueta provisional describe la ausencia de lectura bíblica diaria en el JSON, no una afirmación de que no aparezca ningún texto en pantalla. San José tiene texto bíblico diario, por eso se clasifica B provisionalmente: hay material, pero la correspondencia y los datos bibliográficos deben revisarse.
+
+## 11. Fuentes de trabajo y candidatos asociados al bloque 1
+
+- San José: Evangelios de Mateo y Lucas; Francisco, *Patris corde* (en particular el tratamiento del padre trabajador y de la acogida); Juan Pablo II, *Redemptoris Custos*. No atribuir a José citas personales: los Evangelios no conservan palabras suyas.
+- San Antonio de Padua: *Sermones*; buscar edición crítica o traducción histórica verificable y seleccionar por predicación, Escritura, caridad y oración.
+- San Agustín: *Confesiones*, *De doctrina christiana*, sermones y cartas; cotejar capítulo/número de cada fragmento.
+- San Benito: *Regla*, especialmente capítulos sobre escucha, humildad, oración, trabajo y vida comunitaria; verificar traducción.
+- San Francisco de Asís: *Testamento*, *Admoniciones*, reglas y *Cántico de las criaturas*; usar textos originales cotejados.
+- San Ignacio de Loyola: *Ejercicios espirituales*, *Autobiografía* y cartas; verificar numerales y traducción.
+- San Juan Bautista: Evangelios (Mt 3; Mc 1; Lc 1 y 3; Jn 1); no atribuir escritos personales.
+- San Juan Bosco: *Sistema preventivo*, *Carta de Roma* y *Memorias del Oratorio*; cotejar edición.
+- San Martín de Porres: testimonios históricos y fuentes dominicanas; no inventar escritos personales.
+- San Pedro Claver: fórmula de profesión y documentación jesuita/histórica; localizar transcripción primaria.
+- San Camilo de Lelis: testamento espiritual y documentos camilianos; verificar texto y edición.
+- San Carlo Acutis: fuentes oficiales de la asociación y Santa Sede; cada frase debe cotejarse, no usar listas virales sin fuente primaria.
+- San Cayetano: documentación histórica teatina y fuentes biográficas; no atribuirle frases populares sin evidencia.
+- San Expedito: fuentes hagiográficas e históricas; tratar con cautela relatos y atribuciones.
+- San José Gregorio Hernández: escritos, correspondencia y fuentes universitarias/biográficas; verificar fragmentos y derechos.
+- San Judas Tadeo: carta canónica de Judas y pasajes evangélicos; la atribución de la carta requiere cautela crítica y no debe presentarse sin matices como obra probada del apóstol.
+
+## 12. Próximo bloque pendiente
+
+El siguiente bloque debe extraer de los 103 archivos restantes (119 menos estas 16 novenas) los nueve campos `theme`, `title` e `intention.text`, y revisar las propiedades que realmente alimentan «Para meditar». No convertir automáticamente ausencia de `days[].bible` en D definitiva. A continuación se asignará B/C/D/E solo después de verificar la salida visible y las fuentes actuales.
