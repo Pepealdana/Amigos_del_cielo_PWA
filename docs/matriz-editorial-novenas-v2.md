@@ -1769,3 +1769,61 @@ Se compararon las seis nuevas citas pontificias con las propuestas no guadalupan
 Los documentos pontificios se consultaron en los portales oficiales de la Santa Sede. Se utilizan fragmentos breves con identificación precisa de autor, obra, fecha y apartado. Las condiciones de reproducción de traducciones y archivos digitales se revisarán en la auditoría global, sin bloquear la preparación editorial. El Nican Mopohua y sus ediciones modernas se mantienen como fuentes de estudio histórico y tradición, sin reproducir traducciones protegidas.
 
 No se modificaron JSON, servicios ni contenido visible de `main`. Las nueve jornadas permanecen en `PROPUESTA_PREPARADA`, pendientes de aprobación editorial del usuario.
+
+
+## Nuestra Señora del Carmen — 9 jornadas preparadas (30-12-2026)
+
+### Criterio de atribución y fuentes propias del Carmelo
+
+Nuestra Señora del Carmen es una advocación mariana vinculada históricamente a la familia carmelitana y al Monte Carmelo. Se prepararon nueve jornadas sin atribuir a María textos humanos ni usar de manera automática los mismos pasajes bíblicos de otras advocaciones. La selección combina fuentes carmelitanas propias, escritos de santos vinculados a la Orden, magisterio pontificio, un documento de la Santa Sede y una fuente de la Conferencia Episcopal de Colombia.
+
+Se priorizaron:
+- **San Alberto de Jerusalén:** Regla carmelitana, capítulos 2 y 15. Se cita el eje cristocéntrico de vivir «en obsequio de Jesucristo» y la corrección fraterna con caridad.
+- **Santa Teresa de Jesús:** *Castillo interior*, III, 1, 3. La exhortación mariana se localiza por la referencia expresa de Juan Pablo II en su Mensaje a la Orden del Carmen de 25-03-2001, §3. La edición crítica y las variantes textuales se cotejarán en la revisión global.
+- **Beato Tito Brandsma:** fragmento de una relación presentada en el Congreso Mariológico de Tongerloo, agosto de 1936, citado por Juan Pablo II en el mismo mensaje, §3. La versión española se toma de la transcripción vaticana; falta identificar edición y traducción de la relación original.
+- **San Simón Stock:** se incluye en la contextualización de la tradición del escapulario, pero no se le atribuye como cita segura el *Flos Carmeli*. La Provincia Carmelita reconoce que existen distintas tradiciones sobre la visión y que la evidencia sobre el origen de la narración es limitada. Un estudio histórico publicado en *Carmelus* documenta que el himno aparece en manuscritos de fines del siglo XIV y que ya circulaba como himno independiente antes de su atribución a Simón. Por rigor, no se usa como cita autógrafa suya ni se presenta la visión de 1251 como hecho históricamente demostrado.
+- **San Juan de la Cruz:** se reconoce su papel en la tradición mística carmelitana y en el desarrollo de la Orden junto a Teresa; no se fuerza una cita suya sobre el escapulario o la advocación si no se ha localizado un texto pertinente y explícito.
+
+### Propuestas de lectura — nueve jornadas
+
+| Día | Cita breve | Autoría / fuente | Localización |
+|---:|---|---|---|
+| 1 | «vivir en obsequio de Jesucristo» | San Alberto de Jerusalén | Regla carmelitana, cap. 2 |
+| 2 | «Imitad a María y considerad qué tal debe ser la grandeza de esta Señora y el bien de tenerla por Patrona» | Santa Teresa de Jesús | *Castillo interior*, III, 1, 3 |
+| 3 | «modelo del contemplativo sensible a la escucha y a la meditación de la Palabra de Dios» | San Juan Pablo II | Ángelus, 24-07-1988, §2 |
+| 4 | «También nosotros debemos recibir a Dios en nuestro corazón, llevarlo dentro de nuestro corazón» | Beato Tito Brandsma | Relación en Congreso Mariológico de Tongerloo, agosto de 1936; citada en mensaje de Juan Pablo II, 25-03-2001, §3 |
+| 5 | «Estrella de los mares e imploran de Ella que sea su guía y protectora» | Conferencia Episcopal de Colombia | «Devoción a la Virgen del Carmen», 15-07-2021 |
+| 6 | «recuerda la primacía de la vida espiritual y la necesidad de la oración» | Congregación para el Culto Divino | *Directorio sobre la piedad popular y la liturgia*, 2002, n. 205 |
+| 7 | «sufrió intensamente con su Hijo y se unió a su sacrificio con corazón de Madre» | Concilio Vaticano II | *Lumen gentium*, 21-11-1964, §58 |
+| 8 | «corríjanse con caridad» | San Alberto de Jerusalén | Regla carmelitana, cap. 15 |
+| 9 | «llegar felizmente al monte santo, Jesucristo Nuestro Señor» | Liturgia de la Iglesia | Oración colecta de la misa del Carmen, citada por Juan Pablo II, Ángelus, 24-07-1988, §3 |
+
+### Fuentes principales
+
+- Provincia Carmelita de El Dulce Nombre de María, **Regla**: https://www.carmelitas.es/historia/regla
+- Juan Pablo II, **Ángelus, 24 de julio de 1988**: https://www.vatican.va/content/john-paul-ii/es/angelus/1988/documents/hf_jp-ii_ang_19880724.html
+- Juan Pablo II, **Mensaje a la Orden del Carmen**, 25 de marzo de 2001: https://www.vatican.va/content/john-paul-ii/es/speeches/2001/march/documents/hf_jp-ii_spe_20010326_ordine-carmelo.html
+- Congregación para el Culto Divino y la Disciplina de los Sacramentos, **Directorio sobre la piedad popular y la liturgia**, 2002, n. 205: https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20020513_vers-direttorio_sp.html
+- Concilio Vaticano II, **Lumen gentium**, §58: https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_sp.html
+- Conferencia Episcopal de Colombia, **Devoción a la Virgen del Carmen**, 15 de julio de 2021: https://www.cec.org.co/index.php/sistema-informativo/opinion/devocion-la-virgen-del-carmen
+- Provincia Carmelita de San Juan de la Cruz, **San Simón Stock y el don del Santo Escapulario**: https://www.carmelitas.es/rincon-carmelita/san-simon-stock-y-el-don-del-santo-escapulario
+- Provincia Carmelita de San Juan de la Cruz, **Flos Carmeli**: https://www.carmelitas.es/multimedia/multimedia-flor-del-carmelo-ricky-manalo-cps
+- Richard Copsey, estudio sobre san Simón Stock, *Carmelus* 49 (2002), pp. 1–something; se usa para cautela histórica, no como texto devocional: https://carmelus.com/index.php/carmelus/issue/download/1/1
+
+### Cautelas de interpretación
+
+- El escapulario es un sacramental y signo de relación filial con María, compromiso bautismal, oración y vida cristiana; no es amuleto ni garantía automática de salvación. El Directorio n. 205 pide preparación y comprensión de los compromisos asumidos.
+- La tradición de la visión de san Simón Stock se presenta como tradición venerable, no como hecho documental indiscutido. El *Flos Carmeli* no se atribuye como autógrafo seguro de Simón Stock.
+- La cita de Teresa se identifica como suya y no como frase de Juan Pablo II; la referencia exacta se transmite en el mensaje pontificio.
+- El fragmento de Tito Brandsma se cita mediante el documento de Juan Pablo II; falta cotejar el texto original y la traducción.
+- La protección de María no reemplaza medidas de seguridad para marineros, pescadores, conductores y viajeros.
+- La contemplación y la oración deben expresarse en servicio concreto. La corrección fraterna no legitima humillación, control ni silenciamiento de denuncias.
+- La meditación sobre María junto a la cruz no debe romantizar el sufrimiento ni exigir permanecer en situaciones violentas o abusivas.
+
+### Duplicados, derechos y alcance
+
+Las nueve citas fueron comparadas, con normalización literal, frente a las propuestas previas no carmelitas del CSV. No se detectaron coincidencias exactas ni repeticiones internas. La similitud semántica transversal queda pendiente.
+
+Se registran como pendientes de la auditoría global los derechos de traducciones y ediciones modernas, la identificación de la edición crítica de Teresa, el texto original de Tito Brandsma y la traducción española de la Regla. No bloquean la preparación documental ni equivalen a autorización para reproducir íntegramente las fuentes.
+
+No se modificaron JSON, servicios ni contenido visible de `main`. Las nueve filas permanecen en `PROPUESTA_PREPARADA`, no aprobadas.
