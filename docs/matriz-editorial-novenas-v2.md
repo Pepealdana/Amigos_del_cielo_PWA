@@ -1558,3 +1558,40 @@ Se revisó `data/sagrado-corazon-de-jesus.json` en `main` (SHA `721c1b6bda6f0292
 **Fuentes oficiales:** Pío XII, *Haurietis aquas* (15 de mayo de 1956), §§2, 9–10, 15, 17–18, 21, 24, 28–29 y 36: `https://www.vatican.va/content/pius-xii/es/encyclicals/documents/hf_p-xii_enc_15051956_haurietis-aquas.html`. Se consultaron transcripciones RVR09 de Romanos 5,8, Mateo 11,29, Lucas 15,20, Filipenses 2,5, 1 Juan 4,10–11 y Juan 19,34 en Bible.com. La edición RVR09 aparece identificada allí como dominio público; confirmar condiciones de publicación final. Los derechos de traducción/digitalización de la encíclica quedan para revisión global, sin bloquear la preparación.
 
 No se modificaron JSON, servicios ni contenido visible de `main`. Las nueve propuestas quedan en `PROPUESTA_PREPARADA`, no aprobadas.
+
+
+## Divino Niño Jesús — 9/9 propuestas preparadas (30-12-2026)
+
+**Ficha revisada:** `data/divino-nino-jesus.json` (SHA `75cbceb8e2ba1dd1d8c677061277adfe5dd75363`). La novena está declarada en modo `inline` y contiene nueve jornadas completas. Se conservaron literalmente sus temas e intenciones originales; la oración y la acción de cada jornada se mantuvieron como base de trabajo, con preguntas y reflexiones ajustadas a la lectura.
+
+### Selección de lecturas y atribución
+
+| Día | Cita breve | Autoría correcta | Fuente y localización |
+|---:|---|---|---|
+| 1 | «Que os ha nacido hoy… un Salvador, que es CRISTO el Señor» | Anuncio del ángel en el relato de Lucas | Lc 2,11 — RV1909 |
+| 2 | «cualquiera que se humillare como este niño» | Jesús, según Mateo | Mt 18,4 — RV1909 |
+| 3 | «el niño crecía, y fortalecíase, y se henchía de sabiduría» | Narrador del Evangelio de Lucas | Lc 2,40 — RV1909 |
+| 4 | «estaba sujeto á ellos» | Narrador del Evangelio de Lucas | Lc 2,51 — RV1909; CIC 532 como contexto |
+| 5 | «vida de trabajo manual» | Catecismo de la Iglesia Católica | CIC 531 |
+| 6 | «Dejad los niños venir, y no se lo estorbéis» | Jesús, según Marcos | Mc 10,14 — RV1909 |
+| 7 | «tomó al niño y á su madre de noche, y se fué á Egipto» | Narrador del Evangelio de Mateo | Mt 2,14 — RV1909 |
+| 8 | «María guardaba todas estas cosas, confiriéndolas en su corazón» | Narrador del Evangelio de Lucas | Lc 2,19 — RV1909 |
+| 9 | «Dios envió su Hijo, hecho de mujer» | San Pablo | Ga 4,4 — RV1909 |
+
+La selección evita repetir Lc 2,52 en los días 3 y 9: el día 3 utiliza Lc 2,40 para el crecimiento del Niño y el día 9 Ga 4,4 para cerrar con el misterio de la Encarnación y la filiación adoptiva. Se distingue expresamente el anuncio del ángel, las palabras de Jesús, la narración evangélica, la reflexión de María y la enseñanza de san Pablo; no se atribuyen todas las frases al Niño Jesús.
+
+### Cautelas pastorales y doctrinales
+
+- La humildad y la pequeñez evangélicas no justifican humillación, abuso ni desprotección de niños.
+- La obediencia de Jesús en Nazaret (Lc 2,51; CIC 532) no se puede usar para exigir que una persona permanezca en un entorno violento o inseguro.
+- La huida a Egipto se trata con sensibilidad hacia familias desplazadas y migrantes; no se romantiza el sufrimiento.
+- La acogida de los niños exige protección, escucha y acciones concretas, no solo devoción sentimental.
+- El día 8 describe a María, no una frase pronunciada por Jesús.
+
+### Cotejo transversal y estado
+
+Se diligenciaron las nueve filas existentes del CSV. No hay repeticiones literales internas; las nueve citas propuestas son distintas. La comparación exacta contra las citas previas del CSV no detecta coincidencias literales. La revisión de similitud semántica queda pendiente y no se presenta como concluida. Todas las filas quedan en `PROPUESTA_PREPARADA`, no aprobadas.
+
+**Fuentes principales:** Catecismo de la Iglesia Católica, nn. 531–534, especialmente 531–533: https://www.vatican.va/content/dam/wss/archive/catechism_sp/p122a3p3_sp.html. Transcripciones de la Biblia Reina-Valera 1909 en Wikisource: Lucas 2 (https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/Lucas/2), Mateo 18 (https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/Mateo/18), Marcos 10 (https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/Marcos/10), Mateo 2 (https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/Mateo/2) y Gálatas 4 (https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/G%C3%A1latas/4). Edición/traducción y derechos de reproducción quedan para la revisión global, sin bloquear esta preparación.
+
+**Alcance técnico:** no se modificaron JSON, servicios ni contenido visible de `main`. Se inspeccionaron los servicios de lecturas bíblicas y acompañamiento: la lectura bíblica complementaria puede seleccionarse por palabras clave y recurrir a un fallback genérico; la propuesta documental de este cotejo no implica que las nuevas citas estén ya conectadas al renderizado.
