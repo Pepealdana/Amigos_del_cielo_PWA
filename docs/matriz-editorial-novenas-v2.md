@@ -1888,3 +1888,64 @@ Las nueve citas se compararon con normalización literal frente a las 360 propue
 Los derechos de las ediciones modernas de las *Memorias*, las cartas y sus traducciones deberán revisarse en la auditoría global. Se usan fragmentos breves y referencias localizables; esta preparación no equivale a autorización para reproducir textos extensos. La revisión de derechos no bloquea la preparación documental.
 
 No se modificaron JSON, servicios ni contenido visible de `main`. Las nueve filas permanecen en `PROPUESTA_PREPARADA`, pendientes de aprobación editorial.
+
+
+## Nuestra Señora de Lourdes — 9 jornadas preparadas (30-12-2026)
+
+### Criterio de atribución y selección de fuentes
+
+La selección prioriza la figura y el testimonio de **santa Bernardita Soubirous**, la cronología de las apariciones conservada por el Santuario de Lourdes y textos de san Juan Pablo II. Se distingue siempre la voz propia de Bernardita de las palabras que ella atribuyó a la Señora durante las apariciones.
+
+- **Santa Bernardita — testimonio ante el comisario:** «Estoy encargada de decírselo, no de hacérselo creer». La biografía institucional del Santuario la recoge en el contexto de los interrogatorios de 1858. Es una frase testimonial, no un texto de la Virgen.
+- **Santa Bernardita — vida religiosa en Nevers:** «He venido aquí para ocultarme». El Santuario la presenta como expresión de su deseo de vida discreta tras el período de las apariciones.
+- **La Señora, según Bernardita:** «¡Penitencia! ¡Penitencia! ¡Penitencia! ¡Rece a Dios por los pecadores!»; octava aparición, 24-02-1858. Se cita como palabras atribuidas a la aparición por el testimonio de Bernardita.
+- **La Señora, según Bernardita:** «No le prometo la felicidad en este mundo, sino en el otro»; tercera aparición, 18-02-1858. La frase se usa para reflexionar sobre la esperanza cristiana, no para glorificar el sufrimiento.
+- **Santa Bernardita — carta al Papa:** «Mis armas son la oración y el sacrificio». El Santuario la cita en su biografía, pero la página no precisa fecha ni signatura del original; se deja indicada la necesidad de cotejo documental.
+- **Santa Bernardita — Carnet de notes intimes:** fragmento sobre la cruz, citado por Juan Pablo II en su mensaje a los enfermos del 11-02-2001, §4, con localización p. 20.
+- **San Juan Pablo II:** carta de institución de la Jornada Mundial del Enfermo (13-05-1992) y audiencia general del 11-02-2004. Ambas vinculan Lourdes con la esperanza, la atención a los enfermos y el cuidado de quienes sufren.
+- **Pío IX, León XIII y san Pío X:** el reglamento de la Archicofradía de la Inmaculada Concepción en Lourdes documenta la participación de estos pontífices en su erección, extensión y reconocimiento. Se registra como contexto histórico eclesial, no como prueba de que hayan escrito sobre cada aspecto de las apariciones.
+- **25-03-1858:** la frase «Yo soy la Inmaculada Concepción» se identifica como palabras atribuidas a la Señora por el testimonio de Bernardita, en la decimosexta aparición. El dogma había sido definido por Pío IX en 1854, cuatro años antes.
+
+### Propuestas de lectura — nueve jornadas
+
+| Día | Cita breve | Autoría / fuente | Localización |
+|---:|---|---|---|
+| 1 | «Estoy encargada de decírselo, no de hacérselo creer» | Santa Bernardita Soubirous | Respuesta en los interrogatorios de 1858; biografía del Santuario |
+| 2 | «He venido aquí para ocultarme» | Santa Bernardita Soubirous | Testimonio de su llegada a Nevers; biografía del Santuario |
+| 3 | «¡Penitencia! ¡Penitencia! ¡Penitencia! ¡Rece a Dios por los pecadores!» | La Señora, según Bernardita | Octava aparición, 24-02-1858 |
+| 4 | «No le prometo la felicidad en este mundo, sino en el otro» | La Señora, según Bernardita | Tercera aparición, 18-02-1858 |
+| 5 | «Mis armas son la oración y el sacrificio» | Santa Bernardita Soubirous | Carta al Papa, citada por la biografía oficial; fecha y signatura por cotejar |
+| 6 | «Cruz de mi Salvador, cruz santa, cruz adorable, sólo en ti pongo mi fuerza, mi esperanza y mi alegría» | Santa Bernardita Soubirous | *Carnet de notes intimes*, p. 20; citado por Juan Pablo II, 11-02-2001, §4 |
+| 7 | «Lourdes, uno de los santuarios marianos más queridos para el pueblo cristiano» | San Juan Pablo II | Carta para instituir la Jornada Mundial del Enfermo, 13-05-1992, §3 |
+| 8 | «Es un gran acto de amor cuidar de los que sufren» | San Juan Pablo II | Audiencia general, 11-02-2004 |
+| 9 | «Yo soy la Inmaculada Concepción» | La Señora, según Bernardita | Decimosexta aparición, 25-03-1858 |
+
+### Fuentes principales
+
+- Santuario de Lourdes, **Bernardita Soubirous**: https://www.lourdes-france.org/es/bernardita-soubirous/
+- Santuario de Lourdes, **Las apariciones**: https://www.lourdes-france.org/es/apariciones/
+- Santuario de Lourdes, **El mensaje de Lourdes**: https://www.lourdes-france.org/es/el-mensaje-de-lourdes/
+- Santuario de Lourdes, **25 de marzo de 1858: la Señora dice su nombre**: https://www.lourdes-france.org/es/25-de-marzo-de-1858-la-senora-dice-su-nombre/
+- Santuario de Lourdes, **Confesarse** (explicación pastoral de la penitencia): https://www.lourdes-france.org/es/confesarse/
+- San Juan Pablo II, **Carta para instituir la Jornada Mundial del Enfermo**, 13-05-1992: https://www.vatican.va/content/john-paul-ii/es/letters/1992/documents/hf_jp-ii_let_13051992_world-day-sick.html
+- San Juan Pablo II, **Mensaje a los enfermos**, 11-02-2001: https://www.vatican.va/content/john-paul-ii/es/speeches/2001/february/documents/hf_jp-ii_spe_20010211_giornata-malato.html
+- San Juan Pablo II, **Audiencia general**, 11-02-2004: https://www.vatican.va/content/john-paul-ii/es/audiences/2004/documents/hf_jp-ii_aud_20040211.html
+- Santuario de Lourdes, **Reglamento de la Archicofradía**: https://www.lourdes-france.org/wp-content/uploads/2019/03/ES_livret-reglement-archiconfrerie_ES.pdf
+
+### Cautelas de interpretación
+
+- Las palabras atribuidas a la Señora son testimonios de Bernardita sobre las apariciones, no documentos escritos por María. Se debe usar siempre la fórmula «según el testimonio de Bernardita».
+- «Penitencia» se interpreta como conversión, reconciliación y retorno a Dios; el propio Santuario advierte que no significa autoflagelación. No justificar autolesión, daño físico, abuso o abandono de atención médica.
+- La frase sobre la felicidad en el otro mundo no debe utilizarse para pedir a una víctima que permanezca en una situación dañina ni para negar el valor de la vida presente.
+- Los textos de Bernardita sobre la cruz son testimonio de su espiritualidad personal. No significan que la enfermedad sea deseable, que deba rechazarse el tratamiento o que el sufrimiento sea obligatorio.
+- La atención a los enfermos incluye respeto a su autonomía, intimidad y decisiones clínicas, además de oración y acompañamiento.
+- La definición dogmática de la Inmaculada Concepción es anterior a las apariciones de Lourdes. La frase de 1858 se presenta como testimonio de Bernardita y no como origen del dogma.
+- La devoción a Lourdes no promete curación física automática. La pastoral del santuario debe acompañar a enfermos y cuidadores sin reemplazar atención sanitaria.
+
+### Duplicados, derechos y alcance
+
+Las nueve citas se compararon mediante normalización literal con las 369 propuestas anteriores y entre sí. No se detectaron duplicados literales. La revisión semántica transversal queda pendiente.
+
+Los derechos de traducciones y ediciones modernas, el original francés del *Carnet de notes intimes* y la carta al Papa requieren cotejo global. La fuente institucional no da signatura ni fecha de esta última. Se conservan fragmentos breves y localizaciones disponibles; esta preparación documental no autoriza la reproducción extensa.
+
+No se modificaron JSON, servicios ni contenido visible de `main`. Las nueve filas permanecen en `PROPUESTA_PREPARADA`, pendientes de aprobación editorial.
