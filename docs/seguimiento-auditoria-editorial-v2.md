@@ -162,3 +162,10 @@ Se completaron 9/9 propuestas y se registraron las nueve filas en el CSV con est
 La comprobación posterior detectó que el CSV sí contiene las nueve filas de Santa Rita en estado `PROPUESTA_PREPARADA`; la consulta anterior había interpretado mal el resultado y la nota de discrepancia era incorrecta. Se elimina esa advertencia. También se retiraron nueve filas vacías antiguas de Santa Rosa que quedaron duplicadas al incorporar las propuestas; el CSV vuelve a tener exactamente nueve filas para Santa Rosa.
 
 Conteo verificado tras la limpieza: **21/119 novenas preparadas (189/1.071 jornadas; 17,65 %)**, cero aprobaciones editoriales v2. Bloque 6: **2/4** (Santa Rita y Santa Rosa). La siguiente novena es Santa Teresa de Ávila.
+
+
+### Actualización de avance — Santa Teresa de Ávila
+
+Se completaron 9/9 propuestas en el CSV con estado `PROPUESTA_PREPARADA`, respetando las nueve intenciones originales. Se priorizaron *Libro de la vida*, *Camino de perfección*, *Las moradas*, *Fundaciones* y el poema «Nada te turbe», consultados en la edición digital de Cervantes Virtual basada en Madrid, 1851. Cotejo transversal frente a 189 jornadas: sin duplicados literales exactos. Se anotó proximidad de fuente entre días 1 y 5 (mismo capítulo, fragmentos distintos) y días 8 y 9 (mismo poema, versos distintos). La frase «la obediencia da fuerzas» del día 6 queda pendiente de localización exacta en *Fundaciones*; el poema requiere verificar atribución y variantes en edición crítica. No se modificaron JSON, servicios ni `main`.
+
+**Conteo CSV verificado:** 22/119 novenas preparadas (198/1.071 jornadas; 18,49 %), cero aprobaciones editoriales v2. Bloque 6: 3/4. Siguiente según `data/novenas.json`: Santa Teresita de Lisieux.
