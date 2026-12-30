@@ -319,11 +319,11 @@ Se prepararon nueve propuestas respetando tema, intención, oración y acción d
 ### Corte comprobado
 
 - Universo editorial confirmado por el usuario: 121 novenas totales, menos Navidad y Divina Misericordia = **119 novenas auditables**, 1.071 jornadas.
-- CSV: **50 novenas completas**, 450/1.071 jornadas; **42,02 %** de propuestas preparadas.
-- Novenas restantes: **69**, 621 jornadas.
+- CSV: **51 novenas completas**, 459/1.071 jornadas; **42,86 %** de propuestas preparadas.
+- Novenas restantes: **68**, 612 jornadas.
 - Aprobaciones editoriales definitivas: **0**.
-- Última novena preparada según el recorrido: **Santa Marta de Betania** (`santa-marta-de-betania`).
-- **Siguiente novena pendiente: Santa Teresa de Calcuta** (`santa-teresa-de-calcuta`), número 52 en el catálogo que incluye la excepción Divina Misericordia. No volver a Santa Mónica.
+- Última novena preparada según el recorrido: **Santa Teresa de Calcuta** (`santa-teresa-de-calcuta`).
+- **Siguiente novena pendiente: San Francisco Javier** (`san-francisco-javier`), según el orden de `data/novenas.json`. No volver a Santa Mónica ni a Santa Teresa de Calcuta.
 
 ### Conciliación explícita de Santa Mónica
 
@@ -337,8 +337,18 @@ Al terminar cada novena: nueve filas completas, cotejo interno y transversal fre
 
 ### Identificadores técnicos comprobados en este corte
 
-- CSV SHA: `a567f5815579750a1222ceba06d143c1d7cd206a`.
-- JSON Santa Teresa de Calcuta SHA al iniciar el trabajo: `8db8ff0efa47a6cf8bd1f3ed1c8d1ec7d4ccedb8`.
+- CSV SHA: `0bc397b26ffc1538dd1c98f24f6ec90693b85429`.
+- JSON Santa Teresa de Calcuta SHA cotejado: `8db8ff0efa47a6cf8bd1f3ed1c8d1ec7d4ccedb8` (sin modificaciones).
 - PR #243: https://github.com/Pepealdana/Amigos_del_cielo_PWA/pull/243
-- Head SHA comprobado: `1173e6e2afe0fc98e73665651b2937935bf383e9`.
+- Head SHA tras registrar Santa Teresa de Calcuta: `4fa444964c872f67337b304f3b80677e448e819a`.
 - El PR sigue abierto; no fusionar en esta fase.
+
+### Santa Teresa de Calcuta — propuestas preparadas (30-12-2026)
+
+Se completaron las nueve filas reservadas en el CSV, conservando exactamente los nueve temas y las nueve intenciones originales de data/santa-teresa-de-calcuta.json. Las nueve citas se basan en palabras de Teresa documentadas en fuentes primarias o transcripciones identificadas: carta a Mons. Périer (25-01-1947), entrevista de 1974, mensaje a la IV Conferencia Mundial sobre la Mujer (1995), carta general MGL 207 (09-12-1988), discurso de Thomas Aquinas College (1982), carta al P. Joseph Neuner (c.1961), Conferencia Nobel (11-12-1979) y última carta general (05-09-1997). Algunas traducciones castellanas son provisionales y deben cotejarse con edición autorizada.
+
+**Cautelas editoriales:** el Mother Teresa Center declara que sus palabras están protegidas y requiere permiso previo por escrito para reproducirlas; por tanto, ninguna de estas citas queda jurídicamente aprobada para la PWA. La frase general que aparece en el campo quote del JSON («No podemos hacer grandes cosas; sólo pequeñas cosas con un gran amor») no se encontró con localización primaria exacta. El MTC incluye una formulación popular relacionada entre las versiones significativamente parafraseadas y no auténticas; mantener la frase actual como atribución no documental y no usarla como cita verificada hasta resolver su procedencia. La cita sobre «amar la oscuridad» se contextualiza como experiencia espiritual personal acompañada por el P. Neuner; no romantizar el sufrimiento ni recomendar permanecer en situaciones dañinas. La última carta general quedó sin firmar por el fallecimiento de Teresa; distinguirla de la nota posterior de la hermana Nirmala.
+
+Cotejo literal frente a las 450 jornadas anteriores: no se detectaron duplicados exactos entre las nueve citas. Se registraron fuentes compartidas entre los días 5 y 8 (mismo discurso de 1982, fragmentos distintos), sin repetir el fragmento textual. El cotejo semántico de todo el catálogo y la verificación final de ediciones, traducciones y permisos siguen pendientes. No se modificó JSON, servicios ni main.
+
+Conteo CSV verificado: **51/119 novenas preparadas (459/1.071 jornadas; 42,86 %)**, 0 aprobaciones editoriales definitivas. Quedan 68 novenas / 612 jornadas. La siguiente según el catálogo es **San Francisco Javier** (san-francisco-javier).
