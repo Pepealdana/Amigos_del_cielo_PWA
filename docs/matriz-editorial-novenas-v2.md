@@ -1127,3 +1127,38 @@ Se compararon las nueve propuestas con las 216 jornadas preparadas anteriormente
 **Universo oficial:** 121 novenas totales, 2 excepciones no editables (Navidad y Divina Misericordia), 119 novenas estándar auditables = 1.071 jornadas. El dato previo de 120 fue un error de interpretación del catálogo y queda anulado.
 
 Avance CSV: **25/119 novenas preparadas (225/1.071 jornadas; 21.01 %)**, cero aprobaciones. Bloque 7: 2/4.
+
+
+## Santa Faustina Kowalska — nueve propuestas preparadas (30 de diciembre de 2026)
+
+Se prepararon nueve jornadas conservando las nueve intenciones originales. Esta novena de Santa Faustina Kowalska es distinta de la Novena de la Divina Misericordia, que continúa siendo una de las dos excepciones no editables del universo. No se alterará el texto de esa novena excepcional.
+
+Las nueve citas propuestas son bíblicas de Reina-Valera 1909, no se atribuyen a Faustina. Se evitó copiar traducciones modernas del *Diario*; este se utiliza como fuente primaria de contexto y reflexión. Referencias especialmente pertinentes: *Diario* 1107 (la unión de la voluntad con Dios como núcleo de la perfección), 1242 (deseo de reflejar el corazón misericordioso de Cristo), 1577–1578 (confianza en la misericordia), 1588 (misión de anunciar la misericordia) y 1693 (escritura del Diario para consuelo de quienes lo lean). La biografía oficial de la Santa Sede recoge y localiza varios de estos pasajes.
+
+| Día | Tema | Cita | Localización |
+|---:|---|---|---|
+| 1 | La misericordia que devuelve la esperanza | Magníficat | Lc 1,50; RVR1909 |
+| 2 | Recibir el perdón y reconciliarse | Salmos | Sal 103,8; RVR1909 |
+| 3 | La misericordia en la vida familiar | Proverbios | Pr 31,30; RVR1909 |
+| 4 | La misericordia junto al sufrimiento | Evangelio | Mt 11,28; RVR1909 |
+| 5 | La conversión y el nuevo comienzo | 2 Corintios | 2 Co 5,17; RVR1909 |
+| 6 | La misericordia hacia quienes viven necesidad | 1 Pedro | 1 Pe 5,7; RVR1909 |
+| 7 | La Iglesia como testigo de misericordia | Evangelio | Mt 5,7; RVR1909 |
+| 8 | Perseverar en medio de la prueba | Romanos | Rom 8,38–39; RVR1909 |
+| 9 | Confiar y vivir la misericordia | Salmos | Sal 145,3; RVR1909 |
+
+### Cotejo transversal
+
+Las nueve citas se compararon con las 225 jornadas preparadas anteriores. No se detectaron duplicados literales exactos. Los temas de misericordia, perdón, confianza y sufrimiento aparecen en otras novenas por su carácter cristiano común, pero aquí se articulan con la vida y la misión de Faustina. Las referencias bíblicas seleccionadas no estaban previamente registradas.
+
+### Fuentes y fidelidad
+
+- Santa Sede, biografía oficial de María Faustina Kowalska: https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_20000430_faustina_sp.html. Incluye citas y referencias al *Diario* 1107, 1242, 1588 y 1693, y explica la misión de confianza en Dios y caridad hacia el prójimo.
+- Juan Pablo II, homilía de canonización, 30-04-2000: https://www.vatican.va/content/john-paul-ii/es/homilies/2000/documents/hf_jp-ii_hom_20000430_faustina.html. Subraya la compasión de Faustina por los sufrimientos del prójimo y la dignidad humana.
+- Congregación para el Culto Divino, decreto de inscripción de Santa Faustina en el Calendario Romano General, 18-05-2020: https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2020/05/18/200518a.html.
+- Hermanas de Nuestra Señora de la Misericordia, información de la obra y composición del *Diario*: https://www.sisterfaustina.org/content/works.
+- El *Diario* es fuente primaria, pero sus traducciones modernas deben verificarse por edición, traductor y derechos antes de reproducir citas textuales. En esta propuesta no se copian citas del *Diario*; las citas breves visibles son bíblicas RVR1909.
+- No modificar JSON, servicios ni contenido visible de `main`.
+- Nueve filas en `PROPUESTA_PREPARADA`; pendientes de aprobación del usuario.
+
+**Universo oficial:** 121 novenas totales, 2 excepciones no editables (Navidad y Divina Misericordia), 119 novenas auditables = 1.071 jornadas. Avance CSV: **26/119 (234/1.071; 21.85 %)**, cero aprobaciones. Bloque 7: 3/4.
