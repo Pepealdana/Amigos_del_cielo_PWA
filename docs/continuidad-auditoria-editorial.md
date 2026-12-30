@@ -10,7 +10,7 @@
 
 ## Directriz vigente
 
-La sección diaria debe usar este orden: «Lectura y reflexión del día»; «Palabra para meditar» (cita breve con autor y fuente); «Para meditar» (pregunta); «Intención del día»; «Compromiso del día»; «Oración del día». Después siguen las oraciones comunes existentes sin modificación. Eliminar transiciones y encabezados repetitivos. No modificar JSON, servicios ni contenido visible hasta completar auditoría y obtener autorización.
+La sección diaria debe usar este orden: «Lectura y reflexión del día» (la cita breve y su atribución aparecen directamente debajo, sin subtítulo adicional); «Para meditar» (una sola pregunta); «Intención del día»; «Compromiso del día»; «Oración del día». No agregar otros títulos visibles. Después siguen las oraciones comunes existentes sin modificación. Eliminar transiciones y encabezados repetitivos. No modificar JSON, servicios ni contenido visible hasta completar auditoría y obtener autorización.
 
 ## Alcance y cautelas
 
