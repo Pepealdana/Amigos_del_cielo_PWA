@@ -18,11 +18,11 @@
 | Indicador | Estado |
 |---|---:|
 | Novenas en el universo de auditoría | 119 |
-| Novenas con propuestas preparadas | 16 |
-| Novenas restantes | 103 |
+| Novenas con propuestas preparadas | 17 |
+| Novenas restantes | 102 |
 | Jornadas previstas | 1.071 |
-| Jornadas con propuestas preparadas | 144 |
-| Avance de novenas | 13,45 % |
+| Jornadas con propuestas preparadas | 153 |
+| Avance de novenas | 14,29 % |
 | Aprobaciones editoriales v2 | 0 |
 | Bloques completados | 2 |
 
@@ -118,3 +118,10 @@ El bloque 4 queda completo (4/4 novenas; 36 jornadas preparadas). Consultar `dat
 Se completaron 9/9 jornadas en estado `PROPUESTA_PREPARADA`. La fuente principal fue la audiencia general de Francisco del 13-09-2023; se verificó también la celebración oficial de canonización presidida por León XIV el 19-10-2025. Las nueve citas son bíblicas y no se atribuyen al santo. El cotejo frente a las 135 jornadas anteriores no detectó duplicados literales. Pendiente cotejo literal de RVR1909, especialmente Mc 1,35 y Heb 10,36. No se modificaron JSON, servicios ni `main`.
 
 Según `data/novenas.json`, la siguiente novena es San Josemaría Escrivá.
+
+
+### Actualización de avance — San Josemaría Escrivá
+
+Se completaron 9/9 jornadas en estado `PROPUESTA_PREPARADA`. Se priorizaron escritos identificables en escriva.org: `Camino`, `Forja`, `Surco` y `Cartas I`; la homilía de canonización de Juan Pablo II se usó para contextualizar la frase sobre la cruz. La jornada 2 utiliza una síntesis editorial expresamente identificada como no textual, para no fabricar una cita. El cotejo frente a las 144 jornadas anteriores no detectó duplicados literales. Pendiente verificar permisos de reproducción de obras modernas y derechos de traducciones. No se modificaron JSON, servicios ni `main`.
+
+Según `data/novenas.json`, la siguiente novena es San Judas Tadeo.
