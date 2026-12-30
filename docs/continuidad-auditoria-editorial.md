@@ -76,3 +76,10 @@ Se revisaron las 36 propuestas del primer grupo (San José, San Antonio de Padua
 Se estableció un método de trabajo en bloques de cuatro novenas. Al terminar cada novena se hará el cotejo transversal inmediato contra todas las ya trabajadas, antes de pasar a la siguiente; no se dejará una auditoría acumulada para el final. La verificación definitiva de traducciones aceptadas, edición, permisos y derechos se realizará una vez que todos los textos estén aprobados. La implementación de JSON/servicios/código se reserva para cuando la matriz completa esté terminada y aprobada.
 
 Se creó `docs/seguimiento-auditoria-editorial-v2.md` como registro de avance. Corte actual: 4 de 119 novenas con propuestas preparadas (36 de 1.071 jornadas; 3,36 %), cero aprobaciones editoriales v2. Bloque 1: San José, San Antonio de Padua, San Agustín de Hipona y San Benito Abad, 9/9 jornadas cada uno. Bloque 2: San Francisco de Asís, San Ignacio de Loyola, San Juan Bautista y San Juan Bosco, aún sin iniciar.
+
+
+## San Francisco de Asís — propuestas preparadas (29 de diciembre de 2026)
+
+Se completaron las nueve jornadas respetando los temas e intenciones de la ficha original. Se priorizaron escritos auténticos: *Testamento*, *Regla bulada*, *Admoniciones*, *Testamento de Siena*, *Cántico del Hermano Sol* y *Oración ante el Crucifijo de San Damián*, junto con Lc 12,34 para la jornada inicial. Las nueve filas del CSV v2 están en `PROPUESTA_PREPARADA`, no aprobadas. Se cotejaron las citas con las 36 propuestas del primer grupo y no se detectaron repeticiones literales. Las traducciones castellanas modernas requieren identificación de edición, traductor y licencia; la cita RVR1909 requiere cotejo literal final. No se modificaron JSON, servicios ni `main`.
+
+El registro de avance se actualizó a 5/119 novenas (45/1.071 jornadas; 4,20 %), con cero aprobaciones editoriales v2. San Francisco queda completado como primera novena del bloque 2. La siguiente es San Ignacio de Loyola.
