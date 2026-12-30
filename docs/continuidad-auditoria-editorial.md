@@ -153,3 +153,10 @@ El registro queda en 14/119 novenas (126/1.071 jornadas; 11,76 %), con cero apro
 Se completaron nueve jornadas conservando los temas e intenciones originales. Se consultó una investigación académica de la Universidad Nacional de San Martín sobre la formación y expansión del culto, junto con material de la Arquidiócesis de Bogotá. Se distingue la escasa documentación hagiográfica de la leyenda del cuervo y de la iconografía Hodie/Cras. No se atribuyen frases o escritos no verificados al santo. El cotejo frente a las 126 propuestas anteriores no detectó duplicados literales. Pendiente cotejo literal RVR1909. Las nueve filas están en `PROPUESTA_PREPARADA`, no aprobadas. No se modificaron JSON, servicios ni `main`.
 
 El registro queda en 15/119 novenas (135/1.071 jornadas; 12,61 %), con cero aprobaciones editoriales v2. El bloque 4 queda completo (4/4). La lectura directa de `data/novenas.json` sitúa a San José Gregorio Hernández como la siguiente novena. El catálogo contiene 120 entradas, aunque el alcance editorial acordado sigue siendo 119 novenas; revisar y documentar cuál entrada queda fuera del universo antes de cerrar la matriz.
+
+
+## San José Gregorio Hernández — propuestas preparadas (30 de diciembre de 2026)
+
+Se completaron nueve jornadas conservando los temas e intenciones originales. La fuente principal fue la audiencia general de Francisco del 13-09-2023; se verificó también la celebración oficial de canonización presidida por León XIV el 19-10-2025. Las nueve citas son bíblicas y no se atribuyen al santo. El cotejo frente a las 135 jornadas anteriores no detectó duplicados literales. Pendiente cotejo literal RVR1909, especialmente Mc 1,35 y Heb 10,36. Las nueve filas están en `PROPUESTA_PREPARADA`, no aprobadas. No se modificaron JSON, servicios ni `main`.
+
+El registro queda en 16/119 novenas (144/1.071 jornadas; 13,45 %), con cero aprobaciones editoriales v2. Según `data/novenas.json`, la siguiente novena es San Josemaría Escrivá. El catálogo contiene 120 entradas, aunque el alcance editorial acordado sigue siendo 119; la entrada excluida debe identificarse antes del cierre de la matriz.
