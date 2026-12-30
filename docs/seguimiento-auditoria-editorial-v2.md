@@ -383,3 +383,16 @@ Las seis nuevas citas pontificias se compararon literalmente, con normalización
 **Criterio transversal incorporado para las advocaciones marianas siguientes:** investigar primero homilías, exhortaciones, cartas, mensajes y catequesis pontificias que traten expresamente la advocación; seleccionar fragmentos breves ligados a su historia, espiritualidad o recepción pastoral; usar Biblia como complemento y evitar repeticiones innecesarias; distinguir siempre al pontífice, la voz bíblica, la tradición devocional y cualquier atribución histórica discutida. Cada propuesta debe incluir documento, fecha y párrafo/sección localizable.
 
 **Conteo CSV verificado:** 39/119 novenas con nueve jornadas preparadas (351/1.071 jornadas; 32,77 %), cero aprobaciones editoriales v2. Restan 80 novenas (720 jornadas). Siguiente entrada del catálogo: **Virgen del Carmen**.
+
+
+### Nuestra Señora del Carmen — nueve jornadas preparadas (30-12-2026)
+
+Se prepararon nueve jornadas conservando los temas e intenciones originales. La selección combina la Regla de san Alberto de Jerusalén (caps. 2 y 15), una cita de santa Teresa de Jesús (*Castillo interior* III, 1, 3), un fragmento del beato Tito Brandsma transmitido por Juan Pablo II, documentos pontificios, el Directorio sobre la piedad popular y la liturgia, *Lumen gentium* y una fuente de la Conferencia Episcopal de Colombia sobre la relación de la advocación con marineros y pescadores.
+
+Se aplicó la cautela histórica sobre san Simón Stock: la visión del escapulario se describe como tradición venerable y no como hecho documental indiscutido. No se atribuye el *Flos Carmeli* como autógrafo seguro suyo, pues el estudio histórico de Richard Copsey sitúa testimonios manuscritos del himno a fines del siglo XIV, anteriores a su atribución a Simón. San Juan de la Cruz se reconoce como figura central de la tradición carmelitana, sin forzar una cita suya no localizada expresamente sobre la advocación.
+
+El cotejo literal normalizado frente a las 351 propuestas anteriores no detectó duplicados exactos; tampoco se detectaron repeticiones internas. La revisión semántica transversal queda pendiente. Derechos de traducciones y ediciones modernas pendientes de revisión global. Las nueve filas están en `PROPUESTA_PREPARADA`, no aprobadas. No se modificaron JSON, servicios ni contenido visible de `main`.
+
+**Criterio mariano ampliado aplicado:** además de documentos pontificios y fuentes oficiales eclesiales, investigar escritos y testimonios de santos/beatos que hayan difundido la advocación o formado parte de su tradición espiritual. Distinguir autoría directa, cita transmitida por un tercero y atribución tradicional discutida. No usar la pertenencia a una orden como justificación para atribuir a un santo frases genéricas o no verificadas.
+
+**Conteo CSV verificado:** 40/119 novenas con nueve jornadas preparadas (360/1.071 jornadas; 33,61 %), cero aprobaciones editoriales v2. Restan 79 novenas (711 jornadas). Siguiente entrada del catálogo: **Virgen de Fátima**.
