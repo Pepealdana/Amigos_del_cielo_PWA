@@ -38,6 +38,14 @@ Navidad/Aguinaldos y Divina Misericordia quedan excluidas y preservadas. Santo N
 - Registrar cambios con commit SHA, fecha, novena/días afectados y siguiente paso.
 - Si hay discrepancias de inventario o datos, detener el conteo y documentar la discrepancia; no rellenar por inferencia.
 
-## Punto de partida
+## Avance de auditoría v2 — 29 de diciembre de 2026
 
-**Estado actual:** estructura y registro preparados; auditoría editorial v2 aún no iniciada. El universo está conciliado: 119 novenas estándar, incluida Santo Niño de Atocha, y 1.071 jornadas. Comenzar por la primera novena estándar del inventario.
+**Primer grupo:** San José, San Antonio de Padua, San Agustín de Hipona y San Benito Abad. Se completa una novena de nueve jornadas antes de pasar a la siguiente.
+
+**San José:** nueve propuestas de jornada documentadas en el CSV v2 con citas, fuentes, preguntas, intenciones, compromisos, oraciones y reflexiones. Estado de las nueve filas: `PROPUESTA_PREPARADA`, pendientes de aprobación editorial, cotejo transversal y verificación final de edición/derechos bíblicos. No se modificó el JSON ni el contenido visible de la PWA.
+
+**Criterio ampliado:** priorizar escritos auténticos del propio santo/beato cuando existan y sean pertinentes; si no existen, utilizar pasajes bíblicos relacionados con la intención, documentos pontificios específicos y fuentes históricas/litúrgicas propias de la devoción o advocación. Las citas serán breves, fieles, atribuidas y localizables. No inventar ni forzar textos de autoría.
+
+**Siguiente paso:** revisar San Antonio de Padua. Su ficha y sus fuentes oficiales deben cotejarse, prestando atención a sus sermones y escritos auténticos. Después continuar con San Agustín de Hipona y San Benito Abad, revisando respectivamente sus obras y la Regla de san Benito cuando sean pertinentes.
+
+El universo sigue siendo 119 novenas estándar, incluida Santo Niño de Atocha, y 1.071 jornadas. Ninguna novena está todavía aprobada editorialmente bajo v2; las nueve propuestas de San José no se contabilizan como aprobaciones.
