@@ -1,6 +1,6 @@
 # Matriz editorial de lecturas y reflexiones — 119 novenas
 
-**Actualización:** 30 de diciembre de 2026  
+**Actualización:** 29 de diciembre de 2026  
 **Base de inventario:** `docs/registro-auditoria-novenas.csv` en `main`, blob `514c3178ddb2a0fd312d9d24f8b35dc406a60ba8`.  
 **Alcance:** exclusivamente la sección «Lectura y reflexión del día» / «Para meditar».  
 **Cobertura total:** 119 novenas × 9 días = **1.071 jornadas**.  
