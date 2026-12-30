@@ -213,3 +213,10 @@ Universo oficial: 121 totales, 2 excepciones, 119 auditables = 1.071 jornadas. A
 9/9 propuestas preparadas, conservando las nueve intenciones. Se distinguen biografía y fenómenos místicos; no se presentan estos últimos como condición de santidad. Gemma dejó diario, autobiografía y cartas; las traducciones modernas requieren cotejo de edición y derechos. Nueve citas bíblicas RVR1909. La cita del JSON («No quiero de Jesús otra cosa que a Jesús») queda pendiente de cotejo. Cotejo frente a 243 jornadas: sin duplicados literales exactos. No se modificaron JSON, servicios ni main.
 
 Universo: 121 totales, 2 excepciones, 119 auditables = 1.071 jornadas. Avance CSV 28/119 (252/1.071; 23.53 %), cero aprobaciones. Bloque 8: 1/4. Siguiente: Santa Laura Montoya.
+
+
+### Corrección de Santa Gemma y auditoría retrospectiva
+
+Se incorporan dos citas directas de la *Autobiografía* de Gemma: «Todas mis aspiraciones, todos mis afectos han de ser vuestros» (propósitos de 1896) y «Visitaré a menudo a Jesús Sacramentado, en especial cuando esté afligida» (propósitos de Primera Comunión, punto 2). Fuente castellana consultada: stgemmagalgani.com; derechos/edición/traductor para PWA pendientes. Se detecta segundo caso prioritario: Santa Faustina (nueve citas bíblicas pese a existir el *Diario*). Santa Catalina requiere revisión complementaria por posible subutilización del *Diálogo* y *Epistolario*. Otros casos ya usan escritos propios: Antonio, Agustín, Benito, Francisco, Ignacio, Juan Bosco y Teresa del Niño Jesús. San José, Eduviges y Filomena no tienen corpus propio comparable. Seguir barriendo los 28 casos.
+
+Regla permanente: priorizar escritos auténticos y pertinentes de santos/beatos, con localización precisa; Biblia cuando no haya texto propio pertinente. Derechos de traducción se verifican después de aprobación. Sin cambios a JSON/código.
