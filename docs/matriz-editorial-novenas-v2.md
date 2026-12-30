@@ -1000,3 +1000,38 @@ Se prepararon nueve jornadas en estado `PROPUESTA_PREPARADA`, conservando las nu
 La comprobación posterior detectó que el CSV sí contiene las nueve filas de Santa Rita en estado `PROPUESTA_PREPARADA`; la consulta anterior había interpretado mal el resultado y la nota de discrepancia era incorrecta. Se elimina esa advertencia. También se retiraron nueve filas vacías antiguas de Santa Rosa que quedaron duplicadas al incorporar las propuestas; el CSV vuelve a tener exactamente nueve filas para Santa Rosa.
 
 Conteo verificado tras la limpieza: **21/119 novenas preparadas (189/1.071 jornadas; 17,65 %)**, cero aprobaciones editoriales v2. Bloque 6: **2/4** (Santa Rita y Santa Rosa). La siguiente novena es Santa Teresa de Ávila.
+
+
+## Santa Teresa de Ávila — nueve propuestas preparadas (30 de diciembre de 2026)
+
+Se completaron nueve propuestas respetando las nueve intenciones originales. La revisión prioriza escritos propios: *Libro de la vida*, *Camino de perfección*, *Las moradas*, *Fundaciones* y el poema «Nada te turbe». La Biblioteca Virtual Miguel de Cervantes conserva una edición digital basada en la edición madrileña de 1851, con datos bibliográficos y capítulos consultables. Se trata de texto castellano original del siglo XVI, no de traducción moderna.
+
+| Día | Tema | Fuente | Localización |
+|---:|---|---|---|
+| 1 | Los comienzos | *Libro de la vida* | 8,5 |
+| 2 | La vocación | *Camino de perfección* | 21,2 |
+| 3 | La prueba | *Libro de la vida* | 13,15 |
+| 4 | El encuentro con Cristo | *Las moradas* | IV, 1,7 |
+| 5 | La oración | *Libro de la vida* | 8,5; fragmento distinto al día 1 |
+| 6 | La reforma | *Fundaciones* | frase transmitida por Teresa; localización exacta pendiente |
+| 7 | Amistad y misión | *Las moradas* | V, 3,11 |
+| 8 | La perseverancia | Poesía «Nada te turbe» | versos iniciales |
+| 9 | El legado | Poesía «Nada te turbe» | verso final |
+
+### Cotejo transversal y fidelidad
+
+- Se cotejaron las nueve propuestas frente a las 189 jornadas anteriores registradas; no se detectaron duplicados literales exactos.
+- No se repiten fragmentos textuales exactos dentro de esta novena. Los días 1 y 5 utilizan fragmentos distintos del mismo pasaje de *Vida* 8,5; los días 8 y 9 utilizan versos diferentes del mismo poema. Se registra esta proximidad de fuente para revisión editorial.
+- El día 6 conserva provisionalmente «la obediencia da fuerzas», que Teresa relata como una locución recibida; no se presenta como máxima autónoma ni como voz directa demostrada. La localización exacta en *Fundaciones* queda pendiente y debe verificarse antes de aprobar.
+- El poema «Nada te turbe» se atribuye tradicionalmente a Teresa; verificar variantes y atribución en una edición crítica de poesía teresiana.
+- Se distingue el testimonio autobiográfico de Teresa de las interpretaciones editoriales y se evita presentar su experiencia mística como obligación o medida para todos.
+
+### Derechos y pendientes
+
+- La edición digital consultada de Cervantes Virtual se basa en Madrid, 1851; el original castellano es de dominio público. Identificar siempre la edición utilizada.
+- Cotejar todas las citas con una edición crítica moderna, especialmente numeración, puntuación y variantes textuales.
+- Resolver antes de aprobación la referencia exacta de «la obediencia da fuerzas» y confirmar la atribución del poema.
+- No modificar `data/santa-teresa-de-avila.json`, `data/escritos.json`, servicios ni contenido visible de `main`.
+- Las nueve filas del CSV están en `PROPUESTA_PREPARADA`, no aprobadas.
+
+**Fuentes:** [Biblioteca Virtual Miguel de Cervantes, Obras de Santa Teresa de Jesús, tomo I, edición digital basada en Madrid, 1851](https://www.cervantesvirtual.com/obra/obras-de-santa-teresa-de-jesus-tomo-i--0/); [visor de Vida y Camino de perfección](https://www.cervantesvirtual.com/obra-visor/obras-de-santa-teresa-de-jesus-tomo-i--0/html/); [Las moradas](https://www.cervantesvirtual.com/obra-visor/las-moradas--0/html/ff0e7ddc-82b1-11df-acc7-002185ce6064_1.html); [Benedicto XVI, audiencia general sobre Santa Teresa, 2-02-2011](https://www.vatican.va/content/benedict-xvi/es/audiences/2011/documents/hf_ben-xvi_aud_20110202.html).
