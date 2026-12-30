@@ -18,11 +18,11 @@
 | Indicador | Estado |
 |---|---:|
 | Novenas en el universo de auditoría | 119 |
-| Novenas con propuestas preparadas | 13 |
-| Novenas restantes | 106 |
+| Novenas con propuestas preparadas | 14 |
+| Novenas restantes | 105 |
 | Jornadas previstas | 1.071 |
-| Jornadas con propuestas preparadas | 117 |
-| Avance de novenas | 10,92 % |
+| Jornadas con propuestas preparadas | 126 |
+| Avance de novenas | 11,76 % |
 | Aprobaciones editoriales v2 | 0 |
 | Bloques completados | 2 |
 
@@ -97,3 +97,10 @@ Se completaron 9/9 jornadas en estado `PROPUESTA_PREPARADA`. Se priorizó el men
 Se completaron 9/9 jornadas en estado `PROPUESTA_PREPARADA`. Se priorizaron la biografía del Dicasterio para las Causas de los Santos, la homilía de canonización de León XIV (7-09-2025) y el mensaje de Francisco para la XXXIX Jornada Mundial de la Juventud (2024). Se emplean dos citas breves atribuidas a Carlo y transmitidas por documentos pontificios; las demás son citas bíblicas. El cotejo frente a las 108 propuestas anteriores no detectó duplicados literales. Pendientes cotejo literal RVR1909 —especialmente Dt 15,11— y revisión de derechos de traducciones castellanas modernas. No se modificaron JSON, servicios ni `main`.
 
 Según `data/novenas.json`, la siguiente novena es San Cayetano.
+
+
+### Actualización de avance — San Cayetano de Thiene
+
+Se completaron 9/9 jornadas en estado `PROPUESTA_PREPARADA`. La fuente eclesial principal es la carta de Juan Pablo II del 7-08-1980; se añadió una carta de Cayetano a sus primos, fechada el 22-08-1524, transmitida en transcripción castellana teatina. Se incluyó también una frase atribuida a Cayetano por Juan Pablo II, pendiente de localizar en los escritos originales. El cotejo frente a las 117 propuestas anteriores no detectó duplicados literales. Se evitó repetir Mt 6,33, ya presente como lema en la ficha de la novena. Pendientes cotejo de cartas, derechos de traducciones y literalidad RVR1909. No se modificaron JSON, servicios ni `main`.
+
+Según `data/novenas.json`, la siguiente novena es San Expedito.
