@@ -1972,8 +1972,8 @@ Distinción crítica:
 | 3 | «La santidad consiste en estar muy alegres» | Domingo, según Don Bosco | *Vita*, cap. XVIII; conversación con Camillo Gavio; leer con el contexto de deberes y piedad |
 | 4 | «Ayudémonos mutuamente a hacer el bien por el alma» | Domingo, según Don Bosco | *Vita*, cap. XIX; diálogo con Giovanni Massaglia |
 | 5 | «Era muy diligente en el cumplimiento de sus deberes» | Giovanni Battista Zucca, capellán de Morialdo | Carta a Don Bosco, 6-05-1857; *Vita*, cap. II; ASC A4920130 |
-| 6 | «No puedo hacer cosas grandes, pero lo que puedo, quiero hacerlo para mayor gloria de Dios» | Domingo, según Don Bosco | *Vita*, cap. XVII; servicios cotidianos a sus compañeros |
-| 7 | «¿Qué me falta para ser feliz? Nada en este mundo» | Domingo, según Don Bosco | *Vita*, cap. XIII; vida eucarística |
+| 6 | «No puedo hacer cosas grandes, pero lo que puedo, quiero hacerlo para mayor gloria de Dios» | Domingo, según Don Bosco | *Vita*, cap. XVI; servicios cotidianos a sus compañeros |
+| 7 | «¿Qué me falta para ser feliz? Nada en este mundo» | Domingo, según Don Bosco | *Vita*, cap. XIV; vida eucarística |
 | 8 | «Si pudiera ganar para Dios a todos mis compañeros, ¡qué feliz sería!» | Domingo, según Don Bosco | *Vita*, cap. XI, celo apostólico |
 | 9 | «No basta decir que queremos ser eclesiásticos; debemos trabajar para adquirir las virtudes necesarias» | Domingo, según Don Bosco | *Vita*, cap. XIX; conversación con Giovanni Massaglia sobre la vocación |
 
