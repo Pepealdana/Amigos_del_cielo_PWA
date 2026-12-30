@@ -273,7 +273,7 @@ Se distingue «Manete in me», que procede de Jn 15,4, de las palabras propias d
 
 No se modificaron JSON, servicios ni contenido visible de `main`. Las nueve filas quedan en `PROPUESTA_PREPARADA`, no aprobadas.
 
-**Avance CSV verificado:** 32/119 novenas preparadas (288/1.071 jornadas; **26.89 %**), cero aprobaciones editoriales v2. Restan 87 novenas (783 jornadas) por preparar. La siguiente entrada del catálogo es Divina Misericordia, una de las dos excepciones excluidas del universo de 119 novenas estándar; se omite sin auditar ni modificar. La siguiente novena estándar es **${list[i+1]?.name}**.
+**Avance CSV verificado:** 32/119 novenas preparadas (288/1.071 jornadas; **26.89 %**), cero aprobaciones editoriales v2. Restan 87 novenas (783 jornadas) por preparar. La siguiente entrada del catálogo es Divina Misericordia, una de las dos excepciones excluidas del universo de 119 novenas estándar; se omite sin auditar ni modificar. La siguiente novena estándar es **Espíritu Santo**.
 
 
 ### Cotejo complementario — Beata Clara Fey y archivo de frases de COLSME (30-12-2026)
