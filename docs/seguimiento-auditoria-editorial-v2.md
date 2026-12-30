@@ -318,3 +318,12 @@ Se documentaron cautelas para que humildad y obediencia no justifiquen abuso o d
 La ficha está en modo inline; se inspeccionaron los servicios de lecturas bíblicas y acompañamiento. La selección dinámica por palabras clave puede mostrar una lectura genérica y deberá verificarse en la fase de implementación. No se modificaron JSON, servicios ni contenido visible de `main`.
 
 **Conteo CSV verificado:** 35/119 novenas con nueve jornadas preparadas (315/1.071 jornadas; **29,41 %**), cero aprobaciones editoriales v2. Restan 84 novenas (756 jornadas) por preparar. La siguiente novena estándar según `data/novenas.json` es **Santos Arcángeles Miguel, Gabriel y Rafael**.
+
+
+### Santos Arcángeles Miguel, Gabriel y Rafael — 9/9 propuestas preparadas (30-12-2026)
+
+Se completaron las nueve jornadas inline conservando temas e intenciones originales. Se eligieron pasajes de Ap 12,7; Dn 10,13; Lc 1,30; Lc 1,19; Tb 5,6; Tb 12,15; Hb 1,14; Sal 91,11 y Jn 1,51. Se diferenciaron cuidadosamente las voces: Juan como narrador de Apocalipsis; el mensajero celestial que menciona a Miguel en Daniel; Gabriel en Lucas; Rafael en Tobías; el autor de Hebreos; el salmista y Jesús en Juan. No se atribuyeron a Miguel las palabras de Daniel ni a los arcángeles las frases de los narradores.
+
+Se precisó que Tobías es deuterocanónico y no pertenece al canon de RV1909; sus dos citas se registran desde traducción católica CEE. Edición, traducción y derechos quedan pendientes de la revisión global. Se incluyeron cautelas para no convertir la lucha apocalíptica en violencia, no leer Sal 91 como inmunidad al daño y no prometer curaciones ni sustituir atención médica por devoción.
+
+No se detectaron duplicados literales internos ni coincidencias exactas normalizadas frente a 313 citas previas. El análisis semántico queda pendiente. Nueve filas en `PROPUESTA_PREPARADA`, sin aprobación. No se modificaron JSON, servicios ni contenido visible de `main`.
