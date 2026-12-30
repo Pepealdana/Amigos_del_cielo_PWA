@@ -18,15 +18,15 @@
 | Indicador | Estado |
 |---|---:|
 | Novenas en el universo de auditoría | 119 |
-| Novenas con propuestas preparadas | 20 |
-| Novenas restantes | 99 |
+| Novenas con propuestas preparadas | 35 |
+| Novenas restantes | 84 |
 | Jornadas previstas | 1.071 |
-| Jornadas con propuestas preparadas | 180 |
-| Avance de novenas | 16,81 % |
+| Jornadas con propuestas preparadas | 315 |
+| Avance de novenas | 29,41 % |
 | Aprobaciones editoriales v2 | 0 |
 | Bloques completados | 5 |
 
-El porcentaje mide propuestas documentadas, no textos aprobados ni implementados.
+El porcentaje mide propuestas documentadas, no textos aprobados ni implementados. El conteo se verifica directamente contra las filas del CSV: 35 novenas con nueve jornadas en estado `PROPUESTA_PREPARADA`.
 
 ## Registro de bloques
 
