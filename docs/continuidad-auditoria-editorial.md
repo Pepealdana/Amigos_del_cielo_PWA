@@ -90,3 +90,10 @@ El registro de avance se actualizó a 5/119 novenas (45/1.071 jornadas; 4,20 %),
 Se completaron las nueve jornadas conservando los temas e intenciones de la ficha original. Se priorizaron los *Ejercicios Espirituales* (números 1, 22, 23, 230, 233 y 235) y la *Autobiografía* (n.º 5 y el nombre «el peregrino»). Las nueve filas del CSV v2 están en `PROPUESTA_PREPARADA`, no aprobadas. El cotejo literal frente a las 45 propuestas previas no detectó repeticiones. Se registró que «En todo amar y servir» ya aparece en la ficha general y no debe duplicarse en la jornada 7. Traducciones, edición y licencia siguen pendientes de identificación. No se modificaron JSON, servicios ni `main`.
 
 El registro queda en 6/119 novenas (54/1.071 jornadas; 5,04 %), con cero aprobaciones editoriales v2. San Ignacio queda completado como segunda novena del bloque 2. La siguiente es San Juan Bautista.
+
+
+## San Juan Bautista — propuestas preparadas (30 de diciembre de 2026)
+
+Se completaron nueve jornadas conservando los temas e intenciones originales. Todas las citas proceden de los Evangelios; se distingue entre palabras del ángel a Zacarías, palabras de Juan y narración evangélica. No se atribuyeron escritos propios a Juan Bautista. Las nueve filas del CSV v2 están en `PROPUESTA_PREPARADA`, no aprobadas. El cotejo literal frente a las 54 propuestas anteriores no detectó repeticiones. La ficha general ya contiene Jn 3,30 en otra traducción; se normalizó la propuesta del día 8 a RVR1909 y se anotó evitar duplicación en interfaz. La literalidad RVR1909 requiere cotejo final. No se modificaron JSON, servicios ni `main`.
+
+El registro queda en 7/119 novenas (63/1.071 jornadas; 5,88 %), con cero aprobaciones editoriales v2. San Juan Bautista queda completado como tercera novena del bloque 2. La siguiente es San Juan Bosco.
