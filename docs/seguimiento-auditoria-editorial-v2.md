@@ -349,3 +349,16 @@ Se cotejó `data/senor-de-los-milagros-de-buga.json` en `main` (9/9 jornadas inl
 La novena temática PDF 2024 se centra en la oración y tiene una secuencia que no coincide punto por punto con la ficha de Amigos del Cielo; se utiliza como contexto pastoral, no como plantilla textual. No se detectaron duplicados literales normalizados internos ni frente a 331 citas previas; similitud semántica pendiente. Nueve filas en `PROPUESTA_PREPARADA`, no aprobadas. No se modificaron JSON, servicios ni contenido visible de `main`.
 
 **Avance CSV verificado:** 38/119 novenas con nueve jornadas preparadas (342/1.071 jornadas; **31.93 %**), cero aprobaciones editoriales v2. Restan 81 novenas (729 jornadas). Siguiente según `data/novenas.json`: **Virgen de Guadalupe**.
+
+
+### Actualización — Nuestra Señora de Guadalupe (30-12-2026)
+
+Se cotejó data/virgen-de-guadalupe.json en main (9/9 jornadas inline), conservando los nueve temas e intenciones originales. Al tratarse de una advocación mariana y no de una autora individual con escritos propios verificables, no se atribuyeron a la Virgen frases del Nican Mopohua ni fórmulas devocionales posteriores. Se prepararon nueve lecturas bíblicas RV1909: Lc 1,38; Lc 1,48; Is 41,10; Jn 2,5; Jos 24,15; Ef 2,14; Hb 12,1; Mt 28,19 y Jn 19,27. Se identificaron las voces: María en la Anunciación, el Magníficat y Caná; el oráculo transmitido por Isaías; Josué; san Pablo referido a Cristo; el autor anónimo de Hebreos; y Jesús en Mateo y Juan.
+
+Se matizó la historia del Nican Mopohua: es un texto fundamental de la tradición guadalupana, pero su datación y autoría no deben presentarse como consenso cerrado. La investigación de Rodrigo Martínez Baracs (UNAM) sitúa su publicación en náhuatl en 1649 dentro del Huei tlamahuiçoltica de Luis Lasso de la Vega y recuerda que la narración impresa de Miguel Sánchez apareció en castellano en 1648. Estudios académicos debaten la atribución a Antonio Valeriano y la transmisión textual. La Basílica sostiene la atribución tradicional; se registra como posición institucional, no como resolución de todo el debate.
+
+Se completaron las nueve filas vacías del CSV en estado PROPUESTA_PREPARADA. No se detectaron duplicados literales normalizados internos ni frente a las citas previas no vacías; la similitud semántica transversal queda pendiente. Se documentaron cautelas sobre libertad religiosa, reconciliación con justicia, perseverancia sin abuso y orientación cristológica de la devoción. RV1909 se identifica como traducción histórica; la reutilización de materiales digitales modernos, traducciones contemporáneas y ediciones del Nican Mopohua requiere revisión específica de derechos. Esta revisión no bloquea la preparación.
+
+No se modificaron JSON, servicios ni contenido visible de main. Las nueve propuestas no están aprobadas.
+
+Avance CSV verificado: 39/119 novenas con nueve jornadas preparadas (351/1.071 jornadas; 32,77 %), cero aprobaciones editoriales v2. Restan 80 novenas (720 jornadas) por preparar. La siguiente novena estándar según el orden de data/novenas.json es Virgen del Carmen.
