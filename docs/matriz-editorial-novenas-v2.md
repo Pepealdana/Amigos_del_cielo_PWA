@@ -2314,3 +2314,18 @@ Se completaron 9/9 propuestas respetando los temas, intenciones y acciones origi
 **Fuentes primarias y oficiales:** Biblia en español de la Santa Sede, Lc 10: https://www.vatican.va/content/bibbia/es/nuovo-testamento/vangeli/luca/capitolo-10.index.html ; Biblia en español de la Santa Sede, Jn 11: https://www.vatican.va/content/bibbia/es/nuovo-testamento/vangeli/giovanni/capitolo-11.index.html ; decreto litúrgico del 26-01-2021: https://www.vatican.va/content/dam/wss/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20210126_decreto-santi_sp.html ; Vatican News, «s. Marta, discípula del Señor»: https://www.vaticannews.va/es/santos/07/29/s--marta--discipula-del-senor.html . Para cotejo de literalidad de Jn 11,27 en RVR1909: https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/Juan/11 y https://biblias.com.co/biblia-online/r09/juan/11/27/ .
 
 **Derechos:** se identifican las citas como RVR1909 y se verifica su literalidad en transcripciones históricas; confirmar condiciones de reproducción antes de publicar. Las páginas de consulta no equivalen a licencia de uso. No se modificó el JSON ni servicios ni contenido visible de `main`. Las nueve filas permanecen en `PROPUESTA_PREPARADA`, pendientes de aprobación editorial.
+
+## Política obligatoria de citas bíblicas — 30-12-2026
+
+- Traducción principal: **Biblia Latinoamericana** (edición concreta identificada en cada registro).
+- Traducción alternativa autorizada: **Biblia. Libro del Pueblo de Dios** (Levoratti–Trusso; edición concreta identificada).
+- Quedan excluidas las traducciones de tradición no católica, incluida Reina-Valera, como fuente de citas bíblicas.
+- No basta con cambiar la etiqueta de versión: cada fragmento debe cotejarse literalmente contra la traducción católica indicada, con referencia, edición y enlace verificables.
+- Toda cita con traducción desconocida, pendiente de cotejo o derechos sin aclarar queda sin aprobación y no se publica.
+- Tras cada sustitución se ejecuta nuevamente el control de duplicados textuales y semánticos entre todas las novenas.
+
+## Inventario de incompatibilidades detectadas — 30-12-2026
+
+El barrido del CSV detectó **310 registros** cuya edición, localización o URL identifica Reina-Valera, distribuidos en **43 novenas**. Todos fueron marcados CORRECCION_BIBLICA_PENDIENTE y con decisión de no aprobación, para impedir que se interpreten como citas listas para publicar. Esta marca es una cuarentena editorial, **no una corrección textual**.
+
+Además, hay citas bíblicas con traducción/edición sin identificar o pendiente de cotejo; deben pasar por la misma verificación antes de aprobarse. No se avanzará a nuevas novenas hasta completar el cotejo y la sustitución del corpus bíblico afectado.
