@@ -124,3 +124,37 @@ Los Evangelios no conservan palabras pronunciadas por san José. Por tanto, no s
 - Las propuestas completas de cita, pregunta, intención, compromiso, oración y reflexión se encuentran en las nueve filas de San José del CSV. Se mantienen pendientes de aprobación editorial, cotejo transversal y validación final de derechos/traducción.
 
 **Fuente oficial principal:** [Patris corde — Santa Sede](https://www.vatican.va/content/francesco/es/apost_letters/documents/papa-francesco-lettera-ap_20201208_patris-corde.html).
+
+
+## 10. Segundo del primer grupo — San Antonio de Padua
+
+**Fuente primaria inspeccionada:** `data/san-antonio-de-padua.json` (SHA `680512b75bb0803d3cc3142409f116e9aa314e53`). **Inventario de autores:** `data/escritos.json` (SHA `fe423cd29b9e6ae0cc56c0ecbe21e255c6d2e22a`); actualmente no contiene una ficha de San Antonio. **Servicio dinámico:** `js/services/acompanamientoEspiritualService.js` (SHA `6e9215f236598ec4ae3093c8866e0db67dff6d64`). Las nueve propuestas se registran en el CSV v2.
+
+### Escritos auténticos y fuentes
+
+San Antonio sí dejó escritos propios: los `Sermones Dominicales` y los `Sermones sobre los santos/Festivos`. La audiencia de Benedicto XVI del 10 de febrero de 2010 confirma que son ciclos redactados por el santo, destinados a predicadores y profesores de teología, y resume temas centrales: oración, silencio interior, caridad, pobreza, dignidad humana y centralidad de Cristo. La Basílica de Padua explica que los sermones originales están en latín medieval y dispone de un portal de consulta. La edición castellana de los sermones dominicales y festivos fue publicada por Editorial Espigas / Instituto Teológico de Murcia OFM, con traducción de Rafael Sanz Valdivieso OFM y trabajo editorial de Juan Ortín García y Francisco Martínez Fresneda OFM.
+
+**Criterio de citas:** se seleccionaron fragmentos muy breves de sermones de Antonio que Benedicto XVI cita con volumen y página: *Sermones Dominicales et Festivi* II, p. 37 (caridad y fe); II, p. 29 (acogida de los pobres); III, pp. 213–214 (dignidad humana); III, p. 59 (predicación centrada en Jesús). Se mantienen pendientes de cotejo con la edición castellana y de verificación de los derechos de traducción. No se copian párrafos ni se presenta la traducción como dominio público.
+
+### Fuentes y decisiones por jornada
+
+| Día | Tema original | Fuente elegida | Localización | Observación |
+|---:|---|---|---|---|
+| 1 | Búsqueda de Dios | Sermón de Antonio + Mt 7,7-8 | *Sermones*, III, p. 59; Mt 7 | La frase breve centra la búsqueda en Jesús. |
+| 2 | Formación | Sermón de Antonio + 2 Tim 3,14-17 | *Sermones*, II, p. 37; 2 Tim 3 | Une estudio bíblico y caridad, sin reducir la formación a acumulación de datos. |
+| 3 | Vocación | 1 Sam 3,1-10 | 1 Sam 3,5 | La vocación de Antonio se presenta como discernimiento y disponibilidad; el texto bíblico se relaciona con escuchar la llamada. |
+| 4 | Providencia | Rom 8,26-28 | Rom 8,26 | La biografía muestra un proyecto frustrado y una misión distinta; no se afirma que toda dificultad sea automáticamente querida por Dios. |
+| 5 | Predicación | Sermón de Antonio + Mc 16,15 | *Sermones*, III, p. 59; Mc 16 | La exhortación se relaciona directamente con su ministerio de predicador. |
+| 6 | Enseñanza | Sermón de Antonio + Mt 23,8-12 | *Sermones*, III, pp. 213–214; Mt 23 | La enseñanza se vincula con humildad y dignidad, no superioridad intelectual. |
+| 7 | Oración | Lc 11,1-13 y enseñanza de los *Sermones* | Lc 11; audiencia de Benedicto XVI | La explicación del silencio interior es paráfrasis pontificia, no cita literal de Antonio. |
+| 8 | Caridad | Sermón de Antonio + Lc 10,25-37 | *Sermones*, II, p. 29; Lc 10 | La frase sobre acoger a los pobres enlaza con la parábola del buen samaritano. |
+| 9 | Perseverancia | 2 Tim 4,6-8 | 2 Tim 4,7 | Cierre bíblico; no se fuerza una cita propia donde no se dispone de una referencia más pertinente. |
+
+### Hallazgos sobre la ficha y el sistema
+
+- La ficha de San Antonio no contiene campo `bible` individual en cada jornada; las lecturas bíblicas figuran como recursos generales. La propuesta especifica un pasaje por día relacionado con el tema y la intención.
+- `data/escritos.json` no contiene actualmente una ficha para San Antonio, aunque el santo tiene escritos auténticos. La incorporación de su autor y de los fragmentos elegidos deberá evaluarse durante la implementación, después de aprobación editorial y verificación de traducciones/derechos.
+- El servicio dinámico actual no selecciona sermones de San Antonio; cuando no existe `novena.escritos`, elige una cita pontificia por coincidencia de palabras clave. La selección puede resultar genérica y no necesariamente coincide con el tema diario. Se debe corregir en fase de implementación para dar prioridad a los textos propios verificados.
+- Las nueve jornadas están en `PROPUESTA_PREPARADA`, no aprobadas. No se modificó JSON, `data/escritos.json`, servicios ni contenido visible de `main`.
+
+**Fuentes principales:** [Benedicto XVI, audiencia general sobre San Antonio, 10-02-2010](https://www.vatican.va/content/benedict-xvi/es/audiences/2010/documents/hf_ben-xvi_aud_20100210.html); [Basílica de San Antonio, Sermones](https://www.santantonio.org/es/sermons); [Instituto Teológico de Murcia OFM, edición castellana](https://www.itmfranciscano.org/edicion-de-los-sermones-de-san-antonio-de-padua/).
