@@ -3,7 +3,7 @@
 **Proyecto:** Amigos del Cielo PWA  
 **Rama documental:** `editorial/auditoria-lecturas-espirituales-119`  
 **PR:** [#243](https://github.com/Pepealdana/Amigos_del_cielo_PWA/pull/243)  
-**Corte de seguimiento:** 29 de diciembre de 2026
+**Corte de seguimiento:** 30 de diciembre de 2026
 
 ## Método de trabajo
 
@@ -24,11 +24,13 @@
 | Jornadas con propuestas preparadas | 171 |
 | Avance de novenas | 15,97 % |
 | Aprobaciones editoriales v2 | 0 |
-| Bloques completados | 2 |
+| Bloques completados | 5 |
 
 El porcentaje mide propuestas documentadas, no textos aprobados ni implementados.
 
 ## Registro de bloques
+
+**Nota de integridad:** la tabla histórica que sigue conserva filas de los primeros ocho santos y no refleja por sí sola los 19 registros preparados. El total vigente se obtiene del CSV de 1.071 jornadas y de las actualizaciones individuales documentadas debajo. No utilizar la tabla parcial como resumen cuantitativo.
 
 | Bloque | Novena | Jornadas | Propuesta | Cotejo transversal | Aprobación editorial |
 |---:|---|---:|---|---|---|
@@ -41,7 +43,7 @@ El porcentaje mide propuestas documentadas, no textos aprobados ni implementados
 | 2 | San Juan Bautista | 9/9 | Preparada | Realizado; sin citas literales repetidas frente a las 54 anteriores | Pendiente |
 | 2 | San Juan Bosco | 9/9 | Preparada | Realizado; sin citas literales repetidas frente a las 63 anteriores | Pendiente |
 
-## Próximas novenas del bloque 2
+## Próximas novenas del bloque 6
 
 
 
