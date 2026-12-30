@@ -118,3 +118,10 @@ El registro queda en 9/119 novenas (81/1.071 jornadas; 7,56 %), con cero aprobac
 Se completaron nueve jornadas conservando temas e intenciones originales. Se priorizaron cartas del *Epistolario* y documentos pontificios, distinguiendo las palabras propias de Pío de las de Juan Pablo II y de las citas bíblicas. Se evitó repetir Mt 25,36, ya utilizado en San Martín, sustituyéndolo por Lc 10,33. El cotejo literal frente a las 81 propuestas anteriores no detectó repeticiones. Las traducciones de cartas y documentos modernos, y la literalidad de RVR1909, requieren cotejo final. Las nueve filas están en `PROPUESTA_PREPARADA`, no aprobadas. No se modificaron JSON, servicios ni `main`.
 
 El registro queda en 10/119 novenas (90/1.071 jornadas; 8,40 %), con cero aprobaciones editoriales v2. San Pío completa el bloque 3. La siguiente novena según el orden real de `data/novenas.json` es San Pedro Claver.
+
+
+## San Pedro Claver — propuestas preparadas (30 de diciembre de 2026)
+
+Se completaron nueve jornadas conservando temas e intenciones originales. Se utilizó una carta a su superior del 31-05-1627, citada en el Oficio de Lectura a partir de la edición castellana de Ángel Valtierra (1964), pp. 140–141, y ocho pasajes bíblicos. Se evitó repetir Hch 10,34, ya usado en San Martín, y el lema de la ficha general. El cotejo frente a las 90 propuestas anteriores no detectó duplicados. Se incorporó una lectura histórica crítica: no presentar a Claver sin matices como abolicionista moderno y nombrar la esclavitud como estructura de violencia. Pendientes el cotejo de la carta con el ejemplar impreso, los derechos de traducción y la literalidad de RVR1909. Las nueve filas están en `PROPUESTA_PREPARADA`, no aprobadas. No se modificaron JSON, servicios ni `main`.
+
+El registro queda en 11/119 novenas (99/1.071 jornadas; 9,24 %), con cero aprobaciones editoriales v2. San Pedro Claver completa el bloque 3. La siguiente novena según el orden real de `data/novenas.json` es Santo Domingo de Guzmán.
