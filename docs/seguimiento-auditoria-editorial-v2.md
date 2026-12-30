@@ -553,3 +553,24 @@ Se completaron 9/9 propuestas conservando temas e intenciones originales. La car
 Se completaron 9/9 propuestas conservando temas, intenciones, oraciones y acciones originales. Al ser Marta una figura bíblica, no se inventa un corpus de escritos personales: se priorizan sus palabras evangélicas cuando son pertinentes. Jn 11,27 recoge su profesión de fe en RVR1909; se evita repetir Jn 11,21 ya usado en el campo quote general del JSON. Lecturas: Rom 12,9-13; 1 Pe 4,8-11; Lc 10,38-42; Jn 11,17-27; Col 3,12-17; Flp 4,6-7; Jn 12,1-8; Jn 11,28-44; Jn 15,9-17. Ninguna referencia aparece en las 441 jornadas anteriores; cotejo semántico pendiente. El decreto vaticano de 26-01-2021 establece memoria conjunta de Marta, María y Lázaro el 29 de julio. No se identificó advocación mariana particular que justifique cruce de citas. Se evita confundir a María de Betania con María Magdalena o con la mujer pecadora de Lc 7. No se modificaron JSON, servicios ni contenido visible de main. Nueve filas en PROPUESTA_PREPARADA, no aprobadas.
 
 **Conteo CSV verificado:** 50/119 novenas con nueve jornadas preparadas (450/1.071 jornadas; 42,02 %), cero aprobaciones editoriales v2. Restan 69 novenas (621 jornadas). Siguiente entrada del catálogo: **Santa Mónica**.
+
+
+---
+
+## Estado de continuidad autoritativo — 30-12-2026
+
+Esta actualización sustituye los resúmenes cuantitativos históricos anteriores cuando exista discrepancia. El CSV `docs/registro-cotejo-novenas-v2.csv` de la rama `editorial/auditoria-lecturas-espirituales-119` es la fuente de verdad por jornada.
+
+- Universo: 121 novenas totales; Navidad y Divina Misericordia excluidas; 119 auditables = 1.071 jornadas.
+- Comprobación directa del CSV: 50 novenas con nueve filas (días 1–9) en estado `PROPUESTA_PREPARADA`; 450 jornadas; 42,02 %.
+- Restantes: 69 novenas / 621 jornadas.
+- Aprobaciones editoriales definitivas: 0.
+- Última novena preparada: Santa Marta de Betania (`santa-marta-de-betania`).
+- Próxima pendiente según orden de `data/novenas.json`: **Santa Teresa de Calcuta** (`santa-teresa-de-calcuta`).
+- Santa Mónica (`santa-monica`) ya está preparada 9/9. Sus citas proceden principalmente de *Confesiones* de san Agustín, libros III y IX; son palabras de Mónica transmitidas por Agustín, no escritos de autoría de Mónica. Quedan pendientes cotejo de edición/traducción, literalidad y derechos. No rehacer.
+- Al abrir un chat nuevo, comprobar primero CSV, después catálogo y luego este seguimiento. Nunca inferir la siguiente novena a partir de notas históricas sin cotejar el identificador en el CSV.
+- PR #243 continúa abierto, sin fusionar. No modificar JSON/servicios/main durante la auditoría editorial.
+
+### Trabajo que sigue: Santa Teresa de Calcuta
+
+Leer `data/santa-teresa-de-calcuta.json` y conservar exactamente sus nueve temas e intenciones originales. Investigar escritos auténticos, cartas, discursos y documentos de la congregación; verificar que cada cita sea textual, su autoría y localización. Evitar frases populares atribuidas sin fuente primaria. Registrar nueve propuestas en el CSV, cotejar duplicados internos y transversales frente a las 450 jornadas previas y actualizar el avance solo después de comprobar las nueve filas.
