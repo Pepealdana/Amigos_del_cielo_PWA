@@ -908,3 +908,122 @@ Se inspeccionaron los JSON de `main` para las siguientes novenas. Se cotejaron t
 6. En este bloque no se encontraron objetos `days[].bible` con texto completo. No se asignan B/C/D/E automáticamente: la sección dinámica puede aportar contenido pontificio, cuya correspondencia debe juzgarse jornada por jornada.
 
 **Progreso acumulado:** 32 de 119 novenas con cotejo estructural de jornadas (288/1.071). Restan 87 novenas (783 jornadas). El progreso sigue siendo estructural; no equivale a dictámenes editoriales definitivos.
+
+
+## 14. Bloque 4 — cotejo estructural de 8 novenas (72 jornadas)
+
+Se cotejaron los nueve días de cada archivo JSON de `main`: tema, título, intención, reflexión, fuentes, intervenciones y campos bíblicos. En San Óscar Romero se vuelve a cotejar el contenido actual del archivo, aunque el registro CSV señala que ya tuvo una corrección parcial previa; no se cuenta esa revisión como una novena nueva fuera del inventario.
+
+| Novena | Jornadas | Lectura bíblica estructurada | Hallazgo / estado operativo |
+|---|---:|---|---|
+| San José Sánchez del Río | 9/9 | No | Temas centrados en fe, juventud, presión/persecución, paz, Eucaristía y testimonio; fuentes de canonización, verificar biografía antes de citas. |
+| San Pedro de San José de Betancur (Hermano Pedro) | 9/9 | No | Coherencia general entre caridad, humildad, pobres, enfermos, infancia y servicio; fuentes oficiales vaticanas y franciscanas. |
+| San Óscar Romero | 9/9 | No | Contenido actual con intenciones diferenciadas; fuentes oficiales de Santa Sede. Revisión de contenido, no validación de citas diarias. |
+| Santa Mariana de Jesús | 9/9 | No | Oración, caridad, humildad, pureza, penitencia y entrega; fuentes pontificias sobre Mariana de Jesús Paredes. |
+| Santo Toribio de Mogrovejo | 9/9 | No | Pastoral, evangelización, pueblos indígenas, formación, comunión y pobres; fuentes pontificias, incluida carta de 2026. |
+| San Juan Macías | 9/9 | No | Caridad, acogida, migrantes, pobreza, trabajo y oración; fuentes dominicanas y pontificias. |
+| Santa Teresa de Jesús de los Andes | 9/9 | No | Oración, juventud, vocación, servicio y vida carmelita; fuentes vaticanas y episcopales. |
+| San Alberto Hurtado | 9/9 | No | Caridad, justicia social, dignidad, juventud, trabajo y servicio; fuentes vaticanas y jesuitas. |
+
+### Registro de jornadas (tema → título → intención)
+
+#### San José Sánchez del Río
+1. La fe → Una fe que se vuelve vida → Jóvenes que buscan vivir la fe ante presiones sociales.
+2. La oración → Permanecer unido a Dios → Personas con miedo, incertidumbre o soledad.
+3. La fortaleza → Mantenerse firme ante la presión → Personas que sufren presión, discriminación o persecución religiosa.
+4. La juventud → Un joven con propósito → Adolescentes y jóvenes que buscan sentido y comunidad.
+5. La paz → La fe no es violencia → Víctimas de violencia y quienes trabajan por la reconciliación.
+6. La perseverancia → No abandonar el bien → Personas en procesos largos que necesitan fortaleza.
+7. La Eucaristía → Cristo, alimento de la fe → Quienes no pueden participar libremente de los sacramentos y quienes desean volver a la Iglesia.
+8. El testimonio → Vivir sin avergonzarse de Cristo → Cristianos en ambientes donde son discriminados o incomprendidos.
+9. Fidelidad → Hasta el final → Jóvenes, familias, Iglesia en México e intenciones presentadas.
+
+#### San Pedro de San José de Betancur
+1. La caridad → Reconocer a Cristo en quien necesita ayuda → Personas en pobreza, abandono o exclusión.
+2. La humildad → Servir sin colocarse en el centro → Quienes sirven silenciosamente.
+3. La misericordia → Convertir la compasión en acciones → Enfermos, convalecientes y personas solas.
+4. El servicio a los pobres → Poner los dones al servicio de los más vulnerables → Trabajadores con comunidades vulnerables.
+5. La oración → Encontrar en Dios la fuerza para servir → Personas alejadas de Dios o en crisis espiritual.
+6. La atención a los enfermos → Acompañar la fragilidad con dignidad → Enfermos, cuidadores y trabajadores de la salud.
+7. La educación y la infancia → Proteger y acompañar a los más pequeños → Niños y jóvenes vulnerables.
+8. La perseverancia → Continuar haciendo el bien aunque el camino sea difícil → Personas que sostienen obras de servicio y misericordia.
+9. Una vida hecha caridad → Hacer de la fe un servicio cotidiano → Guatemala, América Central, familias e intenciones presentadas.
+
+#### San Óscar Romero
+1. Fe → Permanecer en Cristo → Familias de recursos modestos y niños/jóvenes que descubren su vocación.
+2. Pastoral → Acompañar al que sufre → Seminaristas, formadores, estudiantes de teología y discernientes.
+3. Eucaristía → Encontrar a Cristo en la Eucaristía → Sacerdotes y agentes pastorales.
+4. Dignidad → Reconocer el valor de cada persona → Responsables de formación y coordinación eclesial.
+5. Verdad → Vivir con integridad → Personas pobres, marginadas y defensores de su dignidad.
+6. Paz → Responder al conflicto sin odio → Comunidades rurales y pastores que las acompañan.
+7. Servicio → Servir sin buscar protagonismo → Personas en contextos de represión, conflicto o violencia y quienes trabajan por la paz.
+8. Valentía → Permanecer firmes en el bien → Víctimas de violencia, enfermos y servidores en riesgo.
+9. Reconciliación → Ser constructores de paz → El Salvador, la Iglesia y pueblos que necesitan justicia y paz.
+
+#### Santa Mariana de Jesús
+1. Oración → Buscar a Dios con un corazón sincero → Quienes desean recuperar o fortalecer la oración.
+2. Caridad → Servir a quien necesita ayuda → Pobres, enfermos, ancianos y personas solas.
+3. Humildad → Reconocer que todo bien viene de Dios → Responsables que necesitan sabiduría y humildad.
+4. Pureza → Cuidar el corazón → Jóvenes y quienes buscan vivir su vocación con fidelidad.
+5. Penitencia → Ofrecer las dificultades con esperanza → Personas que atraviesan enfermedad, dolor o pruebas.
+6. Entrega → Poner la vida en manos de Dios → Quienes toman decisiones importantes con fe y prudencia.
+7. Fortaleza → Permanecer firmes en la dificultad → Personas con enfermedad, crisis familiar o incertidumbre.
+8. Amor al prójimo → Convertir la oración en servicio → Familias, comunidades y personas que necesitan reconciliación y apoyo.
+9. Esperanza → Entregar nuestra vida a Cristo → Ecuador, Quito e intenciones presentadas.
+
+#### Santo Toribio de Mogrovejo
+1. Caridad pastoral → Servir con un corazón de pastor → Responsables pastorales, familiares y comunitarios.
+2. Evangelización → Anunciar a Cristo con la vida → Misioneros, catequistas, evangelizadores y comunidades.
+3. Visita y escucha → Acercarse a las personas → Personas solas, ignoradas o poco escuchadas.
+4. Dignidad → Reconocer el valor de cada persona → Pueblos indígenas, migrantes, pobres y personas discriminadas.
+5. Formación → Crecer para servir mejor → Seminaristas, sacerdotes, catequistas, docentes y servidores.
+6. Comunión → Construir una Iglesia unida → Familias, parroquias y comunidades cristianas.
+7. Pobres y vulnerables → Acercarse a quienes sufren → Personas en pobreza, enfermedad, abandono o vulnerabilidad.
+8. Oración → Poner a Cristo en el centro → Servidores que necesitan renovar su vida interior.
+9. Entrega → Perseverar hasta el final → Iglesia del Perú, América Latina e intenciones presentadas.
+
+#### San Juan Macías
+1. Caridad → Abrir el corazón a quien necesita ayuda → Personas en pobreza o necesidad.
+2. Oración → Unir oración y servicio → Servidores que necesitan renovar su vida interior.
+3. Humildad → Servir desde lo pequeño → Trabajadores humildes y quienes sienten que su esfuerzo no se valora.
+4. Acogida → Abrir la puerta al que llega → Emigrantes, personas solas y excluidas.
+5. Pobreza evangélica → Compartir con generosidad → Familias con dificultades económicas y quienes carecen de lo necesario.
+6. Emigrantes → Acompañar a quien está lejos de su tierra → Migrantes/emigrantes que buscan trabajo o viven separados de sus familias.
+7. Trabajo → Santificar las responsabilidades cotidianas → Personas que buscan empleo, trabajadores y quienes viven precariedad laboral.
+8. Intercesión → Orar por los demás → Familiares y amigos difuntos y quienes no tienen quien rece por ellos.
+9. Perseverancia → Permanecer fiel en el servicio → Intenciones presentadas y perseverancia en la fe.
+
+#### Santa Teresa de Jesús de los Andes
+1. Amistad con Cristo → Hacer de Jesús el centro → Quienes desean comenzar o renovar su relación con Cristo.
+2. Oración → Aprender a permanecer con Dios → Quienes desean perseverar en la oración.
+3. Alegría → Vivir la fe con alegría → Jóvenes con tristeza, soledad o incertidumbre.
+4. Pureza de corazón → Aprender a amar con libertad → Jóvenes y quienes buscan relaciones sanas y respetuosas.
+5. Servicio → Ser el último y servidor → Quienes sirven en Iglesia, familia y sociedad.
+6. Vocación → Escuchar la llamada de Dios → Vocaciones sacerdotales/religiosas y quienes disciernen su camino.
+7. Confianza → Entregar a Dios las preocupaciones → Enfermos, personas que sufren y familias en dificultades.
+8. Iglesia → Orar por quienes anuncian el Evangelio → Sacerdotes, religiosos, misioneros, catequistas y agentes pastorales.
+9. Santidad cotidiana → Responder a Dios con toda la vida → Intenciones presentadas durante la novena.
+
+#### San Alberto Hurtado
+1. Amor a Cristo → Encontrar en Jesús el centro de la vida → Quienes desean renovar su relación con Cristo.
+2. Caridad → Reconocer a Cristo en quien sufre → Personas en pobreza, abandono o soledad.
+3. Servicio → La fe que se convierte en acción → Quienes sirven en instituciones, parroquias, familias y comunidades.
+4. Dignidad humana → Mirar al otro como hijo de Dios → Personas discriminadas, excluidas o abandonadas.
+5. Justicia social → Servir también significa transformar → Trabajadores, empleadores, organizaciones sociales y quienes buscan condiciones laborales dignas.
+6. Juventud → Acompañar y formar → Niños, adolescentes y jóvenes sin apoyo familiar o educativo.
+7. Vocación → Entregar la vida al servicio → Vocaciones sacerdotales/religiosas y quienes buscan su camino.
+8. Confianza → Permanecer en Dios en la dificultad → Enfermos, cuidadores y familias en sufrimiento.
+9. Santidad en el servicio → Vivir una fe que transforma la vida → Intenciones presentadas durante la novena.
+
+### Hallazgos y cautelas del bloque 4
+
+1. Ninguno de estos ocho JSON contiene `days[].bible` con referencia y texto completo. No se debe concluir que no haya contenido visible en la sección dinámica: falta evaluar las asignaciones automáticas por jornada.
+2. Los temas e intenciones mantienen una línea reconocible con la figura de cada santo, pero esa coherencia temática no demuestra que la cita pontificia que se muestra actualmente sea adecuada.
+3. San José Sánchez del Río: la biografía incluida como fuente vaticana debe comprobarse porque el enlace apunta a una página con título de otro mártir mexicano; no usarlo como respaldo biográfico directo sin resolver la discrepancia.
+4. San Óscar Romero: el registro CSV indica corrección parcial anterior y fuentes oficiales. El presente cotejo confirma el estado actual de los nueve temas, títulos e intenciones, pero no valida citas literales ni sustituye la auditoría integral de la novena.
+5. San Juan Macías: la intervención «oración y almas del purgatorio» está en el banco de temas; verificar que el contenido concreto del día 8 y la fuente histórica respalden cualquier formulación doctrinal sobre difuntos.
+6. Santa Mariana de Jesús: distinguir a Mariana de Jesús Paredes y Flores (Quito) de otras santas llamadas Mariana; verificar identidad en toda cita o biografía.
+7. Santo Toribio de Mogrovejo: la carta de 2026 citada en el JSON es una fuente pontificia candidata reciente; extraer pasajes solo después de comprobar el texto y su contexto.
+8. No se asignan B/C/D/E definitivas sin inspeccionar el resultado dinámico concreto y verificar fuente, autoría, contexto, edición, traducción y derechos.
+
+**Progreso acumulado:** 40 de 119 novenas con cotejo estructural (360/1.071 jornadas). Restan 79 novenas (711 jornadas). Este número refleja inspección de datos y no dictámenes editoriales definitivos.
