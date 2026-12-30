@@ -1156,3 +1156,132 @@ Las fuentes registradas son documentos pontificios sobre beatificación, canoniz
 | 9 | Entrega | Buscar a Dios hasta el final | Por todas las intenciones presentadas durante la novena y por la perseverancia en la vida cristiana. | Pendiente de auditoría |
 
 **Balance del bloque:** 8/119 novenas adicionales y 72/1.071 jornadas adicionales con tema, título e intención inspeccionados. No se aprueba ninguna lectura ni se modifica contenido de la aplicación. Los datos de las jornadas son estructurales; falta inspeccionar la selección dinámica que efectivamente presenta «Para meditar».
+
+
+### Bloque 6 — ocho novenas (72 jornadas): cotejo estructural
+
+**Archivos inspeccionados en `main`:** `santa-marta-de-betania.json`, `santa-teresa-de-calcuta.json`, `san-francisco-javier.json`, `san-luis-gonzaga.json`, `santa-lucia-de-siracusa.json`, `santa-cecilia.json`, `santa-barbara.json` y `san-roque.json`.
+
+**Resultado común:** las ocho fichas contienen nueve jornadas con tema, título, intención y pregunta de reflexión. Ninguna incorpora `days[].bible` con referencia y texto diario completo. Las preguntas de reflexión no sustituyen la lectura que el servicio dinámico puede presentar. Las 72 jornadas quedan **Pendiente de auditoría**; no se asigna B/C/D/E sin inspeccionar el texto realmente renderizado y su fuente.
+
+#### Santa Marta de Betania
+El archivo cita el decreto de la Santa Sede de 2021 que incorporó la memoria conjunta de Marta, María y Lázaro al Calendario Romano General, y una ficha de la USCCB. No hay fragmentos de escritos propios en el banco. Los pasajes evangélicos de Betania son candidatos primarios para cotejar hospitalidad, servicio, escucha, fe y resurrección; no se debe convertir la tradición sobre Marta en una cita personal no documentada.
+
+| Día | Tema | Título | Intención | Estado |
+|---:|---|---|---|---|
+| 1 | Hospitalidad | Abrir las puertas a Jesús | Por las familias y hogares que necesitan recuperar la alegría de recibir y acompañar. | Pendiente de auditoría |
+| 2 | Servicio | Servir con amor | Por quienes cuidan niños, enfermos, ancianos y hogares. | Pendiente de auditoría |
+| 3 | Escucha | No perder lo esencial | Por quienes viven con exceso de preocupaciones y necesitan recuperar espacios de oración. | Pendiente de auditoría |
+| 4 | Fe | Creer en medio de la prueba | Por quienes atraviesan enfermedad, duelo o situaciones que parecen sin salida. | Pendiente de auditoría |
+| 5 | Familia | Cuidar los vínculos | Por hermanos, padres, hijos, matrimonios y familiares que necesitan reconciliación. | Pendiente de auditoría |
+| 6 | Confianza | Presentar a Dios nuestras preocupaciones | Por quienes viven ansiedad, cansancio o responsabilidades que parecen superar sus fuerzas. | Pendiente de auditoría |
+| 7 | Servicio y oración | Unir contemplación y acción | Por quienes sirven en parroquias, comunidades, familias y obras de caridad. | Pendiente de auditoría |
+| 8 | Esperanza | Creer que Cristo es la vida | Por quienes viven un duelo y por quienes necesitan esperanza ante una situación difícil. | Pendiente de auditoría |
+| 9 | Amistad con Jesús | Vivir como amigo de Cristo | Por todas las intenciones presentadas durante esta novena. | Pendiente de auditoría |
+
+#### Santa Teresa de Calcuta
+Las tres fuentes del JSON son documentos oficiales de la Santa Sede sobre canonización y biografía. El banco de escritos no contiene un perfil ni fragmentos diarios de la santa. Antes de incorporar frases populares atribuidas a Madre Teresa, será necesario cotejarlas con una fuente primaria y edición identificable; las recopilaciones de citas no bastan.
+
+| Día | Tema | Título | Intención | Estado |
+|---:|---|---|---|---|
+| 1 | Llamada | Escuchar la vocación | Por quienes buscan discernir su vocación y por quienes necesitan claridad para tomar decisiones importantes. | Pendiente de auditoría |
+| 2 | Misericordia | Reconocer a Cristo en quien sufre | Por quienes viven pobreza, abandono o exclusión. | Pendiente de auditoría |
+| 3 | Servicio | Hacer el bien con sencillez | Por voluntarios, cuidadores, servidores parroquiales y todas las personas que ayudan silenciosamente. | Pendiente de auditoría |
+| 4 | Oración | Servir desde la oración | Por quienes sirven a los demás y necesitan renovar sus fuerzas espirituales. | Pendiente de auditoría |
+| 5 | Dignidad | Mirar a cada persona con respeto | Por personas enfermas, ancianas, discapacitadas, migrantes o que viven exclusión. | Pendiente de auditoría |
+| 6 | Perseverancia | Continuar cuando cuesta | Por quienes están cansados de cuidar, servir o luchar por una situación difícil. | Pendiente de auditoría |
+| 7 | Amor concreto | Convertir el amor en obras | Por quienes necesitan una ayuda concreta y no solo buenas palabras. | Pendiente de auditoría |
+| 8 | Alegría | Ser presencia de esperanza | Por quienes viven soledad, tristeza o falta de esperanza. | Pendiente de auditoría |
+| 9 | Entrega | Amar y servir hasta el final | Por todas las intenciones presentadas durante esta novena y por quienes necesitan experimentar misericordia. | Pendiente de auditoría |
+
+#### San Francisco Javier
+El banco contiene un fragmento de la carta n.º 59, a sus compañeros en Roma, Cochín, 20 de enero de 1548, §3. La referencia remite a una transcripción académica con DOI; se debe cotejar el texto, traducción y derechos de la edición. La cita está registrada para día 1, pero no debe asignarse automáticamente a esa jornada ni reutilizarse en los demás días sin evaluar correspondencia. El JSON incluye además audiencia general de Francisco (2023), carta de Benedicto XVI (2006) y perfil de la Compañía de Jesús.
+
+| Día | Tema | Título | Intención | Estado |
+|---:|---|---|---|---|
+| 1 | Llamada | Descubrir una vocación de servicio | Por quienes están discerniendo su vocación y necesitan claridad para dar un paso. | Pendiente de auditoría |
+| 2 | Oración | La misión nace de la unión con Dios | Por quienes sirven a otros y necesitan recuperar o profundizar su vida espiritual. | Pendiente de auditoría |
+| 3 | Misión | Salir al encuentro | Por quienes se sienten solos, excluidos o alejados de la comunidad cristiana. | Pendiente de auditoría |
+| 4 | Servicio | Atender a los más vulnerables | Por niños, enfermos, personas pobres y todos quienes necesitan cuidado. | Pendiente de auditoría |
+| 5 | Encuentro | Anunciar respetando a las personas | Por misioneros y comunidades que viven encuentros entre diferentes culturas. | Pendiente de auditoría |
+| 6 | Perseverancia | No detenerse ante las dificultades | Por quienes atraviesan obstáculos en su vocación, trabajo, estudios o servicio. | Pendiente de auditoría |
+| 7 | Riesgo | Salir de la zona de comodidad | Por quienes necesitan valentía para responder a una responsabilidad o llamada concreta. | Pendiente de auditoría |
+| 8 | Universalidad | Un Evangelio para todos | Por la unidad de la humanidad, por los pueblos de Asia y por quienes trabajan en contextos interculturales. | Pendiente de auditoría |
+| 9 | Entrega | Servir hasta el final | Por todas las intenciones presentadas durante la novena y por las misiones de la Iglesia en todo el mundo. | Pendiente de auditoría |
+
+#### San Luis Gonzaga
+La única fuente registrada es el perfil de la Compañía de Jesús. No hay fragmentos diarios en el banco de escritos. Para las jornadas sobre juventud, discernimiento, oración, pureza, estudio y servicio se requieren fuentes históricas fiables y pasajes bíblicos pertinentes. Evitar presentar como hechos históricos detalles hagiográficos tardíos sin distinguir su grado de certeza.
+
+| Día | Tema | Título | Intención | Estado |
+|---:|---|---|---|---|
+| 1 | Juventud | Vivir con propósito | Por todos los jóvenes que buscan sentido y dirección para su vida. | Pendiente de auditoría |
+| 2 | Discernimiento | Elegir con libertad | Por jóvenes y familias que enfrentan decisiones sobre estudios, trabajo, relaciones o vocación. | Pendiente de auditoría |
+| 3 | Oración | Cuidar la vida interior | Por quienes quieren comenzar o recuperar una vida de oración. | Pendiente de auditoría |
+| 4 | Pureza | Cuidar el corazón | Por jóvenes que enfrentan presiones, adicciones digitales o dificultades para vivir relaciones sanas. | Pendiente de auditoría |
+| 5 | Estudio | Estudiar con responsabilidad | Por estudiantes, profesores y jóvenes que necesitan perseverancia en sus procesos educativos. | Pendiente de auditoría |
+| 6 | Caridad | Servir al que sufre | Por enfermos, cuidadores, profesionales de la salud y personas que sirven en situaciones de emergencia. | Pendiente de auditoría |
+| 7 | Renuncia | Vivir con libertad frente a los bienes | Por quienes viven preocupados por el éxito, el dinero o la aprobación de los demás. | Pendiente de auditoría |
+| 8 | Perseverancia | Mantenerse fiel en la dificultad | Por quienes atraviesan enfermedades, tratamientos prolongados o situaciones de cansancio. | Pendiente de auditoría |
+| 9 | Entrega | Poner la vida al servicio | Por todos los jóvenes y por quienes los acompañan en su crecimiento humano y espiritual. | Pendiente de auditoría |
+
+#### Santa Lucía de Siracusa
+El JSON incorpora una carta pontificia de 2024, una referencia de la USCCB y un artículo de L'Osservatore Romano sobre tradición y culto. Debe distinguirse la documentación antigua del culto de los relatos hagiográficos posteriores: no se debe afirmar como dato histórico seguro aquello que las fuentes no acrediten. La intención específica sobre discapacidad visual requiere una fuente pastoral pertinente, no solo la asociación devocional de Lucía con la vista.
+
+| Día | Tema | Título | Intención | Estado |
+|---:|---|---|---|---|
+| 1 | Luz | Caminar en la luz | Por quienes viven situaciones de confusión, miedo o incertidumbre. | Pendiente de auditoría |
+| 2 | Fidelidad | Permanecer firmes | Por quienes viven su fe en ambientes donde no siempre es comprendida. | Pendiente de auditoría |
+| 3 | Valentía | No dejarse vencer por el miedo | Por quienes enfrentan persecución, discriminación o presión por causa de su fe. | Pendiente de auditoría |
+| 4 | Vista | Aprender a mirar | Por personas con discapacidad visual, enfermedades de los ojos y quienes las acompañan. | Pendiente de auditoría |
+| 5 | Pureza | Cuidar la dignidad | Por jóvenes que necesitan orientación para construir relaciones sanas y responsables. | Pendiente de auditoría |
+| 6 | Compasión | Mirar al que sufre | Por pobres, migrantes, refugiados, enfermos y personas que viven injusticia o abandono. | Pendiente de auditoría |
+| 7 | Esperanza | Ser una pequeña luz | Por quienes atraviesan oscuridad emocional, enfermedad, pobreza o soledad. | Pendiente de auditoría |
+| 8 | Testimonio | Vivir la fe con claridad | Por la Iglesia y por quienes tienen responsabilidades de testimonio cristiano. | Pendiente de auditoría |
+| 9 | Entrega | Elegir la luz | Por todas las intenciones presentadas durante esta novena, especialmente por los enfermos y quienes necesitan esperanza. | Pendiente de auditoría |
+
+#### Santa Cecilia
+Las fuentes registradas son una página de memoria litúrgica de la Santa Sede, una referencia de la USCCB y un documento del ámbito de la cultura de la Santa Sede sobre música. La relación tradicional de Cecilia con la música no permite afirmar sin matices que fuera música o que cantara en los términos de la iconografía popular; se debe explicar el origen tradicional del patronazgo. No hay fragmentos diarios propios en el banco.
+
+| Día | Tema | Título | Intención | Estado |
+|---:|---|---|---|---|
+| 1 | Don | Reconocer los dones recibidos | Por artistas, músicos, estudiantes y personas que están descubriendo sus capacidades. | Pendiente de auditoría |
+| 2 | Alabanza | Convertir la música en oración | Por los ministerios de música, coros y músicos que sirven en la Iglesia. | Pendiente de auditoría |
+| 3 | Fidelidad | Ser coherentes con la fe | Por quienes intentan vivir su fe en ambientes donde encuentran presión o incomprensión. | Pendiente de auditoría |
+| 4 | Valentía | Dar testimonio sin miedo | Por cristianos perseguidos, discriminados o presionados por causa de su fe. | Pendiente de auditoría |
+| 5 | Pureza | Cuidar el corazón | Por jóvenes y adultos que buscan construir relaciones sanas y responsables. | Pendiente de auditoría |
+| 6 | Arte | Poner la belleza al servicio del bien | Por artistas y creadores que buscan utilizar sus talentos para transmitir esperanza y belleza. | Pendiente de auditoría |
+| 7 | Comunidad | Cantar juntos | Por nuestras parroquias, coros, comunidades y grupos de servicio. | Pendiente de auditoría |
+| 8 | Esperanza | Cantar incluso en la dificultad | Por quienes atraviesan enfermedad, duelo, soledad o dificultades económicas. | Pendiente de auditoría |
+| 9 | Entrega | Hacer de la vida un canto | Por todas las intenciones presentadas durante esta novena y por quienes sirven a la Iglesia mediante la música y el arte. | Pendiente de auditoría |
+
+#### Santa Bárbara
+Las referencias registradas son la Catholic Encyclopedia y la Biblioteca Apostólica Vaticana. La primera es una fuente secundaria y la segunda debe revisarse para confirmar qué documento concreto respalda cada afirmación. La historicidad de los relatos sobre Bárbara es incierta; evitar presentar detalles legendarios como hechos comprobados o usar la leyenda como fuente de citas. Las intenciones sobre seguridad laboral y protección deben apoyarse en fuentes bíblicas/pastorales sin prometer protección física automática.
+
+| Día | Tema | Título | Intención | Estado |
+|---:|---|---|---|---|
+| 1 | Fe | Construir sobre la roca | Por quienes atraviesan dudas, crisis o momentos de incertidumbre. | Pendiente de auditoría |
+| 2 | Valentía | Permanecer firmes | Por quienes deben defender sus convicciones con respeto en ambientes difíciles. | Pendiente de auditoría |
+| 3 | Prudencia | Confiar sin actuar imprudentemente | Por trabajadores y familias que necesitan protección y seguridad. | Pendiente de auditoría |
+| 4 | Trabajo | Servir con responsabilidad | Por trabajadores de minería, construcción, industria, emergencias y otras profesiones de riesgo. | Pendiente de auditoría |
+| 5 | Fortaleza | Atravesar la prueba | Por personas que atraviesan enfermedad, desempleo, dificultades económicas o situaciones familiares difíciles. | Pendiente de auditoría |
+| 6 | Protección | Cuidar la vida | Por familias, comunidades y trabajadores que viven situaciones de riesgo. | Pendiente de auditoría |
+| 7 | Familia | Buscar la paz en los conflictos | Por familias divididas y por quienes necesitan protección frente a la violencia. | Pendiente de auditoría |
+| 8 | Esperanza | No vivir dominados por el miedo | Por quienes viven ansiedad ante accidentes, enfermedades, violencia o incertidumbre. | Pendiente de auditoría |
+| 9 | Entrega | Vivir con fe y responsabilidad | Por todas las intenciones presentadas durante esta novena y por quienes trabajan o viven en situaciones de riesgo. | Pendiente de auditoría |
+
+#### San Roque
+Las fuentes registradas son el santuario de Montpellier, Nominis de la Conferencia Episcopal Francesa y un calendario litúrgico de la Conferencia Episcopal Española. Debe distinguirse la documentación histórica de la tradición hagiográfica; el vínculo con la peste y el cuidado de enfermos requiere fuentes específicas y no debe convertirse en promesa de curación. No hay fragmentos diarios propios en el banco.
+
+| Día | Tema | Título | Intención | Estado |
+|---:|---|---|---|---|
+| 1 | Caridad | Acercarse al que sufre | Por todos los enfermos y por quienes se sienten solos. | Pendiente de auditoría |
+| 2 | Servicio | Servir con generosidad | Por cuidadores, voluntarios y trabajadores de la salud. | Pendiente de auditoría |
+| 3 | Compasión | No tener miedo del que sufre | Por quienes sufren rechazo o aislamiento debido a una enfermedad. | Pendiente de auditoría |
+| 4 | Peregrinación | Caminar con propósito | Por peregrinos, viajeros y personas que viven lejos de sus familias. | Pendiente de auditoría |
+| 5 | Enfermedad | Acompañar en la fragilidad | Por enfermos crónicos, personas dependientes y sus cuidadores. | Pendiente de auditoría |
+| 6 | Esperanza | Confiar en medio de la prueba | Por quienes atraviesan enfermedades graves o situaciones de gran incertidumbre. | Pendiente de auditoría |
+| 7 | Comunidad | Cuidarnos unos a otros | Por las comunidades que enfrentan enfermedades, emergencias o situaciones de vulnerabilidad. | Pendiente de auditoría |
+| 8 | Humildad | Servir sin buscar reconocimiento | Por quienes sirven silenciosamente a los enfermos y necesitados. | Pendiente de auditoría |
+| 9 | Entrega | Una vida puesta al servicio | Por todas las intenciones presentadas durante la novena y por quienes sufren a causa de la enfermedad. | Pendiente de auditoría |
+
+**Balance del bloque:** 8/119 novenas adicionales y 72/1.071 jornadas adicionales con tema, título e intención inspeccionados. No se aprueba ninguna lectura ni se modifica contenido de la aplicación. Los datos son estructurales; falta inspeccionar la selección dinámica que efectivamente presenta «Para meditar».
