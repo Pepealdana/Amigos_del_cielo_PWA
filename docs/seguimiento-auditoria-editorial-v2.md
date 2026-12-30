@@ -457,3 +457,24 @@ Cautelas: no usar «no tengáis miedo» para minimizar peligros; el perdón no c
 No se detectaron duplicados literales normalizados internos ni frente a las 387 propuestas anteriores. El análisis semántico transversal queda pendiente. Documentos consultados en traducción oficial española; condiciones de reutilización digital pendientes de auditoría global. Las nueve filas están en `PROPUESTA_PREPARADA`, no aprobadas. No se modificaron JSON, servicios ni contenido visible de `main`.
 
 **Conteo CSV verificado:** 44/119 novenas con nueve jornadas preparadas (396/1.071 jornadas; 36,97 %), cero aprobaciones editoriales v2. Restan 75 novenas (675 jornadas). Siguiente entrada del catálogo: **San Maximiliano María Kolbe**.
+
+
+### San Maximiliano María Kolbe — nueve jornadas preparadas (30-12-2026)
+
+Se prepararon nueve jornadas conservando temas e intenciones originales. Se priorizaron cartas, estatutos y conferencias relacionadas con su vida y misión, además de dos documentos pontificios para contextualizar su testimonio.
+
+Se identificaron:
+- Carta manuscrita al hermano Juliusz Grzybowski, Mugenzai no Sono, 04-02-1935 (documento 544): dos fragmentos breves sobre entrega generosa y espiritualidad mariana.
+- Estatutos originales de la Milicia de la Inmaculada: apostolado mediante ejemplo, palabra y medios de comunicación.
+- Carta manuscrita a miembros de la MI, Cracovia, 27–29-03-1920 (documento 28d): trabajo misionero y oración ante el Santísimo.
+- Última carta conservada a su madre, Auschwitz, 15-06-1941 (documento 839): manuscrito alemán, con transcripción de archivo y traducción polaca.
+- Conferencia n.º 195, 24-11-1938: notas tomadas por el hermano Caesarius Koperski; no es autógrafo.
+- Frase sobre el odio y el amor: Benedicto XVI la presenta como palabras que «se le atribuyen», por lo que no se certifica como cita literal de Kolbe.
+- Frase sobre la santidad: Juan Pablo II reproduce una referencia bibliográfica concreta a *Escritos de Maximiliano Kolbe*, t. II, p. 715; falta cotejo físico.
+- Día 9: se utiliza una expresión de Juan Pablo II sobre el testimonio de Kolbe, explícitamente identificada como voz del Papa.
+
+Cautelas: la consagración mariana conduce a Cristo; el lenguaje de combate es espiritual, nunca violento; la misión respeta libertad de conciencia; no usar la confianza en Dios para justificar violencia ni resignación ante abusos; no presentar el sacrificio como obligación de buscar la muerte ni minimizar el crimen de Auschwitz.
+
+No se detectaron duplicados literales normalizados internos ni frente a las 396 propuestas anteriores. Análisis semántico pendiente. **Derechos:** el sitio de Pisma Niepokalanowa limita expresamente el uso de sus transcripciones digitales al ámbito privado y prohíbe copiar o duplicar sin permiso del editor. Esta advertencia se registra como bloqueo de publicación de cualquier transcripción tomada de ese sitio hasta obtener autorización o establecer una fuente y transcripción lícitas. Las traducciones propuestas son editoriales provisionales. Las nueve filas permanecen en `PROPUESTA_PREPARADA`, no aprobadas. No se modificaron JSON, servicios ni contenido visible de `main`.
+
+**Conteo CSV verificado:** 45/119 novenas con nueve jornadas preparadas (405/1.071 jornadas; 37,82 %), cero aprobaciones editoriales v2. Restan 74 novenas (666 jornadas). Siguiente entrada del catálogo: **Santa Mónica**.
