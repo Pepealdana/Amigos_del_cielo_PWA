@@ -283,3 +283,43 @@ Se releyeron `js/services/acompanamientoEspiritualService.js` (SHA `6e9215f23659
 - No se modificaron JSON, servicios, contenido visible de `main` ni se fusionó el PR.
 
 **Fuentes oficiales y de referencia:** [Benedicto XVI, San Antonio, 10-02-2010](https://www.vatican.va/content/benedict-xvi/es/audiences/2010/documents/hf_ben-xvi_aud_20100210.html); [Benedicto XVI, San Agustín, 27-02-2008](https://www.vatican.va/content/benedict-xvi/es/audiences/2008/documents/hf_ben-xvi_aud_20080227.html); [Benedicto XVI, San Benito, 9-04-2008](https://www.vatican.va/content/benedict-xvi/es/audiences/2008/documents/hf_ben-xvi_aud_20080409.html); [Francisco, *Patris corde*](https://www.vatican.va/content/francesco/es/apost_letters/documents/papa-francesco-lettera-ap_20201208_patris-corde.html); [Confederación Benedictina, textos y traducciones de la Regla](https://osb.org/es/nuestras-raices/la-regla/textos-y-traducciones-de-la-regla-de-san-benito/); [Regula Benedicti Trust, texto latino/inglés con licencia CC BY 4.0 para su versión inglesa](https://regulabenedicti.org/library/rule/v1.2/prologue/).
+
+
+## San Francisco de Asís — nueve propuestas preparadas (29 de diciembre de 2026)
+
+Se conservaron los nueve temas e intenciones de la ficha original: búsqueda, conversión, Evangelio, pobreza evangélica, fraternidad, paz, creación, cruz y legado. Se redactaron para cada jornada una reflexión breve centrada en la vida y espiritualidad de Francisco, una pregunta, intención, compromiso y oración. Las nueve filas del CSV están en `PROPUESTA_PREPARADA`, no aprobadas.
+
+### Fuentes y selección de citas
+
+| Día | Fuente | Localización | Cita seleccionada |
+|---:|---|---|---|
+| 1 | Biblia, Lucas | 12,34; RVR1909 | «Donde está vuestro tesoro, allí estará también vuestro corazón» |
+| 2 | *Testamento* | §2 | «El Señor mismo me condujo entre ellos» |
+| 3 | *Regla bulada* | I, §1 | «guardar el santo Evangelio de nuestro Señor Jesucristo» |
+| 4 | *Admoniciones* | XXVII, §3 | «Donde hay pobreza con alegría, allí no hay codicia ni avaricia» |
+| 5 | *Testamento de Siena* | §3 | «siempre se amen mutuamente» |
+| 6 | *Testamento* | §23 | «El Señor te dé la paz» |
+| 7 | *Cántico del Hermano Sol* | §3 | «Loado seas, mi Señor, con todas tus criaturas» |
+| 8 | *Oración ante el Crucifijo de San Damián* | texto completo, fragmento inicial | «ilumina las tinieblas de mi corazón» |
+| 9 | *Regla bulada* | X, §8 | «desear tener el Espíritu del Señor y su santa operación» |
+
+La selección prioriza escritos auténticos de Francisco. La jornada 1 utiliza Lucas como marco para la búsqueda interior; las demás recurren a obras atribuidas al propio Francisco con localización precisa. El saludo de paz se toma del *Testamento* (§23), no de la oración popular «Haz de mí un instrumento de tu paz», cuya atribución histórica no debe darse por segura.
+
+### Cotejo transversal con el primer grupo
+
+- Se compararon las nueve citas con las 36 propuestas de San José, San Antonio de Padua, San Agustín y San Benito.
+- No se detectaron repeticiones literales de las citas seleccionadas frente a las 36 jornadas anteriores.
+- Se mantuvo la distinción entre cita bíblica, escritos propios de Francisco y relatos biográficos posteriores.
+- No se presenta la pobreza como desprecio de las personas ni se reduce la espiritualidad franciscana al ecologismo.
+- La jornada 8 utiliza la oración ante el Crucifijo como texto auténtico; no confunde la oración con el relato hagiográfico de la voz del Crucifijo.
+- Se advierte expresamente que «Haz de mí un instrumento de tu paz» no debe atribuirse automáticamente a Francisco.
+
+### Pendientes editoriales y de derechos
+
+- Las traducciones castellanas consultadas en OFM y Directorio Franciscano no identifican en todos los casos traductor, edición ni licencia de reproducción. Aunque los originales medievales son de dominio público, esto no libera automáticamente las traducciones modernas. Antes de aprobar e implementar se debe identificar una traducción autorizada o preparar una traducción propia cotejada con el original.
+- La cita bíblica del día 1 está identificada como Reina-Valera 1909, de dominio público; falta el cotejo literal final contra esa edición.
+- La página OFM del *Testamento* aporta un testimonio institucional útil y una presentación del documento, pero no sustituye la verificación de la edición/traducción que se reproducirá en la app.
+- No se modifica `data/san-francisco-de-asis.json`, `data/escritos.json`, los servicios ni el contenido visible de `main`. En implementación deberá añadirse la ficha de autor y su corpus auténtico a `data/escritos.json`, si se aprueba el uso de citas propias.
+- El servicio de acompañamiento y el servicio bíblico mantienen los problemas transversales ya documentados: estructura dinámica que puede duplicar títulos/preguntas y asignación bíblica no explícita para todos los días. La implementación futura debe corregirlos sin alterar la estructura aprobada.
+
+**Fuentes consultadas:** [Benedicto XVI, audiencia sobre San Francisco, 27-01-2010](https://www.vatican.va/content/benedict-xvi/es/audiences/2010/documents/hf_ben-xvi_aud_20100127.html); [OFM, Testamento de San Francisco](https://ofm.org/es/testamento.html); [Directorio Franciscano, escritos completos de San Francisco](https://www.franciscanos.org/esfa/escritossf.html); [OFM, fuentes franciscanas tempranas](https://ofm.org/en/complete-english-translations-of-early-franciscan-sources-now-online.html).
