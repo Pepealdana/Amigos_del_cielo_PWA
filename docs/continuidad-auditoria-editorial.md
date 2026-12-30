@@ -132,3 +132,10 @@ El registro queda en 11/119 novenas (99/1.071 jornadas; 9,24 %), con cero aproba
 Se completaron nueve jornadas conservando temas e intenciones originales. Se priorizó el mensaje de Juan Pablo II a los Camilos del 15-05-2000, que documenta la conversión de 1575, el hospital San Giacomo, las Reglas de 1584 y el servicio con competencia y humanidad. Se incluyó una cita de las Reglas transmitida por el Papa, distinguiéndola de la formulación pontificia. El cotejo frente a las 99 propuestas anteriores no detectó duplicados literales. Pendientes edición crítica de las Reglas, derechos de traducciones modernas y cotejo literal RVR1909. Las nueve filas están en `PROPUESTA_PREPARADA`, no aprobadas. No se modificaron JSON, servicios ni `main`.
 
 El registro queda en 12/119 novenas (108/1.071 jornadas; 10,08 %), con cero aprobaciones editoriales v2. **Corrección de secuencia:** el catálogo `data/novenas.json` sitúa después de San Pedro Claver a San Camilo de Lelis y luego a San Carlo Acutis. La referencia previa a Santo Domingo de Guzmán no correspondía al orden del catálogo. Siguiente: San Carlo Acutis.
+
+
+## San Carlo Acutis — propuestas preparadas (30 de diciembre de 2026)
+
+Se completaron nueve jornadas conservando los temas e intenciones originales. Se priorizaron la biografía del Dicasterio para las Causas de los Santos, la homilía de canonización de León XIV (7-09-2025) y el mensaje de Francisco para la XXXIX Jornada Mundial de la Juventud (2024). Se emplean dos citas breves atribuidas a Carlo y transmitidas por documentos pontificios; las demás son citas bíblicas. El cotejo frente a las 108 propuestas anteriores no detectó duplicados literales. Pendientes cotejo literal RVR1909 —especialmente Dt 15,11— y revisión de derechos de traducciones castellanas modernas. Las nueve filas están en `PROPUESTA_PREPARADA`, no aprobadas. No se modificaron JSON, servicios ni `main`.
+
+El registro queda en 13/119 novenas (117/1.071 jornadas; 10,92 %), con cero aprobaciones editoriales v2. Según `data/novenas.json`, la siguiente novena es San Cayetano.
