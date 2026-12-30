@@ -444,3 +444,16 @@ Cautelas: alegría no es euforia obligatoria; la ascética no se traduce en auto
 No se detectaron duplicados literales normalizados internos ni frente a las 378 propuestas anteriores. La revisión semántica queda pendiente. Derechos del texto histórico original, transcripción digital, notas críticas y traducciones quedan diferenciados para la auditoría global. Las nueve filas están en `PROPUESTA_PREPARADA`, no aprobadas. No se modificaron JSON, servicios ni contenido visible de `main`.
 
 **Conteo CSV verificado:** 43/119 novenas con nueve jornadas preparadas (387/1.071 jornadas; 36,13 %), cero aprobaciones editoriales v2. Restan 76 novenas (684 jornadas). Siguiente entrada del catálogo: **San Juan Pablo II**.
+
+
+### San Juan Pablo II — nueve jornadas preparadas (30-12-2026)
+
+Se completaron nueve propuestas respetando los temas e intenciones originales de la ficha. Se priorizaron documentos escritos por Juan Pablo II y publicados oficialmente en español por la Santa Sede: homilía del comienzo del pontificado (1978), *Familiaris consortio* (1981), carta a la familia monfortana (2004), mensaje para la XVI Jornada Mundial de la Juventud (2001), *Gratissimam sane* (1994), *Dives in misericordia* (1980), *Salvifici doloris* (1984), *Redemptoris missio* (1990) y *Redemptor hominis* (1979).
+
+La selección mantiene una progresión temática: confianza en Cristo, vocación al amor, espiritualidad mariana, juventud, familia, misericordia y justicia, solidaridad con quien sufre, misión y dignidad humana. En el día 3 se distingue la frase de Juan Pablo II de la fórmula de san Luis María Grignion de Montfort que el Papa comenta como inspiración de Totus Tuus.
+
+Cautelas: no usar «no tengáis miedo» para minimizar peligros; el perdón no cancela justicia ni protección; el sufrimiento no se romantiza ni sustituye atención profesional; la evangelización respeta la libertad de conciencia; la familia no se idealiza ni se usa para justificar violencia.
+
+No se detectaron duplicados literales normalizados internos ni frente a las 387 propuestas anteriores. El análisis semántico transversal queda pendiente. Documentos consultados en traducción oficial española; condiciones de reutilización digital pendientes de auditoría global. Las nueve filas están en `PROPUESTA_PREPARADA`, no aprobadas. No se modificaron JSON, servicios ni contenido visible de `main`.
+
+**Conteo CSV verificado:** 44/119 novenas con nueve jornadas preparadas (396/1.071 jornadas; 36,97 %), cero aprobaciones editoriales v2. Restan 75 novenas (675 jornadas). Siguiente entrada del catálogo: **San Maximiliano María Kolbe**.
