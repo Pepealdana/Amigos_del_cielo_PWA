@@ -263,3 +263,14 @@ Las nueve propuestas aprovechan escritos propios; no se usaron atribuciones dudo
 No se modificaron JSON, servicios ni contenido visible de `main`. Las nueve filas quedan en `PROPUESTA_PREPARADA`, no aprobadas.
 
 **Avance CSV verificado:** 31/119 novenas preparadas (279/1.071 jornadas; **26.05 %**), cero aprobaciones editoriales v2. Restan 88 novenas (792 jornadas) por preparar. Próxima novena según el orden de `data/novenas.json` en `main`: **Beata Clara Fey**.
+
+
+### Actualización de avance — Beata Clara Fey (30-12-2026)
+
+Se cotejó `data/beata-clara-fey.json`: contiene 9/9 jornadas completas en su estructura biográfica y devocional. Clara Fey dejó enseñanzas espirituales comunicadas a sus hermanas mediante meditaciones, conferencias y cartas, aunque la Congregación indica que no redactó un tratado sistemático. Se aprovecharon dos fragmentos breves de escritos atribuidos a ella: una meditación fechada el 30-08-1846 sobre los niños pobres (transcripción castellana publicada por el Colegio Santa María de la Esperanza, pendiente cotejo con manuscrito alemán) y una imagen de las dos manos en *Die «Übung» der Mutter Klara Fey* (edición Herder 1931; traducción de trabajo y página impresa pendientes). Las otras siete jornadas usan citas bíblicas RVR09, sin atribuirlas a Clara.
+
+Se distingue «Manete in me», que procede de Jn 15,4, de las palabras propias de Clara; el lema «Todo por Jesús, por Jesús solo» se registra como tradición congregacional, no como cita autógrafa confirmada. Se evita reproducir textos largos. Los derechos de traducción, edición y digitalización quedan para la revisión global al terminar las 119 novenas, sin bloquear la preparación ni la carga editorial posterior en esta fase.
+
+No se modificaron JSON, servicios ni contenido visible de `main`. Las nueve filas quedan en `PROPUESTA_PREPARADA`, no aprobadas.
+
+**Avance CSV verificado:** 32/119 novenas preparadas (288/1.071 jornadas; **26.89 %**), cero aprobaciones editoriales v2. Restan 87 novenas (783 jornadas) por preparar. Próxima novena según el orden de `data/novenas.json` en `main`: **confirmar tras este cotejo**.
