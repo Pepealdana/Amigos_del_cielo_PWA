@@ -405,3 +405,44 @@ Las citas se presentan como palabras del ángel o de Juan dentro del relato evan
 - Las nueve filas del CSV permanecen en `PROPUESTA_PREPARADA`, no aprobadas.
 
 **Fuentes consultadas:** [Santa Sede, Evangelio según san Lucas, capítulo 3](https://www.vatican.va/content/bibbia/es/nuovo-testamento/vangeli/luca/capitolo-3.index.html); [Benedicto XVI, audiencia sobre el martirio de San Juan Bautista, 29-08-2012](https://www.vatican.va/content/benedict-xvi/es/audiences/2012/documents/hf_ben-xvi_aud_20120829.html); [Directorio sobre la piedad popular y la liturgia, Santa Sede](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20020513_vers-direttorio_sp.html); [Reina-Valera 1909](https://www.biblegateway.com/versions/Reina-Valera-1909-RVR1909-Biblia/).
+
+
+## San Juan Bosco — nueve propuestas preparadas (30 de diciembre de 2026)
+
+Se conservaron los nueve temas e intenciones de la ficha: comienzos, sueño de los nueve años, vocación, jóvenes, Sistema Preventivo, educación y trabajo, esperanza, María Auxiliadora y legado. Se redactaron las nueve jornadas con reflexión, cita breve, pregunta, intención, compromiso y oración. Se priorizaron escritos propios de Don Bosco y fuentes bíblicas; se distinguió cuidadosamente la historia textual de la Carta de Roma.
+
+### Fuentes y selección de citas
+
+| Día | Fuente | Localización | Fragmento propuesto |
+|---:|---|---|---|
+| 1 | Primera carta de Juan | 1 Jn 4,8; RVR1909 | «Dios es amor» |
+| 2 | Evangelio según san Marcos | Mc 10,14; RVR1909 | «Dejad los niños venir á mí» |
+| 3 | Don Bosco, *El sistema preventivo en la educación de la juventud* | Sección I | «la razón, en la religión y en el amor» |
+| 4 | *Carta de Roma* | 10-05-1884, comienzo | «que seáis felices en el tiempo y en la eternidad» |
+| 5 | Don Bosco, *El sistema preventivo* | Sección I | «corregir amablemente» |
+| 6 | Carta a los Colosenses | Col 3,23; RVR1909 | «todo lo que hiciereis, hacedlo de ánimo» |
+| 7 | *Carta de Roma* | 10-05-1884, diálogo de Valfré | «la familiaridad engendra afecto» |
+| 8 | Evangelio según san Lucas | Lc 1,49; RVR1909 | «ha hecho en mí grandes cosas el Poderoso» |
+| 9 | *Carta de Roma* | 10-05-1884, diálogo de Valfré | «no sean solamente amados, sino que se den cuenta de que se les ama» |
+
+Las citas bíblicas son palabras de la Escritura, no de Don Bosco. Las citas del Sistema Preventivo se localizan en el documento pedagógico atribuido a su autoría y redactado por él. La Carta de Roma requiere una atribución especialmente cuidadosa: la fuente oficial salesiana explica que el texto extenso fue materialmente redactado por Juan Bautista Lemoyne a partir de un esquema dictado por Don Bosco; los principios y contenidos están en consonancia con el pensamiento educativo de Bosco. Algunas frases aparecen en el diálogo de Valfré dentro del relato onírico. No deben presentarse como transcripción autógrafa literal de palabras pronunciadas por Don Bosco.
+
+### Cotejo transversal
+
+- Se compararon las nueve citas con las 63 propuestas anteriores (36 del primer grupo y 27 del segundo bloque).
+- No se detectaron repeticiones literales.
+- Se evitó presentar «Da mihi animas, cetera tolle» como frase de autoría inequívoca de Don Bosco: es el lema asociado a su misión, inspirado en Gn 14,21; si se conserva en la ficha general, no repetirlo innecesariamente en las jornadas.
+- Se separaron las citas bíblicas de las palabras de Don Bosco y de los diálogos literarios incluidos en la Carta de Roma.
+- El sueño de los nueve años se presenta como relato autobiográfico e interpretación espiritual progresiva, no como un episodio que permita afirmar literalmente todos los detalles como hechos históricos comprobados.
+- El Sistema Preventivo se explica como educación con razón, religión y amabilidad, con autoridad, límites y corrección respetuosa; no se reduce a permisividad ni se justifica el castigo humillante.
+
+### Pendientes editoriales y de derechos
+
+- La traducción castellana de *Memorias del Oratorio* consultada en Salesian OnLine declara seguir la edición crítica italiana del Instituto Histórico Salesiano (1991) y recurrir al manuscrito autógrafo. La página no deja suficientemente claros en el extracto los datos completos de traductor/licencia; identificar la edición y permiso antes de reproducir fragmentos.
+- El texto castellano del Sistema Preventivo consultado declara ser traducción directa desde la edición crítica de Pedro Braido; verificar traductor, datos editoriales y licencia.
+- Para la Carta de Roma, el sitio oficial salesiano remite a la edición crítica de Pietro Braido (LAS, 1997, pp. 375–388) y explica la intervención material de Lemoyne. La traducción del Boletín Salesiano OnLine requiere identificación de edición y licencia.
+- Las citas RVR1909 son de dominio público como traducción histórica, pero deben cotejarse literalmente con una copia fiable antes de aprobar.
+- No se modifica `data/san-juan-bosco.json`, `data/escritos.json`, servicios ni contenido visible de `main`. En implementación deberá registrarse el corpus de Don Bosco con atribuciones y ediciones precisas, y resolver la presentación única del lema de la ficha.
+- Las nueve filas del CSV están en `PROPUESTA_PREPARADA`, no aprobadas.
+
+**Fuentes consultadas:** [Salesian OnLine Resources, Memorias del Oratorio y datos de su traducción castellana](https://www.salesian.online/archives/18132); [Don Bosco, Sistema Preventivo, edición crítica y contexto](https://donbosco.org.ar/uploads/recursos/recursos_archivos_1581_732.pdf); [Salesianos de Don Bosco, Carta de Roma y nota sobre su composición/edición crítica](https://www.sdb.org/en/Don_Bosco_Resources/Writings/Writings/LETTER_FROM_ROME); [Boletín Salesiano OnLine, Carta de Roma en castellano](https://www.donbosco.press/es/suenos-de-don-bosco/la-carta-de-roma-1884/); [Reina-Valera 1909](https://www.biblegateway.com/versions/Reina-Valera-1909-RVR1909-Biblia/).
