@@ -2055,3 +2055,130 @@ La ficha presenta la advocación como una forma de contemplar a María durante l
 Fuentes externas cotejadas: [Santa Sede, Audiencia general del 14 de diciembre de 2022](https://www.vatican.va/content/francesco/es/audiences/2022/documents/20221214-udienza-generale.html); [Santa Sede, Ángelus del 22 de diciembre de 2024](https://press.vatican.va/content/francesco/es/angelus/2024/documents/20241222-angelus.html).
 
 **Balance del bloque 13:** tres novenas nuevas y 27 jornadas inspeccionadas. El avance acumulado pasa a **98/119 novenas (882/1.071 jornadas)**; restan **21 novenas (189 jornadas)**. Este avance es estructural y documental; no equivale a aprobación doctrinal, bibliográfica ni de derechos. No se modificaron JSON ni contenido visible de la PWA.
+
+
+## Bloque 14 — filas CSV 114–119 (seis novenas nuevas)
+
+Se inspeccionaron seis novenas estándar de la categoría Devociones: Espíritu Santo, Sagrado Corazón de Jesús, Divino Niño Jesús, Santos Arcángeles Miguel/Gabriel/Rafael, Señor de los Milagros de Buga y Señor de los Milagros del Perú. La fila 113 (Divina Misericordia) conserva su excepción de estructura protegida y no se incluye en el cómputo. La fila 120 (Novena de Aguinaldos) también queda excluida del cotejo estándar por su estructura tradicional protegida.
+
+### Espíritu Santo — fila CSV 114
+
+La novena está organizada alrededor de Pentecostés: el primer día presenta la espera de la promesa, los días 2–8 desarrollan los siete dones del Espíritu Santo y el día 9 conecta oración, María y misión. La secuencia es coherente con Hechos 1–2 y con el Catecismo, que enumera los siete dones en los nn. 1830–1831. Las nueve jornadas tienen referencias bíblicas explícitas y el textoNote identifica correctamente reflexiones, oraciones, intenciones y compromisos como adaptaciones originales de Amigos del Cielo, no como transcripción de la novena de la Conferencia Episcopal de Colombia. La fuente de la CEC aparece como referencia de contexto, no como atribución de los textos propios. No se detectan citas de santos o autores presentadas como literales.
+
+| Día | Tema | Título | Intención | Observación del cotejo |
+|---:|---|---|---|---|
+| 1 | La promesa del Espíritu | Permanecer en oración y esperanza | Iglesia y quienes esperan una nueva luz. | Hechos 1,4-14 fundamenta directamente la espera en oración. |
+| 2 | Don de sabiduría | Aprender a mirar la vida con Dios | Quienes necesitan tomar decisiones importantes. | Sabiduría 7,7-10 es pertinente; el aprendizaje distingue sabiduría de éxito o comodidad. |
+| 3 | Don de entendimiento | Comprender la fe y la Palabra | Estudiantes, docentes, catequistas y buscadores de la fe. | Lucas 24,13-35 conecta comprensión de las Escrituras y encuentro con Cristo. |
+| 4 | Don de ciencia | Reconocer a Dios en su creación | Ciencia, educación y cuidado de la creación. | Romanos 1,19-20 se relaciona con reconocer al Creador; evitar interpretaciones que opongan fe y ciencia. |
+| 5 | Don de consejo | Discernir el camino correcto | Quienes toman decisiones familiares, profesionales o vocacionales. | Santiago 1,5-6 es adecuado para pedir sabiduría; la aplicación es coherente. |
+| 6 | Don de fortaleza | Permanecer firmes en el bien | Quienes sufren pruebas. | 2 Corintios 12,9-10 corresponde a la fortaleza en la debilidad. |
+| 7 | Don de piedad | Vivir como hijos y hermanos | Familias y comunidades necesitadas de ternura y unidad. | Romanos 8,14-17 ofrece anclaje directo en la filiación divina. |
+| 8 | Don de temor de Dios | Vivir con reverencia y confianza | Quienes han perdido el sentido de Dios y quienes buscan vivir responsablemente. | Salmo 111,10 es pertinente; el texto aclara que temor de Dios no significa miedo servil. |
+| 9 | María, oración y misión | Salir del Cenáculo para servir | Iglesia y quienes anuncian el Evangelio. | Hechos 2,1-11 ofrece un cierre adecuado en Pentecostés y misión. |
+
+**Hallazgo:** secuencia bíblica y doctrinal sólida, con referencias individualizadas en las nueve jornadas y autoría propia declarada. Como mejora documental, enlazar la fuente de la Conferencia Episcopal de Colombia con una nota explícita sobre qué elementos se consultaron y cuáles son elaboración propia; revisar que los siete dones se nombren de forma idéntica a la traducción oficial del Catecismo utilizada. Estado operativo: **Pendiente de auditoría**.
+
+Fuente oficial de contraste: [Catecismo de la Iglesia Católica, dones del Espíritu Santo, nn. 1830–1831](https://www.vatican.va/archive/catechism_sp/p3s1c1a7_sp.html). La lista del Catecismo incluye sabiduría, inteligencia, consejo, fortaleza, ciencia, piedad y temor de Dios.
+
+### Sagrado Corazón de Jesús — fila CSV 115
+
+La ficha ofrece una síntesis histórica equilibrada: distingue raíces antiguas de la devoción, el papel de san Juan Eudes, la contribución de santa Margarita María de Alacoque y la enseñanza de Pío XII en *Haurietis aquas*. La fuente de Vatican News confirma que Juan Eudes celebró la fiesta en 1672, que Margarita María contribuyó a su difusión y que Pío IX extendió la fiesta a la Iglesia universal en 1856. La fecha litúrgica móvil está correctamente formulada como el viernes posterior al Corpus Christi. Las nueve jornadas tienen pasajes bíblicos concretos y desarrollan amor, confianza, conversión, humildad, reparación, misericordia, Eucaristía, caridad y misión. El textoNote identifica el material diario como original de Amigos del Cielo.
+
+| Día | Tema | Título | Intención | Observación del cotejo |
+|---:|---|---|---|---|
+| 1 | El amor de Cristo | Dejarse amar por Jesús | Personas solas, rechazadas o alejadas de Dios. | Romanos 5,5-8 conecta el amor de Dios con la entrega de Cristo. |
+| 2 | La confianza | Descansar en el corazón de Cristo | Quienes viven ansiedad, incertidumbre o cansancio. | Mateo 11,28-30 es especialmente pertinente y coincide con el Evangelio litúrgico asociado a la solemnidad. |
+| 3 | La conversión | Volver al corazón de Dios | Quienes desean volver a Dios o iniciar una nueva etapa. | Lucas 15,11-24 respalda el tema de conversión y misericordia. |
+| 4 | La humildad | Aprender de un corazón manso | Familias y comunidades con tensiones. | Mateo 11,28-30 es adecuado; la aplicación al diálogo y la escucha es pastoral. |
+| 5 | La reparación | Responder al mal con el bien | Personas heridas por violencia, injusticia o indiferencia. | Colosenses 3,12-15 fundamenta perdón y caridad; precisar en la catequesis que reparación no sustituye justicia ni protección. |
+| 6 | La misericordia | Un corazón capaz de perdonar | Personas con conflictos y heridas. | Lucas 6,27-36 es pertinente; la oración evita confundir perdón con tolerar abusos. |
+| 7 | La Eucaristía y la adoración | Permanecer cerca de Cristo | Quienes desean recuperar la oración y perseverar. | Juan 15,4-9 habla de permanecer en Cristo; el vínculo específico con la Eucaristía requiere apoyo litúrgico adicional si se desarrolla doctrinalmente. |
+| 8 | La caridad | Llevar el amor de Cristo a los demás | Pobres, enfermos, solos y necesitados. | 1 Juan 4,7-12 respalda directamente el vínculo entre amor de Dios y amor fraterno. |
+| 9 | Entrega y misión | Hacer del amor una forma de vida | Todas las intenciones y testigos del amor de Cristo. | Efesios 3,14-19 es coherente con la contemplación del amor de Cristo. |
+
+**Hallazgo:** secuencia coherente, con base bíblica diaria y fuentes pontificias adecuadas. La ficha debe conservar la distinción entre el desarrollo histórico de la devoción y las revelaciones privadas atribuidas a Margarita María; no presentar estas últimas como doctrina obligatoria. Conviene añadir una fuente litúrgica primaria para el vínculo de la solemnidad con el Corpus Christi y un enlace directo a *Haurietis aquas* en español (ya incluido en el JSON). Estado operativo: **Pendiente de auditoría**.
+
+Fuentes externas cotejadas: [Vatican News, Sagrado Corazón de Jesús](https://www.vaticannews.va/es/fiestas-liturgicas/sagrado-corazon-de-jesus.html); [Pío XII, *Haurietis aquas*](https://www.vatican.va/content/pius-xii/es/encyclicals/documents/hf_p-xii_enc_15051956_haurietis-aquas.html).
+
+### Divino Niño Jesús — fila CSV 116
+
+La ficha se refiere específicamente al Divino Niño Jesús del Santuario del 20 de Julio, Bogotá, y no a todas las representaciones o devociones al Niño Jesús. La cronología y la distinción de fechas son claras: el padre Juan del Rizzo llegó al sector en 1935; la construcción del templo comenzó en 1937 y fue inaugurado en 1942; la fiesta patronal del santuario se celebra el primer domingo de septiembre, mientras el 20 de julio corresponde al nombre del barrio. Visit Bogotá confirma esta diferencia y la fecha patronal. La novena tiene nueve pasajes bíblicos individualizados, desde el nacimiento y la infancia de Jesús hasta la vida familiar, el trabajo, la acogida de los niños y la misión. Los textos diarios se identifican como originales, no como reproducción de la novena del Santuario. Las fuentes institucionales son pertinentes; el enlace salesiano de memoria histórica es general y debe complementarse con una página o documento específico para la cronología.
+
+| Día | Tema | Título | Intención | Observación del cotejo |
+|---:|---|---|---|---|
+| 1 | Jesús, el Niño Salvador | Acercarnos a Jesús con confianza | Quienes necesitan recuperar la confianza y viven miedo o incertidumbre. | Lucas 2,10-14 es directo y cristocéntrico. |
+| 2 | La pequeñez ante Dios | Aprender a hacerse pequeño | Quienes buscan humildad y sencillez. | Mateo 18,1-5 es adecuado; la aplicación no debe idealizar la vulnerabilidad infantil. |
+| 3 | Crecer en sabiduría y gracia | Crecer por dentro | Niños, jóvenes y adultos en formación. | Lucas 2,40-52 es la referencia apropiada para el crecimiento de Jesús. |
+| 4 | La familia de Nazaret | Hacer de la familia una escuela de amor | Familias con conflictos o dificultades. | Lucas 2,51-52 acompaña la temática, aunque puede añadirse un pasaje más directo sobre la vida familiar si se desea. |
+| 5 | Nazaret y el trabajo | Santificar lo cotidiano | Trabajadores y quienes buscan empleo. | Colosenses 3,23-24 es pertinente para el trabajo realizado con responsabilidad. |
+| 6 | Jesús y los pequeños | Cuidar a quienes necesitan más | Niños vulnerables y privados de oportunidades. | Marcos 10,13-16 ofrece correspondencia directa y fuerte. |
+| 7 | Esperanza en la dificultad | Confiar cuando el camino se vuelve difícil | Familias desplazadas, niños en violencia y migrantes. | Mateo 2,13-15 presenta a la Sagrada Familia desplazada; la aplicación social es coherente. |
+| 8 | Oración y vida interior | Guardar a Jesús en el corazón | Quienes buscan recuperar la vida espiritual. | Lucas 2,19 se relaciona con María que conserva los acontecimientos en su corazón. |
+| 9 | Entrega y misión | Seguir caminando con Jesús | Todas las intenciones y una vida de fe y servicio. | Lucas 2,52 retoma el crecimiento de Jesús; el cierre podría fortalecerse con una referencia explícita a la misión discipular. |
+
+**Hallazgo:** novena coherente y con buenas referencias bíblicas diarias. La ficha distingue correctamente la fiesta patronal del santuario del 20 de julio, que corresponde al barrio. Se debe precisar que la imagen bogotana tiene identidad propia y no afirmar sin matiz que simplemente es una modificación de la imagen de Praga: la fuente turística de Bogotá describe esa relación, pero conviene cotejarla con la documentación salesiana primaria. Estado operativo: **Pendiente de auditoría**.
+
+Fuentes externas cotejadas: [Visit Bogotá, Santuario del Divino Niño Jesús del 20 de Julio](https://visitbogota.co/es/que-hacer-en-bogota/cultura/santuario-del-divino-nino-jesus-del-20-de-julio); [Alcaldía Local de San Cristóbal, Iglesia del 20 de Julio](https://sancristobal.gov.co/milocalidad/iglesia-del-20-julio).
+
+### Santos Arcángeles Miguel, Gabriel y Rafael — fila CSV 117
+
+La ficha distingue las misiones bíblicas de los tres arcángeles y mantiene la centralidad de Dios: Miguel como defensor frente al mal, Gabriel como mensajero de la Anunciación y Rafael como acompañante y enviado en el libro de Tobías. Es correcta la cautela de no tratar a los ángeles como divinidades ni como sustitutos de la providencia divina. La fiesta del 29 de septiembre está confirmada por la fuente del Estado de la Ciudad del Vaticano. Las nueve jornadas contienen referencias bíblicas explícitas y una progresión coherente: dos días dedicados a Miguel, dos a Gabriel, dos a Rafael, y tres de síntesis sobre servicio, discernimiento y misión. No se detectan atribuciones de citas textuales a santos o autores. La fuente del Directorio sobre la piedad popular es apropiada para el marco de la devoción.
+
+| Día | Tema | Título | Intención | Observación del cotejo |
+|---:|---|---|---|---|
+| 1 | San Miguel: ¿Quién como Dios? | Permanecer firmes en la fe | Quienes viven miedo, tentación o pruebas de fe. | Apocalipsis 12,7-12 corresponde a la lucha simbólica contra el dragón; el texto evita literalizar la imagen. |
+| 2 | San Miguel: servicio y protección | Defender el bien | Víctimas de violencia, abuso e injusticia. | Daniel 10,12-13 es pertinente; el aprendizaje orienta a protección, justicia y paz, no a violencia. |
+| 3 | San Gabriel: escuchar a Dios | Abrir el corazón a la palabra | Quienes necesitan discernir una etapa de vida. | Lucas 1,26-38 es referencia directa a la Anunciación. |
+| 4 | San Gabriel: anunciar la salvación | Llevar buenas noticias | Evangelizadores, catequistas y comunicadores. | Lucas 1,30-33 respalda el anuncio del nacimiento de Jesús; aplicación comunicativa coherente. |
+| 5 | San Rafael: caminar acompañado | No caminar solos | Viajeros, migrantes y personas solas. | Tobías 5,4-17 corresponde al acompañamiento de Tobías; revisar la numeración según la edición bíblica utilizada. |
+| 6 | San Rafael: cuidado y sanación | Acompañar al que sufre | Enfermos, cuidadores y familias. | Tobías 11,7-15 corresponde a la sanación de Tobit; el texto evita prometer curaciones automáticas. |
+| 7 | Los tres arcángeles: obedecer y servir | Poner los dones al servicio de Dios | Personas con responsabilidades en Iglesia, familia, trabajo y sociedad. | Hebreos 1,14 es pertinente para el servicio de los ángeles. |
+| 8 | Protección y discernimiento | Elegir el camino del bien | Personas que toman decisiones, especialmente jóvenes. | Salmo 91,11-12 es adecuado; el aprendizaje evita interpretarlo como garantía de ausencia de peligros. |
+| 9 | Misión y alabanza | Servir con esperanza | Todas las intenciones y una vida de servicio. | Juan 1,47-51 ofrece una imagen de los ángeles vinculada al Hijo del hombre; cierre teocéntrico. |
+
+**Hallazgo:** novena consistente, con fuentes oficiales y referencias bíblicas diarias. La formulación del día 1 debe conservar la explicación de que Apocalipsis usa lenguaje simbólico; no convertir el combate en una invitación a combatir personas. Verificar la numeración de Tobías según la traducción bíblica adoptada y mantener el rango litúrgico como Fiesta, no solemnidad. Estado operativo: **Pendiente de auditoría**.
+
+Fuentes externas cotejadas: [Estado de la Ciudad del Vaticano, 29 de septiembre: Arcángeles Miguel, Gabriel y Rafael](https://www.vaticanstate.va/es/component/content/article/29-de-septiembre-arcangeles-miguel-gabriel-y-rafael.html); [Directorio sobre la piedad popular y la liturgia](https://press.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20020513_vers-direttorio_sp.html).
+
+### Señor de los Milagros de Buga — fila CSV 118
+
+La ficha presenta el origen de la devoción como tradición recogida por la Conferencia Episcopal de Colombia, sin afirmar que todos los detalles del relato estén demostrados documentalmente. La novena se centra en Cristo crucificado y despliega nueve temas: contemplación, conversión, misericordia, perdón, sufrimiento, esperanza, caridad, peregrinación y entrega. Las nueve jornadas tienen referencias bíblicas explícitas. Sin embargo, a diferencia de las demás fichas revisadas en este bloque, los objetos diarios no contienen los apartados de historia/devoción y aprendizaje que aparecen en otras novenas; la ficha conserva reflexión, intención, oración, acción y Biblia. Esto es una diferencia estructural que debe cotejarse con el esquema editorial esperado, no corregirse automáticamente en esta fase. La fecha del 14 de septiembre coincide con la Exaltación de la Santa Cruz; la celebración local de Buga debe describirse como tal, sin atribuir a la advocación un rango litúrgico universal independiente. Las fuentes citadas incluyen un PDF de la Conferencia Episcopal y documentos sobre la experiencia redentorista; falta una fuente primaria local del Santuario que detalle la fiesta y el rango de su celebración.
+
+| Día | Tema | Título | Intención | Observación del cotejo |
+|---:|---|---|---|---|
+| 1 | Contemplar a Cristo crucificado | Mirar la cruz con fe | Quienes necesitan renovar su fe. | Juan 19,16-30 es central y directamente pertinente. |
+| 2 | La conversión del corazón | Comenzar una vida nueva | Quienes desean regresar a Dios. | Marcos 1,14-15 corresponde a conversión y fe en el Evangelio. |
+| 3 | La misericordia recibida | Confiar en el perdón de Dios | Quienes cargan con culpa o heridas. | Lucas 15,11-24 es adecuado para el perdón del Padre. |
+| 4 | Perdonar como discípulos | Romper el círculo de la ofensa | Familias y personas en conflicto. | Mateo 18,21-35 es pertinente; mantener la precisión de que perdonar no significa tolerar abusos. |
+| 5 | La cruz y el sufrimiento | Acompañar al que sufre | Enfermos, personas en duelo y quienes sufren. | Isaías 53,3-5 es adecuado; la acción pastoral evita respuestas simplistas. |
+| 6 | Esperanza en la prueba | No perder la confianza | Personas con dificultades económicas, enfermedad o duelo. | Romanos 8,31-39 sostiene la esperanza en el amor de Cristo. |
+| 7 | La fe que se convierte en caridad | Amar a Cristo en los hermanos | Pobres, solos, enfermos y necesitados. | Mateo 25,35-40 relaciona directamente el servicio con Cristo. |
+| 8 | Peregrinar hacia Cristo | Caminar con esperanza | Peregrinos y quienes buscan un nuevo comienzo. | Hebreos 12,1-3 respalda perseverancia y camino de fe. |
+| 9 | La cruz como camino de entrega | Vivir una fe que transforma | Todas las intenciones y frutos de conversión y caridad. | Gálatas 2,19-20 ofrece un cierre cristológico. |
+
+**Hallazgo:** coherencia temática y bíblica sólida, con una diferencia de estructura diaria que debe quedar señalada. Completar fuentes directas del Santuario de Buga y confirmar el uso local del 14 de septiembre. No trasladar automáticamente el rango de la Exaltación de la Santa Cruz a la advocación. Estado operativo: **Pendiente de auditoría**.
+
+Fuente documental principal indicada en el JSON: [Conferencia Episcopal de Colombia, Notas de Actualidad Litúrgica n.º 74](https://www.cec.org.co/sites/default/files/Notas-ACTUALIDAD-LIT%C3%9ARGICA-74.pdf).
+
+### Señor de los Milagros del Perú — fila CSV 119
+
+La ficha distingue el origen histórico de la pintura de los relatos tradicionales sobre los terremotos y el crecimiento de la devoción. La Biblioteca Nacional del Perú confirma que existe registro de la imagen desde 1651, que el culto público fue autorizado en 1671 y que la primera misa en la ermita se celebró el 14 de septiembre de ese año; también documenta la procesión iniciada tras el terremoto de 1687. Esto aconseja revisar la narración del JSON: afirma que la pintura fue realizada en 1651, pero debe atribuirse a la tradición la autoría y el origen concreto, mientras que 1651 es la fecha de registro histórico citada por la BNP. La novena está bien diferenciada de la de Buga: aunque ambas comparten un itinerario cristológico, los temas y referencias diarias no son una copia literal. Las nueve jornadas peruanas incluyen referencias bíblicas individualizadas. La nota de la ficha acierta al no extender automáticamente a todo el Perú el rango de solemnidad que se atribuye al calendario de Lima. La fuente de la Biblioteca Nacional del Perú es un complemento importante que aún no aparece en el JSON.
+
+| Día | Tema | Título | Intención | Observación del cotejo |
+|---:|---|---|---|---|
+| 1 | Mirar a Cristo crucificado | Una mirada que transforma | Quienes necesitan renovar su fe. | Juan 19,16-30 es pertinente; el aprendizaje centra la devoción en Cristo y no en el objeto. |
+| 2 | Conversión del corazón | Volver al camino | Quienes desean regresar a Dios. | Marcos 1,14-15 es adecuado; la historia debe distinguir tradición y registro histórico. |
+| 3 | Misericordia de Dios | Confiar en el perdón | Quienes cargan con culpa, vergüenza o heridas. | Lucas 15,11-24 corresponde directamente. |
+| 4 | Reconciliación | Perdonar y reconstruir | Familias y comunidades afectadas por conflictos. | Mateo 5,23-24 es pertinente; el aprendizaje añade prudencia y límites ante el daño. |
+| 5 | Cristo cercano al que sufre | Acompañar con compasión | Enfermos, personas en duelo y quienes sufren. | Mateo 25,35-40 conecta el servicio con Cristo; la historia de hermandades y peregrinos es pertinente. |
+| 6 | Esperanza en la prueba | Caminar sin rendirse | Personas con incertidumbre, dificultades económicas, enfermedad o duelo. | Romanos 8,31-39 es adecuado y la reflexión evita prometer soluciones inmediatas. |
+| 7 | Fe que se hace servicio | Servir al hermano | Pobres, solos, enfermos y necesitados. | Santiago 2,14-17 ofrece correspondencia directa entre fe y obras. |
+| 8 | Caminar como pueblo | Una fe que une | Perú, familias, comunidades y quienes trabajan por la paz. | Efesios 4,1-6 es adecuado para unidad y bien común. |
+| 9 | Entrega y misión | Después de la novena, seguir caminando | Todas las intenciones y frutos de conversión, esperanza y caridad. | Mateo 28,18-20 es un cierre claro de envío misionero. |
+
+**Hallazgo:** novena coherente y con referencias bíblicas diarias. Reforzar el aparato histórico con la Biblioteca Nacional del Perú, que distingue el registro de la imagen en 1651 de la tradición sobre su autoría y recoge hitos posteriores de culto público. Mantener la precisión del rango local de la fecha del 28 de octubre: no generalizarlo a todo el país sin calendario diocesano que lo respalde. Estado operativo: **Pendiente de auditoría**.
+
+Fuentes externas cotejadas: [Biblioteca Nacional del Perú, materiales referentes al Señor de los Milagros](https://www.bnp.gob.pe/bnp-atesora-materiales-referentes-al-senor-de-los-milagros/); [Conferencia Episcopal Peruana, historia y devoción](https://noticias.iglesia.org.pe/senor-de-los-milagros-una-historia-de-fe-y-devocion/).
+
+**Balance del bloque 14:** seis novenas nuevas y 54 jornadas inspeccionadas. El avance acumulado pasa a **104/119 novenas (936/1.071 jornadas)**; restan **15 novenas (135 jornadas)**. Se excluyen del cómputo estándar la Divina Misericordia y la Novena de Aguinaldos por sus estructuras protegidas. Este avance es estructural y documental; no equivale a aprobación doctrinal, bibliográfica ni de derechos. No se modificaron JSON ni contenido visible de la PWA.
