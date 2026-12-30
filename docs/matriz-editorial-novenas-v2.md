@@ -446,3 +446,43 @@ Las citas bíblicas son palabras de la Escritura, no de Don Bosco. Las citas del
 - Las nueve filas del CSV están en `PROPUESTA_PREPARADA`, no aprobadas.
 
 **Fuentes consultadas:** [Salesian OnLine Resources, Memorias del Oratorio y datos de su traducción castellana](https://www.salesian.online/archives/18132); [Don Bosco, Sistema Preventivo, edición crítica y contexto](https://donbosco.org.ar/uploads/recursos/recursos_archivos_1581_732.pdf); [Salesianos de Don Bosco, Carta de Roma y nota sobre su composición/edición crítica](https://www.sdb.org/en/Don_Bosco_Resources/Writings/Writings/LETTER_FROM_ROME); [Boletín Salesiano OnLine, Carta de Roma en castellano](https://www.donbosco.press/es/suenos-de-don-bosco/la-carta-de-roma-1884/); [Reina-Valera 1909](https://www.biblegateway.com/versions/Reina-Valera-1909-RVR1909-Biblia/).
+
+
+## San Martín de Porres — nueve propuestas preparadas (30 de diciembre de 2026)
+
+Se conservaron los nueve temas e intenciones de la ficha: comienzos, trabajo, vocación, servicio humilde, cuidado de enfermos, dignidad e igualdad, reconciliación, oración y legado. Las nueve jornadas incluyen reflexión, cita bíblica breve, pregunta, intención, compromiso y oración.
+
+### Criterio de fuentes y citas
+
+No se atribuyeron escritos propios ni frases populares no verificadas a Martín de Porres. Se usaron pasajes bíblicos breves como citas de trabajo y la homilía de canonización de Juan XXIII (6 de mayo de 1962) como fuente eclesial para contrastar su servicio a enfermos, pobres, campesinos, personas negras y mestizas, su vida de oración y su caridad. Las citas bíblicas se identifican como palabras de Jesús o de los autores bíblicos, según corresponda, nunca como palabras de Martín.
+
+| Día | Fuente | Localización | Fragmento propuesto (RVR1909) |
+|---:|---|---|---|
+| 1 | Hechos de los Apóstoles | Hch 10,34 | «Dios no hace acepción de personas» |
+| 2 | Carta a los Gálatas | Gál 5,13 | «servíos por amor los unos á los otros» |
+| 3 | Evangelio según san Mateo | Mt 20,26 | «el que quiera hacerse grande entre vosotros, será vuestro servidor» |
+| 4 | Evangelio según san Lucas | Lc 16,10 | «el que es fiel en lo muy poco, también en lo más es fiel» |
+| 5 | Evangelio según san Mateo | Mt 25,36 | «estuve enfermo, y me visitasteis» |
+| 6 | Carta a los Gálatas | Gál 3,28 | «no hay Judío, ni Griego; no hay siervo, ni libre» |
+| 7 | Evangelio según san Mateo | Mt 5,9 | «Bienaventurados los pacificadores» |
+| 8 | Primera carta a los Tesalonicenses | 1 Tes 5,17 | «orad sin cesar» |
+| 9 | Evangelio según san Mateo | Mt 22,39 | «Amarás á tu prójimo como á ti mismo» |
+
+### Cotejo transversal
+
+- Se compararon las nueve citas con las 72 propuestas anteriores; no se detectaron repeticiones literales.
+- Se evitó usar como citas de Martín las frases populares sobre la caridad, obediencia o humildad que circulan sin localización primaria verificable.
+- Se distinguió la tradición iconográfica de la evidencia histórica: la escoba y los animales son atributos devocionales, no pruebas de episodios históricos concretos.
+- Se evitó describir la vida de Martín como una conversión desde una conducta pecaminosa; las fuentes lo presentan desde joven orientado a la fe y al servicio.
+- La humildad no se confundió con aceptación de racismo, discriminación ni estructuras injustas.
+- La oración se vinculó con servicio responsable, sin sugerir que sustituya la atención médica profesional.
+
+### Pendientes editoriales y de derechos
+
+- La RVR1909 es la traducción bíblica de trabajo y de dominio público; verificar literalmente los nueve fragmentos contra una copia fiable antes de aprobación.
+- La homilía de canonización de Juan XXIII (AAS 54 [1962], 306) se usa como fuente de contraste histórico y eclesial, sin reproducir fragmentos extensos.
+- No se identifican escritos propios de Martín de Porres para este bloque; no crear ficha de autor ni atribuirle máximas sin evidencia documental.
+- No se modifica `data/san-martin-de-porres.json`, `data/escritos.json`, servicios ni contenido visible de `main`.
+- Las nueve filas del CSV están en `PROPUESTA_PREPARADA`, no aprobadas.
+
+**Fuentes consultadas:** [Juan XXIII, homilía de canonización de Martín de Porres, 6-05-1962](https://www.vatican.va/content/john-xxiii/es/homilies/1962/documents/hf_j-xxiii_hom_19620506_martino-porres.html); [Orden de Predicadores, San Martín de Porres](https://es.op.org/saints/s-martini-de-porres/); [Vatican News, San Martín de Porres](https://www.vaticannews.va/es/santos/11/03/s--martin-de-porres--religioso-dominico.html); [Reina-Valera 1909](https://www.biblegateway.com/versions/Reina-Valera-1909-RVR1909-Biblia/).
