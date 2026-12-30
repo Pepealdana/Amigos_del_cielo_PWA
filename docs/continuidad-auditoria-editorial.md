@@ -436,3 +436,22 @@ Cautelas pastorales: Hch 5,29 se contextualiza como testimonio de conciencia y l
 Conteo CSV verificado: 55/119 novenas preparadas (495/1.071 jornadas; 46,22 %), cero aprobaciones editoriales definitivas. Restan 64 novenas / 576 jornadas. Última preparada: Santa Cecilia (santa-cecilia). Siguiente según data/novenas.json: Santa Bárbara (santa-barbara). PR #243 sigue abierto y en borrador; no fusionar sin autorización expresa.
 
 Identificadores del corte Santa Cecilia: CSV SHA `3056d834b2150aa452c9c73b58a82bd06b6da020`; commit de preparación `ca31dae409747a6e18f22b5a4bb9f31e3df67294`; commit de corrección adicional de la jornada 1 `58181df61843795f78459f36bcc5b285cf0a6eca`; ficha JSON sin cambios SHA `2b6b3a9a9dcad52d74e98d0da2e20225e1e3ff8b`.
+
+
+### Santa Bárbara — 9/9 propuestas preparadas (30-12-2026)
+
+Se completaron las nueve filas reservadas de Santa Bárbara (santa-barbara), conservando exactamente temas, intenciones, preguntas de reflexión, oraciones y compromisos de `data/santa-barbara.json`. No se modificó la ficha JSON, el catálogo ni el código. No se conocen escritos propios verificables de Santa Bárbara; no se le atribuyen frases. Las nueve lecturas son bíblicas RVR1909.
+
+Lecturas: día 1 Mt 7,24-25 (fe que escucha y practica); día 2 1 Pe 3,14 (valentía sin dejarse dominar por el temor); día 3 Pr 14,15 (discernimiento); día 4 Lc 10,7 (dignidad del trabajo y sustento del obrero, en el contexto de la misión de los setenta); día 5 1 Re 19,5-8 (descanso, alimento y cuidado de Elías agotado); día 6 Dt 22,8 (prevención de accidentes y responsabilidad por la seguridad ajena); día 7 Pr 15,1 (palabras que desescalan conflictos); día 8 Miq 7,7 (esperanza en medio de la injusticia); día 9 2 Pe 3,18 (crecimiento continuo en la gracia y el conocimiento de Cristo).
+
+Cotejo transversal: las nueve referencias propuestas no aparecen en las 493 citas textuales que había registradas antes de Santa Bárbara. Tras incorporarlas, el CSV contiene 502 citas textuales. La normalización de acentos, mayúsculas, puntuación, comillas y espacios dio **cero grupos de duplicado literal exacto** en las 502 citas. También se comprobó que ninguna de las nueve referencias bíblicas se repite en el registro previo. Se revisó la proximidad temática para evitar repeticiones evidentes; esto no significa que desaparezcan afinidades generales entre virtudes como fe, esperanza, prudencia y fortaleza.
+
+Cautelas históricas y pastorales: el estudio de Fernando Gutiérrez Baños, Universidad de Valladolid, en *IKON* 14 (2021), documenta la difusión del culto en Occidente a través de Roma desde el siglo VII y la presencia de un fresco de Santa Bárbara en Santa Maria Antiqua; sitúa las versiones latinas de la *passio* en la transmisión altomedieval. La biografía concreta —Dióscoro, la torre y los detalles del martirio— no cuenta con confirmación histórica independiente. Se presenta la tradición como tradición, sin convertirla en biografía demostrada. En las lecturas, 1 Pe 3,14 no glorifica la persecución; Lc 10,7 se mantiene en su contexto de los enviados y su sustento; 1 Re 19 no glorifica el agotamiento; Dt 22,8 aporta un principio histórico de prevención, no una norma técnica moderna; Pr 15,1 no exige tolerar violencia; Miq 7,7 se lee sin fomentar desconfianza familiar.
+
+Conteo CSV verificado: **56/119 novenas preparadas (504/1.071 jornadas; 47,06 %)**, cero aprobaciones editoriales definitivas. Restan 63 novenas / 567 jornadas. Última preparada: Santa Bárbara (santa-barbara). Siguiente según `data/novenas.json`: San Roque (san-roque).
+
+Conciliación del universo: `data/novenas.json` contiene 120 entradas (119 novenas estándar auditables y Divina Misericordia, excepción no editable). La Novena de Navidad es la segunda excepción y se mantiene fuera de ese catálogo; por ello el inventario acordado es de 121 novenas en total, 119 auditables.
+
+PR #243 continúa abierto y en borrador; no fusionar sin autorización expresa. No se modificaron JSON, servicios ni `main`.
+
+Identificadores del corte Santa Bárbara: CSV SHA `39780072b780914109ea2eaecb92801796f9c4a7`; commit de actualización del CSV `888cecb874842c43814e6d14593f701231b45383`; ficha JSON sin cambios SHA `b36d8d61149b9492b6409c74d41cb664517d9725`; catálogo sin cambios SHA `3479f70ed8689a23f594a29cd0ae7cd0471b5694`.
