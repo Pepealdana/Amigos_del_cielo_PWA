@@ -1988,3 +1988,70 @@ La ficha se refiere específicamente a la advocación venerada en el Cerro de La
 - **Fila 105 — Nuestra Señora del Rosario de Chiquinquirá de Maracaibo:** el CSV registra revisión humana completada de 9/9 y cinco fuentes; se conserva el relato de 1709 como tradición y se modeló la solemnidad local del 18 de noviembre. La fuente primaria del decreto de 1920 sigue sin localizarse. No se vuelve a contar ni se presenta ese punto como verificación definitiva.
 
 **Balance del bloque 12:** tres novenas nuevas y 27 jornadas inspeccionadas. Las otras cinco filas del tramo ya tenían revisión humana registrada en el inventario. El avance acumulado queda en **95/119 novenas (855/1.071 jornadas)**; restan **24 novenas (216 jornadas)**. Este avance es estructural y documental; no equivale a aprobación doctrinal, bibliográfica ni de derechos. No se modificaron JSON ni contenido visible de la PWA.
+
+
+## Bloque 13 — filas CSV 106–112 (tres novenas nuevas)
+
+Se inspeccionaron las tres fichas estándar que aún no tenían revisión humana completada en este tramo: Nuestra Señora del Rosario de Andacollo, Nuestra Señora del Perpetuo Socorro y Nuestra Señora de la Dulce Espera. Las filas 106, 108, 109 y 110 del inventario ya registraban revisión humana completada y no se contabilizan de nuevo. La fila 113 corresponde a la Divina Misericordia, que conserva su excepción de estructura y queda fuera de esta auditoría estándar. La fila 114 (Espíritu Santo) pertenece al bloque siguiente.
+
+### Nuestra Señora del Rosario de Andacollo — fila CSV 107
+
+La ficha distingue correctamente el relato tradicional del origen de la devoción y los datos históricos relativos a la imagen actualmente venerada. Las fuentes eclesiales chilenas consultadas en esta revisión confirman que en 2026 se conmemoran 350 años de la llegada de la imagen y 125 años de su coronación canónica (26 de diciembre de 1901). La referencia a la llegada desde Lima en 1676 coincide con la ficha. Conviene precisar que el relato del hallazgo antiguo pertenece a la tradición y no debe presentarse como hecho documental. Las fuentes citadas en el JSON son pertinentes, pero la Arquidiócesis, el estudio patrimonial y el museo deben enlazarse a páginas o documentos específicos y no solo a portales generales. Las referencias bíblicas son globales y no se asignan a jornadas concretas; no hay citas diarias de escritos propios.
+
+| Día | Tema | Título | Intención | Observación del cotejo |
+|---:|---|---|---|---|
+| 1 | Fe | Caminar con María hacia Cristo | Por quienes atraviesan pruebas de fe. | Buena correspondencia; la ficha conserva el origen como tradición y enseña a distinguir memoria religiosa y prueba histórica. |
+| 2 | Esperanza | Renovar la esperanza | Por quienes viven tristeza o incertidumbre. | Correspondencia temática adecuada; la reflexión y la acción mantienen el enfoque cristológico. |
+| 3 | Perseverancia | Mantenerse en el camino | Por quienes están cansados o desanimados. | Correspondencia clara; el aprendizaje sobre el santuario como memoria comunitaria es pertinente. |
+| 4 | Peregrinación | Caminar hacia Dios | Por los peregrinos que llegan a Andacollo. | Adecuada; verificar la fuente primaria del decreto de coronación y precisar su atribución a León XIII. |
+| 5 | Familia | Caminar juntos | Por las familias chilenas. | Desajuste parcial: la historia y el aprendizaje se centran en los bailes religiosos y la expresión comunitaria; la intención familiar aparece principalmente en la oración y acción. |
+| 6 | Caridad | Servir al hermano | Por pobres, enfermos y necesitados. | Correspondencia clara; el aprendizaje conecta la celebración con acogida y misericordia concreta. |
+| 7 | Comunidad | Vivir la fe unidos | Por comunidades cristianas y bailes religiosos. | Correspondencia general adecuada; el texto histórico habla de fechas festivas, no desarrolla la historia concreta de la comunidad o de los bailes. |
+| 8 | Confianza | Entregar nuestras preocupaciones | Por quienes atraviesan dificultades personales o familiares. | Correspondencia clara entre reflexión, intención, oración y acción. |
+| 9 | Entrega | Poner nuestra vida en manos de Cristo | Por Chile, Andacollo y los devotos. | Cierre cristológico coherente; la conmemoración de 2026 está respaldada por fuentes eclesiales recientes. |
+
+**Hallazgo:** novena globalmente coherente, con dos desajustes parciales en la relación entre relato histórico y tema diario (días 5 y 7). Completar enlaces directos y verificar documentalmente el decreto de coronación. Mantener la distinción entre tradición y documentación. Estado operativo: **Pendiente de auditoría**.
+
+Fuentes externas cotejadas: [Santuario de Andacollo, 350 años de la Sagrada Imagen](https://santuarioyparroquiadeandacollo.wordpress.com/2026/09/07/37715/); [Iglesia.cl, 350 años de fe y devoción](https://iglesia.cl/50981-350-anos-de-fe-y-devocion-a-la-reina-de-la-montana.html); [Iglesia.cl, programa Fiesta Grande 2026 y 125 años de coronación](https://www.iglesia.cl/51456-andacollo-presento-el-programa-de-la-fiesta-grande-2026-que-conmemorara-los-125-anos-de-la-coronacion-canonica-de-la-virgen.html).
+
+### Nuestra Señora del Perpetuo Socorro — fila CSV 111
+
+La ficha presenta la devoción vinculada al icono bizantino y a la difusión redentorista. La documentación redentorista confirma que Pío IX confió el icono a la Congregación en 1865 y que su instalación solemne en la iglesia de San Alfonso tuvo lugar el 26 de abril de 1866. Por ello, es más preciso distinguir la entrega/confianza del icono (11 de diciembre de 1865, según fuentes redentoristas) de su reinstalación pública en 1866. La fecha devocional del 27 de junio está respaldada por fuentes redentoristas, pero no debe presentarse como solemnidad universal. El JSON enumera fuentes sin URL; deben añadirse enlaces directos a cada documento y especificarse autoría/fecha en la referencia de la USCCB. Las referencias bíblicas son globales, no diarias. No hay escritos propios citados.
+
+| Día | Tema | Título | Intención | Observación del cotejo |
+|---:|---|---|---|---|
+| 1 | Confianza | Acudir a María en la necesidad | Por quienes viven angustia, enfermedad o dificultades familiares. | Correspondencia clara y cristocéntrica. |
+| 2 | Consuelo | Descubrir una Madre cercana | Por quienes se sienten solos o afligidos. | Adecuada; la reflexión evita prometer que la fe elimina el sufrimiento. |
+| 3 | Fe | Mirar a Cristo con María | Por quienes atraviesan una crisis de fe. | Coherente; conviene que la fuente iconográfica citada explique los símbolos concretos del icono, no solo su difusión. |
+| 4 | Perseverancia | No abandonar la oración | Por quienes están cansados de esperar o luchar. | Correspondencia clara; el aprendizaje es general y no depende de un dato histórico particular. |
+| 5 | Misericordia | Aprender a pedir y ofrecer ayuda | Por enfermos, personas vulnerables y quienes necesitan perdón. | Correspondencia clara entre misericordia, intención y acción. |
+| 6 | Esperanza | Caminar aun en tiempos difíciles | Por quienes enfrentan enfermedad, duelo, desempleo o incertidumbre. | Adecuada; el relato histórico es general y no aporta una fuente concreta para la afirmación sobre generaciones de devotos. |
+| 7 | Familia | Poner el hogar bajo el cuidado de Dios | Por familias que atraviesan conflictos o dificultades. | Correspondencia pastoral adecuada; la referencia a María y la familia de Nazaret requiere anclaje bíblico explícito (Lc 2). |
+| 8 | Servicio | Convertir la devoción en obras | Por quienes sirven en la Iglesia y atienden a los que sufren. | Correspondencia clara entre misión redentorista, servicio y acción. |
+| 9 | Entrega | Permanecer junto a Cristo | Por todas las intenciones presentadas. | Cierre coherente y cristocéntrico. |
+
+**Hallazgo:** buena coherencia temática diaria y lenguaje pastoral uniforme, aunque varias jornadas son formulaciones generales y no lecturas o escritos documentados. La ficha necesita enlaces bibliográficos directos, precisar la cronología 1865/1866 y asignar pasajes bíblicos por jornada si se pretende que funcionen como lecturas diarias. Estado operativo: **Pendiente de auditoría**.
+
+Fuentes externas cotejadas: [Redentoristas de Canadá, historia del icono](https://www.redemptorists.ca/perpetual-help-icon); [RedemptoristTV, historia del icono](https://www.redemptorist.tv/history); [Redentoristas de Baltimore, devoción al Perpetuo Socorro](https://redemptorists.net/devotion-to-omph).
+
+### Nuestra Señora de la Dulce Espera — fila CSV 112
+
+La ficha presenta la advocación como una forma de contemplar a María durante la gestación de Jesús y la vincula con la Expectación del parto, tradicionalmente relacionada con el 18 de diciembre en algunos lugares. Es correcta la cautela de no atribuirle rango litúrgico universal. La audiencia general de Francisco del 14 de diciembre de 2022 sí emplea literalmente el título «Virgen de la Dulce Espera» y pide que María enseñe a velar y orar. El Ángelus del 22 de diciembre de 2024 desarrolla la visita a Isabel, la maternidad y el don de la vida, pero no usa ese título mariano; debe citarse como reflexión complementaria, no como fuente directa de la advocación. El registro diocesano de Neuquén requiere URL específica y datos de identificación. Las referencias bíblicas globales son pertinentes, pero no están distribuidas por jornada. No hay escritos propios diarios.
+
+| Día | Tema | Título | Intención | Observación del cotejo |
+|---:|---|---|---|---|
+| 1 | Esperanza | Esperar con María | Por quienes esperan una respuesta, un hijo, una recuperación o un nuevo comienzo. | Correspondencia clara; conviene evitar equiparar todas las situaciones de espera sin reconocer sus diferencias. |
+| 2 | Confianza | Creer en la promesa | Por quienes enfrentan incertidumbre respecto al futuro. | Coherente con la Anunciación; añadir Lc 1,26-38 como lectura explícita del día. |
+| 3 | Vida | Agradecer el don de la vida | Por madres, niños por nacer y familias en situaciones difíciles. | Correspondencia directa con la temática de la ficha; el texto debe conservar tono de acogida y acompañamiento pastoral, especialmente ante situaciones difíciles. |
+| 4 | Paciencia | Aprender a esperar | Por quienes atraviesan tratamientos, embarazos difíciles, duelos o procesos prolongados. | Adecuada; la intención es más amplia que el relato de la gestación de María, pero la aplicación es coherente. |
+| 5 | Familia | Cuidar la vida familiar | Por familias que esperan un hijo o atraviesan dificultades. | Correspondencia clara entre la espera de la Sagrada Familia y el cuidado cotidiano. |
+| 6 | Oración | Velar y orar | Por quienes necesitan recuperar una vida de oración. | Correspondencia directa con la audiencia general de Francisco del 14-12-2022; la cita pontificia está resumida, no reproducida literalmente. |
+| 7 | Servicio | Acompañar a las madres | Por madres solas, enfermas, necesitadas o preocupadas. | Coherente; el Ángelus del 22-12-2024 respalda la invitación a no ser indiferentes ante las madres embarazadas y a respetar la vida. |
+| 8 | Alegría | Prepararse para recibir a Jesús | Por quienes necesitan recuperar la alegría y por familias que esperan un nacimiento. | Correspondencia clara con la preparación de Navidad y la Encarnación. |
+| 9 | Entrega | Decir sí a la vida y a Dios | Por las intenciones de la novena y quienes esperan con fe. | Cierre coherente; conviene mantener la centralidad de la respuesta de María a Dios y no reducirla a una consigna temática. |
+
+**Hallazgo:** coherencia diaria sólida y fuentes pontificias directas para los días 6 y 7. Completar el enlace específico de la fuente diocesana y asignar referencias bíblicas a cada jornada. La audiencia de 2022 es la fuente primaria para el título «Virgen de la Dulce Espera»; el Ángelus de 2024 es apoyo temático sobre maternidad y acogida. Estado operativo: **Pendiente de auditoría**.
+
+Fuentes externas cotejadas: [Santa Sede, Audiencia general del 14 de diciembre de 2022](https://www.vatican.va/content/francesco/es/audiences/2022/documents/20221214-udienza-generale.html); [Santa Sede, Ángelus del 22 de diciembre de 2024](https://press.vatican.va/content/francesco/es/angelus/2024/documents/20241222-angelus.html).
+
+**Balance del bloque 13:** tres novenas nuevas y 27 jornadas inspeccionadas. El avance acumulado pasa a **98/119 novenas (882/1.071 jornadas)**; restan **21 novenas (189 jornadas)**. Este avance es estructural y documental; no equivale a aprobación doctrinal, bibliográfica ni de derechos. No se modificaron JSON ni contenido visible de la PWA.
