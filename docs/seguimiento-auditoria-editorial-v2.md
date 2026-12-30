@@ -18,11 +18,11 @@
 | Indicador | Estado |
 |---|---:|
 | Novenas en el universo de auditoría | 119 |
-| Novenas con propuestas preparadas | 18 |
-| Novenas restantes | 101 |
+| Novenas con propuestas preparadas | 19 |
+| Novenas restantes | 100 |
 | Jornadas previstas | 1.071 |
-| Jornadas con propuestas preparadas | 162 |
-| Avance de novenas | 15,13 % |
+| Jornadas con propuestas preparadas | 171 |
+| Avance de novenas | 15,97 % |
 | Aprobaciones editoriales v2 | 0 |
 | Bloques completados | 2 |
 
@@ -132,3 +132,10 @@ Según `data/novenas.json`, la siguiente novena es San Judas Tadeo.
 Se completaron 9/9 jornadas en estado `PROPUESTA_PREPARADA`. La fuente principal fue la audiencia general de Benedicto XVI del 11-10-2006. Se distingue la evidencia neotestamentaria de las tradiciones posteriores sobre predicación y martirio; la atribución de la Carta de Judas al apóstol no se presenta como certeza. La devoción por causas difíciles se identifica como desarrollo de la piedad popular. El cotejo frente a las 153 jornadas anteriores no detectó duplicados literales. Pendiente cotejo literal RVR1909. No se modificaron JSON, servicios ni `main`.
 
 Según `data/novenas.json`, la siguiente novena es San Pier Giorgio Frassati.
+
+
+### Actualización de avance — San Pier Giorgio Frassati
+
+Se completaron 9/9 jornadas en estado `PROPUESTA_PREPARADA`. Se utilizaron el expediente del Dicasterio para las Causas de los Santos, el librito oficial y la homilía de canonización de León XIV (7-09-2025), además del portal oficial de la causa. Se documentó la inscripción «Hacia lo alto» en una fotografía de una ascensión. Se cotejaron las nueve citas frente a las 162 jornadas anteriores; no se detectaron duplicados literales. Se descartó 1 Jn 3,18 por repetición y se sustituyó por 1 Jn 4,11. Pendiente cotejo literal RVR1909. No se modificaron JSON, servicios ni `main`.
+
+**Cierre del bloque 5:** cuatro novenas completadas (San José Gregorio Hernández, San Josemaría Escrivá, San Judas Tadeo y San Pier Giorgio Frassati): 36 jornadas propuestas. El bloque queda completo, sin aprobaciones editoriales aún. Según `data/novenas.json`, comienza el bloque 6 con San Juan Bosco.
