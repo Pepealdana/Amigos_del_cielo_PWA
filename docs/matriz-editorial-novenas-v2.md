@@ -1543,11 +1543,11 @@ Se revisó `data/sagrado-corazon-de-jesus.json` en `main` (SHA `721c1b6bda6f0292
 | 2 | La confianza | «manso y humilde de corazón» | Evangelio según san Mateo, Mt 11,29; RVR1909 | Pío XII, Haurietis aquas, §§17–18. |
 | 3 | La conversión | «fué movido á misericordia» | Evangelio según san Lucas, Lc 15,20; RVR1909 | Pío XII, Haurietis aquas, §§9–10 y 24. |
 | 4 | La humildad | «este sentir que hubo también en Cristo Jesús» | Carta a los Filipenses, Flp 2,5; RVR1909 | Pío XII, Haurietis aquas, §18. |
-| 5 | La reparación | «actos de amor y de reparación» | Encíclica Haurietis aquas, §28; texto oficial en español | Pío XII, Haurietis aquas, §§28 y 36. |
+| 5 | La reparación | «actos de amor y de reparación» | Pío XII, encíclica Haurietis aquas, §28; texto oficial en español | Pío XII, Haurietis aquas, §§28 y 36. |
 | 6 | La misericordia | «él nos amó á nosotros» | Primera carta de san Juan, 1 Jn 4,10; RVR1909 | Pío XII, Haurietis aquas, §§10 y 24. |
 | 7 | La Eucaristía y la adoración | «salió sangre y agua» | Evangelio según san Juan, Jn 19,34; RVR1909 | Pío XII, Haurietis aquas, §21. |
 | 8 | La caridad | «debemos también nosotros amarnos unos á otros» | Primera carta de san Juan, 1 Jn 4,11; RVR1909 | Pío XII, Haurietis aquas, §§2 y 36. |
-| 9 | Entrega y misión | «escuela eficacísima de caridad divina» | Encíclica Haurietis aquas, §36; texto oficial en español | Pío XII, Haurietis aquas, §36. |
+| 9 | Entrega y misión | «escuela eficacísima de caridad divina» | Pío XII, encíclica Haurietis aquas, §36; texto oficial en español | Pío XII, Haurietis aquas, §36. |
 
 **Criterio teológico e histórico.** *Haurietis aquas* recuerda que la devoción no nació de una sola persona: tuvo precursores en la tradición y un desarrollo histórico amplio. La encíclica explica el Corazón de Cristo como símbolo de su amor divino y humano y sitúa la devoción en la Escritura, la Tradición y la liturgia. No se presenta a santa Margarita María como creadora única ni se usan revelaciones privadas como fundamento doctrinal exclusivo.
 
