@@ -1827,3 +1827,64 @@ Las nueve citas fueron comparadas, con normalización literal, frente a las prop
 Se registran como pendientes de la auditoría global los derechos de traducciones y ediciones modernas, la identificación de la edición crítica de Teresa, el texto original de Tito Brandsma y la traducción española de la Regla. No bloquean la preparación documental ni equivalen a autorización para reproducir íntegramente las fuentes.
 
 No se modificaron JSON, servicios ni contenido visible de `main`. Las nueve filas permanecen en `PROPUESTA_PREPARADA`, no aprobadas.
+
+
+## Nuestra Señora de Fátima — 9 jornadas preparadas (30-12-2026)
+
+### Criterio de atribución y selección de fuentes
+
+Fátima es una advocación vinculada a los acontecimientos que, según los testimonios de los pastorcitos, ocurrieron en Cova da Iria en 1917 y a la documentación posterior. No se atribuyen a la Virgen textos escritos por sor Lucía, ni se presentan como autógrafas las palabras que las memorias dicen que fueron pronunciadas por el Ángel o por Nuestra Señora. Las citas de Francisco y Jacinta Marto se identifican como recuerdos/testimonios transmitidos por sor Lucía o recogidos por Juan Pablo II.
+
+Se seleccionaron fuentes propias de Fátima y documentos eclesiales:
+- **Sor Lucía de Jesús:** carta a Pío XII del 2-12-1940 sobre la difusión de la devoción al Inmaculado Corazón de María; la cronología del Santuario remite a António Maria Martins, *Cartas da Irmã Lúcia*, Porto, 1979², pp. 58–59.
+- **San Francisco Marto:** expresión «consolar y dar alegría a Jesús», transmitida por Juan Pablo II en la homilía de beatificación de 13-05-2000, §2. No es un escrito autógrafo de Francisco.
+- **Santa Jacinta Marto:** pregunta sobre los pecados, recordada por sor Lucía y recogida por el Santuario en su material temático de conversión. Se evita presentarla como texto escrito por Jacinta.
+- **San Juan Pablo II:** homilía de beatificación de Francisco y Jacinta, 13-05-2000, §3.
+- **Benedicto XVI:** audiencia general del 19-05-2010, con una reflexión específica sobre el Rosario y el mensaje de Fátima.
+- **Papa Francisco:** oración a la Virgen de Fátima, 12-05-2017, y homilía de canonización de Francisco y Jacinta, 13-05-2017.
+- **Congregación para la Doctrina de la Fe:** *El mensaje de Fátima*, presentación teológica del 26-06-2000.
+- **Memorias de sor Lucía:** relato de las apariciones del Ángel y de Nuestra Señora, transcrito por el Santuario con referencia a la edición 14.ª de *Memórias da Irmã Lúcia I*, 2010.
+
+### Propuestas de lectura — nueve jornadas
+
+| Día | Cita breve | Autoría / fuente | Localización |
+|---:|---|---|---|
+| 1 | «Dios mío, yo creo, adoro, espero y te amo» | Ángel de la Paz, según el testimonio escrito de sor Lucía | Primera aparición del Ángel, primavera de 1916; IV Memoria, ed. 2010, p. 169 |
+| 2 | «¿qué pecados son los que esa gente hace para ir al infierno?» | Santa Jacinta Marto, según el recuerdo de sor Lucía | Recogida por el Santuario en su tema «Conversión» |
+| 3 | «Fátima y el rosario son casi un sinónimo» | Benedicto XVI | Audiencia general, 19-05-2010 |
+| 4 | «El mensaje de Fátima es una llamada a la conversión» | San Juan Pablo II | Homilía de beatificación, 13-05-2000, §3 |
+| 5 | «refugio y camino que conduce a Dios» | Papa Francisco | Oración a la Virgen de Fátima, 12-05-2017 |
+| 6 | «extender y bendecir esta devoción [al Inmaculado Corazón de María] a todo el Mundo» | Sor Lucía de Jesús | Carta a Pío XII, 2-12-1940; edición de cartas, pp. 58–59, según cronología del Santuario |
+| 7 | «consolar y dar alegría a Jesús» | San Francisco Marto, según testimonio transmitido por Juan Pablo II | Homilía de beatificación, 13-05-2000, §2 |
+| 8 | «Rezad, rezad mucho y haced sacrificios por los pecadores» | Nuestra Señora, según el testimonio de sor Lucía | IV Memoria, aparición del 19-08-1917; ed. 2010, pp. 178–179 |
+| 9 | «impulsa en realidad hacia el corazón del Evangelio» | Congregación para la Doctrina de la Fe | *El mensaje de Fátima*, presentación teológica, 26-06-2000 |
+
+### Fuentes principales
+
+- Santuario de Fátima, **Narrativa de las apariciones de Fátima**: https://www.fatima.pt/es/pages/narrativa-de-las-apariciones-de-fatima
+- Santuario de Fátima, **Oraciones de Fátima**: https://www.fatima.pt/es/pages/oraciones-de-fatima
+- Santuario de Fátima, **Conversión**: https://www.fatima.pt/es/pages/palabra-clave-conversion
+- Santuario de Fátima, **Cronología**: https://www.fatima.pt/es/pages/cronologia
+- Juan Pablo II, **Homilía en la beatificación de Francisco y Jacinta Marto**, 13-05-2000: https://www.vatican.va/content/john-paul-ii/es/homilies/2000/documents/hf_jp-ii_hom_20000513_beatification-fatima.html
+- Benedicto XVI, **Audiencia general**, 19-05-2010: https://www.vatican.va/content/benedict-xvi/es/audiences/2010/documents/hf_ben-xvi_aud_20100519.html
+- Francisco, **Oración a la Virgen de Fátima**, 12-05-2017: https://www.vatican.va/content/francesco/es/prayers/documents/papa-francesco_preghiere_20170512_fatima.html
+- Francisco, **Homilía en la canonización de Francisco y Jacinta**, 13-05-2017: https://press.vatican.va/content/francesco/es/homilies/2017/documents/papa-francesco_20170513_omelia-pellegrinaggio-fatima.html
+- Congregación para la Doctrina de la Fe, **El mensaje de Fátima**, 26-06-2000: https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20000626_message-fatima_sp.html
+
+### Cautelas de interpretación
+
+- Las memorias de sor Lucía son la fuente escrita que transmite los relatos; las palabras atribuidas al Ángel o a Nuestra Señora no son textos autógrafos de esos interlocutores. La atribución se debe formular siempre como «según el testimonio de sor Lucía».
+- Las frases de Francisco y Jacinta son recuerdos transmitidos por sor Lucía o por documentos posteriores, no citas extraídas de escritos personales de los pastorcitos.
+- La carta de 1940 es una petición escrita por sor Lucía a Pío XII; no es una revelación ni una frase atribuida a María.
+- La oración del Ángel, el Rosario y la devoción al Inmaculado Corazón tienen un carácter cristocéntrico. La devoción mariana no sustituye la centralidad de Cristo ni los sacramentos.
+- La penitencia y el sacrificio no significan autolesión, daño físico, abandono de tratamientos, humillación ni aceptación pasiva de abusos. Deben comprenderse desde la conversión, la oración, la caridad y la responsabilidad moral.
+- La pregunta de Jacinta sobre el infierno se trata con prudencia pastoral; no usarla para infundir terror, escrupulosidad ni para condenar a personas concretas.
+- La presentación de la Congregación para la Doctrina de la Fe sitúa Fátima en el corazón del Evangelio. No se deben usar los secretos para predicciones políticas, fechas apocalípticas o alarmismo; la tercera parte se interpreta en clave simbólica según el documento oficial.
+
+### Duplicados, derechos y alcance
+
+Las nueve citas se compararon con normalización literal frente a las 360 propuestas anteriores y entre sí. No se detectaron coincidencias literales. La revisión semántica transversal queda pendiente.
+
+Los derechos de las ediciones modernas de las *Memorias*, las cartas y sus traducciones deberán revisarse en la auditoría global. Se usan fragmentos breves y referencias localizables; esta preparación no equivale a autorización para reproducir textos extensos. La revisión de derechos no bloquea la preparación documental.
+
+No se modificaron JSON, servicios ni contenido visible de `main`. Las nueve filas permanecen en `PROPUESTA_PREPARADA`, pendientes de aprobación editorial.
