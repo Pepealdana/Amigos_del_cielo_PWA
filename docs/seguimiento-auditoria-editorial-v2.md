@@ -574,3 +574,18 @@ Esta actualización sustituye los resúmenes cuantitativos históricos anteriore
 ### Trabajo que sigue: Santa Teresa de Calcuta
 
 Leer `data/santa-teresa-de-calcuta.json` y conservar exactamente sus nueve temas e intenciones originales. Investigar escritos auténticos, cartas, discursos y documentos de la congregación; verificar que cada cita sea textual, su autoría y localización. Evitar frases populares atribuidas sin fuente primaria. Registrar nueve propuestas en el CSV, cotejar duplicados internos y transversales frente a las 450 jornadas previas y actualizar el avance solo después de comprobar las nueve filas.
+
+---
+
+## Santa Teresa de Calcuta — 9/9 propuestas preparadas (30-12-2026)
+
+- Se completaron las nueve filas reservadas de Santa Teresa de Calcuta en el CSV, conservando los temas e intenciones originales del JSON.
+- Se priorizaron palabras documentadas de Teresa: carta a Mons. Périer (25-01-1947), entrevista de 1974, mensaje a la IV Conferencia Mundial sobre la Mujer (1995), carta general MGL 207 (09-12-1988), discurso de Thomas Aquinas College (1982), carta al P. Joseph Neuner (c.1961), Conferencia Nobel (11-12-1979) y última carta general (05-09-1997).
+- No se detectaron duplicados literales exactos frente a las 450 jornadas anteriores ni dentro de las nueve propuestas. Los días 5 y 8 usan la misma intervención de 1982, pero fragmentos diferentes y no repetidos.
+- La frase del JSON «No podemos hacer grandes cosas; sólo pequeñas cosas con un gran amor» continúa sin localización primaria exacta. El Mother Teresa Center advierte que una formulación popular similar es una paráfrasis y no una cita auténtica. No considerarla verificada.
+- Las palabras de Teresa están protegidas según la política de derechos del Mother Teresa Center, que solicita permiso escrito previo. Traducciones castellanas, ediciones y permisos pendientes; no implementar las citas hasta resolverlos.
+- La carta a Neuner sobre «amar la oscuridad» debe presentarse como experiencia espiritual particular acompañada, nunca como elogio del sufrimiento ni como indicación de permanecer en situaciones dañinas.
+- La última carta general del 05-09-1997 quedó sin firma por la muerte de Teresa; distinguir el texto de la nota de envío de la hermana Nirmala.
+- No se modificaron JSON, servicios ni main.
+
+**Nuevo estado autoritativo comprobado en CSV:** 51/119 novenas preparadas; 459/1.071 jornadas; 42,86 %; 68 novenas / 612 jornadas pendientes; cero aprobaciones definitivas. Última preparada: Santa Teresa de Calcuta. **Siguiente novena: San Francisco Javier** (san-francisco-javier). PR #243 sigue abierto y en borrador; no fusionar sin autorización expresa.
