@@ -1595,3 +1595,42 @@ Se diligenciaron las nueve filas existentes del CSV. No hay repeticiones literal
 **Fuentes principales:** Catecismo de la Iglesia Católica, nn. 531–534, especialmente 531–533: https://www.vatican.va/content/dam/wss/archive/catechism_sp/p122a3p3_sp.html. Transcripciones de la Biblia Reina-Valera 1909 en Wikisource: Lucas 2 (https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/Lucas/2), Mateo 18 (https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/Mateo/18), Marcos 10 (https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/Marcos/10), Mateo 2 (https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/Mateo/2) y Gálatas 4 (https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/G%C3%A1latas/4). Edición/traducción y derechos de reproducción quedan para la revisión global, sin bloquear esta preparación.
 
 **Alcance técnico:** no se modificaron JSON, servicios ni contenido visible de `main`. Se inspeccionaron los servicios de lecturas bíblicas y acompañamiento: la lectura bíblica complementaria puede seleccionarse por palabras clave y recurrir a un fallback genérico; la propuesta documental de este cotejo no implica que las nuevas citas estén ya conectadas al renderizado.
+
+
+## Santos Arcángeles Miguel, Gabriel y Rafael — 9/9 propuestas preparadas (30-12-2026)
+
+**Ficha revisada:** `data/santos-arcangeles.json`, SHA `a4aea6703bff907331365d5dfad320ccd96cce7e`. La novena contiene nueve jornadas inline y se conservan literalmente sus temas e intenciones originales.
+
+### Propuestas de lectura, atribución y fuente
+
+| Día | Fragmento propuesto | Autoría correcta | Localización y edición |
+|---:|---|---|---|
+| 1 | «Miguel y sus ángeles lidiaban contra el dragón» | San Juan, narrador de la visión | Ap 12,7 — RV1909 |
+| 2 | «Miguel, uno de los principales príncipes, vino para ayudarme» | Mensajero celestial que habla con Daniel | Dn 10,13 — RV1909 |
+| 3 | «María, no temas, porque has hallado gracia cerca de Dios» | Gabriel, según Lucas | Lc 1,30 — RV1909 |
+| 4 | «Yo soy Gabriel, que estoy delante de Dios» | Gabriel, según Lucas | Lc 1,19 — RV1909 |
+| 5 | «Conozco bien todos los caminos» | Rafael, presentado inicialmente como compañero | Tb 5,6 — Biblia católica CEE |
+| 6 | «Yo soy Rafael, uno de los siete ángeles que están al servicio del Señor» | Rafael, según Tobías | Tb 12,15 — Biblia católica CEE |
+| 7 | «¿No son todos espíritus administradores, enviados para servicio?» | Autor de Hebreos | Hb 1,14 — RV1909 |
+| 8 | «A sus ángeles mandará acerca de ti, que te guarden en todos tus caminos» | Salmista | Sal 91,11 — RV1909 |
+| 9 | «Veréis el cielo abierto, y los ángeles de Dios que suben y descienden sobre el Hijo del hombre» | Jesús, según Juan | Jn 1,51 — RV1909 |
+
+La elección distingue narrador, mensajero celestial, palabras de Gabriel, Rafael, autor de Hebreos, salmista y Jesús. En Dn 10,13 Miguel es mencionado por otro mensajero, no habla directamente. En Ap 12,7 Juan narra una visión; tampoco es una cita pronunciada por Miguel. En Jn 1,51 Jesús habla de los ángeles en relación con el Hijo del hombre, pero el texto no los identifica nominalmente con los tres arcángeles.
+
+**Ediciones bíblicas:** las siete referencias de la Biblia protestante RV1909 se identifican como tal y se enlazan a transcripciones del texto. Tobías 5,6 y 12,15 se toman de una traducción católica CEE, ya que Tobías es deuterocanónico y no forma parte del canon de RV1909. La edición exacta, traducción y licencia de CEE requieren confirmación antes de publicar fragmentos.
+
+### Cautelas doctrinales y pastorales
+
+- Los ángeles son criaturas y servidores de Dios, no divinidades ni fuentes autónomas de salvación. El Catecismo enseña que son seres espirituales creados por Dios (nn. 328–336); Heb 1,14 los presenta como servidores.
+- La escena de Apocalipsis 12 pertenece al lenguaje simbólico de una visión apocalíptica; no debe convertirse en una invitación a la violencia contra personas.
+- La protección de Dios no significa inmunidad frente a enfermedad, accidente o sufrimiento. Sal 91,11 no debe usarse para alentar conductas imprudentes ni sustituir medidas de seguridad.
+- La sanación asociada a Rafael no garantiza curaciones físicas ni reemplaza atención médica, acompañamiento profesional o cuidado familiar.
+- La devoción a los arcángeles debe conducir a Dios y a Cristo. El Directorio sobre la piedad popular y la liturgia, n. 215, confirma la celebración conjunta de Miguel, Gabriel y Rafael el 29 de septiembre.
+
+### Duplicados y estado
+
+Se completaron las nueve filas vacías preexistentes del CSV. No hay repeticiones literales internas ni coincidencias exactas normalizadas con las `313` citas previas. El análisis semántico transversal sigue pendiente. Las nueve propuestas están en `PROPUESTA_PREPARADA`, no aprobadas.
+
+**Fuentes oficiales y bíblicas:** Catecismo de la Iglesia Católica, nn. 328–336: https://press.vatican.va/archive/catechism_sp/p1s2c1p5_sp.html. Directorio sobre la piedad popular y la liturgia, n. 215: https://press.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20020513_vers-direttorio_en.html. RV1909: Ap 12 https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/Apocalipsis/12; Dn 10 https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/Daniel/10; Lc 1 https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/Lucas/1; Hb 1 https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/Hebreos/1; Sal 91 https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/Salmos/91; Jn 1 https://es.wikisource.org/wiki/Biblia_Reina-Valera_1909/Juan/1. Biblia CEE para Tobías: Tb 5 https://www.bibliacomapocrifos.com/es/biblia-cee/tb/5/ y Tb 12 https://www.widercanon.com/biblia-cee/tb/12/15/.
+
+No se modificaron JSON, servicios ni contenido visible de `main`. La ficha es inline; la revisión se limita a cotejo documental. Derechos y licencias se reservan para la revisión global y no bloquean esta preparación.
