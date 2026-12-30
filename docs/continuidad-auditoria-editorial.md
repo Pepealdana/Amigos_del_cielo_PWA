@@ -146,3 +146,10 @@ El registro queda en 13/119 novenas (117/1.071 jornadas; 10,92 %), con cero apro
 Se completaron nueve jornadas conservando temas e intenciones originales. La fuente eclesial principal es la carta de Juan Pablo II del 7-08-1980; se añadió una carta de Cayetano a sus primos, fechada el 22-08-1524, transmitida en transcripción castellana teatina. Se incluyó también una frase atribuida a Cayetano por Juan Pablo II, pendiente de localizar en los escritos originales. El cotejo frente a las 117 propuestas anteriores no detectó duplicados literales. Se evitó repetir Mt 6,33, ya presente como lema en la ficha de la novena. Pendientes cotejo de cartas, derechos de traducciones y literalidad RVR1909. Las nueve filas están en `PROPUESTA_PREPARADA`, no aprobadas. No se modificaron JSON, servicios ni `main`.
 
 El registro queda en 14/119 novenas (126/1.071 jornadas; 11,76 %), con cero aprobaciones editoriales v2. Según `data/novenas.json`, la siguiente novena es San Expedito.
+
+
+## San Expedito — propuestas preparadas (30 de diciembre de 2026)
+
+Se completaron nueve jornadas conservando los temas e intenciones originales. Se consultó una investigación académica de la Universidad Nacional de San Martín sobre la formación y expansión del culto, junto con material de la Arquidiócesis de Bogotá. Se distingue la escasa documentación hagiográfica de la leyenda del cuervo y de la iconografía Hodie/Cras. No se atribuyen frases o escritos no verificados al santo. El cotejo frente a las 126 propuestas anteriores no detectó duplicados literales. Pendiente cotejo literal RVR1909. Las nueve filas están en `PROPUESTA_PREPARADA`, no aprobadas. No se modificaron JSON, servicios ni `main`.
+
+El registro queda en 15/119 novenas (135/1.071 jornadas; 12,61 %), con cero aprobaciones editoriales v2. El bloque 4 queda completo (4/4). La lectura directa de `data/novenas.json` sitúa a San José Gregorio Hernández como la siguiente novena. El catálogo contiene 120 entradas, aunque el alcance editorial acordado sigue siendo 119 novenas; revisar y documentar cuál entrada queda fuera del universo antes de cerrar la matriz.
