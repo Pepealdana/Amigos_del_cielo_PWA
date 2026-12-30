@@ -537,3 +537,11 @@ Cautelas: pobreza evangélica no es precariedad impuesta; perseverancia no oblig
 No se detectaron duplicados literales normalizados internos ni frente a las 421 citas anteriores. Análisis semántico pendiente. Derechos: traducción moderna y transcripción digital del Directorio Franciscano no son automáticamente de dominio público ni de licencia abierta. Verificar permisos antes de reproducir en la PWA. Las nueve filas quedan en `PROPUESTA_PREPARADA`, no aprobadas. No se modificaron JSON, servicios ni contenido visible de `main`.
 
 **Conteo CSV verificado:** 48/119 novenas con nueve jornadas preparadas (432/1.071 jornadas; 40,34 %), cero aprobaciones editoriales v2. Restan 71 novenas (639 jornadas). Siguiente entrada del catálogo: **San Chárbel Makhlouf**.
+
+
+
+### San Chárbel Makhlouf — nueve jornadas preparadas (30-12-2026)
+
+Se completaron 9/9 propuestas conservando temas e intenciones originales. La carta apostólica de canonización de Pablo VI, *Quamvis Libanus* (09-10-1977), declara que Chárbel no dejó escritos ni cartas; no se le atribuyen frases devocionales sin fuente. Las nueve citas son bíblicas RVR1909: Mc 10,28-30; 1 R 19,11-13; Lc 22,19-20; 1 Ts 4,11-12; 2 Co 8,9; 2 Co 1,3-4; 1 Pe 2,21-23; Jn 14,27; Jn 12,24. Se cotejaron contra las 432 jornadas anteriores: no se detectaron referencias repetidas; análisis semántico pendiente. Se distingue la oración siríaca «O Padre de la Verdad» como oración litúrgica y no como escrito del santo. Se registra discrepancia de precisión en la fecha del ataque durante la liturgia: JSON indica 16-12-1898; la cronología oficial de la Orden solo dice la semana anterior a Navidad. No se modificaron JSON, servicios ni contenido visible de main. Las nueve filas están en PROPUESTA_PREPARADA, no aprobadas.
+
+**Conteo CSV verificado:** 49/119 novenas con nueve jornadas preparadas (441/1.071 jornadas; 41,18 %), cero aprobaciones editoriales v2. Restan 70 novenas (630 jornadas). Siguiente entrada del catálogo: **Santa Marta de Betania**.
