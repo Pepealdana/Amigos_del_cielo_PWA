@@ -234,3 +234,52 @@ San Benito es autor de la *Regla de los monjes*, fuente primaria central para su
 - Las nueve filas están en estado `PROPUESTA_PREPARADA`, pendientes de aprobación editorial, cotejo transversal y resolución de derechos. No se modificaron JSON, servicios ni contenido visible de `main`.
 
 **Fuentes principales:** [Benedicto XVI, audiencia general sobre San Benito, 9-04-2008](https://www.vatican.va/content/benedict-xvi/es/audiences/2008/documents/hf_ben-xvi_aud_20080409.html); [Biblioteca de la Abadía de Silos, Regla de San Benito](https://www.bibliotecadesilos.es/es/contenido/index.asp?iddoc=22); [Abadía de Los Toldos, San Benito: la Regla de los monjes](https://www.abadialostoldos.org/content/san-benito-regla-monjes); [Monasterio de Huerta, Regla de San Benito](https://monasteriohuerta.org/regla-san-benito/); [Confederación Benedictina, La Medalla de San Benito](https://osb.org/es/la-medalla-de-san-benito/).
+
+
+## 13. Cotejo transversal del primer grupo — 36 jornadas
+
+**Alcance:** San José, San Antonio de Padua, San Agustín de Hipona y San Benito Abad (9 jornadas cada uno). Se revisaron las 36 filas del CSV v2, citas, autoría, obra/localización, URL, repeticiones internas/transversales y el comportamiento de los servicios dinámicos. Esta revisión no equivale a aprobación editorial ni a autorización de reproducción de traducciones.
+
+### Correcciones aplicadas en el registro
+
+1. **San Antonio, día 1:** la frase «Si predicas a Jesús» se repetía literalmente en el día 5. Se sustituyó en el día 1 por Jn 1,38-39 («¿Qué buscáis?… Venid y ved»), con referencia a Reina-Valera 1909. La cita del día 5 queda para la jornada sobre predicación. La audiencia de Benedicto XVI confirma la autoría de los sermones, las referencias de volumen/página y el texto de «Si predicas a Jesús» (Sermones Dominicales et Festivi III, p. 59); también recoge «La caridad es el alma de la fe» (II, p. 37) y «acogedlos en vuestras casas» (II, p. 29).
+2. **San Benito, día 2:** «escucha, hijo» repetía la misma línea del Prólogo 1 utilizada el día 1 («inclina el oído de tu corazón»). Se sustituyó por Mc 1,35, pasaje bíblico que trata directamente del retiro de Jesús para orar. La fuente primaria de la biografía sigue siendo *Diálogos* II de Gregorio Magno; no confundirla con la Regla.
+3. **San José, días 1, 3, 5 y 6:** se corrigió la identificación de las fuentes bíblicas. La expresión «hombre justo» procede de Mt 1,19 y *Patris corde* la cita; por tanto, se registra el Evangelio como fuente textual primaria. Las citas de Mt 1,24, Mt 2,14 y Lc 2,52 tenían URL de *Patris corde* aunque eran presentadas como citas bíblicas; se actualizaron a enlaces de la edición Reina-Valera 1909 y se registró esa edición como propuesta. Se requiere cotejo literal de cada fragmento antes de publicar.
+4. **San Agustín, día 5:** «el amor al nombre del Señor» estaba atribuido como cita literal de Agustín. En la audiencia española de Benedicto XVI es una formulación del Papa que resume *Confesiones* III, 4, 8. Se corrigió la autoría y la localización para que no se presente como cita textual de Agustín.
+
+### Incidencias que bloquean la publicación
+
+- **San Agustín, día 2:** «me alejaban de ti» y la localización *Confesiones* II, 4, 9 no quedaron verificadas en una edición castellana identificada. No publicar hasta cotejar texto y localización en una edición crítica o sustituir por una cita verificable.
+- **San Agustín, día 9:** *Confesiones* X, 29, 40 está localizada, pero la traducción castellana y la edición no están fijadas. Mantener en propuesta, no implementar hasta resolverlo.
+- **San Benito, día 5:** la frase del capítulo 3, §13 se presenta como cita bíblica incorporada en la Regla, pero la nota original mezcla referencias (Pr 31,3 y Pr 15,22). No conservar esa doble referencia sin cotejo del texto latino y su fuente bíblica. Confirmar la correspondencia exacta o sustituir por una frase propia de Benito sin cita bíblica embebida.
+- **San Benito, días 1, 3, 4, 6, 7, 8 y 9:** los textos castellanos se consultaron en páginas monásticas, pero la información editorial/licencia de las traducciones no está completa. La Confederación Benedictina ofrece una bibliografía de traducciones y ediciones, pero no otorga automáticamente derechos sobre los textos castellanos usados en estas propuestas.
+- **San José, días 3, 5 y 6:** aunque se actualizó la fuente a RVR1909, debe cotejarse el fragmento exacto contra esa edición antes de aprobación final. Las referencias bíblicas no sustituyen la transcripción literal controlada.
+- **San Antonio:** la audiencia pontificia ofrece fragmentos de traducción castellana de los sermones, pero no identifica en esa página el traductor/permiso de la edición española. La atribución patrística está apoyada; los derechos de traducción siguen pendientes.
+- **San Agustín, días 1, 3, 4, 6 y 8:** las referencias tienen respaldo en la obra o en la audiencia pontificia, pero las traducciones modernas deben quedar vinculadas a una edición identificada y autorizada. En el día 8, «Tarde te he amado» también aparece en la ficha general/inventario; mostrarla en cabecera y lectura diaria sería una duplicación de interfaz.
+
+### Duplicación, atribución y coherencia
+
+- Repetición literal detectada inicialmente: San Antonio D1/D5; corregida.
+- Repetición de la misma línea/fuente en dos jornadas: San Benito D1/D2; corregida.
+- Duplicación de ficha general y lectura diaria: San Agustín D8; requiere decisión de presentación para que el usuario la vea una sola vez.
+- San Benito D3 (Regla 4,21) y D9 (Regla 72,11) expresan una idea muy cercana: no anteponer nada a Cristo. Las localizaciones son distintas, pero la cita general de la ficha ya reproduce 4,21. Evitar repetición visual; priorizar el cierre del capítulo 72 para el día 9 o seleccionar otro pasaje.
+- No se detectaron otras repeticiones literales de la misma cita entre las 36 filas tras corregir las dos incidencias anteriores. Este resultado solo cubre el primer grupo, no las 119 novenas.
+- San Agustín D7 («para beneficio de los demás») está correctamente atribuido a la síntesis de Benedicto XVI, no a Agustín. D6 («estar a disposición de todos») sí es fragmento del *Sermón* 339, §4 citado por el Papa.
+- San José no tiene escritos propios conservados en los Evangelios; se mantiene la distinción entre el relato bíblico y la reflexión pontificia.
+- La frase «ora et labora» no se debe atribuir como cita literal de Benito.
+
+### Hallazgo técnico transversal: la interfaz aún no cumple la nueva estructura
+
+Se releyeron `js/services/acompanamientoEspiritualService.js` (SHA `6e9215f236598ec4ae3093c8866e0db67dff6d64`) y `js/services/lecturasBiblicasService.js` (SHA `25205cbf6b030dce748db146ac0eed95853b0d36`). El renderizador de acompañamiento añade una cabecera «Lectura y reflexión del día», un subtítulo/heading adicional, bloque de cita, autor, fuente, nota, guía y una segunda pregunta opcional. Esto puede producir títulos y preguntas duplicados y no consume de forma garantizada los campos editoriales de pregunta, intención, compromiso y oración de cada jornada. El servicio bíblico específico por santo se aplica únicamente al día 1; los demás días se asignan por coincidencia de palabras clave y pueden terminar en una lectura genérica o en el fallback Juan 15,1-11. Por tanto, la aprobación de textos no basta: antes de publicar será necesario un cambio técnico para que el renderizador respete exactamente el orden editorial nuevo y cada jornada tenga una lectura/cita deliberadamente asignada. Este PR no modifica los servicios ni la aplicación.
+
+### Resultado del control
+
+- 36/36 filas revisadas; 9 por cada novena.
+- Todas siguen en estado `PROPUESTA_PREPARADA`; ninguna se convierte automáticamente en aprobada.
+- 2 repeticiones corregidas en el registro (Antonio D1/D5 y Benito D1/D2).
+- 1 atribución corregida (Agustín D5).
+- 3 enlaces bíblicos de San José corregidos y la cita del día 1 atribuida a su fuente bíblica.
+- Bloqueos editoriales explícitos: Agustín D2 y D9; Benito D5; traducciones/derechos de citas patrísticas y benedictinas; cotejo literal RVR1909 de San José.
+- No se modificaron JSON, servicios, contenido visible de `main` ni se fusionó el PR.
+
+**Fuentes oficiales y de referencia:** [Benedicto XVI, San Antonio, 10-02-2010](https://www.vatican.va/content/benedict-xvi/es/audiences/2010/documents/hf_ben-xvi_aud_20100210.html); [Benedicto XVI, San Agustín, 27-02-2008](https://www.vatican.va/content/benedict-xvi/es/audiences/2008/documents/hf_ben-xvi_aud_20080227.html); [Benedicto XVI, San Benito, 9-04-2008](https://www.vatican.va/content/benedict-xvi/es/audiences/2008/documents/hf_ben-xvi_aud_20080409.html); [Francisco, *Patris corde*](https://www.vatican.va/content/francesco/es/apost_letters/documents/papa-francesco-lettera-ap_20201208_patris-corde.html); [Confederación Benedictina, textos y traducciones de la Regla](https://osb.org/es/nuestras-raices/la-regla/textos-y-traducciones-de-la-regla-de-san-benito/); [Regula Benedicti Trust, texto latino/inglés con licencia CC BY 4.0 para su versión inglesa](https://regulabenedicti.org/library/rule/v1.2/prologue/).
