@@ -748,3 +748,45 @@ No se atribuyen a Expedito frases, escritos, detalles familiares, biografía mil
 - Las nueve filas del CSV están en `PROPUESTA_PREPARADA`, no aprobadas.
 
 **Fuentes:** [Universidad Nacional de San Martín — *San Expedito, de la imagen al culto*](https://ri.unsam.edu.ar/bitstream/123456789/151/1/TMAG_IDAES_2012_LMR.pdf); [Arquidiócesis de Bogotá — San Expedito mártir](https://arquibogota.org.co/centro-de-informacion/articulos/santo-19-de-abril-de-2021); [ACI Prensa — San Expedito y la tradición de «Hodie»](https://www.aciprensa.com/noticias/55205/cada-19-de-abril-se-celebra-a-san-expedito-que-nos-ensena-a-no-dejar-lo-importante-para-despues).
+
+
+## San José Gregorio Hernández — nueve propuestas preparadas (30 de diciembre de 2026)
+
+Se completaron nueve jornadas conservando los temas e intenciones de cada día del JSON original: fe recibida, vocación, ciencia, pobres, enfermos, oración, paz, fidelidad y legado.
+
+### Fuentes y criterio de selección
+
+La fuente eclesial principal es la audiencia general de Francisco del 13 de septiembre de 2023, dedicada expresamente a José Gregorio Hernández. El Papa documenta su formación cristiana recibida de su madre, su labor como médico, profesor universitario y científico, la atención gratuita a los más necesitados, sus intentos de seguir la vida religiosa y sacerdotal que no pudo continuar por motivos de salud, su vida de oración y su ofrecimiento por la paz. La audiencia también relata su muerte el 29 de junio de 1919, mientras llevaba una medicina a un enfermo.
+
+Para la canonización se consultó la celebración oficial presidida por León XIV el 19 de octubre de 2025. La novena no atribuye a José Gregorio las citas bíblicas; se usan pasajes de Proverbios, Filipenses, Romanos, Marcos, Isaías, Hebreos y 2 Corintios.
+
+| Día | Tema | Fuente | Localización |
+|---:|---|---|---|
+| 1 | La fe recibida | Proverbios | Prov 22,6; RVR1909 |
+| 2 | La vocación | Filipenses | Flp 2,4; RVR1909 |
+| 3 | La ciencia | Proverbios | Prov 18,15; RVR1909 |
+| 4 | Los pobres | Proverbios | Prov 19,17; RVR1909 |
+| 5 | Los enfermos | Romanos | Rom 12,15; RVR1909 |
+| 6 | La oración | Marcos | Mc 1,35; RVR1909 |
+| 7 | La paz | Isaías | Is 32,17; RVR1909 |
+| 8 | La fidelidad | Hebreos | Heb 10,36; RVR1909 |
+| 9 | El legado | 2 Corintios | 2 Cor 5,17; RVR1909 |
+
+### Cotejo transversal y fidelidad
+
+- Se cotejaron las nueve citas frente a las 135 jornadas anteriores; no se detectaron duplicados literales.
+- No se presentan las dificultades de salud que impidieron su camino religioso como una conversión dramática o fracaso vocacional: la audiencia papal explica que Hernández discernió el servicio médico como su modo de responder a Dios.
+- La medicina se presenta como servicio profesional y caridad, no como sustituto de tratamientos ni como promesa de curación.
+- Su ofrecimiento por la paz se contextualiza en la Primera Guerra Mundial y se traduce en compromisos cotidianos de reconciliación y justicia.
+- La muerte accidental mientras llevaba medicinas se narra sin romantizar el accidente ni el sufrimiento.
+- No se atribuyen citas bíblicas al santo ni se introducen frases populares sin localización documental.
+
+### Pendientes editoriales y de derechos
+
+- Cotejar literalmente los nueve pasajes con un ejemplar fiable de Reina-Valera 1909; confirmar ortografía, puntuación y delimitación exacta, especialmente Mc 1,35 y Heb 10,36.
+- Las citas bíblicas propuestas son de una traducción histórica de dominio público; conservar la referencia de edición en la app.
+- Si en una fase posterior se decide incorporar la frase «Mi madre… me enseñó la virtud…», cotejarla con la transcripción exacta de la audiencia de Francisco y revisar derechos de la traducción castellana.
+- No modificar `data/san-jose-gregorio-hernandez.json`, `data/escritos.json`, servicios ni contenido visible de `main`.
+- Las nueve filas del CSV están en `PROPUESTA_PREPARADA`, no aprobadas.
+
+**Fuentes:** [Francisco, audiencia general sobre José Gregorio Hernández, 13-09-2023](https://www.vatican.va/content/francesco/es/audiences/2023/documents/20230913-udienza-generale.html); [León XIV, homilía de canonización, 19-10-2025](https://www.vatican.va/content/leo-xiv/es/homilies/2025/documents/20251019-canonizzazioni.html); [Vaticano, librito de la celebración de canonización, 19-10-2025](https://www.vatican.va/news_services/liturgy/libretti/2025/20251019-libretto-canonizzazione.pdf).
