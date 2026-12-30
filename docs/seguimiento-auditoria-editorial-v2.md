@@ -240,4 +240,4 @@ El cotejo literal contra las 252 jornadas previamente preparadas no detectó dup
 
 No se modificaron JSON, servicios ni contenido visible de `main`. Las nueve filas quedan en `PROPUESTA_PREPARADA`, no aprobadas.
 
-**Avance CSV verificado:** 29/119 novenas preparadas (261/1.071 jornadas; **24,37 %**), cero aprobaciones editoriales v2. Restan 90 novenas (810 jornadas) por preparar. Próxima novena: según el orden de `data/novenas.json`, continuar con la siguiente ficha estándar posterior a Santa Laura.
+**Avance CSV verificado:** 29/119 novenas preparadas (261/1.071 jornadas; **24,37 %**), cero aprobaciones editoriales v2. Restan 90 novenas (810 jornadas) por preparar. Próxima novena según el orden de `data/novenas.json`: **Santa Margarita María de Alacoque**.
