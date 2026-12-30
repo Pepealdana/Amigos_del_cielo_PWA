@@ -18,11 +18,11 @@
 | Indicador | Estado |
 |---|---:|
 | Novenas en el universo de auditoría | 119 |
-| Novenas con propuestas preparadas | 10 |
-| Novenas restantes | 109 |
+| Novenas con propuestas preparadas | 11 |
+| Novenas restantes | 108 |
 | Jornadas previstas | 1.071 |
-| Jornadas con propuestas preparadas | 90 |
-| Avance de novenas | 8,40 % |
+| Jornadas con propuestas preparadas | 99 |
+| Avance de novenas | 9,24 % |
 | Aprobaciones editoriales v2 | 0 |
 | Bloques completados | 2 |
 
@@ -78,3 +78,8 @@ Se completaron 9/9 jornadas en estado `PROPUESTA_PREPARADA`. No se atribuyeron e
 ### Actualización de avance — San Pío de Pietrelcina
 
 Se completaron 9/9 jornadas en estado `PROPUESTA_PREPARADA`. Se priorizaron cartas del *Epistolario* y documentos pontificios; se distinguieron las palabras propias de Pío de las de Juan Pablo II y de las citas bíblicas. Se evitó repetir Mt 25,36, ya usado en San Martín, sustituyéndolo por Lc 10,33. El cotejo literal frente a las 81 propuestas anteriores no detectó duplicados. Las traducciones de cartas y documentos modernos, así como la literalidad de RVR1909, siguen pendientes de verificación. No se modificaron JSON, servicios ni `main`.
+
+
+### Actualización de avance — San Pedro Claver
+
+Se completaron 9/9 jornadas en estado `PROPUESTA_PREPARADA`. Se utilizó una carta a su superior del 31-05-1627, citada en el Oficio de Lectura a partir de la edición castellana de Ángel Valtierra (1964), pp. 140–141, y ocho pasajes bíblicos. Se evitó repetir Hch 10,34, ya usado en San Martín, y el lema de la ficha general. El cotejo frente a las 90 propuestas anteriores no detectó duplicados. Se incorporó una lectura histórica crítica: Claver no se presenta sin matices como abolicionista moderno y la esclavitud se nombra como estructura de violencia. Pendientes: cotejar la carta con el ejemplar impreso y confirmar derechos de traducción; cotejo literal RVR1909. No se modificaron JSON, servicios ni `main`.
