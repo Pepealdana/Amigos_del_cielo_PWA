@@ -258,3 +258,10 @@ Se completaron 9/9 propuestas respetando las nueve intenciones originales. La fi
 Fuentes: Santuario de Ars (estudio histórico del culto), Vatican News (retiro del calendario y continuidad de la devoción popular) y Delehaye/Fordham (crítica de leyendas hagiográficas). La ficha JSON da 11 de agosto como fiesta mientras Vatican News publica 13 de agosto: registrar discrepancia para revisión de metadatos, sin cambiar ahora JSON/código.
 
 Universo oficial: 121 novenas totales; 2 excepciones no editables; 119 auditables = 1.071 jornadas. Avance CSV: 27/119 (243/1.071; 22.69 %), cero aprobaciones. Bloque 7: 4/4. Siguiente novena según orden de catálogo: Santa Gemma Galgani.
+
+
+## Santa Gemma Galgani — propuestas preparadas (30-12-2026)
+
+9/9 propuestas conservando las nueve intenciones originales. Se documentan su vida laical, orfandad, enfermedad, acogida por los Giannini, deseo no realizado de ingresar en las pasionistas, escritos personales y centralidad de Cristo crucificado. Se distingue la biografía de los fenómenos místicos y se evita presentarlos como condición de santidad. Gemma dejó diario (1900), autobiografía (1901) y cartas; las traducciones modernas requieren cotejo de edición, traductor y derechos. Las nueve citas propuestas son bíblicas RVR1909. La cita ya presente en JSON («No quiero de Jesús otra cosa que a Jesús») queda pendiente de cotejo de edición/derechos. Cotejo frente a 243 jornadas: sin duplicados literales exactos. Fuentes: Familia Pasionista, Santa Sede, Vatican News y edición crítica de los escritos personales. No se modificaron JSON, servicios ni main.
+
+Universo: 121 novenas totales, 2 excepciones no editables, 119 auditables = 1.071 jornadas. Avance CSV: 28/119 (252/1.071; 23.53 %), cero aprobaciones. Bloque 8: 1/4. Siguiente novena en el catálogo: Santa Laura Montoya.
