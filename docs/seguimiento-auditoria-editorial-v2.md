@@ -426,3 +426,21 @@ No se detectaron duplicados literales normalizados internos ni frente a las 369 
 **Conteo CSV verificado:** 42/119 novenas con nueve jornadas preparadas (378/1.071 jornadas; 35,29 %), cero aprobaciones editoriales v2. Restan 77 novenas (693 jornadas). Siguiente entrada del catálogo: **Santo Domingo Savio**.
 
 **Criterio mariano ampliado:** además de documentos pontificios y fuentes oficiales, investigar escritos y testimonios de santos vinculados a la advocación, con especial atención a fuentes primarias. Separar citas autógrafas, testimonios biográficos y palabras atribuidas a apariciones. No forzar citas de santos que no tengan vínculo documental específico.
+
+
+### Santo Domingo Savio — nueve jornadas preparadas (30-12-2026)
+
+Se completaron las nueve jornadas conservando los temas e intenciones originales. La fuente principal es la biografía de Domingo escrita por san Juan Bosco, publicada por primera vez en 1859 y revisada en varias ediciones por su autor hasta la quinta de 1878. Se consultó la edición digital italiana salesiana, cotejada con las ediciones anteriores, y la transcripción española del mismo texto.
+
+Se estableció una distinción esencial de autoría:
+- Los recuerdos de primera comunión del día 1 son presentados por Don Bosco como notas escritas por Domingo en 1849 y conservadas en su libro de devoción.
+- Los días 2, 3, 4, 6, 7, 8 y 9 contienen diálogos o frases atribuidos a Domingo por Don Bosco en su biografía; se identifican como discurso transmitido por el biógrafo, no como textos autógrafos.
+- El día 5 recoge una frase de Giovanni Battista Zucca, capellán de Morialdo, en su carta a Don Bosco del 6-05-1857, conservada en ASC A4920130; no se atribuye a Domingo.
+
+La biografía es una fuente temprana importante, pero también una obra hagiográfica y pedagógica. Se registró el estudio de Arthur J. Lenti (2001) sobre el carácter, la selección de fuentes y el propósito formativo del libro. Las traducciones españolas propuestas son editoriales provisionales desde el italiano; la versión española institucional tiene errores de traducción automática y requiere revisión lingüística antes de publicarse.
+
+Cautelas: alegría no es euforia obligatoria; la ascética no se traduce en autolesión, falta de descanso ni prácticas perjudiciales; servicio no justifica explotación; la vocación sacerdotal no se presenta como superior a otras vocaciones; amistad espiritual no es control ni dependencia.
+
+No se detectaron duplicados literales normalizados internos ni frente a las 378 propuestas anteriores. La revisión semántica queda pendiente. Derechos del texto histórico original, transcripción digital, notas críticas y traducciones quedan diferenciados para la auditoría global. Las nueve filas están en `PROPUESTA_PREPARADA`, no aprobadas. No se modificaron JSON, servicios ni contenido visible de `main`.
+
+**Conteo CSV verificado:** 43/119 novenas con nueve jornadas preparadas (387/1.071 jornadas; 36,13 %), cero aprobaciones editoriales v2. Restan 76 novenas (684 jornadas). Siguiente entrada del catálogo: **San Juan Pablo II**.
