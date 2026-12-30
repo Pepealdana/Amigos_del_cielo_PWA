@@ -18,11 +18,11 @@
 | Indicador | Estado |
 |---|---:|
 | Novenas en el universo de auditoría | 119 |
-| Novenas con propuestas preparadas | 14 |
-| Novenas restantes | 105 |
+| Novenas con propuestas preparadas | 15 |
+| Novenas restantes | 104 |
 | Jornadas previstas | 1.071 |
-| Jornadas con propuestas preparadas | 126 |
-| Avance de novenas | 11,76 % |
+| Jornadas con propuestas preparadas | 135 |
+| Avance de novenas | 12,61 % |
 | Aprobaciones editoriales v2 | 0 |
 | Bloques completados | 2 |
 
@@ -104,3 +104,10 @@ Según `data/novenas.json`, la siguiente novena es San Cayetano.
 Se completaron 9/9 jornadas en estado `PROPUESTA_PREPARADA`. La fuente eclesial principal es la carta de Juan Pablo II del 7-08-1980; se añadió una carta de Cayetano a sus primos, fechada el 22-08-1524, transmitida en transcripción castellana teatina. Se incluyó también una frase atribuida a Cayetano por Juan Pablo II, pendiente de localizar en los escritos originales. El cotejo frente a las 117 propuestas anteriores no detectó duplicados literales. Se evitó repetir Mt 6,33, ya presente como lema en la ficha de la novena. Pendientes cotejo de cartas, derechos de traducciones y literalidad RVR1909. No se modificaron JSON, servicios ni `main`.
 
 Según `data/novenas.json`, la siguiente novena es San Expedito.
+
+
+### Actualización de avance — San Expedito
+
+Se completaron 9/9 jornadas en estado `PROPUESTA_PREPARADA`. Se consultó una investigación académica de la Universidad Nacional de San Martín sobre la formación y expansión del culto, junto con material de la Arquidiócesis de Bogotá. Se distingue la escasa documentación hagiográfica de la leyenda del cuervo y de la iconografía Hodie/Cras. No se atribuyen frases o escritos no verificados al santo. El cotejo frente a las 126 propuestas anteriores no detectó duplicados literales. Pendiente cotejo literal RVR1909. No se modificaron JSON, servicios ni `main`.
+
+El bloque 4 queda completo (4/4 novenas; 36 jornadas preparadas). Consultar `data/novenas.json` para determinar la primera novena del siguiente bloque.
