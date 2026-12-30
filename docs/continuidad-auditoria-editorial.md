@@ -139,3 +139,10 @@ El registro queda en 12/119 novenas (108/1.071 jornadas; 10,08 %), con cero apro
 Se completaron nueve jornadas conservando los temas e intenciones originales. Se priorizaron la biografía del Dicasterio para las Causas de los Santos, la homilía de canonización de León XIV (7-09-2025) y el mensaje de Francisco para la XXXIX Jornada Mundial de la Juventud (2024). Se emplean dos citas breves atribuidas a Carlo y transmitidas por documentos pontificios; las demás son citas bíblicas. El cotejo frente a las 108 propuestas anteriores no detectó duplicados literales. Pendientes cotejo literal RVR1909 —especialmente Dt 15,11— y revisión de derechos de traducciones castellanas modernas. Las nueve filas están en `PROPUESTA_PREPARADA`, no aprobadas. No se modificaron JSON, servicios ni `main`.
 
 El registro queda en 13/119 novenas (117/1.071 jornadas; 10,92 %), con cero aprobaciones editoriales v2. Según `data/novenas.json`, la siguiente novena es San Cayetano.
+
+
+## San Cayetano de Thiene — propuestas preparadas (30 de diciembre de 2026)
+
+Se completaron nueve jornadas conservando temas e intenciones originales. La fuente eclesial principal es la carta de Juan Pablo II del 7-08-1980; se añadió una carta de Cayetano a sus primos, fechada el 22-08-1524, transmitida en transcripción castellana teatina. Se incluyó también una frase atribuida a Cayetano por Juan Pablo II, pendiente de localizar en los escritos originales. El cotejo frente a las 117 propuestas anteriores no detectó duplicados literales. Se evitó repetir Mt 6,33, ya presente como lema en la ficha de la novena. Pendientes cotejo de cartas, derechos de traducciones y literalidad RVR1909. Las nueve filas están en `PROPUESTA_PREPARADA`, no aprobadas. No se modificaron JSON, servicios ni `main`.
+
+El registro queda en 14/119 novenas (126/1.071 jornadas; 11,76 %), con cero aprobaciones editoriales v2. Según `data/novenas.json`, la siguiente novena es San Expedito.
