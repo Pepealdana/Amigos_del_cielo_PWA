@@ -1373,3 +1373,35 @@ Se diligenciaron las nueve filas que ya existían vacías en la matriz. Las nuev
 El catálogo bibliográfico registra una *Autobiografía* publicada en Bilbao en 1890, traducida por Ángel Sánchez Teruel. La obra original y esa traducción histórica pueden tener un estatus distinto de las ediciones críticas y de las digitalizaciones posteriores. No se presume que el PDF consultado sea de dominio público ni que su disponibilidad autorice la reproducción en la PWA. Verificar la edición concreta, titularidad, plazo legal y derechos de reproducción digital antes de publicar las citas.
 
 **Resultado:** 9/9 jornadas diligenciadas en el CSV; nueve fragmentos de escritos propios. No se incorporaron citas bíblicas porque se encontraron escritos propios pertinentes para todos los temas. Todas las propuestas permanecen en `PROPUESTA_PREPARADA`, no aprobadas. No se modificaron JSON, servicios ni contenido visible de `main`.
+
+
+## Santo Tomás de Aquino — cotejo de las nueve jornadas (30-12-2026)
+
+La ficha publicada `data/santo-tomas-de-aquino.json` contiene 9/9 jornadas completas en su estructura biográfica y devocional. Se conserva sin cambios. Para enriquecer las lecturas se priorizó la *Suma de Teología*, obra propia y auténtica de Tomás, con nueve fragmentos breves y referencias a parte, cuestión y artículo:
+
+| Día | Tema | Texto breve | Localización |
+|---:|---|---|---|
+| 1 | Vocación y estudio | «la estudiosidad tiene por objeto propio el conocimiento» | II-II, q.166, a.1 |
+| 2 | Discernimiento | «el hombre elige libremente y no por necesidad» | I-II, q.13, a.6 |
+| 3 | Búsqueda de la verdad | «la verdad está más principalmente en el entendimiento que en las cosas» | I, q.16, a.1 |
+| 4 | Fe y razón | «la gracia no destruye la naturaleza, sino que la perfecciona» | I, q.1, a.8, ad 2 |
+| 5 | Humildad | «el conocimiento de los defectos propios pertenece a la humildad» | II-II, q.161, a.2 |
+| 6 | Oración | «mediante la oración el hombre muestra reverencia a Dios» | II-II, q.83, a.3 |
+| 7 | Perseverancia | «permanezca en el bien a pesar y en contra de la dificultad» | II-II, q.137, a.4 |
+| 8 | Servicio / caridad | «es más excelente la caridad que la fe y que la esperanza» | II-II, q.23, a.6 |
+| 9 | Entrega / bienaventuranza | «consiste en la visión de la esencia divina» | I-II, q.3, a.8 |
+
+### Criterios de fidelidad y pertinencia
+
+- Las nueve propuestas aprovechan pasajes de la obra propia de Santo Tomás; no se atribuyen al santo oraciones populares sin verificar su transmisión histórica.
+- El día 2 se refiere a la libertad de elección respecto de bienes particulares, no a que toda decisión esté libre de condicionamientos.
+- El día 5 presenta la humildad como reconocimiento verdadero de los propios límites, no como autodesprecio.
+- El día 6 cita la explicación de Tomás sobre el acto de reverencia en la oración; se evita atribuirle la definición de oración que el texto cita de san Juan Damasceno.
+- El día 7 se refiere a perseverar prudentemente en el bien, no a obstinarse en una conducta dañina.
+- En los días 3, 4 y 8 la redacción de apoyo distingue el argumento del autor de las citas bíblicas o autoridades que Tomás incorpora en su exposición.
+
+### Edición, traducción y derechos
+
+Se consultaron los volúmenes digitales de la *Suma de Teología* publicados por Dominicos y editados por la Biblioteca de Autores Cristianos. El portal identifica las traducciones y colaboradores por volumen y advierte que la edición digital protege derechos de edición y de autores. Las obras originales de Tomás son medievales, pero no se presume que las traducciones, introducciones, notas ni digitalizaciones estén libres de derechos. Se registra la verificación de derechos como pendiente de la revisión global al terminar las 119 novenas; **no constituye un bloqueo para completar el cotejo ni para preparar la carga de contenidos en esta fase**.
+
+**Resultado:** 9/9 jornadas diligenciadas en el CSV, todas en estado `PROPUESTA_PREPARADA`, no aprobadas. No se modificaron JSON, servicios ni contenido visible de `main`.
