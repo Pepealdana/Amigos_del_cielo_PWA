@@ -589,3 +589,18 @@ Leer `data/santa-teresa-de-calcuta.json` y conservar exactamente sus nueve temas
 - No se modificaron JSON, servicios ni main.
 
 **Nuevo estado autoritativo comprobado en CSV:** 51/119 novenas preparadas; 459/1.071 jornadas; 42,86 %; 68 novenas / 612 jornadas pendientes; cero aprobaciones definitivas. Última preparada: Santa Teresa de Calcuta. **Siguiente novena: San Francisco Javier** (san-francisco-javier). PR #243 sigue abierto y en borrador; no fusionar sin autorización expresa.
+
+
+---
+
+## San Francisco Javier — 9/9 propuestas preparadas (30-12-2026)
+
+- Se completaron las nueve filas reservadas en el CSV, sin duplicar registros y conservando exactamente los nueve temas e intenciones originales de la ficha.
+- Se priorizaron cartas propias: carta 15 (Goa, 20-09-1542), carta 96 (Cochín, 29-01-1552), carta 90 (Kagoshima, 05-11-1549), carta 129 (Singapur, 22-07-1552) y carta 125 (Singapur, 21-07-1552).
+- Se prepararon fragmentos para llamada, oración, misión, servicio, encuentro intercultural, perseverancia, valentía prudente, universalidad y entrega/esperanza.
+- No se detectaron duplicados literales normalizados dentro de las nueve citas ni frente a las 459 jornadas preparadas. Cotejo semántico pendiente.
+- Bloqueo de derechos: la transcripción consultada de Fundación GRATIS DATE indica copyright © 2026 y se basa en selecciones/ediciones modernas. No publicar los fragmentos hasta identificar edición, traductor, titularidad y permiso. Cotejar cada pasaje con la edición crítica de Zubillaga (BAC, 1980).
+- Cautelas: no atribuir como oración personal aislada una fórmula que Javier propone a universitarios; no romantizar el peligro de la misión a China; tratar la historia de evangelización del siglo XVI con contexto crítico y respeto actual a la libertad religiosa y cultural.
+- No se modificaron JSON, servicios ni main. Las propuestas siguen sin aprobación.
+
+Conteo comprobado: 52/119 novenas; 468/1.071 jornadas (43,70 %); 0 aprobaciones definitivas. Restan 67 novenas (603 jornadas). Siguiente según el catálogo: San Luis Gonzaga (san-luis-gonzaga).
