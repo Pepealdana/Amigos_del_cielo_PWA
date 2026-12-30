@@ -18,11 +18,11 @@
 | Indicador | Estado |
 |---|---:|
 | Novenas en el universo de auditoría | 119 |
-| Novenas con propuestas preparadas | 19 |
-| Novenas restantes | 100 |
+| Novenas con propuestas preparadas | 20 |
+| Novenas restantes | 99 |
 | Jornadas previstas | 1.071 |
-| Jornadas con propuestas preparadas | 171 |
-| Avance de novenas | 15,97 % |
+| Jornadas con propuestas preparadas | 180 |
+| Avance de novenas | 16,81 % |
 | Aprobaciones editoriales v2 | 0 |
 | Bloques completados | 5 |
 
@@ -30,7 +30,7 @@ El porcentaje mide propuestas documentadas, no textos aprobados ni implementados
 
 ## Registro de bloques
 
-**Nota de integridad:** la tabla histórica que sigue conserva filas de los primeros ocho santos y no refleja por sí sola los 19 registros preparados. El total vigente se obtiene del CSV de 1.071 jornadas y de las actualizaciones individuales documentadas debajo. No utilizar la tabla parcial como resumen cuantitativo.
+**Nota de integridad:** la tabla histórica que sigue conserva filas de los primeros ocho santos y no refleja por sí sola los 20 registros preparados. El total vigente se obtiene del CSV de 1.071 jornadas y de las actualizaciones individuales documentadas debajo. No utilizar la tabla parcial como resumen cuantitativo. San Juan Bosco ya estaba preparado en el CSV antes del inicio de esta continuación; por eso el siguiente elemento real del catálogo es Santa Rita de Casia.
 
 | Bloque | Novena | Jornadas | Propuesta | Cotejo transversal | Aprobación editorial |
 |---:|---|---:|---|---|---|
@@ -140,4 +140,11 @@ Según `data/novenas.json`, la siguiente novena es San Pier Giorgio Frassati.
 
 Se completaron 9/9 jornadas en estado `PROPUESTA_PREPARADA`. Se utilizaron el expediente del Dicasterio para las Causas de los Santos, el librito oficial y la homilía de canonización de León XIV (7-09-2025), además del portal oficial de la causa. Se documentó la inscripción «Hacia lo alto» en una fotografía de una ascensión. Se cotejaron las nueve citas frente a las 162 jornadas anteriores; no se detectaron duplicados literales. Se descartó 1 Jn 3,18 por repetición y se sustituyó por 1 Jn 4,11. Pendiente cotejo literal RVR1909. No se modificaron JSON, servicios ni `main`.
 
-**Cierre del bloque 5:** cuatro novenas completadas (San José Gregorio Hernández, San Josemaría Escrivá, San Judas Tadeo y San Pier Giorgio Frassati): 36 jornadas propuestas. El bloque queda completo, sin aprobaciones editoriales aún. Según `data/novenas.json`, comienza el bloque 6 con San Juan Bosco.
+**Cierre del bloque 5:** cuatro novenas completadas (San José Gregorio Hernández, San Josemaría Escrivá, San Judas Tadeo y San Pier Giorgio Frassati): 36 jornadas propuestas. El bloque queda completo, sin aprobaciones editoriales aún. Según `data/novenas.json`, el bloque 6 continúa con Santa Rita de Casia; San Juan Bosco ya figura como propuesta preparada en el CSV.
+
+
+### Actualización de avance — Santa Rita de Casia
+
+Se completaron 9/9 jornadas en estado `PROPUESTA_PREPARADA`. La fuente eclesial principal fue la audiencia de Juan Pablo II a los devotos de Santa Rita (20-05-2000), complementada con Vatican News y el portal del Estado de la Ciudad del Vaticano. Se distinguieron los datos históricos de las tradiciones hagiográficas sobre su familia, el estigma y la rosa. Se cotejaron las nueve citas frente a las 171 jornadas anteriores: no se detectaron duplicados literales ni internos. Se evitó Mt 5,9, ya usado en San Martín de Porres. Se aclaró que el perdón no obliga a permanecer en situaciones de violencia y que la devoción a las causas difíciles no garantiza resultados. Pendiente cotejo literal RVR1909. No se modificaron JSON, servicios ni `main`.
+
+El catálogo y el CSV confirman que San Juan Bosco ya estaba preparado (9/9) antes de esta actualización. Por tanto, el bloque 6 lleva 1/4 novenas completadas con Santa Rita; la siguiente es Santa Rosa de Lima.
