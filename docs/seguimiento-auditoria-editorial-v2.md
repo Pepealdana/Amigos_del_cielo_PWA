@@ -327,3 +327,14 @@ Se completaron las nueve jornadas inline conservando temas e intenciones origina
 Se precisó que Tobías es deuterocanónico y no pertenece al canon de RV1909; sus dos citas se registran desde traducción católica CEE. Edición, traducción y derechos quedan pendientes de la revisión global. Se incluyeron cautelas para no convertir la lucha apocalíptica en violencia, no leer Sal 91 como inmunidad al daño y no prometer curaciones ni sustituir atención médica por devoción.
 
 No se detectaron duplicados literales internos ni coincidencias exactas normalizadas frente a 313 citas previas. El análisis semántico queda pendiente. Nueve filas en `PROPUESTA_PREPARADA`, sin aprobación. No se modificaron JSON, servicios ni contenido visible de `main`.
+
+
+### Actualización — Santos Cosme y Damián (30-12-2026)
+
+Se cotejó `data/santos-cosme-y-damian.json` en `main` (9/9 jornadas inline) y se conservaron literalmente las nueve intenciones originales. Al no existir un corpus de escritos propios verificable, se prepararon nueve pasajes bíblicos, sin atribuir citas apócrifas a los santos: Lc 10,34; 1 Co 12,7; Mt 10,8; Rm 12,15; Sal 34,18; Eclo 38,1; 1 Co 15,58; Jn 13,35 y Sab 3,1. Eclo 38,1 reconoce expresamente el valor del oficio médico y su contexto recomienda recurrir al médico; Sab 3,1 forma parte de la lectura litúrgica de la memoria.
+
+Se documentó la diferencia entre la memoria litúrgica de los mártires y los detalles variables/legendarios de las narraciones de su pasión. Se advirtió que Mt 10,8 no debe utilizarse para exigir trabajo sanitario gratuito; Eclo 38 no sustituye atención clínica; la perseverancia no justifica agotamiento y Sab 3 no promete curación física. El primer cotejo detectó cuatro coincidencias literales con citas ya asignadas a San Camilo de Lelis, San Cayetano, San Expedito y San Carlo Acutis; se sustituyeron por pasajes distintos. Tras el reemplazo no se detectan duplicados literales normalizados internos ni frente a 322 citas previas. El cotejo semántico sigue pendiente.
+
+Nueve filas en `PROPUESTA_PREPARADA`, no aprobadas. Los derechos de traducciones CEE/USCCB quedan para revisión global, sin bloquear esta fase. No se modificaron JSON, servicios ni contenido visible de `main`.
+
+**Avance CSV verificado:** 37/119 novenas con nueve jornadas preparadas (333/1.071 jornadas; **31.09 %**), cero aprobaciones editoriales v2. Restan 82 novenas (738 jornadas) por preparar. La siguiente entrada del catálogo después de Cosme y Damián es **Señor de los Milagros de Buga**.
