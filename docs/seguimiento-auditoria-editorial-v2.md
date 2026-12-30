@@ -296,3 +296,14 @@ Se diligenciaron las nueve filas existentes del CSV como `PROPUESTA_PREPARADA`, 
 No se modificaron JSON, servicios ni contenido visible de `main`. Los derechos de transcripción/edición quedan para la revisión global, sin bloquear esta fase. Las nueve propuestas no están aprobadas.
 
 **Conteo CSV verificado tras actualizar:** 33/119 novenas con nueve jornadas preparadas (297/1.071 jornadas; **27.73 %**), cero aprobaciones editoriales v2. Restan 86 novenas (774 jornadas) por preparar. La siguiente novena estándar, siguiendo el orden del catálogo y omitiendo las dos excepciones, es **Sagrado Corazón de Jesús**.
+
+
+### Actualización — Sagrado Corazón de Jesús (30-12-2026)
+
+Se cotejó `data/sagrado-corazon-de-jesus.json` en `main` (9/9 jornadas completas). La devoción se fundamentó en pasajes bíblicos y en la encíclica *Haurietis aquas* de Pío XII, documento magisterial dedicado al Sagrado Corazón. Se prepararon nueve propuestas vinculadas con amor, confianza, conversión, humildad, reparación, misericordia, Eucaristía, caridad y misión. No se atribuyeron escritos personales a Jesús fuera de los Evangelios ni se presentó a santa Margarita María como origen único de la devoción.
+
+Se diligenciaron las nueve filas existentes del CSV con fuente, autoría, localización, pregunta, intención, compromiso, oración, reflexión y cautelas. El cotejo literal frente a las 295 citas no vacías previas no detectó duplicados exactos. La revisión semántica transversal queda pendiente. Se documentó que reparación no significa completar la redención ni soportar abusos; perdonar no equivale a renunciar a la justicia ni a restablecer relaciones inseguras; la devoción eucarística conduce a la caridad y permanece unida a la liturgia.
+
+Los derechos de la traducción/digitalización de *Haurietis aquas* y las condiciones de publicación de las transcripciones quedan para la revisión global; no bloquean la preparación. No se modificaron JSON, servicios ni contenido visible de `main`. Las nueve propuestas quedan en `PROPUESTA_PREPARADA`, no aprobadas.
+
+**Conteo CSV verificado:** 34/119 novenas con nueve jornadas preparadas (306/1.071 jornadas; **28.57 %**), cero aprobaciones editoriales v2. Restan 85 novenas (765 jornadas) por preparar. La siguiente novena estándar según el catálogo es **Divino Niño Jesús**.
