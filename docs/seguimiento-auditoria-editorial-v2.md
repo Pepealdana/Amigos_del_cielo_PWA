@@ -18,11 +18,11 @@
 | Indicador | Estado |
 |---|---:|
 | Novenas en el universo de auditoría | 119 |
-| Novenas con propuestas preparadas | 17 |
-| Novenas restantes | 102 |
+| Novenas con propuestas preparadas | 18 |
+| Novenas restantes | 101 |
 | Jornadas previstas | 1.071 |
-| Jornadas con propuestas preparadas | 153 |
-| Avance de novenas | 14,29 % |
+| Jornadas con propuestas preparadas | 162 |
+| Avance de novenas | 15,13 % |
 | Aprobaciones editoriales v2 | 0 |
 | Bloques completados | 2 |
 
@@ -125,3 +125,10 @@ Según `data/novenas.json`, la siguiente novena es San Josemaría Escrivá.
 Se completaron 9/9 jornadas en estado `PROPUESTA_PREPARADA`. Se priorizaron escritos identificables en escriva.org: `Camino`, `Forja`, `Surco` y `Cartas I`; la homilía de canonización de Juan Pablo II se usó para contextualizar la frase sobre la cruz. La jornada 2 utiliza una síntesis editorial expresamente identificada como no textual, para no fabricar una cita. El cotejo frente a las 144 jornadas anteriores no detectó duplicados literales. Pendiente verificar permisos de reproducción de obras modernas y derechos de traducciones. No se modificaron JSON, servicios ni `main`.
 
 Según `data/novenas.json`, la siguiente novena es San Judas Tadeo.
+
+
+### Actualización de avance — San Judas Tadeo
+
+Se completaron 9/9 jornadas en estado `PROPUESTA_PREPARADA`. La fuente principal fue la audiencia general de Benedicto XVI del 11-10-2006. Se distingue la evidencia neotestamentaria de las tradiciones posteriores sobre predicación y martirio; la atribución de la Carta de Judas al apóstol no se presenta como certeza. La devoción por causas difíciles se identifica como desarrollo de la piedad popular. El cotejo frente a las 153 jornadas anteriores no detectó duplicados literales. Pendiente cotejo literal RVR1909. No se modificaron JSON, servicios ni `main`.
+
+Según `data/novenas.json`, la siguiente novena es San Pier Giorgio Frassati.
