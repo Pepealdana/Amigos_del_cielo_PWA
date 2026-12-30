@@ -230,3 +230,14 @@ Regla permanente: priorizar escritos auténticos y pertinentes de santos/beatos,
 - Santa Gemma: CSV corregido con dos citas de su Autobiografía (propósitos de 1896 y propósitos de Primera Comunión). Edición/traductor castellanos y derechos pendientes.
 - Cotejo literal de 252 jornadas: cinco duplicados exactos corregidos: San Martín D2/San Judas D6; San Martín D4/San Pier Giorgio D4; San Martín D8/San Carlo D3; San José Gregorio D9/Santa Faustina D5; Santa Eduviges D4/Santa Faustina D7. Después de correcciones no hay duplicados literales exactos.
 - No se modificaron JSON, servicios ni main. Todas las filas continúan en estado PROPUESTA_PREPARADA, sin aprobaciones.
+
+
+### Actualización de avance — Santa Laura Montoya (30-12-2026)
+
+Se revisó la ficha publicada `data/santa-laura-montoya.json`: contiene 9/9 jornadas completas en su estructura biográfica y devocional, pero no incorpora citas/lecturas diarias. Se diligenciaron las nueve filas que ya existían vacías en el CSV de la matriz v2. La propuesta prioriza cinco fragmentos breves de la *Autobiografía* (días 1, 2, 3, 4 y 6) y utiliza cuatro pasajes bíblicos pertinentes (días 5, 7, 8 y 9), sin atribuir a Laura textos ajenos ni forzar escritos.
+
+El cotejo literal contra las 252 jornadas previamente preparadas no detectó duplicados exactos. La revisión semántica transversal queda pendiente. Las páginas exactas de la *Autobiografía* en los días 2, 4 y 6 requieren cotejo con ejemplar; la edición de 2017 y la reproducción digital de los fragmentos requieren revisión de derechos. *Voces místicas de la naturaleza* queda identificada como obra propia pertinente, pero la edición anotada de 2023 prohíbe reproducir fragmentos sin autorización escrita de la Congregación y la Universidad Católica de Oriente.
+
+No se modificaron JSON, servicios ni contenido visible de `main`. Las nueve filas quedan en `PROPUESTA_PREPARADA`, no aprobadas.
+
+**Avance CSV verificado:** 29/119 novenas preparadas (261/1.071 jornadas; **24,37 %**), cero aprobaciones editoriales v2. Restan 90 novenas (810 jornadas) por preparar. Próxima novena: según el orden de `data/novenas.json`, continuar con la siguiente ficha estándar posterior a Santa Laura.
