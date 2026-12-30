@@ -160,3 +160,10 @@ El registro queda en 15/119 novenas (135/1.071 jornadas; 12,61 %), con cero apro
 Se completaron nueve jornadas conservando los temas e intenciones originales. La fuente principal fue la audiencia general de Francisco del 13-09-2023; se verificó también la celebración oficial de canonización presidida por León XIV el 19-10-2025. Las nueve citas son bíblicas y no se atribuyen al santo. El cotejo frente a las 135 jornadas anteriores no detectó duplicados literales. Pendiente cotejo literal RVR1909, especialmente Mc 1,35 y Heb 10,36. Las nueve filas están en `PROPUESTA_PREPARADA`, no aprobadas. No se modificaron JSON, servicios ni `main`.
 
 El registro queda en 16/119 novenas (144/1.071 jornadas; 13,45 %), con cero aprobaciones editoriales v2. Según `data/novenas.json`, la siguiente novena es San Josemaría Escrivá. El catálogo contiene 120 entradas, aunque el alcance editorial acordado sigue siendo 119; la entrada excluida debe identificarse antes del cierre de la matriz.
+
+
+## San Josemaría Escrivá — propuestas preparadas (30 de diciembre de 2026)
+
+Se completaron nueve jornadas conservando temas e intenciones originales. Se priorizaron escritos identificables en escriva.org: `Camino`, `Forja`, `Surco` y `Cartas I`; la homilía de canonización de Juan Pablo II se usó para contextualizar la frase sobre la cruz. La jornada 2 utiliza una síntesis editorial expresamente identificada como no textual, para no fabricar una cita. El cotejo frente a las 144 jornadas anteriores no detectó duplicados literales. Pendiente verificar permisos de reproducción de obras modernas y derechos de traducciones. Las nueve filas están en `PROPUESTA_PREPARADA`, no aprobadas. No se modificaron JSON, servicios ni `main`.
+
+El registro queda en 17/119 novenas (153/1.071 jornadas; 14,29 %), con cero aprobaciones editoriales v2. Según `data/novenas.json`, la siguiente novena es San Judas Tadeo. El catálogo contiene 120 entradas, aunque el alcance editorial acordado sigue siendo 119; la entrada excluida debe identificarse antes del cierre de la matriz.
