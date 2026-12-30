@@ -1507,3 +1507,27 @@ Los días 2, 3, 5, 6, 7 y 9 conservan sus citas bíblicas RVR09. La sustitución
 Las citas se mantienen como propuestas preparadas. Los derechos de traducción, edición y digitalización se revisarán globalmente al terminar las 119 novenas y no bloquean esta fase. No se modificaron `data/beata-clara-fey.json`, servicios ni contenido visible de `main`.
 
 **Resultado complementario:** se refuerzan dos citas propias (días 4 y 8), se conserva con cautela la meditación del día 1, y se clasifican las otras frases para evitar atribuciones no demostradas. Las nueve jornadas siguen en `PROPUESTA_PREPARADA`, no aprobadas.
+
+## Espíritu Santo — cotejo de nueve jornadas (30-12-2026)
+
+**Alcance y criterio.** Se revisó la ficha publicada `data/espiritu-santo.json` en `main` (SHA `87f634d2a2a9966912c26c8934496a6d91ecb889`). Contiene nueve jornadas completas, organizadas en torno a la promesa del Espíritu, los siete dones y la misión. No es una novena de un santo individual y no existe un corpus personal que deba buscarse o atribuirse. Por ello, las nueve propuestas usan pasajes de la Escritura; el Catecismo sirve como marco doctrinal complementario, no como voz de un autor devocional.
+
+| Día | Tema | Lectura propuesta | Fuente complementaria | Cautela editorial |
+|---:|---|---|---|---|
+| 1 | La promesa del Espíritu | Hch 1,14; RVR1909 — «perseveraban unánimes en oración y ruego» | Catecismo de la Iglesia Católica, nn. 731–732 | Cita bíblica; no atribuirla al Espíritu Santo como voz humana. |
+| 2 | Don de sabiduría | Is 11,2; RVR1909 — «espíritu de sabiduría y de inteligencia» | Catecismo de la Iglesia Católica, n. 1831 | Cita bíblica; no atribuirla al Espíritu Santo como voz humana. |
+| 3 | Don de entendimiento | Jn 16,13; RVR1909 — «el Espíritu de verdad, él os guiará á toda verdad» | Catecismo de la Iglesia Católica, nn. 737 y 1831 | Cita bíblica; no atribuirla al Espíritu Santo como voz humana. |
+| 4 | Don de ciencia | 1 Co 2,10; RVR1909 — «el Espíritu todo lo escudriña, aun lo profundo de Dios» | Catecismo de la Iglesia Católica, nn. 687 y 1831 | Cita bíblica; no atribuirla al Espíritu Santo como voz humana. |
+| 5 | Don de consejo | Rm 8,14; RVR1909 — «todos los que son guiados por el Espíritu de Dios, los tales son hijos de Dios» | Catecismo de la Iglesia Católica, nn. 1830–1831 | Cita bíblica; no atribuirla al Espíritu Santo como voz humana. |
+| 6 | Don de fortaleza | Hch 4,31; RVR1909 — «todos fueron llenos del Espíritu Santo» | Catecismo de la Iglesia Católica, nn. 736 y 1831 | Cita bíblica; no atribuirla al Espíritu Santo como voz humana. |
+| 7 | Don de piedad | Rm 8,15; RVR1909 — «habéis recibido el espíritu de adopción» | Catecismo de la Iglesia Católica, n. 742 | Cita bíblica; no atribuirla al Espíritu Santo como voz humana. |
+| 8 | Don de temor de Dios | Pr 8,13; RVR1909 — «el temor de Jehová es aborrecer el mal» | Catecismo de la Iglesia Católica, nn. 1830–1831 | Cita bíblica; no atribuirla al Espíritu Santo como voz humana. |
+| 9 | María, oración y misión | 1 Co 12,4; RVR1909 — «hay repartimiento de dones; mas el mismo Espíritu es» | Catecismo de la Iglesia Católica, nn. 737–741 | Cita bíblica; no atribuirla al Espíritu Santo como voz humana. |
+
+**Resultado del cotejo.** Se completaron las nueve filas preexistentes del CSV con cita, autoría/fuente, localización, traducción, URL, pregunta, intención, compromiso, oración, reflexión y observaciones. El cotejo automático de igualdad literal no encontró repeticiones internas ni frente a las 286 citas no vacías existentes en el CSV al iniciar esta revisión. Esto no sustituye el cotejo semántico: quedan por revisar posibles solapamientos de sentido y la literalidad final de cada transcripción RVR1909.
+
+**Control doctrinal.** Los siete dones se presentan según Is 11,2 y CIC 1830–1831. El temor de Dios se explica como reverencia filial y rechazo del mal, no terror ni sometimiento abusivo. La fortaleza no significa negar el sufrimiento ni permanecer en situaciones violentas. El discernimiento no convierte impresiones subjetivas en mandatos divinos. Los dones se orientan al servicio y a la comunión (1 Co 12,4; CIC 737–741).
+
+**Fuentes institucionales:** Catecismo de la Iglesia Católica, nn. 731–741 (`https://www.vatican.va/archive/catechism_sp/p1s2c3a8_sp.html`), nn. 1830–1832 (`https://www.vatican.va/archive/catechism_sp/p3s1c1a7_sp.html`) y n. 2671 (`https://press.vatican.va/archive/catechism_sp/p4s1c2a2_sp.html`). Las nueve referencias bíblicas apuntan a la edición RVR1909 en Bible.com; literalidad, puntuación y condiciones de reproducción quedan para el cotejo final. La preparación no se bloquea por esta revisión de derechos.
+
+No se modificaron JSON, servicios ni contenido visible de `main`. Las nueve propuestas permanecen en `PROPUESTA_PREPARADA`, no aprobadas.
