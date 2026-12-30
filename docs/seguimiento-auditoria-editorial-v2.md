@@ -513,3 +513,27 @@ Cautelas: no confundir la vida de Bernardita con la advocación de Lourdes; no r
 No se detectaron duplicados literales normalizados internos ni frente a las 414 propuestas anteriores. También se cotejó con la novena de Lourdes para evitar reutilizar sus frases. Análisis semántico global pendiente. Derechos: las páginas y transcripciones institucionales no son automáticamente de licencia abierta; las traducciones son de trabajo y deben revisarse. Las nueve filas están en `PROPUESTA_PREPARADA`, no aprobadas. No se modificaron JSON, servicios ni contenido visible de `main`.
 
 **Conteo CSV verificado:** 47/119 novenas con nueve jornadas preparadas (423/1.071 jornadas; 39,50 %), cero aprobaciones editoriales v2. Restan 72 novenas (648 jornadas). Siguiente entrada del catálogo: **Santa Clara de Asís**.
+
+
+### Santa Clara de Asís — nueve jornadas preparadas (30-12-2026)
+
+Se prepararon nueve jornadas a partir de escritos propios de Clara: *Testamento*, *Regla*, cartas I, II y III a santa Inés de Praga y *Bendición*. Se evitó atribuirle frases de san Francisco que Clara cita o incorpora en sus documentos.
+
+Las lecturas se centran en:
+1. Cristo como camino (*Testamento* §5).
+2. Pobreza evangélica (1.ª carta a Inés §15).
+3. Perseverancia en el propósito (2.ª carta §11).
+4. Contemplación de Cristo como espejo (3.ª carta §12).
+5. Relación con María desde la centralidad de Cristo (3.ª carta §18).
+6. Autoridad como servicio (Regla X, §5).
+7. Discernimiento de límites corporales y rechazo de austeridad indiscreta (3.ª carta §38; con eco de Job 6,12).
+8. Caridad visible en obras (Testamento §59).
+9. Amor a Dios, al alma y a las hermanas (Bendición §14).
+
+Fuentes de texto: Directorio Franciscano, traducción de Joaquín M. Beltrán, O.F.M.; edición CapDox de los escritos en inglés, traducida del latín y con aparato crítico adaptado de Claudio Leonardi (2004); Columbia University Epistolae para metadatos de cartas; Benedicto XVI y Juan Pablo II para contexto eclesial.
+
+Cautelas: pobreza evangélica no es precariedad impuesta; perseverancia no obliga a permanecer en relaciones dañinas; contemplación no es evasión; autoridad como servicio no justifica abuso; el día 7 se entiende en su contexto, donde Clara aconseja a Inés moderar una austeridad indiscreta. No promover ayunos extremos ni daño corporal. La referencia mariana del día 5 conduce a Cristo, no atribuye palabras a María.
+
+No se detectaron duplicados literales normalizados internos ni frente a las 421 citas anteriores. Análisis semántico pendiente. Derechos: traducción moderna y transcripción digital del Directorio Franciscano no son automáticamente de dominio público ni de licencia abierta. Verificar permisos antes de reproducir en la PWA. Las nueve filas quedan en `PROPUESTA_PREPARADA`, no aprobadas. No se modificaron JSON, servicios ni contenido visible de `main`.
+
+**Conteo CSV verificado:** 48/119 novenas con nueve jornadas preparadas (432/1.071 jornadas; 40,34 %), cero aprobaciones editoriales v2. Restan 71 novenas (639 jornadas). Siguiente entrada del catálogo: **San Chárbel Makhlouf**.
