@@ -478,3 +478,19 @@ Cautelas: la consagración mariana conduce a Cristo; el lenguaje de combate es e
 No se detectaron duplicados literales normalizados internos ni frente a las 396 propuestas anteriores. Análisis semántico pendiente. **Derechos:** el sitio de Pisma Niepokalanowa limita expresamente el uso de sus transcripciones digitales al ámbito privado y prohíbe copiar o duplicar sin permiso del editor. Esta advertencia se registra como bloqueo de publicación de cualquier transcripción tomada de ese sitio hasta obtener autorización o establecer una fuente y transcripción lícitas. Las traducciones propuestas son editoriales provisionales. Las nueve filas permanecen en `PROPUESTA_PREPARADA`, no aprobadas. No se modificaron JSON, servicios ni contenido visible de `main`.
 
 **Conteo CSV verificado:** 45/119 novenas con nueve jornadas preparadas (405/1.071 jornadas; 37,82 %), cero aprobaciones editoriales v2. Restan 74 novenas (666 jornadas). Siguiente entrada del catálogo: **Santa Mónica**.
+
+
+### Santa Mónica — nueve jornadas preparadas (30-12-2026)
+
+Se prepararon nueve jornadas conservando temas e intenciones originales. La fuente principal es *Confesiones* de san Agustín, libros III y IX. La selección distingue claramente entre:
+- Narración y reflexión de Agustín sobre su madre (días 1 y 6, además de 8 y 9).
+- Palabras que Agustín recuerda que Mónica pronunció (días 2, 3, 4, 5 y 7), sin presentarlas como escritos autógrafos.
+- Síntesis de Benedicto XVI sobre la expresión agustiniana de que Mónica lo engendró dos veces (día 8).
+
+Se incluyeron el recuerdo de la oración de Mónica por Agustín (III, 11, 19), su respuesta sobre el sueño (III, 11, 20), la petición de recordarla ante el altar (IX, 11, 27), su confianza en que nada está lejos de Dios (IX, 11, 28), su alegría al verlo cristiano católico (IX, 10, 26), la descripción de su testimonio conyugal (IX, 9, 19), su disposición sobre la sepultura (IX, 11, 27) y la conversación contemplativa de Ostia (IX, 10, 23).
+
+Cautelas: *Confesiones* es una obra autobiográfica y teológica escrita por Agustín, no un diario de Mónica; sus palabras son recuerdos mediados. La oración materna no convierte a las madres en responsables de la conversión de sus hijos ni garantiza un resultado. El relato conyugal antiguo no justifica violencia ni sumisión ante abusos. La confianza ante la muerte no desprecia el cuerpo, el duelo ni los ritos funerarios.
+
+No se detectaron duplicados literales normalizados internos ni frente a las 405 propuestas anteriores. El análisis semántico queda pendiente. Derechos: obra antigua, pero traducciones españolas modernas y transcripciones digitales pueden tener derechos propios. Identificar traductor, edición y licencia o conseguir autorización antes de publicar. Las nueve filas permanecen en `PROPUESTA_PREPARADA`, no aprobadas. No se modificaron JSON, servicios ni contenido visible de `main`.
+
+**Conteo CSV verificado:** 46/119 novenas con nueve jornadas preparadas (414/1.071 jornadas; 38,66 %), cero aprobaciones editoriales v2. Restan 73 novenas (657 jornadas). Siguiente entrada del catálogo: **Santa Bernardita Soubirous**.
