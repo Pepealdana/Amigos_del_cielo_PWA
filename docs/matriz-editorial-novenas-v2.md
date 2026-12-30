@@ -1729,7 +1729,7 @@ Se completaron las nueve filas vacías existentes. No se detectaron duplicados l
 
 Guadalupe es una advocación mariana, no una autora individual con escritos propios verificables. Se conserva la distinción entre palabras bíblicas puestas en labios de María, voces de otros personajes evangélicos, tradición guadalupana y reflexión magisterial. No se presentan frases del Nican Mopohua como citas autógrafas de la Virgen ni como transcripciones históricas indiscutidas.
 
-A partir del criterio transversal para las advocaciones marianas, se enriqueció la propuesta anterior con fuentes pontificias dedicadas específicamente a Guadalupe. Se conservaron cuatro citas bíblicas que aportan elementos evangélicos propios (Anunciación, Caná y perseverancia) y se sustituyeron cinco pasajes bíblicos genéricos por fragmentos breves de Juan Pablo II y Francisco. La selección se concentra en Juan Diego, la esperanza del Tepeyac, la familia, la inculturación, la evangelización de América y el discipulado de María.
+A partir del criterio transversal para las advocaciones marianas, se enriqueció la propuesta anterior con fuentes pontificias dedicadas específicamente a Guadalupe. Se conservaron tres citas bíblicas que aportan elementos evangélicos propios (Anunciación, Caná y perseverancia) y se sustituyeron cinco pasajes bíblicos genéricos por fragmentos breves de Juan Pablo II y Francisco. La selección se concentra en Juan Diego, la esperanza del Tepeyac, la familia, la inculturación, la evangelización de América y el discipulado de María.
 
 ### Propuestas de lectura — nueve jornadas
 
