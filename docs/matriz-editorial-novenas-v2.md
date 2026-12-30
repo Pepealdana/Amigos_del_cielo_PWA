@@ -158,3 +158,41 @@ San Antonio sí dejó escritos propios: los `Sermones Dominicales` y los `Sermon
 - Las nueve jornadas están en `PROPUESTA_PREPARADA`, no aprobadas. No se modificó JSON, `data/escritos.json`, servicios ni contenido visible de `main`.
 
 **Fuentes principales:** [Benedicto XVI, audiencia general sobre San Antonio, 10-02-2010](https://www.vatican.va/content/benedict-xvi/es/audiences/2010/documents/hf_ben-xvi_aud_20100210.html); [Basílica de San Antonio, Sermones](https://www.santantonio.org/es/sermons); [Instituto Teológico de Murcia OFM, edición castellana](https://www.itmfranciscano.org/edicion-de-los-sermones-de-san-antonio-de-padua/).
+
+
+## 11. Tercero del primer grupo — San Agustín de Hipona
+
+**Fuente primaria inspeccionada:** `data/san-agustin-de-hipona.json` (SHA `f0708bcfcae34bb02a700147f08902b72b99cbcd`). **Inventario de escritos:** `data/escritos.json` (SHA `fe423cd29b9e6ae0cc56c0ecbe21e255c6d2e22a`), que ya contiene una ficha de *Confesiones* y el fragmento de X, 27, 38. **Servicio dinámico inspeccionado:** `js/services/acompanamientoEspiritualService.js` (SHA `6e9215f236598ec4ae3093c8866e0db67dff6d64`). Las nueve propuestas están registradas en el CSV v2, una por jornada.
+
+### Escritos y fuentes
+
+San Agustín dejó una producción extensa. Para esta novena se prioriza *Confesiones*, obra autobiográfica y espiritual que permite relacionar la búsqueda, los errores, la conversión, la gracia y la vida interior con la propia experiencia del santo. También se utiliza el **Sermón 339, §4** para la jornada sobre el servicio pastoral. Benedicto XVI, en sus audiencias de enero y febrero de 2008, resume la vida, obras y conversiones de Agustín y cita referencias concretas de sus escritos. La audiencia del 27-02-2008 confirma *Confesiones* III, 4, 8; VIII, 12, 29–30; y el Sermón 339, §4, además de explicar que su conversión fue un camino continuo y que aceptó el ministerio en Hipona para servir a los fieles.
+
+**Edición/traducción:** se localizó el volumen *Confesiones*, Biblioteca Clásica Gredos 387, traducción, introducción y notas de Alfredo Encuentra Ortega, revisión de Alberto Medina González, © Editorial Gredos, 2010. Es una edición moderna protegida. Los fragmentos se mantienen breves y la implementación queda condicionada a verificar licencia/permiso o seleccionar una traducción con condiciones de uso compatibles. No se presume que el texto latino de Agustín convierta automáticamente en libre una traducción moderna.
+
+### Fuentes y decisiones por jornada
+
+| Día | Tema original | Fuente y localización | Criterio editorial |
+|---:|---|---|---|
+| 1 | La inquietud del corazón | *Confesiones* I, 1, 1 | La inquietud del corazón es el eje de la búsqueda de Dios. La cita general de la ficha no debe duplicarse en la cabecera y en el contenido diario. |
+| 2 | Las búsquedas que no llenan | *Confesiones* II, 4, 9 (numeral y traducción por confirmar) | La revisión honesta de los deseos juveniles invita a reconocer hábitos que alejan del bien; no moralizar ni convertir la memoria en condena. |
+| 3 | La búsqueda de la verdad | *Confesiones* III, 4, 7 | El encuentro con el *Hortensius* despertó el deseo de sabiduría. La referencia es confirmada por Benedicto XVI; cotejar traducción final. |
+| 4 | La conversión | *Confesiones* VIII, 12, 29–30; Rom 13, 13-14 | «Toma y lee» es la voz oída por Agustín en el relato, no una máxima doctrinal redactada por él. El pasaje bíblico que sigue es parte central del episodio. |
+| 5 | La gracia y la compañía | *Confesiones* III, 4, 8; audiencia de Benedicto XVI | Se reconoce la influencia de Mónica y el acompañamiento de Ambrosio sin atribuirles frases no documentadas. |
+| 6 | El servicio | *Sermón* 339, §4 | Texto propio de Agustín citado por Benedicto XVI; expresa la carga concreta de la predicación y el servicio a la comunidad. |
+| 7 | La caridad pastoral | Audiencia de Benedicto XVI, 27-02-2008 | «Para beneficio de los demás» es formulación del Papa al explicar el uso pastoral de la inteligencia de Agustín; no se atribuye como cita literal al santo. |
+| 8 | La vida interior | *Confesiones* X, 27, 38 | La cita conocida ya aparece en la ficha general y en el inventario de escritos. Evitar su duplicación visual; decidir si se mantiene como cita diaria o como cita de cabecera, no ambas. |
+| 9 | La perseverancia y el legado | *Confesiones* X, 29, 40 | «Dame lo que mandas y manda lo que quieras» está localizada y vinculada a la gracia. Es una oración en el contexto de la continencia; la reflexión no debe descontextualizarla como promesa de éxito automático. |
+
+### Observaciones de auditoría
+
+- La ficha original tiene nueve intenciones y temas recuperados; las nueve propuestas del CSV conservan el sentido de cada una y añaden pregunta, compromiso y oración de jornada.
+- La cita de *Confesiones* X, 27, 38 ya aparece como cita general de San Agustín y en `data/escritos.json`. Se debe impedir que la interfaz la muestre duplicada en cabecera y lectura diaria.
+- El día 2 tiene una referencia de capítulo/párrafo que requiere cotejo final en una edición identificada. No se debe implementar hasta confirmar la localización exacta.
+- El día 9 quedó corregido a *Confesiones* X, 29, 40. La formulación castellana «Dame lo que mandas y manda lo que quieras» está documentada en varias traducciones; seleccionar y registrar una edición concreta antes de publicar.
+- La jornada 7 cita a Benedicto XVI, no a Agustín. La atribución está explícita para no confundir paráfrasis pontificia con texto patrístico.
+- La edición Gredos 2010 es moderna y protegida. La antigüedad de la obra no elimina los derechos de traducción, introducción, notas ni edición.
+- La audiencia de Benedicto XVI explica que la conversión de Agustín fue un proceso prolongado, no un instante aislado, y que su ministerio pastoral lo llevó a vivir para los demás. Esta lectura evita presentar el bautismo como final de su transformación.
+- Las nueve filas están en `PROPUESTA_PREPARADA`, pendientes de aprobación editorial, cotejo transversal y resolución de traducciones/derechos. No se modificaron JSON, servicios ni contenido visible de `main`.
+
+**Fuentes principales:** [Benedicto XVI, audiencia sobre San Agustín, 9-01-2008](https://www.vatican.va/content/benedict-xvi/es/audiences/2008/documents/hf_ben-xvi_aud_20080109.html); [Benedicto XVI, audiencia sobre las conversiones, 27-02-2008](https://www.vatican.va/content/benedict-xvi/es/audiences/2008/documents/hf_ben-xvi_aud_20080227.html); [*Confesiones*, edición Gredos 2010, PDF consultado](https://bdigital.uvhm.edu.mx/wp-content/uploads/2020/07/san-Agustin-Confesiones.pdf); [*Confesiones* X, 29, 40, texto consultado](https://basesparaunafefirme.com/san-agustin/01-autobiograficas/las-confesiones/libro-10).
