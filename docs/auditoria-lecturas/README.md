@@ -18,6 +18,14 @@ La matriz inicial crea los 1.071 identificadores de trabajo y conserva la relaci
 ## Procedencia visible en la aplicación
 Cada frase tendrá un campo independiente `procedencia_texto`. En la matriz se conservarán los datos suficientes para localizar y verificar la fuente: autor, obra, ubicación precisa, edición o traducción y URL. En la interfaz, la procedencia se presentará en un texto discreto inmediatamente debajo de la frase. El diseño visual se abordará en una etapa posterior de desarrollo.
 
+## Edición bíblica obligatoria
+
+Para todas las citas bíblicas de la auditoría y de la aplicación se utilizará exclusivamente **_El libro del Pueblo de Dios_ (traducción argentina, 1990)**, en la versión consultada en el sitio oficial del Vaticano: https://www.vatican.va/archive/ESL0506/_INDEX.HTM?hl=es-CO.
+
+Queda prohibido utilizar **Reina-Valera** como fuente bíblica. Tampoco se utilizará **Torres Amat** para las nuevas citas ni como traducción de referencia. Las citas bíblicas existentes procedentes de esas versiones deberán revisarse y sustituirse, jornada por jornada, por el pasaje correspondiente de _El libro del Pueblo de Dios_ cuando se verifique su pertinencia, literalidad y situación de derechos. No basta con cambiar el nombre de la traducción en los metadatos. Si no se encuentra un pasaje adecuado en la edición indicada, buscar otra cita de esa misma edición o una fuente no bíblica; nunca cambiar automáticamente a otra traducción.
+
+La consulta en Vatican.va no implica que la traducción sea de dominio público ni concede por sí sola permiso de reproducción. Los derechos deben evaluarse por separado antes de integrar cada cita. Esta regla se desarrolla en INSTRUCCIONES-MAESTRAS.md.
+
 ## Criterios de selección
 1. Priorizar textos auténticos del santo o beato cuando exista una fuente fiable y la cita sea pertinente.
 2. Considerar documentos eclesiales, textos de otros santos, documentos pontificios y fuentes oficiales relacionadas con la persona, advocación o devoción.
