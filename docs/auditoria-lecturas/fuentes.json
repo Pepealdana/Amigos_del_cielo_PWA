@@ -22,10 +22,97 @@
       "organization": "Santa Sede",
       "url": "https://www.vatican.va/content/francesco/es/apost_letters/documents/papa-francesco-lettera_ap_20201208_patris-corde.html",
       "type": "official-ecclesial-document",
-      "location": "Introducción y apartado 2",
+      "location": "Introducción; apartados 2, 3, 6 y 7",
       "accessed": "2026-12-31",
       "rights_status": "cita_por_evaluar",
-      "note": "Fuente oficial de contexto para el tratamiento de San José en el Magisterio reciente. No se extrae de ella una cita para integrar en esta jornada; derechos de reproducción no presumidos."
+      "note": "Fuente oficial de contexto para la ternura y paternidad de José, su silencio y su trabajo. No se aprueba todavía ninguna cita para integrar; derechos de reproducción no presumidos."
+    },
+    {
+      "id": "biblia-pueblo-de-dios-mt-2",
+      "title": "El libro del Pueblo de Dios — Evangelio según san Mateo, capítulo 2",
+      "author": "Traducción argentina (1990)",
+      "organization": "Santa Sede / Libreria Editrice Vaticana",
+      "url": "https://www.vatican.va/archive/ESL0506/_PUC.HTM",
+      "type": "biblical-primary-source",
+      "location": "Mateo 2,13-23",
+      "accessed": "2026-12-31",
+      "copyright_notice": "La edición consultada indica Copyright © Libreria Editrice Vaticana.",
+      "rights_status": "cita_por_evaluar",
+      "note": "Fuente candidata para la huida a Egipto y el regreso; verificar el pasaje concreto y el alcance de reproducción antes de integrar."
+    },
+    {
+      "id": "biblia-pueblo-de-dios-lc-2",
+      "title": "El libro del Pueblo de Dios — Evangelio según san Lucas, capítulo 2",
+      "author": "Traducción argentina (1990)",
+      "organization": "Santa Sede / Libreria Editrice Vaticana",
+      "url": "https://press.vatican.va/archive/ESL0506/_PVK.HTM",
+      "type": "biblical-primary-source",
+      "location": "Lucas 2,7; 2,16; 2,19; 2,51-52",
+      "accessed": "2026-12-31",
+      "copyright_notice": "La edición consultada indica Copyright © Libreria Editrice Vaticana.",
+      "rights_status": "cita_por_evaluar",
+      "note": "Candidata para las escenas de Belén y Nazaret. Lucas 2,19 atribuye expresamente a María el guardar y meditar en el corazón; no atribuir esa acción a José."
+    },
+    {
+      "id": "biblia-pueblo-de-dios-mt-13",
+      "title": "El libro del Pueblo de Dios — Evangelio según san Mateo, capítulo 13",
+      "author": "Traducción argentina (1990)",
+      "organization": "Santa Sede / Libreria Editrice Vaticana",
+      "url": "https://www.vatican.va/archive/ESL0506/_PUN.HTM",
+      "type": "biblical-primary-source",
+      "location": "Mateo 13,55",
+      "accessed": "2026-12-31",
+      "copyright_notice": "La edición consultada indica Copyright © Libreria Editrice Vaticana.",
+      "rights_status": "cita_por_evaluar",
+      "note": "El pasaje identifica a Jesús como hijo del carpintero; no describe directamente una escena laboral de José."
+    },
+    {
+      "id": "redemptoris-custos-san-jose",
+      "title": "Exhortación apostólica Redemptoris custos",
+      "author": "Papa Juan Pablo II",
+      "organization": "Santa Sede",
+      "url": "https://www.vatican.va/content/john-paul-ii/es/apost_exhortations/documents/hf_jp-ii_exh_15081989_redemptoris-custos.html",
+      "type": "official-ecclesial-document",
+      "location": "Introducción; apartados 2, 7 y 22",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Fuente magisterial sobre matrimonio con María, paternidad de José y trabajo en Nazaret. La consulta oficial no concede automáticamente permiso de reproducción."
+    },
+    {
+      "id": "audiencia-francisco-san-jose-trabajador-2022",
+      "title": "Audiencia general: Catequesis sobre san José 7. San José el carpintero",
+      "author": "Papa Francisco",
+      "organization": "Santa Sede",
+      "url": "https://www.vatican.va/content/francesco/es/audiences/2022/documents/20220112-udienza-generale.html",
+      "type": "official-ecclesial-document",
+      "location": "Audiencia general del 12 de enero de 2022",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Desarrolla el oficio de José y precisa el alcance del término tekton. Fuente candidata para el día 7."
+    },
+    {
+      "id": "quemadmodum-deus-1870-aas",
+      "title": "Decreto Quemadmodum Deus (8 de diciembre de 1870)",
+      "author": "Sagrada Congregación de Ritos, por orden del papa Pío IX",
+      "organization": "Acta Sanctae Sedis, vol. VI",
+      "url": "https://www.vatican.va/archive/ass/documents/ASS-06-1870-71-ocr.pdf",
+      "type": "historical-primary-source",
+      "location": "Páginas impresas 193-194; PDF páginas 192-193",
+      "accessed": "2026-12-31",
+      "rights_status": "no_determinado",
+      "note": "Fuente primaria histórica del patrocinio de San José sobre la Iglesia universal. El PDF consultado es una reproducción posterior; no presumir derechos de la edición digital. Por ahora usar para verificación histórica, no reproducir texto."
+    },
+    {
+      "id": "le-voci-san-jose-1961",
+      "title": "Carta apostólica Le voci, sobre el fomento de la devoción a san José",
+      "author": "Papa Juan XXIII",
+      "organization": "Santa Sede",
+      "url": "https://www.vatican.va/content/john-xxiii/es/apost_letters/1961/documents/hf_j-xxiii_apl_19610319_s-giuseppe.html",
+      "type": "official-ecclesial-document",
+      "location": "Apartado «San José en los documentos de los Pontífices del siglo pasado»",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Fuente oficial de contexto histórico que identifica el decreto Quemadmodum Deus y su fecha. No es el documento primario de 1870."
     }
   ]
 }
