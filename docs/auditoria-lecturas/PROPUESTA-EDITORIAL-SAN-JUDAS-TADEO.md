@@ -4,7 +4,7 @@
 Archivo cotejado: `data/san-judas-tadeo.json`  
 SHA del JSON: `26a7a8249ab5b44a70e145420a93a9aa7e5d2c53`  
 Fecha de verificación: 2026-12-31  
-Estado: **propuesta preparada; pendiente de aprobación global del usuario**.
+Estado: **aprobada globalmente por el usuario el 31-12-2026 (9/9 jornadas)**.
 
 ## Criterio histórico y editorial
 
