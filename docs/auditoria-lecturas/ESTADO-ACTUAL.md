@@ -1,3 +1,13 @@
+### Corrección de métricas estructurales — verificación directa de la matriz
+
+Al recalcular los campos reales de las 1.071 filas se detectó que siete novenas aprobadas editorialmente tenían sus temas, títulos e intenciones en el JSON, pero esos tres campos no se habían copiado a la matriz. Se recuperaron directamente de los JSON vigentes para San Ignacio de Loyola, San Juan Bautista, San Juan Bosco, San Martín de Porres, San Pío de Pietrelcina, San Pedro Claver y San Camilo de Lelis. No se modificó ninguno de esos JSON.
+
+- Preparación estructural verificada: 117/1.071 (10,92%).
+- Propuestas aprobadas editorialmente: 108/1.071 (10,08%; doce novenas).
+- Propuesta actual de San Carlo Acutis preparada: 9/9, todavía sin aprobación.
+- Auditoría completa: 0/1.071 (0,00%).
+- Novenas completamente cerradas: 0/119 (0,00%).
+
 ### 2026-12-31 — propuesta integral de San Carlo Acutis preparada
 
 - Se confirmó en el catálogo maestro que San Carlo Acutis es la decimotercera novena, después de San Camilo de Lelis. Archivo `data/san-carlo-acutis.json`, SHA `3fe49fcabb9f13af750fb17ef786b2b86c3bb380`; no se modificó.
