@@ -6909,6 +6909,18 @@
       "accessed": "2026-12-31",
       "rights_status": "cita_por_evaluar",
       "note": "Única edición bíblica autorizada por el usuario para esta auditoría. Las formulaciones de la matriz son paráfrasis originales, no citas literales. La consulta pública no concede por sí sola permiso de reproducción."
+    },
+    {
+      "id": "patrick-confessio-confessio-english",
+      "title": "Confessio — English translation",
+      "author": "Patricius (San Patricio); translation published by the Confessio project",
+      "organization": "St Patrick’s Confessio — Royal Irish Academy / University College Cork",
+      "url": "https://confessio.ie/etexts/confessio_english",
+      "type": "primary-text-digital-edition-translation",
+      "location": "Sections 1–62; sections cited in the audit",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Parallel English translation used only to understand and paraphrase the Latin primary text; no extended translation is reproduced. Rights and translator details require separate review."
     }
   ]
 }
