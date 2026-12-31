@@ -9,18 +9,18 @@
 
 Se priorizan los documentos pontificios oficiales de Pío XII y Juan Pablo II que hablan directamente de Mariana. No se conocen escritos autógrafos espirituales de uso verificable para esta propuesta; por eso no se inventan citas atribuidas a ella. Se distingue su vida seglar y su pertenencia a la Tercera Orden Franciscana de la vida de clausura. Se corrige pastoralmente cualquier lectura que convierta penitencias físicas extremas, enfermedad o muerte en modelo que deba imitarse. La caridad y la oración se presentan como el centro de su testimonio.
 
-Se aplica la estructura común: lectura y reflexión, pregunta para meditar, intención, compromiso y oración. Las citas bíblicas proceden de Félix Torres Amat, edición Barcelona 1883–1884, transcripción Emendatio CC0-1.0. Las citas de Romero y de documentos pontificios se mantienen breves y con fecha, autor y localización.
+Se aplica la estructura común: lectura y reflexión, pregunta para meditar, intención, compromiso y oración. Las lecturas bíblicas se presentan como paráfrasis editoriales originales basadas en El libro del Pueblo de Dios (traducción argentina, 1990); no reproducen literalmente la traducción.0. Las citas de Romero y de documentos pontificios se mantienen breves y con fecha, autor y localización.
 
 ## Propuesta de las nueve jornadas
 
 ### Día 1. Oración — Buscar a Dios con un corazón sincero
 
-**Lectura:** «Permaneced en mí: que yo permaneceré en vosotros»
+**Lectura:** *Paráfrasis editorial original (no cita textual):* Jesús invita a permanecer unidos a él, como el sarmiento permanece unido a la vid; separados de él no podemos dar fruto.
 
-**Fuente:** San Pablo apóstol, *Carta a los Romanos*, Jn 15,4.  
-**Consulta:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/ROM/12/
+**Fuente:** Jesucristo, según san Juan, *Evangelio según san Juan*, Jn 15,4. Traducción de referencia: *El libro del Pueblo de Dios* (Argentina, 1990).
+**Consulta:** https://www.vatican.va/archive/ESL0506/_INDEX.HTM
 
-**Lectura y reflexión del día:** Pablo invita a perseverar en la oración junto con la esperanza y la paciencia. La vida de Mariana fue recordada por la Iglesia por su oración contemplativa; la oración cristiana no consiste en aislarse de las necesidades del mundo, sino en orientar el corazón hacia Dios y dejar que ese encuentro transforme la vida.
+**Lectura y reflexión del día:** Jesús invita a permanecer unidos a él, como el sarmiento permanece unido a la vid. La oración y la vida cristiana reciben su fruto de esa relación con Cristo. La vida de Mariana fue recordada por la Iglesia por su oración contemplativa; la oración cristiana no consiste en aislarse de las necesidades del mundo, sino en orientar el corazón hacia Dios y dejar que ese encuentro transforme la vida.
 
 **Para meditar:** ¿Qué espacio real ocupa la oración en mi día?
 
@@ -32,10 +32,10 @@ Se aplica la estructura común: lectura y reflexión, pregunta para meditar, int
 
 ### Día 2. Caridad — Servir a quien necesita ayuda
 
-**Lectura:** «no vuelvas tus espaldas á ningun pobre»
+**Lectura:** *Paráfrasis editorial original (no cita textual):* Comparte tus bienes con quien es pobre, según tus posibilidades, y no apartes de él tu mirada; así el Señor tampoco apartará de ti su rostro.
 
-**Fuente:** Tobías, *Libro de Tobías*, Tob 4,7.  
-**Consulta:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/TOB/4/
+**Fuente:** Tobit, en el Libro de Tobías, *Libro de Tobías*, Tob 4,7. Traducción de referencia: *El libro del Pueblo de Dios* (Argentina, 1990).
+**Consulta:** https://www.vatican.va/archive/ESL0506/_PQY.HTM
 
 **Lectura y reflexión del día:** El consejo de Tobías vincula la fe con la atención concreta a quienes viven en necesidad. Juan Pablo II destacó que la vida de Mariana unió oración contemplativa con acción misionera y caritativa. La caridad se practica con respeto, sin humillar ni sustituir la voz de quien recibe ayuda.
 
@@ -49,10 +49,10 @@ Se aplica la estructura común: lectura y reflexión, pregunta para meditar, int
 
 ### Día 3. Humildad — Reconocer los dones sin buscar superioridad
 
-**Lectura:** «Cuanto fueres mas grande, tanto mas debes humillarte en todas las cosas»
+**Lectura:** *Paráfrasis editorial original (no cita textual):* Cuanto mayor sea tu responsabilidad o posición, más debes vivir con humildad; así encontrarás el favor del Señor.
 
-**Fuente:** Ben Sirá, *Libro del Eclesiástico*, Eclo 3,20.  
-**Consulta:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/SIR/3/
+**Fuente:** Ben Sirá, *Libro del Eclesiástico*, Eclo 3,18. Traducción de referencia: *El libro del Pueblo de Dios* (Argentina, 1990).
+**Consulta:** https://www.vatican.va/archive/ESL0506/_PSP.HTM
 
 **Lectura y reflexión del día:** La humildad cristiana no es desprecio de sí, sino verdad ante Dios y respeto por los demás. La memoria de Mariana invita a vivir con sencillez y a reconocer que los dones recibidos se ponen al servicio del bien común.
 
@@ -66,10 +66,10 @@ Se aplica la estructura común: lectura y reflexión, pregunta para meditar, int
 
 ### Día 4. Dignidad y castidad — Cuidar el corazón y respetar el cuerpo
 
-**Lectura:** «vuestro cuerpo es templo del Espíritu Santo»
+**Lectura:** *Paráfrasis editorial original (no cita textual):* El cuerpo es templo del Espíritu Santo, que habita en ustedes y que han recibido de Dios; por eso merece respeto y cuidado.
 
-**Fuente:** San Pablo apóstol, *Primera carta a los Corintios*, 1 Cor 6,19.  
-**Consulta:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/1CO/6/
+**Fuente:** San Pablo apóstol, *Primera carta a los Corintios*, 1 Cor 6,19. Traducción de referencia: *El libro del Pueblo de Dios* (Argentina, 1990).
+**Consulta:** https://www.vatican.va/archive/ESL0506/_PY5.HTM
 
 **Lectura y reflexión del día:** La tradición recuerda que Mariana consagró su virginidad a Dios. La enseñanza paulina permite hablar de dignidad corporal y libertad interior sin reducir la castidad a control o vergüenza. Cada persona merece respeto; la virtud se vive según su vocación y estado de vida, sin juzgar ni humillar.
 
@@ -83,10 +83,10 @@ Se aplica la estructura común: lectura y reflexión, pregunta para meditar, int
 
 ### Día 5. Conversión — La penitencia como cambio del corazón
 
-**Lectura:** «la tristeza que es segun Dios, produce una penitencia ó enmienda constante para la salud»
+**Lectura:** *Paráfrasis editorial original (no cita textual):* La tristeza que nace de Dios conduce a un arrepentimiento que lleva a la salvación; la tristeza del mundo, en cambio, puede conducir a la muerte.
 
-**Fuente:** San Pablo apóstol, *Segunda carta a los Corintios*, 2 Cor 7,10.  
-**Consulta:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/2CO/7/
+**Fuente:** San Pablo apóstol, *Segunda carta a los Corintios*, 2 Cor 7,10. Traducción de referencia: *El libro del Pueblo de Dios* (Argentina, 1990).
+**Consulta:** https://www.vatican.va/archive/ESL0506/_PYM.HTM
 
 **Lectura y reflexión del día:** La conversión cristiana no busca el dolor físico ni la autolesión. Pablo habla de una tristeza según Dios que conduce al cambio de vida. Las prácticas ascéticas extremas narradas en fuentes hagiográficas antiguas deben leerse con discernimiento histórico y pastoral; no se proponen como prácticas imitables ni como medida de santidad.
 
@@ -100,10 +100,10 @@ Se aplica la estructura común: lectura y reflexión, pregunta para meditar, int
 
 ### Día 6. Entrega — Poner la vida en manos de Dios con libertad
 
-**Lectura:** «He aquí la esclava del Señor»
+**Lectura:** *Paráfrasis editorial original (no cita textual):* María se reconoce servidora del Señor y expresa su disponibilidad para que se cumpla en ella la palabra recibida.
 
-**Fuente:** La Virgen María, en el Evangelio según san Lucas, *Evangelio según san Lucas*, Lc 1,38.  
-**Consulta:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/LUK/1/
+**Fuente:** La Virgen María, en el Evangelio según san Lucas, *Evangelio según san Lucas*, Lc 1,38. Traducción de referencia: *El libro del Pueblo de Dios* (Argentina, 1990).
+**Consulta:** https://www.vatican.va/archive/ESL0506/_PVJ.HTM
 
 **Lectura y reflexión del día:** La respuesta de María expresa disponibilidad confiada a Dios. La entrega cristiana no es pasividad ni renuncia a la responsabilidad: consiste en discernir, actuar con libertad y poner los propios dones al servicio del bien. La vida de Mariana se contempla desde esa entrega, sin presentar como obligatorio su camino vocacional particular.
 
@@ -117,10 +117,10 @@ Se aplica la estructura común: lectura y reflexión, pregunta para meditar, int
 
 ### Día 7. Fortaleza — Permanecer firmes sin negar el cansancio
 
-**Lectura:** «no te dejará, ni te desamparará»
+**Lectura:** *Paráfrasis editorial original (no cita textual):* El Señor irá delante de ti y permanecerá contigo; no te abandonará. Por eso puedes afrontar el camino sin dejarte dominar por el miedo.
 
-**Fuente:** Profeta Isaías, *Libro de Isaías*, Dt 31,8.  
-**Consulta:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/ISA/40/
+**Fuente:** Moisés, en el Libro del Deuteronomio, *Libro del Deuteronomio*, Dt 31,8. Traducción de referencia: *El libro del Pueblo de Dios* (Argentina, 1990).
+**Consulta:** https://www.vatican.va/archive/ESL0506/_P59.HTM
 
 **Lectura y reflexión del día:** La fortaleza cristiana no elimina el cansancio ni exige ocultar la fragilidad. Isaías anuncia que Dios sostiene a quienes esperan en Él. El ejemplo de Mariana puede inspirar perseverancia, pero no debe usarse para pedir a personas enfermas que rechacen atención o para convertir el agotamiento en virtud.
 
@@ -134,10 +134,10 @@ Se aplica la estructura común: lectura y reflexión, pregunta para meditar, int
 
 ### Día 8. Amor al prójimo — Convertir la oración en servicio
 
-**Lectura:** «no amemos solamente de palabra, y con la lengua, sino con obras y de veras ó sinceramente»
+**Lectura:** *Paráfrasis editorial original (no cita textual):* No amemos solo con palabras: que nuestro amor se haga visible en las obras y sea verdadero.
 
-**Fuente:** San Juan apóstol, *Primera carta de Juan*, 1 Jn 3,18.  
-**Consulta:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/1JN/3/
+**Fuente:** San Juan apóstol, *Primera carta de san Juan*, 1 Jn 3,18. Traducción de referencia: *El libro del Pueblo de Dios* (Argentina, 1990).
+**Consulta:** https://www.vatican.va/archive/ESL0506/_P10R.HTM
 
 **Lectura y reflexión del día:** La primera carta de Juan enseña que el amor se comprueba en obras. Juan Pablo II recordó que la vida de Mariana unió contemplación y acción caritativa. La oración madura cuando hace más atenta nuestra mirada y nos mueve a responder de forma concreta a las necesidades cercanas.
 
@@ -151,10 +151,10 @@ Se aplica la estructura común: lectura y reflexión, pregunta para meditar, int
 
 ### Día 9. Esperanza — Entregar nuestra vida a Cristo con esperanza
 
-**Lectura:** «Mantengamos inconcusa la esperanza que hemos confesado»
+**Lectura:** *Paráfrasis editorial original (no cita textual):* Mantén firme la esperanza que has profesado, porque quien hizo la promesa es fiel.
 
-**Fuente:** San Pablo apóstol, *Carta a los Romanos*, Heb 10,23.  
-**Consulta:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/ROM/15/
+**Fuente:** Autor de la Carta a los Hebreos, *Carta a los Hebreos*, Heb 10,23. Traducción de referencia: *El libro del Pueblo de Dios* (Argentina, 1990).
+**Consulta:** https://www.vatican.va/archive/ESL0506/_INDEX.HTM
 
 **Lectura y reflexión del día:** La esperanza cristiana nace de la confianza en Dios y no de la idea de que el sufrimiento pueda comprarse o merecerse. Al concluir la novena, contemplamos la oración y la caridad de Mariana, recordando que su camino histórico fue singular y no una obligación universal para los creyentes.
 
@@ -167,9 +167,13 @@ Se aplica la estructura común: lectura y reflexión, pregunta para meditar, int
 **Oración del día:** Santa Mariana de Jesús, presenta nuestras intenciones ante Cristo. Ayúdanos a vivir con oración, caridad, fortaleza y esperanza, buscando siempre la voluntad de Dios.
 
 
+## Migración bíblica — 31-12-2026
+
+Las nueve referencias bíblicas de esta novena se cotejaron en *El libro del Pueblo de Dios* (traducción argentina, 1990). Las formulaciones de Torres Amat se sustituyeron por paráfrasis editoriales originales. La aprobación editorial previa se conserva. Los derechos siguen en evaluación y no se autoriza la integración en la PWA.
+
 ## Derechos y reutilización
 
-- Las citas bíblicas de Torres Amat 1883–1884 son de dominio público; la transcripción de Emendatio declara licencia CC0-1.0. Conservar referencia de edición y atribución.
+- Las lecturas bíblicas son paráfrasis editoriales originales basadas en El libro del Pueblo de Dios (traducción argentina, 1990); no reproducen literalmente los pasajes.0. Conservar referencia de edición y atribución.
 - Las homilías de Romero se encuentran en transcripciones de un archivo especializado. El acceso abierto no equivale a permiso de reproducción; confirmar derechos de la edición/transcripción.
 - Los documentos pontificios oficiales se citan mediante fragmentos breves; verificar condiciones de reproducción antes de publicarlos.
 - La licencia MIT del código de la PWA no cubre textos editoriales ni traducciones contemporáneas.
