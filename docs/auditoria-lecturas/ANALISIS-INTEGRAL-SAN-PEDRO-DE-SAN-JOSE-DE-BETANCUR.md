@@ -1,0 +1,112 @@
+# Análisis integral — San Pedro de San José de Betancur
+
+## Identificación
+
+- Novena n.º 35; identificador `san-pedro-de-san-jose-de-betancur`.
+- JSON cotejado: `data/san-pedro-de-san-jose-de-betancur.json`, SHA `84ae0b7e2ec960ee6857491841ebaef86e4ca576`.
+- Nueve jornadas; JSON sin modificaciones.
+- Propuesta aprobada por autorización general para bloques de tres.
+
+## Criterio de fuentes
+
+La Santa Sede confirma que Pedro fue laico terciario franciscano y fundador de la familia betlemita; sus obras de caridad incluyeron la atención a enfermos, huérfanos, pobres, personas sin hogar y jóvenes sin instrucción. La propia fuente oficial menciona que escribió un reglamento y que existen escritos espirituales, pero esta propuesta no atribuye frases a esos escritos sin edición y localización verificables. Se prioriza la Escritura católica de dominio público y la homilía de canonización de Juan Pablo II.
+
+## Evaluación por jornadas
+
+### Día 1: La caridad
+
+- **Referencia:** Mt 25,36.
+- **Autor/fuente:** Jesucristo, Evangelio según san Mateo.
+- **Fragmento:** «Estando desnudo, me cubristeis: enfermo, y me visitasteis»
+- **Verificación:** cotejado en la fuente enlazada.
+- **Pertinencia pastoral:** En el juicio de las naciones, Jesús identifica el servicio al hambriento, al enfermo y al forastero con el servicio que se le presta a Él. La caridad del Hermano Pedro se comprende desde esta enseñanza: no es filantropía para obtener prestigio, sino reconocimiento de la dignidad de quien necesita ayuda.
+- **Observaciones:** La lectura se contextualiza y no se atribuye al santo destinatario.
+
+### Día 2: La humildad
+
+- **Referencia:** Rom 12,8.
+- **Autor/fuente:** San Pablo apóstol, Carta a los Romanos.
+- **Fragmento:** «El que hace obras de misericordia, hágalas con apacibilidad y alegría»
+- **Verificación:** cotejado en la fuente enlazada.
+- **Pertinencia pastoral:** Pablo presenta la misericordia como un servicio que debe realizarse con sencillez y alegría. La humildad no consiste en despreciarse ni en aceptar abusos, sino en no convertir la ayuda en dominio, superioridad o búsqueda de aplausos.
+- **Observaciones:** La lectura se contextualiza y no se atribuye al santo destinatario.
+
+### Día 3: La misericordia
+
+- **Referencia:** Lc 10,33.
+- **Autor/fuente:** Narrador del Evangelio según san Lucas, Evangelio según san Lucas.
+- **Fragmento:** «Movióse á compasión»
+- **Verificación:** cotejado en la fuente enlazada.
+- **Pertinencia pastoral:** El samaritano no se limita a sentir lástima: se acerca, atiende las heridas y organiza la ayuda. La parábola ilumina el servicio del Hermano Pedro y recuerda que la misericordia necesita acciones prudentes, no solo sentimientos.
+- **Observaciones:** La lectura se contextualiza y no se atribuye al santo destinatario.
+
+### Día 4: El servicio a los pobres
+
+- **Referencia:** Flp 2,4.
+- **Autor/fuente:** San Pablo apóstol, Carta a los Filipenses.
+- **Fragmento:** «No mirando cada uno por lo que es suyo propio, sino por lo de los otros»
+- **Verificación:** cotejado en la fuente enlazada.
+- **Pertinencia pastoral:** Pablo invita a superar el egoísmo y a mirar también por el bien de los demás. La atención a los pobres no debe reducirse a dar cosas: requiere escuchar, reconocer derechos, colaborar con iniciativas responsables y evitar que la ayuda humille o cree dependencia.
+- **Observaciones:** La lectura se contextualiza y no se atribuye al santo destinatario.
+
+### Día 5: La oración
+
+- **Referencia:** Rom 12,12.
+- **Autor/fuente:** San Pablo apóstol, Carta a los Romanos.
+- **Fragmento:** «En la oración continuos»
+- **Verificación:** cotejado en la fuente enlazada.
+- **Pertinencia pastoral:** La oración sostiene la vida cristiana y ayuda a discernir cómo servir. En la homilía de canonización, Juan Pablo II destacó la profunda vida de oración del Hermano Pedro y recordó que su contemplación de Belén y de la Cruz alimentó su misericordia. La oración no sustituye la acción ni la responsabilidad.
+- **Observaciones:** La cita bíblica se apoya en Rom 12,12; la referencia a la espiritualidad del santo procede de la homilía de canonización de Juan Pablo II.
+
+### Día 6: La atención a los enfermos
+
+- **Referencia:** Eclo 38,1.
+- **Autor/fuente:** Ben Sirá, Libro del Eclesiástico.
+- **Fragmento:** «Honra al médico por la necesidad»
+- **Verificación:** cotejado en la fuente enlazada.
+- **Pertinencia pastoral:** El libro sapiencial reconoce el valor del médico y de la medicina. La memoria del Hermano Pedro incluye su servicio a enfermos y convalecientes. La atención espiritual acompaña, pero no reemplaza el diagnóstico, el tratamiento ni el trabajo de los profesionales de la salud.
+- **Observaciones:** La lectura se contextualiza y no se atribuye al santo destinatario.
+
+### Día 7: La educación y la infancia
+
+- **Referencia:** Mt 18,5.
+- **Autor/fuente:** Jesucristo, Evangelio según san Mateo.
+- **Fragmento:** «Cualquiera que recibiere á uno de estos niños en mi nombre, á mí me recibe»
+- **Verificación:** cotejado en la fuente enlazada.
+- **Pertinencia pastoral:** Jesús pone en el centro a los pequeños y enseña a recibirlos con dignidad. La labor educativa y de acogida impulsada por el Hermano Pedro recuerda que proteger a niños y jóvenes exige cuidado, formación y entornos seguros; no basta con buenas intenciones.
+- **Observaciones:** La lectura se contextualiza y no se atribuye al santo destinatario.
+
+### Día 8: La perseverancia
+
+- **Referencia:** Gál 6,9.
+- **Autor/fuente:** San Pablo apóstol, Carta a los Gálatas.
+- **Fragmento:** «No nos cansemos, pues, de hacer bien»
+- **Verificación:** cotejado en la fuente enlazada.
+- **Pertinencia pastoral:** Pablo anima a perseverar en el bien, sin convertir la constancia en exigencia de agotamiento. El servicio necesita colaboración, descanso y límites sanos. La obra del Hermano Pedro continuó en una comunidad que compartió responsabilidades, no en el esfuerzo aislado de una sola persona.
+- **Observaciones:** La lectura se contextualiza y no se atribuye al santo destinatario.
+
+### Día 9: Una vida hecha caridad
+
+- **Referencia:** Col 3,23.
+- **Autor/fuente:** San Pablo apóstol, Carta a los Colosenses.
+- **Fragmento:** «Todo cuanto hagáis, hacedlo de corazón, como para el Señor»
+- **Verificación:** cotejado en la fuente enlazada.
+- **Pertinencia pastoral:** Pablo invita a realizar las tareas con rectitud, no para agradar a los hombres. La homilía de canonización presentó al Hermano Pedro como ejemplo de misericordia humilde y de servicio a los más pobres. Su testimonio invita a convertir la fe en una práctica cotidiana, no en una búsqueda de reconocimiento.
+- **Observaciones:** La lectura se contextualiza y no se atribuye al santo destinatario.
+
+
+## Derechos y reutilización
+
+Las citas bíblicas de Torres Amat 1883–1884 proceden de una edición histórica católica cuya transcripción Emendatio declara CC0-1.0. Las transcripciones de homilías de Romero y los documentos pontificios se mantienen en `cita_por_evaluar`: la consulta pública no demuestra por sí sola permiso para reproducirlas en la aplicación.
+
+## Control de duplicados
+
+No se detectaron coincidencias exactas de referencias/fragmentos en el bloque frente a la matriz vigente. La revisión semántica transversal permanece pendiente.
+
+## Estado
+
+- Aprobación editorial: 9/9.
+- Verificación documental: 9/9.
+- Derechos pendientes: 9/9.
+- Integración: 0/9.
+- JSON: sin cambios.
