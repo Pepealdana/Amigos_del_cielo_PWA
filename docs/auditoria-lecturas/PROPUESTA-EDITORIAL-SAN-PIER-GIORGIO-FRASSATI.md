@@ -4,7 +4,7 @@
 Archivo cotejado: `data/san-pier-giorgio-frassati.json`  
 SHA del JSON: `08b0e55b12791935f8da2b8d24136522d371e523`  
 Fecha de verificación documental: 2026-12-31  
-Estado: **propuesta preparada; pendiente de aprobación global del usuario**.
+Estado: **aprobada globalmente por el usuario el 31-12-2026 (9/9 jornadas)**.
 
 ## Criterio editorial y de fuentes
 
@@ -232,3 +232,11 @@ No se atribuyen a Frassati frases bíblicas. Las nueve lecturas proceden de la B
 - JSON de la aplicación sin modificar. Integración en la PWA: 0/9.
 
 **Decisión solicitada:** aprobación editorial global de las nueve jornadas. Esta aprobación no autoriza por sí sola la integración ni sustituye el cierre jurídico transversal.
+
+
+## Registro de decisión editorial
+
+- **Estado:** aprobada globalmente por el usuario el 31-12-2026 (9/9 jornadas).
+- **Alcance:** aprobación editorial; no constituye autorización jurídica ni aprobación de integración en la PWA.
+- **Derechos:** 9/9 continúan en evaluación transversal (`cita_por_evaluar`).
+- **Integración:** 0/9; JSON de aplicación sin modificar.
