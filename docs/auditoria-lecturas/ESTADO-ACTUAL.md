@@ -1,3 +1,14 @@
+### 2026-12-31 — Santa Margarita María de Alacoque completada
+
+- Santa Margarita María de Alacoque (n.º 30): 9/9 jornadas completadas. Se priorizaron dos fragmentos de sus escritos franceses en la edición de 1915, traducidos directamente por nosotros (13 palabras en total), y siete citas bíblicas de LPD 1990. Se sustituyeron las citas Reina-Valera 1909 de la propuesta histórica.
+- Se documentó el fundamento doctrinal de la devoción al Sagrado Corazón mediante `Haurietis Aquas` (Pío XII, 1956) y `Miserentissimus Redemptor` (Pío XI, 1928). La reparación se presenta como respuesta de amor, conversión y servicio, no como autocastigo ni sustituto del sacrificio de Cristo.
+- Las experiencias místicas se distinguen de la Revelación pública; no se presentan las «doce promesas» como dogma o garantía automática. Se evitan lecturas de obediencia ciega y autoanulación.
+- Derechos 9/9 `cita_por_evaluar`; integración 0/9. JSON sin cambios. Se añadieron 12 fuentes al inventario.
+- Conteos recalculados: aprobación editorial 270/1.071 (25,21%; 30/119 novenas); verificación documental 269/1.071 (25,12%); jornadas con propuesta/documentación 270/1.071 (25,21%); derechos pendientes 270; integración pendiente 270.
+- Inventario de fuentes: 308 registros.
+- Siguiente novena del catálogo: **Santo Tomás de Aquino** (n.º 31), `data/santo-tomas-de-aquino.json`. Se priorizarán textos originales latinos y traducciones propias breves; revisar atribuciones y no utilizar la oración popular de estudio sin verificar su autoría.
+- PR #246 permanece abierto, Draft y sin fusionar. Rama `audit/lecturas-diarias-matriz-base` con 292 commits ahead y 0 behind de `main`.
+
 ### 2026-12-31 — Santa Laura Montoya completada
 
 - Santa Laura Montoya (n.º 29): 9/9 jornadas completadas y registradas. Se priorizaron dos fragmentos breves de su Autobiografía (edición Nancy López Peña, Pontificia Universidad Javeriana, 2017; 11 palabras en total) y siete citas bíblicas de LPD 1990. Se reemplazaron las citas Reina-Valera del borrador histórico.
