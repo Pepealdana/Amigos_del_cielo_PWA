@@ -68,7 +68,7 @@ Se aplica la estructura común: lectura y reflexión, pregunta para meditar, int
 
 **Lectura:** «Los derechos del hombre le interesan a la Iglesia»
 
-**Fuente:** San Óscar Arnulfo Romero, *Homilía «La misión de la Iglesia»*, 8 de mayo de 1977, párrafo sobre el diálogo y la disposición a corregir errores.  
+**Fuente:** San Óscar Arnulfo Romero, *Homilía «La misión de la Iglesia»*, 8 de mayo de 1977, sección sobre los derechos fundamentales de la persona.  
 **Consulta:** https://www.romerotrust.org.uk/wp-content/uploads/1977-05-08-La-mision-de-la-Iglesia.pdf
 
 **Lectura y reflexión del día:** Romero sostuvo que la Iglesia no puede desentenderse de quienes sufren, son silenciados o ven amenazada su vida. Esta enseñanza no autoriza partidismos: reclama una defensa coherente de la dignidad de toda persona y una atención pastoral sin exclusiones.
@@ -85,10 +85,10 @@ Se aplica la estructura común: lectura y reflexión, pregunta para meditar, int
 
 **Lectura:** «dispuesto a corregir mis errores»
 
-**Fuente:** San Óscar Arnulfo Romero, *Homilía «La misión de la Iglesia»*, 8 de mayo de 1977, párrafo sobre el diálogo y la disposición a corregir errores.  
+**Fuente:** San Óscar Arnulfo Romero, *Homilía «La misión de la Iglesia»*, 8 de mayo de 1977, sección sobre los derechos fundamentales de la persona.  
 **Consulta:** https://www.romerotrust.org.uk/wp-content/uploads/1977-05-08-La-mision-de-la-Iglesia.pdf
 
-**Lectura y reflexión del día:** Romero afirmó que la Iglesia tiene una responsabilidad moral cuando están en juego los derechos fundamentales y la vida humana. La verdad cristiana requiere datos comprobables, prudencia y coherencia; no permite calumniar ni utilizar el sufrimiento para obtener ventajas.
+**Lectura y reflexión del día:** Romero expresó que estaba abierto al diálogo y dispuesto a corregir sus propios errores. Esta actitud recuerda que la defensa de la verdad exige humildad, escucha y disposición a revisar los propios juicios. No permite calumniar ni utilizar el sufrimiento para obtener ventajas.
 
 **Para meditar:** ¿En qué situación necesito mayor honestidad y cuidado con la información?
 
