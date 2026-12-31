@@ -8,7 +8,7 @@ Estado: **propuesta preparada; pendiente de aprobación global del usuario**.
 
 ## Criterio histórico, editorial y de fuentes
 
-Se recuperaron las nueve propuestas previas del trabajo documental de PR #243 y se cotejaron con la ficha JSON vigente. Se reutiliza la investigación ya hecha, no se repite desde cero. Las nueve lecturas se mantienen en la Biblia católica Félix Torres Amat, edición histórica de 1883–1884, transcrita por Emendatio bajo licencia CC0-1.0. Se verificó la correspondencia de cada fragmento con el capítulo y versículo señalados. La edición sigue la versificación de la Vulgata; se indican equivalencias de numeración hebrea para los dos salmos.
+Se recuperaron las nueve propuestas previas del trabajo documental de PR #243 y se cotejaron con la ficha JSON vigente. Se reutiliza la investigación ya hecha, no se repite desde cero. Las nueve referencias se migraron a El libro del Pueblo de Dios (traducción argentina, 1990). Las lecturas son paráfrasis editoriales originales, no transcripciones literales. Las referencias de los Salmos se ajustaron a la numeración de esta edición y se conserva la equivalencia con la Vulgata.
 
 Las fuentes biográficas se usan para hechos y contexto, siempre mediante paráfrasis propias. Se distingue lo que está documentado de la tradición hagiográfica, especialmente en el relato de la espina. No se reproducen frases de documentos pontificios contemporáneos ni textos modernos de terceros.
 
@@ -207,13 +207,17 @@ La propuesta de lecturas no modifica los campos biográficos actuales. Para alin
 
 Estos textos son propuestas editoriales para los campos biográficos, no cambios ejecutados ni parte de la aprobación de integración en la PWA. La tradición de la espina se mantiene identificada como tal; el episodio de reconciliación se apoya en la narración institucional del Estado de la Ciudad del Vaticano.
 
+## Migración bíblica — 31-12-2026
+
+Las nueve referencias de esta novena se cotejaron en *El libro del Pueblo de Dios* (traducción argentina, 1990). Las formulaciones literales de Torres Amat fueron sustituidas por paráfrasis editoriales originales. Se conserva la aprobación editorial previa; los derechos siguen en evaluación y no se autoriza la integración en la PWA.
+
 ## Control transversal, coherencia y derechos
 
 - Se conservaron los nueve temas, títulos e intenciones de la ficha vigente.
-- Se recuperó la selección bíblica del trabajo anterior y se verificaron nuevamente los nueve capítulos de Torres Amat/Emendatio.
-- Referencias: Sal 33,15 (Vulgata); Rom 12,18; Ef 4,32; 1 Cor 15,58; Jn 16,24; 2 Cor 1,3-4; Is 32,17; Sal 54,23 (Vulgata); Rom 15,13.
+- Se recuperó la selección bíblica del trabajo anterior y se migraron las nueve lecturas a paráfrasis originales basadas en El libro del Pueblo de Dios (traducción argentina, 1990).
+- Referencias: Sal 34,15 (LPD; Sal 33,15 Vulgata); Rom 12,18; Ef 4,32; 1 Cor 15,58; Jn 16,24; 2 Cor 1,3-4; Is 32,17; Sal 55,23 (LPD; Sal 54,23 Vulgata); Rom 15,13.
 - Cotejo literal contra las 171 jornadas previamente documentadas: no se detectaron coincidencias exactas para estas nueve referencias ni duplicados internos. La revisión semántica global de reflexiones continúa abierta.
-- La edición impresa es histórica y Emendatio declara CC0-1.0 para su transcripción. Aun así, por política del proyecto, las nueve filas conservan `estado_derechos = cita_por_evaluar` hasta el cierre transversal.
+- La traducción argentina de 1990 no se considera de libre reproducción por el solo hecho de estar alojada en Vatican.va. Las paráfrasis son originales y las nueve filas conservan `estado_derechos = cita_por_evaluar` hasta el cierre transversal.
 - Las biografías se parafrasean desde fuentes institucionales. No se copian textos contemporáneos ni se confunde la tradición del estigma con un hecho documental.
 - El JSON de la aplicación no se ha modificado. Integración en la PWA: 0/9.
 
