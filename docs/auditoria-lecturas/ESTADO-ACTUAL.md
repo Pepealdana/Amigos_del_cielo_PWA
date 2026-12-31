@@ -1,3 +1,16 @@
+### 2026-12-31 — aprobación de San Judas Tadeo y propuesta de San Pier Giorgio Frassati
+
+- Se registró la aprobación editorial global de San Judas Tadeo: 9/9 jornadas con `revision_editorial = aprobada_por_usuario`. Derechos 9/9 siguen en `cita_por_evaluar`; integración 0/9.
+- Se reconcilió `docs/auditoria-lecturas/matriz-lecturas.csv`: 1.071 filas de jornadas. La aprobación acumulada queda en 162/1.071 (15,13 %; 18/119 novenas). La verificación documental registra 170 filas verificadas y una por verificar; hay 171 jornadas con propuesta/documentación, contando la fila pendiente.
+- Se recuperó la propuesta previa de San Pier Giorgio Frassati del trabajo de PR #243, sin repetir la investigación. Se cotejó su JSON actual y se trasladaron nueve jornadas a la matriz: 9/9 con `verificacion_documental = verificada`, `revision_editorial = por_revisar`, derechos 9/9 `cita_por_evaluar` e integración 0/9.
+- Se crearon `PROPUESTA-EDITORIAL-SAN-PIER-GIORGIO-FRASSATI.md` y `ANALISIS-INTEGRAL-SAN-PIER-GIORGIO-FRASSATI.md`. Se conservaron temas, títulos e intenciones de la ficha vigente.
+- Las nueve lecturas bíblicas se cotejaron con Félix Torres Amat 1883–1884 y la transcripción Emendatio CC0-1.0: Prov 3,5-6; Jn 6,35; 1 Jn 4,12; Prov 16,3; Prov 17,17; Heb 12,14; Flp 4,4; Sal 17,3 (versificación Vulgata; Sal 18,2 en numeración hebrea); Jn 14,4. Se corrigieron enlaces a rutas españolas canónicas y se documentó la diferencia de numeración del salmo.
+- La edición histórica y la transcripción CC0 reducen el riesgo frente a traducciones modernas; el estado de derechos sigue pendiente por política transversal. No se reproducen textos extensos de la homilía de canonización ni de otros documentos contemporáneos. Los datos biográficos se parafrasean y atribuyen a fuentes oficiales.
+- Cotejo literal en la matriz contra las 162 jornadas previas: no se detectaron coincidencias exactas para las nueve referencias de Frassati ni duplicados internos. El control semántico global sigue pendiente.
+- No se modificó `data/san-pier-giorgio-frassati.json`, ningún otro JSON de novena, ni servicios/código de la PWA.
+- Estado de Frassati: propuesta 9/9; aprobación 0/9; derechos 9/9 pendientes; integración 0/9. Siguiente paso: presentar la propuesta y esperar aprobación global.
+- PR #246 permanece abierto, Draft y sin fusionar.
+
 ### 2026-12-31 — aprobación de San Judas Tadeo y avance a San Pier Giorgio Frassati
 
 - Aprobación editorial global de San Judas Tadeo recibida: 9/9 jornadas aprobadas por el usuario.
