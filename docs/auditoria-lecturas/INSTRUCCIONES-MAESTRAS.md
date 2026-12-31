@@ -57,7 +57,7 @@ Si hay discrepancias entre la bitácora y GitHub, prevalecen los archivos, commi
 Para cada cita registrar, cuando corresponda:
 
 - Tipo de fuente, autor, obra y ubicación precisa (capítulo, sección, párrafo, número, página u otra localización estable).
-- Texto literal cotejado con la fuente, sin modernizar ni alterar silenciosamente su redacción.
+- Texto literal cotejado con la fuente, sin modernizar ni alterar silenciosamente su redacción; o paráfrasis editorial original fiel al pasaje, identificada expresamente como tal y nunca presentada como palabras literales del autor.
 - Procedencia breve y comprensible para mostrar debajo de la cita en la aplicación.
 - Edición o traducción exacta, especialmente en textos bíblicos.
 - URL directa y fecha de consulta/verificación.
