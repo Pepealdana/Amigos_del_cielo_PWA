@@ -1,3 +1,28 @@
+### 2026-12-31 — Aprobación del bloque 8 y preparación integral del bloque 9 (novenas 56–58)
+
+- El usuario aprobó el bloque 8 (San Luis Gonzaga, Santa Lucía de Siracusa y Santa Cecilia). Se registró `revision_editorial=aprobada` en sus 27 jornadas. Se mantienen derechos `cita_por_evaluar` e integración `no_integrada`; no se declaró cierre legal ni técnico.
+- Orden del catálogo maestro confirmado: 56 Santa Bárbara (`data/santa-barbara.json`), 57 San Roque (`data/san-roque.json`) y 58 San Pancracio (`data/san-pancracio.json`). Los tres JSON vigentes se cotejaron íntegramente con sus nueve jornadas y con las filas existentes de matriz.
+- Diagnóstico y correcciones factuales:
+  - Santa Bárbara: la existencia histórica no está probada con las fuentes disponibles; se corrigió la biografía para distinguir la tradición hagiográfica del culto documentado desde el siglo VII. Se añadieron la investigación de la Universidad Complutense de Madrid y el testimonio del martirologio de la Santa Sede.
+  - San Roque: no se conocen escritos personales auténticos. Se añadió una nota que distingue sus escritos inexistentes de las vidas hagiográficas redactadas por otros autores, como la Vita de Francesco Diedo (1479) y los Acta breviora (1483). Se priorizaron el estudio histórico de Pierre Bolle y Paolo Ascagni y el informe patrimonial/archivístico del Ministerio de Cultura francés. Los relatos de la vida de Roque se mantienen como tradición, no como hechos plenamente comprobados.
+  - San Pancracio: no se conservan escritos personales conocidos. Se añadió esta precisión y se mantuvo la fuente oficial de la Santa Sede para su memoria martirial, el lugar de sepultura y el desarrollo temprano del culto.
+  - Se corrigió la cita de perfil de San Roque a la redacción de Mateo 25,36 en *El libro del Pueblo de Dios* (1990): «Enfermo, y me visitaron». La formulación anterior no correspondía a esa edición.
+  - Se corrigió la cita de perfil de San Pancracio a Marcos 8,34 según la edición autorizada: «El que quiera venir detrás de mí, que renuncie a sí mismo, que cargue con su cruz y me siga». Se mantiene identificada como texto evangélico, no como palabras del santo.
+  - Se precisó la referencia de perfil de Santa Bárbara: Salmo 27,1, *El libro del Pueblo de Dios* (1990), no cita de la santa.
+- Se prepararon 27 propuestas (nueve por novena), todas paráfrasis editoriales originales basadas exclusivamente en *El libro del Pueblo de Dios* (traducción argentina, 1990). Las propuestas se ajustan a tema, título e intención del JSON. Se evitó presentar relatos hagiográficos como escritos de los santos.
+- Progresión temática:
+  - Santa Bárbara: fe, valentía, prudencia, trabajo, fortaleza, protección, familia, esperanza y entrega.
+  - San Roque: caridad, servicio, compasión, peregrinación, enfermedad, esperanza, comunidad, humildad y entrega.
+  - San Pancracio: fe, valentía, juventud, trabajo, necesidades, familia, generosidad, esperanza y entrega.
+- Las 27 referencias exactas se cotejaron contra las 495 jornadas previas con contenido y entre sí; no se detectaron repeticiones exactas. La revisión semántica global continúa abierta.
+- Validación estructural tras releer GitHub: matriz de 1.071 filas; 27/27 jornadas completas en el bloque 9; nueve por novena; 27 referencias únicas; cero referencias exactas duplicadas frente a las 495 jornadas previas; 554 fichas de fuentes, con IDs únicos; todas las 27 URL de matriz tienen ficha en `fuentes.json`.
+- Estados del bloque 9: 27/27 `verificacion_documental=verificada`, 27/27 `revision_editorial=propuesta_en_revision`, 27/27 derechos `cita_por_evaluar`, 27/27 `integracion_app=no_integrada`.
+- No se integraron lecturas diarias en los JSON de la PWA; los únicos cambios a los JSON fueron las correcciones factuales y de citas de perfil descritas arriba. No se ejecutaron pruebas E2E ni revisión visual porque las nuevas lecturas permanecen en matriz.
+- Commits confirmados: matriz y aprobación editorial del bloque 8 `4094673816fa3aea2531948b5b2368ac574f65b8`; inventario de fuentes `05cc332af9017c72ee382909fe465a0ea5232591`; Santa Bárbara `2058d98269260084820e1f3b9e67f0be9656d234`; San Roque `be427f18ad64613b8abc50310ae7ba785723c536`; San Pancracio `772587fbdcff68f567e6355dede75ebb3b3e6c66`.
+- Avance editorial aprobado por el usuario: 52/119 novenas (43,70 %), equivalente a 468/1.071 jornadas (43,70 %). Este indicador no implica derechos resueltos ni integración.
+- Preparación documental/estructural con contenido en matriz: 522/1.071 jornadas (48,74 %), indicador separado del avance aprobado.
+- Próximo paso: presentar el bloque 9 para aprobación del usuario. No iniciar el bloque 10 hasta recibir aprobación expresa. El siguiente trío de catálogo será San Patricio, San Pedro Apóstol y San Pablo Apóstol.
+
 ### 2026-12-31 — Correcciones factuales y de traducción en perfiles del bloque 8
 
 - San Luis Gonzaga: se ajustó la fecha de muerte en la biografía ampliada a «durante la noche del 20 al 21 de junio de 1591». La entrada de Treccani describe la muerte en esa noche; varias fuentes jesuitas y eclesiales dan el 21 de junio, mientras que un artículo de Vatican State consigna el 20. Se registra la discrepancia sin ocultarla; el 21 de junio continúa siendo su memoria litúrgica.
