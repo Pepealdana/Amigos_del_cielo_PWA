@@ -1421,16 +1421,16 @@
     },
     {
       "id": "vatican-bible-philemon",
-      "title": "El libro del Pueblo de Dios — Filemón",
-      "author": "Traducción argentina (1990)",
+      "title": "El libro del Pueblo de Dios — Primera carta de san Juan, capítulo 4",
+      "author": "Atribución tradicional a san Juan apóstol",
       "organization": "Libreria Editrice Vaticana",
       "url": "https://www.vatican.va/archive/ESL0506/_P10S.HTM",
-      "type": "biblical-primary-source",
-      "location": "Filemón 8-16",
+      "type": "biblical-catholic-translation",
+      "location": "1 Jn 4,7-12",
       "accessed": "2026-12-31",
       "rights_status": "cita_por_evaluar",
       "copyright_notice": "Copyright © Libreria Editrice Vaticana. La consulta en línea no concede por sí sola licencia de reproducción.",
-      "note": "Pasaje cotejado para la propuesta editorial de San Pedro Claver."
+      "note": "Corrección de metadatos: la URL enlaza realmente con 1 Juan 4, no con Filemón. Se normaliza el registro para evitar atribución errónea. Fuente consultada para cotejo bíblico; no concede licencia de reproducción."
     },
     {
       "id": "jesuits-pedro-claver-official",
@@ -5036,6 +5036,45 @@
       "accessed": "2026-12-31",
       "rights_status": "cita_por_evaluar",
       "note": "Documento oficial sobre el milagro atribuido a la intercesión de María Carmen Rendiles."
+    },
+    {
+      "id": "lpd-proverbios-17",
+      "title": "El libro del Pueblo de Dios — Proverbios 17",
+      "author": "Tradición sapiencial bíblica",
+      "organization": "Libreria Editrice Vaticana",
+      "url": "https://www.vatican.va/archive/ESL0506/_PLZ.HTM",
+      "type": "biblical-catholic-translation",
+      "location": "Prov 17,17",
+      "edition": "El libro del Pueblo de Dios (traducción argentina, 1990)",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Fuente de cotejo para la paráfrasis de San Pier Giorgio Frassati, día 5. No se reproduce literalmente la traducción."
+    },
+    {
+      "id": "lpd-1corintios-15",
+      "title": "El libro del Pueblo de Dios — Primera carta a los Corintios 15",
+      "author": "San Pablo apóstol",
+      "organization": "Libreria Editrice Vaticana",
+      "url": "https://www.vatican.va/archive/ESL0506/_PYE.HTM",
+      "type": "biblical-catholic-translation",
+      "location": "1 Cor 15,58",
+      "edition": "El libro del Pueblo de Dios (traducción argentina, 1990)",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Fuente de cotejo para la paráfrasis de Santa Rita de Casia, día 4. No se reproduce literalmente la traducción."
+    },
+    {
+      "id": "lpd-salmo-55",
+      "title": "El libro del Pueblo de Dios — Salmo 55",
+      "author": "Salmista",
+      "organization": "Libreria Editrice Vaticana",
+      "url": "https://www.vatican.va/archive/ESL0506/_PHO.HTM",
+      "type": "biblical-catholic-translation",
+      "location": "Sal 55,23 (Vulgata 54,23)",
+      "edition": "El libro del Pueblo de Dios (traducción argentina, 1990)",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Fuente de cotejo para la paráfrasis de Santa Rita de Casia, día 8. No se reproduce literalmente la traducción."
     }
   ]
 }
