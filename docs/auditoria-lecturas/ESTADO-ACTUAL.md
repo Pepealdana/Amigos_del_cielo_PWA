@@ -8,9 +8,9 @@
 - Trabajo: auditoría de lecturas, citas, reflexiones y preguntas de oración.
 - Alcance: 119 novenas ordinarias, 9 jornadas cada una (1.071 registros).
 - Excluidas del esquema ordinario: Divina Misericordia y Novena de Aguinaldos.
-- Estado editorial: **fase de preparación documental; todavía no se ha iniciado la auditoría de jornadas ni se ha aprobado ninguna cita nueva**.
-- La matriz inicial contiene 1.071 filas, pero sus temas, títulos e intenciones todavía deben cotejarse y transcribirse desde los JSON vigentes. Los campos editoriales de investigación y redacción siguen pendientes.
-- No confundir estructura creada con contenido auditado.
+- Estado editorial: **preparación documental completada; primera novena (San José) en proceso de auditoría**.
+- Las nueve filas de San José ya contienen temas, títulos e intenciones cotejados con su JSON vigente. La investigación y aprobación de citas, reflexiones y preguntas continúa pendiente.
+- Las otras 118 novenas ordinarias conservan pendientes sus cotejos individuales.
 
 ## 2. Ubicación en GitHub
 
@@ -52,15 +52,18 @@ No ordenar alfabéticamente ni reconstruir el orden de memoria. Inventario confi
 - Estado de San José: **cotejo estructural inicial completado; auditoría editorial de citas todavía pendiente**.
 - Días cotejados con el JSON vigente: 1–9. Se transcribieron a la matriz los temas, títulos e intenciones de cada jornada.
 - Commit de matriz confirmado: `0e44bcefb3918bf91cb471d0ba262fb5826c5445`.
-- Hallazgo pendiente: en `data/san-jose.json`, el campo global `metadata.bibleTranslation` declara `Reina-Valera 1909`, mientras que las nueve entradas `days[].bible.translation` declaran `Torres Amat (edición de 1836)`. No se ha modificado el JSON. Debe auditarse y resolverse esta contradicción antes de considerar fiables las referencias bíblicas existentes.
-- Siguiente acción: revisar la coherencia de referencias bíblicas y metadatos de San José; después comenzar la investigación de citas/reflexiones para cada jornada conforme a `INSTRUCCIONES-MAESTRAS.md` y `CONTROL-DE-CALIDAD.md`.
+- Hallazgo registrado: el JSON de San José mezcla una declaración global Reina-Valera 1909 con metadatos diarios Torres Amat (edición de 1836). Ambas traducciones quedan descartadas como fuente para esta auditoría.
+- **Regla bíblica vigente:** utilizar exclusivamente _El libro del Pueblo de Dios_ (traducción argentina, 1990), en la versión indicada por el usuario y consultada en Vatican.va: https://www.vatican.va/archive/ESL0506/_INDEX.HTM?hl=es-CO. Nunca usar Reina-Valera ni Torres Amat. Las citas bíblicas antiguas se reemplazarán durante la auditoría, jornada por jornada, después de cotejar el pasaje en la edición autorizada y evaluar los derechos. No basta con cambiar la etiqueta de traducción.
+- No se ha modificado todavía `data/san-jose.json` para reemplazar citas bíblicas. Esa sustitución se realizará como parte de la auditoría documentada de cada jornada.
+- Siguiente acción: iniciar la revisión de las citas bíblicas de San José y sustituir las que procedan de versiones descartadas por citas cotejadas con _El libro del Pueblo de Dios_; completar fuente, derechos y pertinencia antes de integrarlas.
 - Guardar los cambios en GitHub mediante commits frecuentes en la rama de trabajo. Confirmar cada commit y actualizar esta bitácora.
 - No fusionar PR #246 ni cambios posteriores a `main` sin revisión, validaciones y autorización explícita del usuario.
 
 ## 6. Decisiones y restricciones que deben conservarse
 
 - La cita debe ser auténtica, pertinente y verificable; priorizar fuente primaria/oficial.
-- No usar Reina-Valera ni traducciones bíblicas no católicas.
+- No utilizar Reina-Valera ni Torres Amat. La única edición bíblica autorizada es _El libro del Pueblo de Dios_ (traducción argentina, 1990), consultada en Vatican.va en la URL registrada en las instrucciones maestras.
+- Sustituir las citas antiguas de otras traducciones después de cotejarlas con la edición autorizada; no cambiar únicamente sus metadatos.
 - Registrar edición/traducción, ubicación, procedencia, fecha y URL de verificación.
 - Atribución no equivale a permiso. Evaluar derechos; no asumir dominio público por estar en una web eclesial.
 - Reflexión original y pregunta concreta, específicas de la jornada.
@@ -99,6 +102,17 @@ Mantener las entradas nuevas en orden cronológico inverso. Registrar solo traba
 - Hallazgo para revisar: el JSON tiene una contradicción entre `metadata.bibleTranslation` (Reina-Valera 1909) y `days[].bible.translation` (Torres Amat, edición de 1836). No se modificó el JSON; se debe resolver documentalmente antes de validar sus citas bíblicas.
 - No se ha seleccionado ni aprobado ninguna cita nueva. Las nueve jornadas siguen pendientes de auditoría editorial.
 
+
+
+### 2026-12-31 — fijación de la edición bíblica obligatoria
+
+- Por instrucción expresa del usuario, se fijó como única edición bíblica autorizada _El libro del Pueblo de Dios_ (traducción argentina, 1990), en la versión consultada en Vatican.va: https://www.vatican.va/archive/ESL0506/_INDEX.HTM?hl=es-CO.
+- Se prohibió expresamente usar Reina-Valera y Torres Amat como fuentes para las citas bíblicas de la auditoría.
+- Se documentó que las citas bíblicas existentes de esas traducciones deberán reemplazarse jornada por jornada, cotejando el pasaje en la edición autorizada y evaluando derechos. No basta con cambiar la etiqueta de traducción.
+- Se actualizaron INSTRUCCIONES-MAESTRAS.md, README.md y CONTROL-DE-CALIDAD.md.
+- Commits confirmados: instrucciones maestras `2fac0ddae5c811ede58c394e55fca98b2b19f9eb`; README `371e2e95487180da9cca1c8752983a2607224ec5`; control de calidad `e107267f1dec97e3e9cc768ebc18f82c2a3de42e`.
+- No se modificaron todavía los JSON de contenido ni se reemplazó ninguna cita: esa tarea queda pendiente de la auditoría de cada jornada.
+
 ## 8. Instrucción breve para abrir un chat nuevo
 
 Copiar y pegar el siguiente texto sin modificar:
@@ -118,4 +132,4 @@ Copiar y pegar el siguiente texto sin modificar:
 ---
 
 **Última actualización registrada:** 2026-12-31.  
-**Siguiente paso:** auditar la contradicción de traducción bíblica en San José y continuar con la investigación documental de sus nueve jornadas.
+**Siguiente paso:** auditar y sustituir las citas bíblicas de San José conforme a la edición obligatoria _El libro del Pueblo de Dios_, y continuar con la investigación documental de sus nueve jornadas.
