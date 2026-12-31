@@ -198,6 +198,15 @@ Las fuentes biográficas se usan para hechos y contexto, siempre mediante paráf
 
 ---
 
+## Ajuste de coherencia recomendado para la ficha JSON (no integrado)
+
+La propuesta de lecturas no modifica los campos biográficos actuales. Para alinear los temas con la secuencia narrativa, se recomienda considerar estos textos cuando se autorice una corrección técnica posterior:
+
+- **Día 6 — «El estigma y la cruz» / «Permanecer unidos a Cristo»:** «La tradición agustiniana recuerda que, mientras Rita oraba ante el Crucifijo, una espina de la corona de Cristo le habría causado una herida en la frente. Este relato pertenece a la tradición hagiográfica y expresa su devoción a la Pasión; no debe presentarse como un dato histórico verificable ni como una invitación a buscar el sufrimiento».
+- **Día 7 — «La reconciliación» / «Ser constructores de paz»:** «Según la tradición biográfica recogida por fuentes eclesiales, la reconciliación pública entre las familias enfrentadas fue decisiva para que Rita pudiera ingresar en el monasterio agustino. El episodio muestra que la paz necesita superar rivalidades y abrir caminos concretos de convivencia».
+
+Estos textos son propuestas editoriales para los campos biográficos, no cambios ejecutados ni parte de la aprobación de integración en la PWA. La tradición de la espina se mantiene identificada como tal; el episodio de reconciliación se apoya en la narración institucional del Estado de la Ciudad del Vaticano.
+
 ## Control transversal, coherencia y derechos
 
 - Se conservaron los nueve temas, títulos e intenciones de la ficha vigente.
