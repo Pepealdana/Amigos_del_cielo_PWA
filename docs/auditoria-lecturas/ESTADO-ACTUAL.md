@@ -1,3 +1,16 @@
+### 2026-12-31 — Bloque editorial 3: novenas 38–40
+
+- Se completó el tercer bloque en orden de catálogo: Santo Toribio de Mogrovejo, San Juan Macías y Santa Teresa de Jesús de Los Andes.
+- Se prepararon y documentaron 27 jornadas con lecturas, reflexiones, preguntas, intenciones, compromisos y oraciones.
+- Se aplicó la nueva política bíblica: El libro del Pueblo de Dios (traducción argentina, 1990). Las lecturas bíblicas de este bloque son paráfrasis editoriales originales basadas en referencias cotejadas en Vatican.va; no se copiaron literalmente los pasajes por la situación de derechos.
+- Toribio: se usó la carta de León XIV de 2026 como contexto pastoral, sin atribuirla al santo. Juan Macías: se priorizó la homilía de canonización de Pablo VI y fuentes dominicanas; no se inventan escritos del santo. Teresa de Los Andes: se incorporaron las cartas auténticas 94 y 114, distinguiendo la frase «Solo Dios basta» como expresión que ella retoma de santa Teresa de Ávila.
+- Aprobación editorial: 27/27 por autorización general. Verificación documental: 27/27. Derechos: 27/27 `cita_por_evaluar`. Integración: 0/27. Los tres JSON permanecen sin modificaciones.
+- Se añadieron al inventario las fuentes bíblicas y primarias del bloque.
+- Conteo de propuestas aprobadas y documentadas: 40/119 novenas (360/1.071 jornadas). Sin embargo, cinco novenas anteriores (37 jornadas) siguen con migración bíblica desde Torres Amat pendiente; por ello, el total plenamente alineado con la nueva política es 35/119 novenas, con 84 pendientes o reabiertas por migración. No mezclar este conteo con la sustitución transversal independiente de 63 novenas.
+- Inventario de fuentes: 378 registros.
+- Siguiente bloque en orden de catálogo: San Juan de Dios, San Juan Nepomuceno y San Luis Gonzaga.
+- PR #246 permanece abierto, Draft y sin fusionar.
+
 ### 2026-12-31 — Cambio de traducción bíblica de referencia
 
 - Por decisión editorial del usuario, la traducción bíblica de referencia pasa a ser **El libro del Pueblo de Dios (traducción argentina, 1990)**, de Levoratti y Trusso, consultada en Vatican.va. Se prioriza su lenguaje contemporáneo y su canon católico completo.
