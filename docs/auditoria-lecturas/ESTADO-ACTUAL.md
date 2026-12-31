@@ -1,3 +1,13 @@
+### 2026-12-31 — aprobación de San Judas Tadeo y avance a San Pier Giorgio Frassati
+
+- Aprobación editorial global de San Judas Tadeo recibida: 9/9 jornadas aprobadas por el usuario.
+- Se mantiene el estado de derechos en evaluación: 9/9 con `cita_por_evaluar`; integración en la PWA 0/9. La aprobación editorial no implica autorización de reproducción ni integración.
+- Se mantiene sin cambios el JSON `data/san-judas-tadeo.json`.
+- La siguiente novena del catálogo maestro `data/catalog/santos.json` es San Pier Giorgio Frassati (n.º 19), archivo `data/san-pier-giorgio-frassati.json`.
+- Su JSON contiene nueve jornadas y fuentes oficiales contemporáneas, incluida la homilía de canonización del 7 de septiembre de 2025. Aplicar el criterio de fuentes de menor riesgo: priorizar documentos oficiales solo cuando el uso sea cita breve admisible y claramente atribuido, y considerar obras históricas de dominio público verificable o textos propios; no asumir que la publicación en Vatican.va concede licencia de reproducción.
+- Siguiente paso: recuperar cualquier trabajo editorial histórico de Frassati, cotejarlo con el JSON vigente y elaborar análisis/propuesta integral de nueve días. No integrar contenido en la PWA ni cerrar derechos por esta aprobación.
+- PR #246 continúa abierto, Draft y sin fusionar.
+
 ### 2026-12-31 — aprobación de San Josemaría y propuesta de San Judas Tadeo
 
 - Aprobación editorial de San Josemaría Escrivá registrada: 9/9 filas con `revision_editorial = aprobada_por_usuario`; derechos 9/9 pendientes de cierre transversal; integración 0/9.
