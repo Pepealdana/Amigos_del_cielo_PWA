@@ -1,3 +1,23 @@
+### 2026-12-31 — Aprobación del bloque 7 y preparación integral del bloque 8 (novenas 53–55)
+
+- El usuario aprobó el bloque 7 (Santa Marta de Betania, Santa Teresa de Calcuta y San Francisco Javier). Se registró `revision_editorial=aprobada` en sus 27 jornadas. No se modificó su estado de derechos (`cita_por_evaluar`) ni se declaró integración: siguen 0/27 integradas.
+- Orden del catálogo maestro confirmado para el bloque 8: 53 San Luis Gonzaga (`data/san-luis-gonzaga.json`), 54 Santa Lucía de Siracusa (`data/santa-lucia-de-siracusa.json`) y 55 Santa Cecilia (`data/santa-cecilia.json`). Los tres JSON se leyeron íntegramente y sus temas, títulos e intenciones se cotejaron con las filas de matriz.
+- Diagnóstico documental:
+  - San Luis Gonzaga dejó escritos personales; se priorizó su última carta a su madre, fechada el 10 de junio de 1591. El fragmento está reproducido por el Dicasterio de las Causas de los Santos, pero no se localizó aquí un facsímil ni una edición crítica identificada. Se utiliza solo mediante paráfrasis original; derechos pendientes.
+  - Santa Lucía no dejó escritos personales conocidos en las fuentes consultadas. Se distinguió el culto antiguo y la inscripción de Euskia de los relatos hagiográficos posteriores. Se incorporó como fuente pontificia la carta de Francisco a la Iglesia de Siracusa del 13 de diciembre de 2024.
+  - Santa Cecilia no dejó escritos personales conocidos en las fuentes consultadas. Se distinguió el culto antiguo y la memoria litúrgica de la *Passio* legendario-literaria y del desarrollo tardomedieval de su patronazgo musical. Se priorizó la homilía de san Juan Pablo II del 22 de noviembre de 1984 como interpretación eclesial específica.
+- Se prepararon 27 propuestas (nueve por novena): 24 paráfrasis bíblicas basadas exclusivamente en *El libro del Pueblo de Dios* (traducción argentina, 1990), y tres paráfrasis de fuentes documentales/pontificias. Todas están identificadas expresamente como paráfrasis, no como citas literales.
+- Las 27 referencias se cotejaron con las 468 jornadas previas documentadas y entre sí; no se detectaron duplicados exactos. La revisión semántica global continúa abierta.
+- La matriz conserva 1.071 filas de datos. Las 27 filas del bloque 8 contienen tema, título, intención, enfoque, fuente, ubicación, paráfrasis, procedencia, reflexión, pregunta, compromiso y oración. Estado: 27/27 `verificacion_documental=verificada`, 27/27 `revision_editorial=propuesta_en_revision`, 27/27 derechos `cita_por_evaluar`, 27/27 `integracion_app=no_integrada`.
+- El inventario de fuentes pasó de 521 a 532 registros; IDs únicos. Se añadieron fichas bíblicas y fuentes de la última carta de Luis, la carta de Francisco sobre Lucía, la homilía de Juan Pablo II sobre Cecilia y referencias históricas complementarias.
+- Validación estructural confirmada tras releer GitHub: 1.071 filas; 27/27 propuestas del bloque 8 completas; nueve jornadas por novena; 532 fuentes; cero IDs de fuente duplicados; cero URL vacías en las 27 filas; cero referencias exactas repetidas frente a las 468 jornadas previas.
+- No se modificaron los tres JSON de la PWA ni se integraron lecturas diarias. No se ejecutaron pruebas E2E ni revisión visual porque el contenido del bloque 8 sigue en matriz y no en la aplicación.
+- Commits confirmados: matriz y aprobación del bloque 7 `27b1d967d22ce16dedbc13729b7642d1e3bd04d2`; inventario de fuentes `eac833096bb8960778620cba161b307684e3c22f`.
+- Avance editorial aprobado por el usuario: 49/119 novenas (41,18 %), equivalente a 441/1.071 jornadas (41,18 %). Este indicador no significa que las jornadas tengan derechos despejados o estén integradas.
+- Preparación documental/estructural con contenido en matriz: 495/1.071 jornadas (46,22 %), indicador separado del avance aprobado.
+- Derechos pendientes en el bloque 8: 27/27. Integración en la PWA: 0/27. No declarar cerrada ninguna de las tres novenas hasta resolver derechos, aprobar el contenido final, integrar y validar.
+- Próximo paso: presentar el bloque 8 para aprobación del usuario. No iniciar el bloque 9 hasta recibir aprobación expresa. El siguiente trío de catálogo será 56 Santa Bárbara, 57 San Roque y 58 San Pancracio.
+
 ### 2026-12-31 — Ajuste de fuentes propias y coherencia de criterios del bloque 7
 
 - Se corrigió la asignación de fuentes de San Francisco Javier para cumplir la prioridad de escritos auténticos: cinco jornadas (días 2, 3, 4, 5 y 6) utilizan paráfrasis originales de la carta 59 a sus compañeros residentes en Roma, Cochín, 20 de enero de 1548, con secciones y páginas identificadas. Las otras cuatro jornadas conservan pasajes bíblicos de la edición LPD 1990.
