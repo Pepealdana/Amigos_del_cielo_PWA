@@ -156,7 +156,7 @@ Se aplica la estructura común: lectura y reflexión, pregunta para meditar, int
 **Fuente:** San Pedro apóstol, *Primera carta de Pedro*, 1 Pe 4,10.  
 **Consulta:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/1PE/4/
 
-**Lectura y reflexión del día:** Pablo invita a realizar las tareas con rectitud, no para agradar a los hombres. La homilía de canonización presentó al Hermano Pedro como ejemplo de misericordia humilde y de servicio a los más pobres. Su testimonio invita a convertir la fe en una práctica cotidiana, no en una búsqueda de reconocimiento.
+**Lectura y reflexión del día:** Pedro exhorta a compartir con el prójimo el don recibido, como buenos administradores de la gracia de Dios. La caridad se expresa también al ofrecer capacidades y recursos para el bien común. La homilía de canonización presentó al Hermano Pedro como ejemplo de misericordia humilde y de servicio a los más pobres. Su testimonio invita a convertir la fe en una práctica cotidiana, no en una búsqueda de reconocimiento.
 
 **Para meditar:** ¿Qué compromiso concreto quiero mantener después de esta novena?
 
