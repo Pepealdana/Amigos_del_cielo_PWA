@@ -1048,3 +1048,17 @@ Copiar y pegar el siguiente texto sin modificar:
 **San José:** propuesta editorial aprobada por el usuario 9/9; auditoría editorial completa 0/9 (0,00%), derechos pendientes e integración no realizada.  
 **Preparación estructural:** 18/1.071 (1,68%); 1.053 pendientes.  
 **Siguiente paso:** verificar pasajes propios de los Sermones y fuentes bíblicas no repetidas; después elaborar la propuesta editorial integral de San Antonio de Padua.
+
+
+### 2026-12-31 — Preparación documental del bloque 10 (novenas 59–61)
+
+- Aprobación del usuario del bloque 9 recibida; se inicia el bloque 10 conforme al catálogo maestro: 59 San Patricio, 60 San Pedro Apóstol y 61 San Pablo Apóstol.
+- Se recuperaron las instrucciones maestras, la bitácora, la matriz, el registro de fuentes, el control de calidad, los tres JSON y los catálogos. Los tres JSON se cotejaron con las nueve jornadas y las filas vacías de matriz.
+- Diagnóstico San Patricio: la cita de perfil «Cristo conmigo, Cristo delante de mí…» estaba atribuida erróneamente a Confessio §34. Se corrigió por una paráfrasis original de Confessio §61 y se aclaró que la Lorica/Coraza es una oración de tradición posterior, no una cita autobiográfica verificable del santo.
+- Se investigó y registró Confessio en su texto latino digital, con traducción inglesa paralela. Las nueve propuestas de San Patricio son paráfrasis editoriales originales, no citas literales ni traducciones modernas reproducidas.
+- Se diseñaron nueve jornadas para cada novena (27 en total). San Pedro: llamado, fe, fragilidad, misericordia, servicio pastoral, esperanza, caridad fraterna, testimonio y fidelidad. San Pablo: conversión, fe en Cristo, misión, enseñanza responsable, caridad, fortaleza en la fragilidad, unidad y dignidad, esperanza y perseverancia. San Patricio: gracia, oración, perdón, misión, perseverancia, humildad, testimonio, comunión y entrega.
+- Las 27 jornadas se registraron en la matriz con tema, título, intención, enfoque, referencia, paráfrasis, procedencia, edición, URL, fecha, nivel de fuente, derechos, justificación, reflexión original, pregunta, compromiso en observaciones y estados. Se conservaron revision_editorial=propuesta_en_revision, estado_derechos=cita_por_evaluar e integracion_app=no_integrada.
+- Se añadió al registro de fuentes la Confessio y la ficha de El libro del Pueblo de Dios (traducción argentina, 1990). No se presume que la disponibilidad pública de los textos autorice su reproducción.
+- Pendientes antes de declarar el bloque completo: comparación global de duplicados literales y semánticos contra toda la matriz; cotejo directo de cada referencia bíblica con el capítulo de Vatican.va (la matriz conserva el índice general como localizador, por lo que falta normalizar URLs por libro/capítulo); verificación de que la carta 1 Pedro se presenta con prudencia respecto de la autoría histórica; lectura consecutiva y ajuste final del itinerario; aprobación del usuario y evaluación de derechos.
+- No se integraron las lecturas diarias en los JSON de San Pedro ni San Pablo; el JSON de San Patricio solo recibió la corrección de atribución en el perfil. No se ejecutaron pruebas E2E ni visuales porque el contenido de las jornadas no está integrado en la PWA.
+- PR #246 continúa abierto como Draft y sin fusionar.
