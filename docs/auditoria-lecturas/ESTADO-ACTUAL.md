@@ -1,3 +1,12 @@
+### 2026-12-31 — Bloque editorial 1: novenas 32–34
+
+- Se completó el primer bloque de tres novenas en orden de catálogo: Santos Cosme y Damián, San Juan Diego y San José Sánchez del Río.
+- Se prepararon 27 jornadas, con sus lecturas, reflexiones, preguntas, intenciones, compromisos y oraciones; se cotejaron las citas y se documentaron las fuentes.
+- Se respetaron las particularidades: no se atribuyen escritos autógrafos a Cosme y Damián ni a Juan Diego; en José Sánchez del Río se utiliza un fragmento breve de una carta transmitida por el libreto oficial, sin glorificar el martirio ni la violencia.
+- Aprobación editorial: 27/27 bajo autorización general del usuario. Verificación documental: 27/27. Derechos: 27/27 `cita_por_evaluar`. Integración: 0/27. Los tres JSON permanecen sin modificaciones.
+- Se añadieron fuentes bíblicas católicas y documentos oficiales al inventario. No se resolvieron permisos de reproducción; la disponibilidad pública no equivale a licencia.
+- PR #246 permanece abierto, Draft y sin fusionar.
+
 ### 2026-12-31 — Cierre documental de San Cayetano
 
 - Se cerró la verificación pendiente de la jornada 5. La carta oficial de Juan Pablo II en español reproduce la traducción «Las almas se purifican no por el fervor del afecto, sino por el fervor del efecto» y enlaza la nota [1] a la fuente original. El Dicasterio de las Causas de los Santos reproduce el italiano y cita *Lettere di S. Gaetano da Thiene*, ed. Francesco Andreu, Città del Vaticano, 1954, p. 31.
