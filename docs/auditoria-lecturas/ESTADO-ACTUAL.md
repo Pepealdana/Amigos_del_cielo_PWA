@@ -1,3 +1,19 @@
+### 2026-12-31 — propuesta integral de San Francisco de Asís preparada
+
+- Se confirmó en el catálogo maestro que San Francisco de Asís es la quinta novena del recorrido de `santos.json`, después de San Benito Abad.
+- Se leyó `data/san-francisco-de-asis.json` (SHA `ca99e8d12510e72fc2026a10c9d74d0f6ae5aa6a`) y se cotejaron sus nueve jornadas. El JSON de aplicación permanece sin cambios.
+- Se preparó propuesta integral con nueve citas diferenciadas, priorizando escritos propios: Oración ante el Crucifijo (con reserva de atribución/transmisión); *Testamento* §§1–3 y §23; *Regla bulada* I,1; *Admoniciones* XXVII §3, XXIV y VI §§1–2; *Cántico del Hermano Sol* §§3–4; *Alabanzas del Dios Altísimo*, forma A, §4.
+- Se consultaron las transcripciones del corpus en Directorio Franciscano, notas de CapDox, la edición crítica de Kajetan Esser, un comentario de Esser sobre Admoniciones XXIII–XXVI, la audiencia de Benedicto XVI del 27 de enero de 2010 y una síntesis histórica de la Universidad de Turín.
+- Se documentaron cautelas: la oración ante el Crucifijo es una atribución de tradición manuscrita y no se afirma que la escena de San Damián sea registro contemporáneo; la *Admonición* XXIV tiene variantes de transmisión; el Cántico es vernáculo umbro y la traducción española consultada no identifica traductor/edición; la *Verdadera y perfecta alegría* no se usa como si fuera escrito autobiográfico directo, pues se transmite como relato atribuido a fray Leonardo.
+- La matriz tiene nueve filas para San Francisco, días 1–9, con tema/título/intención del JSON, enfoque, cita, obra, ubicación, procedencia, reflexión, pregunta, contexto y controles. Las nueve tienen `verificacion_documental = verificada`, `revision_editorial = por_revisar`, `estado_derechos = cita_por_evaluar`, `integracion_app = no_integrada`.
+- No se detectaron coincidencias literales de las nueve citas/ubicaciones con las 36 jornadas estructuradas anteriores. El control semántico global contra las otras 83 novenas sigue pendiente.
+- Se añadieron seis fuentes a `fuentes.json`, que pasa a 50 IDs únicos. La propuesta está en `docs/auditoria-lecturas/PROPUESTA-EDITORIAL-SAN-FRANCISCO-DE-ASIS.md`; el análisis en `docs/auditoria-lecturas/ANALISIS-INTEGRAL-SAN-FRANCISCO-DE-ASIS.md`.
+- Derechos: las transcripciones, ediciones y traducciones modernas requieren evaluación. Las nueve filas permanecen `cita_por_evaluar`; no integrar ni publicar hasta resolver permisos, excepciones, atribución y compatibilidad con CC BY-NC-SA 4.0 del proyecto.
+- San Benito Abad: aprobación editorial registrada en nueve filas; derechos siguen pendientes e integración no realizada.
+- Avance verificado tras este cotejo: preparación estructural 54/1.071 (5,04%); propuestas aprobadas editorialmente 36/1.071 (3,36%; San José, San Antonio, San Agustín y San Benito); auditoría completa 0/1.071 (0,00%); novenas completamente cerradas 0/119 (0,00%). San Francisco: propuesta 9/9, aprobación 0/9, derechos pendientes 9/9, integración 0/9.
+- PR #246 se mantiene abierto, draft y sin fusionar. Rama `audit/lecturas-diarias-matriz-base`, base `main`.
+- Siguiente paso: presentar la propuesta completa de San Francisco de Asís y esperar una sola aprobación global. No iniciar la sexta novena hasta recibirla.
+
 ### 2026-12-31 — San Benito aprobado; inicio de San Francisco de Asís
 
 - El usuario aprobó integralmente las nueve jornadas de San Benito Abad. Las nueve filas de la matriz quedan `revision_editorial = aprobada_por_usuario`; derechos `cita_por_evaluar` e integración `no_integrada`.
