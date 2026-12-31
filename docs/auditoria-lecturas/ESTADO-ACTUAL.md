@@ -1,3 +1,22 @@
+### 2026-12-31 — propuesta integral de San Antonio de Padua preparada
+
+- Se confirmó en el catálogo `data/catalog/santos.json` que San Antonio es la segunda novena publicada; archivo de contenido `data/san-antonio-de-padua.json`.
+- Se releyeron las nueve jornadas del JSON vigente y se confirmó su SHA `680512b75bb0803d3cc3142409f116e9aa314e53`. No se modificó el JSON.
+- Se verificó que San Antonio dejó escritos auténticos: los `Sermones dominicales y festivos`, en latín medieval. Se consultaron la Basílica Pontificia de San Antonio y el Centro Studi Antoniani.
+- Se localizó y cotejó el texto latino `Anima fidei, caritas, quae ipsam vivificat, qua amissa fides moritur` en `Dominica X post Pentecosten`, §6, PDF p. 4. Se preparó una traducción española propia de trabajo. Benedicto XVI remite al paralelo en `Sermones Dominicales et Festivi II`, Messaggero, Padua 1979, p. 37.
+- Se consultó la audiencia de Benedicto XVI del 10-02-2010 como fuente secundaria oficial para la enseñanza antoniana sobre oración, predicación, caridad y pobreza.
+- Se verificaron las nueve referencias bíblicas propuestas en la única edición autorizada: `El libro del Pueblo de Dios` (traducción argentina, 1990): Dt 4,29-31; 2 Tim 3,14-17; Mc 1,17-18; Prov 3,5-6; Rom 10,14-15; 2 Tim 2,2; 1 Tes 5,17-18; 1 Jn 3,17-18; 2 Tes 3,13. No se transcriben aquí los versículos completos; la propuesta distingue paráfrasis editorial de cita literal.
+- La biografía oficial de la Basílica corrige un dato del JSON: Antonio llegó a Marruecos, enfermó gravemente y el barco de regreso fue llevado a Sicilia por vientos contrarios. La propuesta evita afirmar que el episodio prueba una intervención sobrenatural específica.
+- Se completó la propuesta de nueve jornadas con progresión espiritual, fuentes, reflexiones, preguntas, intenciones, oraciones y acciones: `docs/auditoria-lecturas/PROPUESTA-EDITORIAL-SAN-ANTONIO-DE-PADUA.md`.
+- Se completaron las nueve filas de San Antonio en la matriz con enfoques, fuentes, ubicaciones, paráfrasis claramente identificadas, reflexiones, preguntas, control de repetición y estados. Las nueve quedan como propuesta pendiente de aprobación; derechos `cita_por_evaluar`; integración `no_integrada`.
+- Se amplió `fuentes.json` con las nueve referencias bíblicas, los sermones primarios consultados, la audiencia pontificia y la biografía oficial.
+- Control de repeticiones: las nueve referencias son distintas entre sí; la búsqueda de código no devolvió coincidencias exactas en los resultados consultados. No se declara ausencia global de duplicados porque las otras 118 novenas aún no tienen todas sus citas y reflexiones registradas en la matriz.
+- Derechos: traducción bíblica pendientes; edición/transcripción digital de los Sermones pendiente; traducción española propia pendiente de revisión filológica. Ningún texto se integra ni se declara libre o autorizado.
+- No se ha modificado `data/san-antonio-de-padua.json`, no se ha integrado contenido en la PWA y no se ha iniciado la tercera novena. Se espera una sola aprobación global del usuario.
+- PR #246 permanece abierto, draft y sin fusionar.
+
+**Estado de avance al cierre:** preparación estructural 18/1.071 (1,68%); auditoría editorial completamente aprobada 0/1.071 (0,00%); novenas completamente cerradas 0/119 (0,00%). San Antonio: estructura cotejada 9/9; propuesta presentada 9/9; jornadas aprobadas 0/9; derechos pendientes 9/9; integración 0/9.
+
 ### Acuerdo operativo actualizado — 2026-12-31
 
 - El usuario solicitó un flujo más dinámico: trabajar una novena completa por ciclo y presentar en una sola entrega el resultado final de las citas de sus nueve días.
