@@ -1,3 +1,14 @@
+### 2026-12-31 — preparación estructural y propuesta integral de San Cayetano
+
+- Se cotejaron los nueve temas, títulos e intenciones con `data/san-cayetano.json` y se completaron esos campos en las nueve filas de la matriz.
+- Preparación estructural verificada: 126/1.071 (11.76%).
+- Propuestas aprobadas editorialmente: 117/1.071 (10.92%; 13 novenas).
+- Auditoría completa: 0/1.071 (0,00%). Novenas completamente cerradas: 0/119 (0,00%).
+- San Cayetano: propuesta 9/9, aprobación 0/9, derechos pendientes 9/9, integración 0/9.
+- La jornada 5 incluye una cita epistolar respaldada por el Dicasterio de las Causas de los Santos y atribuida a *Lettere di San Gaetano da Thiene* (1954), p.31; se ha dejado explícito que no se pudo cotejar directamente la página impresa.
+- El enlace bíblico de Efesios 4 fue corregido al capítulo exacto de *El libro del Pueblo de Dios*: `https://www.vatican.va/archive/ESL0506/_PZ2.HTM`.
+- PR #246 continúa abierto, draft y sin fusionar. No fusionar sin autorización expresa.
+
 ### 2026-12-31 — propuesta integral de San Cayetano de Thiene preparada
 
 - Confirmado en catálogo maestro: San Cayetano es la novena n.º 14, después de San Carlo Acutis. Archivo `data/san-cayetano.json`, SHA `2c9520aa51f28cab3f7b691093f4d6f3838452b9`; JSON sin modificar.
