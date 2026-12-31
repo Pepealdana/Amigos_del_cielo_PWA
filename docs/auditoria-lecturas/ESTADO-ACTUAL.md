@@ -1,3 +1,12 @@
+### 2026-12-31 — aprobación editorial de San Martín de Porres e inicio de la siguiente novena
+
+- El usuario aprobó integralmente las nueve jornadas de San Martín de Porres. Las nueve filas quedan `revision_editorial = aprobada_por_usuario`; derechos `cita_por_evaluar`; integración `no_integrada`.
+- La siguiente novena en el orden del catálogo maestro `data/catalog/santos.json` es San Pío de Pietrelcina (`san-pio-de-pietrelcina`), archivo `data/san-pio-de-pietrelcina.json`.
+- Avance: preparación estructural 90/1.071 (8,40%); propuestas aprobadas editorialmente 81/1.071 (7,56%; nueve novenas); auditoría completa 0/1.071 (0,00%); novenas completamente cerradas 0/119 (0,00%).
+- San Martín de Porres: propuesta 9/9, aprobación 9/9, derechos pendientes 9/9, integración 0/9.
+- Los derechos pendientes no se resuelven por aprobación editorial. No integrar ni publicar hasta resolverlos.
+- PR #246 permanece abierto, draft y sin fusionar. No fusionar sin autorización expresa.
+
 ### 2026-12-31 — propuesta integral de San Martín de Porres preparada
 
 - Se confirmó en el catálogo maestro que San Martín de Porres es la novena novena, después de San Juan Bosco. Archivo `data/san-martin-de-porres.json`, SHA `8400c86164f53fea58e1ab8d15b3314a78516c1d`; no se modificó.
