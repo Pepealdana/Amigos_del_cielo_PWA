@@ -57,7 +57,7 @@ Las nueve referencias se cotejaron en El libro del Pueblo de Dios (traducción a
 - No se utilizan traducciones bíblicas contemporáneas ni fragmentos extensos de documentos pontificios recientes.
 - El riesgo se reduce considerablemente frente a traducciones modernas, pero el cierre jurídico de cada cita se mantiene pendiente por la política transversal del proyecto.
 
-Fuente de edición/licencia: https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/
+Fuente de cotejo: El libro del Pueblo de Dios (traducción argentina, 1990), https://www.vatican.va/archive/ESL0506/_INDEX.HTM. La consulta no concede licencia de reproducción.
 
 ## 5. Cotejo transversal y duplicados
 
