@@ -1,3 +1,16 @@
+### 2026-12-31 — propuesta integral de Santa Rosa de Lima preparada
+
+- Se recuperó el trabajo documental previo de nueve jornadas desde PR #243 y el registro histórico `docs/registro-cotejo-novenas-v2.csv`; no se repitió la investigación ya hecha.
+- Se cotejó nuevamente el JSON vigente `data/santa-rosa-de-lima.json` (SHA `d95dfb98a3731304033ae0e5941c062e13d2a22d`) y se conservaron temas, títulos e intenciones.
+- Se reemplazaron las ocho citas bíblicas que estaban en Reina-Valera 1909 por fragmentos breves de `El libro del Pueblo de Dios` (traducción argentina, 1990): Sal 27,8; Sal 16,11; Mc 1,35; Col 3,23; Mt 25,40; 2 Cor 12,9; Hch 1,8; 1 Cor 13,13.
+- La jornada 7 usa el fragmento «Vuela para Dios», de la tercera merced del manuscrito autógrafo `Mercedes o heridas del alma`. Se verificó la reproducción facsimilar y la transcripción normalizada en Carlos Castillo Mattasoglio, «Rosa de Lima, enraizamiento y misticismo», *Pastores*, año 17, n.º 32 (2017), p. 69, nota 75; la nota remite a Báez Rivera, p. 127. Se deja constancia de la normalización de «Buela» a «Vuela».
+- Se prepararon `PROPUESTA-EDITORIAL-SANTA-ROSA-DE-LIMA.md` y `ANALISIS-INTEGRAL-SANTA-ROSA-DE-LIMA.md`, y se registraron nueve fuentes nuevas en `fuentes.json` (224 entradas en total).
+- La matriz conserva 1.071 filas y 29 columnas. Santa Rosa: 9/9 verificadas documentalmente, 0/9 aprobadas (pendientes de revisión del usuario), derechos 9/9 `cita_por_evaluar`, integración 0/9. El JSON de la aplicación permanece sin modificar.
+- Cotejo literal de las ocho referencias bíblicas contra la matriz vigente: sin coincidencias exactas. No se detectaron duplicados literales exactos de los fragmentos; la revisión semántica global de reflexiones sigue pendiente.
+- Conteos globales verificados: 188/1.071 jornadas con verificación documental; 189/1.071 con propuesta/documentación; aprobación editorial 180/1.071 (16,81%; 20/119 novenas); derechos pendientes 189; integración 0.
+- La siguiente novena del catálogo, después de Santa Rosa, es Santa Teresa de Ávila. No iniciar su auditoría hasta recibir decisión del usuario sobre Santa Rosa.
+- PR #246 sigue abierto, Draft y sin fusionar. La rama está 239 commits ahead y 0 behind de `main`. No fusionar sin autorización explícita.
+
 ### 2026-12-31 — aprobación editorial de Santa Rita de Casia y avance a Santa Rosa de Lima
 
 - Aprobación editorial global de Santa Rita de Casia recibida: 9/9 jornadas con `revision_editorial = aprobada_por_usuario`.
