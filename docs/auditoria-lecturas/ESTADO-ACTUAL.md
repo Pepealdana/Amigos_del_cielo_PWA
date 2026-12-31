@@ -1,3 +1,16 @@
+### 2026-12-31 — Bloque editorial 5: novenas 44–46
+
+- Se completó el quinto bloque en orden de catálogo: San Juan Pablo II, San Maximiliano María Kolbe y Santa Mónica.
+- Se documentaron 27 jornadas con paráfrasis bíblicas originales basadas en El libro del Pueblo de Dios (traducción argentina, 1990), reflexión, pregunta para meditar, intención, compromiso y oración.
+- Juan Pablo II: se priorizaron documentos auténticos de su pontificado, resumidos sin transcripción literal. Kolbe: se usaron cartas auténticas del archivo de Niepokalanów, documentos pontificios y fuentes históricas; no se atribuyeron frases dudosas como autógrafas. Mónica: se distinguió el relato de san Agustín en las Confesiones de palabras propias de Mónica; no se prometen conversiones ni se culpabiliza a las familias.
+- Las 27 referencias bíblicas se cotejaron en capítulos específicos de Vatican.va y no presentan duplicados exactos en la matriz.
+- Aprobación editorial: 27/27 por autorización general. Verificación documental: 27/27. Derechos: 27/27 `cita_por_evaluar`. Integración: 0/27. Los tres JSON permanecen sin modificaciones.
+- Se añadieron las fuentes bíblicas y primarias/pontificias del bloque al inventario.
+- Avance acumulado: 46/119 novenas aprobadas y documentadas (414/1.071 jornadas). Quedan 73 novenas por completar.
+- Inventario de fuentes: 462 registros.
+- Siguiente bloque en orden de catálogo: Santa Bernardita Soubirous, Santa Clara de Asís y San Chárbel Makhlouf.
+- PR #246 permanece abierto, Draft y sin fusionar. Rama de auditoría: 426 commits ahead, 0 behind de main.
+
 ### 2026-12-31 — Bloque editorial 4: novenas 41–43
 
 - Se completó el cuarto bloque en orden de catálogo: San Alberto Hurtado, San José Gabriel del Rosario Brochero y Santa Carmen Rendiles Martínez.
@@ -8,7 +21,7 @@
 - Aprobación editorial: 27/27 por autorización general. Verificación documental: 27/27. Derechos: 27/27 `cita_por_evaluar`. Integración: 0/27. Los tres JSON permanecen sin modificaciones.
 - Se registraron 12 fuentes biográficas y pontificias nuevas. Las 27 referencias bíblicas se compararon con la matriz y no presentan duplicados exactos.
 - Avance acumulado: 43/119 novenas aprobadas y documentadas (387/1.071 jornadas). Quedan 76 novenas por completar.
-- Inventario de fuentes: 410 registros.
+- Inventario de fuentes: 462 registros.
 - Siguiente bloque en orden de catálogo, tras Santa Carmen Rendiles Martínez: San Juan Pablo II, San Maximiliano María Kolbe y Santa Mónica.
 - PR #246 permanece abierto, Draft y sin fusionar.
 
@@ -22,7 +35,7 @@
 - Se actualizaron las cinco propuestas y los cinco análisis integrales. La auditoría final confirmó 37/37 filas con edición *El libro del Pueblo de Dios* (1990), paráfrasis original, tipo de fuente bíblica, referencia y enlace específico de capítulo; se corrigieron ocho enlaces que apuntaban solo al índice y se normalizaron metadatos heredados de Torres Amat.
 - La matriz conserva la aprobación editorial previa 37/37, la verificación 37/37, derechos 37/37 `cita_por_evaluar` e integración 0/37 `no_integrada`. No se modificó ningún JSON.
 - Tras esta migración, las 43 novenas aprobadas y documentadas quedan alineadas con la traducción bíblica de referencia. Quedan 76 novenas por completar de las 119 estándar.
-- Inventario de fuentes: 410 registros.
+- Inventario de fuentes: 462 registros.
 
 ### 2026-12-31 — Bloque editorial 3: novenas 38–40
 
