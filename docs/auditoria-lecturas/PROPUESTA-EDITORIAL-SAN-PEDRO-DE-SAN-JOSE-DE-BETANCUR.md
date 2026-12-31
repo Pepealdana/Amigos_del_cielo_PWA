@@ -83,9 +83,9 @@ Se aplica la estructura común: lectura y reflexión, pregunta para meditar, int
 
 ### Día 5. La oración — Encontrar en Dios la fuerza para servir
 
-**Lectura:** «En la oración continuos»
+**Lectura:** «ora en secreto á tu Padre»
 
-**Fuente:** San Pablo apóstol, *Carta a los Romanos*, Rom 12,12.  
+**Fuente:** San Pablo apóstol, *Carta a los Romanos*, Mt 6,6.  
 **Consulta:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/ROM/12/
 
 **Lectura y reflexión del día:** La oración sostiene la vida cristiana y ayuda a discernir cómo servir. En la homilía de canonización, Juan Pablo II destacó la profunda vida de oración del Hermano Pedro y recordó que su contemplación de Belén y de la Cruz alimentó su misericordia. La oración no sustituye la acción ni la responsabilidad.
@@ -117,9 +117,9 @@ Se aplica la estructura común: lectura y reflexión, pregunta para meditar, int
 
 ### Día 7. La educación y la infancia — Proteger y acompañar a los más pequeños
 
-**Lectura:** «Cualquiera que recibiere á uno de estos niños en mi nombre, á mí me recibe»
+**Lectura:** «Ejercitad la hospitalidad los unos con los otros sin murmuraciones»
 
-**Fuente:** Jesucristo, *Evangelio según san Mateo*, Mt 18,5.  
+**Fuente:** Jesucristo, *Evangelio según san Mateo*, 1 Pe 4,9.  
 **Consulta:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/MAT/18/
 
 **Lectura y reflexión del día:** Jesús pone en el centro a los pequeños y enseña a recibirlos con dignidad. La labor educativa y de acogida impulsada por el Hermano Pedro recuerda que proteger a niños y jóvenes exige cuidado, formación y entornos seguros; no basta con buenas intenciones.
@@ -151,9 +151,9 @@ Se aplica la estructura común: lectura y reflexión, pregunta para meditar, int
 
 ### Día 9. Una vida hecha caridad — Hacer de la fe un servicio cotidiano
 
-**Lectura:** «Todo cuanto hagáis, hacedlo de corazón, como para el Señor»
+**Lectura:** «Todas vuestras cosas háganse con caridad»
 
-**Fuente:** San Pablo apóstol, *Carta a los Colosenses*, Col 3,23.  
+**Fuente:** San Pablo apóstol, *Carta a los Colosenses*, 1 Cor 16,14.  
 **Consulta:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/COL/3/
 
 **Lectura y reflexión del día:** Pablo invita a realizar las tareas con rectitud, no para agradar a los hombres. La homilía de canonización presentó al Hermano Pedro como ejemplo de misericordia humilde y de servicio a los más pobres. Su testimonio invita a convertir la fe en una práctica cotidiana, no en una búsqueda de reconocimiento.
