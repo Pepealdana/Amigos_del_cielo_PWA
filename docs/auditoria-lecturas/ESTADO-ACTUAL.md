@@ -1,3 +1,12 @@
+### 2026-12-31 — cotejo literal final de San Josemaría
+
+- Se cotejaron directamente los puntos de escriva.org usados en las nueve jornadas. En el día 3 se restituyó la expresión «—sustancia—» para reproducir íntegramente el fragmento del n.º 98 de *Es Cristo que pasa*.
+- En el día 5 se corrigió la atribución: «orar es hablar con Dios» aparece en *Camino* 91 como frase que otra persona escribió a Josemaría. Se sustituyó por su respuesta propia: «En dos palabras: conocerle y conocerte: “¡tratarse!”».
+- Se sincronizaron la propuesta, el análisis, la matriz y la nota de la fuente. No se modificó el JSON de la aplicación.
+- San Josemaría continúa con propuesta 9/9, aprobación 0/9, derechos pendientes 9/9 e integración 0/9. Próximo paso: presentar la propuesta integral y esperar aprobación del usuario.
+- San José Gregorio Hernández conserva aprobación editorial 9/9, derechos pendientes 9/9 e integración 0/9.
+- PR #246 sigue abierto, draft y sin fusionar.
+
 ### 2026-12-31 — reconciliación de matriz y continuidad tras San José Gregorio Hernández
 
 - Se confirmó la aprobación editorial global de San José Gregorio Hernández: nueve jornadas con `revision_editorial = aprobada_por_usuario`; los derechos permanecen `cita_por_evaluar` y la integración `no_integrada`.
