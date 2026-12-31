@@ -12,7 +12,7 @@ Se recuperó la propuesta de nueve jornadas ya elaborada en el trabajo documenta
 
 No se atribuyen a Frassati frases bíblicas. Las nueve referencias se cotejaron en El libro del Pueblo de Dios (traducción argentina, 1990). Las lecturas son paráfrasis editoriales originales; no se reproducen literalmente los pasajes de esa traducción. Los datos biográficos se parafrasean desde fuentes oficiales y se atribuyen.
 
-**Precisión de numeración:** la edición Torres Amat sigue la versificación de la Vulgata. Por eso la referencia del día 8 se presenta como Sal 17,3 (Vulgata), equivalente a Sal 18,2 en la numeración hebrea habitual.
+**Precisión de numeración:** la referencia del día 8 se registra como Sal 18,3 en la numeración de *El libro del Pueblo de Dios*, equivalente a Sal 17,3 en la numeración de la Vulgata.
 
 ## Fuentes principales
 
