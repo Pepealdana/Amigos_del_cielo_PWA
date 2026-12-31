@@ -224,4 +224,4 @@ Copiar y pegar el siguiente texto sin modificar:
 **Novenas completas:** 0/119 (0,00%); 119 pendientes.  
 **San José:** propuesta editorial aprobada por el usuario 9/9; auditoría editorial completa 0/9 (0,00%), derechos pendientes e integración no realizada.  
 **Preparación estructural:** 18/1.071 (1,68%); 1.053 pendientes.  
-**Siguiente paso:** auditoría integral de San Antonio de Padua, siguiendo el orden maestro.
+**Siguiente paso:** completar la propuesta editorial integral de San Antonio de Padua y presentarla para aprobación.
