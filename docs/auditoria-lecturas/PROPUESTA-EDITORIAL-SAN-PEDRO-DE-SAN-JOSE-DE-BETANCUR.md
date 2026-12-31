@@ -35,7 +35,7 @@ Se aplica la estructura común: lectura y reflexión, pregunta para meditar, int
 **Lectura:** «El que hace obras de misericordia, hágalas con apacibilidad y alegría»
 
 **Fuente:** San Pablo apóstol, *Carta a los Romanos*, Rom 12,8.  
-**Consulta:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/ROM/12/
+**Consulta:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/1TH/5/
 
 **Lectura y reflexión del día:** Pablo presenta la misericordia como un servicio que debe realizarse con sencillez y alegría. La humildad no consiste en despreciarse ni en aceptar abusos, sino en no convertir la ayuda en dominio, superioridad o búsqueda de aplausos.
 
@@ -85,8 +85,8 @@ Se aplica la estructura común: lectura y reflexión, pregunta para meditar, int
 
 **Lectura:** «Orad sin intermision»
 
-**Fuente:** San Pablo apóstol, *Carta a los Romanos*, 1 Tes 5,17.  
-**Consulta:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/ROM/12/
+**Fuente:** San Pablo apóstol, *Primera carta a los Tesalonicenses*, 1 Tes 5,17.  
+**Consulta:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/1TH/5/
 
 **Lectura y reflexión del día:** La oración sostiene la vida cristiana y ayuda a discernir cómo servir. En la homilía de canonización, Juan Pablo II destacó la profunda vida de oración del Hermano Pedro y recordó que su contemplación de Belén y de la Cruz alimentó su misericordia. La oración no sustituye la acción ni la responsabilidad.
 
@@ -153,8 +153,8 @@ Se aplica la estructura común: lectura y reflexión, pregunta para meditar, int
 
 **Lectura:** «Comunique cada cual al prójimo la gracia ó don, segun que la recibió»
 
-**Fuente:** San Pablo apóstol, *Carta a los Colosenses*, 1 Pe 4,10.  
-**Consulta:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/COL/3/
+**Fuente:** San Pedro apóstol, *Primera carta de Pedro*, 1 Pe 4,10.  
+**Consulta:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/1PE/4/
 
 **Lectura y reflexión del día:** Pablo invita a realizar las tareas con rectitud, no para agradar a los hombres. La homilía de canonización presentó al Hermano Pedro como ejemplo de misericordia humilde y de servicio a los más pobres. Su testimonio invita a convertir la fe en una práctica cotidiana, no en una búsqueda de reconocimiento.
 
