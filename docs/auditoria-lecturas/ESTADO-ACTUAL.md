@@ -1,3 +1,12 @@
+### Acuerdo operativo actualizado — 2026-12-31
+
+- El usuario solicitó un flujo más dinámico: trabajar una novena completa por ciclo y presentar en una sola entrega el resultado final de las citas de sus nueve días.
+- Investigar en paralelo dentro de la novena (nueve jornadas), no procesar novenas diferentes en paralelo ni pedir aprobaciones diarias.
+- Actualizar matriz y fuentes de manera incremental durante la investigación para evitar repetir trabajo.
+- Entregar una sola propuesta final con todas las citas de cada día, texto, atribución, referencia, contexto, verificación y derechos; acompañar con control de repeticiones y porcentajes.
+- Tras una sola aprobación global, pasar a la siguiente novena en el orden del catálogo.
+- La novena actual sigue siendo San Antonio de Padua. El análisis panorámico ya está documentado; continuar con cotejo de las nueve jornadas y preparación del paquete final, no volver a presentar el análisis parcial como entrega final.
+
 ### 2026-12-31 — aprobación editorial de San José y continuidad con San Antonio de Padua
 
 - El usuario aprobó íntegramente la propuesta editorial de San José, con la instrucción de conservar el contenido tal como está propuesto.
