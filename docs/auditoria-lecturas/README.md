@@ -26,6 +26,14 @@ Queda prohibido utilizar **Reina-Valera** como fuente bíblica. Tampoco se utili
 
 La consulta en Vatican.va no implica que la traducción sea de dominio público ni concede por sí sola permiso de reproducción. Los derechos deben evaluarse por separado antes de integrar cada cita. Esta regla se desarrolla en INSTRUCCIONES-MAESTRAS.md.
 
+
+
+## Prioridad de fuentes propias y control de avance
+
+Antes de recurrir a fuentes secundarias, investigar si el santo o beato dejó escritos auténticos y conservados. Priorizar esos textos cuando sean verificables y pertinentes a la jornada; si no existen, documentar la ausencia y utilizar fuentes bíblicas, eclesiales o históricas fiables. Nunca inventar frases ni atribuir al titular de la novena palabras que no estén documentadas. En San José, los Evangelios canónicos no conservan discursos ni escritos suyos, por lo que no se usarán frases apócrifas o populares atribuidas a él.
+
+Los informes mostrarán siempre el avance con cantidades y porcentajes separados: (1) jornadas editorialmente aprobadas / 1.071 —porcentaje global principal—; (2) novenas completas / 119; (3) avance de la novena en curso / 9; y (4) preparación estructural de filas / 1.071, en un indicador aparte. La preparación estructural, las citas candidatas y los borradores no cuentan como auditoría aprobada. Una jornada solo suma cuando supera todos los controles, incluidos derechos, duplicados, integración y validación.
+
 ## Criterios de selección
 1. Priorizar textos auténticos del santo o beato cuando exista una fuente fiable y la cita sea pertinente.
 2. Considerar documentos eclesiales, textos de otros santos, documentos pontificios y fuentes oficiales relacionadas con la persona, advocación o devoción.
