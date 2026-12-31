@@ -134,7 +134,7 @@ Se aplica la estructura común: lectura y reflexión, pregunta para meditar, int
 
 ### Día 8. Amor al prójimo — Convertir la oración en servicio
 
-**Lectura:** «no amemos de palabra y con la lengua, sino con obras y de verdad»
+**Lectura:** «no amemos solamente de palabra, y con la lengua, sino con obras y de veras ó sinceramente»
 
 **Fuente:** San Juan apóstol, *Primera carta de Juan*, 1 Jn 3,18.  
 **Consulta:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/1JN/3/
