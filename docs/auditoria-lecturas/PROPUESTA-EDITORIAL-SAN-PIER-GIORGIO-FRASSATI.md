@@ -221,13 +221,17 @@ No se atribuyen a Frassati frases bíblicas. Las nueve referencias se cotejaron 
 
 ---
 
+## Migración bíblica — 31-12-2026
+
+Las nueve referencias de esta novena se cotejaron en *El libro del Pueblo de Dios* (traducción argentina, 1990). Las formulaciones literales de Torres Amat fueron sustituidas por paráfrasis editoriales originales. Se conserva la aprobación editorial previa; los derechos siguen en evaluación y no se autoriza la integración en la PWA.
+
 ## Control transversal y derechos
 
 - Se conservaron los nueve temas, títulos e intenciones de la ficha vigente.
-- Se recuperó la propuesta anterior y se verificaron las nueve referencias con Torres Amat; no se repitió la investigación documental ya registrada.
+- Se recuperó la propuesta anterior y se migraron las nueve referencias a El libro del Pueblo de Dios (traducción argentina, 1990), mediante paráfrasis editoriales originales.
 - Cotejo literal de las nueve referencias contra las 162 jornadas documentadas anteriormente: sin duplicados exactos detectados. No hay repetición interna entre los nueve días. El cotejo semántico global continúa abierto.
 - Todas las citas son bíblicas y se atribuyen a sus autores o voces bíblicas correspondientes; ninguna se presenta como frase de Frassati.
-- La edición impresa es histórica (1883–1884); Emendatio identifica la transcripción como CC0-1.0 y documenta el canon católico y la versificación Vulgata. El cierre jurídico transversal sigue pendiente; por eso la matriz mantiene `cita_por_evaluar`.
+- La traducción argentina de 1990 está protegida por derechos identificados en Vatican.va y en sus ediciones impresas. Las paráfrasis son originales, pero su reutilización queda sujeta a evaluación; por eso la matriz mantiene `cita_por_evaluar`.
 - Los textos biográficos son paráfrasis editoriales propias basadas en fuentes oficiales. No se copian pasajes extensos de Vatican.va ni de otros sitios.
 - JSON de la aplicación sin modificar. Integración en la PWA: 0/9.
 
