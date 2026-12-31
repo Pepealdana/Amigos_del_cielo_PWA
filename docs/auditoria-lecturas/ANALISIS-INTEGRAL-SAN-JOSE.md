@@ -1,0 +1,69 @@
+# Análisis integral de la novena de San José
+
+**Estado:** fase A completada como diagnóstico editorial inicial; fase B en arquitectura preliminar. No hay jornadas aprobadas ni cambios en el JSON de aplicación.
+
+## Base consultada
+- JSON: `data/san-jose.json`, nueve jornadas; SHA consultado: `0d2b5379616a539cd61851eca700d8260835a1a8`.
+- Matriz: `docs/auditoria-lecturas/matriz-lecturas.csv`; SHA consultado: `42a3ba1e21cb531c279584181d4ba5bb97446b48`.
+- Rama: `audit/lecturas-diarias-matriz-base`; PR #246 abierto, draft, no fusionado; head verificado: `5a5b033c5ca651ce9cbec804e77bdb3c6f13e01d`.
+- Edición bíblica obligatoria: **El libro del Pueblo de Dios (traducción argentina, 1990)**, consultada en Vatican.va. Reina-Valera y Torres Amat quedan descartadas.
+
+## A. Hilo conductor propuesto
+La novena puede avanzar desde la justicia en el trato con el prójimo, hacia el reconocimiento y aceptación de una misión, y de allí a la acogida y custodia de la familia. Luego aterriza esas actitudes en la vida familiar y el trabajo, profundiza en el discernimiento silencioso y concluye con la confianza, la intercesión y un compromiso de vida.
+
+## Función diferenciada de las jornadas
+| Día | Tema actual | Función espiritual que debe distinguirlo |
+|---:|---|---|
+| 1 | La justicia | Tratar al prójimo con respeto y prudencia en una situación difícil. |
+| 2 | La vocación | Reconocer la misión y las responsabilidades que se reciben. |
+| 3 | La obediencia | Convertir lo discernido en una respuesta concreta. |
+| 4 | La acogida | Recibir a María y asumir responsablemente el vínculo familiar. |
+| 5 | La protección | Custodiar la vida ante una amenaza concreta, incluso afrontando el desplazamiento. |
+| 6 | La vida cotidiana | Vivir la fidelidad en la convivencia y las tareas familiares ordinarias. |
+| 7 | El trabajo | Valorar el oficio, el esfuerzo, la dignidad laboral y el sustento. |
+| 8 | El silencio y la búsqueda de Dios | Discernir y escuchar sin atribuir a José palabras que los Evangelios no conservan. |
+| 9 | La custodia y la esperanza | Recoger el itinerario y convertirlo en compromiso, confianza e intercesión. |
+
+## Solapamientos que deben corregirse al redactar
+1. **Días 1–3:** evitar que justicia, vocación y obediencia repitan «escuchar, discernir y actuar». Día 1: trato justo; día 2: misión recibida; día 3: respuesta práctica.
+2. **Días 4–5:** distinguir acogida (recibir y asumir el vínculo) de protección (actuar ante el peligro).
+3. **Días 6–7:** distinguir convivencia y tareas familiares (día 6) de oficio, trabajo y sustento (día 7).
+4. **Día 8:** Lucas 2,19 se refiere a María, no a José. La redacción actual reconoce esa diferencia, pero esa cita no fundamenta directamente una virtud de José. No atribuirle a él el guardar y meditar en el corazón. Puede considerarse una fuente magisterial sobre el silencio de José, en particular *Patris corde*, apartado 3, identificando al autor.
+5. **Día 9:** no repetir un resumen de las ocho virtudes; cerrar con síntesis, confianza e invitación a mantener un compromiso concreto.
+
+## B. Mapa preliminar de fuentes candidatas
+Estas son rutas de investigación, no citas aprobadas. Se debe cotejar literalidad, contexto, ubicación y derechos antes de completar la matriz o integrar contenido.
+
+| Día | Fuente candidata | Función / cautela |
+|---:|---|---|
+| 1 | Mateo 1,19, El libro del Pueblo de Dios | Presenta a José como justo. Candidata ya cotejada literalmente en Vatican.va; derechos aún pendientes. |
+| 2 | Mateo 1,20-21; *Patris corde*, apartado 2 | Misión recibida y responsabilidad paterna. Diferenciar del acto de obedecer del día 3. |
+| 3 | Mateo 1,24 | Respuesta concreta de José después del mensaje. |
+| 4 | Lucas 2,16; *Redemptoris custos*, apartado 2 | Presencia de José junto a María y el niño; profundizar en la responsabilidad familiar. |
+| 5 | Mateo 2,13-15 | Huida a Egipto y custodia de la vida ante el peligro. |
+| 6 | Lucas 2,51-52 | Vida en Nazaret; al citar, no atribuir a José la frase sobre María que conserva los acontecimientos en su corazón. |
+| 7 | Mateo 13,55; *Patris corde*, apartado 6; audiencia general de Francisco del 12-01-2022 | Mateo identifica a Jesús como hijo del carpintero; el documento magisterial desarrolla el trabajo de José. No presentar Mateo 13,55 como descripción directa de una escena laboral. |
+| 8 | *Patris corde*, apartado 3 | Fuente magisterial para el «elocuente silencio» de José; no es una cita de José ni un versículo bíblico. |
+| 9 | *Redemptoris custos* y documento de Pío IX sobre el patrocinio de San José | Investigar el fundamento histórico y eclesial del patrocinio; verificar el documento primario y derechos. |
+
+## Fuentes oficiales localizadas
+- Biblia, El libro del Pueblo de Dios, Mateo 1: https://www.vatican.va/archive/ESL0506/_PUB.HTM
+- Biblia, El libro del Pueblo de Dios, Mateo 2: https://www.vatican.va/archive/ESL0506/_PUC.HTM
+- Biblia, El libro del Pueblo de Dios, Lucas 2: https://press.vatican.va/archive/ESL0506/_PVK.HTM
+- Francisco, *Patris corde*: https://www.vatican.va/content/francesco/es/apost_letters/documents/papa-francesco-lettera-ap_20201208_patris-corde.html
+- Juan Pablo II, *Redemptoris custos*: https://www.vatican.va/content/john-paul-ii/es/apost_exhortations/documents/hf_jp-ii_exh_15081989_redemptoris-custos.html
+- Francisco, audiencia general sobre San José trabajador, 12-01-2022: https://www.vatican.va/content/francesco/es/audiences/2022/documents/20220112-udienza-generale.html
+
+## C. Controles pendientes
+- Verificar individualmente los pasajes candidatos en la edición bíblica obligatoria, con contexto y texto exacto.
+- Investigar el documento primario de Pío IX para el día 9.
+- Evaluar derechos de cada cita y edición. Vatican.va no implica dominio público ni autorización automática.
+- Comparar duplicados dentro de San José y contra las demás jornadas. La matriz global tiene campos editoriales vacíos en las otras novenas; por tanto, el control global de duplicados no puede declararse completado.
+- Proponer y revisar las correcciones editoriales antes de modificar el JSON.
+- No integrar ni aprobar ninguna jornada hasta superar todos los controles.
+
+## Avance al inicio de esta fase
+- Auditoría editorial: 0/1.071 = 0,00%; faltan 1.071.
+- Novenas completas: 0/119 = 0,00%; faltan 119.
+- San José: 0/9 = 0,00%; faltan 9.
+- Preparación estructural: 9/1.071 = 0,84%; faltan 1.062.
