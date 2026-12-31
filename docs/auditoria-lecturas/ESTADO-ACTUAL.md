@@ -1,3 +1,12 @@
+### 2026-12-31 — Cambio de traducción bíblica de referencia
+
+- Por decisión editorial del usuario, la traducción bíblica de referencia pasa a ser **El libro del Pueblo de Dios (traducción argentina, 1990)**, de Levoratti y Trusso, consultada en Vatican.va. Se prioriza su lenguaje contemporáneo y su canon católico completo.
+- Torres Amat 1883–1884 deja de utilizarse para nuevas citas. Se conserva solo como fuente histórica auxiliar.
+- Se creó `docs/auditoria-lecturas/POLITICA-FUENTES-BIBLICAS.md` y se registró la traducción en `fuentes.json`.
+- Advertencia de derechos: Vatican.va identifica copyright de Libreria Editrice Vaticana; la edición impresa identifica derechos del texto bíblico de Fundación Palabra de Vida y Editorial Verbo Divino, y prohíbe la reproducción sin autorización expresa. No se presume licencia por acceso público. Las citas literales permanecen `cita_por_evaluar`.
+- Se identificaron 37 citas Torres Amat / Emendatio pendientes de migración textual en cinco novenas: San Pier Giorgio Frassati (9), Santa Rita de Casia (9), San Pedro de San José de Betancur (9), San Óscar Arnulfo Romero (1) y Santa Mariana de Jesús (9). La sustitución se hará mediante cotejo individual, no automático.
+- El bloque siguiente (38–40) deberá utilizar El libro del Pueblo de Dios desde su preparación. No se modifica ningún JSON ni se integra contenido en la PWA.
+
 ### 2026-12-31 — Bloque editorial 2: novenas 35–37
 
 - Se completó el segundo bloque de tres novenas en orden de catálogo: San Pedro de San José de Betancur, San Óscar Arnulfo Romero y Santa Mariana de Jesús.
