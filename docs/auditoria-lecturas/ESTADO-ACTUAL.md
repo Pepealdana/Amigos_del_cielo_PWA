@@ -1,5 +1,20 @@
 # Estado actual — Auditoría de lecturas y reflexiones
 
+### 2026-12-31 — control de repeticiones de citas y ajustes finales de la propuesta
+
+- La búsqueda de referencias en los archivos del repositorio detectó que `Mateo 2,13-15` ya está utilizado en `data/divino-nino-jesus.json`; por tanto, la candidata Mateo 2,14 para San José se descartó y se sustituyó por Mateo 2,21.
+- La búsqueda detectó que `Lucas 2,51-52` ya está utilizado en `data/divino-nino-jesus.json`; por tanto, la candidata Lucas 2,51 para San José se descartó y se sustituyó por Lucas 2,41.
+- Se verificaron coincidencias aparentes por subcadenas antes de descartarlas: `Juan 1,19-34` no es Mateo 1,19; `Romanos 12,21` no es Mateo 2,21; `Mateo 25,31-46` no es Mateo 2,22.
+- Las nueve referencias finales propuestas son: Mt 1,19; Mt 1,21; Mt 1,24; Lc 2,16; Mt 2,21; Lc 2,41; Mt 13,55; Mt 2,22; Sal 37,5. Las búsquedas no mostraron coincidencias exactas con otras novenas para estas referencias finales.
+- Se actualizó la propuesta integral para reflejar los cambios de los días 5 y 6; commit `19263dbacaa979e9f0cca97fab92fb989ee5806a`.
+- Se actualizó la matriz con Mateo 2,21 y Lucas 2,41 y se registraron los descartes; commit `9bd5909787d7a45ea019c463173ff33bff3ea706`.
+- Se actualizó el registro de fuentes para reflejar los pasajes finales y los descartes; commit `cd9ef048e8522196dfe455f10af3be8e79e9eadd`.
+- Se actualizó el análisis panorámico con el resultado del control de referencias; commit `1a860bafe549cba78229fe7e1399b8d0ec50cc93`.
+- La comparación global de reflexiones y preguntas contra las demás novenas todavía no está completada. No se declara ausencia de duplicados de texto editorial en todo el catálogo.
+- Derechos de la traducción bíblica siguen pendientes de confirmación/permiso; ninguna cita se integra en el JSON. La propuesta sigue pendiente de aprobación del usuario.
+- Avance editorial aprobado: 0/1.071 (0,00%); novenas completas: 0/119 (0,00%); San José: 0/9 (0,00%); preparación estructural: 9/1.071 (0,84%).
+
+
 ### 2026-12-31 — proceso integral y propuesta completa de San José
 
 - Por acuerdo con el usuario, se cambia el flujo operativo: completar análisis, evaluación, adaptación, selección de fuentes, revisión de pertinencia y no repetición y validación del conjunto antes de presentar una única propuesta de aprobación. No detenerse para pedir correcciones menores día por día.
@@ -187,4 +202,4 @@ Copiar y pegar el siguiente texto sin modificar:
 **Novenas completas:** 0/119 (0,00%); 119 pendientes.  
 **San José:** 0/9 jornadas aprobadas (0,00%); 9 pendientes.  
 **Preparación estructural:** 9/1.071 (0,84%); 1.062 pendientes.  
-**Siguiente paso:** revisar y aprobar la propuesta integral de San José; resolver derechos y cotejo global antes de integración.
+**Siguiente paso:** revisar y aprobar la propuesta integral de San José; resolver derechos y cotejo global de reflexiones/preguntas antes de integración.
