@@ -22,7 +22,7 @@ La documentación institucional describe a Rita en las etapas de esposa, madre, 
 
 ## 3. Cotejo de las nueve lecturas
 
-Edición utilizada: Félix Torres Amat, *La Sagrada Biblia*, edición ilustrada por Gustavo Doré, Barcelona, Montaner y Simón, 1883–1884 (reimpresión de la segunda edición de Madrid 1832–1835). Emendatio declara licencia CC0-1.0, canon católico y versificación Vulgata: https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/
+Traducción de referencia para el cotejo: El libro del Pueblo de Dios (traducción argentina, 1990), consultada en Vatican.va. Las formulaciones son paráfrasis editoriales originales, no citas textuales.
 
 | Día | Referencia | Pertinencia | Verificación |
 |---:|---|---|---|
@@ -38,7 +38,7 @@ Edición utilizada: Félix Torres Amat, *La Sagrada Biblia*, edición ilustrada 
 
 ### Precisiones de numeración
 
-La edición Torres Amat sigue la versificación de la Vulgata. Sal 33,15 corresponde a Sal 34,14 en la numeración hebrea habitual; Sal 54,23 corresponde a Sal 55,22. La matriz registra ambas referencias para facilitar el cotejo entre ediciones.
+Las referencias a los Salmos se actualizaron a la numeración de El libro del Pueblo de Dios; la equivalencia con la numeración Vulgata queda indicada en la matriz.
 
 ## 4. Hallazgo de coherencia interna del JSON
 
@@ -60,7 +60,7 @@ Estas son sugerencias para una futura corrección autorizada. No se han aplicado
 
 - Cotejo literal contra 171 jornadas documentadas: no hay coincidencias exactas de estas nueve referencias ni duplicados entre ellas.
 - El cotejo literal no descarta similitudes semánticas; el control semántico global sigue pendiente.
-- La edición impresa de Torres Amat es histórica; Emendatio declara CC0-1.0 para la transcripción, canon católico y versificación Vulgata.
+- El libro del Pueblo de Dios es la traducción bíblica de referencia. Su consulta en Vatican.va no concede licencia de reproducción; por ello se redactaron paráfrasis originales y se mantienen los derechos en evaluación.
 - Los derechos de las nueve filas permanecen `cita_por_evaluar` por la política transversal del proyecto. La selección de una edición de bajo riesgo no equivale a una declaración final de autorización.
 
 ## 6. Estado de la novena
