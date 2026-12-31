@@ -98,7 +98,7 @@
     },
     "texto_cita": {
       "type": "string",
-      "description": "Texto literal breve que se propone utilizar."
+      "description": "Texto literal breve o paráfrasis editorial original. Toda paráfrasis debe identificarse expresamente como tal y no presentarse entre comillas como palabras literales del autor."
     },
     "procedencia_texto": {
       "type": "string",
