@@ -17,7 +17,7 @@ Se priorizan los documentos pontificios oficiales de Pío XII y Juan Pablo II qu
 
 - **Referencia:** Jn 15,4.
 - **Autor/fuente:** San Pablo apóstol, Carta a los Romanos.
-- **Fragmento:** «Permaneced en mí, y yo en vosotros»
+- **Fragmento:** «Permaneced en mí: que yo permaneceré en vosotros»
 - **Verificación:** cotejado en la fuente enlazada.
 - **Pertinencia pastoral:** Pablo invita a perseverar en la oración junto con la esperanza y la paciencia. La vida de Mariana fue recordada por la Iglesia por su oración contemplativa; la oración cristiana no consiste en aislarse de las necesidades del mundo, sino en orientar el corazón hacia Dios y dejar que ese encuentro transforme la vida.
 - **Observaciones:** La lectura se contextualiza y no se atribuye al santo destinatario.
@@ -33,7 +33,7 @@ Se priorizan los documentos pontificios oficiales de Pío XII y Juan Pablo II qu
 
 ### Día 3: Humildad
 
-- **Referencia:** Eclo 3,18.
+- **Referencia:** Eclo 3,20.
 - **Autor/fuente:** Ben Sirá, Libro del Eclesiástico.
 - **Fragmento:** «Cuanto mas grande fueres, humíllate en todas las cosas»
 - **Verificación:** cotejado en la fuente enlazada.
@@ -53,7 +53,7 @@ Se priorizan los documentos pontificios oficiales de Pío XII y Juan Pablo II qu
 
 - **Referencia:** 2 Cor 7,10.
 - **Autor/fuente:** San Pablo apóstol, Segunda carta a los Corintios.
-- **Fragmento:** «la tristeza que es segun Dios produce una penitencia saludable»
+- **Fragmento:** «la tristeza que es segun Dios, produce una penitencia ó enmienda constante para la salud»
 - **Verificación:** cotejado en la fuente enlazada.
 - **Pertinencia pastoral:** La conversión cristiana no busca el dolor físico ni la autolesión. Pablo habla de una tristeza según Dios que conduce al cambio de vida. Las prácticas ascéticas extremas narradas en fuentes hagiográficas antiguas deben leerse con discernimiento histórico y pastoral; no se proponen como prácticas imitables ni como medida de santidad.
 - **Observaciones:** La lectura se contextualiza y no se atribuye al santo destinatario.
