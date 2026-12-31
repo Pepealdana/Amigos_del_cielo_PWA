@@ -1,3 +1,13 @@
+### 2026-12-31 — Santa Laura Montoya completada
+
+- Santa Laura Montoya (n.º 29): 9/9 jornadas completadas y registradas. Se priorizaron dos fragmentos breves de su Autobiografía (edición Nancy López Peña, Pontificia Universidad Javeriana, 2017; 11 palabras en total) y siete citas bíblicas de LPD 1990. Se reemplazaron las citas Reina-Valera del borrador histórico.
+- Se documentó la necesidad de evitar lenguaje paternalista o colonial sobre los pueblos indígenas: misión descrita desde dignidad, libertad, escucha, respeto cultural y servicio. Se evita idealizar la soledad infantil, la enfermedad o la discapacidad.
+- Derechos: 9/9 `cita_por_evaluar`; integración 0/9. JSON sin cambios. Se añadieron 10 fuentes al inventario.
+- Conteos recalculados: aprobación editorial 261/1.071 (24,37%; 29/119 novenas); verificación documental 260/1.071 (24,27%); jornadas con propuesta/documentación 261/1.071 (24,37%); derechos pendientes 261; integración pendiente 261.
+- Inventario de fuentes: 296 registros.
+- Siguiente novena del catálogo: **Santa Margarita María de Alacoque** (n.º 30), `data/santa-margarita-maria-alacoque.json`. Revisar con especial cuidado la distinción entre escritos auténticos, revelaciones privadas y desarrollos posteriores de la devoción al Sagrado Corazón.
+- PR #246 permanece abierto, Draft y sin fusionar. Rama `audit/lecturas-diarias-matriz-base` con 287 commits ahead y 0 behind de `main`.
+
 ### 2026-12-31 — Santa Gemma Galgani completada
 
 - Santa Gemma Galgani (n.º 28): 9/9 jornadas completadas y registradas. Se priorizaron la Autobiografía (propósitos de 1896 y de la Primera Comunión) y el Diario (19-07-1900), con traducciones de trabajo propias desde el italiano. Los fragmentos directos suman 18 palabras de la Autobiografía y tres del Diario.
