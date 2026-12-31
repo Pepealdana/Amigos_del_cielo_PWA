@@ -71,9 +71,9 @@ Estas son sugerencias para una futura corrección autorizada. No se han aplicado
 
 - Verificación documental: 9/9.
 - Propuesta editorial: 9/9.
-- Aprobación del usuario: 0/9; pendiente.
+- Aprobación del usuario: 9/9; aprobada globalmente el 31-12-2026.
 - Derechos: 9/9 `cita_por_evaluar`.
 - Integración PWA: 0/9 (`no_integrada`).
 - JSON y código de la aplicación: sin modificaciones.
 
-**Siguiente paso:** presentar la propuesta y esperar aprobación global. No integrar ni modificar el JSON antes de la decisión del usuario y del cierre transversal de derechos.
+**Estado:** propuesta aprobada globalmente por el usuario el 31-12-2026. No integrar ni modificar el JSON antes del cierre transversal de derechos y de la autorización técnica correspondiente.
