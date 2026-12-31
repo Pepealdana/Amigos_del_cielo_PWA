@@ -273,3 +273,20 @@ Cuando una frase o cita tenga duda de derechos, la matriz y la propuesta deben m
 ### Regla de calidad
 La velocidad se obtiene ejecutando búsquedas y cotejos en paralelo, reutilizando una matriz estructurada y evitando aprobaciones fragmentadas; nunca omitiendo verificación ni inventando citas. Un candidato no verificado no se presenta como cita final. Si no hay escrito auténtico pertinente para un día, indicarlo y usar una fuente correctamente atribuida o una cita bíblica adecuada. Mantener separados aprobación editorial, derechos y estado de integración.
 
+
+
+## Prioridad de fuentes de bajo riesgo jurídico (acuerdo 2026-12-31)
+
+Para nuevas novenas, priorizar en este orden:
+1. Obras originales de dominio público cuya condición pueda justificarse con la edición concreta y la legislación aplicable.
+2. Recursos CC0 o de dominio público claramente identificados.
+3. Licencias abiertas compatibles con la licencia del repositorio, manteniendo atribución y demás condiciones aplicables.
+4. Fuentes oficiales contemporáneas solo cuando sean necesarias; preferir paráfrasis factual y no reproducir texto literal si no existe permiso claro.
+
+Evitar, salvo necesidad justificada y autorización compatible, textos con derechos reservados, traducciones modernas, licencias CC BY-NC o CC BY-SA que puedan entrar en conflicto con la licencia MIT del repositorio, y transcripciones digitales cuyo sitio imponga condiciones propias. La disponibilidad pública de una página no equivale a permiso de reutilización.
+
+Para obras patrísticas o clásicas, identificar siempre autor, obra, edición impresa, año, traductor y ubicación. Cuando se use una traducción histórica de dominio público, crear una traducción española propia, declarar que es traducción propia y no copiar traducciones modernas ni transcripciones digitales con copyright independiente. Registrar el sitio de consulta como localizador, no como licencia de republicación.
+
+La selección de una fuente de bajo riesgo no equivale a una autorización jurídica definitiva. Mantener separados: autenticidad y pertinencia documental, evaluación de derechos, aprobación editorial del usuario e integración en la PWA. Hasta cerrar la auditoría transversal y decidir la estrategia pública, conservar el estado de derechos pendiente; no declarar dominio público confirmado ni autorización de publicación por inferencia.
+
+La licencia actual del repositorio es MIT. Por tanto, la selección de fuentes debe considerar que MIT permite usos comerciales y no impone share-alike: no incorporar material CC BY-NC ni CC BY-SA sin una revisión específica de compatibilidad y una separación clara de licencias.
