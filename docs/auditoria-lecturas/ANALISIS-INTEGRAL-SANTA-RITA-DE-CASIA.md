@@ -48,6 +48,14 @@ Se detectó una discordancia en dos campos biográficos:
 
 La propuesta mantiene los temas actuales y redacta reflexiones coherentes con ellos. Se recomienda, para una etapa posterior y con autorización, sustituir el texto biográfico del día 6 por la tradición de la espina, con cautela histórica, y el del día 7 por el episodio de reconciliación de las familias que abrió el camino de Rita al monasterio. No se modifica ahora el JSON.
 
+### Redacción sugerida para corregir la desalineación
+
+**Día 6 — campo `life.text`:** «La tradición agustiniana recuerda que, mientras Rita oraba ante el Crucifijo, una espina de la corona de Cristo le habría causado una herida en la frente. Este relato pertenece a la tradición hagiográfica y expresa su devoción a la Pasión; no debe presentarse como un dato histórico verificable ni como una invitación a buscar el sufrimiento».
+
+**Día 7 — campo `life.text`:** «Según la tradición biográfica recogida por fuentes eclesiales, la reconciliación pública entre las familias enfrentadas fue decisiva para que Rita pudiera ingresar en el monasterio agustino. El episodio muestra que la paz necesita superar rivalidades y abrir caminos concretos de convivencia».
+
+Estas son sugerencias para una futura corrección autorizada. No se han aplicado al JSON ni forman parte de la integración técnica.
+
 ## 5. Duplicados y derechos
 
 - Cotejo literal contra 171 jornadas documentadas: no hay coincidencias exactas de estas nueve referencias ni duplicados entre ellas.
