@@ -1,5 +1,9 @@
 # Análisis integral — Santa Rita de Casia
 
+## Migración bíblica de 37 jornadas
+
+Las nueve referencias de esta novena se cotejaron en El libro del Pueblo de Dios (traducción argentina, 1990) y sus citas literales de Torres Amat se sustituyeron por paráfrasis originales. La aprobación editorial previa se conserva; derechos e integración siguen pendientes.
+
 ## 1. Identificación y alcance
 
 - Catálogo: n.º 20.
@@ -26,14 +30,14 @@ Traducción de referencia para el cotejo: El libro del Pueblo de Dios (traducci�
 
 | Día | Referencia | Pertinencia | Verificación |
 |---:|---|---|---|
-| 1 | Sal 33,15 (Vulgata; 34,14 hebreo) | Apartarse del mal y buscar la paz | Cotejada |
+| 1 | Sal 34,15 (numeración de El libro del Pueblo de Dios; Sal 33,15 Vulgata) | Apartarse del mal y buscar la paz | Cotejada |
 | 2 | Rom 12,18 | Hacer lo posible por vivir en paz | Cotejada |
 | 3 | Ef 4,32 | Compasión y perdón sin negar justicia | Cotejada |
 | 4 | 1 Cor 15,58 | Perseverar en la obra del Señor | Cotejada |
 | 5 | Jn 16,24 | Oración confiada al Padre en nombre de Jesús | Cotejada |
 | 6 | 2 Cor 1,3-4 | Recibir consuelo y acompañar a quienes sufren | Cotejada |
 | 7 | Is 32,17 | La paz como fruto de la justicia | Cotejada |
-| 8 | Sal 54,23 (Vulgata; 55,22 hebreo) | Entregar las ansiedades a Dios | Cotejada |
+| 8 | Sal 55,23 (numeración de El libro del Pueblo de Dios; Sal 54,23 Vulgata) | Entregar las ansiedades a Dios | Cotejada |
 | 9 | Rom 15,13 | Esperanza, gozo y paz en el Espíritu Santo | Cotejada |
 
 ### Precisiones de numeración
