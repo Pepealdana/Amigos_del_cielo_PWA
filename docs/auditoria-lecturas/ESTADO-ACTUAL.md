@@ -1,3 +1,16 @@
+### 2026-12-31 — Bloque editorial 4: novenas 41–43
+
+- Se completó el cuarto bloque en orden de catálogo: San Alberto Hurtado, San José Gabriel del Rosario Brochero y Santa Carmen Rendiles Martínez.
+- Se documentaron 27 jornadas con lecturas bíblicas en paráfrasis editoriales originales basadas en El libro del Pueblo de Dios (traducción argentina, 1990), reflexión, pregunta para meditar, intención, compromiso y oración.
+- Alberto Hurtado: se priorizaron la biografía oficial y las homilías de beatificación y canonización; no se atribuyen frases de sus libros sin edición, localización y condiciones de reproducción verificadas.
+- Brochero: se utilizaron el librito oficial de canonización, la homilía de canonización y las meditaciones pontificias sobre su ministerio; las expresiones reproducidas por el Papa se reconocen como testimonios secundarios, no como fuente autógrafa.
+- Carmen Rendiles: se utilizaron el librito oficial de canonización de 2025, la homilía de León XIV y el mensaje de beatificación. Se evitó idealizar la discapacidad o el sufrimiento y se distinguió la fortaleza de la negación del dolor.
+- Aprobación editorial: 27/27 por autorización general. Verificación documental: 27/27. Derechos: 27/27 `cita_por_evaluar`. Integración: 0/27. Los tres JSON permanecen sin modificaciones.
+- Se registraron 12 fuentes biográficas y pontificias nuevas. Las 27 referencias bíblicas se compararon con la matriz y no presentan duplicados exactos.
+- Avance acumulado: 43/119 novenas aprobadas y documentadas (387/1.071 jornadas). Quedan 76 novenas por completar.
+- Inventario de fuentes: 407 registros.
+- PR #246 permanece abierto, Draft y sin fusionar.
+
 ### 2026-12-31 — Migración bíblica de 37 jornadas
 
 - Migradas las 37 jornadas identificadas con citas de Torres Amat / Emendatio: San Pier Giorgio Frassati (9), Santa Rita de Casia (9), San Pedro de San José de Betancur (9), San Óscar Arnulfo Romero (1) y Santa Mariana de Jesús (9).
