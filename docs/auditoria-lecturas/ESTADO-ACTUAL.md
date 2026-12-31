@@ -1,3 +1,13 @@
+### 2026-12-31 — aprobación editorial de San Antonio y comienzo de San Agustín
+
+- El usuario aprobó integralmente la propuesta de San Antonio de Padua. Las nueve filas de la matriz pasan a `revision_editorial = aprobada_por_usuario`; mantienen `estado_derechos = cita_por_evaluar` y `integracion_app = no_integrada`.
+- La aprobación no concede permiso de reproducción ni autoriza integración. No se modificó `data/san-antonio-de-padua.json`.
+- Se inicia la tercera novena según el orden del catálogo maestro: **San Agustín de Hipona**, `data/san-agustin-de-hipona.json`. El archivo vigente fue leído y su SHA es `f0708bcfcae34bb02a700147f08902b72b99cbcd`; no modificar hasta la aprobación y despeje de derechos.
+- El flujo acordado se mantiene: completar investigación y propuesta de los nueve días antes de mostrar el resultado; no presentar avances parciales ni solicitar aprobaciones por jornada. Solo se detiene para aclarar un impedimento documental material.
+- San Agustín dejó un corpus amplio de escritos auténticos, entre ellos `Confesiones`, `De doctrina christiana` y `La ciudad de Dios`. La investigación priorizará textos primarios, con edición/ubicación exactas, y fuentes oficiales para contexto biográfico.
+- Avance estructural previo: 18/1.071 (1,68%). Al registrar San Agustín habrá que actualizar el recuento únicamente después de cotejar sus nueve temas, títulos e intenciones con el JSON.
+- Auditoría editorial aprobada: San José 0/9 auditoría completa (solo aprobación editorial) y San Antonio 0/9 auditoría completa, derechos pendientes. Total global continúa 0/1.071 (0,00%); novenas completamente cerradas 0/119 (0,00%).
+
 ### 2026-12-31 — propuesta integral de San Antonio de Padua preparada
 
 - Se confirmó en el catálogo `data/catalog/santos.json` que San Antonio es la segunda novena publicada; archivo de contenido `data/san-antonio-de-padua.json`.
