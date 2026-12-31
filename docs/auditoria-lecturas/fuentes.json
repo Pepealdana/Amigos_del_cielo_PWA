@@ -1222,6 +1222,18 @@
       "note": "Candidata para el cierre del día 9. Es una invitación bíblica general a confiar en Dios, no una frase sobre San José."
     },
     {
+      "id": "biblia-pueblo-de-dios-salmo-96",
+      "title": "El libro del Pueblo de Dios — Salmo 96",
+      "author": "Traducción argentina (1990)",
+      "organization": "Libreria Editrice Vaticana",
+      "url": "https://www.vatican.va/archive/ESL0506/_PIT.HTM",
+      "type": "biblical-primary-source",
+      "location": "Salmo 96,1",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Cita de perfil de Santa Cecilia corregida a la redacción exacta de la edición. La consulta pública no concede permiso de reproducción."
+    },
+    {
       "id": "biblia-pueblo-dios-1jn-3",
       "title": "El libro del Pueblo de Dios — Primera carta de Juan 3",
       "author": "San Juan (atribución tradicional); traducción argentina (1990)",
@@ -2024,6 +2036,18 @@
       "accessed": "2026-12-31",
       "rights_status": "cita_por_evaluar",
       "note": "Fuente oficial para nacimiento, estudios, docencia, intentos de vida religiosa, atención gratuita a pobres, oración diaria, muerte mientras llevaba medicinas y canonización presidida por León XIV el 19 de octubre de 2025. El decreto recoge el testimonio sobre la ofrenda por la paz en Europa; no se localizó aquí la carta primaria."
+    },
+    {
+      "id": "causesanti-luigi-gonzaga",
+      "title": "Luigi Gonzaga",
+      "author": "Dicasterio de las Causas de los Santos",
+      "organization": "Santa Sede",
+      "url": "https://www.causesanti.va/it/santi-e-beati/luigi-gonzaga.html",
+      "type": "official-institutional-source",
+      "location": "Biografía y extracto de la última carta a su madre, 10 de junio de 1591",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Fuente institucional para la última carta y la trayectoria de Luis; el extracto publicado no sustituye la identificación de la edición crítica."
     },
     {
       "id": "cayetano-causes-saints-biography",
@@ -5596,6 +5620,18 @@
       "copyright_notice": "Obra antigua en latín; la edición, transcripción digital y traducción deben evaluarse por separado. No presumir que la disponibilidad en línea equivale a permiso de reproducción."
     },
     {
+      "id": "treccani-luigi-gonzaga",
+      "title": "Luigi Gonzaga, santo — Dizionario Biografico",
+      "author": "Treccani",
+      "organization": "Istituto della Enciclopedia Italiana",
+      "url": "https://www.treccani.it/enciclopedia/santo-luigi-gonzaga_%28Dizionario-Biografico%29/",
+      "type": "academic-secondary-source",
+      "location": "Biografía; fecha de muerte y carta a la madre de 10 de junio de 1591",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "La entrada sitúa la muerte en la noche entre el 20 y el 21 de junio de 1591, lo que permite expresar la diferencia entre el día civil y la memoria litúrgica del 21 de junio."
+    },
+    {
       "id": "unito-historical-francis-sources",
       "title": "Francis of Assisi, eight centuries on: the history beyond the myth",
       "author": "Università degli Studi di Torino",
@@ -6608,6 +6644,18 @@
       "accessed": "2026-12-31",
       "rights_status": "cita_por_evaluar",
       "note": "Biografía institucional sobre conversión, hospital San Giacomo, reforma asistencial y fundación camiliana."
+    },
+    {
+      "id": "vaticanstate-luigi-gonzaga",
+      "title": "21 de junio: San Luis Gonzaga, jesuita, patrono de la juventud católica",
+      "author": "Vatican State",
+      "organization": "Estado de la Ciudad del Vaticano",
+      "url": "https://www.vaticanstate.va/es/component/content/article/21-de-junio-san-luis-gonzaga-jesuita-patrono-de-la-juventud-catolica.html?Itemid=356&catid=57",
+      "type": "official-institutional-source",
+      "location": "Biografía; el artículo consigna el 20 de junio de 1591",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Fuente oficial consultada que consigna el 20 de junio; se registra la discrepancia con las fuentes que sitúan la muerte durante la noche del 20 al 21 y con la memoria litúrgica del 21."
     },
     {
       "id": "vaticanstate-san-pio-biography",
