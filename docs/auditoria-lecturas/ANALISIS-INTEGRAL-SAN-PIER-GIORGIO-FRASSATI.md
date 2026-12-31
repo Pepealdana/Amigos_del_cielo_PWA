@@ -1,5 +1,9 @@
 # Análisis integral — San Pier Giorgio Frassati
 
+## Migración bíblica de 37 jornadas
+
+Las nueve referencias de esta novena se cotejaron en El libro del Pueblo de Dios (traducción argentina, 1990) y sus citas literales de Torres Amat se sustituyeron por paráfrasis originales. La aprobación editorial previa se conserva; derechos e integración siguen pendientes.
+
 ## 1. Identificación y alcance
 
 - Catálogo: n.º 19.
@@ -34,21 +38,21 @@ Las nueve referencias se cotejaron en El libro del Pueblo de Dios (traducción a
 | 5 | Prov 17,17 | Amistad fiel en los momentos difíciles | Cotejada |
 | 6 | Heb 12,14 | Paz y santidad en la vida social | Cotejada |
 | 7 | Flp 4,4 | Alegría cristiana y esperanza | Cotejada |
-| 8 | Sal 17,3 (Vulgata; Sal 18,2 en numeración hebrea) | Confianza en Dios durante la enfermedad y la prueba | Cotejada |
+| 8 | Sal 18,3 (numeración de El libro del Pueblo de Dios; Sal 17,3 Vulgata) | Confianza en Dios durante la enfermedad y la prueba | Cotejada |
 | 9 | Jn 14,4 | Camino y orientación hacia Dios | Cotejada |
 
 ### Observaciones de precisión
 
 - Día 3: la cita es 1 Jn 4,12, no 1 Jn 4,11; se conserva la correspondencia literal con el texto citado.
-- Día 8: la numeración del salmo sigue la Vulgata usada por Torres Amat. Se añade la equivalencia de la numeración hebrea para evitar confusiones en otras ediciones.
+- Día 8: la referencia se actualiza a Sal 18,3 en la numeración de El libro del Pueblo de Dios, equivalente a Sal 17,3 en la Vulgata.
 - Día 6: la autoría humana de Hebreos es discutida; la matriz identifica al autor como «Autor de la Carta a los Hebreos», sin atribuirla a Pablo.
 - Día 2: la cita es una frase de Jesús transmitida por el Evangelio según san Juan; no se atribuye a Frassati.
 - No se usan textos de escritos personales atribuidos a Frassati porque esta propuesta no dispone de una edición primaria con procedencia, traducción y licencia suficientemente comprobadas para reproducirlos. Se prioriza una lectura bíblica pertinente y de menor riesgo.
 
 ## 4. Derechos y licencias
 
-- La edición impresa: Félix Torres Amat, Barcelona, Montaner y Simón, 1883–1884, reimpresión de la segunda edición de Madrid 1832–1835.
-- Emendatio declara CC0-1.0 para su transcripción, identifica el canon católico y documenta la versificación Vulgata.
+- Fuente de cotejo: El libro del Pueblo de Dios (traducción argentina, 1990), archivo digital Vatican.va.
+- La consulta en Vatican.va no concede licencia de reproducción; las paráfrasis son originales y sus derechos siguen sujetos a evaluación.
 - La transcripción se cotejó contra la edición histórica y dispone de escaneos de los volúmenes.
 - No se utilizan traducciones bíblicas contemporáneas ni fragmentos extensos de documentos pontificios recientes.
 - El riesgo se reduce considerablemente frente a traducciones modernas, pero el cierre jurídico de cada cita se mantiene pendiente por la política transversal del proyecto.
