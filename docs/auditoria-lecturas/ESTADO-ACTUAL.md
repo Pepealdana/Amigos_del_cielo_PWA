@@ -9,7 +9,7 @@
 - Avance acumulado: 46/119 novenas aprobadas y documentadas (414/1.071 jornadas). Quedan 73 novenas por completar.
 - Inventario de fuentes: 462 registros.
 - Siguiente bloque en orden de catálogo: Santa Bernardita Soubirous, Santa Clara de Asís y San Chárbel Makhlouf.
-- PR #246 permanece abierto, Draft y sin fusionar. Rama de auditoría: 426 commits ahead, 0 behind de main.
+- PR #246 permanece abierto, Draft y sin fusionar. La rama de auditoría continúa por delante de main; el conteo exacto se verifica directamente en GitHub.
 
 ### 2026-12-31 — Bloque editorial 4: novenas 41–43
 
