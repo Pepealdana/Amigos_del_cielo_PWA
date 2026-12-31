@@ -9,7 +9,7 @@
 
 La Santa Sede confirma que Pedro fue laico terciario franciscano y fundador de la familia betlemita; sus obras de caridad incluyeron la atención a enfermos, huérfanos, pobres, personas sin hogar y jóvenes sin instrucción. La propia fuente oficial menciona que escribió un reglamento y que existen escritos espirituales, pero esta propuesta no atribuye frases a esos escritos sin edición y localización verificables. Se prioriza la Escritura católica de dominio público y la homilía de canonización de Juan Pablo II.
 
-Se aplica la estructura común: lectura y reflexión, pregunta para meditar, intención, compromiso y oración. Las lecturas bíblicas se migraron a paráfrasis editoriales originales basadas en El libro del Pueblo de Dios, La Biblia (traducción argentina; ficha digital Vatican.va, edición 1990). Las lecturas se presentan como paráfrasis editoriales originales, no como citas textuales. Los derechos de la traducción permanecen sujetos a evaluación.0. Las citas de Romero y de documentos pontificios se mantienen breves y con fecha, autor y localización.
+Se aplica la estructura común: lectura y reflexión, pregunta para meditar, intención, compromiso y oración. Las lecturas bíblicas se migraron a paráfrasis editoriales originales basadas en El libro del Pueblo de Dios, La Biblia (traducción argentina; ficha digital Vatican.va, edición 1990). Las lecturas se presentan como paráfrasis editoriales originales, no como citas textuales. Los derechos de la traducción permanecen sujetos a evaluación. Las citas de Romero y de documentos pontificios se mantienen breves y con fecha, autor y localización.
 
 ## Propuesta de las nueve jornadas
 
@@ -173,7 +173,7 @@ Las nueve referencias de esta novena se revisaron frente a *El libro del Pueblo 
 
 ## Derechos y reutilización
 
-- Las lecturas bíblicas se migraron a paráfrasis editoriales originales basadas en El libro del Pueblo de Dios, La Biblia (traducción argentina; ficha digital Vatican.va, edición 1990). Las lecturas se presentan como paráfrasis editoriales originales, no como citas textuales. Los derechos de la traducción permanecen sujetos a evaluación.0. Conservar referencia de edición y atribución.
+- Las lecturas bíblicas se migraron a paráfrasis editoriales originales basadas en El libro del Pueblo de Dios, La Biblia (traducción argentina; ficha digital Vatican.va, edición 1990). Las lecturas se presentan como paráfrasis editoriales originales, no como citas textuales. Los derechos de la traducción permanecen sujetos a evaluación. Conservar referencia de edición y atribución.
 - Las homilías de Romero se encuentran en transcripciones de un archivo especializado. El acceso abierto no equivale a permiso de reproducción; confirmar derechos de la edición/transcripción.
 - Los documentos pontificios oficiales se citan mediante fragmentos breves; verificar condiciones de reproducción antes de publicarlos.
 - La licencia MIT del código de la PWA no cubre textos editoriales ni traducciones contemporáneas.
