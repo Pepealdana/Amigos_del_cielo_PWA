@@ -8,7 +8,7 @@
 - SHA cotejado: `08b0e55b12791935f8da2b8d24136522d371e523`.
 - Jornadas: 9/9.
 - La ficha vigente contiene tema, título, biografía diaria, aprendizaje, virtud, reflexión, intención, oración y acción. No se modificó el JSON.
-- Se recuperó el trabajo editorial de PR #243. Se reutilizó la selección temática y el cotejo transversal ya realizado, actualizando/verificando la base bíblica en la edición católica Félix Torres Amat.
+- Se recuperó el trabajo editorial de PR #243. Se reutilizó la selección temática y el cotejo transversal ya realizado, migrando la base bíblica a paráfrasis editoriales originales cotejadas en El libro del Pueblo de Dios (traducción argentina, 1990).
 
 ## 2. Verificación biográfica
 
@@ -23,7 +23,7 @@ Se evita:
 
 ## 3. Cotejo de las nueve lecturas
 
-Todas las citas se cotejaron con la edición histórica Félix Torres Amat 1883–1884, transcrita por Emendatio bajo licencia CC0-1.0. La edición digital identifica el canon católico y la versificación Vulgata.
+Las nueve referencias se cotejaron en El libro del Pueblo de Dios (traducción argentina, 1990). Las formulaciones de esta propuesta son paráfrasis editoriales originales, no transcripciones literales.
 
 | Día | Referencia | Pertinencia | Estado |
 |---:|---|---|---|
