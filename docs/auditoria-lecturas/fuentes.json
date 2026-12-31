@@ -2638,6 +2638,19 @@
       "accessed": "2026-12-31",
       "rights_status": "cita_por_evaluar",
       "note": "La web y contenidos especiales de CCEL tienen aviso de copyright propio. Se usa como localizador y referencia bibliográfica; no se considera licencia de republicación de la transcripción digital."
+    },
+    {
+      "id": "biblia-felix-torres-amat-emendatio-1883-1884",
+      "title": "La Sagrada Biblia — Félix Torres Amat, edición 1883–1884",
+      "author": "Félix Torres Amat",
+      "organization": "Montaner y Simón; transcripción Emendatio",
+      "url": "https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/",
+      "type": "biblical-primary-source",
+      "location": "Prov 3,5-6; Jn 6,35; 1 Jn 4,12; Prov 16,3; Prov 17,17; Heb 12,14; Flp 4,4; Sal 17,3 (Vulgata); Jn 14,4",
+      "accessed": "2026-12-31",
+      "copyright_notice": "La edición impresa de 1883–1884 es histórica y de dominio público. Emendatio declara CC0-1.0 para su transcripción, identifica canon católico y versificación Vulgata. La página de proyecto registra la procedencia y los escaneos de los cuatro volúmenes.",
+      "rights_status": "cita_por_evaluar",
+      "note": "Base bíblica de la propuesta editorial de San Pier Giorgio Frassati. Las nueve citas fueron cotejadas con los capítulos correspondientes. Mantener el estado cita_por_evaluar hasta el cierre jurídico transversal, aunque la edición y transcripción tengan riesgo bajo."
     }
   ]
 }
