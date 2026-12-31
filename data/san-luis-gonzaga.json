@@ -42,7 +42,7 @@
   ],
   "history": {
     "short": "Luis Gonzaga nació en 1568 en Castiglione delle Stiviere, Italia, en una familia noble. Renunció a los privilegios de su condición, ingresó en la Compañía de Jesús y murió en Roma en 1591 después de atender a enfermos durante una epidemia. Fue canonizado en 1726 y proclamado patrono de la juventud católica.",
-    "extended": "Luis Gonzaga nació el 9 de marzo de 1568 en Castiglione delle Stiviere, en una familia de la nobleza italiana. Desde pequeño recibió una educación propia de su condición social, pero desarrolló una intensa vida de oración y un fuerte deseo de entregar su vida a Dios.\n\nA los nueve años hizo voto privado de castidad. Durante su adolescencia fue enviado a varias cortes italianas y españolas, experiencias que le permitieron conocer de cerca el ambiente de la nobleza. Sin embargo, decidió renunciar a sus derechos y bienes familiares para seguir la vida religiosa.\n\nEn 1585 ingresó en la Compañía de Jesús en Roma. Allí profundizó en los estudios, la oración y el servicio. Su vida religiosa estuvo marcada por una disciplina exigente y por el deseo de crecer en el amor a Dios y al prójimo.\n\nEn 1591 Roma sufrió una epidemia. Luis colaboró en la atención de enfermos y necesitados. Después de haber atendido a una persona enferma, contrajo la enfermedad. Su estado se agravó y murió el 21 de junio de 1591, con 23 años.\n\nFue beatificado en 1605 por el papa Pablo V y canonizado por Benedicto XIII en 1726. En 1729 fue proclamado patrono de los estudiantes y, posteriormente, Pío XI lo declaró patrono de la juventud católica. Su memoria litúrgica se celebra el 21 de junio."
+    "extended": "Luis Gonzaga nació el 9 de marzo de 1568 en Castiglione delle Stiviere, en una familia de la nobleza italiana. Desde pequeño recibió una educación propia de su condición social, pero desarrolló una intensa vida de oración y un fuerte deseo de entregar su vida a Dios.\n\nA los nueve años hizo voto privado de castidad. Durante su adolescencia fue enviado a varias cortes italianas y españolas, experiencias que le permitieron conocer de cerca el ambiente de la nobleza. Sin embargo, decidió renunciar a sus derechos y bienes familiares para seguir la vida religiosa.\n\nEn 1585 ingresó en la Compañía de Jesús en Roma. Allí profundizó en los estudios, la oración y el servicio. Su vida religiosa estuvo marcada por una disciplina exigente y por el deseo de crecer en el amor a Dios y al prójimo.\n\nEn 1591 Roma sufrió una epidemia. Luis colaboró en la atención de enfermos y necesitados. Después de haber atendido a una persona enferma, contrajo la enfermedad. Su estado se agravó y murió en Roma durante la noche del 20 al 21 de junio de 1591, con 23 años.\n\nFue beatificado en 1605 por el papa Pablo V y canonizado por Benedicto XIII en 1726. En 1729 fue proclamado patrono de los estudiantes y, posteriormente, Pío XI lo declaró patrono de la juventud católica. Su memoria litúrgica se celebra el 21 de junio."
   },
   "quote": {
     "text": "¿De qué sirve ganar el mundo entero, si se pierde el alma?",
@@ -207,6 +207,18 @@
       "organization": "Jesuitas",
       "url": "https://www.jesuits.global/es/saint-blessed/san-luis-gonzaga/",
       "type": "official"
+    },
+    {
+      "title": "Luigi Gonzaga — Dicasterio de las Causas de los Santos",
+      "organization": "Santa Sede",
+      "url": "https://www.causesanti.va/it/santi-e-beati/luigi-gonzaga.html",
+      "type": "official-primary-reference"
+    },
+    {
+      "title": "Luigi Gonzaga, santo — Dizionario Biografico",
+      "organization": "Treccani",
+      "url": "https://www.treccani.it/enciclopedia/santo-luigi-gonzaga_%28Dizionario-Biografico%29/",
+      "type": "academic-reference"
     }
   ],
   "days": [
@@ -432,6 +444,6 @@
     "language": "es",
     "author": "Amigos del Cielo",
     "license": "CC BY-NC-SA 4.0",
-    "updated": "2026-09-26"
+    "updated": "2026-12-31"
   }
 }
