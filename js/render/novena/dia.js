@@ -155,7 +155,7 @@ function renderDia(
                         ? renderOracion(novena.intercessionPrayer.title, novena.intercessionPrayer.text)
                         : ""}
                     ${novena.id === "divina-misericordia" ? "" : renderOracionesComunesDelDia(novena)}
-                    ${renderOracionCierreNovena(novena, numeroDia, total)}
+                    ${novena.id === "beata-clara-fey" ? "" : renderOracionCierreNovena(novena, numeroDia, total)}
                 </div>
             `}
 
