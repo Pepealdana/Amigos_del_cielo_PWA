@@ -1,3 +1,20 @@
+### 2026-12-31 — propuesta integral de San Ignacio de Loyola preparada
+
+- Se confirmó en el catálogo maestro que San Ignacio de Loyola es la sexta novena del recorrido de `santos.json`, después de San Francisco de Asís. Archivo `data/san-ignacio-de-loyola.json`, SHA cotejado `0e3516eaf1f366e47bf8add3fa2926f68c932599`; el JSON no se modificó.
+- Se cotejaron las nueve jornadas del JSON: deseo de una vida grande, herida, conversión, peregrino, Ejercicios, compañeros, misión, encontrar a Dios en todas las cosas y amar y servir.
+- Se preparó propuesta integral con nueve ubicaciones distintas: `Autobiografía` §§1, 2, 8, 35 y 85; `Ejercicios Espirituales` Anotación 1, [235] y [233]; Carta 24 al P. Nicolás Bobadilla, apartado 5.º (Roma, 1543).
+- Se precisó que la `Autobiografía` es un relato oral de Ignacio recogido por Luis Gonçalves da Câmara en 1553–1555 y transmitido en tercera persona; no es un texto escrito directamente por Ignacio. La edición digital consultada (Bastero Monserrat, 2022) declara CC BY-NC-ND 4.0.
+- Se cotejaron los `Ejercicios Espirituales` en la transcripción española difundida por Loyola Global y una transcripción digital del texto autógrafo. No se identificó licencia de reutilización para la transcripción española consultada.
+- La carta a Bobadilla se cotejó en `Obras completas de San Ignacio de Loyola`, ed. Ignacio Iparraguirre, Madrid, 1963, vol. III, carta 24, pp. 658–662; Epp. 1, 277–282. El fragmento sobre la corrección fraterna está en el apartado 5.º, p. 660.
+- Se consultaron como fuentes oficiales de contexto la audiencia general de Francisco del 7 de septiembre de 2022 y páginas institucionales de la Compañía de Jesús sobre San Ignacio y la espiritualidad de encontrar a Dios en todas las cosas.
+- Control literal: las nueve citas/ubicaciones no repiten entre sí y no se encontraron coincidencias literales exactas con las 45 jornadas estructuradas anteriores. El control semántico global contra las otras 113 novenas sigue pendiente.
+- Se completaron nueve filas de la matriz para San Ignacio con fuente, ubicación, texto, edición, justificación, reflexión, pregunta, control de repetición y advertencias. Estados: `verificacion_documental = verificada`, `revision_editorial = por_revisar`, `estado_derechos = cita_por_evaluar`, `integracion_app = no_integrada`.
+- Se añadieron seis fichas de fuentes a `fuentes.json`. Los derechos de la edición autobiográfica, la transcripción de los Ejercicios y la edición moderna de las cartas permanecen pendientes. No integrar ni publicar.
+- Propuesta: `docs/auditoria-lecturas/PROPUESTA-EDITORIAL-SAN-IGNACIO-DE-LOYOLA.md`. Análisis: `docs/auditoria-lecturas/ANALISIS-INTEGRAL-SAN-IGNACIO-DE-LOYOLA.md`.
+- Avance al cierre: preparación estructural 54/1.071 (5,04%); propuestas aprobadas editorialmente 45/1.071 (4,20%; San José, San Antonio, San Agustín, San Benito y San Francisco); auditoría completa 0/1.071 (0,00%); novenas completamente cerradas 0/119 (0,00%). San Ignacio: propuesta 9/9, aprobación 0/9, derechos pendientes 9/9, integración 0/9.
+- Siguiente paso: presentar la propuesta integral de San Ignacio y esperar una sola aprobación global. No iniciar la séptima novena hasta recibirla.
+- PR #246 permanece abierto, draft y sin fusionar. No se fusiona sin autorización expresa.
+
 ### 2026-12-31 — aprobación editorial de San Francisco de Asís; inicio de San Ignacio de Loyola
 
 - El usuario aprobó integralmente las nueve jornadas de San Francisco de Asís. Las nueve filas de la matriz quedan `revision_editorial = aprobada_por_usuario`; se mantienen `estado_derechos = cita_por_evaluar` e `integracion_app = no_integrada`.
