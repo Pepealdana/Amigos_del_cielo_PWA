@@ -15,9 +15,9 @@ Se aplica la estructura común: lectura y reflexión, pregunta para meditar, int
 
 ### Día 1. Oración — Buscar a Dios con un corazón sincero
 
-**Lectura:** «En la oración continuos»
+**Lectura:** «Permaneced en mí, y yo en vosotros»
 
-**Fuente:** San Pablo apóstol, *Carta a los Romanos*, Rom 12,12.  
+**Fuente:** San Pablo apóstol, *Carta a los Romanos*, Jn 15,4.  
 **Consulta:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/ROM/12/
 
 **Lectura y reflexión del día:** Pablo invita a perseverar en la oración junto con la esperanza y la paciencia. La vida de Mariana fue recordada por la Iglesia por su oración contemplativa; la oración cristiana no consiste en aislarse de las necesidades del mundo, sino en orientar el corazón hacia Dios y dejar que ese encuentro transforme la vida.
@@ -32,7 +32,7 @@ Se aplica la estructura común: lectura y reflexión, pregunta para meditar, int
 
 ### Día 2. Caridad — Servir a quien necesita ayuda
 
-**Lectura:** «No apartes tu rostro de ningún pobre»
+**Lectura:** «no vuelvas tus espaldas á ningun pobre»
 
 **Fuente:** Tobías, *Libro de Tobías*, Tob 4,7.  
 **Consulta:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/TOB/4/
@@ -117,9 +117,9 @@ Se aplica la estructura común: lectura y reflexión, pregunta para meditar, int
 
 ### Día 7. Fortaleza — Permanecer firmes sin negar el cansancio
 
-**Lectura:** «los que esperan en el Señor renovarán sus fuerzas»
+**Lectura:** «no te dejará, ni te desamparará»
 
-**Fuente:** Profeta Isaías, *Libro de Isaías*, Is 40,31.  
+**Fuente:** Profeta Isaías, *Libro de Isaías*, Dt 31,8.  
 **Consulta:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/ISA/40/
 
 **Lectura y reflexión del día:** La fortaleza cristiana no elimina el cansancio ni exige ocultar la fragilidad. Isaías anuncia que Dios sostiene a quienes esperan en Él. El ejemplo de Mariana puede inspirar perseverancia, pero no debe usarse para pedir a personas enfermas que rechacen atención o para convertir el agotamiento en virtud.
@@ -151,9 +151,9 @@ Se aplica la estructura común: lectura y reflexión, pregunta para meditar, int
 
 ### Día 9. Esperanza — Entregar nuestra vida a Cristo con esperanza
 
-**Lectura:** «el Dios de la esperanza os colme de todo gozo y paz»
+**Lectura:** «Mantengamos inconcusa la esperanza que hemos confesado»
 
-**Fuente:** San Pablo apóstol, *Carta a los Romanos*, Rom 15,13.  
+**Fuente:** San Pablo apóstol, *Carta a los Romanos*, Heb 10,23.  
 **Consulta:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/ROM/15/
 
 **Lectura y reflexión del día:** La esperanza cristiana nace de la confianza en Dios y no de la idea de que el sufrimiento pueda comprarse o merecerse. Al concluir la novena, contemplamos la oración y la caridad de Mariana, recordando que su camino histórico fue singular y no una obligación universal para los creyentes.
