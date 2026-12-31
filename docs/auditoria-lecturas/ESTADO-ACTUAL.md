@@ -1,3 +1,14 @@
+### 2026-12-31 — Santa Teresita de Lisieux completada y siguiente novena identificada
+
+- Se completaron las nueve jornadas de Santa Teresita de Lisieux (n.º 23) en la matriz. Se priorizaron Ms A, Ms B, Ms C, PN 17 y las cartas LT 197, LT 221 y LT 244. Se añadieron nueve fuentes al registro, que ahora contiene 241 entradas.
+- Se crearon `PROPUESTA-EDITORIAL-SANTA-TERESITA-DE-LISIEUX.md` y `ANALISIS-INTEGRAL-SANTA-TERESITA-DE-LISIEUX.md`. Se ajustaron las traducciones para conservar con mayor precisión el sentido del original francés: Ms B 3v («el amor contenía todas las vocaciones») y LT 221 («quisiera salvarlas incluso después de mi muerte»).
+- Santa Teresita: 9/9 `verificacion_documental = verificada`; 9/9 `revision_editorial = aprobada_por_usuario` por autorización general; derechos 9/9 `cita_por_evaluar`; integración 0/9 `no_integrada`. El JSON `data/santa-teresita-de-lisieux.json` permanece sin cambios. La verificación documental registra fuentes y localizaciones corroboradas; el cotejo crítico directo de algunos facsímiles y la revisión final de traducciones siguen pendientes y están señalados en los documentos.
+- Derechos: las obras originales de Teresa son históricas, pero no se presume libertad de reutilización de transcripciones digitales, fotografías, ediciones críticas ni traducciones institucionales. La cita de Primera Comunión requiere permiso o sustitución por paráfrasis antes de publicar. No integrar hasta resolver derechos.
+- Control literal preliminar: sin duplicados exactos en las nueve jornadas. Revisión semántica transversal pendiente.
+- Conteos recalculados: aprobación editorial 207/1.071 (19,33%; 23/119 novenas); verificación documental 206/1.071 (19,24%); jornadas con propuesta/documentación 207/1.071 (19,33%); derechos pendientes 207; integración pendiente 207.
+- Siguiente novena en el catálogo de santos: **Santa Catalina de Siena**, `data/santa-catalina-de-siena.json` (n.º 24). Iniciar recuperación de propuesta previa y cotejo del JSON vigente.
+- PR #246 permanece abierto, Draft y sin fusionar. Rama `audit/lecturas-diarias-matriz-base`.
+
 ### 2026-12-31 — aprobación de Santa Teresa y cambio de flujo de trabajo
 
 - El usuario aprobó las nueve jornadas de Santa Teresa de Ávila y otorgó autorización general para que las propuestas restantes que superen los controles editoriales se registren sin solicitar aprobación individual por novena. Se mantiene el derecho del usuario a revisar el informe consolidado final.
