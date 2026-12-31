@@ -4,7 +4,7 @@
 Archivo: `data/san-cayetano.json`  
 SHA cotejado, sin modificaciones: `2c9520aa51f28cab3f7b691093f4d6f3838452b9`  
 Fecha de cotejo: 2026-12-31  
-Estado: **pendiente de aprobación editorial global del usuario**.
+Estado: **aprobada editorialmente por el usuario** (9/9 jornadas; autorización general confirmada el 31-12-2026).
 
 ## Hilo conductor
 
@@ -18,7 +18,7 @@ Cayetano dejó correspondencia. La edición bibliográfica identificada es *Le l
 
 Traducción propia: «Las almas no se purifican con el fervor del afecto, sino con el fervor de las obras».
 
-**Reserva importante:** se verificó la atribución en la fuente oficial del Dicasterio y la existencia bibliográfica de la edición, pero no se tuvo acceso directo a la página impresa 31. La matriz registra esta reserva; no se presenta como cotejo facsimilar directo. Derechos de edición y transcripción pendientes.
+**Verificación del día 5 cerrada:** la carta oficial de Juan Pablo II en español reproduce la traducción de la frase y enlaza la nota [1] a la fuente original; el Dicasterio de las Causas de los Santos reproduce el original italiano y cita *Lettere di S. Gaetano da Thiene*, ed. Francesco Andreu, Città del Vaticano, 1954, p. 31. La atribución, formulación y localización bibliográfica quedan confirmadas por dos fuentes oficiales de la Santa Sede. No se afirma haber inspeccionado el facsímil impreso. Los derechos de edición, transcripción y traducción siguen pendientes.
 
 No se conocen escritos sistemáticos de Cayetano equiparables a una regla espiritual extensa. Se evita inventar citas y se priorizan ocho pasajes bíblicos y una frase epistolar identificada.
 
@@ -140,7 +140,7 @@ No se conocen escritos sistemáticos de Cayetano equiparables a una regla espiri
 
 **Compromiso del día:** Haz hoy una obra de misericordia concreta y discreta, procurando escuchar primero a la persona que deseas ayudar.
 
-**Advertencia de contexto y derechos:** El Dicasterio de las Causas de los Santos atribuye esta frase a Cayetano y remite a *Lettere di S. Gaetano da Thiene* (1954), p. 31. Se localizó el registro bibliográfico del volumen, pero no se tuvo acceso directo a la página impresa para cotejar el facsímil. La atribución se presenta como respaldada por fuente oficial, con comprobación primaria directa pendiente. Traducción propia. Derechos de edición y transcripción pendientes.
+**Advertencia de contexto y derechos:** La frase se verifica mediante dos fuentes oficiales: la carta de Juan Pablo II en español, que reproduce la traducción y enlaza la nota [1] a la fuente original, y el Dicasterio de las Causas de los Santos, que reproduce el italiano y precisa la referencia *Lettere di S. Gaetano da Thiene* (1954), p. 31. No se afirma haber inspeccionado el facsímil impreso. Traducción propia. Derechos de edición, transcripción y traducción pendientes.
 
 ---
 
@@ -262,3 +262,8 @@ No se conocen escritos sistemáticos de Cayetano equiparables a una regla espiri
 ## Decisión solicitada
 
 La aprobación global cubre las nueve lecturas, la cita epistolar, las reflexiones, preguntas, intenciones, oraciones, compromisos y advertencias. No resuelve derechos ni autoriza publicación. Tras la aprobación solo se cambiará `revision_editorial`; los derechos seguirán pendientes y la integración continuará en `no_integrada`.
+
+
+## Cierre de verificación documental — 31-12-2026
+
+La jornada 5 queda marcada como `verificada`. Se cotejó la formulación italiana en la biografía oficial del Dicasterio y su traducción española en la carta de Juan Pablo II. Ambas remiten a la fuente original y la segunda conserva la nota bibliográfica [1]. La localización exacta de la edición de 1954, página 31, queda confirmada; no se declara cotejo facsimilar directo. La aprobación editorial de las nueve jornadas permanece vigente. Derechos 9/9 `cita_por_evaluar`; integración 0/9 `no_integrada`.
