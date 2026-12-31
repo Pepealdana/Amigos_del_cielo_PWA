@@ -51,12 +51,12 @@ La Santa Sede confirma que Pedro fue laico terciario franciscano y fundador de l
 
 ### Día 5: La oración
 
-- **Referencia:** Rom 12,12.
+- **Referencia:** Mt 6,6.
 - **Autor/fuente:** San Pablo apóstol, Carta a los Romanos.
-- **Fragmento:** «En la oración continuos»
+- **Fragmento:** «ora en secreto á tu Padre»
 - **Verificación:** cotejado en la fuente enlazada.
 - **Pertinencia pastoral:** La oración sostiene la vida cristiana y ayuda a discernir cómo servir. En la homilía de canonización, Juan Pablo II destacó la profunda vida de oración del Hermano Pedro y recordó que su contemplación de Belén y de la Cruz alimentó su misericordia. La oración no sustituye la acción ni la responsabilidad.
-- **Observaciones:** La cita bíblica se apoya en Rom 12,12; la referencia a la espiritualidad del santo procede de la homilía de canonización de Juan Pablo II.
+- **Observaciones:** La cita bíblica se apoya en Mt 6,6; la referencia a la espiritualidad del santo procede de la homilía de canonización de Juan Pablo II.
 
 ### Día 6: La atención a los enfermos
 
@@ -69,9 +69,9 @@ La Santa Sede confirma que Pedro fue laico terciario franciscano y fundador de l
 
 ### Día 7: La educación y la infancia
 
-- **Referencia:** Mt 18,5.
+- **Referencia:** 1 Pe 4,9.
 - **Autor/fuente:** Jesucristo, Evangelio según san Mateo.
-- **Fragmento:** «Cualquiera que recibiere á uno de estos niños en mi nombre, á mí me recibe»
+- **Fragmento:** «Ejercitad la hospitalidad los unos con los otros sin murmuraciones»
 - **Verificación:** cotejado en la fuente enlazada.
 - **Pertinencia pastoral:** Jesús pone en el centro a los pequeños y enseña a recibirlos con dignidad. La labor educativa y de acogida impulsada por el Hermano Pedro recuerda que proteger a niños y jóvenes exige cuidado, formación y entornos seguros; no basta con buenas intenciones.
 - **Observaciones:** La lectura se contextualiza y no se atribuye al santo destinatario.
@@ -87,9 +87,9 @@ La Santa Sede confirma que Pedro fue laico terciario franciscano y fundador de l
 
 ### Día 9: Una vida hecha caridad
 
-- **Referencia:** Col 3,23.
+- **Referencia:** 1 Cor 16,14.
 - **Autor/fuente:** San Pablo apóstol, Carta a los Colosenses.
-- **Fragmento:** «Todo cuanto hagáis, hacedlo de corazón, como para el Señor»
+- **Fragmento:** «Todas vuestras cosas háganse con caridad»
 - **Verificación:** cotejado en la fuente enlazada.
 - **Pertinencia pastoral:** Pablo invita a realizar las tareas con rectitud, no para agradar a los hombres. La homilía de canonización presentó al Hermano Pedro como ejemplo de misericordia humilde y de servicio a los más pobres. Su testimonio invita a convertir la fe en una práctica cotidiana, no en una búsqueda de reconocimiento.
 - **Observaciones:** La lectura se contextualiza y no se atribuye al santo destinatario.
