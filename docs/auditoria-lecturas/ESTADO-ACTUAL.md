@@ -1,3 +1,12 @@
+### 2026-12-31 — aprobación editorial de San José Gregorio Hernández
+
+- El usuario aprobó integralmente las nueve jornadas. Las nueve filas quedan `revision_editorial = aprobada_por_usuario`; se mantienen `estado_derechos = cita_por_evaluar` e `integracion_app = no_integrada`.
+- La propuesta usa ocho pasajes de *El libro del Pueblo de Dios* (1990) y una cita auténtica del prólogo de *Elementos de Filosofía* (1912). La edición universitaria de 2022 declara CC BY 4.0; compatibilidad con CC BY-NC-SA 4.0 del proyecto pendiente.
+- Preparación estructural: 144/1.071 (13,45%). Propuestas aprobadas editorialmente: 144/1.071 (13,45%; 16 novenas). Auditoría completa: 0/1.071 (0,00%). Novenas completamente cerradas: 0/119 (0,00%).
+- San José Gregorio Hernández: propuesta 9/9, aprobación 9/9, derechos pendientes 9/9, integración 0/9.
+- Siguiente novena según catálogo maestro: pendiente de determinar mediante lectura directa de los cuatro catálogos en orden oficial.
+- PR #246 permanece abierto, draft y sin fusionar. No fusionar sin autorización explícita.
+
 ### 2026-12-31 — propuesta integral de San José Gregorio Hernández preparada
 
 - San José Gregorio Hernández es la novena n.º 16 del catálogo maestro de santos, después de San Expedito. Archivo `data/san-jose-gregorio-hernandez.json`; SHA cotejado `bcc65f1cced7d1499301dd697b92c8d402bbb80b`; JSON sin modificar.
