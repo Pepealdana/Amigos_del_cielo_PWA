@@ -508,6 +508,45 @@
       "note": "El sitio indica que, según su conocimiento, los textos accesibles no estarían sujetos a copyright, pero advierte que no sustituyen ediciones modernas. Esta declaración no basta para resolver los derechos de cada edición, transcripción, traducción ni la compatibilidad con la licencia CC BY-NC-SA 4.0 del proyecto.",
       "accessed": "2026-12-31",
       "rights_status": "cita_por_evaluar"
+    },
+    {
+      "id": "regula-benedicti-trust-v12",
+      "title": "Regla de los monjes — Regula Benedicti Library, versión 1.2",
+      "author": "San Benito de Nursia; edición preparada por Brian Junyor",
+      "organization": "Regula Benedicti Trust",
+      "url": "https://regulabenedicti.org/library/rule/v1.2/prologue/",
+      "type": "primary-monastic-rule",
+      "location": "Prólogo §§1–2, 45, 49–50; capítulos 3 §3, 4 §73, 5 §1, 6 §6, 7 §12, 48 §§1–2, 58 §7 y 72 §§3–5",
+      "accessed": "2026-12-31",
+      "copyright_notice": "La Regula Benedicti Trust identifica CC BY 4.0 para la edición y contribuciones editoriales; en páginas de la versión 1.1 indica que el latín histórico es de dominio público. Debe confirmarse el alcance exacto de la licencia para la transcripción latina de la versión 1.2. Las traducciones españolas de trabajo son propias y requieren revisión antes de publicar.",
+      "rights_status": "cita_por_evaluar",
+      "note": "Fuente primaria para las nueve propuestas de San Benito. Se consultó el texto latino y la ubicación exacta de cada pasaje en la edición digital versión 1.2. No se utilizó la traducción inglesa; las versiones españolas son traducciones de trabajo. La consulta y la indicación de licencia no sustituyen la evaluación jurídica de la edición concreta."
+    },
+    {
+      "id": "gregorio-magno-dialogos-ii-san-benito",
+      "title": "Diálogos, libro II — Vida de San Benito",
+      "author": "San Gregorio Magno",
+      "organization": "Biblioteca monástica OSB (transcripción digital de traducción histórica)",
+      "url": "https://www.archive.osb.org/gen/greg/dia-05.html",
+      "type": "primary-hagiographical-source",
+      "location": "Libro II, capítulos 1–38; especialmente cap. 3 (episodio de la comunidad que pidió a Benito como abad)",
+      "accessed": "2026-12-31",
+      "copyright_notice": "La obra latina antigua es histórica; la traducción y la transcripción digital consultadas requieren evaluación independiente. No se reproducen extractos extensos.",
+      "rights_status": "cita_por_evaluar",
+      "note": "Fuente hagiográfica principal para episodios de la vida de Benito. Se utiliza como testimonio de la memoria espiritual transmitida por Gregorio, no como biografía moderna ni prueba independiente de cada episodio extraordinario."
+    },
+    {
+      "id": "benedicto-xvi-audiencia-san-benito-2008",
+      "title": "Audiencia general del 9 de abril de 2008 — San Benito de Nursia",
+      "author": "Benedicto XVI",
+      "organization": "Santa Sede",
+      "url": "https://www.vatican.va/content/benedict-xvi/es/audiences/2008/documents/hf_ben-xvi_aud_20080409.html",
+      "type": "official-pontifical-catechesis",
+      "location": "Fuente histórica de la vida de Benito; naturaleza de los Diálogos II; oración, escucha, Regla, comunidad, servicio y paz",
+      "accessed": "2026-12-31",
+      "copyright_notice": "La consulta de la página de la Santa Sede no implica permiso de reproducción.",
+      "rights_status": "cita_por_evaluar",
+      "note": "Fuente oficial para el contexto biográfico y la interpretación espiritual de la Regla. Benedicto XVI advierte que los Diálogos no son una biografía en sentido clásico, sino una obra orientada a mostrar un modelo de vida contemplativa."
     }
   ]
 }
