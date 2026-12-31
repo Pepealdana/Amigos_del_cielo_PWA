@@ -141,7 +141,7 @@ function renderDia(
                     ${dia.learning?.text || dia.life?.text
                         ? renderTransicionNovena("Llevemos ahora esta enseñanza a nuestra propia vida y presentemos al Señor aquello que necesita crecer, sanar o fortalecerse en nosotros.")
                         : ""}
-                    ${dia.reflection ? renderOracion("Para meditar", dia.reflection) : ""}
+                    ${dia.reflection ? renderOracion("Reflexión", dia.reflection) : ""}
                     ${dia.intention?.text
                         ? `
                             ${renderTransicionNovena("Con esta reflexión en el corazón, unamos nuestra oración a la siguiente intención.")}
@@ -149,13 +149,13 @@ function renderDia(
                         `
                         : ""}
                     ${dia.action ? renderListaSeccion("Compromiso del día", [dia.action]) : ""}
+                    ${renderTransicionNovena("Presentemos ahora nuestra súplica, confiando en la intercesión y el ejemplo que hemos contemplado.")}
+                    ${renderOracionesDelDia(novena, dia)}
                     ${novena.id === "beata-clara-fey" && novena.intercessionPrayer?.text
                         ? renderOracion(novena.intercessionPrayer.title, novena.intercessionPrayer.text)
                         : ""}
-                    ${renderTransicionNovena("Presentemos ahora nuestra súplica, confiando en la intercesión y el ejemplo que hemos contemplado.")}
-                    ${renderOracionesDelDia(novena, dia)}
                     ${novena.id === "divina-misericordia" ? "" : renderOracionesComunesDelDia(novena)}
-                    ${renderOracionCierreNovena(novena, numeroDia, total)}
+                    ${novena.id === "beata-clara-fey" ? "" : renderOracionCierreNovena(novena, numeroDia, total)}
                 </div>
             `}
 

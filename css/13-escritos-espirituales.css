@@ -46,3 +46,66 @@
 .spiritual-companion-source,.spiritual-companion-note{margin:.2rem 0;color:var(--color-text-muted,#687782);font-size:.86rem;line-height:1.5}
 .spiritual-companion-guide,.spiritual-companion-question{margin:.8rem 0 0;line-height:1.65}
 .spiritual-companion a{color:var(--color-primary,#2C4A6B);text-decoration:underline}
+
+
+/* Marcos editoriales para distinguir guía, reflexión y oración */
+.novena-prayer-flow {
+    display: flow-root;
+}
+.novena-prayer-transition {
+    margin: 1.35rem 0;
+    padding: .9rem 1.05rem;
+    border-left: 3px solid var(--color-accent, #D9B66B);
+    border-radius: 0 14px 14px 0;
+    background: var(--color-surface-muted, rgba(44, 74, 107, .07));
+    color: var(--color-text-muted, #687782);
+    font-style: italic;
+    font-size: 1rem;
+    line-height: 1.75;
+}
+.novena-prayer-flow > .prayer {
+    margin: 1.25rem 0;
+    padding: 1.1rem 1.15rem;
+    border: 1px solid var(--border-subtle, rgba(44, 74, 107, .2));
+    border-radius: 18px;
+    background: var(--color-surface, #fff);
+}
+.novena-prayer-flow > .prayer .prayer-title {
+    margin-top: 0;
+}
+.novena-prayer-flow > .prayer .prayer-content {
+    font-size: 1.06em;
+    line-height: 1.8;
+}
+.spiritual-companion {
+    margin: 1.45rem 0;
+    padding: 1.25rem 1.3rem;
+    border: 1px solid var(--border-subtle, rgba(44, 74, 107, .22));
+    border-top: 3px solid var(--color-accent, #D9B66B);
+    border-radius: 18px;
+    background: var(--color-surface, #fff);
+}
+.spiritual-companion blockquote {
+    font-size: 1.1em;
+    line-height: 1.85;
+}
+.spiritual-companion-guide,
+.spiritual-companion-question {
+    font-size: 1.04em;
+    line-height: 1.8;
+}
+.novena-bible-reading {
+    margin: 1.25rem 0;
+    padding: 1.1rem 1.2rem;
+    border: 1px solid var(--border-subtle, rgba(44, 74, 107, .18));
+    border-left: 3px solid var(--color-accent, #D9B66B);
+    border-radius: 16px;
+    background: var(--color-surface-muted, rgba(44, 74, 107, .05));
+}
+@media (max-width: 600px) {
+    .spiritual-companion,
+    .novena-prayer-flow > .prayer,
+    .novena-bible-reading {
+        padding: 1rem;
+    }
+}
