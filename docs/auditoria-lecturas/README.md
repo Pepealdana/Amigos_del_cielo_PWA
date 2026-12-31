@@ -46,6 +46,14 @@ Los informes mostrarán siempre el avance con cantidades y porcentajes separados
 ## Derechos y uso de citas
 La atribución no equivale por sí sola a autorización de reproducción. Registrar la edición y los derechos conocidos; valorar cada uso conforme a su contexto y jurisdicción. No asumir que un texto alojado en un sitio eclesial es de dominio público. Si los derechos o las condiciones de uso no están claros, no integrar la cita hasta resolverlo.
 
+
+
+## Unidad de trabajo: novena completa
+
+La auditoría se aborda por novena completa, no jornada por jornada de forma aislada. Primero se estudian los nueve días en conjunto para definir hilo conductor, progresión espiritual, función específica de cada jornada y posibles solapamientos. Después se diseña una asignación comparativa de fuentes y citas para los nueve días, evitando repeticiones y asegurando que cada texto aporte algo distinto. Finalmente se verifica cada cita de forma individual —literalidad, autoría, ubicación, contexto y derechos— y se revisa la novena completa en lectura consecutiva antes de integrarla.
+
+Este método evita búsquedas panorámicas repetidas y permite detectar redundancias desde el principio. No rebaja los controles: ninguna cita queda aprobada sin verificación y evaluación de derechos propias.
+
 ## Flujo de auditoría
 1. Confirmar el tema y la intención de la jornada contra el JSON vigente.
 2. Investigar fuentes específicas y localizar el texto en una fuente primaria u oficial cuando sea posible.
