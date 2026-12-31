@@ -123,38 +123,27 @@ function renderDia(
                     ${escaparHTML(dia.title)}
                 </h3>
 
-                ${crearChip(escaparHTML(dia.virtue || ""))}
                 <div class="divider"></div>
 
                 <div class="novena-prayer-flow">
                     ${dia.life?.text
-                        ? renderOracion(dia.life.title || "Consideración del día", dia.life.text)
+                        ? renderOracion(dia.life.title || "Conozcamos su vida", dia.life.text)
+                        : ""}
+                    ${dia.life?.text
+                        ? renderTransicionNovena("Al contemplar este testimonio, descubrimos una enseñanza que también puede iluminar nuestra vida. Abramos el corazón para recibirla.")
                         : ""}
                     ${renderLecturaBiblicaDelDia(dia)}
-                    ${dia.life?.text
-                        ? renderTransicionNovena("A la luz de este camino, detengámonos a reconocer qué nos enseña hoy este testimonio.")
-                        : ""}
                     ${renderAcompanamientoEspiritual(novena, dia)}
-                    ${dia.learning?.text
-                        ? renderOracion(dia.learning.title || "¿Qué podemos aprender?", dia.learning.text)
-                        : ""}
-                    ${dia.learning?.text || dia.life?.text
-                        ? renderTransicionNovena("Llevemos ahora esta enseñanza a nuestra propia vida y presentemos al Señor aquello que necesita crecer, sanar o fortalecerse en nosotros.")
-                        : ""}
-                    ${dia.reflection ? renderOracion("Para meditar", dia.reflection) : ""}
                     ${dia.intention?.text
                         ? `
-                            ${renderTransicionNovena("Con esta reflexión en el corazón, unamos nuestra oración a la siguiente intención.")}
+                            ${renderTransicionNovena("Guardemos esta enseñanza en el corazón y presentemos al Señor la intención que hoy nos acompaña.")
+                            }
                             ${renderOracion("Intención del día", dia.intention.text)}
                         `
                         : ""}
-                    ${dia.action ? renderListaSeccion("Compromiso del día", [dia.action]) : ""}
-                    ${novena.id === "beata-clara-fey" && novena.intercessionPrayer?.text
-                        ? renderOracion(novena.intercessionPrayer.title, novena.intercessionPrayer.text)
-                        : ""}
-                    ${renderTransicionNovena("Presentemos ahora nuestra súplica, confiando en la intercesión y el ejemplo que hemos contemplado.")}
+                    ${renderTransicionNovena("Confiemos al Señor nuestros deseos y necesidades, y pidamos la intercesión de " + (novena.name || novena.title || "este santo") + " para vivir con fidelidad el camino de la fe.")}
                     ${renderOracionesDelDia(novena, dia)}
-                    ${novena.id === "divina-misericordia" ? "" : renderOracionesComunesDelDia(novena)}
+                    ${renderOracionesComunesDelDia(novena)}
                     ${renderOracionCierreNovena(novena, numeroDia, total)}
                 </div>
             `}
