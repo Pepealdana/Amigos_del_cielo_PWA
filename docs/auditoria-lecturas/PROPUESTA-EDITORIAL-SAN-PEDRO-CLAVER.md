@@ -10,7 +10,7 @@ Estado: **pendiente de aprobación editorial global del usuario**.
 
 **«Reconocer la dignidad humana y convertir la fe en servicio, justicia y fraternidad».**
 
-Se conservan los nueve temas, títulos e intenciones del JSON. Las nueve lecturas bíblicas se seleccionan en *El libro del Pueblo de Dios* (traducción argentina, 1990), sin repetir las referencias registradas en las diez novenas anteriores.
+Se conservan los nueve temas, títulos e intenciones del JSON. Las nueve lecturas bíblicas se seleccionan en *El libro del Pueblo de Dios* (traducción argentina, 1990), sin repetir las referencias registradas en las diez novenas anteriores. Para respetar los derechos de esa traducción, esta propuesta presenta paráfrasis editoriales y no transcribe literalmente los versículos.
 
 ## Criterio histórico imprescindible
 
@@ -29,7 +29,7 @@ También se evita:
 
 **Título del JSON:** Una vocación que fue tomando forma
 
-**Lectura:** «Él hace justicia al huérfano y a la viuda, ama al extranjero y le da ropa y alimento. También ustedes amarán al extranjero, ya que han sido extranjeros en Egipto.»
+**Paráfrasis editorial de Deuteronomio 10,18-19 (no es cita literal):** Dios defiende al huérfano y a la viuda, cuida al extranjero y pide a su pueblo que también lo ame y proteja.
 
 **Fuente:** Deuteronomio 10,17-19, *El libro del Pueblo de Dios* (traducción argentina, 1990), Deuteronomio 10,18-19.
 
@@ -53,7 +53,7 @@ También se evita:
 
 **Título del JSON:** Dejar que la fe oriente las decisiones
 
-**Lectura:** «El me envió a llevar la Buena Noticia a los pobres, a anunciar la liberación a los cautivos y la vista a los ciegos, a dar la libertad a los oprimidos.»
+**Paráfrasis editorial de Lucas 4,18 (no es cita literal):** Jesús anuncia una misión de buena noticia para los pobres y de liberación para cautivos y oprimidos.
 
 **Fuente:** Lucas 4,16-21, *El libro del Pueblo de Dios* (traducción argentina, 1990), Lucas 4,18.
 
@@ -77,7 +77,7 @@ También se evita:
 
 **Título del JSON:** Encontrarse con una realidad que interpela
 
-**Lectura:** «Acuérdense de los que están presos, como si ustedes lo estuvieran con ellos, y de los que son maltratados, como si ustedes estuvieran en su mismo cuerpo.»
+**Paráfrasis editorial de Hebreos 13,3 (no es cita literal):** La comunidad cristiana debe recordar a quienes están presos y a quienes reciben malos tratos, como si compartiera su situación.
 
 **Fuente:** Hebreos 13,1-3, *El libro del Pueblo de Dios* (traducción argentina, 1990), Hebreos 13,3.
 
@@ -101,7 +101,7 @@ También se evita:
 
 **Título del JSON:** Ver a la persona antes que la condición
 
-**Lectura:** «Practiquen el derecho y la justicia; libren al explotado de la mano del opresor; no maltraten ni hagan violencia al extranjero, al huérfano y a la viuda.»
+**Paráfrasis editorial de Jeremías 22,3 (no es cita literal):** El profeta exige practicar el derecho, hacer justicia y liberar al explotado de la mano del opresor.
 
 **Fuente:** Jeremías 22,1-5, *El libro del Pueblo de Dios* (traducción argentina, 1990), Jeremías 22,3.
 
@@ -125,7 +125,7 @@ También se evita:
 
 **Título del JSON:** La caridad también se vuelve acción
 
-**Lectura:** «Lo mismo pasa con la fe: si no va acompañada de las obras, está completamente muerta.»
+**Paráfrasis editorial de Santiago 2,17 (no es cita literal):** La fe que no se traduce en obras concretas para responder a las necesidades del prójimo queda vacía.
 
 **Fuente:** Santiago 2,14-17, *El libro del Pueblo de Dios* (traducción argentina, 1990), Santiago 2,17.
 
@@ -149,7 +149,7 @@ También se evita:
 
 **Título del JSON:** Anunciar a Cristo con paciencia
 
-**Lectura:** «Este es el ayuno que yo amo: soltar las cadenas injustas, desatar los lazos del yugo, dejar en libertad a los oprimidos y romper todos los yugos.»
+**Paráfrasis editorial de Isaías 58,6 (no es cita literal):** El ayuno que agrada a Dios rompe yugos injustos, libera a los oprimidos y deshace las cadenas de la opresión.
 
 **Fuente:** Isaías 58,6-10, *El libro del Pueblo de Dios* (traducción argentina, 1990), Isaías 58,6.
 
@@ -173,7 +173,7 @@ También se evita:
 
 **Título del JSON:** No permanecer indiferente
 
-**Lectura:** «Se te ha indicado, hombre, qué es lo bueno y qué exige de ti el Señor: nada más que practicar la justicia, amar la fidelidad y caminar humildemente con tu Dios.»
+**Paráfrasis editorial de Miqueas 6,8 (no es cita literal):** Dios pide practicar la justicia, amar la fidelidad y caminar humildemente con Él.
 
 **Fuente:** Miqueas 6,6-8, *El libro del Pueblo de Dios* (traducción argentina, 1990), Miqueas 6,8.
 
@@ -197,7 +197,7 @@ También se evita:
 
 **Título del JSON:** Servir durante años sin abandonar la misión
 
-**Lectura:** «Hijitos míos, no amemos solamente con la lengua y de palabra, sino con obras y de verdad.»
+**Paráfrasis editorial de 1 Juan 3,18 (no es cita literal):** El amor fraterno no debe quedarse en palabras: se expresa mediante obras y verdad.
 
 **Fuente:** 1 Juan 3,16-18, *El libro del Pueblo de Dios* (traducción argentina, 1990), 1 Juan 3,18.
 
@@ -221,7 +221,7 @@ También se evita:
 
 **Título del JSON:** La caridad que permanece
 
-**Lectura:** «Y no ya como un esclavo, sino como algo mucho mejor que un esclavo: como un hermano querido.»
+**Paráfrasis editorial de Filemón 16 (no es cita literal):** Onésimo debe ser recibido no solo como siervo, sino como hermano querido en el Señor.
 
 **Fuente:** Filemón 8-16, *El libro del Pueblo de Dios* (traducción argentina, 1990), Filemón 16.
 
