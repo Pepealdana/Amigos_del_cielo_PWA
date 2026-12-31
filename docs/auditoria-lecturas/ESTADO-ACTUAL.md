@@ -1,3 +1,14 @@
+### 2026-12-31 — Santa Gemma Galgani completada
+
+- Santa Gemma Galgani (n.º 28): 9/9 jornadas completadas y registradas. Se priorizaron la Autobiografía (propósitos de 1896 y de la Primera Comunión) y el Diario (19-07-1900), con traducciones de trabajo propias desde el italiano. Los fragmentos directos suman 18 palabras de la Autobiografía y tres del Diario.
+- Las siete citas bíblicas de la propuesta histórica Reina-Valera se revisaron: se conservaron cinco ejes pertinentes y se sustituyeron las referencias repetidas; las citas finales son LPD 1990: Rom 8,28; Jn 15,4-5; St 1,5; Sal 25,4; 1 Jn 4,7-8. No se conservó la traducción Reina-Valera.
+- Se documentó que los estigmas y experiencias místicas son testimonios recogidos en sus escritos, no requisitos de santidad ni nueva Revelación pública. No se idealiza el sufrimiento ni se presenta a Gemma como religiosa de clausura; no fue admitida en una comunidad y vivió como laica acogida por la familia Giannini.
+- Derechos 9/9 `cita_por_evaluar`; integración 0/9. JSON sin cambios. Se añadieron nueve fuentes al inventario.
+- Conteos recalculados: aprobación editorial 252/1.071 (23,53%; 28/119 novenas); verificación documental 251/1.071 (23,44%); jornadas con propuesta/documentación 252/1.071 (23,53%); derechos pendientes 252; integración pendiente 252.
+- Inventario de fuentes: 285 registros.
+- Siguiente novena del catálogo: **Santa Laura Montoya** (n.º 29), `data/santa-laura-montoya.json`.
+- PR #246 permanece abierto, Draft y sin fusionar. Rama `audit/lecturas-diarias-matriz-base` con 282 commits ahead y 0 behind de `main`.
+
 ### 2026-12-31 — Santa Filomena completada con excepción crítica de catalogación
 
 - Santa Filomena (n.º 27): 9/9 jornadas completadas y registradas con autorización editorial general. Las nueve citas Reina-Valera 1909 se sustituyeron por LPD 1990; no se conservó ninguna cita antigua ni se cambió solamente la etiqueta de traducción. Se añadieron 13 fuentes al inventario.
