@@ -1080,3 +1080,12 @@ Copiar y pegar el siguiente texto sin modificar:
 - Derechos: las paráfrasis son originales; no se reproducen traducciones extensas. Aun así, la situación de derechos de la traducción bíblica consultada y de la traducción inglesa de Confessio sigue pendiente de evaluación. No publicar ni integrar como texto citado hasta resolverlo.
 - La preparación documental del bloque 10 está completa para revisión editorial del usuario. No iniciar el bloque 11 hasta que el usuario apruebe expresamente este bloque.
 - PR #246 permanece abierto, Draft y sin fusionar.
+
+
+### 2026-12-31 — Aprobación del bloque 10 e inicio del bloque 11 (novenas 62–64)
+
+- El usuario aprobó expresamente el bloque 10: San Patricio (59), San Pedro Apóstol (60) y San Pablo Apóstol (61). Se registró `revision_editorial=aprobada_por_usuario` en sus 27 jornadas. Se mantienen `estado_derechos=cita_por_evaluar` e `integracion_app=no_integrada`; la aprobación editorial no resuelve derechos ni autoriza integración automática.
+- El catálogo maestro `data/catalog/santos.json` confirma el orden siguiente: 62 Santiago Apóstol (`data/santiago-apostol.json`), 63 Santo Domingo Savio (`data/santo-domingo-savio.json`) y 64 San Alfonso María de Ligorio (`data/san-alfonso-maria-de-ligorio.json`).
+- Se inició el diagnóstico del bloque 11 cotejando los tres JSON vigentes con sus nueve jornadas. Primeras observaciones: en Santiago se distingue la narración neotestamentaria del martirio de las tradiciones posteriores sobre Hispania/Compostela; en Domingo Savio hay que verificar con fuente salesiana la atribución y contexto del lema de perfil «La muerte, pero no los pecados» y evitar convertirlo en cita literal sin localización; en San Alfonso existen obras espirituales y morales propias que deben priorizarse como fuentes para las jornadas, comprobando edición, ubicación y derechos.
+- Diagnóstico editorial preliminar de San Alfonso: varias parejas tema/título/intención/reflexión del JSON muestran desalineaciones (especialmente días 2–4, 6 y 8); se revisarán contra el texto vigente y se propondrán correcciones justificadas en matriz, sin modificar silenciosamente la estructura de la novena.
+- No se ha incorporado contenido nuevo a la matriz del bloque 11 ni a los JSON. Se continuará con investigación de fuentes, cotejo de cada jornada, revisión de duplicados y derechos antes de presentar las 27 propuestas completas.
