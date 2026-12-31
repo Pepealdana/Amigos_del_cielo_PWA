@@ -1,3 +1,15 @@
+### 2026-12-31 — aprobación de Frassati y propuesta de Santa Rita de Casia
+
+- Se registró aprobación editorial global de San Pier Giorgio Frassati: 9/9 jornadas aprobadas. Derechos 9/9 siguen en evaluación transversal; integración 0/9.
+- La matriz registra 1.071 jornadas y 29 columnas. Aprobación acumulada: 171/1.071 (15,97 %; 19/119 novenas). Verificación documental: 179/1.071 filas verificadas (incluye Frassati y Santa Rita); una fila permanece por verificar. Propuestas documentadas: 180 jornadas.
+- Siguiente novena: Santa Rita de Casia (n.º 20). Se recuperó el trabajo previo de PR #243 y se cotejó con el JSON actual. Se prepararon propuesta y análisis integral de nueve jornadas.
+- Lecturas de Santa Rita: Sal 33,15; Rom 12,18; Ef 4,32; 1 Cor 15,58; Jn 16,24; 2 Cor 1,3-4; Is 32,17; Sal 54,23; Rom 15,13. Todas se cotejaron con Félix Torres Amat 1883–1884 / Emendatio CC0-1.0. Se explicita la versificación Vulgata para los salmos.
+- Cotejo literal contra 171 jornadas documentadas: sin coincidencias exactas para las nueve referencias ni duplicados internos. El cotejo semántico global continúa pendiente.
+- Hallazgo: los textos biográficos de los días 6 y 7 del JSON están desalineados con sus temas («El estigma y la cruz» / «La reconciliación»). Se documenta la corrección recomendada, sin modificar el JSON.
+- Discrepancia biográfica: Vatican News menciona 1371 como año de nacimiento; el portal del Estado de la Ciudad del Vaticano indica 1381. Se registra la diferencia y se evita tratar el año como certeza uniforme.
+- Santa Rita queda con propuesta 9/9, aprobación 0/9, derechos 9/9 `cita_por_evaluar` e integración 0/9. JSON de aplicación sin modificar.
+- PR #246 permanece abierto, Draft y sin fusionar.
+
 ### 2026-12-31 — aprobación de San Pier Giorgio Frassati y avance a Santa Rita de Casia
 
 - Se registró la aprobación editorial global de San Pier Giorgio Frassati: 9/9 jornadas con `revision_editorial = aprobada_por_usuario`. Derechos 9/9 siguen en `cita_por_evaluar`; integración 0/9.
