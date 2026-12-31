@@ -61,6 +61,18 @@ El decreto *Quemadmodum Deus* fue localizado en el volumen VI de *Acta Sanctae S
 
 La Libreria Editrice Vaticana declara la tutela de los escritos y documentos del Magisterio pontificio. Por tanto, las citas de *Patris corde*, *Redemptoris custos* y otros documentos pontificios permanecen con derechos por evaluar; su disponibilidad en Vatican.va no equivale a autorización.
 
+## Resultado del proceso integral y propuesta final
+
+La arquitectura preliminar de este documento fue desarrollada en una propuesta integral posterior: `docs/auditoria-lecturas/PROPUESTA-EDITORIAL-SAN-JOSE.md`. Esa propuesta contiene la versión completa de las nueve jornadas, las citas bíblicas cotejadas, reflexiones, preguntas, intenciones, oraciones, acciones y control de derechos.
+
+**Decisiones que sustituyen las alternativas preliminares de este análisis:**
+- Día 4: se utiliza Lucas 2,16 como escena de la Sagrada Familia; no se afirma que José pronuncie palabras ni que el versículo narre explícitamente una acción de bienvenida.
+- Día 6: se utiliza solo Lucas 2,51; no se atribuye a José la frase de Lucas 2,19 sobre guardar las cosas en el corazón, que corresponde a María.
+- Día 8: se cambia el enfoque a discernimiento y prudencia, con Mateo 2,22. Se descarta el título anterior «Guardar y meditar en el corazón».
+- Día 9: se propone esperanza e intercesión con Salmo 37,5; el decreto `Quemadmodum Deus` queda como fuente histórica de contexto, no como texto para reproducir.
+- Las nueve referencias bíblicas son distintas. La revisión global de duplicados contra las otras 118 novenas no se declara completada.
+- Los derechos de la traducción de 1990 no están resueltos. La propuesta no se integra en el JSON hasta confirmar las condiciones de cita o permiso.
+
 ## C. Controles pendientes
 - Verificar individualmente los pasajes candidatos en la edición bíblica obligatoria, con contexto y texto exacto.
 - Investigar el documento primario de Pío IX para el día 9.
