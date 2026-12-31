@@ -10,7 +10,7 @@
 - Se añadieron seis fuentes a `fuentes.json`, que pasa a 50 IDs únicos. La propuesta está en `docs/auditoria-lecturas/PROPUESTA-EDITORIAL-SAN-FRANCISCO-DE-ASIS.md`; el análisis en `docs/auditoria-lecturas/ANALISIS-INTEGRAL-SAN-FRANCISCO-DE-ASIS.md`.
 - Derechos: las transcripciones, ediciones y traducciones modernas requieren evaluación. Las nueve filas permanecen `cita_por_evaluar`; no integrar ni publicar hasta resolver permisos, excepciones, atribución y compatibilidad con CC BY-NC-SA 4.0 del proyecto.
 - San Benito Abad: aprobación editorial registrada en nueve filas; derechos siguen pendientes e integración no realizada.
-- Avance verificado tras este cotejo: preparación estructural 54/1.071 (5,04%); propuestas aprobadas editorialmente 36/1.071 (3,36%; San José, San Antonio, San Agustín y San Benito); auditoría completa 0/1.071 (0,00%); novenas completamente cerradas 0/119 (0,00%). San Francisco: propuesta 9/9, aprobación 0/9, derechos pendientes 9/9, integración 0/9.
+- Avance verificado tras este cotejo: preparación estructural 45/1.071 (4,20%); propuestas aprobadas editorialmente 36/1.071 (3,36%; San José, San Antonio, San Agustín y San Benito); auditoría completa 0/1.071 (0,00%); novenas completamente cerradas 0/119 (0,00%). San Francisco: propuesta 9/9, aprobación 0/9, derechos pendientes 9/9, integración 0/9.
 - PR #246 se mantiene abierto, draft y sin fusionar. Rama `audit/lecturas-diarias-matriz-base`, base `main`.
 - Siguiente paso: presentar la propuesta completa de San Francisco de Asís y esperar una sola aprobación global. No iniciar la sexta novena hasta recibirla.
 
@@ -21,7 +21,7 @@
 - Orden del catálogo `data/catalog/santos.json`: San Francisco de Asís es el siguiente registro después de San Benito. Archivo `data/san-francisco-de-asis.json`, SHA leído `ca99e8d12510e72fc2026a10c9d74d0f6ae5aa6a`.
 - Se cotejaron las nueve jornadas del JSON y se identificó su progresión temática: búsqueda, conversión, Evangelio, pobreza evangélica, fraternidad, paz, creación, cruz, alegría y legado. Se priorizarán escritos auténticos de Francisco: *Testamento*, *Regla bulada* y *Cántico de las criaturas*, junto con fuentes eclesiales y franciscanas para el contexto.
 - PR #246 sigue abierto, draft y sin fusionar. Head comprobado antes de esta actualización: `e66b71ef3ef8dc67d8a4fedae397921e65418869`; rama `audit/lecturas-diarias-matriz-base`, base `main`.
-- Avance estructural tras San Benito: 45/1.071 (4,20%). Propuestas aprobadas editorialmente: 36/1.071 (3,36%; San José, San Antonio, San Agustín y San Benito). Auditoría completa: 0/1.071 (0,00%). Novenas completamente cerradas: 0/119 (0,00%).
+- Avance estructural tras San Benito: 36/1.071 (3,36%). Propuestas aprobadas editorialmente: 36/1.071 (3,36%; San José, San Antonio, San Agustín y San Benito). Auditoría completa: 0/1.071 (0,00%). Novenas completamente cerradas: 0/119 (0,00%).
 - Siguiente paso: cotejar fuentes primarias de San Francisco, desarrollar las nueve jornadas y documentar derechos y repeticiones; presentar una única propuesta integral y esperar aprobación.
 
 ### 2026-12-31 — propuesta integral de San Benito Abad preparada
