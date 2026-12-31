@@ -1,3 +1,12 @@
+### 2026-12-31 — aprobación editorial de San Juan Bosco e inicio de la novena siguiente
+
+- El usuario aprobó integralmente las nueve jornadas de San Juan Bosco. Las nueve filas quedan `revision_editorial = aprobada_por_usuario`; derechos `cita_por_evaluar`; integración `no_integrada`.
+- La novena siguiente según el orden de `data/catalog/santos.json` es San Martín de Porres (`san-martin-de-porres`), archivo `data/san-martin-de-porres.json`.
+- Avance actualizado: preparación estructural 81/1.071 (7,56%); propuestas aprobadas editorialmente 72/1.071 (6,72%; ocho novenas); auditoría completa 0/1.071 (0,00%); novenas completamente cerradas 0/119 (0,00%).
+- San Bosco: propuesta 9/9, aprobación 9/9, derechos pendientes 9/9, integración 0/9.
+- Se mantiene el criterio de no integrar ni publicar citas con derechos no resueltos.
+- PR #246 permanece abierto, draft y sin fusionar. No fusionar sin autorización expresa.
+
 ### 2026-12-31 — propuesta integral de San Juan Bosco preparada
 
 - Se confirmó en `data/catalog/santos.json` que San Juan Bosco es la octava novena, después de San Juan Bautista. Archivo `data/san-juan-bosco.json`, SHA cotejado `d29106f8f293dfc1a54906eb14dc1cc4711402b6`; no se modificó.
