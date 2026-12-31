@@ -9,6 +9,7 @@
 - Se registraron 12 fuentes biográficas y pontificias nuevas. Las 27 referencias bíblicas se compararon con la matriz y no presentan duplicados exactos.
 - Avance acumulado: 43/119 novenas aprobadas y documentadas (387/1.071 jornadas). Quedan 76 novenas por completar.
 - Inventario de fuentes: 407 registros.
+- Siguiente bloque en orden de catálogo, tras Santa Carmen Rendiles Martínez: San Juan Pablo II, San Maximiliano María Kolbe y Santa Mónica.
 - PR #246 permanece abierto, Draft y sin fusionar.
 
 ### 2026-12-31 — Migración bíblica de 37 jornadas
