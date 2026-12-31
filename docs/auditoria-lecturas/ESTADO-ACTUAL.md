@@ -1,3 +1,20 @@
+### 2026-12-31 — propuesta integral de San Cayetano de Thiene preparada
+
+- Confirmado en catálogo maestro: San Cayetano es la novena n.º 14, después de San Carlo Acutis. Archivo `data/san-cayetano.json`, SHA `2c9520aa51f28cab3f7b691093f4d6f3838452b9`; JSON sin modificar.
+- Se cotejaron los nueve días completos y se conservaron temas, títulos e intenciones.
+- Fuentes históricas principales: mensaje de Juan Pablo II (7-08-1980), biografía del Dicasterio de las Causas de los Santos, carta de Francisco por la fiesta de San Cayetano (1-08-2016), Istituto San Gaetano y catálogo bibliográfico de la edición de las cartas.
+- Se identificó una frase epistolar atribuida a Cayetano por el Dicasterio: «Non con il fervore dell'affetto, ma con il fervore dell'effetto si purificano le anime», con referencia a *Lettere di San Gaetano da Thiene*, ed. Francesco Andreu (1954), p.31. El registro bibliográfico de la edición se verificó; la página impresa no se consultó directamente. La propuesta advierte expresamente esta reserva.
+- Ocho referencias bíblicas distintas: 1 Samuel 3,1-10; Ezequiel 36,25-28; Lucas 12,32-34; Hechos 2,42-47; Proverbios 19,17; Efesios 4,28-29; Mateo 6,25-34; Lucas 4,16-21; Salmo 112,1-9. Sin coincidencias exactas con las referencias de las trece novenas anteriores.
+- Se documentó diferencia cronológica: Dicasterio resume fundación en 1523; Juan Pablo II fecha la profesión solemne fundacional el 14-09-1524. Se utiliza esta última con precisión y se informa la discrepancia.
+- Se evita afirmar categóricamente que Cayetano fundó el Monte de Piedad napolitano; la devoción por pan y trabajo se presenta como tradición popular argentina, no como patronazgo universal formal.
+- Comparación semántica global frente a las otras 105 novenas pendiente.
+- Matriz: nueve filas con verificación documental; día 5 con reserva de cotejo primario; revisión editorial `por_revisar`, derechos `cita_por_evaluar`, integración `no_integrada`.
+- Fuentes añadidas al catálogo general: 14; total esperado 162 IDs únicos.
+- Propuesta: `docs/auditoria-lecturas/PROPUESTA-EDITORIAL-SAN-CAYETANO.md`. Análisis: `docs/auditoria-lecturas/ANALISIS-INTEGRAL-SAN-CAYETANO.md`.
+- Avance verificado desde matriz: preparación estructural 117/1.071 (10,92%); aprobación editorial, tras San Carlo, 117/1.071 (10,92%; trece novenas); auditoría completa 0/1.071 (0,00%); novenas completamente cerradas 0/119 (0,00%). San Cayetano: propuesta 9/9, aprobación 0/9, derechos pendientes 9/9, integración 0/9.
+- Próximo paso: presentar propuesta completa y esperar aprobación global. No iniciar la novena siguiente hasta recibirla.
+- PR #246 permanece abierto, draft y sin fusionar. No fusionar sin autorización expresa.
+
 ### 2026-12-31 — aprobación editorial de San Carlo Acutis
 
 - El usuario aprobó integralmente las nueve jornadas de San Carlo Acutis. Nueve filas quedan `revision_editorial = aprobada_por_usuario`; derechos `cita_por_evaluar`; integración `no_integrada`.
