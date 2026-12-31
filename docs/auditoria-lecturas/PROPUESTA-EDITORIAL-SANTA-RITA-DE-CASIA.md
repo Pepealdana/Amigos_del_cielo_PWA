@@ -24,7 +24,7 @@ Las fuentes biográficas se usan para hechos y contexto, siempre mediante paráf
 
 **Fuente:** Salmista, Libro de los Salmos, Sal 33,15 (Vulgata; Sal 34,14 en numeración hebrea).  
 **Edición:** Félix Torres Amat, La Sagrada Biblia, nueva edición ilustrada por Gustavo Doré, Barcelona, Montaner y Simón, 1883–1884 (reimpresión de la 2.ª edición, Madrid 1832–1835). Transcripción Emendatio CC0-1.0; canon católico y versificación Vulgata.  
-**Cotejo:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/PSA/33/
+**Cotejo:** https://www.vatican.va/archive/ESL0506/_INDEX.HTM
 
 **Lectura y reflexión del día:** Las fuentes sobre los primeros años de Rita son limitadas y no todos los detalles biográficos tienen el mismo grado de certeza. Su memoria cristiana se reconoce en la oración, la reconciliación y la vida familiar y religiosa. El salmo invita a confiar en Dios sin separar la fe de las decisiones concretas: apartarse del mal, hacer el bien y buscar la paz. La confianza no consiste en negar las dificultades, sino en orientar la conducta hacia el bien posible.
 
@@ -44,7 +44,7 @@ Las fuentes biográficas se usan para hechos y contexto, siempre mediante paráf
 
 **Fuente:** San Pablo, Carta a los Romanos, Rom 12,18.  
 **Edición:** Félix Torres Amat, La Sagrada Biblia, nueva edición ilustrada por Gustavo Doré, Barcelona, Montaner y Simón, 1883–1884 (reimpresión de la 2.ª edición, Madrid 1832–1835). Transcripción Emendatio CC0-1.0; canon católico y versificación Vulgata.  
-**Cotejo:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/ROM/12/
+**Cotejo:** https://www.vatican.va/archive/ESL0506/_INDEX.HTM
 
 **Lectura y reflexión del día:** Rita vivió primero la vocación matrimonial y familiar, en un contexto social marcado por rivalidades y violencia. La paz en la familia requiere respeto, escucha y responsabilidad. La exhortación de san Pablo pide hacer cuanto esté de nuestra parte para vivir en paz, pero no exige a una persona soportar violencia ni renunciar a su protección. En situaciones de riesgo, buscar ayuda y establecer límites también es una decisión responsable.
 
@@ -64,7 +64,7 @@ Las fuentes biográficas se usan para hechos y contexto, siempre mediante paráf
 
 **Fuente:** San Pablo, Carta a los Efesios, Ef 4,32.  
 **Edición:** Félix Torres Amat, La Sagrada Biblia, nueva edición ilustrada por Gustavo Doré, Barcelona, Montaner y Simón, 1883–1884 (reimpresión de la 2.ª edición, Madrid 1832–1835). Transcripción Emendatio CC0-1.0; canon católico y versificación Vulgata.  
-**Cotejo:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/EPH/4/
+**Cotejo:** https://www.vatican.va/archive/ESL0506/_INDEX.HTM
 
 **Lectura y reflexión del día:** La tradición biográfica recuerda que Rita procuró evitar que sus hijos respondieran con venganza después de la muerte violenta de su esposo. El perdón cristiano no borra la verdad, no impide la justicia y no obliga a restablecer una relación insegura. La exhortación de san Pablo invita a abandonar la amargura y a tratar al otro con compasión, sin encubrir el daño ni dejar desprotegidas a las víctimas.
 
@@ -84,7 +84,7 @@ Las fuentes biográficas se usan para hechos y contexto, siempre mediante paráf
 
 **Fuente:** San Pablo, Primera carta a los Corintios, 1 Cor 15,58.  
 **Edición:** Félix Torres Amat, La Sagrada Biblia, nueva edición ilustrada por Gustavo Doré, Barcelona, Montaner y Simón, 1883–1884 (reimpresión de la 2.ª edición, Madrid 1832–1835). Transcripción Emendatio CC0-1.0; canon católico y versificación Vulgata.  
-**Cotejo:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/1CO/15/
+**Cotejo:** https://www.vatican.va/archive/ESL0506/_INDEX.HTM
 
 **Lectura y reflexión del día:** Después de enviudar, Rita perseveró en un camino de reconciliación y, más adelante, en su vocación religiosa. La perseverancia cristiana no es obstinación ni aceptación pasiva de cualquier situación: consiste en continuar haciendo el bien con prudencia, buscar apoyo y sostener las decisiones justas aunque los resultados tarden. La exhortación apostólica anima a permanecer firmes en la obra del Señor.
 
@@ -104,7 +104,7 @@ Las fuentes biográficas se usan para hechos y contexto, siempre mediante paráf
 
 **Fuente:** Jesucristo, según san Juan, Evangelio según san Juan, Jn 16,24.  
 **Edición:** Félix Torres Amat, La Sagrada Biblia, nueva edición ilustrada por Gustavo Doré, Barcelona, Montaner y Simón, 1883–1884 (reimpresión de la 2.ª edición, Madrid 1832–1835). Transcripción Emendatio CC0-1.0; canon católico y versificación Vulgata.  
-**Cotejo:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/JHN/16/
+**Cotejo:** https://www.vatican.va/archive/ESL0506/_INDEX.HTM
 
 **Lectura y reflexión del día:** Rita buscó la vida religiosa agustiniana y, según las fuentes biográficas, vivió durante décadas en comunidad, oración y servicio. La oración cristiana no es una fórmula para imponer a Dios nuestros deseos: es relación, confianza y apertura a su voluntad. Jesús invita a pedir al Padre en su nombre, en el contexto de la alegría que nace de permanecer unidos a Él.
 
@@ -124,7 +124,7 @@ Las fuentes biográficas se usan para hechos y contexto, siempre mediante paráf
 
 **Fuente:** San Pablo, Segunda carta a los Corintios, 2 Cor 1,3-4.  
 **Edición:** Félix Torres Amat, La Sagrada Biblia, nueva edición ilustrada por Gustavo Doré, Barcelona, Montaner y Simón, 1883–1884 (reimpresión de la 2.ª edición, Madrid 1832–1835). Transcripción Emendatio CC0-1.0; canon católico y versificación Vulgata.  
-**Cotejo:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/2CO/1/
+**Cotejo:** https://www.vatican.va/archive/ESL0506/_INDEX.HTM
 
 **Lectura y reflexión del día:** La tradición devocional relaciona a Santa Rita con una herida en la frente, interpretada como signo de su unión espiritual con Cristo crucificado. Este relato debe presentarse como tradición hagiográfica, no como dato histórico verificable. La cruz cristiana no glorifica el dolor ni invita a rechazar la atención médica. San Pablo recuerda que el consuelo recibido de Dios puede convertirse en cercanía y apoyo para otras personas que atraviesan tribulaciones.
 
@@ -144,7 +144,7 @@ Las fuentes biográficas se usan para hechos y contexto, siempre mediante paráf
 
 **Fuente:** Profeta Isaías, Libro de Isaías, Is 32,17.  
 **Edición:** Félix Torres Amat, La Sagrada Biblia, nueva edición ilustrada por Gustavo Doré, Barcelona, Montaner y Simón, 1883–1884 (reimpresión de la 2.ª edición, Madrid 1832–1835). Transcripción Emendatio CC0-1.0; canon católico y versificación Vulgata.  
-**Cotejo:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/ISA/32/
+**Cotejo:** https://www.vatican.va/archive/ESL0506/_INDEX.HTM
 
 **Lectura y reflexión del día:** Las fuentes vaticanas presentan la reconciliación entre familias enfrentadas como un paso decisivo en el camino de Rita hacia la vida monástica. La paz bíblica no se construye ocultando injusticias, sino buscando relaciones seguras, verdad y justicia. Isaías vincula la paz con el fruto de la justicia; por eso reconciliarse exige prudencia, responsabilidad y protección de quienes han sufrido.
 
@@ -164,7 +164,7 @@ Las fuentes biográficas se usan para hechos y contexto, siempre mediante paráf
 
 **Fuente:** Salmista, Libro de los Salmos, Sal 54,23 (Vulgata; Sal 55,22 en numeración hebrea).  
 **Edición:** Félix Torres Amat, La Sagrada Biblia, nueva edición ilustrada por Gustavo Doré, Barcelona, Montaner y Simón, 1883–1884 (reimpresión de la 2.ª edición, Madrid 1832–1835). Transcripción Emendatio CC0-1.0; canon católico y versificación Vulgata.  
-**Cotejo:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/PSA/54/
+**Cotejo:** https://www.vatican.va/archive/ESL0506/_INDEX.HTM
 
 **Lectura y reflexión del día:** La devoción popular acude a Santa Rita en situaciones difíciles, pero la oración no garantiza que todo se resuelva como esperamos. El salmo enseña a presentar las preocupaciones ante Dios y confiar en su sostén. Esa confianza puede convivir con la búsqueda de orientación, ayuda profesional, protección y pasos concretos para afrontar el problema.
 
@@ -184,7 +184,7 @@ Las fuentes biográficas se usan para hechos y contexto, siempre mediante paráf
 
 **Fuente:** San Pablo, Carta a los Romanos, Rom 15,13.  
 **Edición:** Félix Torres Amat, La Sagrada Biblia, nueva edición ilustrada por Gustavo Doré, Barcelona, Montaner y Simón, 1883–1884 (reimpresión de la 2.ª edición, Madrid 1832–1835). Transcripción Emendatio CC0-1.0; canon católico y versificación Vulgata.  
-**Cotejo:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/ROM/15/
+**Cotejo:** https://www.vatican.va/archive/ESL0506/_INDEX.HTM
 
 **Lectura y reflexión del día:** Al terminar la novena, la devoción a Santa Rita invita a continuar cultivando la caridad, la paz y la esperanza en la vida cotidiana. San Pablo pide que Dios colme de gozo y paz a los creyentes para que crezca su esperanza. La esperanza cristiana no es optimismo superficial: se expresa en el servicio, el perdón prudente y la perseverancia en el bien.
 
