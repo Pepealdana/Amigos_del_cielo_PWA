@@ -1,7 +1,7 @@
 # Propuesta editorial — Santa Teresa de Ávila
 
 **Novena n.º 22 del catálogo de santos.**  
-**Estado:** propuesta integral preparada para revisión del usuario.  
+**Estado:** aprobada editorialmente por autorización general del usuario (2026-12-31). Derechos 9/9 pendientes de evaluación; integración 0/9.  
 **JSON cotejado:** `data/santa-teresa-de-avila.json`, SHA `5e8aee138c4ca92b461d2c7ae837903392516c9a`.  
 **Fuente prioritaria:** escritos auténticos de Teresa en castellano histórico.  
 **Derechos:** 9/9 `cita_por_evaluar`. **Integración:** 0/9. El JSON de la PWA no se modifica.
