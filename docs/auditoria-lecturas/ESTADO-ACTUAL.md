@@ -1,3 +1,12 @@
+### 2026-12-31 — aprobación de San Pier Giorgio Frassati y avance a Santa Rita de Casia
+
+- Se registró la aprobación editorial global de San Pier Giorgio Frassati: 9/9 jornadas con `revision_editorial = aprobada_por_usuario`. Derechos 9/9 siguen en `cita_por_evaluar`; integración 0/9.
+- La matriz conserva 1.071 filas y 29 columnas. La aprobación acumulada pasa a 171/1.071 (15,97 %; 19/119 novenas). La verificación documental registra 170 jornadas verificadas; una fila permanece por verificar. Las jornadas con propuesta/documentación son 180.
+- La siguiente novena del catálogo maestro es Santa Rita de Casia (n.º 20), archivo `data/santa-rita-de-casia.json`.
+- Se recuperó el trabajo editorial histórico de Santa Rita desde PR #243: nueve propuestas previas, con referencias bíblicas ya cotejadas en Félix Torres Amat/Emendatio. Se cotejará con el JSON vigente y se verificará duplicidad transversal antes de redactar la propuesta actual.
+- Mantener el criterio de fuentes de menor riesgo: edición bíblica católica histórica Félix Torres Amat 1883–1884 y transcripción Emendatio CC0-1.0; paráfrasis propias de fuentes biográficas oficiales; no copiar traducciones modernas ni documentos contemporáneos protegidos. Los derechos seguirán en `cita_por_evaluar` hasta el cierre transversal.
+- No se modificó `data/san-pier-giorgio-frassati.json` ni se integró contenido a la PWA. PR #246 sigue abierto, Draft y sin fusionar.
+
 ### 2026-12-31 — aprobación de San Judas Tadeo y propuesta de San Pier Giorgio Frassati
 
 - Se registró la aprobación editorial global de San Judas Tadeo: 9/9 jornadas con `revision_editorial = aprobada_por_usuario`. Derechos 9/9 siguen en `cita_por_evaluar`; integración 0/9.
