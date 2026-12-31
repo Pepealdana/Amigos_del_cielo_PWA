@@ -20,10 +20,10 @@ Las fuentes biográficas se usan para hechos y contexto, siempre mediante paráf
 
 ## Día 1. Una mujer de fe — Aprender a confiar en Dios
 
-**Lectura:** «Huye del mal, y obra el bien: busca la paz, y empéñate en alcanzarla.»
+**Lectura:** *Paráfrasis editorial original (no cita textual):* Apártate del mal, practica el bien, busca la paz y persevera en seguirla.
 
-**Fuente:** Salmista, Libro de los Salmos, Sal 33,15 (Vulgata; Sal 34,14 en numeración hebrea).  
-**Edición:** Félix Torres Amat, La Sagrada Biblia, nueva edición ilustrada por Gustavo Doré, Barcelona, Montaner y Simón, 1883–1884 (reimpresión de la 2.ª edición, Madrid 1832–1835). Transcripción Emendatio CC0-1.0; canon católico y versificación Vulgata.  
+**Fuente:** Salmista, *Libro de los Salmos*, Sal 34,15 (numeración de El libro del Pueblo de Dios; Sal 33,15 en la numeración de la Vulgata).
+**Traducción de referencia:** *El libro del Pueblo de Dios* (traducción argentina, 1990); paráfrasis editorial original, no transcripción literal.
 **Cotejo:** https://www.vatican.va/archive/ESL0506/_INDEX.HTM
 
 **Lectura y reflexión del día:** Las fuentes sobre los primeros años de Rita son limitadas y no todos los detalles biográficos tienen el mismo grado de certeza. Su memoria cristiana se reconoce en la oración, la reconciliación y la vida familiar y religiosa. El salmo invita a confiar en Dios sin separar la fe de las decisiones concretas: apartarse del mal, hacer el bien y buscar la paz. La confianza no consiste en negar las dificultades, sino en orientar la conducta hacia el bien posible.
@@ -40,10 +40,10 @@ Las fuentes biográficas se usan para hechos y contexto, siempre mediante paráf
 
 ## Día 2. La vida familiar — Amar en medio de las dificultades
 
-**Lectura:** «Vivid en paz, si ser puede, y cuanto esté de vuestra parte, con todos los hombres.»
+**Lectura:** *Paráfrasis editorial original (no cita textual):* En cuanto dependa de ti, procura vivir en paz con todas las personas.
 
-**Fuente:** San Pablo, Carta a los Romanos, Rom 12,18.  
-**Edición:** Félix Torres Amat, La Sagrada Biblia, nueva edición ilustrada por Gustavo Doré, Barcelona, Montaner y Simón, 1883–1884 (reimpresión de la 2.ª edición, Madrid 1832–1835). Transcripción Emendatio CC0-1.0; canon católico y versificación Vulgata.  
+**Fuente:** San Pablo apóstol, *Carta a los Romanos*, Rom 12,18.
+**Traducción de referencia:** *El libro del Pueblo de Dios* (traducción argentina, 1990); paráfrasis editorial original, no transcripción literal.
 **Cotejo:** https://www.vatican.va/archive/ESL0506/_INDEX.HTM
 
 **Lectura y reflexión del día:** Rita vivió primero la vocación matrimonial y familiar, en un contexto social marcado por rivalidades y violencia. La paz en la familia requiere respeto, escucha y responsabilidad. La exhortación de san Pablo pide hacer cuanto esté de nuestra parte para vivir en paz, pero no exige a una persona soportar violencia ni renunciar a su protección. En situaciones de riesgo, buscar ayuda y establecer límites también es una decisión responsable.
@@ -60,10 +60,10 @@ Las fuentes biográficas se usan para hechos y contexto, siempre mediante paráf
 
 ## Día 3. El perdón — Romper el ciclo de la violencia
 
-**Lectura:** «Al contrario sed mútuamente afables, compasivos, perdonándoos los unos á los otros, así como tambien Dios os ha perdonado á vosotros por Jesu-Christo.»
+**Lectura:** *Paráfrasis editorial original (no cita textual):* Sean bondadosos y compasivos unos con otros, y perdónense como Dios los perdonó en Cristo.
 
-**Fuente:** San Pablo, Carta a los Efesios, Ef 4,32.  
-**Edición:** Félix Torres Amat, La Sagrada Biblia, nueva edición ilustrada por Gustavo Doré, Barcelona, Montaner y Simón, 1883–1884 (reimpresión de la 2.ª edición, Madrid 1832–1835). Transcripción Emendatio CC0-1.0; canon católico y versificación Vulgata.  
+**Fuente:** San Pablo apóstol, *Carta a los Efesios*, Ef 4,32.
+**Traducción de referencia:** *El libro del Pueblo de Dios* (traducción argentina, 1990); paráfrasis editorial original, no transcripción literal.
 **Cotejo:** https://www.vatican.va/archive/ESL0506/_INDEX.HTM
 
 **Lectura y reflexión del día:** La tradición biográfica recuerda que Rita procuró evitar que sus hijos respondieran con venganza después de la muerte violenta de su esposo. El perdón cristiano no borra la verdad, no impide la justicia y no obliga a restablecer una relación insegura. La exhortación de san Pablo invita a abandonar la amargura y a tratar al otro con compasión, sin encubrir el daño ni dejar desprotegidas a las víctimas.
@@ -80,10 +80,10 @@ Las fuentes biográficas se usan para hechos y contexto, siempre mediante paráf
 
 ## Día 4. La perseverancia — No abandonar el camino del bien
 
-**Lectura:** «Así que, amados hermanos mios, estad firmes, y constantes: trabajando siempre mas y mas en la obra del Señor, pues que sabeis que vuestro trabajo no quedará sin recompensa delante del Señor.»
+**Lectura:** *Paráfrasis editorial original (no cita textual):* Permanezcan firmes y constantes, entregándose cada vez más a la obra del Señor, con la confianza de que ese esfuerzo no es inútil.
 
-**Fuente:** San Pablo, Primera carta a los Corintios, 1 Cor 15,58.  
-**Edición:** Félix Torres Amat, La Sagrada Biblia, nueva edición ilustrada por Gustavo Doré, Barcelona, Montaner y Simón, 1883–1884 (reimpresión de la 2.ª edición, Madrid 1832–1835). Transcripción Emendatio CC0-1.0; canon católico y versificación Vulgata.  
+**Fuente:** San Pablo apóstol, *Primera carta a los Corintios*, 1 Cor 15,58.
+**Traducción de referencia:** *El libro del Pueblo de Dios* (traducción argentina, 1990); paráfrasis editorial original, no transcripción literal.
 **Cotejo:** https://www.vatican.va/archive/ESL0506/_INDEX.HTM
 
 **Lectura y reflexión del día:** Después de enviudar, Rita perseveró en un camino de reconciliación y, más adelante, en su vocación religiosa. La perseverancia cristiana no es obstinación ni aceptación pasiva de cualquier situación: consiste en continuar haciendo el bien con prudencia, buscar apoyo y sostener las decisiones justas aunque los resultados tarden. La exhortación apostólica anima a permanecer firmes en la obra del Señor.
@@ -100,10 +100,10 @@ Las fuentes biográficas se usan para hechos y contexto, siempre mediante paráf
 
 ## Día 5. La vida de oración — Buscar a Dios en el silencio
 
-**Lectura:** «Pedidle, y recibireis, para que vuestro gozo sea completo.»
+**Lectura:** *Paráfrasis editorial original (no cita textual):* Jesús invita a pedir al Padre en su nombre, para recibir y experimentar una alegría plena.
 
-**Fuente:** Jesucristo, según san Juan, Evangelio según san Juan, Jn 16,24.  
-**Edición:** Félix Torres Amat, La Sagrada Biblia, nueva edición ilustrada por Gustavo Doré, Barcelona, Montaner y Simón, 1883–1884 (reimpresión de la 2.ª edición, Madrid 1832–1835). Transcripción Emendatio CC0-1.0; canon católico y versificación Vulgata.  
+**Fuente:** Jesucristo, según san Juan, *Evangelio según san Juan*, Jn 16,24.
+**Traducción de referencia:** *El libro del Pueblo de Dios* (traducción argentina, 1990); paráfrasis editorial original, no transcripción literal.
 **Cotejo:** https://www.vatican.va/archive/ESL0506/_INDEX.HTM
 
 **Lectura y reflexión del día:** Rita buscó la vida religiosa agustiniana y, según las fuentes biográficas, vivió durante décadas en comunidad, oración y servicio. La oración cristiana no es una fórmula para imponer a Dios nuestros deseos: es relación, confianza y apertura a su voluntad. Jesús invita a pedir al Padre en su nombre, en el contexto de la alegría que nace de permanecer unidos a Él.
@@ -120,10 +120,10 @@ Las fuentes biográficas se usan para hechos y contexto, siempre mediante paráf
 
 ## Día 6. El estigma y la cruz — Permanecer unidos a Cristo
 
-**Lectura:** «Bendito sea Dios Padre de nuestro Señor Jesu-Christo, el Padre de las misericordias, y Dios de toda consolacion, el cual nos consuela en todas nuestras tribulaciones: para que podamos tambien nosotros consolar á los que se hallan en cualquier trabajo, con la misma consolacion, con que nosotros somos consolados por Dios.»
+**Lectura:** *Paráfrasis editorial original (no cita textual):* Dios es Padre misericordioso y fuente de consuelo: nos sostiene en las tribulaciones para que podamos acompañar a quienes sufren.
 
-**Fuente:** San Pablo, Segunda carta a los Corintios, 2 Cor 1,3-4.  
-**Edición:** Félix Torres Amat, La Sagrada Biblia, nueva edición ilustrada por Gustavo Doré, Barcelona, Montaner y Simón, 1883–1884 (reimpresión de la 2.ª edición, Madrid 1832–1835). Transcripción Emendatio CC0-1.0; canon católico y versificación Vulgata.  
+**Fuente:** San Pablo apóstol, *Segunda carta a los Corintios*, 2 Cor 1,3-4.
+**Traducción de referencia:** *El libro del Pueblo de Dios* (traducción argentina, 1990); paráfrasis editorial original, no transcripción literal.
 **Cotejo:** https://www.vatican.va/archive/ESL0506/_INDEX.HTM
 
 **Lectura y reflexión del día:** La tradición devocional relaciona a Santa Rita con una herida en la frente, interpretada como signo de su unión espiritual con Cristo crucificado. Este relato debe presentarse como tradición hagiográfica, no como dato histórico verificable. La cruz cristiana no glorifica el dolor ni invita a rechazar la atención médica. San Pablo recuerda que el consuelo recibido de Dios puede convertirse en cercanía y apoyo para otras personas que atraviesan tribulaciones.
@@ -140,10 +140,10 @@ Las fuentes biográficas se usan para hechos y contexto, siempre mediante paráf
 
 ## Día 7. La reconciliación — Ser constructores de paz
 
-**Lectura:** «Y la obra ó fruto de la justicia será la paz, y el efecto de esta justicia el sosiego y seguridad sempiterna.»
+**Lectura:** *Paráfrasis editorial original (no cita textual):* La justicia produce paz, y su fruto es una seguridad y tranquilidad duraderas.
 
-**Fuente:** Profeta Isaías, Libro de Isaías, Is 32,17.  
-**Edición:** Félix Torres Amat, La Sagrada Biblia, nueva edición ilustrada por Gustavo Doré, Barcelona, Montaner y Simón, 1883–1884 (reimpresión de la 2.ª edición, Madrid 1832–1835). Transcripción Emendatio CC0-1.0; canon católico y versificación Vulgata.  
+**Fuente:** Profeta Isaías, *Libro de Isaías*, Is 32,17.
+**Traducción de referencia:** *El libro del Pueblo de Dios* (traducción argentina, 1990); paráfrasis editorial original, no transcripción literal.
 **Cotejo:** https://www.vatican.va/archive/ESL0506/_INDEX.HTM
 
 **Lectura y reflexión del día:** Las fuentes vaticanas presentan la reconciliación entre familias enfrentadas como un paso decisivo en el camino de Rita hacia la vida monástica. La paz bíblica no se construye ocultando injusticias, sino buscando relaciones seguras, verdad y justicia. Isaías vincula la paz con el fruto de la justicia; por eso reconciliarse exige prudencia, responsabilidad y protección de quienes han sufrido.
@@ -160,10 +160,10 @@ Las fuentes biográficas se usan para hechos y contexto, siempre mediante paráf
 
 ## Día 8. La esperanza — Confiar cuando parece imposible
 
-**Lectura:** «Arroja en el seno del Señor tus ansiedades, y él te sustentará: no dejará al justo en agitacion perpétua.»
+**Lectura:** *Paráfrasis editorial original (no cita textual):* Encomienda al Señor tus preocupaciones y él te sostendrá; no abandona para siempre a quien procura vivir con rectitud.
 
-**Fuente:** Salmista, Libro de los Salmos, Sal 54,23 (Vulgata; Sal 55,22 en numeración hebrea).  
-**Edición:** Félix Torres Amat, La Sagrada Biblia, nueva edición ilustrada por Gustavo Doré, Barcelona, Montaner y Simón, 1883–1884 (reimpresión de la 2.ª edición, Madrid 1832–1835). Transcripción Emendatio CC0-1.0; canon católico y versificación Vulgata.  
+**Fuente:** Salmista, *Libro de los Salmos*, Sal 55,23 (numeración de El libro del Pueblo de Dios; Sal 54,23 en la numeración de la Vulgata).
+**Traducción de referencia:** *El libro del Pueblo de Dios* (traducción argentina, 1990); paráfrasis editorial original, no transcripción literal.
 **Cotejo:** https://www.vatican.va/archive/ESL0506/_INDEX.HTM
 
 **Lectura y reflexión del día:** La devoción popular acude a Santa Rita en situaciones difíciles, pero la oración no garantiza que todo se resuelva como esperamos. El salmo enseña a presentar las preocupaciones ante Dios y confiar en su sostén. Esa confianza puede convivir con la búsqueda de orientación, ayuda profesional, protección y pasos concretos para afrontar el problema.
@@ -180,10 +180,10 @@ Las fuentes biográficas se usan para hechos y contexto, siempre mediante paráf
 
 ## Día 9. Una vida de caridad — Seguir sembrando paz y esperanza
 
-**Lectura:** «El Dios de la esperanza nuestra os colme de toda suerte de gozo, y de paz en vuestra creencia: para que crezca vuestra esperanza siempre mas y mas, por la virtud del Espíritu Santo.»
+**Lectura:** *Paráfrasis editorial original (no cita textual):* Que el Dios de la esperanza te colme de alegría y paz en la fe, y haga crecer tu esperanza por la acción del Espíritu Santo.
 
-**Fuente:** San Pablo, Carta a los Romanos, Rom 15,13.  
-**Edición:** Félix Torres Amat, La Sagrada Biblia, nueva edición ilustrada por Gustavo Doré, Barcelona, Montaner y Simón, 1883–1884 (reimpresión de la 2.ª edición, Madrid 1832–1835). Transcripción Emendatio CC0-1.0; canon católico y versificación Vulgata.  
+**Fuente:** San Pablo apóstol, *Carta a los Romanos*, Rom 15,13.
+**Traducción de referencia:** *El libro del Pueblo de Dios* (traducción argentina, 1990); paráfrasis editorial original, no transcripción literal.
 **Cotejo:** https://www.vatican.va/archive/ESL0506/_INDEX.HTM
 
 **Lectura y reflexión del día:** Al terminar la novena, la devoción a Santa Rita invita a continuar cultivando la caridad, la paz y la esperanza en la vida cotidiana. San Pablo pide que Dios colme de gozo y paz a los creyentes para que crezca su esperanza. La esperanza cristiana no es optimismo superficial: se expresa en el servicio, el perdón prudente y la perseverancia en el bien.
