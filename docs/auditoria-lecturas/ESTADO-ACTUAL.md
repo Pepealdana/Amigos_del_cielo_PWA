@@ -7,7 +7,7 @@
 - Se incluyó una precisión historiográfica necesaria: no se presenta a Claver como abolicionista moderno. Delpiano (2024) concluye que no se opuso al sistema esclavista y señala que utilizó personas esclavizadas pertenecientes al colegio jesuita de Cartagena. La propuesta reconoce su cuidado directo sin ocultar las contradicciones institucionales y del contexto colonial.
 - Nueve referencias bíblicas sin coincidencia exacta con las 90 referencias registradas de las diez novenas anteriores. Revisión semántica global contra las otras 108 novenas pendiente.
 - Nueve filas de matriz: `verificacion_documental = verificada`, `revision_editorial = por_revisar`, `estado_derechos = cita_por_evaluar`, `integracion_app = no_integrada`.
-- Fuentes añadidas al registro general; total esperado 119 IDs únicos.
+- Fuentes añadidas al registro general; 118 IDs únicos verificados.
 - Propuesta: `docs/auditoria-lecturas/PROPUESTA-EDITORIAL-SAN-PEDRO-CLAVER.md`. Análisis: `docs/auditoria-lecturas/ANALISIS-INTEGRAL-SAN-PEDRO-CLAVER.md`.
 - Avance al cierre: preparación estructural 99/1.071 (9,24%); propuestas aprobadas editorialmente 90/1.071 (8,40%; diez novenas); auditoría completa 0/1.071 (0,00%); novenas completamente cerradas 0/119 (0,00%). San Pedro Claver: propuesta 9/9, aprobación 0/9, derechos pendientes 9/9, integración 0/9.
 - Siguiente paso: presentar propuesta integral y esperar aprobación global. No iniciar la duodécima novena hasta recibirla.
