@@ -49,10 +49,10 @@ Se aplica la estructura común: lectura y reflexión, pregunta para meditar, int
 
 ### Día 3. La Eucaristía — Encontrar a Cristo en la Eucaristía
 
-**Lectura:** «la Eucaristía es el sacrificio de la paz»
+**Lectura:** «haced esto en memoria mia»
 
 **Fuente:** San Óscar Arnulfo Romero, *Homilía «La paz»*, 3 de julio de 1977, reflexión sobre la paz de Cristo.  
-**Consulta:** https://www.romerotrust.org.uk/wp-content/uploads/1977-07-03-La-paz.pdf
+**Consulta:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/1CO/11/
 
 **Lectura y reflexión del día:** En esta homilía Romero distingue la paz cristiana del simple silencio de las armas: la paz requiere justicia y reconciliación. La Eucaristía no puede separarse de esa tarea; recibir a Cristo impulsa a construir comunión y a rechazar la violencia.
 
@@ -66,7 +66,7 @@ Se aplica la estructura común: lectura y reflexión, pregunta para meditar, int
 
 ### Día 4. La dignidad — Reconocer el valor de cada persona
 
-**Lectura:** «la Iglesia está con los que sufren»
+**Lectura:** «Los derechos del hombre le interesan a la Iglesia»
 
 **Fuente:** San Óscar Arnulfo Romero, *Homilía «La misión de la Iglesia»*, 8 de mayo de 1977, reflexión sobre quienes sufren.  
 **Consulta:** https://www.romerotrust.org.uk/wp-content/uploads/1977-05-08-La-mision-de-la-Iglesia.pdf
@@ -83,7 +83,7 @@ Se aplica la estructura común: lectura y reflexión, pregunta para meditar, int
 
 ### Día 5. La verdad — Vivir con integridad y responsabilidad
 
-**Lectura:** «los derechos del hombre le interesan a la Iglesia»
+**Lectura:** «dispuesto a corregir mis errores»
 
 **Fuente:** San Óscar Arnulfo Romero, *Homilía «La misión de la Iglesia»*, 8 de mayo de 1977, sección sobre la misión eclesial y los derechos fundamentales.  
 **Consulta:** https://www.romerotrust.org.uk/wp-content/uploads/1977-05-08-La-mision-de-la-Iglesia.pdf
@@ -103,7 +103,7 @@ Se aplica la estructura común: lectura y reflexión, pregunta para meditar, int
 **Lectura:** «La paz es el fruto de la justicia»
 
 **Fuente:** San Óscar Arnulfo Romero, *Homilía «La paz»*, 3 de julio de 1977, explicación de Isaías 32,17.  
-**Consulta:** https://www.romerotrust.org.uk/wp-content/uploads/1977-07-03-La-paz.pdf
+**Consulta:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/1CO/11/
 
 **Lectura y reflexión del día:** Romero explica que la paz no es simplemente ausencia de guerra ni equilibrio basado en el miedo. La paz auténtica necesita justicia, respeto y reconciliación. No se construye silenciando a las víctimas ni justificando nuevas violencias.
 
