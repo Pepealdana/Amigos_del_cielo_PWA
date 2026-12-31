@@ -8,9 +8,9 @@ Estado: **aprobada globalmente por el usuario el 31-12-2026 (9/9 jornadas)**.
 
 ## Criterio editorial y de fuentes
 
-Se recuperó la propuesta de nueve jornadas ya elaborada en el trabajo documental de PR #243 y se reutilizó su cotejo transversal, sin repetir la investigación desde cero. Se cotejaron nuevamente las citas con la edición Félix Torres Amat 1883–1884 disponible en Emendatio. Se conserva el orden temático y las intenciones de la ficha vigente.
+Se recuperó la propuesta de nueve jornadas ya elaborada en el trabajo documental de PR #243 y se reutilizó su cotejo transversal, sin repetir la investigación desde cero. Se cotejaron nuevamente las referencias en El libro del Pueblo de Dios (traducción argentina, 1990); las lecturas se presentan como paráfrasis originales. Se conserva el orden temático y las intenciones de la ficha vigente.
 
-No se atribuyen a Frassati frases bíblicas. Las nueve lecturas proceden de la Biblia católica Félix Torres Amat. Esta elección sustituye las referencias previas a Reina-Valera y usa una edición histórica de dominio público, con transcripción digital dedicada a CC0-1.0. No se reproducen fragmentos de traducciones bíblicas modernas ni se copian pasajes de la homilía contemporánea de canonización. Los datos biográficos se parafrasean desde fuentes oficiales y se atribuyen.
+No se atribuyen a Frassati frases bíblicas. Las nueve referencias se cotejaron en El libro del Pueblo de Dios (traducción argentina, 1990). Las lecturas son paráfrasis editoriales originales; no se reproducen literalmente los pasajes de esa traducción. Los datos biográficos se parafrasean desde fuentes oficiales y se atribuyen.
 
 **Precisión de numeración:** la edición Torres Amat sigue la versificación de la Vulgata. Por eso la referencia del día 8 se presenta como Sal 17,3 (Vulgata), equivalente a Sal 18,2 en la numeración hebrea habitual.
 
@@ -19,19 +19,19 @@ No se atribuyen a Frassati frases bíblicas. Las nueve lecturas proceden de la B
 - Dicasterio para las Causas de los Santos, expediente y biografía de Pier Giorgio Frassati: https://www.causesanti.va/it/santi-e-beati/pier-giorgio-frassati.html
 - León XIV, homilía de canonización, 7-09-2025: https://www.vatican.va/content/leo-xiv/es/homilies/2025/documents/20250907-omelia-frassati-acutis.html
 - Librito oficial de la canonización, 7-09-2025: https://www.vatican.va/news_services/liturgy/libretti/2025/20250907-libretto-canonizzazione.pdf
-- Félix Torres Amat, edición 1883–1884 y transcripción CC0-1.0: https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/
+- El libro del Pueblo de Dios (traducción argentina, 1990): https://www.vatican.va/archive/ESL0506/_INDEX.HTM
 
 ---
 
 ## Día 1. Una fe que crece en lo cotidiano — Una juventud abierta a Dios
 
-**Lectura:** «Confía en el Señor con todo tu corazon, y no te apoyes en tu prudencia. En todas tus empresas tenle presente, y él sea quien dirija todos tus pasos.»
+**Lectura:** *Paráfrasis editorial original (no cita textual):* Confía plenamente en el Señor y tenlo presente en cada camino y decisión; él orientará tus pasos.
 
-**Fuente:** Autor sapiencial, Libro de los Proverbios, Prov 3,5-6.  
-**Edición:** Félix Torres Amat, La Sagrada Biblia, nueva edición ilustrada por Gustavo Doré, Barcelona, Montaner y Simón, 1883–1884 (reimpresión de la 2.ª edición, Madrid 1832–1835). Transcripción de Emendatio, licencia CC0-1.0.  
+**Fuente:** Autor sapiencial, *Libro de los Proverbios*, Prov 3,5-6.
+**Traducción de referencia:** *El libro del Pueblo de Dios* (traducción argentina, 1990); paráfrasis editorial original, no transcripción literal.
 **Cotejo:** https://www.vatican.va/archive/ESL0506/_INDEX.HTM
 
-**Lectura y reflexión del día:** Sustitución RVR1909 por Félix Torres Amat; texto cotejado literalmente con la transcripción Emendatio CC0-1.0. Se seleccionó una referencia pertinente sin duplicado transversal en el CSV. La vida espiritual no comienza solamente después de una gran crisis. También puede crecer poco a poco, mediante la oración, los sacramentos, el estudio y las decisiones diarias.
+**Lectura y reflexión del día:** Referencia cotejada en *El libro del Pueblo de Dios* (traducción argentina, 1990). La formulación es una paráfrasis editorial original, no una cita literal. La vida espiritual no comienza solamente después de una gran crisis. También puede crecer poco a poco, mediante la oración, los sacramentos, el estudio y las decisiones diarias.
 
 **Para meditar:** ¿Qué lugar ocupa Dios en mis decisiones ordinarias? ¿Qué práctica sencilla de fe puedo fortalecer?
 
@@ -47,13 +47,13 @@ No se atribuyen a Frassati frases bíblicas. Las nueve lecturas proceden de la B
 
 ## Día 2. La Eucaristía como centro — Encontrar a Cristo en la oración
 
-**Lectura:** «Yo soy el pan de vida: el que viene á mí, no tendrá hambre: y el que cree en mí, no tendrá sed jamás.»
+**Lectura:** *Paráfrasis editorial original (no cita textual):* Jesús se revela como el pan de vida: quien se acerca a él y cree encuentra el alimento que sacia profundamente.
 
-**Fuente:** Jesucristo, según san Juan, Evangelio según san Juan, Jn 6,35.  
-**Edición:** Félix Torres Amat, La Sagrada Biblia, nueva edición ilustrada por Gustavo Doré, Barcelona, Montaner y Simón, 1883–1884 (reimpresión de la 2.ª edición, Madrid 1832–1835). Transcripción de Emendatio, licencia CC0-1.0.  
+**Fuente:** Jesucristo, según san Juan, *Evangelio según san Juan*, Jn 6,35.
+**Traducción de referencia:** *El libro del Pueblo de Dios* (traducción argentina, 1990); paráfrasis editorial original, no transcripción literal.
 **Cotejo:** https://www.vatican.va/archive/ESL0506/_INDEX.HTM
 
-**Lectura y reflexión del día:** Sustitución RVR1909 por Félix Torres Amat; texto cotejado literalmente con la transcripción Emendatio CC0-1.0. Se seleccionó una referencia pertinente sin duplicado transversal en el CSV. La oración cristiana no es una pausa aislada de la vida. Puede convertirse en la fuente desde la cual aprendemos a mirar a los demás con mayor atención y misericordia.
+**Lectura y reflexión del día:** Referencia cotejada en *El libro del Pueblo de Dios* (traducción argentina, 1990). La formulación es una paráfrasis editorial original, no una cita literal. La oración cristiana no es una pausa aislada de la vida. Puede convertirse en la fuente desde la cual aprendemos a mirar a los demás con mayor atención y misericordia.
 
 **Para meditar:** ¿Mi oración me ayuda a reconocer las necesidades de quienes están cerca de mí?
 
@@ -69,13 +69,13 @@ No se atribuyen a Frassati frases bíblicas. Las nueve lecturas proceden de la B
 
 ## Día 3. La caridad concreta — Servir a los pobres y enfermos
 
-**Lectura:** «Nadie vió jamás á Dios. Pero si nos amamos unos á otros por amor suyo, Dios habita en nosotros, y su caridad es consumada en nosotros.»
+**Lectura:** *Paráfrasis editorial original (no cita textual):* Aunque nadie haya visto a Dios, cuando nos amamos unos a otros, Dios permanece en nosotros y su amor alcanza su plenitud.
 
-**Fuente:** San Juan, Primera carta de san Juan, 1 Jn 4,12.  
-**Edición:** Félix Torres Amat, La Sagrada Biblia, nueva edición ilustrada por Gustavo Doré, Barcelona, Montaner y Simón, 1883–1884 (reimpresión de la 2.ª edición, Madrid 1832–1835). Transcripción de Emendatio, licencia CC0-1.0.  
+**Fuente:** San Juan apóstol, *Primera carta de san Juan*, 1 Jn 4,12.
+**Traducción de referencia:** *El libro del Pueblo de Dios* (traducción argentina, 1990); paráfrasis editorial original, no transcripción literal.
 **Cotejo:** https://www.vatican.va/archive/ESL0506/_INDEX.HTM
 
-**Lectura y reflexión del día:** Sustitución RVR1909 por Félix Torres Amat; texto cotejado literalmente con la transcripción Emendatio CC0-1.0. Se seleccionó una referencia pertinente sin duplicado transversal en el CSV. La caridad puede comenzar con acciones sencillas: escuchar, visitar, compartir, acompañar y reconocer la dignidad de quien atraviesa una necesidad.
+**Lectura y reflexión del día:** Referencia cotejada en *El libro del Pueblo de Dios* (traducción argentina, 1990). La formulación es una paráfrasis editorial original, no una cita literal. La caridad puede comenzar con acciones sencillas: escuchar, visitar, compartir, acompañar y reconocer la dignidad de quien atraviesa una necesidad.
 
 **Para meditar:** ¿Hay alguien cerca de mí que necesite ayuda y a quien estoy pasando por alto?
 
@@ -91,13 +91,13 @@ No se atribuyen a Frassati frases bíblicas. Las nueve lecturas proceden de la B
 
 ## Día 4. Responsabilidad y estudio — La santidad también se estudia y se trabaja
 
-**Lectura:** «Dirige hácia el Señor tus obras; y tendrán buen éxito tus designios.»
+**Lectura:** *Paráfrasis editorial original (no cita textual):* Pon tus obras en manos del Señor y confía en que él dará cumplimiento a tus proyectos.
 
-**Fuente:** Autor sapiencial, Libro de los Proverbios, Prov 16,3.  
-**Edición:** Félix Torres Amat, La Sagrada Biblia, nueva edición ilustrada por Gustavo Doré, Barcelona, Montaner y Simón, 1883–1884 (reimpresión de la 2.ª edición, Madrid 1832–1835). Transcripción de Emendatio, licencia CC0-1.0.  
+**Fuente:** Autor sapiencial, *Libro de los Proverbios*, Prov 16,3.
+**Traducción de referencia:** *El libro del Pueblo de Dios* (traducción argentina, 1990); paráfrasis editorial original, no transcripción literal.
 **Cotejo:** https://www.vatican.va/archive/ESL0506/_INDEX.HTM
 
-**Lectura y reflexión del día:** Sustitución RVR1909 por Félix Torres Amat; texto cotejado literalmente con la transcripción Emendatio CC0-1.0. Se seleccionó una referencia pertinente sin duplicado transversal en el CSV. Cumplir bien nuestras responsabilidades también puede formar parte de una vida cristiana. El estudio y el trabajo pueden convertirse en espacios de disciplina, servicio y crecimiento.
+**Lectura y reflexión del día:** Referencia cotejada en *El libro del Pueblo de Dios* (traducción argentina, 1990). La formulación es una paráfrasis editorial original, no una cita literal. Cumplir bien nuestras responsabilidades también puede formar parte de una vida cristiana. El estudio y el trabajo pueden convertirse en espacios de disciplina, servicio y crecimiento.
 
 **Para meditar:** ¿Estoy tratando mis estudios o mi trabajo como una responsabilidad que puede servir a los demás?
 
@@ -113,13 +113,13 @@ No se atribuyen a Frassati frases bíblicas. Las nueve lecturas proceden de la B
 
 ## Día 5. Amistad y fraternidad — Caminar con otros
 
-**Lectura:** «Quien es amigo verdadero lo es en todo tiempo; y el hermano se conoce en los trances apurados.»
+**Lectura:** *Paráfrasis editorial original (no cita textual):* La amistad verdadera permanece en toda circunstancia; el hermano acompaña especialmente en la adversidad.
 
-**Fuente:** Autor sapiencial, Libro de los Proverbios, Prov 17,17.  
-**Edición:** Félix Torres Amat, La Sagrada Biblia, nueva edición ilustrada por Gustavo Doré, Barcelona, Montaner y Simón, 1883–1884 (reimpresión de la 2.ª edición, Madrid 1832–1835). Transcripción de Emendatio, licencia CC0-1.0.  
+**Fuente:** Autor sapiencial, *Libro de los Proverbios*, Prov 17,17.
+**Traducción de referencia:** *El libro del Pueblo de Dios* (traducción argentina, 1990); paráfrasis editorial original, no transcripción literal.
 **Cotejo:** https://www.vatican.va/archive/ESL0506/_INDEX.HTM
 
-**Lectura y reflexión del día:** Sustitución RVR1909 por Félix Torres Amat; texto cotejado literalmente con la transcripción Emendatio CC0-1.0. Se seleccionó una referencia pertinente sin duplicado transversal en el CSV. Una amistad sana ayuda a crecer. También puede ser un lugar donde aprendemos a escuchar, corregirnos con respeto, compartir la fe y acompañarnos en las dificultades.
+**Lectura y reflexión del día:** Referencia cotejada en *El libro del Pueblo de Dios* (traducción argentina, 1990). La formulación es una paráfrasis editorial original, no una cita literal. Una amistad sana ayuda a crecer. También puede ser un lugar donde aprendemos a escuchar, corregirnos con respeto, compartir la fe y acompañarnos en las dificultades.
 
 **Para meditar:** ¿Qué clase de amigo estoy siendo? ¿Mis relaciones ayudan a crecer en el bien?
 
@@ -135,13 +135,13 @@ No se atribuyen a Frassati frases bíblicas. Las nueve lecturas proceden de la B
 
 ## Día 6. Fe comprometida en la sociedad — Un laico que no se desentendió del mundo
 
-**Lectura:** «Procurad tener paz con todos, y la santidad de vida, sin la cual nadie puede ver á Dios.»
+**Lectura:** *Paráfrasis editorial original (no cita textual):* Busca la paz con todos y procura vivir en santidad, porque esta forma parte del camino hacia Dios.
 
-**Fuente:** Autor de la Carta a los Hebreos, Carta a los Hebreos, Heb 12,14.  
-**Edición:** Félix Torres Amat, La Sagrada Biblia, nueva edición ilustrada por Gustavo Doré, Barcelona, Montaner y Simón, 1883–1884 (reimpresión de la 2.ª edición, Madrid 1832–1835). Transcripción de Emendatio, licencia CC0-1.0.  
+**Fuente:** Autor de la Carta a los Hebreos, *Carta a los Hebreos*, Heb 12,14.
+**Traducción de referencia:** *El libro del Pueblo de Dios* (traducción argentina, 1990); paráfrasis editorial original, no transcripción literal.
 **Cotejo:** https://www.vatican.va/archive/ESL0506/_INDEX.HTM
 
-**Lectura y reflexión del día:** Sustitución RVR1909 por Félix Torres Amat; texto cotejado literalmente con la transcripción Emendatio CC0-1.0. Se seleccionó una referencia pertinente sin duplicado transversal en el CSV. La fe puede llevarnos a asumir responsabilidades en nuestra comunidad. Servir al bien común también exige respeto, diálogo, responsabilidad y atención a quienes quedan al margen.
+**Lectura y reflexión del día:** Referencia cotejada en *El libro del Pueblo de Dios* (traducción argentina, 1990). La formulación es una paráfrasis editorial original, no una cita literal. La fe puede llevarnos a asumir responsabilidades en nuestra comunidad. Servir al bien común también exige respeto, diálogo, responsabilidad y atención a quienes quedan al margen.
 
 **Para meditar:** ¿Qué responsabilidad tengo en mi familia, estudio, trabajo o comunidad para contribuir al bien común?
 
@@ -157,13 +157,13 @@ No se atribuyen a Frassati frases bíblicas. Las nueve lecturas proceden de la B
 
 ## Día 7. La montaña y la alegría — Hacia lo alto
 
-**Lectura:** «Vivid siempre alegres en el Señor: vivid alegres, repito.»
+**Lectura:** *Paráfrasis editorial original (no cita textual):* Alégrense siempre en el Señor; el apóstol vuelve a insistir en esta invitación a la alegría.
 
-**Fuente:** San Pablo, Carta a los Filipenses, Flp 4,4.  
-**Edición:** Félix Torres Amat, La Sagrada Biblia, nueva edición ilustrada por Gustavo Doré, Barcelona, Montaner y Simón, 1883–1884 (reimpresión de la 2.ª edición, Madrid 1832–1835). Transcripción de Emendatio, licencia CC0-1.0.  
+**Fuente:** San Pablo apóstol, *Carta a los Filipenses*, Flp 4,4.
+**Traducción de referencia:** *El libro del Pueblo de Dios* (traducción argentina, 1990); paráfrasis editorial original, no transcripción literal.
 **Cotejo:** https://www.vatican.va/archive/ESL0506/_INDEX.HTM
 
-**Lectura y reflexión del día:** Sustitución RVR1909 por Félix Torres Amat; texto cotejado literalmente con la transcripción Emendatio CC0-1.0. Se seleccionó una referencia pertinente sin duplicado transversal en el CSV. Crecer requiere camino, esfuerzo y paciencia. También necesitamos aprender a disfrutar sanamente de la vida, agradecer, compartir con otros y mantener una dirección.
+**Lectura y reflexión del día:** Referencia cotejada en *El libro del Pueblo de Dios* (traducción argentina, 1990). La formulación es una paráfrasis editorial original, no una cita literal. Crecer requiere camino, esfuerzo y paciencia. También necesitamos aprender a disfrutar sanamente de la vida, agradecer, compartir con otros y mantener una dirección.
 
 **Para meditar:** ¿Hacia dónde estoy orientando mi vida? ¿Qué actividad sana me ayuda a agradecer y compartir?
 
@@ -179,13 +179,13 @@ No se atribuyen a Frassati frases bíblicas. Las nueve lecturas proceden de la B
 
 ## Día 8. Enfermedad y entrega — Seguir amando en medio de la prueba
 
-**Lectura:** «El Señor es mi firme apoyo, mi asilo, y mi libertador.—Mi Dios es mi socorro, y en él esperaré.—Él es mi protector y mi poderosa salvacion, y el amparo mio.»
+**Lectura:** *Paráfrasis editorial original (no cita textual):* El salmista reconoce al Señor como su roca, fortaleza y libertador, el refugio y escudo en quien encuentra seguridad.
 
-**Fuente:** Salmista, según el Salmo, Libro de los Salmos, Sal 17,3 (Vulgata; Sal 18,2 en numeración hebrea).  
-**Edición:** Félix Torres Amat, La Sagrada Biblia, nueva edición ilustrada por Gustavo Doré, Barcelona, Montaner y Simón, 1883–1884 (reimpresión de la 2.ª edición, Madrid 1832–1835). Transcripción de Emendatio, licencia CC0-1.0.  
+**Fuente:** Salmista, *Libro de los Salmos*, Sal 18,3 (numeración de El libro del Pueblo de Dios; Sal 17,3 en la numeración de la Vulgata).
+**Traducción de referencia:** *El libro del Pueblo de Dios* (traducción argentina, 1990); paráfrasis editorial original, no transcripción literal.
 **Cotejo:** https://www.vatican.va/archive/ESL0506/_INDEX.HTM
 
-**Lectura y reflexión del día:** Sustitución RVR1909 por Félix Torres Amat; texto cotejado literalmente con la transcripción Emendatio CC0-1.0. Se seleccionó una referencia pertinente sin duplicado transversal en el CSV. No siempre podemos elegir las circunstancias que atravesamos, pero sí podemos buscar maneras de conservar la esperanza, pedir ayuda y permanecer unidos a quienes nos acompañan.
+**Lectura y reflexión del día:** Referencia cotejada en *El libro del Pueblo de Dios* (traducción argentina, 1990). La formulación es una paráfrasis editorial original, no una cita literal. No siempre podemos elegir las circunstancias que atravesamos, pero sí podemos buscar maneras de conservar la esperanza, pedir ayuda y permanecer unidos a quienes nos acompañan.
 
 **Para meditar:** ¿Qué dificultad estoy atravesando? ¿A quién puedo pedir ayuda y qué pequeño paso puedo dar hoy?
 
@@ -201,13 +201,13 @@ No se atribuyen a Frassati frases bíblicas. Las nueve lecturas proceden de la B
 
 ## Día 9. Vivir orientados hacia Dios — Una vida que apunta hacia lo alto
 
-**Lectura:** «Que ya sabeis á dónde voy, y sabeis asimismo el camino.»
+**Lectura:** *Paráfrasis editorial original (no cita textual):* Jesús recuerda a sus discípulos que conocen el camino hacia el lugar adonde él va.
 
-**Fuente:** Jesucristo, según san Juan, Evangelio según san Juan, Jn 14,4.  
-**Edición:** Félix Torres Amat, La Sagrada Biblia, nueva edición ilustrada por Gustavo Doré, Barcelona, Montaner y Simón, 1883–1884 (reimpresión de la 2.ª edición, Madrid 1832–1835). Transcripción de Emendatio, licencia CC0-1.0.  
+**Fuente:** Jesucristo, según san Juan, *Evangelio según san Juan*, Jn 14,4.
+**Traducción de referencia:** *El libro del Pueblo de Dios* (traducción argentina, 1990); paráfrasis editorial original, no transcripción literal.
 **Cotejo:** https://www.vatican.va/archive/ESL0506/_INDEX.HTM
 
-**Lectura y reflexión del día:** Sustitución RVR1909 por Félix Torres Amat; texto cotejado literalmente con la transcripción Emendatio CC0-1.0. Se seleccionó una referencia pertinente sin duplicado transversal en el CSV. La santidad no exige una vida apartada de las responsabilidades ordinarias. Podemos orientar hacia Dios nuestro estudio, trabajo, amistades, tiempo libre, servicio y decisiones.
+**Lectura y reflexión del día:** Referencia cotejada en *El libro del Pueblo de Dios* (traducción argentina, 1990). La formulación es una paráfrasis editorial original, no una cita literal. La santidad no exige una vida apartada de las responsabilidades ordinarias. Podemos orientar hacia Dios nuestro estudio, trabajo, amistades, tiempo libre, servicio y decisiones.
 
 **Para meditar:** ¿Qué decisión concreta puedo tomar para acercarme más a Dios y servir mejor a los demás?
 
