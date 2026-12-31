@@ -34,11 +34,11 @@
       "organization": "Libreria Editrice Vaticana; titularidad exacta de la edición a confirmar",
       "url": "https://www.vatican.va/archive/ESL0506/_PUC.HTM",
       "type": "biblical-primary-source",
-      "location": "Mateo 2,13-23",
+      "location": "Mateo 2,21-22",
       "accessed": "2026-12-31",
       "copyright_notice": "La transcripción electrónica vaticana identifica Copyright © Libreria Editrice Vaticana (2007). Una atribución de uso de la traducción argentina de 1990 por USCCB identifica Copyright © 1990 Libreria Editrice Vaticana. Otras ediciones posteriores identifican también a Fundación Palabra de Vida y Editorial Verbo Divino para el texto bíblico. Confirmar el titular y las condiciones de la versión exacta antes de reproducir.",
       "rights_status": "cita_por_evaluar",
-      "note": "Fuente candidata para la huida a Egipto y el regreso; verificar el pasaje concreto y el alcance de reproducción antes de integrar."
+      "note": "Candidatas para días 5 y 8. Mateo 2,21 se selecciona para el regreso de José a Israel; Mateo 2,22 para su discernimiento prudente al evitar Judea. Se descartó Mt 2,14 como cita principal del día 5 porque Mt 2,13-15 ya aparece en la novena del Divino Niño Jesús."
     },
     {
       "id": "biblia-pueblo-de-dios-lc-2",
@@ -47,11 +47,11 @@
       "organization": "Libreria Editrice Vaticana; titularidad exacta de la edición a confirmar",
       "url": "https://press.vatican.va/archive/ESL0506/_PVK.HTM",
       "type": "biblical-primary-source",
-      "location": "Lucas 2,7; 2,16; 2,19; 2,51-52",
+      "location": "Lucas 2,16; 2,41",
       "accessed": "2026-12-31",
       "copyright_notice": "La transcripción electrónica vaticana identifica Copyright © Libreria Editrice Vaticana (2007). Una atribución de uso de la traducción argentina de 1990 por USCCB identifica Copyright © 1990 Libreria Editrice Vaticana. Otras ediciones posteriores identifican también a Fundación Palabra de Vida y Editorial Verbo Divino para el texto bíblico. Confirmar el titular y las condiciones de la versión exacta antes de reproducir.",
       "rights_status": "cita_por_evaluar",
-      "note": "Candidata para las escenas de Belén y Nazaret. Lucas 2,19 atribuye expresamente a María el guardar y meditar en el corazón; no atribuir esa acción a José."
+      "note": "Candidatas para días 4 y 6. Lucas 2,19 atribuye expresamente a María guardar y meditar en su corazón; no atribuir esa acción a José. Se descartó Lc 2,51-52 para el día 6 porque ya aparece en la novena del Divino Niño Jesús."
     },
     {
       "id": "biblia-pueblo-de-dios-mt-13",
