@@ -1,5 +1,20 @@
 # Estado actual — Auditoría de lecturas y reflexiones
 
+### 2026-12-31 — proceso integral y propuesta completa de San José
+
+- Por acuerdo con el usuario, se cambia el flujo operativo: completar análisis, evaluación, adaptación, selección de fuentes, revisión de pertinencia y no repetición y validación del conjunto antes de presentar una única propuesta de aprobación. No detenerse para pedir correcciones menores día por día.
+- Se creó `docs/auditoria-lecturas/PROPUESTA-EDITORIAL-SAN-JOSE.md`, con versión integral de las nueve jornadas: temas, títulos, virtudes, citas, vida, aprendizaje, reflexiones, preguntas, intenciones, oraciones y acciones. Commit inicial: `2860240d7a79893e7c4547a5c703aa40b6a229aa`.
+- Se seleccionaron nueve pasajes bíblicos diferentes, cotejados en *El libro del Pueblo de Dios* (traducción argentina, 1990): Mt 1,19; Mt 1,21; Mt 1,24; Lc 2,16; Mt 2,14; Lc 2,51; Mt 13,55; Mt 2,22; Sal 37,5.
+- Se cambió el día 8 a «El discernimiento — Elegir el camino con prudencia», pues Lc 2,19 se refiere a María. Se cambió el cierre del día 9 a esperanza e intercesión, con Sal 37,5.
+- Se actualizaron las nueve filas de San José en la matriz con la propuesta, citas, reflexión, pregunta y estados. Commit: `fef6f5651f9f72a55bc6df921f2e65c4187f1645`. Verificación: 1.072 filas totales (encabezado + 1.071 datos), nueve filas de San José; las nueve citas figuran como documentalmente verificadas, derechos `cita_por_evaluar`, revisión editorial `por_revisar` e integración `no_integrada`.
+- Se amplió el registro de fuentes con capítulos bíblicos y Salmo 37. Se detectó y corrigió un ID duplicado. Commits: `09db01ac354b24923c9f38c7bc42fe7ab154b615` y corrección `5a8c63964563b6c51cc76f50447727f2988baac1`. Registro final verificado: 10 fuentes, 10 IDs únicos.
+- Se actualizó el análisis panorámico para remitir a la propuesta final; commit `831d34501728275545f8c830df703f0f5e5fa103`.
+- **Derechos pendientes:** Vatican.va identifica copyright de LEV para la transcripción electrónica; materiales que usan la traducción de 1990 identifican copyright de LEV; otras ediciones posteriores identifican también a Fundación Palabra de Vida y Editorial Verbo Divino. No se ha confirmado el titular/permiso específico para los extractos propuestos. La Ley colombiana 23/1982, art. 31, permite citas necesarias bajo condiciones, pero no crea un límite universal de palabras ni una licencia automática.
+- **Duplicados globales pendientes:** las nueve referencias y citas propuestas no se repiten entre sí. No se declara completada la comparación contra las otras 118 novenas porque sus campos de citas y reflexiones no están todavía en la matriz; la búsqueda de código de GitHub no devolvió resultados y no sirve como prueba de ausencia.
+- No se modificó `data/san-jose.json`; no se integró ninguna cita ni se validó la interfaz. La propuesta queda para aprobación del usuario; la publicación requiere resolver derechos y completar el control global de duplicados.
+- Avance editorial aprobado: 0/1.071 (0,00%); novenas completas: 0/119 (0,00%); San José: 0/9 (0,00%); preparación estructural: 9/1.071 (0,84%).
+
+
 > **Bitácora operativa.** Actualizar este archivo al terminar cada sesión de trabajo y después de cada avance persistente relevante. Los datos de esta bitácora son una referencia de continuidad: antes de actuar, comprobar siempre GitHub y los archivos reales.
 
 ### 2026-12-31 — análisis panorámico de San José y mapa preliminar de fuentes
@@ -20,7 +35,7 @@
 - Trabajo: auditoría de lecturas, citas, reflexiones y preguntas de oración.
 - Alcance: 119 novenas ordinarias, 9 jornadas cada una (1.071 registros).
 - Excluidas del esquema ordinario: Divina Misericordia y Novena de Aguinaldos.
-- Estado editorial: **preparación documental completada; primera novena (San José) en proceso de auditoría**.
+- Estado editorial: **propuesta integral de San José preparada para aprobación; no aprobada ni integrada**.
 - Las nueve filas de San José ya contienen temas, títulos e intenciones cotejados con su JSON vigente. La investigación y aprobación de citas, reflexiones y preguntas continúa pendiente.
 - Las otras 118 novenas ordinarias conservan pendientes sus cotejos individuales.
 
@@ -31,7 +46,7 @@
 - Pull Request: [#246 — docs: crear base de auditoría de lecturas diarias](https://github.com/Pepealdana/Amigos_del_cielo_PWA/pull/246).
 - Destino del PR: `main`.
 - Estado registrado al crear esta bitácora: PR abierto, draft, no fusionado.
-- Último commit confirmado al crear esta bitácora: `80b18fba98a53e7742e0da5f1a20c1ce0a03505a` — instrucciones maestras. Último head verificado tras el análisis integral de San José: `1f4025c053966a4e5edf3bf6cf2fdc40c53d7f23`.
+- Último head verificado al completar la propuesta integral de San José: pendiente de refrescar después del commit de esta bitácora.
 - Commit anterior conocido en la rama: `9c19a07c77acbcbf12335a967914121bcbaf77fb`.
 - **Antes de continuar:** consultar PR #246 y confirmar head SHA actual. No asumir que el SHA anterior sigue siendo el último después de nuevas sesiones.
 
@@ -172,4 +187,4 @@ Copiar y pegar el siguiente texto sin modificar:
 **Novenas completas:** 0/119 (0,00%); 119 pendientes.  
 **San José:** 0/9 jornadas aprobadas (0,00%); 9 pendientes.  
 **Preparación estructural:** 9/1.071 (0,84%); 1.062 pendientes.  
-**Siguiente paso:** verificar en contexto las fuentes candidatas de las nueve jornadas de San José, evaluar derechos y cerrar la propuesta editorial integral antes de modificar el JSON.
+**Siguiente paso:** revisar y aprobar la propuesta integral de San José; resolver derechos y cotejo global antes de integración.
