@@ -19,6 +19,26 @@ Una jornada solo puede quedar aprobada cuando se cumplen todos los puntos:
 - [ ] Integración en el JSON revisada.
 - [ ] Validación automatizada y revisión visual completadas.
 
+
+
+## Control de avance y porcentajes
+
+En cada cierre de sesión registrar cantidades y porcentajes verificables, con denominador explícito:
+
+- Auditoría editorial aprobada: jornadas que superaron todos los controles / 1.071.
+- Novenas cerradas: novenas con 9 jornadas aprobadas / 119.
+- Novena actual: jornadas aprobadas / 9.
+- Preparación estructural: jornadas con tema, título e intención cotejados con JSON / 1.071, reportada por separado.
+
+No contar una fuente candidata, un borrador, una cita sin derechos resueltos ni una fila estructural como jornada aprobada. Calcular desde la matriz real y expresar porcentaje a dos decimales. Mostrar también lo que falta. El indicador principal del proyecto es la auditoría editorial aprobada, no la preparación estructural.
+
+## Verificación de escritos propios
+
+- [ ] Se investigó si el titular de la novena dejó escritos auténticos.
+- [ ] Si existen, se verificó autenticidad, edición, ubicación, pertinencia y derechos.
+- [ ] Si no existen o no se conservan, se dejó constancia y no se inventaron ni atribuyeron palabras.
+- [ ] Las fuentes alternativas identifican claramente a su autor real.
+
 ## Rechazo inmediato
 Rechazar citas de autor desconocido, frases de redes sociales sin fuente primaria, atribuciones populares no confirmadas, referencias vagas, citas fuera de contexto, textos que no correspondan al tema del día o contenido cuyo uso no tenga una situación de derechos razonablemente resuelta.
 
