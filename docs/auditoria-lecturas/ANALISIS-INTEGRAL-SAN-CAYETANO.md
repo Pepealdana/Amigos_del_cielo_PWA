@@ -50,7 +50,7 @@ Las ocho referencias bíblicas se cotejaron en *El libro del Pueblo de Dios* (tr
 ## 7. Repeticiones y estados
 - Ocho referencias bíblicas distintas entre sí y sin coincidencia exacta con las referencias de las trece novenas anteriores.
 - Revisión semántica global frente a las otras 105 novenas pendiente.
-- Jornadas documentadas: 9/9, con reserva explícita de cotejo primario en la carta del día 5.
+- Jornadas con verificación documental cerrada: 8/9. Día 5: `por_verificar` hasta el cotejo directo de la página impresa 31 de la edición de cartas.
 - Propuesta integral: 9/9.
 - Aprobación editorial: pendiente, 0/9.
 - Derechos pendientes: 9/9.
