@@ -1,3 +1,11 @@
+### 2026-12-31 — aprobación editorial de San Pedro Claver e inicio de la siguiente novena
+
+- El usuario aprobó integralmente las nueve jornadas de San Pedro Claver. Las nueve filas quedan `revision_editorial = aprobada_por_usuario`; derechos `cita_por_evaluar`; integración `no_integrada`.
+- La siguiente novena en el orden oficial de catálogos es San Camilo de Lelis (`san-camilo-de-lelis`), catálogo `data/catalog/santos.json`, archivo `data/san-camilo-de-lelis.json`.
+- Avance: preparación estructural 108/1.071 (10,08%); propuestas aprobadas editorialmente 99/1.071 (9,24%; once novenas); auditoría completa 0/1.071 (0,00%); novenas completamente cerradas 0/119 (0,00%).
+- San Pedro Claver: propuesta 9/9, aprobación 9/9, derechos pendientes 9/9, integración 0/9.
+- PR #246 permanece abierto, draft y sin fusionar. No fusionar sin autorización expresa.
+
 ### 2026-12-31 — propuesta integral de San Pedro Claver preparada
 
 - Se confirmó en el catálogo maestro que San Pedro Claver es la undécima novena, después de San Pío de Pietrelcina. Archivo `data/san-pedro-claver.json`, SHA `156721eccfcb73846b7b18920eb2ef6de9f752c4`; no se modificó.
