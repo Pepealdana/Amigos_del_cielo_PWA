@@ -53,6 +53,13 @@ Estas son rutas de investigación, no citas aprobadas. Se debe cotejar literalid
 - Francisco, *Patris corde*: https://www.vatican.va/content/francesco/es/apost_letters/documents/papa-francesco-lettera-ap_20201208_patris-corde.html
 - Juan Pablo II, *Redemptoris custos*: https://www.vatican.va/content/john-paul-ii/es/apost_exhortations/documents/hf_jp-ii_exh_15081989_redemptoris-custos.html
 - Francisco, audiencia general sobre San José trabajador, 12-01-2022: https://www.vatican.va/content/francesco/es/audiences/2022/documents/20220112-udienza-generale.html
+- Pío IX, decreto *Quemadmodum Deus*, 08-12-1870, en *Acta Sanctae Sedis*, vol. VI, pp. impresas 193–194 (PDF, pp. 192–193): https://www.vatican.va/archive/ass/documents/ASS-06-1870-71-ocr.pdf. Se usa por ahora como fuente histórica de verificación, no como permiso de reproducción.
+- Juan XXIII, carta apostólica *Le voci* (1961), apartado «San José en los documentos de los Pontífices del siglo pasado»: https://www.vatican.va/content/john-xxiii/es/apost_letters/1961/documents/hf_j-xxiii_apl_19610319_s-giuseppe.html
+
+## Precisión sobre derechos y fuente histórica del día 9
+El decreto *Quemadmodum Deus* fue localizado en el volumen VI de *Acta Sanctae Sedis*, en las páginas impresas 193–194. La carta apostólica *Le voci* de Juan XXIII confirma oficialmente la fecha, el objeto y la referencia bibliográfica del decreto. El PDF alojado en Vatican.va es una reproducción posterior y contiene una nota editorial de reimpresión; por ello, no se presume que la reproducción digital carezca de derechos. El texto histórico se utiliza como evidencia del hecho y su ubicación, no se reproduce en la aplicación en esta fase.
+
+La Libreria Editrice Vaticana declara la tutela de los escritos y documentos del Magisterio pontificio. Por tanto, las citas de *Patris corde*, *Redemptoris custos* y otros documentos pontificios permanecen con derechos por evaluar; su disponibilidad en Vatican.va no equivale a autorización.
 
 ## C. Controles pendientes
 - Verificar individualmente los pasajes candidatos en la edición bíblica obligatoria, con contexto y texto exacto.
