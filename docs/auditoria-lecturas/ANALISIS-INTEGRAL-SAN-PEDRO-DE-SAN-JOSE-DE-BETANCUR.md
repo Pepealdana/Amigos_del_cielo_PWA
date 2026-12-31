@@ -44,25 +44,25 @@ La Santa Sede confirma que Pedro fue laico terciario franciscano y fundador de l
 
 - **Referencia:** Flp 2,4.
 - **Autor/fuente:** San Pablo apóstol, Carta a los Filipenses.
-- **Fragmento:** «No mirando cada uno por lo que es suyo propio, sino por lo de los otros»
+- **Fragmento:** «Atendiendo cada cual no solamente al bien de sí mismo, sino á lo que redunda en bien del prójimo»
 - **Verificación:** cotejado en la fuente enlazada.
 - **Pertinencia pastoral:** Pablo invita a superar el egoísmo y a mirar también por el bien de los demás. La atención a los pobres no debe reducirse a dar cosas: requiere escuchar, reconocer derechos, colaborar con iniciativas responsables y evitar que la ayuda humille o cree dependencia.
 - **Observaciones:** La lectura se contextualiza y no se atribuye al santo destinatario.
 
 ### Día 5: La oración
 
-- **Referencia:** Mt 6,6.
+- **Referencia:** 1 Tes 5,17.
 - **Autor/fuente:** San Pablo apóstol, Carta a los Romanos.
-- **Fragmento:** «ora en secreto á tu Padre»
+- **Fragmento:** «Orad sin intermision»
 - **Verificación:** cotejado en la fuente enlazada.
 - **Pertinencia pastoral:** La oración sostiene la vida cristiana y ayuda a discernir cómo servir. En la homilía de canonización, Juan Pablo II destacó la profunda vida de oración del Hermano Pedro y recordó que su contemplación de Belén y de la Cruz alimentó su misericordia. La oración no sustituye la acción ni la responsabilidad.
-- **Observaciones:** La cita bíblica se apoya en Mt 6,6; la referencia a la espiritualidad del santo procede de la homilía de canonización de Juan Pablo II.
+- **Observaciones:** La cita bíblica se apoya en 1 Tes 5,17; la referencia a la espiritualidad del santo procede de la homilía de canonización de Juan Pablo II.
 
 ### Día 6: La atención a los enfermos
 
 - **Referencia:** Eclo 38,1.
 - **Autor/fuente:** Ben Sirá, Libro del Eclesiástico.
-- **Fragmento:** «Honra al médico por la necesidad»
+- **Fragmento:** «Honra al médico; porque le necesitas»
 - **Verificación:** cotejado en la fuente enlazada.
 - **Pertinencia pastoral:** El libro sapiencial reconoce el valor del médico y de la medicina. La memoria del Hermano Pedro incluye su servicio a enfermos y convalecientes. La atención espiritual acompaña, pero no reemplaza el diagnóstico, el tratamiento ni el trabajo de los profesionales de la salud.
 - **Observaciones:** La lectura se contextualiza y no se atribuye al santo destinatario.
@@ -80,16 +80,16 @@ La Santa Sede confirma que Pedro fue laico terciario franciscano y fundador de l
 
 - **Referencia:** Gál 6,9.
 - **Autor/fuente:** San Pablo apóstol, Carta a los Gálatas.
-- **Fragmento:** «No nos cansemos, pues, de hacer bien»
+- **Fragmento:** «No nos cansemos pues de hacer bien»
 - **Verificación:** cotejado en la fuente enlazada.
 - **Pertinencia pastoral:** Pablo anima a perseverar en el bien, sin convertir la constancia en exigencia de agotamiento. El servicio necesita colaboración, descanso y límites sanos. La obra del Hermano Pedro continuó en una comunidad que compartió responsabilidades, no en el esfuerzo aislado de una sola persona.
 - **Observaciones:** La lectura se contextualiza y no se atribuye al santo destinatario.
 
 ### Día 9: Una vida hecha caridad
 
-- **Referencia:** 1 Cor 16,14.
+- **Referencia:** 1 Pe 4,10.
 - **Autor/fuente:** San Pablo apóstol, Carta a los Colosenses.
-- **Fragmento:** «Todas vuestras cosas háganse con caridad»
+- **Fragmento:** «Comunique cada cual al prójimo la gracia ó don, segun que la recibió»
 - **Verificación:** cotejado en la fuente enlazada.
 - **Pertinencia pastoral:** Pablo invita a realizar las tareas con rectitud, no para agradar a los hombres. La homilía de canonización presentó al Hermano Pedro como ejemplo de misericordia humilde y de servicio a los más pobres. Su testimonio invita a convertir la fe en una práctica cotidiana, no en una búsqueda de reconocimiento.
 - **Observaciones:** La lectura se contextualiza y no se atribuye al santo destinatario.
