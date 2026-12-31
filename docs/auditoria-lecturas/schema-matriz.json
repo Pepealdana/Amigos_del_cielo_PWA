@@ -1,0 +1,160 @@
+{
+  "version": "1.0.0",
+  "scope": {
+    "novenas": 119,
+    "days_per_novena": 9,
+    "total_records": 1071,
+    "excluded": [
+      "divina-misericordia",
+      "novena-de-aguinaldos"
+    ],
+    "order": "catalogos: santos, beatos, maria, devociones; orden interno original"
+  },
+  "primary_key": [
+    "novena_id",
+    "dia"
+  ],
+  "required_for_validation": [
+    "novena_id",
+    "nombre_novena",
+    "tipo_entidad",
+    "archivo_contenido",
+    "dia",
+    "tema_dia",
+    "intencion_dia",
+    "tipo_fuente",
+    "autor",
+    "obra",
+    "ubicacion_en_obra",
+    "texto_cita",
+    "procedencia_texto",
+    "edicion_o_traduccion",
+    "url_fuente",
+    "nivel_fuente",
+    "estado_derechos",
+    "justificacion_relevancia",
+    "reflexion_original",
+    "pregunta_oracion",
+    "verificacion_documental",
+    "revision_editorial",
+    "integracion_app"
+  ],
+  "fields": {
+    "numero_novena": {
+      "type": "integer",
+      "description": "Orden de la novena en los catálogos publicados incluidos."
+    },
+    "novena_id": {
+      "type": "string",
+      "description": "ID estable del catálogo maestro."
+    },
+    "nombre_novena": {
+      "type": "string",
+      "description": "Nombre publicado de la novena."
+    },
+    "tipo_entidad": {
+      "type": "string",
+      "description": "Categoría del catálogo."
+    },
+    "archivo_contenido": {
+      "type": "string",
+      "description": "Ruta del JSON que contiene la novena."
+    },
+    "dia": {
+      "type": "integer",
+      "description": "Número de jornada, del 1 al 9."
+    },
+    "tema_dia": {
+      "type": "string",
+      "description": "Tema original de la jornada, cotejado con el JSON."
+    },
+    "titulo_dia": {
+      "type": "string",
+      "description": "Título editorial actual de la jornada."
+    },
+    "intencion_dia": {
+      "type": "string",
+      "description": "Intención actual de la jornada, cotejada con el JSON."
+    },
+    "enfoque_espiritual": {
+      "type": "string",
+      "description": "Idea central que debe iluminar la cita y la reflexión."
+    },
+    "tipo_fuente": {
+      "type": "string",
+      "description": "Clase de fuente: escrito propio, Biblia, documento eclesial, etc."
+    },
+    "autor": {
+      "type": "string",
+      "description": "Autor real del texto citado."
+    },
+    "obra": {
+      "type": "string",
+      "description": "Título de la obra o documento."
+    },
+    "ubicacion_en_obra": {
+      "type": "string",
+      "description": "Capítulo, sección, párrafo, página o referencia bíblica exacta."
+    },
+    "texto_cita": {
+      "type": "string",
+      "description": "Texto literal breve que se propone utilizar."
+    },
+    "procedencia_texto": {
+      "type": "string",
+      "description": "Referencia legible y concisa que se mostrará debajo de la frase."
+    },
+    "edicion_o_traduccion": {
+      "type": "string",
+      "description": "Edición, editorial, traductor o versión bíblica utilizada."
+    },
+    "url_fuente": {
+      "type": "string",
+      "description": "URL estable de la fuente de verificación."
+    },
+    "fecha_verificacion_fuente": {
+      "type": "string",
+      "description": "Fecha en que se cotejó la fuente."
+    },
+    "nivel_fuente": {
+      "type": "string",
+      "description": "Calidad y proximidad documental de la fuente."
+    },
+    "estado_derechos": {
+      "type": "string",
+      "description": "Resultado de revisión de licencia/derechos."
+    },
+    "justificacion_relevancia": {
+      "type": "string",
+      "description": "Por qué la cita corresponde a esta persona y a esta jornada."
+    },
+    "reflexion_original": {
+      "type": "string",
+      "description": "Reflexión redactada por Amigos del Cielo, no copiada ni parafraseada de forma sustancial."
+    },
+    "pregunta_oracion": {
+      "type": "string",
+      "description": "Pregunta concreta para la oración personal."
+    },
+    "control_repeticion": {
+      "type": "string",
+      "description": "Resultado de cotejo de duplicados en el conjunto."
+    },
+    "verificacion_documental": {
+      "type": "string",
+      "description": "Estado de autenticidad y trazabilidad."
+    },
+    "revision_editorial": {
+      "type": "string",
+      "description": "Estado de pertinencia, claridad y fidelidad."
+    },
+    "integracion_app": {
+      "type": "string",
+      "description": "Estado de integración y prueba en la PWA."
+    },
+    "observaciones": {
+      "type": "string",
+      "description": "Notas, reservas o decisiones justificadas."
+    }
+  }
+}
