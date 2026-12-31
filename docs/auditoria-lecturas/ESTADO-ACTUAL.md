@@ -1,9 +1,16 @@
+### 2026-12-31 — Cierre documental de San Cayetano
+
+- Se cerró la verificación pendiente de la jornada 5. La carta oficial de Juan Pablo II en español reproduce la traducción «Las almas se purifican no por el fervor del afecto, sino por el fervor del efecto» y enlaza la nota [1] a la fuente original. El Dicasterio de las Causas de los Santos reproduce el italiano y cita *Lettere di S. Gaetano da Thiene*, ed. Francesco Andreu, Città del Vaticano, 1954, p. 31.
+- La atribución, formulación y localización bibliográfica quedan verificadas por dos fuentes oficiales de la Santa Sede. No se afirma haber inspeccionado el facsímil impreso.
+- San Cayetano: verificación documental 9/9; aprobación editorial 9/9; derechos 9/9 `cita_por_evaluar`; integración 0/9 `no_integrada`. JSON sin cambios.
+- Conteo global: 279/1.071 jornadas aprobadas y 279/1.071 verificadas; 31/119 novenas completas tanto editorial como documentalmente. Pendientes: 88 novenas.
+
 ### 2026-12-31 — Santo Tomás de Aquino completado
 
 - Santo Tomás de Aquino (n.º 31): 9/9 jornadas completadas. Se priorizaron dos fragmentos auténticos de la `Summa Theologiae` en latín, con traducciones propias (13 palabras en total), y siete citas bíblicas de LPD 1990. Se retiraron las traducciones modernas de BAC del borrador.
 - Se verificó el texto exacto de `gratia non tollat naturam, sed perficiat`, evitando la forma popularizada que no reproduce literalmente la construcción latina. Se excluyó la «oración antes del estudio» por atribución insuficientemente acreditada.
 - Derechos 9/9 `cita_por_evaluar`; integración 0/9. JSON sin cambios. Se añadieron 11 fuentes al inventario.
-- Conteos recalculados: aprobación editorial 279/1.071 (26,05%; 31/119 novenas); verificación documental 278/1.071 (25,96%); jornadas con propuesta/documentación 279/1.071 (26,05%); derechos pendientes 279; integración pendiente 279.
+- Conteos recalculados: aprobación editorial 279/1.071 (26,05%; 31/119 novenas); verificación documental 279/1.071 (26,05%); jornadas con propuesta/documentación 279/1.071 (26,05%); derechos pendientes 279; integración pendiente 279.
 - Inventario de fuentes: 319 registros.
 - Siguiente novena del catálogo: **Santos Cosme y Damián** (n.º 32), `data/santos-cosme-y-damian.json`. No se conocen escritos auténticos de ellos; se distinguirá el culto antiguo y la tradición hagiográfica de los datos biográficos históricamente verificables.
 - PR #246 permanece abierto, Draft y sin fusionar. Rama `audit/lecturas-diarias-matriz-base` con 297 commits ahead y 0 behind de `main`.
