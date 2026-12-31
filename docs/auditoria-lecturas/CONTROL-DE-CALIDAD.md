@@ -3,7 +3,7 @@
 Una jornada solo puede quedar aprobada cuando se cumplen todos los puntos:
 
 - [ ] Tema, título e intención cotejados con el JSON actual.
-- [ ] Cita auténtica, textual y atribuida correctamente.
+- [ ] Cita textual auténtica y correctamente atribuida, o paráfrasis editorial original fiel al pasaje y claramente identificada como paráfrasis (nunca presentada como cita literal).
 - [ ] Autor, obra y ubicación precisa identificados.
 - [ ] Fuente primaria u oficial consultada, o justificación de una fuente secundaria trazable.
 - [ ] Edición/traducción identificada; en Biblia, edición católica explícita.
