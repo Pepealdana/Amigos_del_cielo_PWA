@@ -1,3 +1,11 @@
+### 2026-12-31 — Bloque editorial 2: novenas 35–37
+
+- Se completó el segundo bloque de tres novenas en orden de catálogo: San Pedro de San José de Betancur, San Óscar Arnulfo Romero y Santa Mariana de Jesús.
+- Se prepararon y documentaron 27 jornadas con lecturas, reflexiones, preguntas, intenciones, compromisos y oraciones.
+- San Pedro: no se inventan citas atribuidas a sus escritos; se usan lecturas bíblicas y la homilía de canonización. Romero: se priorizan transcripciones de homilías auténticas del archivo especializado, contextualizadas históricamente y sin apropiación partidista. Mariana: se usan fuentes pontificias y Biblia; no se recomiendan prácticas ascéticas extremas ni se presenta como religiosa de clausura.
+- Aprobación editorial: 27/27 por autorización general para bloques de tres. Verificación documental: 27/27. Derechos: 27/27 `cita_por_evaluar`. Integración: 0/27. Los tres JSON permanecen sin modificaciones.
+- Se añadió al inventario la edición Torres Amat 1883–1884, transcripción Emendatio CC0-1.0, además de las fuentes primarias y oficiales.
+
 ### 2026-12-31 — Bloque editorial 1: novenas 32–34
 
 - Se completó el primer bloque de tres novenas en orden de catálogo: Santos Cosme y Damián, San Juan Diego y San José Sánchez del Río.
