@@ -57,14 +57,25 @@ Para cada cita registrar, cuando corresponda:
 
 Priorizar fuente primaria u oficial. Cuando se use una fuente secundaria, debe ser fiable, identificable y trazable, y debe explicarse por qué no se pudo consultar una fuente primaria. Una URL por sí sola no prueba autenticidad.
 
-## 6. Biblia y doctrina católica
+## 6. Biblia y doctrina católica — regla obligatoria de traducción
 
-- Usar exclusivamente traducciones/ediciones católicas identificadas. No usar Reina-Valera ni traducciones protestantes.
-- Registrar el nombre exacto de la edición o traducción y la referencia bíblica completa.
-- No asumir que una traducción católica es de dominio público o de licencia abierta. La condición católica de una edición no resuelve sus derechos de reproducción.
+**La única edición bíblica autorizada como fuente para las citas bíblicas de esta auditoría y de Amigos del Cielo es _El libro del Pueblo de Dios_ (traducción argentina, 1990), en la versión consultada en el sitio oficial del Vaticano: https://www.vatican.va/archive/ESL0506/_INDEX.HTM?hl=es-CO.**
+
+Reglas obligatorias:
+
+- **Nunca utilizar Reina-Valera**, en ninguna edición, como fuente para citas bíblicas de la aplicación o de la matriz.
+- **No utilizar Torres Amat** como fuente para las nuevas citas ni conservarla como traducción de referencia de esta auditoría.
+- No alternar traducciones bíblicas según conveniencia ni sustituir una versión por otra sin autorización expresa del usuario.
+- Todas las nuevas citas bíblicas deben cotejarse literalmente con _El libro del Pueblo de Dios_ (traducción argentina, 1990), usando la referencia exacta del pasaje.
+- En la matriz, registrar en `edicion_o_traduccion` el nombre de esta edición. En `procedencia_texto` identificar la edición y el pasaje; conservar la URL directa de la fuente consultada y la fecha de verificación.
+- Cuando una novena ya contenga una cita bíblica procedente de Reina-Valera o Torres Amat, esa cita queda **pendiente de sustitución**. Durante la auditoría de la jornada se debe buscar el pasaje correspondiente en _El libro del Pueblo de Dios_, cotejar su pertinencia y literalidad, evaluar los derechos de esa edición y reemplazar el texto y sus metadatos en el JSON y en la matriz. No basta con cambiar la etiqueta de traducción.
+- Si el pasaje no se puede localizar o verificar en la edición indicada, no utilizar otra traducción como reemplazo automático. Registrar la incidencia y buscar una cita bíblica diferente de la misma edición o una fuente no bíblica adecuada.
+- Las referencias bíblicas existentes en los JSON no se consideran válidas por el mero hecho de estar publicadas. Deben revisarse contra esta regla.
+- La referencia de Vatican.va identifica la edición solicitada, pero **no significa que el texto sea de dominio público ni que su reproducción esté automáticamente autorizada**. Evaluar por separado derechos y condiciones de uso antes de integrar cada cita.
 - Respetar el contexto del pasaje y no recortar el texto de forma que altere su sentido.
 - Mantener prudencia doctrinal: no inventar promesas, atribuir eficacia automática a una oración, presentar devociones privadas como dogma ni confundir tradición local con enseñanza oficial.
 - En asuntos de historia, apariciones, milagros o reconocimiento eclesial, diferenciar hechos documentados, tradición, testimonios y estatus de aprobación.
+
 
 ## 7. Derechos de autor y licencias
 
