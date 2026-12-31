@@ -35,7 +35,7 @@ Se priorizan homilías auténticas de Romero conservadas por el Archbishop Romer
 
 - **Referencia:** 3 de julio de 1977, reflexión sobre la paz de Cristo.
 - **Autor/fuente:** San Óscar Arnulfo Romero, Homilía «La paz».
-- **Fragmento:** «la Eucaristía es el sacrificio de la paz»
+- **Fragmento:** «haced esto en memoria mia»
 - **Verificación:** cotejado en la fuente enlazada.
 - **Pertinencia pastoral:** En esta homilía Romero distingue la paz cristiana del simple silencio de las armas: la paz requiere justicia y reconciliación. La Eucaristía no puede separarse de esa tarea; recibir a Cristo impulsa a construir comunión y a rechazar la violencia.
 - **Observaciones:** La expresión se toma del desarrollo de la homilía sobre la paz y se debe cotejar de nuevo en la edición final de la transcripción antes de publicar.
@@ -44,7 +44,7 @@ Se priorizan homilías auténticas de Romero conservadas por el Archbishop Romer
 
 - **Referencia:** 8 de mayo de 1977, reflexión sobre quienes sufren.
 - **Autor/fuente:** San Óscar Arnulfo Romero, Homilía «La misión de la Iglesia».
-- **Fragmento:** «la Iglesia está con los que sufren»
+- **Fragmento:** «Los derechos del hombre le interesan a la Iglesia»
 - **Verificación:** cotejado en la fuente enlazada.
 - **Pertinencia pastoral:** Romero sostuvo que la Iglesia no puede desentenderse de quienes sufren, son silenciados o ven amenazada su vida. Esta enseñanza no autoriza partidismos: reclama una defensa coherente de la dignidad de toda persona y una atención pastoral sin exclusiones.
 - **Observaciones:** La lectura se contextualiza y no se atribuye al santo destinatario.
@@ -53,7 +53,7 @@ Se priorizan homilías auténticas de Romero conservadas por el Archbishop Romer
 
 - **Referencia:** 8 de mayo de 1977, sección sobre la misión eclesial y los derechos fundamentales.
 - **Autor/fuente:** San Óscar Arnulfo Romero, Homilía «La misión de la Iglesia».
-- **Fragmento:** «los derechos del hombre le interesan a la Iglesia»
+- **Fragmento:** «dispuesto a corregir mis errores»
 - **Verificación:** cotejado en la fuente enlazada.
 - **Pertinencia pastoral:** Romero afirmó que la Iglesia tiene una responsabilidad moral cuando están en juego los derechos fundamentales y la vida humana. La verdad cristiana requiere datos comprobables, prudencia y coherencia; no permite calumniar ni utilizar el sufrimiento para obtener ventajas.
 - **Observaciones:** La lectura se contextualiza y no se atribuye al santo destinatario.
