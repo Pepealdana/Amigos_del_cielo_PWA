@@ -149,11 +149,11 @@ function renderDia(
                         `
                         : ""}
                     ${dia.action ? renderListaSeccion("Compromiso del día", [dia.action]) : ""}
+                    ${renderTransicionNovena("Presentemos ahora nuestra súplica, confiando en la intercesión y el ejemplo que hemos contemplado.")}
+                    ${renderOracionesDelDia(novena, dia)}
                     ${novena.id === "beata-clara-fey" && novena.intercessionPrayer?.text
                         ? renderOracion(novena.intercessionPrayer.title, novena.intercessionPrayer.text)
                         : ""}
-                    ${renderTransicionNovena("Presentemos ahora nuestra súplica, confiando en la intercesión y el ejemplo que hemos contemplado.")}
-                    ${renderOracionesDelDia(novena, dia)}
                     ${novena.id === "divina-misericordia" ? "" : renderOracionesComunesDelDia(novena)}
                     ${renderOracionCierreNovena(novena, numeroDia, total)}
                 </div>
