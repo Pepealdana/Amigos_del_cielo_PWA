@@ -1,3 +1,14 @@
+### 2026-12-31 — Santa Filomena completada con excepción crítica de catalogación
+
+- Santa Filomena (n.º 27): 9/9 jornadas completadas y registradas con autorización editorial general. Las nueve citas Reina-Valera 1909 se sustituyeron por LPD 1990; no se conservó ninguna cita antigua ni se cambió solamente la etiqueta de traducción. Se añadieron 13 fuentes al inventario.
+- Criterio histórico: el hallazgo de 1802 está documentado, pero la identificación de los restos con una mártir llamada Filomena y la biografía posterior no están demostradas. La instrucción de 1961 publicada en AAS 53, p. 174, retiró su fiesta de todos los calendarios. Se distingue esa decisión litúrgica de la persistencia de devoción popular; no se afirma que el decreto prohibiera toda devoción privada.
+- Excepción crítica: el JSON conserva la categoría `Santos`. La propuesta no valida la identidad histórica, el martirio ni una canonización. Antes de integrar se recomienda decidir si se mantiene bajo Santos con advertencia visible o se reclasifica como «devoción histórica». JSON sin cambios.
+- Derechos: 9/9 `cita_por_evaluar`; integración 0/9. La aprobación editorial general no resuelve la cuestión de clasificación ni los derechos de LPD 1990.
+- Conteos recalculados: aprobación editorial 243/1.071 (22,69%; 27/119 novenas); verificación documental 242/1.071 (22,60%); jornadas con propuesta/documentación 243/1.071 (22,69%); derechos pendientes 243; integración pendiente 243.
+- Inventario de fuentes: 276 registros.
+- Siguiente novena del catálogo: **Santa Gema Galgani** (n.º 28), `data/santa-gemma-galgani.json`.
+- PR #246 permanece abierto, Draft y sin fusionar. Rama `audit/lecturas-diarias-matriz-base` con 277 commits ahead y 0 behind de `main`.
+
 ### 2026-12-31 — Santa Faustina Kowalska completada
 
 - Santa Faustina Kowalska (n.º 26): 9/9 jornadas completadas y registradas. Se priorizaron fragmentos breves del Diario 1242, 1107, 1588 y 1693, con atribución diferenciada entre palabras de Faustina y palabras que ella atribuye a Jesús en experiencias privadas. Se reemplazaron las cinco citas bíblicas de la propuesta histórica por LPD 1990: Mt 11,28; Hch 3,19; 1 Pe 5,7; Mt 9,13; Rom 8,38-39. No se copió la novena a la Divina Misericordia, que sigue excluida.
