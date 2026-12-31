@@ -3006,6 +3006,55 @@
       "accessed": "2026-12-31",
       "rights_status": "cita_por_evaluar",
       "note": "Original francés de 1897. Documenta el deseo misionero y la intercesión de Teresa. Traducción propia; no se afirma que realizara una misión itinerante."
+    },
+    {
+      "id": "catalina-dialogo-1797",
+      "title": "Diálogos de Santa Catalina de Sena",
+      "author": "Santa Catalina de Siena; traducción castellana de la Comunidad del Convento de Nuestra Señora la Real de Atocha",
+      "organization": "Imprenta Real, Madrid",
+      "url": "https://www.traditio-op.org/santos/Catalina_de_Siena/Dialogo%2C_Santa_Catalina_de_Siena.pdf",
+      "type": "primary-spiritual-work-historical-translation",
+      "location": "Edición de 1797; capítulos I, VI, IX, XIII, XV, XXI, LXIII; Tratado II, capítulos I y V",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "copyright_notice": "Edición impresa de 1797 y traducción histórica de dominio público. La digitalización/puesta a disposición por el sitio debe revisarse en el cierre transversal.",
+      "note": "Fuente principal de las nueve jornadas. En los capítulos dialogales, muchas frases son voz del Padre Eterno, no palabras pronunciadas directamente por Catalina. Se distinguen narración, oración de Catalina y voz dialogal. Se reproducen solo tres fragmentos breves (21 palabras en total); las demás lecturas son paráfrasis editoriales."
+    },
+    {
+      "id": "catalina-benedicto-xvi-audiencia-2010",
+      "title": "Audiencia general: Santa Catalina de Siena",
+      "author": "Benedicto XVI",
+      "organization": "Santa Sede",
+      "url": "https://www.vatican.va/content/benedict-xvi/es/audiences/2010/documents/hf_ben-xvi_aud_20101124.html",
+      "type": "official-ecclesial-document",
+      "location": "Audiencia general del 24 de noviembre de 2010",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Fuente magisterial de contexto biográfico y doctrinal. Se utiliza mediante paráfrasis; no se reproducen fragmentos en la propuesta."
+    },
+    {
+      "id": "catalina-vatican-state-biografia-2026",
+      "title": "29 de abril: Santa Catalina de Siena, patrona de Italia y copatrona de Europa",
+      "author": "Estado de la Ciudad del Vaticano",
+      "organization": "Gobernación del Estado de la Ciudad del Vaticano",
+      "url": "https://www.vaticanstate.va/es/component/content/article/29-de-abril-santa-catalina-de-siena-patrona-de-italia-y-copatrona-de-europa.html?Itemid=356&catid=57",
+      "type": "official-biographical-source",
+      "location": "Biografía y síntesis de su obra",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Confirma su condición de laica dominica, su actividad de paz, el Diálogo dictado entre 1377 y 1378 y la conservación de numerosas cartas. Uso contextual mediante paráfrasis."
+    },
+    {
+      "id": "catalina-dominicos-biografia",
+      "title": "Santa Catalina de Siena: laica, mística y mediadora de paz",
+      "author": "Orden de Predicadores",
+      "organization": "Dominicos",
+      "url": "https://www.dominicos.org/quienes-somos/grandes-figuras/santa-catalina-de-siena/",
+      "type": "official-order-biographical-source",
+      "location": "Cronología y biografía",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Fuente institucional de la Orden de Predicadores para cronología, pertenencia a las Mantellate y mediación en conflictos. Se utiliza mediante paráfrasis."
     }
   ]
 }
