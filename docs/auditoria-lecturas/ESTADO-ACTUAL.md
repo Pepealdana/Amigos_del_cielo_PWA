@@ -8,7 +8,7 @@
 - Aprobación editorial: 27/27 por autorización general. Verificación documental: 27/27. Derechos: 27/27 `cita_por_evaluar`. Integración: 0/27. Los tres JSON permanecen sin modificaciones.
 - Se registraron 12 fuentes biográficas y pontificias nuevas. Las 27 referencias bíblicas se compararon con la matriz y no presentan duplicados exactos.
 - Avance acumulado: 43/119 novenas aprobadas y documentadas (387/1.071 jornadas). Quedan 76 novenas por completar.
-- Inventario de fuentes: 407 registros.
+- Inventario de fuentes: 410 registros.
 - Siguiente bloque en orden de catálogo, tras Santa Carmen Rendiles Martínez: San Juan Pablo II, San Maximiliano María Kolbe y Santa Mónica.
 - PR #246 permanece abierto, Draft y sin fusionar.
 
@@ -19,9 +19,10 @@
 - Se ajustó la numeración de los Salmos a la edición de referencia: Frassati, Sal 18,3 (Vulgata 17,3); Rita, Sal 34,15 (Vulgata 33,15) y Sal 55,23 (Vulgata 54,23). Santa Mariana: Eclo 3,20 pasa a Eclo 3,18 según la numeración de la edición.
 - Se corrigieron atribuciones: Jn 15,4 en Santa Mariana corresponde a Jesús en el Evangelio según san Juan, no a Pablo; Heb 10,23 se atribuye al autor de Hebreos, sin adjudicarlo a Pablo.
 - Aprobación editorial previa conservada: 37/37. Verificación documental: 37/37. Derechos: 37/37 `cita_por_evaluar`. Integración: 0/37. No se modificó ningún JSON.
-- Se actualizaron las cinco propuestas y los cinco análisis integrales; la matriz y el inventario de fuentes se actualizan en este mismo cambio de auditoría.
-- Tras esta migración, las 40 novenas aprobadas y documentadas quedan alineadas con la traducción bíblica de referencia. Quedan 79 novenas por completar de las 119 estándar.
-- Inventario de fuentes: 395 registros.
+- Se actualizaron las cinco propuestas y los cinco análisis integrales. La auditoría final confirmó 37/37 filas con edición *El libro del Pueblo de Dios* (1990), paráfrasis original, tipo de fuente bíblica, referencia y enlace específico de capítulo; se corrigieron ocho enlaces que apuntaban solo al índice y se normalizaron metadatos heredados de Torres Amat.
+- La matriz conserva la aprobación editorial previa 37/37, la verificación 37/37, derechos 37/37 `cita_por_evaluar` e integración 0/37 `no_integrada`. No se modificó ningún JSON.
+- Tras esta migración, las 43 novenas aprobadas y documentadas quedan alineadas con la traducción bíblica de referencia. Quedan 76 novenas por completar de las 119 estándar.
+- Inventario de fuentes: 410 registros.
 
 ### 2026-12-31 — Bloque editorial 3: novenas 38–40
 
