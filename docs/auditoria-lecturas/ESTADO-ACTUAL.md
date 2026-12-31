@@ -1,3 +1,13 @@
+### 2026-12-31 — San Benito aprobado; inicio de San Francisco de Asís
+
+- El usuario aprobó integralmente las nueve jornadas de San Benito Abad. Las nueve filas de la matriz quedan `revision_editorial = aprobada_por_usuario`; derechos `cita_por_evaluar` e integración `no_integrada`.
+- No se modificó `data/san-benito-abad.json`; la aprobación editorial no despeja derechos ni autoriza integración/publicación.
+- Orden del catálogo `data/catalog/santos.json`: San Francisco de Asís es el siguiente registro después de San Benito. Archivo `data/san-francisco-de-asis.json`, SHA leído `ca99e8d12510e72fc2026a10c9d74d0f6ae5aa6a`.
+- Se cotejaron las nueve jornadas del JSON y se identificó su progresión temática: búsqueda, conversión, Evangelio, pobreza evangélica, fraternidad, paz, creación, cruz, alegría y legado. Se priorizarán escritos auténticos de Francisco: *Testamento*, *Regla bulada* y *Cántico de las criaturas*, junto con fuentes eclesiales y franciscanas para el contexto.
+- PR #246 sigue abierto, draft y sin fusionar. Head comprobado antes de esta actualización: `e66b71ef3ef8dc67d8a4fedae397921e65418869`; rama `audit/lecturas-diarias-matriz-base`, base `main`.
+- Avance estructural tras San Benito: 45/1.071 (4,20%). Propuestas aprobadas editorialmente: 36/1.071 (3,36%; San José, San Antonio, San Agustín y San Benito). Auditoría completa: 0/1.071 (0,00%). Novenas completamente cerradas: 0/119 (0,00%).
+- Siguiente paso: cotejar fuentes primarias de San Francisco, desarrollar las nueve jornadas y documentar derechos y repeticiones; presentar una única propuesta integral y esperar aprobación.
+
 ### 2026-12-31 — propuesta integral de San Benito Abad preparada
 
 - Se confirmó en el catálogo maestro que San Benito Abad es la cuarta novena publicada de `santos.json`, después de San José, San Antonio de Padua y San Agustín de Hipona.
