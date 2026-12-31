@@ -51,3 +51,8 @@ Las nueve referencias bibliográficas son distintas entre sí y no coinciden exa
 
 ## 7. Estados
 Nueve filas de matriz con verificación documental `verificada`, revisión editorial `por_revisar`, derechos `cita_por_evaluar`, integración `no_integrada`. JSON intacto. Propuesta pendiente de aprobación global.
+
+
+## 8. Ajuste de literalidad durante la revisión final
+
+Al cotejar directamente los puntos 91 de *Camino* y 98 de *Es Cristo que pasa*, se precisaron dos fragmentos de la propuesta: en el día 3 se restituyó la expresión intercalada «—sustancia—» para reproducir la frase exacta; en el día 5 se sustituyó «orar es hablar con Dios», que el punto presenta como una frase escrita por un interlocutor, por la respuesta propia de Josemaría: «En dos palabras: conocerle y conocerte: “¡tratarse!”». No cambian el tema, la intención ni la progresión de las jornadas.
