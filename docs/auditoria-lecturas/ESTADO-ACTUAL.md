@@ -1,3 +1,17 @@
+### 2026-12-31 — propuesta integral de San Martín de Porres preparada
+
+- Se confirmó en el catálogo maestro que San Martín de Porres es la novena novena, después de San Juan Bosco. Archivo `data/san-martin-de-porres.json`, SHA `8400c86164f53fea58e1ab8d15b3314a78516c1d`; no se modificó.
+- Se cotejaron las nueve jornadas del JSON y se conservaron sus temas, títulos e intenciones.
+- La historiadora Celia L. Cussen documenta que Martín no dejó escritos propios; por ello no se inventaron citas atribuidas a él. Se utilizaron nueve lecturas bíblicas y la homilía de canonización de Juan XXIII como recepción eclesial posterior.
+- Referencias propuestas: Santiago 2,1-5; 1 Corintios 12,4-7; Filipenses 2,3-5; Juan 13,14-15; Mateo 25,35-36; Gálatas 3,27-28; Mateo 5,9; Lucas 10,39-42; 1 Corintios 13,4-7. Todas cotejadas en El libro del Pueblo de Dios (1990).
+- Se registraron fuentes históricas, eclesiales y bíblicas en `fuentes.json`. Los derechos de reproducción de las traducciones bíblicas, la homilía y las fuentes modernas siguen pendientes.
+- Control literal: las nueve referencias son distintas entre sí y no se detectaron coincidencias exactas contra las 72 novenas estructuradas anteriores. La revisión semántica global contra las otras 110 novenas sigue pendiente.
+- Nueve filas de matriz: `verificacion_documental = verificada`, `revision_editorial = por_revisar`, `estado_derechos = cita_por_evaluar`, `integracion_app = no_integrada`.
+- Propuesta: `docs/auditoria-lecturas/PROPUESTA-EDITORIAL-SAN-MARTIN-DE-PORRES.md`. Análisis: `docs/auditoria-lecturas/ANALISIS-INTEGRAL-SAN-MARTIN-DE-PORRES.md`.
+- Avance al cierre: preparación estructural 81/1.071 (7,56%); propuestas aprobadas editorialmente 72/1.071 (6,72%; ocho novenas); auditoría completa 0/1.071 (0,00%); novenas completamente cerradas 0/119 (0,00%). San Martín de Porres: propuesta 9/9, aprobación 0/9, derechos pendientes 9/9, integración 0/9.
+- Siguiente paso: presentar la propuesta integral y esperar una sola aprobación global. No iniciar la décima novena hasta recibirla.
+- PR #246 permanece abierto, draft y sin fusionar. No fusionar sin autorización expresa.
+
 ### 2026-12-31 — aprobación editorial de San Juan Bosco e inicio de la novena siguiente
 
 - El usuario aprobó integralmente las nueve jornadas de San Juan Bosco. Las nueve filas quedan `revision_editorial = aprobada_por_usuario`; derechos `cita_por_evaluar`; integración `no_integrada`.
