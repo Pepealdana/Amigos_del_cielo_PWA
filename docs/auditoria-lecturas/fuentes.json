@@ -3,15 +3,15 @@
   "description": "Registro de fuentes reutilizables. Añadir una entrada por obra/edición identificada y referenciarla desde la matriz en una futura normalización.",
   "sources": [
     {
-      "id": "biblia-pueblo-de-dios-mt-1-19",
+      "id": "biblia-pueblo-de-dios-mt-1",
       "title": "El libro del Pueblo de Dios — Evangelio según san Mateo, capítulo 1",
       "author": "Traducción argentina (1990)",
-      "organization": "Santa Sede / Libreria Editrice Vaticana",
+      "organization": "Libreria Editrice Vaticana; titularidad exacta de la edición a confirmar",
       "url": "https://www.vatican.va/archive/ESL0506/_PUB.HTM",
       "type": "biblical-primary-source",
-      "location": "Mateo 1,19",
+      "location": "Mateo 1,19; 1,21; 1,24",
       "accessed": "2026-12-31",
-      "copyright_notice": "La página consultada indica Copyright © Libreria Editrice Vaticana.",
+      "copyright_notice": "La página oficial de transcripción electrónica indica Copyright © Libreria Editrice Vaticana (2007). Una atribución de uso de la traducción de 1990 por USCCB identifica Copyright © 1990 Libreria Editrice Vaticana. Confirmar titularidad y condiciones aplicables a la edición exacta.",
       "rights_status": "cita_por_evaluar",
       "note": "Texto cotejado literalmente para la jornada 1 de San José. La consulta oficial verifica la edición y el texto, pero no concede permiso de reproducción. No integrar hasta resolver el uso y los derechos."
     },
@@ -25,7 +25,7 @@
       "location": "Introducción; apartados 2, 3, 6 y 7",
       "accessed": "2026-12-31",
       "rights_status": "cita_por_evaluar",
-      "note": "Fuente oficial de contexto para la ternura y paternidad de José, su silencio y su trabajo. No se aprueba todavía ninguna cita para integrar; derechos de reproducción no presumidos."
+      "note": "Fuente magisterial de contexto para paternidad, acogida y obediencia; se utiliza mediante paráfrasis editorial, no con extractos textuales en la propuesta. Los derechos de reproducción no se presumen."
     },
     {
       "id": "biblia-pueblo-de-dios-mt-2",
@@ -113,6 +113,32 @@
       "accessed": "2026-12-31",
       "rights_status": "cita_por_evaluar",
       "note": "Fuente oficial de contexto histórico que identifica el decreto Quemadmodum Deus y su fecha. No es el documento primario de 1870."
+    },
+    {
+      "id": "biblia-pueblo-de-dios-mt-1",
+      "title": "El libro del Pueblo de Dios — Evangelio según san Mateo, capítulo 1",
+      "author": "Traducción argentina (1990); texto bíblico atribuido a los evangelistas",
+      "organization": "Libreria Editrice Vaticana; titularidad exacta de la edición a confirmar",
+      "url": "https://www.vatican.va/archive/ESL0506/_PUB.HTM",
+      "type": "biblical-primary-source",
+      "location": "Mateo 1,19; 1,21; 1,24",
+      "accessed": "2026-12-31",
+      "copyright_notice": "La página oficial de transcripción electrónica indica Copyright © Libreria Editrice Vaticana (2007). Una atribución de uso de la traducción de 1990 por USCCB identifica Copyright © 1990 Libreria Editrice Vaticana. Confirmar titularidad y condiciones aplicables a la edición exacta.",
+      "rights_status": "cita_por_evaluar",
+      "note": "Candidatas para días 1, 2 y 3. Textos cotejados literalmente en la edición indicada. No integrar hasta resolver el uso de cita o permiso."
+    },
+    {
+      "id": "biblia-pueblo-de-dios-salmo-37",
+      "title": "El libro del Pueblo de Dios — Salmo 37",
+      "author": "Salmo atribuido tradicionalmente a David; traducción argentina (1990)",
+      "organization": "Libreria Editrice Vaticana; titularidad exacta de la edición a confirmar",
+      "url": "https://press.vatican.va/archive/ESL0506/_PH6.HTM",
+      "type": "biblical-primary-source",
+      "location": "Salmo 37,5",
+      "accessed": "2026-12-31",
+      "copyright_notice": "La transcripción electrónica vaticana identifica copyright de Libreria Editrice Vaticana; confirmar titularidad y condiciones de la traducción de 1990.",
+      "rights_status": "cita_por_evaluar",
+      "note": "Candidata para el cierre del día 9. Es una invitación bíblica general a confiar en Dios, no una frase sobre San José."
     }
   ]
 }
