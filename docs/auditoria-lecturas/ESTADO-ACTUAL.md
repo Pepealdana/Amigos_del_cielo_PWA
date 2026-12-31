@@ -1,3 +1,12 @@
+### 2026-12-31 — aprobación editorial de San Cayetano de Thiene
+
+- El usuario aprobó integralmente las nueve jornadas. Las nueve filas quedan `revision_editorial = aprobada_por_usuario`; se mantienen `estado_derechos = cita_por_evaluar` e `integracion_app = no_integrada`.
+- El día 5 conserva `verificacion_documental = por_verificar` hasta cotejar directamente la página 31 de la edición de las cartas; la aprobación editorial no elimina esta reserva ni resuelve derechos.
+- Siguiente novena según catálogo maestro: San Expedito (`san-expedito`), archivo `data/san-expedito.json`, catálogo `data/catalog/santos.json`.
+- Preparación estructural: 126/1.071 (11,76%). Propuestas aprobadas editorialmente: 126/1.071 (11,76%; 14 novenas). Auditoría completa: 0/1.071 (0,00%). Novenas completamente cerradas: 0/119 (0,00%).
+- San Cayetano: propuesta 9/9, aprobación 9/9, derechos pendientes 9/9, integración 0/9.
+- PR #246 sigue abierto, draft y sin fusionar. No fusionar sin autorización explícita.
+
 ### 2026-12-31 — preparación estructural y propuesta integral de San Cayetano
 
 - Se cotejaron los nueve temas, títulos e intenciones con `data/san-cayetano.json` y se completaron esos campos en las nueve filas de la matriz.
