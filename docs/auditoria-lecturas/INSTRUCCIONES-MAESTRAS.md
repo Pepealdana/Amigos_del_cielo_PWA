@@ -42,6 +42,16 @@ Si hay discrepancias entre la bitácora y GitHub, prevalecen los archivos, commi
 - No inventar citas, títulos de obras, números de capítulo, páginas, fechas, URL, traducciones ni datos bibliográficos.
 - Si no se puede verificar la literalidad, autoría y ubicación de una cita, no publicarla como cita textual. Marcarla `no_verificable` o descartarla y buscar otra.
 
+
+
+### Prioridad de escritos propios del titular de la novena
+
+- Antes de seleccionar una fuente externa, investigar si el santo o beato dejó escritos auténticos: cartas, diarios, tratados, homilías, reglas, documentos u otros textos conservados y atribuidos con respaldo académico o eclesial.
+- Si existen, priorizarlos cuando el fragmento sea pertinente al tema y a la intención concreta de la jornada. Registrar edición, obra, ubicación, autenticidad y derechos; no basta con que una frase circule atribuida al santo.
+- Si no existen escritos propios conocidos o no se conserva una fuente verificable, dejar constancia expresa de esa ausencia. No fabricar frases en primera persona ni atribuir al santo palabras de terceros.
+- En el caso de San José, los Evangelios canónicos no conservan discursos ni escritos suyos. Por tanto, no se buscarán ni publicarán supuestas frases pronunciadas o escritas por él. Se recurrirá a los relatos evangélicos y, cuando sea útil, a documentos eclesiales posteriores que hablen de su figura, identificando correctamente a sus autores.
+- La ausencia de escritos propios no impide una auditoría sólida: la fuente alternativa debe ser primaria u oficial, pertinente y verificable.
+
 ## 5. Verificación documental y trazabilidad
 
 Para cada cita registrar, cuando corresponda:
@@ -171,6 +181,20 @@ La instrucción corta de reanudación para el usuario está al final de `ESTADO-
 - Si falta acceso a una fuente o herramienta, decirlo y detener la afirmación correspondiente.
 - No pedir al usuario que repita información que esté documentada y pueda recuperarse del repositorio.
 - No saltar de novena ni alterar el orden maestro sin una decisión explícita y documentada.
+
+
+
+## 14.1. Informe obligatorio de avance
+
+En cada informe de trabajo y en cada actualización de esta bitácora, mostrar porcentajes y cantidades con denominadores explícitos. No mezclar preparación estructural con auditoría editorial aprobada.
+
+- Auditoría editorial global: jornadas aprobadas y completas / 1.071. Este es el porcentaje principal de avance del proyecto.
+- Novena completamente auditada: novenas con sus nueve jornadas aprobadas / 119.
+- Novena en curso: jornadas aprobadas dentro de la novena / 9.
+- Preparación estructural: filas cuyo tema, título e intención se cotejaron contra el JSON / 1.071. Informar aparte; nunca sumarla al porcentaje de auditoría editorial.
+- Una jornada solo cuenta como aprobada cuando cumple todos los controles de CONTROL-DE-CALIDAD.md, incluidos derechos, revisión de duplicados, integración y validación. Citas candidatas, fuentes localizadas o borradores no cuentan como aprobados.
+- Calcular porcentajes a partir de los registros reales de la matriz, no de estimaciones ni del historial de conversación. Redondear a dos decimales e indicar también el numerador y denominador.
+- Informar además cuántas jornadas y novenas faltan. Si un conteo no se ha verificado, declararlo pendiente en vez de inventarlo.
 
 ## 15. Archivos relacionados
 
