@@ -85,9 +85,9 @@ El control literal de citas y referencias está completo para esta propuesta. El
 - Citas y localizaciones documentadas: 9/9.
 - Traducciones españolas propias: 9/9.
 - Verificación documental: 9/9.
-- Aprobación editorial del usuario: 0/9.
+- Aprobación editorial del usuario: 9/9 (aprobación global recibida el 31-12-2026).
 - Derechos: 9/9 pendientes de cierre transversal.
 - Integración en PWA: 0/9.
 - JSON y código de la aplicación: sin modificaciones.
 
-**Siguiente paso:** presentar la propuesta completa al usuario y esperar aprobación global. No iniciar la novena siguiente ni integrar contenido antes de esa decisión.
+**Decisión:** propuesta aprobada globalmente por el usuario el 31-12-2026. Derechos 9/9 pendientes de cierre transversal; integración en PWA 0/9. No modificar el JSON ni integrar contenido hasta completar la revisión de derechos y la autorización técnica correspondiente.
