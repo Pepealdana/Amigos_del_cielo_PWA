@@ -6359,58 +6359,6 @@
       "note": "Capítulo consultado como fuente de las paráfrasis editoriales originales del bloque 7. No se reproduce literalmente la traducción. Los derechos de la edición/traducción siguen pendientes de evaluación."
     },
     {
-      "id": "b7-lpd-mt28",
-      "title": "El libro del Pueblo de Dios — Mateo 28",
-      "author": "Traducción argentina (1990)",
-      "organization": "Libreria Editrice Vaticana",
-      "url": "https://www.vatican.va/archive/ESL0506/_PV2.HTM",
-      "type": "biblical-primary-source",
-      "location": "Mt 28,16-20",
-      "accessed": "2026-12-31",
-      "rights_status": "cita_por_evaluar",
-      "copyright_notice": "El archivo electrónico de Vatican.va identifica Copyright © Libreria Editrice Vaticana. La consulta y el uso de paráfrasis no conceden por sí mismos permiso de reproducción; confirmar las condiciones aplicables antes de cualquier cita literal.",
-      "note": "Capítulo consultado como fuente de las paráfrasis editoriales originales del bloque 7. No se reproduce literalmente la traducción. Los derechos de la edición/traducción siguen pendientes de evaluación."
-    },
-    {
-      "id": "b7-lpd-1cor9",
-      "title": "El libro del Pueblo de Dios — 1 Corintios 9",
-      "author": "Traducción argentina (1990)",
-      "organization": "Libreria Editrice Vaticana",
-      "url": "https://www.vatican.va/archive/ESL0506/_PY8.HTM",
-      "type": "biblical-primary-source",
-      "location": "1 Cor 9,19-23",
-      "accessed": "2026-12-31",
-      "rights_status": "cita_por_evaluar",
-      "copyright_notice": "El archivo electrónico de Vatican.va identifica Copyright © Libreria Editrice Vaticana. La consulta y el uso de paráfrasis no conceden por sí mismos permiso de reproducción; confirmar las condiciones aplicables antes de cualquier cita literal.",
-      "note": "Capítulo consultado como fuente de las paráfrasis editoriales originales del bloque 7. No se reproduce literalmente la traducción. Los derechos de la edición/traducción siguen pendientes de evaluación."
-    },
-    {
-      "id": "b7-lpd-2cor5",
-      "title": "El libro del Pueblo de Dios — 2 Corintios 5",
-      "author": "Traducción argentina (1990)",
-      "organization": "Libreria Editrice Vaticana",
-      "url": "https://www.vatican.va/archive/ESL0506/_PYK.HTM",
-      "type": "biblical-primary-source",
-      "location": "2 Cor 5,14-20",
-      "accessed": "2026-12-31",
-      "rights_status": "cita_por_evaluar",
-      "copyright_notice": "El archivo electrónico de Vatican.va identifica Copyright © Libreria Editrice Vaticana. La consulta y el uso de paráfrasis no conceden por sí mismos permiso de reproducción; confirmar las condiciones aplicables antes de cualquier cita literal.",
-      "note": "Capítulo consultado como fuente de las paráfrasis editoriales originales del bloque 7. No se reproduce literalmente la traducción. Los derechos de la edición/traducción siguen pendientes de evaluación."
-    },
-    {
-      "id": "b7-lpd-col4",
-      "title": "El libro del Pueblo de Dios — Colosenses 4",
-      "author": "Traducción argentina (1990)",
-      "organization": "Libreria Editrice Vaticana",
-      "url": "https://press.vatican.va/archive/ESL0506/_PZC.HTM",
-      "type": "biblical-primary-source",
-      "location": "Col 4,2-6",
-      "accessed": "2026-12-31",
-      "rights_status": "cita_por_evaluar",
-      "copyright_notice": "El archivo electrónico de Vatican.va identifica Copyright © Libreria Editrice Vaticana. La consulta y el uso de paráfrasis no conceden por sí mismos permiso de reproducción; confirmar las condiciones aplicables antes de cualquier cita literal.",
-      "note": "Capítulo consultado como fuente de las paráfrasis editoriales originales del bloque 7. No se reproduce literalmente la traducción. Los derechos de la edición/traducción siguen pendientes de evaluación."
-    },
-    {
       "id": "b7-lpd-2tim1",
       "title": "El libro del Pueblo de Dios — 2 Timoteo 1",
       "author": "Traducción argentina (1990)",
@@ -6522,6 +6470,20 @@
       "accessed": "2026-12-31",
       "rights_status": "cita_por_evaluar",
       "note": "Corrobora la fecha de la carta y la frase ya consignada en el JSON; también resume la oración, el cuidado de enfermos y pobres, la misión en Asia y la muerte en Sancián."
+    },
+    {
+      "id": "b7-xavier-letter59-primary",
+      "title": "Carta 59 a sus compañeros residentes en Roma",
+      "author": "San Francisco Javier",
+      "organization": "Copia castellana de 1548; edición anotada por Félix Zubillaga, S. I.",
+      "url": "https://www.mercaba.org/ARTICULOS/C/Zubillaga%2C%20felix%20-%20cartas%20y%20escritos%20de%20san%20francisco%20javier.pdf",
+      "type": "primary-source-letter",
+      "location": "Cochín, 20 de enero de 1548; §§1–4, 17–18 y 20–22; pp. 215–227",
+      "edition": "Félix Zubillaga (ed.), Cartas y escritos de San Francisco Javier, 3.ª ed., Biblioteca de Autores Cristianos, Madrid, 1979; texto de la carta según copia castellana de 1548.",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "copyright_notice": "La edición BAC identifica © EDICA, S.A. Madrid 1968. Las propuestas son paráfrasis editoriales originales del documento del siglo XVI; la transcripción y edición moderna tienen derechos reservados y su uso requiere evaluación separada.",
+      "note": "Fuente primaria del titular de la novena. Se verificaron las secciones sobre bautismos, visita a enfermos, enseñanza catequética, uso de lengua comprensible, encuentro con Anjiró, dificultades del trabajo misionero y oración durante una tormenta. No se reproduce literalmente el texto de la edición moderna."
     }
   ]
 }
