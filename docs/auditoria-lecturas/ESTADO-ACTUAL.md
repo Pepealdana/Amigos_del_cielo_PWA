@@ -1,3 +1,18 @@
+### 2026-12-31 — propuesta integral de San Pedro Claver preparada
+
+- Se confirmó en el catálogo maestro que San Pedro Claver es la undécima novena, después de San Pío de Pietrelcina. Archivo `data/san-pedro-claver.json`, SHA `156721eccfcb73846b7b18920eb2ef6de9f752c4`; no se modificó.
+- Se revisaron las nueve jornadas, conservando temas, títulos e intenciones del JSON.
+- Se preparó una propuesta con nueve pasajes distintos de El libro del Pueblo de Dios (traducción argentina, 1990): Deuteronomio 10,17-19; Lucas 4,16-21; Hebreos 13,1-3; Jeremías 22,1-5; Santiago 2,14-17; Isaías 58,6-10; Miqueas 6,6-8; 1 Juan 3,16-18; Filemón 8-16.
+- Se consultaron fuentes jesuitas, Vatican News, Juan Pablo II (Cartagena, 1986), Benedicto XVI (*Spe salvi*, n.º 4), investigación histórica de Patrizia Delpiano (2024) y Eduardo Restrepo (2005).
+- Se incluyó una precisión historiográfica necesaria: no se presenta a Claver como abolicionista moderno. Delpiano (2024) concluye que no se opuso al sistema esclavista y señala que utilizó personas esclavizadas pertenecientes al colegio jesuita de Cartagena. La propuesta reconoce su cuidado directo sin ocultar las contradicciones institucionales y del contexto colonial.
+- Nueve referencias bíblicas sin coincidencia exacta con las 90 referencias registradas de las diez novenas anteriores. Revisión semántica global contra las otras 108 novenas pendiente.
+- Nueve filas de matriz: `verificacion_documental = verificada`, `revision_editorial = por_revisar`, `estado_derechos = cita_por_evaluar`, `integracion_app = no_integrada`.
+- Fuentes añadidas al registro general; total esperado 119 IDs únicos.
+- Propuesta: `docs/auditoria-lecturas/PROPUESTA-EDITORIAL-SAN-PEDRO-CLAVER.md`. Análisis: `docs/auditoria-lecturas/ANALISIS-INTEGRAL-SAN-PEDRO-CLAVER.md`.
+- Avance al cierre: preparación estructural 99/1.071 (9,24%); propuestas aprobadas editorialmente 90/1.071 (8,40%; diez novenas); auditoría completa 0/1.071 (0,00%); novenas completamente cerradas 0/119 (0,00%). San Pedro Claver: propuesta 9/9, aprobación 0/9, derechos pendientes 9/9, integración 0/9.
+- Siguiente paso: presentar propuesta integral y esperar aprobación global. No iniciar la duodécima novena hasta recibirla.
+- PR #246 permanece abierto, draft y sin fusionar. No fusionar sin autorización expresa.
+
 ### 2026-12-31 — aprobación editorial de San Pío de Pietrelcina e inicio de la siguiente novena
 
 - El usuario aprobó integralmente las nueve jornadas de San Pío de Pietrelcina. Las nueve filas quedan `revision_editorial = aprobada_por_usuario`; derechos `cita_por_evaluar`; integración `no_integrada`.
