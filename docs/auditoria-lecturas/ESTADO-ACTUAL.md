@@ -1,6 +1,17 @@
 ### 2026-12-31 — Bloque editorial 1: novenas 32–34
 
 - Se completó el primer bloque de tres novenas en orden de catálogo: Santos Cosme y Damián, San Juan Diego y San José Sánchez del Río.
+- Se prepararon 27 jornadas, con lecturas, reflexiones, preguntas, intenciones, compromisos y oraciones. Se cotejaron las citas y se documentaron las fuentes.
+- Se respetaron las particularidades: no se atribuyen escritos autógrafos a Cosme y Damián ni a Juan Diego; en José Sánchez del Río se utiliza un fragmento breve de una carta transmitida por el libreto oficial, sin glorificar el martirio ni la violencia.
+- Aprobación editorial: 27/27 bajo autorización general del usuario. Verificación documental: 27/27. Derechos: 27/27 `cita_por_evaluar`. Integración: 0/27. Los tres JSON permanecen sin modificaciones.
+- Se añadieron fuentes bíblicas católicas y documentos oficiales al inventario. La disponibilidad pública no equivale a licencia de reproducción.
+- Conteo global recalculado: 34/119 novenas completas; 85/119 pendientes. Jornadas aprobadas 306/1.071; verificadas 306/1.071. Inventario de fuentes: 345 registros.
+- Siguiente bloque en orden de catálogo: San Pedro de San José de Betancur, San Óscar Arnulfo Romero y Santa Mariana de Jesús.
+- PR #246 permanece abierto, Draft y sin fusionar. La rama de auditoría permanece sin divergencia respecto de `main` en la dirección base.
+
+### 2026-12-31 — Bloque editorial 1: novenas 32–34
+
+- Se completó el primer bloque de tres novenas en orden de catálogo: Santos Cosme y Damián, San Juan Diego y San José Sánchez del Río.
 - Se prepararon 27 jornadas, con sus lecturas, reflexiones, preguntas, intenciones, compromisos y oraciones; se cotejaron las citas y se documentaron las fuentes.
 - Se respetaron las particularidades: no se atribuyen escritos autógrafos a Cosme y Damián ni a Juan Diego; en José Sánchez del Río se utiliza un fragmento breve de una carta transmitida por el libreto oficial, sin glorificar el martirio ni la violencia.
 - Aprobación editorial: 27/27 bajo autorización general del usuario. Verificación documental: 27/27. Derechos: 27/27 `cita_por_evaluar`. Integración: 0/27. Los tres JSON permanecen sin modificaciones.
