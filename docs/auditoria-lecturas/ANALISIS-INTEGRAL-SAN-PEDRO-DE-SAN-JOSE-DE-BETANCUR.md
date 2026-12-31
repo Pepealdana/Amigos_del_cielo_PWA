@@ -91,7 +91,7 @@ La Santa Sede confirma que Pedro fue laico terciario franciscano y fundador de l
 - **Autor/fuente:** San Pedro apóstol, Primera carta de Pedro.
 - **Fragmento:** «Comunique cada cual al prójimo la gracia ó don, segun que la recibió»
 - **Verificación:** cotejado en la fuente enlazada.
-- **Pertinencia pastoral:** Pablo invita a realizar las tareas con rectitud, no para agradar a los hombres. La homilía de canonización presentó al Hermano Pedro como ejemplo de misericordia humilde y de servicio a los más pobres. Su testimonio invita a convertir la fe en una práctica cotidiana, no en una búsqueda de reconocimiento.
+- **Pertinencia pastoral:** Pedro exhorta a compartir con el prójimo el don recibido, como buenos administradores de la gracia de Dios. La homilía de canonización presentó al Hermano Pedro como ejemplo de misericordia humilde y de servicio a los más pobres. Su testimonio invita a convertir la fe en una práctica cotidiana, no en una búsqueda de reconocimiento.
 - **Observaciones:** La lectura se contextualiza y no se atribuye al santo destinatario.
 
 
