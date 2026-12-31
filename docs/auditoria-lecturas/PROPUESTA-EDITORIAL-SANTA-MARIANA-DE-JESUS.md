@@ -9,7 +9,7 @@
 
 Se priorizan los documentos pontificios oficiales de Pío XII y Juan Pablo II que hablan directamente de Mariana. No se conocen escritos autógrafos espirituales de uso verificable para esta propuesta; por eso no se inventan citas atribuidas a ella. Se distingue su vida seglar y su pertenencia a la Tercera Orden Franciscana de la vida de clausura. Se corrige pastoralmente cualquier lectura que convierta penitencias físicas extremas, enfermedad o muerte en modelo que deba imitarse. La caridad y la oración se presentan como el centro de su testimonio.
 
-Se aplica la estructura común: lectura y reflexión, pregunta para meditar, intención, compromiso y oración. Las lecturas bíblicas se presentan como paráfrasis editoriales originales basadas en El libro del Pueblo de Dios (traducción argentina, 1990); no reproducen literalmente la traducción.0. Las citas de Romero y de documentos pontificios se mantienen breves y con fecha, autor y localización.
+Se aplica la estructura común: lectura y reflexión, pregunta para meditar, intención, compromiso y oración. Las lecturas bíblicas se presentan como paráfrasis editoriales originales basadas en El libro del Pueblo de Dios (traducción argentina, 1990); no reproducen literalmente la traducción. Las citas de Romero y de documentos pontificios se mantienen breves y con fecha, autor y localización.
 
 ## Propuesta de las nueve jornadas
 
@@ -173,7 +173,7 @@ Las nueve referencias bíblicas de esta novena se cotejaron en *El libro del Pue
 
 ## Derechos y reutilización
 
-- Las lecturas bíblicas son paráfrasis editoriales originales basadas en El libro del Pueblo de Dios (traducción argentina, 1990); no reproducen literalmente los pasajes.0. Conservar referencia de edición y atribución.
+- Las lecturas bíblicas son paráfrasis editoriales originales basadas en El libro del Pueblo de Dios (traducción argentina, 1990); no reproducen literalmente los pasajes. Conservar referencia de edición y atribución.
 - Las homilías de Romero se encuentran en transcripciones de un archivo especializado. El acceso abierto no equivale a permiso de reproducción; confirmar derechos de la edición/transcripción.
 - Los documentos pontificios oficiales se citan mediante fragmentos breves; verificar condiciones de reproducción antes de publicarlos.
 - La licencia MIT del código de la PWA no cubre textos editoriales ni traducciones contemporáneas.
