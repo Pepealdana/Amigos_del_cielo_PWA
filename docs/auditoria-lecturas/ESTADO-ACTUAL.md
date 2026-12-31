@@ -1,3 +1,18 @@
+### 2026-12-31 — propuesta integral de San Carlo Acutis preparada
+
+- Se confirmó en el catálogo maestro que San Carlo Acutis es la decimotercera novena, después de San Camilo de Lelis. Archivo `data/san-carlo-acutis.json`, SHA `3fe49fcabb9f13af750fb17ef786b2b86c3bb380`; no se modificó.
+- Se cotejaron los nueve días y se conservaron temas, títulos e intenciones.
+- Se identificó una frase personal atribuida a Carlo y recogida por el libreto oficial de canonización: «Essere sempre unito a Gesù, ecco il mio programma di vita», que la Asociación de Amigos de Carlo Acutis registra como escrita a los siete años. La propuesta incluye traducción propia y advertencia de derechos.
+- Se consultaron la homilía y el libreto litúrgico oficial de la canonización (7-09-2025), el Dicasterio de las Causas de los Santos, la asociación oficial, Vatican News y el mensaje de Francisco para la JMJ 2024.
+- Nueve referencias bíblicas distintas y sin coincidencia exacta con las referencias de las doce novenas anteriores: Salmo 139,13-16; 1 Corintios 10,16-17; Salmo 63,2-6; 1 Pedro 4,10-11; Mateo 5,13-16; Deuteronomio 15,7-11; Romanos 12,1-2; Juan 11,25-27; Hebreos 12,1-3.
+- Comparación semántica global contra las restantes 107 novenas pendiente.
+- Nueve filas de matriz: `verificacion_documental = verificada`, `revision_editorial = por_revisar`, `estado_derechos = cita_por_evaluar`, `integracion_app = no_integrada`.
+- Fuentes añadidas al registro general; total esperado 148 identificadores únicos.
+- Propuesta: `docs/auditoria-lecturas/PROPUESTA-EDITORIAL-SAN-CARLO-ACUTIS.md`. Análisis: `docs/auditoria-lecturas/ANALISIS-INTEGRAL-SAN-CARLO-ACUTIS.md`.
+- Avance al cierre: preparación estructural 126/1.071 (11,76%); propuestas aprobadas editorialmente 108/1.071 (10,08%; doce novenas); auditoría completa 0/1.071 (0,00%); novenas completamente cerradas 0/119 (0,00%). San Carlo: propuesta 9/9, aprobación 0/9, derechos pendientes 9/9, integración 0/9.
+- Siguiente paso: presentar propuesta integral y esperar aprobación global. No iniciar la decimocuarta novena hasta recibirla.
+- PR #246 permanece abierto, draft y sin fusionar. No fusionar sin autorización expresa.
+
 ### 2026-12-31 — aprobación editorial de San Camilo de Lelis
 
 - El usuario aprobó integralmente las nueve jornadas de San Camilo de Lelis. Nueve filas quedan `revision_editorial = aprobada_por_usuario`; derechos `cita_por_evaluar`; integración `no_integrada`.
