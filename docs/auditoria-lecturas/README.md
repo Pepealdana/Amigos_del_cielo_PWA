@@ -1,0 +1,63 @@
+# Auditoría de lecturas y reflexiones diarias
+
+## Propósito
+Esta carpeta es el registro editorial y documental permanente de las lecturas que acompañarán las jornadas de oración de **Amigos del Cielo**. La matriz no es un documento accesorio: constituye la base de trazabilidad para seleccionar, verificar, redactar, revisar e integrar las frases y reflexiones de la aplicación.
+
+## Alcance
+- 119 novenas ordinarias publicadas.
+- 9 jornadas por novena.
+- Total: **1.071 registros diarios**.
+- Se excluyen expresamente **Divina Misericordia** y **Novena de Aguinaldos**, que conservan sus estructuras especiales.
+- El orden de las novenas reproduce el orden de los registros publicados en los catálogos maestros, recorriendo `santos.json`, `beatos.json`, `maria.json` y `devociones.json`, en ese orden. No se reordena alfabéticamente.
+
+## Regla editorial fundamental
+No se dará por terminada ni se publicará una jornada con una frase genérica, una atribución dudosa, una procedencia incompleta o una reflexión desconectada de la jornada. El objetivo de trabajo es completar las 1.071 jornadas; no se considerará que una novena está auditada hasta que sus nueve registros cumplan los criterios de calidad.
+
+La matriz inicial crea los 1.071 identificadores de trabajo y conserva la relación con cada JSON de contenido. Los campos de investigación y redacción se completan durante la auditoría; una celda vacía significa **dato todavía no incorporado a la matriz**, no aprobación ni permiso para publicar. No se debe interpretar la existencia de una fila como una jornada ya auditada.
+
+## Procedencia visible en la aplicación
+Cada frase tendrá un campo independiente `procedencia_texto`. En la matriz se conservarán los datos suficientes para localizar y verificar la fuente: autor, obra, ubicación precisa, edición o traducción y URL. En la interfaz, la procedencia se presentará en un texto discreto inmediatamente debajo de la frase. El diseño visual se abordará en una etapa posterior de desarrollo.
+
+## Criterios de selección
+1. Priorizar textos auténticos del santo o beato cuando exista una fuente fiable y la cita sea pertinente.
+2. Considerar documentos eclesiales, textos de otros santos, documentos pontificios y fuentes oficiales relacionadas con la persona, advocación o devoción.
+3. Utilizar la Biblia católica cuando sea la fuente más adecuada; identificar siempre la edición o traducción. No utilizar Reina-Valera ni presentar una traducción como si fuera otra.
+4. En advocaciones marianas, investigar el contexto histórico y devocional propio de cada advocación. No reciclar una frase mariana genérica como sustituto de investigación específica.
+5. No forzar una cita personal cuando no exista una fuente adecuada. Elegir una fuente alternativa pertinente y explicar el vínculo en `justificacion_relevancia`.
+6. Diferenciar cita textual, paráfrasis editorial, tradición devocional y dato histórico. Nunca atribuir a una persona palabras de otro autor.
+7. Evitar la repetición de citas y reflexiones en el conjunto de las 119 novenas. Toda repetición excepcional debe justificarse.
+
+## Derechos y uso de citas
+La atribución no equivale por sí sola a autorización de reproducción. Registrar la edición y los derechos conocidos; valorar cada uso conforme a su contexto y jurisdicción. No asumir que un texto alojado en un sitio eclesial es de dominio público. Si los derechos o las condiciones de uso no están claros, no integrar la cita hasta resolverlo.
+
+## Flujo de auditoría
+1. Confirmar el tema y la intención de la jornada contra el JSON vigente.
+2. Investigar fuentes específicas y localizar el texto en una fuente primaria u oficial cuando sea posible.
+3. Verificar literalmente la cita, autoría, obra, ubicación, traducción y contexto.
+4. Registrar la procedencia y el estado de derechos.
+5. Redactar una reflexión original y una pregunta de oración concreta, vinculadas a la jornada.
+6. Comprobar que no se repitan citas ni reflexiones sin justificación.
+7. Realizar revisión documental y editorial.
+8. Integrar en el JSON de la novena y ejecutar validaciones automatizadas y revisión de la interfaz.
+9. Marcar la jornada como integrada y validada únicamente después de comprobar el resultado.
+
+## Estados controlados
+- `verificacion_documental`: `por_verificar`, `verificada`, `no_verificable`.
+- `revision_editorial`: `por_revisar`, `aprobada`, `rechazada`.
+- `integracion_app`: `no_integrada`, `integrada`, `validada`.
+- `nivel_fuente`: `A_primaria_oficial`, `B_edicion_identificada`, `C_secundaria_trazable`, `no_verificable`.
+- `estado_derechos`: `dominio_publico_confirmado`, `licencia_compatible`, `cita_por_evaluar`, `permiso_requerido`, `no_determinado`.
+
+No se marcará una jornada como `validada` si falta cualquiera de sus campos obligatorios o si la procedencia no permite localizar el texto.
+
+## Archivos
+- `matriz-lecturas.csv`: tabla maestra, una fila por día.
+- `schema-matriz.json`: definición de campos y estados controlados.
+- `fuentes.json`: registro reutilizable de fuentes verificadas.
+- `CONTROL-DE-CALIDAD.md`: lista de comprobación editorial y documental.
+
+## Relación con los JSON de la aplicación
+Los JSON actuales de `data/` siguen siendo la fuente de contenido que consume la PWA. Esta matriz es el registro editorial de auditoría. Para evitar dos fuentes de verdad contradictorias, cada cambio aprobado debe integrarse en el JSON correspondiente y comprobarse contra la matriz. En una etapa posterior se definirá y automatizará la sincronización/validación; no se debe asumir que editar el CSV actualiza la aplicación.
+
+## Formato de trabajo
+El CSV se guarda en UTF-8 y puede editarse con LibreOffice Calc. Mantener una fila por jornada, no combinar celdas y no cambiar el orden ni los identificadores. Los cambios deben realizarse mediante ramas y Pull Requests.
