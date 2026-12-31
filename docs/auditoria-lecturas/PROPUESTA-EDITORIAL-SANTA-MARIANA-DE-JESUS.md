@@ -15,7 +15,7 @@ Se aplica la estructura común: lectura y reflexión, pregunta para meditar, int
 
 ### Día 1. Oración — Buscar a Dios con un corazón sincero
 
-**Lectura:** «Permaneced en mí, y yo en vosotros»
+**Lectura:** «Permaneced en mí: que yo permaneceré en vosotros»
 
 **Fuente:** San Pablo apóstol, *Carta a los Romanos*, Jn 15,4.  
 **Consulta:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/ROM/12/
@@ -51,7 +51,7 @@ Se aplica la estructura común: lectura y reflexión, pregunta para meditar, int
 
 **Lectura:** «Cuanto mas grande fueres, humíllate en todas las cosas»
 
-**Fuente:** Ben Sirá, *Libro del Eclesiástico*, Eclo 3,18.  
+**Fuente:** Ben Sirá, *Libro del Eclesiástico*, Eclo 3,20.  
 **Consulta:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/SIR/3/
 
 **Lectura y reflexión del día:** La humildad cristiana no es desprecio de sí, sino verdad ante Dios y respeto por los demás. La memoria de Mariana invita a vivir con sencillez y a reconocer que los dones recibidos se ponen al servicio del bien común.
@@ -83,7 +83,7 @@ Se aplica la estructura común: lectura y reflexión, pregunta para meditar, int
 
 ### Día 5. Conversión — La penitencia como cambio del corazón
 
-**Lectura:** «la tristeza que es segun Dios produce una penitencia saludable»
+**Lectura:** «la tristeza que es segun Dios, produce una penitencia ó enmienda constante para la salud»
 
 **Fuente:** San Pablo apóstol, *Segunda carta a los Corintios*, 2 Cor 7,10.  
 **Consulta:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/2CO/7/
