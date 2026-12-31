@@ -7,7 +7,7 @@
 - Se distingue el comunicado del Santo Oficio de 1926 de las restricciones ministeriales de 1931, levantadas en 1933. Se evita presentar obediencia como sometimiento ciego, ni el sufrimiento como algo que deba buscarse o soportarse en situaciones abusivas.
 - Se registraron nueve referencias bíblicas distintas; búsqueda literal contra 81 jornadas estructuradas previas sin coincidencias exactas. Revisión semántica global contra las otras 109 novenas pendiente.
 - Nueve filas de matriz: `verificacion_documental = verificada`, `revision_editorial = por_revisar`, `estado_derechos = cita_por_evaluar`, `integracion_app = no_integrada`.
-- Fuentes registradas en `fuentes.json`; total esperado 102 IDs únicos.
+- Fuentes registradas en `fuentes.json`; 104 IDs únicos verificados.
 - Propuesta: `docs/auditoria-lecturas/PROPUESTA-EDITORIAL-SAN-PIO-DE-PIETRELCINA.md`. Análisis: `docs/auditoria-lecturas/ANALISIS-INTEGRAL-SAN-PIO-DE-PIETRELCINA.md`.
 - Avance al cierre: preparación estructural 90/1.071 (8,40%); propuestas aprobadas editorialmente 81/1.071 (7,56%; nueve novenas); auditoría completa 0/1.071 (0,00%); novenas completamente cerradas 0/119 (0,00%). San Pío: propuesta 9/9, aprobación 0/9, derechos pendientes 9/9, integración 0/9.
 - Siguiente paso: presentar propuesta integral y esperar aprobación global. No iniciar la undécima novena hasta recibirla.
