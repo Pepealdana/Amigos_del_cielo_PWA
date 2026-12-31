@@ -254,3 +254,22 @@ La aprobación editorial del usuario puede registrarse aunque la evaluación de 
 - integracion_app = no_integrada: no se ha incorporado a la PWA.
 
 Cuando una frase o cita tenga duda de derechos, la matriz y la propuesta deben mostrar una advertencia explícita inmediatamente junto a esa frase, además de registrar el detalle en observaciones. No alterar el contenido aprobado solo para ocultar la incertidumbre. La estrategia de presentación pública (nota junto a cada cita, menú central de fuentes y permisos, o solución mixta) se decidirá de forma transversal al finalizar las 119 novenas. Hasta entonces no declarar permiso, dominio público ni autorización de publicación.
+
+## Flujo operativo optimizado por novena (acuerdo 2026-12-31)
+
+**Unidad de trabajo y aprobación: una novena completa (nueve días).** No pedir aprobación jornada por jornada ni interrumpir con informes parciales de cada día. Investigar simultáneamente las nueve jornadas de la novena actual y presentar un único paquete final para aprobación del usuario. Solo después de la aprobación se avanza a la siguiente novena del orden maestro.
+
+### Trabajo en paralelo dentro de una novena
+1. Leer y cotejar los nueve días completos del JSON.
+2. Investigar en paralelo las citas bíblicas, las obras auténticas del titular y las fuentes eclesiales/históricas pertinentes para cada jornada.
+3. Para cada cita candidata verificar texto literal, autoría, obra, edición, ubicación exacta, contexto, procedencia/URL, fecha de consulta y derechos.
+4. Comparar las nueve jornadas entre sí y contra las novenas ya registradas en la matriz para detectar repetición de referencias, citas y formulaciones.
+5. Resolver solapamientos y preparar la propuesta integral de los nueve días.
+6. Actualizar la matriz y el registro de fuentes durante la investigación, en la misma fase en que se confirma cada dato; no posponer la documentación a una fase separada.
+7. Presentar una sola entrega final con los nueve días, mostrando para cada uno todas sus citas (bíblicas y de escritos auténticos cuando correspondan), texto completo, atribución, referencia bibliográfica/localización, contexto, estado de verificación y advertencia de derechos junto a cada fragmento dudoso.
+8. Incluir un resumen breve de cambios editoriales, repeticiones encontradas/resueltas, cuestiones pendientes y porcentajes globales verificados.
+9. Esperar una sola aprobación global del usuario. No iniciar la siguiente novena hasta recibirla.
+
+### Regla de calidad
+La velocidad se obtiene ejecutando búsquedas y cotejos en paralelo, reutilizando una matriz estructurada y evitando aprobaciones fragmentadas; nunca omitiendo verificación ni inventando citas. Un candidato no verificado no se presenta como cita final. Si no hay escrito auténtico pertinente para un día, indicarlo y usar una fuente correctamente atribuida o una cita bíblica adecuada. Mantener separados aprobación editorial, derechos y estado de integración.
+
