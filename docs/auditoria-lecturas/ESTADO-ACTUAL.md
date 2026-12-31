@@ -1,3 +1,11 @@
+### 2026-12-31 — aprobación editorial de San Carlo Acutis
+
+- El usuario aprobó integralmente las nueve jornadas de San Carlo Acutis. Nueve filas quedan `revision_editorial = aprobada_por_usuario`; derechos `cita_por_evaluar`; integración `no_integrada`.
+- Siguiente novena según el orden maestro: San Cayetano (`san-cayetano`), catálogo `data/catalog/santos.json`, archivo `data/san-cayetano.json`.
+- Preparación estructural: 117/1.071 (10,92%). Propuestas aprobadas editorialmente: 117/1.071 (10,92%; trece novenas). Auditoría completa: 0/1.071 (0,00%). Novenas completamente cerradas: 0/119 (0,00%).
+- San Carlo: propuesta 9/9, aprobación 9/9, derechos pendientes 9/9, integración 0/9.
+- PR #246 sigue abierto, draft y sin fusionar. No fusionar sin autorización expresa.
+
 ### Corrección de métricas estructurales — verificación directa de la matriz
 
 Al recalcular los campos reales de las 1.071 filas se detectó que siete novenas aprobadas editorialmente tenían sus temas, títulos e intenciones en el JSON, pero esos tres campos no se habían copiado a la matriz. Se recuperaron directamente de los JSON vigentes para San Ignacio de Loyola, San Juan Bautista, San Juan Bosco, San Martín de Porres, San Pío de Pietrelcina, San Pedro Claver y San Camilo de Lelis. No se modificó ninguno de esos JSON.
