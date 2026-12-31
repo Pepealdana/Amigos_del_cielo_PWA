@@ -229,6 +229,18 @@
       "organization": "Compañía de Jesús",
       "url": "https://www.jesuits.global/es/saint-blessed/san-francisco-javier/",
       "type": "official"
+    },
+    {
+      "title": "Cartas y escritos de San Francisco Javier",
+      "organization": "Biblioteca de Autores Cristianos; edición anotada por Félix Zubillaga, S. I.",
+      "url": "https://www.mercaba.org/ARTICULOS/C/Zubillaga%2C%20felix%20-%20cartas%20y%20escritos%20de%20san%20francisco%20javier.pdf",
+      "type": "primary-source-critical-edition"
+    },
+    {
+      "title": "Audiencia general — Testigos: san Francisco Javier",
+      "organization": "Santa Sede",
+      "url": "https://www.vatican.va/content/francesco/es/audiences/2023/documents/20230517-udienza-generale.html",
+      "type": "official"
     }
   ],
   "days": [
@@ -454,6 +466,6 @@
     "language": "es",
     "author": "Amigos del Cielo",
     "license": "CC BY-NC-SA 4.0",
-    "updated": "2026-12-24"
+    "updated": "2026-12-31"
   }
 }
