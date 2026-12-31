@@ -7,7 +7,7 @@
 - Aprobación editorial: 27/27 por autorización general para bloques de tres. Verificación documental: 27/27. Derechos: 27/27 `cita_por_evaluar`. Integración: 0/27. Los tres JSON permanecen sin modificaciones.
 - Se añadieron fuentes primarias y oficiales al inventario. Las homilías de Romero y los documentos pontificios permanecen con derechos de reproducción por evaluar; el acceso público no implica permiso.
 - Conteo global recalculado: 37/119 novenas completas; 333/1.071 jornadas aprobadas y verificadas. Inventario de fuentes: 358 registros.
-- Siguiente bloque en orden de catálogo: Santa Teresa de Jesús de los Andes, San Juan Macías y San Francisco Solano.
+- Siguiente bloque en orden de catálogo: Santo Toribio de Mogrovejo, San Juan Macías y Santa Teresa de Jesús de los Andes.
 - PR #246 permanece abierto, Draft y sin fusionar.
 
 ### 2026-12-31 — Bloque editorial 1: novenas 32–34
