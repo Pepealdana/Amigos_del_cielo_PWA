@@ -1,3 +1,19 @@
+### 2026-12-31 — propuesta integral de San Juan Bautista preparada
+
+- Se confirmó en el catálogo maestro que San Juan Bautista es la séptima novena de `santos.json`, después de San Ignacio de Loyola. Archivo `data/san-juan-bautista.json`, SHA cotejado `9333d71a49bb08bc30e7b42dc8d25ffe9bbd1ca2`; el JSON no se modificó.
+- Se cotejaron las nueve jornadas del JSON y se respetaron sus temas, títulos e intenciones.
+- No se conocen escritos propios conservados de Juan Bautista. No se inventan frases ni se le atribuyen textos del ángel, del narrador evangélico o de Jesús.
+- Se propusieron nueve pasajes distintos de `El libro del Pueblo de Dios` (traducción argentina, 1990): Lucas 1,16; Lucas 1,80; Lucas 3,8; Mateo 3,14; Juan 3,30; Marcos 6,18; Marcos 6,29; Juan 1,7; Mateo 11,11. Se identificó el hablante o naturaleza narrativa de cada pasaje.
+- Se consultaron los textos bíblicos de Vatican.va, la audiencia general de Benedicto XVI del 29 de agosto de 2012, el pasaje de Flavio Josefo `Antigüedades judías` 18.116–119 y referencias académicas sobre las fuentes de Juan Bautista.
+- Se dejó constancia de que Josefo ofrece una explicación del motivo de la ejecución distinta del relato evangélico; no se armonizan artificialmente ambas versiones.
+- Control literal: las nueve referencias no repiten entre sí y no se encontraron coincidencias exactas con las 54 jornadas estructuradas anteriores. El control semántico global contra las otras 112 novenas sigue pendiente.
+- Se completaron nueve filas de matriz: `verificacion_documental = verificada`, `revision_editorial = por_revisar`, `estado_derechos = cita_por_evaluar`, `integracion_app = no_integrada`.
+- Se añadieron 11 fichas de fuentes a `fuentes.json`. La edición bíblica consultada identifica Copyright © Libreria Editrice Vaticana; derechos de reproducción pendientes. No integrar ni publicar.
+- Propuesta: `docs/auditoria-lecturas/PROPUESTA-EDITORIAL-SAN-JUAN-BAUTISTA.md`. Análisis: `docs/auditoria-lecturas/ANALISIS-INTEGRAL-SAN-JUAN-BAUTISTA.md`.
+- Avance al cierre: preparación estructural 63/1.071 (5,88%); propuestas aprobadas editorialmente 54/1.071 (5,04%; San José, San Antonio, San Agustín, San Benito, San Francisco y San Ignacio); auditoría completa 0/1.071 (0,00%); novenas completamente cerradas 0/119 (0,00%). San Juan Bautista: propuesta 9/9, aprobación 0/9, derechos pendientes 9/9, integración 0/9.
+- Siguiente paso: presentar propuesta integral y esperar aprobación global. No iniciar la octava novena hasta recibirla.
+- PR #246 permanece abierto, draft y sin fusionar. No se fusiona sin autorización expresa.
+
 ### 2026-12-31 — aprobación editorial de San Ignacio e inicio de San Juan Bautista
 
 - Se confirmó en el catálogo maestro que San Ignacio de Loyola es la sexta novena del recorrido de `santos.json`, después de San Francisco de Asís. Archivo `data/san-ignacio-de-loyola.json`, SHA cotejado `0e3516eaf1f366e47bf8add3fa2926f68c932599`; el JSON no se modificó.
