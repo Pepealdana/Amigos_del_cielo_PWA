@@ -1,0 +1,173 @@
+# Instrucciones maestras — Auditoría de lecturas y reflexiones
+
+> **Documento rector del trabajo.** Leer este archivo antes de investigar, redactar, modificar la matriz o integrar contenido en la aplicación. Complementa, pero no sustituye, el `README.md`, el `schema-matriz.json` ni `CONTROL-DE-CALIDAD.md`.
+
+## 1. Objetivo
+
+Construir una selección editorial, documental y espiritualmente pertinente de lecturas/citas, reflexiones originales y preguntas de oración para cada jornada de las novenas de **Amigos del Cielo**. El trabajo debe ser verificable, trazable, coherente con la identidad católica de la aplicación y sostenible entre conversaciones.
+
+La matriz es el registro central de auditoría y trazabilidad. El contenido que consume la PWA sigue residiendo en los JSON de `data/` hasta que cada cambio aprobado se integre allí. **Editar la matriz no actualiza por sí solo la aplicación.**
+
+## 2. Alcance y orden inalterable
+
+- Inventario de referencia: **119 novenas ordinarias, 9 jornadas cada una: 1.071 registros**.
+- Excepciones fuera de este esquema ordinario: `divina-misericordia` y `novena-de-aguinaldos`. No forzarles esta estructura.
+- Orden de recorrido de catálogos: `data/catalog/santos.json`, `beatos.json`, `maria.json`, `devociones.json`, en ese orden y respetando exactamente el orden interno de `items`.
+- No ordenar alfabéticamente, no reconstruir el orden de memoria y no inferirlo a partir de conversaciones.
+- El primer elemento del inventario confirmado es San José (`san-jose`); el último es Santo Niño de Atocha (`santo-nino-de-atocha`). Antes de cada lote, verificar el catálogo y la matriz reales.
+- Cada novena tiene nueve días. No marcar una novena como terminada si falta una sola jornada.
+
+## 3. Fuentes de verdad y precedencia
+
+Consultar siempre los archivos actuales del repositorio; no confiar en copias antiguas del chat.
+
+1. **Catálogos maestros**: determinan identidad, categoría y orden de las novenas.
+2. **JSON vigente de cada novena** (`data/<sourceFile>`): fuente de verdad para tema, título, intención y estructura actualmente publicada de cada día.
+3. **Matriz** (`docs/auditoria-lecturas/matriz-lecturas.csv`): registro de auditoría, procedencia, decisiones, estados y trazabilidad de cada jornada.
+4. **Registro de fuentes** (`fuentes.json`): fichas reutilizables de fuentes consultadas y sus datos bibliográficos/derechos.
+5. **Este documento**: reglas permanentes del procedimiento.
+6. **Bitácora** (`ESTADO-ACTUAL.md`): fotografía operativa de dónde continuar; debe contrastarse con GitHub antes de actuar.
+
+Si hay discrepancias entre la bitácora y GitHub, prevalecen los archivos, commits, ramas y estados reales de GitHub. Si la matriz y un JSON discrepan en tema, título o intención, no sobrescribir a ciegas: cotejar el JSON vigente, documentar la discrepancia y corregir la matriz mediante commit.
+
+## 4. Criterios de selección de citas
+
+- Buscar primero escritos auténticos del santo o beato cuando existan y sean pertinentes a la jornada.
+- Utilizar fuentes oficiales de la Iglesia, documentos pontificios, encíclicas, homilías, documentos de conferencias episcopales, otros santos o Biblia católica cuando sean la fuente más adecuada.
+- En advocaciones marianas, investigar la historia, tradición y espiritualidad propias de esa advocación. No reutilizar frases marianas genéricas como sustituto de investigación específica.
+- No forzar una cita del titular de la novena si no hay una fuente fiable. Se puede seleccionar una fuente alternativa, pero debe explicarse la relación concreta en `justificacion_relevancia`.
+- La cita debe corresponder al tema e intención reales del día, no solo al tema general de la novena.
+- Distinguir expresamente cita textual, paráfrasis editorial, tradición devocional y dato histórico. No presentar una tradición como hecho histórico probado ni atribuir palabras ajenas a un santo.
+- No utilizar frases de redes sociales, recopilaciones de citas sin referencias, páginas de frases o atribuciones populares no confirmadas como evidencia suficiente.
+- No inventar citas, títulos de obras, números de capítulo, páginas, fechas, URL, traducciones ni datos bibliográficos.
+- Si no se puede verificar la literalidad, autoría y ubicación de una cita, no publicarla como cita textual. Marcarla `no_verificable` o descartarla y buscar otra.
+
+## 5. Verificación documental y trazabilidad
+
+Para cada cita registrar, cuando corresponda:
+
+- Tipo de fuente, autor, obra y ubicación precisa (capítulo, sección, párrafo, número, página u otra localización estable).
+- Texto literal cotejado con la fuente, sin modernizar ni alterar silenciosamente su redacción.
+- Procedencia breve y comprensible para mostrar debajo de la cita en la aplicación.
+- Edición o traducción exacta, especialmente en textos bíblicos.
+- URL directa y fecha de consulta/verificación.
+- Nivel de fuente y estado de derechos.
+- Contexto suficiente para evitar una interpretación engañosa.
+- Razón concreta por la que la cita sirve a la jornada.
+
+Priorizar fuente primaria u oficial. Cuando se use una fuente secundaria, debe ser fiable, identificable y trazable, y debe explicarse por qué no se pudo consultar una fuente primaria. Una URL por sí sola no prueba autenticidad.
+
+## 6. Biblia y doctrina católica
+
+- Usar exclusivamente traducciones/ediciones católicas identificadas. No usar Reina-Valera ni traducciones protestantes.
+- Registrar el nombre exacto de la edición o traducción y la referencia bíblica completa.
+- No asumir que una traducción católica es de dominio público o de licencia abierta. La condición católica de una edición no resuelve sus derechos de reproducción.
+- Respetar el contexto del pasaje y no recortar el texto de forma que altere su sentido.
+- Mantener prudencia doctrinal: no inventar promesas, atribuir eficacia automática a una oración, presentar devociones privadas como dogma ni confundir tradición local con enseñanza oficial.
+- En asuntos de historia, apariciones, milagros o reconocimiento eclesial, diferenciar hechos documentados, tradición, testimonios y estatus de aprobación.
+
+## 7. Derechos de autor y licencias
+
+- **Atribuir no equivale a tener permiso.** La cita debe evaluarse por separado de la exactitud de la referencia.
+- No asumir que un contenido es libre porque esté alojado en Vatican.va, una diócesis, una parroquia u otro sitio religioso.
+- Registrar titularidad/licencia conocida y evaluar si el uso propuesto es compatible. Cuando la situación no esté clara, usar `cita_por_evaluar` o `no_determinado` y no integrar hasta resolverla.
+- No declarar dominio público sin evidencia suficiente sobre autor, fecha, jurisdicción y edición/traducción concreta.
+- Considerar que la legislación colombiana permite ciertos usos de cita bajo condiciones; no existe una cantidad universal de palabras que garantice automáticamente que cualquier reproducción sea lícita. Evaluar necesidad, extensión, finalidad, atribución y contexto.
+- Si se requiere autorización, registrar `permiso_requerido`; no asumir que la atribución sustituye el permiso.
+- Preferir textos inequívocamente en dominio público confirmado o con licencia compatible cuando sean igualmente pertinentes.
+
+## 8. Reflexión y pregunta de oración
+
+- La reflexión debe ser **original**, redactada para esa jornada y conectada de forma explícita con el tema, la intención y la cita.
+- No copiar ni parafrasear sustancialmente una obra protegida. La reflexión no debe ser una reformulación cercana de la cita.
+- Evitar frases genéricas intercambiables entre santos, advocaciones y devociones.
+- No repetir el mismo argumento con cambios superficiales en días distintos.
+- Mantener tono católico, respetuoso, claro, pastoralmente prudente y apropiado para la oración.
+- La pregunta debe ser concreta, personal y accionable en la oración; no una pregunta retórica genérica.
+- No usar la reflexión para introducir afirmaciones históricas o doctrinales que no estén sustentadas.
+
+## 9. Control global de duplicados
+
+- Comparar citas y reflexiones con las demás jornadas de la matriz, no solo dentro de la novena actual.
+- Buscar coincidencias literales y repeticiones sustanciales; una variación mínima de puntuación no convierte una cita en distinta.
+- Registrar el resultado en `control_repeticion`.
+- Si una repetición es realmente necesaria, justificarla expresamente y dejar constancia de la decisión. No normalizar repeticiones por comodidad.
+- No afirmar que se hizo una comparación global si no se consultó la matriz completa o un mecanismo de detección equivalente.
+
+## 10. Flujo obligatorio por jornada
+
+1. Identificar la novena y el archivo JSON a partir del catálogo actual.
+2. Leer el JSON vigente y cotejar exactamente tema, título e intención del día.
+3. Confirmar que la fila correspondiente de la matriz coincide con el JSON; corregir discrepancias con trazabilidad.
+4. Definir qué aspecto espiritual necesita iluminar esa jornada.
+5. Investigar fuentes específicas y localizar una fuente primaria/oficial cuando sea posible.
+6. Verificar literalidad, autoría, obra, ubicación, edición/traducción, contexto y fecha.
+7. Evaluar derechos y registrar el estado; no integrar si no está resuelto.
+8. Redactar reflexión original y pregunta concreta.
+9. Buscar duplicados globales y registrar el resultado.
+10. Completar los campos correspondientes de la matriz.
+11. Revisar la jornada con `CONTROL-DE-CALIDAD.md`.
+12. Integrar el contenido aprobado en el JSON correspondiente, sin alterar otros días ni la estructura de la aplicación.
+13. Ejecutar validaciones automatizadas pertinentes y revisar el diff. Cuando corresponda, comprobar visualmente la interfaz.
+14. Marcar los estados como aprobados/integrados/validados únicamente después de tener evidencia de cada paso.
+
+**No aprobar por adelantado.** Una fuente encontrada no significa que la jornada esté terminada. Una fila rellenada no significa que esté verificada. Una cita verificada no significa que sus derechos estén resueltos. Una edición del JSON no significa que la interfaz esté validada.
+
+## 11. Estados de la matriz
+
+Usar únicamente los valores definidos en `schema-matriz.json`. Como guía:
+
+- `verificacion_documental`: `por_verificar`, `verificada`, `no_verificable`.
+- `revision_editorial`: `por_revisar`, `aprobada`, `rechazada`.
+- `integracion_app`: `no_integrada`, `integrada`, `validada`.
+- `nivel_fuente`: `A_primaria_oficial`, `B_edicion_identificada`, `C_secundaria_trazable`, `no_verificable`.
+- `estado_derechos`: `dominio_publico_confirmado`, `licencia_compatible`, `cita_por_evaluar`, `permiso_requerido`, `no_determinado`.
+
+No marcar `validada` si faltan datos obligatorios, no se puede localizar la fuente, hay dudas de derechos, no se comprobó la integración o no se ejecutaron las validaciones requeridas.
+
+## 12. Guardado, ramas y Pull Requests
+
+- Todo trabajo persistente se guarda en GitHub mediante commits en una rama de trabajo. **No depender del historial del chat como almacenamiento.**
+- La rama actual de esta fase documental es `audit/lecturas-diarias-matriz-base`; el PR de seguimiento es el **#246**, abierto como draft hacia `main`. Verificar su estado real antes de cada operación.
+- Guardar avances pequeños y frecuentes: al completar una jornada o un lote pequeño, actualizar la matriz y, cuando proceda, el JSON; crear commit y comprobar que GitHub confirma el resultado.
+- Antes de actualizar un archivo existente, obtener su contenido y SHA actual. No sobrescribir usando un SHA antiguo.
+- No ejecutar dos escrituras concurrentes sobre el mismo archivo.
+- Después de cada commit, comprobar el contenido y SHA en GitHub. Registrar el commit en `ESTADO-ACTUAL.md`.
+- Guardar/commitear **no es lo mismo que fusionar**. Los commits en la rama son persistentes aunque el PR siga abierto.
+- No fusionar a `main` hasta completar y revisar el alcance acordado, comprobar diff y validaciones, y contar con autorización explícita del usuario. No cerrar, fusionar ni cambiar la base del PR por iniciativa propia.
+- No declarar checks aprobados sin haberlos ejecutado y visto sus resultados.
+- Si hay conflictos, fallos o dudas, detener la integración y explicar el problema con precisión.
+
+## 13. Continuidad entre conversaciones
+
+Al iniciar una conversación nueva:
+
+1. Leer este documento y `ESTADO-ACTUAL.md` desde la rama/PR registrada.
+2. Consultar el PR y verificar rama, estado, último commit y cambios reales.
+3. Leer `README.md`, `CONTROL-DE-CALIDAD.md` y `schema-matriz.json` si son necesarios para la tarea.
+4. Consultar la matriz y el JSON vigente de la novena en curso. No asumir que el estado de la bitácora es correcto sin comprobarlo.
+5. Identificar el último día efectivamente guardado y verificado; distinguirlo de lo que solo se conversó.
+6. Continuar desde el siguiente paso pendiente. No volver a investigar ni reescribir trabajo ya aprobado, salvo que exista una razón documentada.
+7. Al terminar la sesión, actualizar `ESTADO-ACTUAL.md` y guardar esa actualización mediante commit en GitHub. Si no se pudo guardar, decirlo explícitamente y no afirmar que quedó persistido.
+
+La instrucción corta de reanudación para el usuario está al final de `ESTADO-ACTUAL.md`. El asistente debe cumplirla verificando el repositorio, no limitándose a repetir el contenido de la bitácora.
+
+## 14. Comunicación y rigor
+
+- Informar qué archivo se leyó, qué se modificó y qué commit se confirmó.
+- Separar claramente: hecho verificado, propuesta, pendiente y supuesto.
+- No inventar progreso, fuentes, citas, resultados de pruebas, estados de PR ni commits.
+- Si falta acceso a una fuente o herramienta, decirlo y detener la afirmación correspondiente.
+- No pedir al usuario que repita información que esté documentada y pueda recuperarse del repositorio.
+- No saltar de novena ni alterar el orden maestro sin una decisión explícita y documentada.
+
+## 15. Archivos relacionados
+
+- `README.md`: visión general.
+- `ESTADO-ACTUAL.md`: bitácora operativa que se actualiza al avanzar.
+- `matriz-lecturas.csv`: matriz de 1.071 jornadas.
+- `schema-matriz.json`: estructura y vocabulario controlado.
+- `fuentes.json`: catálogo de fuentes.
+- `CONTROL-DE-CALIDAD.md`: lista de aprobación por jornada.
+
+**Regla final:** ninguna conversación, resumen o memoria personal sustituye los archivos y commits de GitHub. El repositorio es el registro persistente del proyecto.
