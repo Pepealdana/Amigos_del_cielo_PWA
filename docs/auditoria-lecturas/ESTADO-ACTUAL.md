@@ -9,7 +9,9 @@
 - Completado el diagnóstico panorámico: hilo conductor propuesto y función diferenciada para cada jornada. Se detectaron solapamientos entre días 1–3, 4–5 y 6–7; el día 8 requiere corregir el fundamento porque Lucas 2,19 se refiere a María, no a José; el día 9 debe cerrar con síntesis y compromiso, no repetir las jornadas.
 - Construido un mapa preliminar de fuentes para los nueve días. Se localizaron fuentes oficiales: El libro del Pueblo de Dios en Vatican.va, `Patris corde`, `Redemptoris custos` y una catequesis sobre San José trabajador.
 - El mapa es una propuesta de investigación, no una aprobación de citas. Derechos, literalidad/contexto de cada pasaje, comparación global de duplicados y revisión editorial siguen pendientes.
-- Se creó `docs/auditoria-lecturas/ANALISIS-INTEGRAL-SAN-JOSE.md` para conservar el diagnóstico y las fuentes candidatas. No se modificó `data/san-jose.json`, no se integró ninguna cita y no se marcó ninguna jornada como aprobada.
+- Se creó `docs/auditoria-lecturas/ANALISIS-INTEGRAL-SAN-JOSE.md` para conservar el diagnóstico y las fuentes candidatas; commit `d6abdc9fbec9aa8248a1efcab42d1fc3f4e9e242`, con ampliación posterior sobre el decreto histórico y derechos en `1f4025c053966a4e5edf3bf6cf2fdc40c53d7f23`.
+- Se amplió `docs/auditoria-lecturas/fuentes.json` con fuentes bíblicas, magisteriales e históricas localizadas; commit `a9fe408dac1a07b8a511b363c609dff609b49696`. El registro se verificó en GitHub con nueve fuentes.
+- Se actualizó esta bitácora para reflejar el diagnóstico; commit `ac3f128f240f35301534663e6beefe5e6630fbb3`. No se modificó `data/san-jose.json`, no se integró ninguna cita y no se marcó ninguna jornada como aprobada.
 - Avance verificado: auditoría editorial 0/1.071 (0,00%); novenas completas 0/119 (0,00%); San José 0/9 (0,00%); preparación estructural 9/1.071 (0,84%).
 
 ## 1. Estado general
@@ -29,7 +31,7 @@
 - Pull Request: [#246 — docs: crear base de auditoría de lecturas diarias](https://github.com/Pepealdana/Amigos_del_cielo_PWA/pull/246).
 - Destino del PR: `main`.
 - Estado registrado al crear esta bitácora: PR abierto, draft, no fusionado.
-- Último commit confirmado al crear esta bitácora: `80b18fba98a53e7742e0da5f1a20c1ce0a03505a` — instrucciones maestras.
+- Último commit confirmado al crear esta bitácora: `80b18fba98a53e7742e0da5f1a20c1ce0a03505a` — instrucciones maestras. Último head verificado tras el análisis integral de San José: `1f4025c053966a4e5edf3bf6cf2fdc40c53d7f23`.
 - Commit anterior conocido en la rama: `9c19a07c77acbcbf12335a967914121bcbaf77fb`.
 - **Antes de continuar:** consultar PR #246 y confirmar head SHA actual. No asumir que el SHA anterior sigue siendo el último después de nuevas sesiones.
 
