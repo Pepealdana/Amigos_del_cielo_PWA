@@ -2898,6 +2898,114 @@
       "copyright_notice": "El original castellano del siglo XVI es de dominio público. Las ediciones críticas, transcripciones modernas, digitalizaciones y sitios web pueden tener derechos propios o condiciones de uso; verificar antes de reproducir.",
       "rights_status": "cita_por_evaluar",
       "note": "Fragmento sobre la condición corporal y humana; no separar cuerpo y espíritu. El acceso a la transcripción no implica autorización de reproducción. No integrar hasta evaluar derechos y cotejo de edición."
+    },
+    {
+      "id": "teresita-manuscrito-a-inicio",
+      "title": "Manuscrito A — comienzo del relato autobiográfico",
+      "author": "Santa Teresa del Niño Jesús",
+      "organization": "Santuario de Louis y Zélie; Archivos del Carmelo de Lisieux",
+      "url": "https://sanctuaire-louisetzelie.com/es/ecrits-de-therese/premier-manuscrit/",
+      "type": "primary-autobiographical-source",
+      "location": "Ms A, 2r; comienzo y referencia a las misericordias del Señor",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "La frase inicial evoca lenguaje bíblico. La autoría del salmo no se atribuye a Teresa. La traducción/transcripción española del santuario tiene derechos por evaluar."
+    },
+    {
+      "id": "teresita-manuscrito-a-eleccion",
+      "title": "Manuscrito A — episodio «Yo lo escojo todo»",
+      "author": "Santa Teresa del Niño Jesús",
+      "organization": "Archivos del Carmelo de Lisieux",
+      "url": "https://archives.carmeldelisieux.fr/es/oeuvres-de-therese/dernieres-paroles-de-therese/les-dernieres-paroles-de-therese-sont-elles-de-therese/",
+      "type": "primary-autobiographical-source",
+      "location": "Ms A, 10r–10v",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "La fuente contextualiza la expresión como recuerdo infantil. No interpretarla como mandato de aceptar todo sin discernimiento."
+    },
+    {
+      "id": "teresita-manuscrito-a-primera-comunion",
+      "title": "Recuerdos de Teresa sobre su Primera Comunión",
+      "author": "Santa Teresa del Niño Jesús",
+      "organization": "Archivos del Carmelo de Lisieux",
+      "url": "https://archives.carmeldelisieux.fr/es/environnement-familial/les-premieres-communions/premieres-communions-des-filles-martin/souvenirs-de-therese-sur-sa-premiere-communion/",
+      "type": "primary-autobiographical-source",
+      "location": "Manuscrito A, 32v–36r",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Transcripción castellana institucional de un recuerdo autobiográfico. La traducción y su reutilización no tienen permiso acreditado."
+    },
+    {
+      "id": "teresita-poesia-vivre-damour-pn17",
+      "title": "«Vivre d’Amour» — PN 17",
+      "author": "Santa Teresa del Niño Jesús",
+      "organization": "Archivos del Carmelo de Lisieux",
+      "url": "https://archives.carmeldelisieux.fr/archive/vivre-damour-pn-17/",
+      "type": "primary-poetry-source",
+      "location": "PN 17, estrofas 5 y 8; 26 de febrero de 1895",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Poema original del siglo XIX. La traducción castellana propuesta es propia; el estatus de la transcripción digital y la reutilización deben evaluarse."
+    },
+    {
+      "id": "teresita-manuscrito-b-vocacion-amor",
+      "title": "Manuscrito B — reflexión sobre el amor y las vocaciones",
+      "author": "Santa Teresa del Niño Jesús",
+      "organization": "Archivos del Carmelo de Lisieux",
+      "url": "https://archives.carmeldelisieux.fr/es/archive/manuscrit-b/",
+      "type": "primary-autobiographical-source",
+      "location": "Ms B, 3v",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "La frase sobre el amor que reúne todas las vocaciones se cotejó en estudio especializado con referencia a Ms B, 3v. Se requiere cotejo directo del facsímil."
+    },
+    {
+      "id": "teresita-carta-lt197-confianza",
+      "title": "Carta 197 a sor María del Sagrado Corazón",
+      "author": "Santa Teresa del Niño Jesús",
+      "organization": "Archivos del Carmelo de Lisieux",
+      "url": "https://archives.carmeldelisieux.fr/correspondance/lt-197-a-soeur-marie-du-sacre-coeur-17-septembre-1896/",
+      "type": "primary-correspondence",
+      "location": "LT 197, 17 de septiembre de 1896; sección III",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Original francés de 1896. Traducción castellana de trabajo propia; la transcripción digital incluye derechos editoriales que no se presumen."
+    },
+    {
+      "id": "teresita-manuscrito-c-caridad",
+      "title": "Manuscrito C — reflexión sobre la caridad fraterna",
+      "author": "Santa Teresa del Niño Jesús",
+      "organization": "Archivos del Carmelo de Lisieux",
+      "url": "https://archives.carmeldelisieux.fr/archive/manuscrit-c/",
+      "type": "primary-autobiographical-source",
+      "location": "Ms C, 12r; caridad fraterna",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "El fragmento se verifica mediante estudio académico que remite a Ms C, 12r. Cotejo directo del facsímil y derechos de la transcripción quedan pendientes."
+    },
+    {
+      "id": "teresita-carta-lt244-esperanza",
+      "title": "Carta 244 al presbítero Maurice Bellière",
+      "author": "Santa Teresa del Niño Jesús",
+      "organization": "Archivos del Carmelo de Lisieux",
+      "url": "https://archives.carmeldelisieux.fr/correspondance/lt-244-a-labbe-belliere-9-juin-1897/",
+      "type": "primary-correspondence",
+      "location": "LT 244, 9 de junio de 1897; despedida",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Original francés de 1897. La frase final expresa esperanza cristiana, no una glorificación de la enfermedad. Traducción propia; condiciones de transcripción pendientes."
+    },
+    {
+      "id": "teresita-carta-lt221-mision",
+      "title": "Carta 221 al presbítero Adolphe Roulland",
+      "author": "Santa Teresa del Niño Jesús",
+      "organization": "Archivos del Carmelo de Lisieux",
+      "url": "https://archives.carmeldelisieux.fr/correspondance/lt-221-au-p-roulland-19-mars-1897/",
+      "type": "primary-correspondence",
+      "location": "LT 221, 19 de marzo de 1897",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Original francés de 1897. Documenta el deseo misionero y la intercesión de Teresa. Traducción propia; no se afirma que realizara una misión itinerante."
     }
   ]
 }
