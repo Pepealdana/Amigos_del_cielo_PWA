@@ -33,12 +33,14 @@ Se priorizan homilías auténticas de Romero conservadas por el Archbishop Romer
 
 ### Día 3: La Eucaristía
 
-- **Referencia:** 3 de julio de 1977, reflexión sobre la paz de Cristo.
-- **Autor/fuente:** San Óscar Arnulfo Romero, Homilía «La paz».
-- **Fragmento:** «haced esto en memoria mia»
-- **Verificación:** cotejado en la fuente enlazada.
+- **Referencia:** 1 Cor 11,24.
+- **Autor/fuente:** San Pablo apóstol, Primera carta a los Corintios.
+- **Paráfrasis editorial original:** Pablo transmite lo que recibió del Señor: Jesús dio gracias, partió el pan y pidió a sus discípulos que repitieran ese gesto en memoria de él.
+- **Verificación:** referencia cotejada en *El libro del Pueblo de Dios* (traducción argentina, 1990); redacción propia en forma de paráfrasis, no transcripción literal.
 - **Pertinencia pastoral:** En esta homilía Romero distingue la paz cristiana del simple silencio de las armas: la paz requiere justicia y reconciliación. La Eucaristía no puede separarse de esa tarea; recibir a Cristo impulsa a construir comunión y a rechazar la violencia.
 - **Observaciones:** La expresión se toma del desarrollo de la homilía sobre la paz y se debe cotejar de nuevo en la edición final de la transcripción antes de publicar.
+
+- **Consulta:** https://www.vatican.va/archive/ESL0506/_PYA.HTM
 
 ### Día 4: La dignidad
 
@@ -95,9 +97,13 @@ Se priorizan homilías auténticas de Romero conservadas por el Archbishop Romer
 - **Observaciones:** La lectura se contextualiza y no se atribuye al santo destinatario.
 
 
+## Migración bíblica — 31-12-2026
+
+Las referencias bíblicas de esta novena se cotejaron en *El libro del Pueblo de Dios* (traducción argentina, 1990). Las formulaciones literales de Torres Amat se sustituyeron por paráfrasis editoriales originales. Se conserva la aprobación editorial previa; los derechos siguen en evaluación y no se autoriza la integración en la PWA.
+
 ## Derechos y reutilización
 
-Las citas bíblicas de Torres Amat 1883–1884 proceden de una edición histórica católica cuya transcripción Emendatio declara CC0-1.0. Las transcripciones de homilías de Romero y los documentos pontificios se mantienen en `cita_por_evaluar`: la consulta pública no demuestra por sí sola permiso para reproducirlas en la aplicación.
+Las referencias bíblicas se migraron a El libro del Pueblo de Dios (traducción argentina, 1990), con paráfrasis editoriales originales. Las transcripciones de homilías de Romero y los documentos pontificios se mantienen en `cita_por_evaluar`: la consulta pública no demuestra por sí sola permiso para reproducirlas en la aplicación.
 
 ## Control de duplicados
 
