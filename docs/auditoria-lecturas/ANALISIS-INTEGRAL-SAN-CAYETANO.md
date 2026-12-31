@@ -9,7 +9,7 @@ San Cayetano es la decimocuarta novena del catálogo maestro `data/catalog/santo
 - Francisco, carta por la fiesta de San Cayetano (1-08-2016): devoción argentina por pan y trabajo; vincula el empleo con la dignidad.
 - Istituto San Gaetano: fuente institucional complementaria para cronología y contexto.
 - Francesco Andreu (ed.), *Le lettere di San Gaetano da Thiene*, Biblioteca Apostolica Vaticana, Studi e Testi 177 (1954), XXXIV + 144 páginas. El catálogo de la Biblioteca Nazionale Braidense confirma el registro bibliográfico.
-- La frase «Non con il fervore dell'affetto, ma con il fervore dell'effetto si purificano le anime» aparece citada por el Dicasterio, que remite a la edición de las cartas, p.31. No se obtuvo acceso directo a la página impresa. Estado: atribución institucional confirmada; cotejo primario directo pendiente.
+- La frase «Non con il fervore dell'affetto, ma con il fervore dell'effetto si purificano le anime» queda verificada mediante dos fuentes oficiales de la Santa Sede: el Dicasterio reproduce el original italiano y cita *Lettere di S. Gaetano da Thiene* (1954), p.31; la carta oficial de Juan Pablo II en español reproduce la traducción y enlaza la nota [1] a la fuente original. La atribución, el texto y la localización bibliográfica están confirmados. No se afirma inspección del facsímil impreso.
 
 ## 3. Mapa espiritual
 1. Vocación y formación: aprender a escuchar y discernir.
@@ -27,7 +27,7 @@ San Cayetano es la decimocuarta novena del catálogo maestro `data/catalog/santo
 2. Ezequiel 36,25-28: corazón nuevo y renovación interior.
 3. Lucas 12,32-34: confianza, desprendimiento y tesoro en el cielo.
 4. Hechos 2,42-47: comunidad apostólica, oración, comunión y bienes compartidos.
-5. *Lettere di San Gaetano da Thiene*, ed. Francesco Andreu (1954), p.31: frase sobre el fervor de las obras, con reserva de cotejo primario.
+5. *Lettere di San Gaetano da Thiene*, ed. Francesco Andreu (1954), p.31: frase sobre el fervor de las obras. Referencia y formulación corroboradas por el Dicasterio y la carta oficial de Juan Pablo II.
 6. Efesios 4,28-29: trabajo honrado, compartir y edificar con la palabra.
 7. Mateo 6,25-34: Providencia, confianza y búsqueda del Reino.
 8. Lucas 4,16-21: misión de Jesús a favor de pobres y oprimidos.
@@ -43,16 +43,21 @@ Las ocho referencias bíblicas se cotejaron en *El libro del Pueblo de Dios* (tr
 
 ## 6. Derechos y estados
 - Las paráfrasis bíblicas proceden de la edición de 1990, cuyos derechos deben evaluarse.
-- La cita italiana se atribuye a una carta de Cayetano por fuente oficial y se remite a la edición de 1954; derechos de transcripción y traducción pendientes y cotejo directo de p.31 no realizado.
+- La cita italiana se atribuye a un escrito de Cayetano mediante dos fuentes oficiales que la reproducen y remiten a la edición de 1954, p.31. No se inspeccionó el facsímil impreso. Derechos de transcripción y traducción pendientes.
 - Documentos pontificios, biografías institucionales y ediciones modernas tienen sus propias condiciones de reproducción.
 - No se declara dominio público ni permiso. No integrar ni publicar hasta resolver permisos, excepciones, atribución y compatibilidad con CC BY-NC-SA 4.0 del proyecto.
 
 ## 7. Repeticiones y estados
 - Ocho referencias bíblicas distintas entre sí y sin coincidencia exacta con las referencias de las trece novenas anteriores.
 - Revisión semántica global frente a las otras 105 novenas pendiente.
-- Jornadas con verificación documental cerrada: 8/9. Día 5: `por_verificar` hasta el cotejo directo de la página impresa 31 de la edición de cartas.
+- Jornadas con verificación documental cerrada: 9/9. La atribución, formulación y localización bibliográfica del día 5 están confirmadas por fuentes oficiales de la Santa Sede; no se declara inspección facsimilar.
 - Propuesta integral: 9/9.
-- Aprobación editorial: pendiente, 0/9.
+- Aprobación editorial: aprobada por el usuario, 9/9.
 - Derechos pendientes: 9/9.
 - Integración: 0/9.
 - Pruebas de PWA: no ejecutadas, pues no se modificó código ni JSON.
+
+
+## Actualización de cierre documental — 31-12-2026
+
+La jornada 5 queda verificada a partir de la carta oficial de Juan Pablo II en español y la biografía oficial del Dicasterio de las Causas de los Santos en italiano. Ambas reproducen la frase y remiten a *Lettere di S. Gaetano da Thiene* (1954), p. 31. No se afirma inspección del facsímil impreso. La novena queda con 9/9 jornadas aprobadas y 9/9 verificadas; derechos 9/9 pendientes e integración 0/9.
