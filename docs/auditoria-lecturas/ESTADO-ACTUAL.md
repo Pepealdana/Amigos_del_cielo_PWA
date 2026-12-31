@@ -1,3 +1,13 @@
+### 2026-12-31 — aprobación de Santa Teresa y cambio de flujo de trabajo
+
+- El usuario aprobó las nueve jornadas de Santa Teresa de Ávila y otorgó autorización general para que las propuestas restantes que superen los controles editoriales se registren sin solicitar aprobación individual por novena. Se mantiene el derecho del usuario a revisar el informe consolidado final.
+- Santa Teresa: 9/9 `revision_editorial = aprobada_por_usuario`; derechos 9/9 `cita_por_evaluar`; integración 0/9 `no_integrada`. No se modificó el JSON.
+- Nuevo flujo: completar internamente cada paquete de nueve jornadas, documentar matriz, propuesta, análisis y fuentes; no interrumpir con aprobaciones individuales. Las citas no verificadas, los conflictos doctrinales y las dudas de derechos deben permanecer explícitamente pendientes y no presentarse como resueltos.
+- El usuario pidió completar las 119 novenas ordinarias y recibir un informe final consolidado. El alcance sigue excluyendo Navidad/Aguinaldos y Divina Misericordia. No se autoriza modificar JSON, integrar contenido en la PWA ni fusionar PR #246.
+- Siguiente novena en el catálogo: Santa Teresita de Lisieux (n.º 23). Se recuperó la propuesta histórica, pero el primer cotejo detectó problemas que exigen revisión: día 4 ofrece una síntesis editorial como si fuera cita candidata; día 7 usa una descripción de Juan Pablo II como fragmento; el día 3 cita Marcos desde Torres Amat, incompatible con la regla vigente de usar exclusivamente El libro del Pueblo de Dios (1990). La matriz aún está vacía para sus nueve días; no marcar aprobada hasta rehacer y verificar la propuesta.
+- Conteos recalculados desde la matriz: aprobación editorial 198/1.071 (18.49%; 22/119 novenas con al menos una aprobación); verificación documental 197/1.071 (18.39%); preparación estructural 198/1.071 (18.49%); derechos pendientes 198; integración pendiente 198.
+- PR #246 permanece abierto, Draft y sin fusionar. Rama `audit/lecturas-diarias-matriz-base`.
+
 ### 2026-12-31 — propuesta integral de Santa Teresa de Ávila preparada
 
 - Se recuperaron nueve propuestas históricas del registro editorial anterior y se cotejaron nuevamente con las fuentes textuales disponibles. La matriz actual tenía nueve filas vacías; se completaron.
