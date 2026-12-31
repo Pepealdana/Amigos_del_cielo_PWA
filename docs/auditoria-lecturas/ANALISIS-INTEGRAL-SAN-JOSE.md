@@ -67,7 +67,7 @@ La arquitectura preliminar de este documento fue desarrollada en una propuesta i
 
 **Decisiones que sustituyen las alternativas preliminares de este análisis:**
 - Día 4: se utiliza Lucas 2,16 como escena de la Sagrada Familia; no se afirma que José pronuncie palabras ni que el versículo narre explícitamente una acción de bienvenida.
-- Día 6: se utiliza solo Lucas 2,51; no se atribuye a José la frase de Lucas 2,19 sobre guardar las cosas en el corazón, que corresponde a María.
+- Día 6: se utiliza Lucas 2,41, sobre la peregrinación anual de los padres de Jesús. Se descarta Lucas 2,51-52 porque ya aparece en la novena del Divino Niño Jesús; tampoco se atribuye a José la frase de Lucas 2,19 sobre guardar las cosas en el corazón, que corresponde a María.
 - Día 8: se cambia el enfoque a discernimiento y prudencia, con Mateo 2,22. Se descarta el título anterior «Guardar y meditar en el corazón».
 - Día 9: se propone esperanza e intercesión con Salmo 37,5; el decreto `Quemadmodum Deus` queda como fuente histórica de contexto, no como texto para reproducir.
 - Las nueve referencias bíblicas son distintas. La revisión global de duplicados contra las otras 118 novenas no se declara completada.
@@ -86,3 +86,6 @@ La arquitectura preliminar de este documento fue desarrollada en una propuesta i
 - Novenas completas: 0/119 = 0,00%; faltan 119.
 - San José: 0/9 = 0,00%; faltan 9.
 - Preparación estructural: 9/1.071 = 0,84%; faltan 1.062.
+
+## Búsqueda de repeticiones en el repositorio
+La búsqueda del repositorio detectó dos referencias ya usadas en la novena del Divino Niño Jesús: Mateo 2,13-15 (incluye Mateo 2,14) y Lucas 2,51-52. Por ello se sustituyeron en la propuesta de San José por Mateo 2,21 y Lucas 2,41, respectivamente. Las nueve referencias finales se contrastaron mediante búsquedas de repositorio; las coincidencias aparentes por subcadenas (por ejemplo, Juan 1,19-34 al buscar Mateo 1,19 o Romanos 12,21 al buscar Mateo 2,21) se descartaron tras revisar el contexto. La comparación global de reflexiones y preguntas sigue pendiente.
