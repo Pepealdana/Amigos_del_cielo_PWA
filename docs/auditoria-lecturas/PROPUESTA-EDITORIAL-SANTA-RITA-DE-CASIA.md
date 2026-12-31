@@ -217,4 +217,4 @@ Estos textos son propuestas editoriales para los campos biográficos, no cambios
 - Las biografías se parafrasean desde fuentes institucionales. No se copian textos contemporáneos ni se confunde la tradición del estigma con un hecho documental.
 - El JSON de la aplicación no se ha modificado. Integración en la PWA: 0/9.
 
-**Decisión solicitada:** aprobación editorial global de las nueve jornadas. La aprobación no constituye autorización jurídica ni aprueba por sí sola la integración en la PWA.
+**Decisión:** aprobación editorial global recibida del usuario el 2026-12-31 (9/9 jornadas). Esta aprobación no constituye autorización jurídica ni aprueba por sí sola la integración en la PWA. Derechos: 9/9 `cita_por_evaluar`; integración: 0/9 `no_integrada`.
