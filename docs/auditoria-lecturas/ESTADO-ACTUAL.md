@@ -1,3 +1,12 @@
+### 2026-12-31 — Correcciones factuales y de traducción en perfiles del bloque 8
+
+- San Luis Gonzaga: se ajustó la fecha de muerte en la biografía ampliada a «durante la noche del 20 al 21 de junio de 1591». La entrada de Treccani describe la muerte en esa noche; varias fuentes jesuitas y eclesiales dan el 21 de junio, mientras que un artículo de Vatican State consigna el 20. Se registra la discrepancia sin ocultarla; el 21 de junio continúa siendo su memoria litúrgica.
+- Santa Lucía: la frase de perfil se ajustó a la redacción exacta de 1 Juan 1,5 en *El libro del Pueblo de Dios* (1990): «Dios es luz, y en él no hay tinieblas». Se aclara que es texto bíblico y no frase de la santa.
+- Santa Cecilia: el lema de perfil se ajustó a la redacción exacta de Salmo 96,1 en *El libro del Pueblo de Dios* (1990): «Canten al Señor un canto nuevo». Se mantiene explícito que es un lema bíblico y no una cita de Cecilia.
+- Estas son correcciones de perfiles y metadatos; no integran las lecturas diarias del bloque 8. Los derechos de reproducción de ambas citas bíblicas continúan pendientes de evaluación.
+- JSON actualizados y commits confirmados: San Luis `c9a3c6907e0f717647beb6c56b64cff771d3b8b4`; Santa Lucía `ae74ce3df256699850de3e6e3e5e62068d599bfb`; Santa Cecilia `9eca1fae886cef06a6ac405120f0847f696dadc7`. Inventario de fuentes actualizado a 536 registros, commit `cb439753dc8c31166f849010942579ced62ea1d8`.
+- Próximo paso: someter el bloque 8 completo a aprobación del usuario. No iniciar el bloque 9 hasta recibirla.
+
 ### 2026-12-31 — Aprobación del bloque 7 y preparación integral del bloque 8 (novenas 53–55)
 
 - El usuario aprobó el bloque 7 (Santa Marta de Betania, Santa Teresa de Calcuta y San Francisco Javier). Se registró `revision_editorial=aprobada` en sus 27 jornadas. No se modificó su estado de derechos (`cita_por_evaluar`) ni se declaró integración: siguen 0/27 integradas.
