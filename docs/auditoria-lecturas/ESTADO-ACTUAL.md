@@ -1,3 +1,13 @@
+### 2026-12-31 — aprobación editorial de San Agustín y comienzo de San Benito
+
+- El usuario aprobó integralmente las nueve jornadas de San Agustín de Hipona. Las nueve filas de `matriz-lecturas.csv` quedan con `revision_editorial = aprobada_por_usuario`; se mantienen `estado_derechos = cita_por_evaluar` e `integracion_app = no_integrada`.
+- No se modificó `data/san-agustin-de-hipona.json`; la aprobación editorial no resuelve derechos ni autoriza integración/publicación.
+- Verificación de catálogo: San Agustín es el tercer registro del recorrido de `santos.json`; el siguiente es **San Benito Abad**, cuarto, con archivo `data/san-benito-abad.json`.
+- Estado real consultado: PR #246 abierto, draft, no fusionado, base `main`; rama `audit/lecturas-diarias-matriz-base`; head confirmado `e62b49d6a298e7addc104e14cacf7206edcab59e` (`audit: completar fuente primaria de Confesiones VIII`). El commit y estado del PR se consultaron antes de escribir.
+- San Benito se inicia como siguiente novena. Su JSON vigente fue leído (SHA `4689026c4332627d4cfee2d121895e84c3487781`); contiene nueve días, escritos propios pertinentes en la `Regla de los monjes` y fuentes hagiográficas en los `Diálogos` de Gregorio Magno. No se ha modificado el JSON ni se ha iniciado aún la propuesta de citas.
+- Avance estructural confirmado hasta San Agustín: 27/1.071 (2,52%). Propuestas aprobadas editorialmente por el usuario: 27/1.071 (2,52%; San José, San Antonio y San Agustín), indicador de aprobación editorial que no equivale a auditoría completa. Auditoría editorial completa: 0/1.071 (0,00%). Novenas completamente cerradas: 0/119 (0,00%). San Benito: 0/9 jornadas aprobadas; derechos e integración pendientes.
+- Siguiente paso: cotejar las nueve jornadas de San Benito contra su JSON y la matriz, investigar la Regla y las fuentes primarias/eclesiales, verificar cada candidata y sus derechos, y elaborar una sola propuesta integral antes de solicitar aprobación.
+
 ### 2026-12-31 — aprobación editorial de San Antonio y propuesta integral de San Agustín
 
 - El usuario aprobó integralmente la propuesta de San Antonio de Padua. Sus nueve filas de matriz quedaron con `revision_editorial = aprobada_por_usuario`; derechos `cita_por_evaluar`; integración `no_integrada`. No se modificó el JSON de San Antonio.
