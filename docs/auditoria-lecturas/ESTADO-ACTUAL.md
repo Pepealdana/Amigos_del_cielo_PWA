@@ -1,3 +1,16 @@
+### 2026-12-31 — Preparación del bloque editorial 6: novenas 47–49
+
+- Se incorporaron a la matriz las 27 jornadas correspondientes a Santa Bernardita Soubirous (47), Santa Clara de Asís (48) y San Chárbel Makhlouf (49), respetando los temas, títulos e intenciones de los JSON vigentes.
+- Las 27 jornadas contienen una propuesta de lectura/paráfrasis, reflexión original y pregunta para meditar. Se seleccionaron 27 referencias bíblicas distintas, ninguna repetida literalmente en las 414 jornadas documentadas antes de este bloque.
+- Bernardita: se consultó la página institucional de la Congregación de las Hermanas de la Caridad de Nevers. Se registraron dos frases atribuidas a la santa, pero la página no indica manuscrito, folio ni carta de procedencia; ambas quedan como atribuciones secundarias pendientes de cotejo archivístico. Se registró la existencia del carnet de notas íntimas (1873–1874), notas y correspondencia.
+- Clara: se priorizaron sus escritos auténticos —cartas a Inés de Praga, Testamento y Bendición—. Se añadieron referencias precisas a CtaCl 1, 19–20; CtaCl 3, 18–19; CtaCl 4, 15–23; TestCl 59–64 y BenCl 14–16. El mensaje de Juan Pablo II de 2003 corrobora las citas de las cartas primera y tercera. La traducción española digital y sus derechos siguen pendientes de identificación/evaluación.
+- Chárbel: se utilizaron la biografía institucional de la Orden Libanesa Maronita y los documentos de canonización de Pablo VI. La carta decretal *Quamvis Libanus* indica que no dejó escritos ni cartas; por tanto, no se le atribuyeron frases inventadas ni citas populares sin fuente.
+- Se añadieron 27 fichas bíblicas de referencia y seis fichas institucionales/eclesiales al inventario de fuentes. Total del inventario: 495 registros.
+- Estado de las 27 jornadas: propuesta editorial 27/27 en revisión; cotejo final de capítulos y paráfrasis bíblicas pendiente; derechos 27/27 `cita_por_evaluar`; integración en la aplicación 0/27. No se modificaron los JSON de la PWA.
+- El bloque 6 no se suma al avance de novenas aprobadas/documentadas hasta completar cotejo, revisión editorial y aprobación. El avance previamente cerrado permanece en 46/119 novenas (414/1.071 jornadas).
+- La matriz conserva 1.071 filas de jornadas: 414 jornadas previamente documentadas y 27 nuevas propuestas incorporadas en las filas 47–49, sin duplicar registros. Las referencias seleccionadas para el bloque no repiten las referencias de las 414 jornadas previas.
+- Próximo paso: cotejar cada uno de los 27 pasajes en el capítulo exacto de *El libro del Pueblo de Dios* (1990), verificar la paráfrasis y sus enlaces directos; cerrar la procedencia primaria de las frases de Bernardita; identificar la edición crítica y los derechos de la traducción de los escritos de Clara; después, someter las propuestas a aprobación. No integrar en los JSON hasta completar esas etapas.
+
 ### 2026-12-31 — Bloque editorial 5: novenas 44–46
 
 - Se completó el quinto bloque en orden de catálogo: San Juan Pablo II, San Maximiliano María Kolbe y Santa Mónica.
