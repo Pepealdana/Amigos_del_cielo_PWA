@@ -80,7 +80,7 @@ Se priorizan los documentos pontificios oficiales de Pío XII y Juan Pablo II qu
 
 - **Referencia:** 1 Jn 3,18.
 - **Autor/fuente:** San Juan apóstol, Primera carta de Juan.
-- **Fragmento:** «no amemos de palabra y con la lengua, sino con obras y de verdad»
+- **Fragmento:** «no amemos solamente de palabra, y con la lengua, sino con obras y de veras ó sinceramente»
 - **Verificación:** cotejado en la fuente enlazada.
 - **Pertinencia pastoral:** La primera carta de Juan enseña que el amor se comprueba en obras. Juan Pablo II recordó que la vida de Mariana unió contemplación y acción caritativa. La oración madura cuando hace más atenta nuestra mirada y nos mueve a responder de forma concreta a las necesidades cercanas.
 - **Observaciones:** La lectura se contextualiza y no se atribuye al santo destinatario.
