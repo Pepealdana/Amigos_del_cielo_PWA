@@ -34,7 +34,7 @@
 ### Día 1 — La justicia que cuida la dignidad
 **Tema:** La justicia  
 **Virtud:** Justicia  
-**Cita bíblica:** «José, su esposo, que era un hombre justo» (Mateo 1,19).  
+**Cita bíblica:** «José, su esposo, que era un hombre justo» (Mateo 1,19).   **[DERECHOS PENDIENTES: confirmar titular y condiciones de reproducción de esta edición; no publicar hasta resolver.]**
 **Procedencia:** *El libro del Pueblo de Dios*, traducción argentina (1990).
 
 **Conozcamos su vida**  
@@ -64,7 +64,7 @@ Mateo 1,19 califica explícitamente a José como justo. La cita es directa y no 
 ### Día 2 — La misión que se recibe
 **Tema:** La vocación  
 **Virtud:** Disponibilidad  
-**Cita bíblica:** «tú le pondrás el nombre de Jesús» (Mateo 1,21).  
+**Cita bíblica:** «tú le pondrás el nombre de Jesús» (Mateo 1,21).   **[DERECHOS PENDIENTES: confirmar titular y condiciones de reproducción de esta edición; no publicar hasta resolver.]**
 **Procedencia:** *El libro del Pueblo de Dios*, traducción argentina (1990).
 
 **Conozcamos su vida**  
@@ -94,7 +94,7 @@ Mateo 1,21 contiene la instrucción dirigida a José sobre el nombre del niño. 
 ### Día 3 — Responder con hechos
 **Tema:** La obediencia  
 **Virtud:** Obediencia  
-**Cita bíblica:** «Al despertar, José hizo lo que el Angel del Señor le había ordenado» (Mateo 1,24).  
+**Cita bíblica:** «Al despertar, José hizo lo que el Angel del Señor le había ordenado» (Mateo 1,24).   **[DERECHOS PENDIENTES: confirmar titular y condiciones de reproducción de esta edición; no publicar hasta resolver.]**
 **Procedencia:** *El libro del Pueblo de Dios*, traducción argentina (1990).
 
 **Conozcamos su vida**  
@@ -124,7 +124,7 @@ Mateo 1,24 relata directamente la respuesta de José. Aunque pertenece al mismo 
 ### Día 4 — Hacer espacio al otro
 **Tema:** La acogida  
 **Virtud:** Acogida  
-**Cita bíblica:** «Fueron rápidamente y encontraron a María, a José, y al recién nacido acostado en el pesebre» (Lucas 2,16).  
+**Cita bíblica:** «Fueron rápidamente y encontraron a María, a José, y al recién nacido acostado en el pesebre» (Lucas 2,16).   **[DERECHOS PENDIENTES: confirmar titular y condiciones de reproducción de esta edición; no publicar hasta resolver.]**
 **Procedencia:** *El libro del Pueblo de Dios*, traducción argentina (1990).
 
 **Conozcamos su vida**  
@@ -154,7 +154,7 @@ Lucas 2,16 es una escena de la Sagrada Familia encontrada por los pastores. No s
 ### Día 5 — Custodiar la vida en el peligro
 **Tema:** La protección  
 **Virtud:** Custodia  
-**Cita bíblica:** «José se levantó, tomó al niño y a su madre, y entró en la tierra de Israel» (Mateo 2,21).  
+**Cita bíblica:** «José se levantó, tomó al niño y a su madre, y entró en la tierra de Israel» (Mateo 2,21).   **[DERECHOS PENDIENTES: confirmar titular y condiciones de reproducción de esta edición; no publicar hasta resolver.]**
 **Procedencia:** *El libro del Pueblo de Dios*, traducción argentina (1990).
 
 **Conozcamos su vida**  
@@ -184,7 +184,7 @@ Mateo 2,14 narra la acción de José ante una amenaza explícita. Es una cita di
 ### Día 6 — La fidelidad de cada día
 **Tema:** La vida cotidiana  
 **Virtud:** Fidelidad  
-**Cita bíblica:** «Sus padres iban todos los años a Jerusalén en la fiesta de la Pascua» (Lucas 2,41).  
+**Cita bíblica:** «Sus padres iban todos los años a Jerusalén en la fiesta de la Pascua» (Lucas 2,41).   **[DERECHOS PENDIENTES: confirmar titular y condiciones de reproducción de esta edición; no publicar hasta resolver.]**
 **Procedencia:** *El libro del Pueblo de Dios*, traducción argentina (1990).
 
 **Conozcamos su vida**  
@@ -214,7 +214,7 @@ Lucas 2,51 se refiere a Jesús y a su relación con sus padres. No se atribuye a
 ### Día 7 — El trabajo como servicio
 **Tema:** El trabajo  
 **Virtud:** Diligencia  
-**Cita bíblica:** «¿No es este el hijo del carpintero?» (Mateo 13,55).  
+**Cita bíblica:** «¿No es este el hijo del carpintero?» (Mateo 13,55).   **[DERECHOS PENDIENTES: confirmar titular y condiciones de reproducción de esta edición; no publicar hasta resolver.]**
 **Procedencia:** *El libro del Pueblo de Dios*, traducción argentina (1990).
 
 **Conozcamos su vida**  
@@ -244,7 +244,7 @@ Mateo 13,55 recoge la identificación de Jesús como hijo del carpintero. La cat
 ### Día 8 — Elegir el camino con prudencia
 **Tema:** El discernimiento  
 **Virtud:** Prudencia  
-**Cita bíblica:** «tuvo miedo de ir allí y, advertido en sueños, se retiró a la región de Galilea» (Mateo 2,22).  
+**Cita bíblica:** «tuvo miedo de ir allí y, advertido en sueños, se retiró a la región de Galilea» (Mateo 2,22).   **[DERECHOS PENDIENTES: confirmar titular y condiciones de reproducción de esta edición; no publicar hasta resolver.]**
 **Procedencia:** *El libro del Pueblo de Dios*, traducción argentina (1990).
 
 **Conozcamos su vida**  
@@ -274,7 +274,7 @@ Mateo 2,22-23 narra una decisión prudente de José después del regreso de Egip
 ### Día 9 — Encomendar el camino a Dios
 **Tema:** La esperanza  
 **Virtud:** Esperanza  
-**Cita bíblica:** «Encomienda tu suerte al Señor, confía en él, y él hará su obra» (Salmo 37,5).  
+**Cita bíblica:** «Encomienda tu suerte al Señor, confía en él, y él hará su obra» (Salmo 37,5).   **[DERECHOS PENDIENTES: confirmar titular y condiciones de reproducción de esta edición; no publicar hasta resolver.]**
 **Procedencia:** *El libro del Pueblo de Dios*, traducción argentina (1990).
 
 **Conozcamos su vida**  
@@ -365,4 +365,4 @@ Todas las citas fueron cotejadas en la edición obligatoria. Las referencias son
 | Integración en `data/san-jose.json` | No realizada |
 | Validación técnica de la aplicación | Pendiente de integración |
 
-**Conclusión:** la propuesta editorial de las nueve jornadas está preparada para revisión y aprobación del usuario. No se declara todavía una novena aprobada para publicación, porque los derechos de reproducción de la traducción bíblica y el cotejo global de duplicados siguen pendientes. No se ha modificado el JSON de la aplicación.
+**Conclusión:** propuesta editorial de las nueve jornadas aprobada por el usuario el 31 de diciembre de 2026. El contenido se conserva tal como fue propuesto. Cada cita bíblica lleva una advertencia de derechos pendiente junto a su texto; el titular y las condiciones de reproducción deben aclararse al cierre de la auditoría de las 119 novenas, antes de decidir su integración y publicación. No se ha modificado el JSON de la aplicación.
