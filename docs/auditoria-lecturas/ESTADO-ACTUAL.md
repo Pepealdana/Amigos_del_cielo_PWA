@@ -1,3 +1,19 @@
+### 2026-12-31 — propuesta integral de San Juan Bosco preparada
+
+- Se confirmó en `data/catalog/santos.json` que San Juan Bosco es la octava novena, después de San Juan Bautista. Archivo `data/san-juan-bosco.json`, SHA cotejado `d29106f8f293dfc1a54906eb14dc1cc4711402b6`; no se modificó.
+- Se cotejaron las nueve jornadas del JSON y se conservaron sus temas, títulos e intenciones.
+- Se priorizaron escritos de Don Bosco: *Memorias del Oratorio* (fuente autobiográfica basada en manuscritos autógrafos), *El sistema preventivo* (autoría aceptada por la edición crítica aunque no se conserva borrador autógrafo) y el testamento espiritual autógrafo.
+- Citas propuestas: Memorias del Oratorio (días 1, 2, 3 y 6); Marcos 10,14, El libro del Pueblo de Dios (día 4); Sistema Preventivo (día 5); testamento espiritual §303 y §299 (días 7 y 8, traducciones propias del italiano); lema «Da mihi animas, cetera tolle» y Génesis 14,21 (día 9).
+- Se documentó que el lema proviene de Génesis 14,21 en su formulación latina tradicional; el rey de Sodoma habla a Abram y el texto de 1990 dice «Entrégame a las personas y quédate con los bienes». Don Bosco adoptó y reinterpretó la frase; no se presenta como una frase original suya ni como sentido literal del versículo.
+- Se documentó que el sueño de los nueve años es un recuerdo autobiográfico narrado por Don Bosco y que las palabras citadas son parte del sueño, no una transcripción histórica independiente de una aparición.
+- Se añadieron 9 fichas de fuentes a `fuentes.json`. Las traducciones, ediciones críticas y citas bíblicas quedan con derechos pendientes.
+- Control literal: las nueve ubicaciones son distintas y no se encontraron coincidencias exactas con las 63 novenas estructuradas anteriores. El control semántico global contra las otras 111 novenas sigue pendiente.
+- Se completaron nueve filas de matriz: `verificacion_documental = verificada`, `revision_editorial = por_revisar`, `estado_derechos = cita_por_evaluar`, `integracion_app = no_integrada`.
+- Propuesta: `docs/auditoria-lecturas/PROPUESTA-EDITORIAL-SAN-JUAN-BOSCO.md`. Análisis: `docs/auditoria-lecturas/ANALISIS-INTEGRAL-SAN-JUAN-BOSCO.md`.
+- Avance al cierre: preparación estructural 72/1.071 (6,72%); propuestas aprobadas editorialmente 63/1.071 (5,88%; siete novenas); auditoría completa 0/1.071 (0,00%); novenas completamente cerradas 0/119 (0,00%). San Juan Bosco: propuesta 9/9, aprobación 0/9, derechos pendientes 9/9, integración 0/9.
+- Siguiente paso: presentar la propuesta integral y esperar una sola aprobación global. No iniciar la novena novena hasta recibirla.
+- PR #246 permanece abierto, draft y sin fusionar. No fusionar sin autorización expresa.
+
 ### 2026-12-31 — aprobación de San Juan Bautista e inicio de San Juan Bosco
 
 - El usuario aprobó integralmente las nueve jornadas de San Juan Bautista. Las nueve filas de matriz quedan `revision_editorial = aprobada_por_usuario`; derechos `cita_por_evaluar`; integración `no_integrada`.
