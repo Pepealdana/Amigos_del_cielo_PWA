@@ -16,7 +16,7 @@ Se priorizaron los manuscritos autobiográficos A, B y C, la poesía PN 17 y las
 - Ms A, 10r–10v: episodio infantil «Yo lo escojo todo».
 - Ms A, 32v–36r: recuerdo de la Primera Comunión.
 - PN 17, estrofa 5: amor como entrega generosa; poema fechado el 26-02-1895.
-- Ms B, 3v: el amor como principio que reúne las vocaciones.
+- Ms B, 3v: el amor como principio que contiene las vocaciones.
 - LT 197, 17-09-1896: confianza en la misericordia.
 - Ms C, 12r: caridad que no queda encerrada en el corazón.
 - LT 244, 09-06-1897: esperanza cristiana expresada en una carta de despedida.
