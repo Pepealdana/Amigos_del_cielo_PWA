@@ -19,7 +19,7 @@ Al recalcular los campos reales de las 1.071 filas se detectó que siete novenas
 - Nueve filas de matriz: `verificacion_documental = verificada`, `revision_editorial = por_revisar`, `estado_derechos = cita_por_evaluar`, `integracion_app = no_integrada`.
 - Fuentes añadidas al registro general; total esperado 148 identificadores únicos.
 - Propuesta: `docs/auditoria-lecturas/PROPUESTA-EDITORIAL-SAN-CARLO-ACUTIS.md`. Análisis: `docs/auditoria-lecturas/ANALISIS-INTEGRAL-SAN-CARLO-ACUTIS.md`.
-- Avance al cierre: preparación estructural 126/1.071 (11,76%); propuestas aprobadas editorialmente 108/1.071 (10,08%; doce novenas); auditoría completa 0/1.071 (0,00%); novenas completamente cerradas 0/119 (0,00%). San Carlo: propuesta 9/9, aprobación 0/9, derechos pendientes 9/9, integración 0/9.
+- Avance al cierre: preparación estructural 117/1.071 (10,92%); propuestas aprobadas editorialmente 108/1.071 (10,08%; doce novenas); auditoría completa 0/1.071 (0,00%); novenas completamente cerradas 0/119 (0,00%). San Carlo: propuesta 9/9, aprobación 0/9, derechos pendientes 9/9, integración 0/9.
 - Siguiente paso: presentar propuesta integral y esperar aprobación global. No iniciar la decimocuarta novena hasta recibirla.
 - PR #246 permanece abierto, draft y sin fusionar. No fusionar sin autorización expresa.
 
