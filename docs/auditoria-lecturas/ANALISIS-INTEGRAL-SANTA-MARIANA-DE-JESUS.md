@@ -15,9 +15,9 @@ Se priorizan los documentos pontificios oficiales de Pío XII y Juan Pablo II qu
 
 ### Día 1: Oración
 
-- **Referencia:** Rom 12,12.
+- **Referencia:** Jn 15,4.
 - **Autor/fuente:** San Pablo apóstol, Carta a los Romanos.
-- **Fragmento:** «En la oración continuos»
+- **Fragmento:** «Permaneced en mí, y yo en vosotros»
 - **Verificación:** cotejado en la fuente enlazada.
 - **Pertinencia pastoral:** Pablo invita a perseverar en la oración junto con la esperanza y la paciencia. La vida de Mariana fue recordada por la Iglesia por su oración contemplativa; la oración cristiana no consiste en aislarse de las necesidades del mundo, sino en orientar el corazón hacia Dios y dejar que ese encuentro transforme la vida.
 - **Observaciones:** La lectura se contextualiza y no se atribuye al santo destinatario.
@@ -26,7 +26,7 @@ Se priorizan los documentos pontificios oficiales de Pío XII y Juan Pablo II qu
 
 - **Referencia:** Tob 4,7.
 - **Autor/fuente:** Tobías, Libro de Tobías.
-- **Fragmento:** «No apartes tu rostro de ningún pobre»
+- **Fragmento:** «no vuelvas tus espaldas á ningun pobre»
 - **Verificación:** cotejado en la fuente enlazada.
 - **Pertinencia pastoral:** El consejo de Tobías vincula la fe con la atención concreta a quienes viven en necesidad. Juan Pablo II destacó que la vida de Mariana unió oración contemplativa con acción misionera y caritativa. La caridad se practica con respeto, sin humillar ni sustituir la voz de quien recibe ayuda.
 - **Observaciones:** La lectura se contextualiza y no se atribuye al santo destinatario.
@@ -69,9 +69,9 @@ Se priorizan los documentos pontificios oficiales de Pío XII y Juan Pablo II qu
 
 ### Día 7: Fortaleza
 
-- **Referencia:** Is 40,31.
+- **Referencia:** Dt 31,8.
 - **Autor/fuente:** Profeta Isaías, Libro de Isaías.
-- **Fragmento:** «los que esperan en el Señor renovarán sus fuerzas»
+- **Fragmento:** «no te dejará, ni te desamparará»
 - **Verificación:** cotejado en la fuente enlazada.
 - **Pertinencia pastoral:** La fortaleza cristiana no elimina el cansancio ni exige ocultar la fragilidad. Isaías anuncia que Dios sostiene a quienes esperan en Él. El ejemplo de Mariana puede inspirar perseverancia, pero no debe usarse para pedir a personas enfermas que rechacen atención o para convertir el agotamiento en virtud.
 - **Observaciones:** La lectura se contextualiza y no se atribuye al santo destinatario.
@@ -87,9 +87,9 @@ Se priorizan los documentos pontificios oficiales de Pío XII y Juan Pablo II qu
 
 ### Día 9: Esperanza
 
-- **Referencia:** Rom 15,13.
+- **Referencia:** Heb 10,23.
 - **Autor/fuente:** San Pablo apóstol, Carta a los Romanos.
-- **Fragmento:** «el Dios de la esperanza os colme de todo gozo y paz»
+- **Fragmento:** «Mantengamos inconcusa la esperanza que hemos confesado»
 - **Verificación:** cotejado en la fuente enlazada.
 - **Pertinencia pastoral:** La esperanza cristiana nace de la confianza en Dios y no de la idea de que el sufrimiento pueda comprarse o merecerse. Al concluir la novena, contemplamos la oración y la caridad de Mariana, recordando que su camino histórico fue singular y no una obligación universal para los creyentes.
 - **Observaciones:** La lectura se contextualiza y no se atribuye al santo destinatario.
