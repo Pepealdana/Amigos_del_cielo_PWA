@@ -9,7 +9,7 @@
 
 ## Criterio de fuentes
 
-La Santa Sede confirma que Pedro fue laico terciario franciscano y fundador de la familia betlemita; sus obras de caridad incluyeron la atención a enfermos, huérfanos, pobres, personas sin hogar y jóvenes sin instrucción. La propia fuente oficial menciona que escribió un reglamento y que existen escritos espirituales, pero esta propuesta no atribuye frases a esos escritos sin edición y localización verificables. Se prioriza la Escritura católica de dominio público y la homilía de canonización de Juan Pablo II.
+La Santa Sede confirma que Pedro fue laico terciario franciscano y fundador de la familia betlemita; sus obras de caridad incluyeron la atención a enfermos, huérfanos, pobres, personas sin hogar y jóvenes sin instrucción. La propia fuente oficial menciona que escribió un reglamento y que existen escritos espirituales, pero esta propuesta no atribuye frases a esos escritos sin edición y localización verificables. Se prioriza El libro del Pueblo de Dios (traducción argentina, 1990), en paráfrasis editorial original, y la homilía de canonización de Juan Pablo II.
 
 ## Evaluación por jornadas
 
@@ -95,9 +95,13 @@ La Santa Sede confirma que Pedro fue laico terciario franciscano y fundador de l
 - **Observaciones:** La lectura se contextualiza y no se atribuye al santo destinatario.
 
 
+## Migración bíblica — 31-12-2026
+
+Se revisaron las referencias bíblicas de esta novena frente a *El libro del Pueblo de Dios* (traducción argentina, 1990). Las citas literales de Torres Amat se sustituyeron por paráfrasis originales; se corrigió la numeración de los Salmos y de Eclesiástico cuando corresponde a la edición de referencia. Las aprobaciones editoriales previas se conservan. Los derechos siguen en evaluación y no se autoriza la integración en la PWA.
+
 ## Derechos y reutilización
 
-Las citas bíblicas de Torres Amat 1883–1884 proceden de una edición histórica católica cuya transcripción Emendatio declara CC0-1.0. Las transcripciones de homilías de Romero y los documentos pontificios se mantienen en `cita_por_evaluar`: la consulta pública no demuestra por sí sola permiso para reproducirlas en la aplicación.
+Las referencias bíblicas se migraron a El libro del Pueblo de Dios (traducción argentina, 1990), con paráfrasis editoriales originales. Las transcripciones de homilías de Romero y los documentos pontificios se mantienen en `cita_por_evaluar`: la consulta pública no demuestra por sí sola permiso para reproducirlas en la aplicación.
 
 ## Control de duplicados
 
