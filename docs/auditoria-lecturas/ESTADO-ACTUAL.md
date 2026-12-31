@@ -1,3 +1,18 @@
+### 2026-12-31 — propuesta integral de San Pío de Pietrelcina preparada
+
+- Se confirmó en el catálogo maestro que San Pío de Pietrelcina es la décima novena, después de San Martín de Porres. Archivo `data/san-pio-de-pietrelcina.json`, SHA `43d32efba471aaaa2703aea9f5e2ad88b80f5a1e`; no se modificó.
+- Se cotejaron las nueve jornadas del JSON, conservando temas, títulos e intenciones y corrigiendo los desajustes entre relato biográfico y tema espiritual.
+- Se preparó una propuesta con nueve pasajes distintos de El libro del Pueblo de Dios (traducción argentina, 1990): Isaías 49,1-6; Hebreos 5,7-10; Lucas 18,1-8; 2 Corintios 5,17-21; Mateo 9,35-38; Romanos 8,18-25; Marcos 10,42-45; Juan 6,51-58; Colosenses 3,12-17.
+- Se consultaron la homilía de canonización de Juan Pablo II (2002), la reseña biográfica de Vaticanstate.va, el portal oficial Padrepio.it (cartas de 1913, 1921 y 1922), Capuchin Franciscans y el AAS de 1926.
+- Se distingue el comunicado del Santo Oficio de 1926 de las restricciones ministeriales de 1931, levantadas en 1933. Se evita presentar obediencia como sometimiento ciego, ni el sufrimiento como algo que deba buscarse o soportarse en situaciones abusivas.
+- Se registraron nueve referencias bíblicas distintas; búsqueda literal contra 81 jornadas estructuradas previas sin coincidencias exactas. Revisión semántica global contra las otras 109 novenas pendiente.
+- Nueve filas de matriz: `verificacion_documental = verificada`, `revision_editorial = por_revisar`, `estado_derechos = cita_por_evaluar`, `integracion_app = no_integrada`.
+- Fuentes registradas en `fuentes.json`; total esperado 102 IDs únicos.
+- Propuesta: `docs/auditoria-lecturas/PROPUESTA-EDITORIAL-SAN-PIO-DE-PIETRELCINA.md`. Análisis: `docs/auditoria-lecturas/ANALISIS-INTEGRAL-SAN-PIO-DE-PIETRELCINA.md`.
+- Avance al cierre: preparación estructural 90/1.071 (8,40%); propuestas aprobadas editorialmente 81/1.071 (7,56%; nueve novenas); auditoría completa 0/1.071 (0,00%); novenas completamente cerradas 0/119 (0,00%). San Pío: propuesta 9/9, aprobación 0/9, derechos pendientes 9/9, integración 0/9.
+- Siguiente paso: presentar propuesta integral y esperar aprobación global. No iniciar la undécima novena hasta recibirla.
+- PR #246 permanece abierto, draft y sin fusionar. No fusionar sin autorización expresa.
+
 ### 2026-12-31 — aprobación editorial de San Martín de Porres e inicio de la siguiente novena
 
 - El usuario aprobó integralmente las nueve jornadas de San Martín de Porres. Las nueve filas quedan `revision_editorial = aprobada_por_usuario`; derechos `cita_por_evaluar`; integración `no_integrada`.
