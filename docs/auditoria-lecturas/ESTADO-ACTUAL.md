@@ -8,7 +8,7 @@
 - Se dejó constancia de que Josefo ofrece una explicación del motivo de la ejecución distinta del relato evangélico; no se armonizan artificialmente ambas versiones.
 - Control literal: las nueve referencias no repiten entre sí y no se encontraron coincidencias exactas con las 54 jornadas estructuradas anteriores. El control semántico global contra las otras 112 novenas sigue pendiente.
 - Se completaron nueve filas de matriz: `verificacion_documental = verificada`, `revision_editorial = por_revisar`, `estado_derechos = cita_por_evaluar`, `integracion_app = no_integrada`.
-- Se añadieron 11 fichas de fuentes a `fuentes.json`. La edición bíblica consultada identifica Copyright © Libreria Editrice Vaticana; derechos de reproducción pendientes. No integrar ni publicar.
+- Se añadieron 12 fichas de fuentes a `fuentes.json`. La edición bíblica consultada identifica Copyright © Libreria Editrice Vaticana; derechos de reproducción pendientes. No integrar ni publicar.
 - Propuesta: `docs/auditoria-lecturas/PROPUESTA-EDITORIAL-SAN-JUAN-BAUTISTA.md`. Análisis: `docs/auditoria-lecturas/ANALISIS-INTEGRAL-SAN-JUAN-BAUTISTA.md`.
 - Avance al cierre: preparación estructural 63/1.071 (5,88%); propuestas aprobadas editorialmente 54/1.071 (5,04%; San José, San Antonio, San Agustín, San Benito, San Francisco y San Ignacio); auditoría completa 0/1.071 (0,00%); novenas completamente cerradas 0/119 (0,00%). San Juan Bautista: propuesta 9/9, aprobación 0/9, derechos pendientes 9/9, integración 0/9.
 - Siguiente paso: presentar propuesta integral y esperar aprobación global. No iniciar la octava novena hasta recibirla.
