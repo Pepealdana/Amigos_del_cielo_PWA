@@ -49,7 +49,7 @@ Se aplica la estructura común: lectura y reflexión, pregunta para meditar, int
 
 ### Día 3. Humildad — Reconocer los dones sin buscar superioridad
 
-**Lectura:** «Cuanto mas grande fueres, humíllate en todas las cosas»
+**Lectura:** «Cuanto fueres mas grande, tanto mas debes humillarte en todas las cosas»
 
 **Fuente:** Ben Sirá, *Libro del Eclesiástico*, Eclo 3,20.  
 **Consulta:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/SIR/3/
