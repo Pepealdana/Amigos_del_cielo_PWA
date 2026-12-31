@@ -51,10 +51,10 @@ Se aplica la estructura común: lectura y reflexión, pregunta para meditar, int
 
 **Lectura:** «haced esto en memoria mia»
 
-**Fuente:** San Óscar Arnulfo Romero, *Homilía «La paz»*, 3 de julio de 1977, reflexión sobre la paz de Cristo.  
+**Fuente:** San Pablo apóstol, *Primera carta a los Corintios*, 1 Cor 11,24.  
 **Consulta:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/1CO/11/
 
-**Lectura y reflexión del día:** En esta homilía Romero distingue la paz cristiana del simple silencio de las armas: la paz requiere justicia y reconciliación. La Eucaristía no puede separarse de esa tarea; recibir a Cristo impulsa a construir comunión y a rechazar la violencia.
+**Lectura y reflexión del día:** Pablo transmite las palabras de Jesús en la institución de la Eucaristía. La comunión con Cristo impulsa a vivir la entrega y la reconciliación; recibir a Jesús en el sacramento compromete a construir comunión y a rechazar la violencia.
 
 **Para meditar:** ¿Cómo puedo vivir la Eucaristía como entrega y compromiso de paz?
 
@@ -68,7 +68,7 @@ Se aplica la estructura común: lectura y reflexión, pregunta para meditar, int
 
 **Lectura:** «Los derechos del hombre le interesan a la Iglesia»
 
-**Fuente:** San Óscar Arnulfo Romero, *Homilía «La misión de la Iglesia»*, 8 de mayo de 1977, reflexión sobre quienes sufren.  
+**Fuente:** San Óscar Arnulfo Romero, *Homilía «La misión de la Iglesia»*, 8 de mayo de 1977, párrafo sobre el diálogo y la disposición a corregir errores.  
 **Consulta:** https://www.romerotrust.org.uk/wp-content/uploads/1977-05-08-La-mision-de-la-Iglesia.pdf
 
 **Lectura y reflexión del día:** Romero sostuvo que la Iglesia no puede desentenderse de quienes sufren, son silenciados o ven amenazada su vida. Esta enseñanza no autoriza partidismos: reclama una defensa coherente de la dignidad de toda persona y una atención pastoral sin exclusiones.
@@ -85,7 +85,7 @@ Se aplica la estructura común: lectura y reflexión, pregunta para meditar, int
 
 **Lectura:** «dispuesto a corregir mis errores»
 
-**Fuente:** San Óscar Arnulfo Romero, *Homilía «La misión de la Iglesia»*, 8 de mayo de 1977, sección sobre la misión eclesial y los derechos fundamentales.  
+**Fuente:** San Óscar Arnulfo Romero, *Homilía «La misión de la Iglesia»*, 8 de mayo de 1977, párrafo sobre el diálogo y la disposición a corregir errores.  
 **Consulta:** https://www.romerotrust.org.uk/wp-content/uploads/1977-05-08-La-mision-de-la-Iglesia.pdf
 
 **Lectura y reflexión del día:** Romero afirmó que la Iglesia tiene una responsabilidad moral cuando están en juego los derechos fundamentales y la vida humana. La verdad cristiana requiere datos comprobables, prudencia y coherencia; no permite calumniar ni utilizar el sufrimiento para obtener ventajas.
