@@ -4459,6 +4459,19 @@
       "accessed": "2026-12-31",
       "rights_status": "cita_por_evaluar",
       "note": "Documento oficial que menciona a Mariana y su fraternidad en el servicio; derechos de reproducción pendientes."
+    },
+    {
+      "id": "libro-pueblo-de-dios-vatican-1990",
+      "title": "El libro del Pueblo de Dios — La Biblia (traducción argentina, 1990)",
+      "author": "Armando J. Levoratti y Alfredo B. Trusso; con colaboradores",
+      "organization": "Edición digital consultada en Vatican.va; el crédito del sitio atribuye copyright a Libreria Editrice Vaticana (2007). La edición impresa identifica derechos del texto bíblico de Fundación Palabra de Vida y Editorial Verbo Divino.",
+      "url": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+      "type": "biblical-catholic-translation",
+      "location": "Biblia completa; 73 libros del canon católico",
+      "accessed": "2026-12-31",
+      "copyright_notice": "Vatican.va identifica Copyright © Libreria Editrice Vaticana (2007) para la transcripción electrónica. La edición impresa de la traducción identifica © Fundación Palabra de Vida y Editorial Verbo Divino; un ejemplar consultado prohíbe la reproducción total o parcial sin autorización expresa. No asumir que el alojamiento en Vatican.va concede licencia para reproducir en la PWA.",
+      "rights_status": "cita_por_evaluar",
+      "note": "Traducción argentina de 1990, elegida como referencia editorial por su lenguaje contemporáneo y su canon católico. Usar para cotejo textual y referencia; cualquier fragmento destinado a la PWA permanece pendiente de autorización o evaluación jurídica documentada."
     }
   ]
 }
