@@ -9,16 +9,16 @@
 
 La Santa Sede confirma que Pedro fue laico terciario franciscano y fundador de la familia betlemita; sus obras de caridad incluyeron la atención a enfermos, huérfanos, pobres, personas sin hogar y jóvenes sin instrucción. La propia fuente oficial menciona que escribió un reglamento y que existen escritos espirituales, pero esta propuesta no atribuye frases a esos escritos sin edición y localización verificables. Se prioriza la Escritura católica de dominio público y la homilía de canonización de Juan Pablo II.
 
-Se aplica la estructura común: lectura y reflexión, pregunta para meditar, intención, compromiso y oración. Las citas bíblicas proceden de Félix Torres Amat, edición Barcelona 1883–1884, transcripción Emendatio CC0-1.0. Las citas de Romero y de documentos pontificios se mantienen breves y con fecha, autor y localización.
+Se aplica la estructura común: lectura y reflexión, pregunta para meditar, intención, compromiso y oración. Las lecturas bíblicas se migraron a paráfrasis editoriales originales basadas en El libro del Pueblo de Dios, La Biblia (traducción argentina; ficha digital Vatican.va, edición 1990). Las lecturas se presentan como paráfrasis editoriales originales, no como citas textuales. Los derechos de la traducción permanecen sujetos a evaluación.0. Las citas de Romero y de documentos pontificios se mantienen breves y con fecha, autor y localización.
 
 ## Propuesta de las nueve jornadas
 
 ### Día 1. La caridad — Reconocer a Cristo en quien necesita ayuda
 
-**Lectura:** «Estando desnudo, me cubristeis: enfermo, y me visitasteis»
+**Lectura:** *Paráfrasis editorial original (no cita textual):* Jesús se identifica con quienes están necesitados: recuerda al desnudo que fue vestido y al enfermo que recibió una visita.
 
-**Fuente:** Jesucristo, *Evangelio según san Mateo*, Mt 25,36.  
-**Consulta:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/MAT/25/
+**Fuente:** Jesucristo, *Evangelio según san Mateo*, Mt 25,36. Traducción de referencia: *El libro del Pueblo de Dios* (Argentina, 1990).
+**Consulta:** https://www.vatican.va/archive/ESL0506/_PUZ.HTM
 
 **Lectura y reflexión del día:** En el juicio de las naciones, Jesús identifica el servicio al hambriento, al enfermo y al forastero con el servicio que se le presta a Él. La caridad del Hermano Pedro se comprende desde esta enseñanza: no es filantropía para obtener prestigio, sino reconocimiento de la dignidad de quien necesita ayuda.
 
@@ -32,10 +32,10 @@ Se aplica la estructura común: lectura y reflexión, pregunta para meditar, int
 
 ### Día 2. La humildad — Servir sin colocarse en el centro
 
-**Lectura:** «El que hace obras de misericordia, hágalas con apacibilidad y alegría»
+**Lectura:** *Paráfrasis editorial original (no cita textual):* Quien realiza obras de misericordia está llamado a hacerlo con alegría y generosidad.
 
-**Fuente:** San Pablo apóstol, *Carta a los Romanos*, Rom 12,8.  
-**Consulta:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/1TH/5/
+**Fuente:** San Pablo apóstol, *Carta a los Romanos*, Rom 12,8. Traducción de referencia: *El libro del Pueblo de Dios* (Argentina, 1990).
+**Consulta:** https://www.vatican.va/archive/ESL0506/_PXV.HTM
 
 **Lectura y reflexión del día:** Pablo presenta la misericordia como un servicio que debe realizarse con sencillez y alegría. La humildad no consiste en despreciarse ni en aceptar abusos, sino en no convertir la ayuda en dominio, superioridad o búsqueda de aplausos.
 
@@ -49,10 +49,10 @@ Se aplica la estructura común: lectura y reflexión, pregunta para meditar, int
 
 ### Día 3. La misericordia — Convertir la compasión en acciones
 
-**Lectura:** «Movióse á compasión»
+**Lectura:** *Paráfrasis editorial original (no cita textual):* El samaritano vio al hombre herido y se conmovió; su compasión lo llevó a acercarse y cuidarlo.
 
-**Fuente:** Narrador del Evangelio según san Lucas, *Evangelio según san Lucas*, Lc 10,33.  
-**Consulta:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/LUK/10/
+**Fuente:** Narrador del Evangelio según san Lucas, *Evangelio según san Lucas*, Lc 10,33. Traducción de referencia: *El libro del Pueblo de Dios* (Argentina, 1990).
+**Consulta:** https://www.vatican.va/archive/ESL0506/_PVS.HTM
 
 **Lectura y reflexión del día:** El samaritano no se limita a sentir lástima: se acerca, atiende las heridas y organiza la ayuda. La parábola ilumina el servicio del Hermano Pedro y recuerda que la misericordia necesita acciones prudentes, no solo sentimientos.
 
@@ -66,10 +66,10 @@ Se aplica la estructura común: lectura y reflexión, pregunta para meditar, int
 
 ### Día 4. El servicio a los pobres — Poner los dones al servicio de los más vulnerables
 
-**Lectura:** «Atendiendo cada cual no solamente al bien de sí mismo, sino á lo que redunda en bien del prójimo»
+**Lectura:** *Paráfrasis editorial original (no cita textual):* No busques solamente tu propio interés: considera también el bien y las necesidades de los demás.
 
-**Fuente:** San Pablo apóstol, *Carta a los Filipenses*, Flp 2,4.  
-**Consulta:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/PHP/2/
+**Fuente:** San Pablo apóstol, *Carta a los Filipenses*, Flp 2,4. Traducción de referencia: *El libro del Pueblo de Dios* (Argentina, 1990).
+**Consulta:** https://www.vatican.va/archive/ESL0506/_PZ6.HTM
 
 **Lectura y reflexión del día:** Pablo invita a superar el egoísmo y a mirar también por el bien de los demás. La atención a los pobres no debe reducirse a dar cosas: requiere escuchar, reconocer derechos, colaborar con iniciativas responsables y evitar que la ayuda humille o cree dependencia.
 
@@ -83,10 +83,10 @@ Se aplica la estructura común: lectura y reflexión, pregunta para meditar, int
 
 ### Día 5. La oración — Encontrar en Dios la fuerza para servir
 
-**Lectura:** «Orad sin intermision»
+**Lectura:** *Paráfrasis editorial original (no cita textual):* Mantén una relación constante con Dios mediante la oración.
 
-**Fuente:** San Pablo apóstol, *Primera carta a los Tesalonicenses*, 1 Tes 5,17.  
-**Consulta:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/1TH/5/
+**Fuente:** San Pablo apóstol, *Primera carta a los Tesalonicenses*, 1 Tes 5,17. Traducción de referencia: *El libro del Pueblo de Dios* (Argentina, 1990).
+**Consulta:** https://www.vatican.va/archive/ESL0506/_PZH.HTM
 
 **Lectura y reflexión del día:** La oración sostiene la vida cristiana y ayuda a discernir cómo servir. En la homilía de canonización, Juan Pablo II destacó la profunda vida de oración del Hermano Pedro y recordó que su contemplación de Belén y de la Cruz alimentó su misericordia. La oración no sustituye la acción ni la responsabilidad.
 
@@ -100,10 +100,10 @@ Se aplica la estructura común: lectura y reflexión, pregunta para meditar, int
 
 ### Día 6. La atención a los enfermos — Acompañar la fragilidad con dignidad
 
-**Lectura:** «Honra al médico; porque le necesitas»
+**Lectura:** *Paráfrasis editorial original (no cita textual):* Reconoce y honra al médico por su servicio, pues también él ha sido creado por el Señor.
 
-**Fuente:** Ben Sirá, *Libro del Eclesiástico*, Eclo 38,1.  
-**Consulta:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/SIR/38/
+**Fuente:** Ben Sirá, *Libro del Eclesiástico*, Eclo 38,1. Traducción de referencia: *El libro del Pueblo de Dios* (Argentina, 1990).
+**Consulta:** https://www.vatican.va/archive/ESL0506/_PTO.HTM
 
 **Lectura y reflexión del día:** El libro sapiencial reconoce el valor del médico y de la medicina. La memoria del Hermano Pedro incluye su servicio a enfermos y convalecientes. La atención espiritual acompaña, pero no reemplaza el diagnóstico, el tratamiento ni el trabajo de los profesionales de la salud.
 
@@ -117,10 +117,10 @@ Se aplica la estructura común: lectura y reflexión, pregunta para meditar, int
 
 ### Día 7. La educación y la infancia — Proteger y acompañar a los más pequeños
 
-**Lectura:** «Ejercitad la hospitalidad los unos con los otros sin murmuraciones»
+**Lectura:** *Paráfrasis editorial original (no cita textual):* Practiquen la hospitalidad unos con otros y háganlo sin quejas ni reproches.
 
-**Fuente:** Jesucristo, *Evangelio según san Mateo*, 1 Pe 4,9.  
-**Consulta:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/MAT/18/
+**Fuente:** San Pedro apóstol, *Primera carta de Pedro*, 1 Pe 4,9. Traducción de referencia: *El libro del Pueblo de Dios* (Argentina, 1990).
+**Consulta:** https://www.vatican.va/archive/ESL0506/_INDEX.HTM
 
 **Lectura y reflexión del día:** Jesús pone en el centro a los pequeños y enseña a recibirlos con dignidad. La labor educativa y de acogida impulsada por el Hermano Pedro recuerda que proteger a niños y jóvenes exige cuidado, formación y entornos seguros; no basta con buenas intenciones.
 
@@ -134,10 +134,10 @@ Se aplica la estructura común: lectura y reflexión, pregunta para meditar, int
 
 ### Día 8. La perseverancia — Continuar haciendo el bien aunque el camino sea difícil
 
-**Lectura:** «No nos cansemos pues de hacer bien»
+**Lectura:** *Paráfrasis editorial original (no cita textual):* No te canses de hacer el bien: si perseveras sin desfallecer, llegará el tiempo de recoger sus frutos.
 
-**Fuente:** San Pablo apóstol, *Carta a los Gálatas*, Gál 6,9.  
-**Consulta:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/GAL/6/
+**Fuente:** San Pablo apóstol, *Carta a los Gálatas*, Gál 6,9. Traducción de referencia: *El libro del Pueblo de Dios* (Argentina, 1990).
+**Consulta:** https://www.vatican.va/archive/ESL0506/_PYY.HTM
 
 **Lectura y reflexión del día:** Pablo anima a perseverar en el bien, sin convertir la constancia en exigencia de agotamiento. El servicio necesita colaboración, descanso y límites sanos. La obra del Hermano Pedro continuó en una comunidad que compartió responsabilidades, no en el esfuerzo aislado de una sola persona.
 
@@ -151,10 +151,10 @@ Se aplica la estructura común: lectura y reflexión, pregunta para meditar, int
 
 ### Día 9. Una vida hecha caridad — Hacer de la fe un servicio cotidiano
 
-**Lectura:** «Comunique cada cual al prójimo la gracia ó don, segun que la recibió»
+**Lectura:** *Paráfrasis editorial original (no cita textual):* Cada persona ha recibido un don; póngalo al servicio de los demás como buen administrador de la gracia de Dios.
 
-**Fuente:** San Pedro apóstol, *Primera carta de Pedro*, 1 Pe 4,10.  
-**Consulta:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/1PE/4/
+**Fuente:** San Pedro apóstol, *Primera carta de Pedro*, 1 Pe 4,10. Traducción de referencia: *El libro del Pueblo de Dios* (Argentina, 1990).
+**Consulta:** https://www.vatican.va/archive/ESL0506/_INDEX.HTM
 
 **Lectura y reflexión del día:** Pedro exhorta a compartir con el prójimo el don recibido, como buenos administradores de la gracia de Dios. La caridad se expresa también al ofrecer capacidades y recursos para el bien común. La homilía de canonización presentó al Hermano Pedro como ejemplo de misericordia humilde y de servicio a los más pobres. Su testimonio invita a convertir la fe en una práctica cotidiana, no en una búsqueda de reconocimiento.
 
@@ -167,9 +167,13 @@ Se aplica la estructura común: lectura y reflexión, pregunta para meditar, int
 **Oración del día:** San Pedro de San José de Betancur, presenta nuestras intenciones ante el Señor y enséñanos a vivir una fe que se haga caridad.
 
 
+## Migración bíblica — 31-12-2026
+
+Las nueve referencias de esta novena se revisaron frente a *El libro del Pueblo de Dios* (traducción argentina, 1990). Las formulaciones literales de Torres Amat fueron sustituidas por paráfrasis editoriales originales. Las referencias se mantienen salvo ajustes de numeración para concordar con la edición de referencia. La aprobación editorial previa se conserva; los derechos continúan en evaluación y no se autoriza la integración en la PWA.
+
 ## Derechos y reutilización
 
-- Las citas bíblicas de Torres Amat 1883–1884 son de dominio público; la transcripción de Emendatio declara licencia CC0-1.0. Conservar referencia de edición y atribución.
+- Las lecturas bíblicas se migraron a paráfrasis editoriales originales basadas en El libro del Pueblo de Dios, La Biblia (traducción argentina; ficha digital Vatican.va, edición 1990). Las lecturas se presentan como paráfrasis editoriales originales, no como citas textuales. Los derechos de la traducción permanecen sujetos a evaluación.0. Conservar referencia de edición y atribución.
 - Las homilías de Romero se encuentran en transcripciones de un archivo especializado. El acceso abierto no equivale a permiso de reproducción; confirmar derechos de la edición/transcripción.
 - Los documentos pontificios oficiales se citan mediante fragmentos breves; verificar condiciones de reproducción antes de publicarlos.
 - La licencia MIT del código de la PWA no cubre textos editoriales ni traducciones contemporáneas.
