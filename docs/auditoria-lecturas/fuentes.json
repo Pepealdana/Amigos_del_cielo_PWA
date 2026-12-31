@@ -3196,6 +3196,95 @@
       "accessed": "2026-12-31",
       "rights_status": "cita_por_evaluar",
       "note": "Confirma procedencia bávara, matrimonio con Enrique el Barbudo, muerte del hijo en Legnica en 1241, viudez, Trzebnica, muerte en 1243 y canonización en 1267. Uso por paráfrasis."
+    },
+    {
+      "id": "faustina-biblia-lpd-mt11",
+      "title": "El libro del Pueblo de Dios — Mateo 11",
+      "author": "Varios autores bíblicos",
+      "organization": "Santa Sede; archivo de El libro del Pueblo de Dios",
+      "url": "https://www.vatican.va/archive/ESL0506/_PUL.HTM",
+      "type": "biblical-catholic-translation",
+      "location": "Mt 11,28",
+      "edition": "El libro del Pueblo de Dios (1990), traducción argentina",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Cita católica cotejada literalmente. Traducción moderna protegida; permiso/licencia para reproducción en la PWA pendiente."
+    },
+    {
+      "id": "faustina-biblia-lpd-hch3",
+      "title": "El libro del Pueblo de Dios — Hechos 3",
+      "author": "Varios autores bíblicos",
+      "organization": "Santa Sede; archivo de El libro del Pueblo de Dios",
+      "url": "https://www.vatican.va/archive/ESL0506/_PWU.HTM",
+      "type": "biblical-catholic-translation",
+      "location": "Hch 3,19",
+      "edition": "El libro del Pueblo de Dios (1990), traducción argentina",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Cita católica cotejada literalmente. Traducción moderna protegida; permiso/licencia para reproducción en la PWA pendiente."
+    },
+    {
+      "id": "faustina-biblia-lpd-1pe5",
+      "title": "El libro del Pueblo de Dios — 1 Pedro 5",
+      "author": "Varios autores bíblicos",
+      "organization": "Santa Sede; archivo de El libro del Pueblo de Dios",
+      "url": "https://www.vatican.va/archive/ESL0506/_P10L.HTM",
+      "type": "biblical-catholic-translation",
+      "location": "1 Pe 5,7",
+      "edition": "El libro del Pueblo de Dios (1990), traducción argentina",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Cita católica cotejada literalmente. Traducción moderna protegida; permiso/licencia para reproducción en la PWA pendiente."
+    },
+    {
+      "id": "faustina-biblia-lpd-mt9",
+      "title": "El libro del Pueblo de Dios — Mateo 9",
+      "author": "Varios autores bíblicos",
+      "organization": "Santa Sede; archivo de El libro del Pueblo de Dios",
+      "url": "https://www.vatican.va/archive/ESL0506/_PUJ.HTM",
+      "type": "biblical-catholic-translation",
+      "location": "Mt 9,13",
+      "edition": "El libro del Pueblo de Dios (1990), traducción argentina",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Cita católica cotejada literalmente. Traducción moderna protegida; permiso/licencia para reproducción en la PWA pendiente."
+    },
+    {
+      "id": "faustina-biblia-lpd-rom8",
+      "title": "El libro del Pueblo de Dios — Romanos 8",
+      "author": "Varios autores bíblicos",
+      "organization": "Santa Sede; archivo de El libro del Pueblo de Dios",
+      "url": "https://www.vatican.va/archive/ESL0506/_PXR.HTM",
+      "type": "biblical-catholic-translation",
+      "location": "Rom 8,38-39",
+      "edition": "El libro del Pueblo de Dios (1990), traducción argentina",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Cita católica cotejada literalmente. Traducción moderna protegida; permiso/licencia para reproducción en la PWA pendiente."
+    },
+    {
+      "id": "faustina-vatican-biografia-diario",
+      "title": "María Faustina Kowalska 1905–1938",
+      "author": "Santa Sede",
+      "organization": "Congregación para las Causas de los Santos",
+      "url": "https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_20000430_faustina_sp.html",
+      "type": "official-biography-and-diary-excerpts",
+      "location": "Diario 1242, 1107, 1588 y 1693; biografía y misión",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "La biografía oficial reproduce y localiza cuatro fragmentos del Diario. Se distingue lo escrito por Faustina en primera persona de las palabras que ella atribuye a Jesús. Se limita la cita literal a 18 palabras en total de esta página."
+    },
+    {
+      "id": "faustina-jp2-canonizacion-2000",
+      "title": "Homilía de la canonización de sor Faustina Kowalska",
+      "author": "San Juan Pablo II",
+      "organization": "Santa Sede",
+      "url": "https://www.vatican.va/content/john-paul-ii/es/homilies/2000/documents/hf_jp-ii_hom_20000430_faustina.html",
+      "type": "official-canonization-homily",
+      "location": "30 de abril de 2000",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Contexto magisterial de la canonización y del mensaje de la misericordia. Uso por paráfrasis; no se confunde la revelación privada con la Revelación pública."
     }
   ]
 }
