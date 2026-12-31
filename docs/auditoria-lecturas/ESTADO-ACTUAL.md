@@ -1,3 +1,13 @@
+### 2026-12-31 — Santa Faustina Kowalska completada
+
+- Santa Faustina Kowalska (n.º 26): 9/9 jornadas completadas y registradas. Se priorizaron fragmentos breves del Diario 1242, 1107, 1588 y 1693, con atribución diferenciada entre palabras de Faustina y palabras que ella atribuye a Jesús en experiencias privadas. Se reemplazaron las cinco citas bíblicas de la propuesta histórica por LPD 1990: Mt 11,28; Hch 3,19; 1 Pe 5,7; Mt 9,13; Rom 8,38-39. No se copió la novena a la Divina Misericordia, que sigue excluida.
+- Derechos: 9/9 `cita_por_evaluar`; integración 0/9. Se registró la aprobación editorial por autorización general. JSON sin cambios.
+- Riesgo doctrinal documentado: las experiencias del Diario son revelaciones privadas, no una nueva Revelación pública ni obligación de fe equivalente a la Escritura. No se idealiza la enfermedad ni se rechaza la atención médica.
+- Conteos recalculados: aprobación editorial 234/1.071 (21,85%; 26/119 novenas); verificación documental 233/1.071 (21,75%); jornadas con propuesta/documentación 234/1.071 (21,85%); derechos pendientes 234; integración pendiente 234.
+- Inventario de fuentes: 263 registros.
+- Siguiente novena en el catálogo: **Santa Filomena** (n.º 27), `data/santa-filomena.json`. Antes de aceptar relatos hagiográficos se verificará el estatus histórico del culto y se separarán hechos documentados, tradición devocional y revelaciones privadas.
+- PR #246 permanece abierto, Draft y sin fusionar. Rama `audit/lecturas-diarias-matriz-base` con 272 commits ahead y 0 behind de `main`.
+
 ### 2026-12-31 — Santa Catalina de Siena y Santa Eduviges completadas
 
 - Santa Catalina de Siena (n.º 24): 9/9 jornadas completadas con cotejo directo de la edición castellana de 1797 del `Diálogo`. Se corrigieron localizaciones y, sobre todo, la atribución de voces: se distingue la narración de Catalina, su oración y las intervenciones del Padre Eterno como personaje dialogal. Se registraron nueve jornadas aprobadas por autorización general; derechos 9/9 `cita_por_evaluar`; integración 0/9. Se añadieron cuatro fuentes al inventario. JSON sin cambios.
