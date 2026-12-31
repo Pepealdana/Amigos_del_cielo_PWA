@@ -86,7 +86,7 @@ Por quienes buscan discernir su vocación, por los matrimonios y por quienes tie
 San José, ayúdame a reconocer la misión que Dios pone ante mí. Enséñame a estar disponible para servir, a no evadir mis responsabilidades y a vivir con generosidad los compromisos que contribuyen al bien de los demás. Amén.
 
 **Acción**  
-Anota una responsabilidad pendiente y define el primer paso concreto, con fecha, para asumirla.
+Define una fecha y una primera acción concreta para cumplir una responsabilidad que asumiste.
 
 **Nota de pertinencia**  
 Mateo 1,21 contiene la instrucción dirigida a José sobre el nombre del niño. La selección destaca su misión paterna, sin confundirla con la respuesta obediente del día siguiente.
@@ -134,7 +134,7 @@ Mateo relata que José recibió a María en su casa después del mensaje del án
 Acoger significa hacer espacio a otra persona y reconocer su dignidad. No basta con permitir que alguien esté cerca: es necesario tratarlo con respeto, escuchar sus necesidades y asumir de manera responsable el cuidado que corresponda. La acogida cristiana no debe convertirse en control ni en paternalismo.
 
 **Reflexión**  
-Acoger no significa resolver la vida de otra persona ni decidir por ella. Significa reconocer su dignidad, escuchar con atención y ofrecer una ayuda que respete su libertad. José recibió a María y asumió con responsabilidad el lugar que le correspondía en su familia.
+Acoger es reconocer la dignidad del otro y permitirle acercarse sin exigirle que oculte sus dificultades. La acogida cristiana escucha, respeta la libertad y ofrece ayuda concreta. José recibió a María y asumió con responsabilidad la misión familiar que se le confió.
 
 **Pregunta de oración**  
 ¿A quién puedo ofrecer hoy una escucha sincera, un lugar seguro o una ayuda concreta?
@@ -146,7 +146,7 @@ Por las familias que reciben nuevos miembros, por quienes acogen a niños y pers
 San José, enséñame a hacer espacio a los demás con respeto y responsabilidad. Ayúdame a reconocer las necesidades de quienes viven cerca de mí y a ofrecer una presencia que acompañe sin juzgar ni imponer. Amén.
 
 **Acción**  
-Acoge hoy a alguien con un gesto concreto y respetuoso: ofrece un espacio, una orientación o un apoyo que la persona pueda aceptar libremente.
+Hoy recibe a una persona sin apresurarte a aconsejarla: escucha primero y pregunta qué tipo de apoyo necesita.
 
 **Nota de pertinencia**  
 Lucas 2,16 es una escena de la Sagrada Familia encontrada por los pastores. No se afirma que José haya pronunciado palabras ni que el versículo describa una acción suya de recibirlos. La recepción de María se fundamenta narrativamente en Mateo 1,24; el pasaje de Lucas aporta el contexto familiar.
@@ -176,7 +176,7 @@ Por los niños en situación de peligro, las familias desplazadas, los migrantes
 San José, custodio de Jesús y de María, acompaña a quienes viven situaciones de peligro y desplazamiento. Enséñame a proteger la vida, a reconocer los riesgos y a actuar con responsabilidad en favor de quienes necesitan ayuda. Amén.
 
 **Acción**  
-Si conoces a alguien que atraviesa un riesgo, comunícate con esa persona y ayúdale a identificar una red de apoyo segura.
+Revisa si alguien de tu entorno enfrenta un riesgo y, si es así, activa un apoyo adecuado sin ponerte ni ponerlo en mayor peligro.
 
 **Nota de pertinencia**  
 Mateo 2,14 narra la acción de José ante una amenaza explícita. Es una cita directa y distinta de la obediencia inicial del capítulo 1.
@@ -224,10 +224,10 @@ En Nazaret, quienes conocían a Jesús se referían a él como el hijo del carpi
 El trabajo puede ser una forma de responsabilidad, servicio y colaboración con el bien común. Su dignidad no depende únicamente del prestigio, del salario o del reconocimiento. San José invita a realizar con honestidad las tareas que sostienen la vida propia y la de los demás.
 
 **Reflexión**  
-El oficio de José no aparece descrito en escenas detalladas, pero el Evangelio conserva una referencia que lo vincula al trabajo artesanal. La dignidad del trabajo no depende del prestigio: se expresa en la honestidad, el cuidado de lo realizado y el respeto por quienes reciben sus frutos.
+El Evangelio conserva una referencia sencilla al oficio de José, pero no describe su taller ni sus jornadas. Esa sobriedad invita a valorar el trabajo sin idealizarlo: su dignidad se expresa en la honestidad, la competencia y el respeto por quienes dependen de lo que hacemos.
 
 **Pregunta de oración**  
-¿Qué aspecto de mi oficio necesita más cuidado para que mi trabajo beneficie realmente a otros?
+¿De qué manera puedo ofrecer un trabajo bien hecho como servicio a quienes dependen de él?
 
 **Intención del día**  
 Por quienes buscan empleo, por los trabajadores, por quienes sostienen económicamente a sus familias y por quienes padecen condiciones laborales injustas.
@@ -236,7 +236,7 @@ Por quienes buscan empleo, por los trabajadores, por quienes sostienen económic
 San José trabajador, enséñame a realizar mis tareas con honestidad, paciencia y responsabilidad. Acompaña a quienes buscan empleo y a quienes sufren dificultades laborales. Que nuestro esfuerzo contribuya al bien de nuestras familias y de la sociedad. Amén.
 
 **Acción**  
-Revisa una tarea habitual y corrige hoy un aspecto concreto de su calidad, puntualidad u honestidad.
+Antes de terminar tu jornada, revisa un resultado de tu trabajo y corrige un detalle que pueda afectar a otra persona.
 
 **Nota de pertinencia**  
 Mateo 13,55 recoge la identificación de Jesús como hijo del carpintero. La catequesis de Francisco y *Redemptoris custos*, apartado 22, contextualizan el oficio; no se atribuyen al Evangelio detalles que no contiene.
@@ -266,7 +266,7 @@ Por quienes atraviesan momentos de incertidumbre y deben tomar decisiones difíc
 San José, acompáñame cuando no vea con claridad el camino. Enséñame a no confundir la prudencia con el miedo ni la confianza con la imprudencia. Ayúdame a buscar la verdad, pedir orientación y decidir con responsabilidad. Amén.
 
 **Acción**  
-Escribe los hechos comprobados de una decisión pendiente, distingue los riesgos reales de tus temores y consulta a una persona prudente.
+Haz una lista breve de los hechos, las opciones y los riesgos de una decisión pendiente; luego ora y pide consejo.
 
 **Nota de pertinencia**  
 Mateo 2,22-23 narra una decisión prudente de José después del regreso de Egipto. Esta jornada reemplaza el antiguo enfoque de «guardar y meditar en el corazón», que se apoyaba en una acción atribuida por Lucas a María.
