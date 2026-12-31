@@ -35,7 +35,7 @@ Se priorizan los documentos pontificios oficiales de Pío XII y Juan Pablo II qu
 
 - **Referencia:** Eclo 3,20.
 - **Autor/fuente:** Ben Sirá, Libro del Eclesiástico.
-- **Fragmento:** «Cuanto mas grande fueres, humíllate en todas las cosas»
+- **Fragmento:** «Cuanto fueres mas grande, tanto mas debes humillarte en todas las cosas»
 - **Verificación:** cotejado en la fuente enlazada.
 - **Pertinencia pastoral:** La humildad cristiana no es desprecio de sí, sino verdad ante Dios y respeto por los demás. La memoria de Mariana invita a vivir con sencillez y a reconocer que los dones recibidos se ponen al servicio del bien común.
 - **Observaciones:** La lectura se contextualiza y no se atribuye al santo destinatario.
