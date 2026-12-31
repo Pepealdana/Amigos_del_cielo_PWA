@@ -42,6 +42,26 @@ No contar una fuente candidata, un borrador, una cita sin derechos resueltos ni 
 ## Rechazo inmediato
 Rechazar citas de autor desconocido, frases de redes sociales sin fuente primaria, atribuciones populares no confirmadas, referencias vagas, citas fuera de contexto, textos que no correspondan al tema del día o contenido cuyo uso no tenga una situación de derechos razonablemente resuelta.
 
+
+
+## Auditoría de conjunto de la novena
+
+Antes de aprobar jornadas individuales, revisar la novena completa como unidad:
+
+- [ ] Se leyó el contenido íntegro de los nueve días y se cotejó con la matriz.
+- [ ] Se documentó el hilo conductor y la progresión espiritual de los nueve días.
+- [ ] Cada jornada tiene una función propia y diferenciada.
+- [ ] Se identificaron y resolvieron solapamientos de temas, virtudes, intenciones, reflexiones, acciones y preguntas.
+- [ ] Se investigó el corpus de escritos auténticos del titular; se documentó su existencia o ausencia.
+- [ ] Se diseñó una asignación comparativa de fuentes y citas para los nueve días.
+- [ ] Las citas no se repiten y cada una ilumina un aspecto distinto; se revisó también el conjunto global de la matriz.
+- [ ] Reflexiones, preguntas y acciones forman un itinerario coherente y no nueve piezas aisladas.
+- [ ] La lectura consecutiva de la novena confirma continuidad, variedad, progresión y un cierre adecuado.
+- [ ] Cada cita, sin excepción, tiene su propia verificación documental y de derechos.
+- [ ] Solo después de la revisión integral se aprueban e integran las nueve jornadas.
+
+El análisis panorámico se realiza una vez por novena y reduce búsquedas repetidas. No sustituye la verificación individual de cada fuente ni permite aprobar en bloque una cita no comprobada.
+
 ## Criterio de cierre
 No declarar auditada una novena hasta que sus nueve jornadas estén aprobadas e integradas. No declarar terminada la matriz hasta completar las 1.071 jornadas.
 
