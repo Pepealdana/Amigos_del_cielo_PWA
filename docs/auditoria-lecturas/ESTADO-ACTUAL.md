@@ -1,3 +1,21 @@
+### 2026-12-31 — aprobación editorial de San Antonio y propuesta integral de San Agustín
+
+- El usuario aprobó integralmente la propuesta de San Antonio de Padua. Sus nueve filas de matriz quedaron con `revision_editorial = aprobada_por_usuario`; derechos `cita_por_evaluar`; integración `no_integrada`. No se modificó el JSON de San Antonio.
+- Se confirma que San Agustín de Hipona es la tercera novena del catálogo `santos.json`; archivo `data/san-agustin-de-hipona.json`, SHA original `f0708bcfcae34bb02a700147f08902b72b99cbcd`.
+- Se cotejaron las nueve jornadas del JSON y se completaron sus nueve filas de la matriz con estructura, fuentes, ubicaciones, textos, reflexiones, preguntas, control de repetición y estados.
+- Se investigó el corpus auténtico de Agustín y se seleccionaron cinco pasajes de `Confesiones`, un sermón (`Sermo 340,1`) y un comentario bíblico (`In Epistolam Ioannis ad Parthos`, Tractatus VII,8). Se localizaron en original latino y se prepararon traducciones españolas propias de trabajo.
+- Se cotejaron tres referencias bíblicas en `El libro del Pueblo de Dios` (1990): Proverbios 2,1-6; Romanos 13,13-14; 2 Corintios 4,16-18. No se transcriben los versículos completos; las paráfrasis se identifican como tales.
+- Se usaron las audiencias de Benedicto XVI de enero y febrero de 2008 como fuentes oficiales de contexto biográfico, del corpus y del proceso de conversión. `Lumen gentium` 32 corrobora la cita de Sermo 340,1.
+- Se documentaron advertencias de contexto: «tolle lege» es la interpretación de Agustín de un episodio que narra; la cita sobre Mónica no es una frase de ella y no debe utilizarse para justificar violencia o sometimiento; «dilige et quod vis fac» debe mostrarse con su contexto y no como licencia para actuar por capricho; la interioridad no reduce a Dios a una parte del yo.
+- No se detectaron coincidencias exactas en las búsquedas de código para las nuevas citas y referencias. El control semántico global con las otras 116 novenas sigue pendiente.
+- Derechos: edición/transcripción patrística y traducciones propias pendientes; derechos de la traducción bíblica pendientes. Todas las filas de San Agustín mantienen `estado_derechos = cita_por_evaluar`, `revision_editorial = por_revisar`, `integracion_app = no_integrada`.
+- Propuesta completa: `docs/auditoria-lecturas/PROPUESTA-EDITORIAL-SAN-AGUSTIN-DE-HIPONA.md`. Análisis: `docs/auditoria-lecturas/ANALISIS-INTEGRAL-SAN-AGUSTIN-DE-HIPONA.md`.
+- El JSON `data/san-agustin-de-hipona.json` no se modificó. No se integró contenido ni se ejecutaron pruebas de PWA. No iniciar San Benito hasta aprobación global de San Agustín.
+- PR #246 permanece abierto, en borrador y sin fusionar.
+
+**Avance al cierre:** preparación estructural 27/1.071 (2,52%); propuestas aprobadas editorialmente 18/1.071 (1,68%; San José y San Antonio); auditoría completa 0/1.071 (0,00%); novenas completamente cerradas 0/119 (0,00%). San Agustín: estructura 9/9; propuesta 9/9; aprobación 0/9; derechos pendientes 9/9; integración 0/9.
+
+
 ### 2026-12-31 — aprobación editorial de San Antonio y comienzo de San Agustín
 
 - El usuario aprobó integralmente la propuesta de San Antonio de Padua. Las nueve filas de la matriz pasan a `revision_editorial = aprobada_por_usuario`; mantienen `estado_derechos = cita_por_evaluar` y `integracion_app = no_integrada`.
