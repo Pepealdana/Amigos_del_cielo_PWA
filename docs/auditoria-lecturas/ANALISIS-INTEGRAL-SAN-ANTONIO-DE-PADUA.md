@@ -68,7 +68,11 @@ No reutilizar automáticamente las tres referencias bíblicas listadas en el JSO
 - El portal de la Basílica ofrece consulta de los sermones latinos. Debe usarse para localizar textos auténticos y preparar, si procede, una traducción propia de trabajo, con referencia exacta al sermón y apartado.
 - Las formulaciones halladas en una transcripción española alojada en un sitio secundario no se trasladan a la propuesta mientras no se identifique la edición y su traductor.
 
-## 8. Estado y próximos controles
+## 8. Hallazgo sobre la cita general existente en el JSON
+
+El campo general quote.text del JSON dice «Me agrada que enseñes teología a los frailes» y lo atribuye a San Francisco de Asís, citado por Benedicto XVI en la audiencia del 10 de febrero de 2010. Por tanto, no es una frase escrita por San Antonio ni debe presentarse como tal. La audiencia papal es la fuente de transmisión; la atribución y el contexto deben conservarse si se mantiene. Derechos de la cita y del documento pontificio: pendientes. La frase no se adopta como cita principal de ninguna jornada.
+
+## 9. Estado y próximos controles
 
 - Cotejo estructural de temas, títulos e intenciones: 9/9 completado en la matriz.
 - Lectura integral de los nueve días del JSON: completada.
@@ -81,7 +85,7 @@ No reutilizar automáticamente las tres referencias bíblicas listadas en el JSO
 - Propuesta editorial integral para aprobación: pendiente.
 - JSON de la aplicación: no modificado.
 
-## 9. Referencias consultadas
+## 10. Referencias consultadas
 
 - Basílica Pontificia de San Antonio, «Sermones»: https://www.santantonio.org/es/content/sermones
 - Basílica Pontificia de San Antonio, «La personalidad»: https://www.santantonio.org/es/content/la-personalidad
