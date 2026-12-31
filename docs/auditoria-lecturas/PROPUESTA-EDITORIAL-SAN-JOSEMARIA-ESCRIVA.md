@@ -90,7 +90,7 @@ Se conservan los nueve temas, títulos e intenciones del JSON. La secuencia part
 
 **Lectura:** Es Cristo que pasa, n.º 98 — Es Cristo que pasa.
 
-**Cita:** «Ser cristiano no es título de mera satisfacción personal: tiene nombre de misión».
+**Cita:** «Ser cristiano no es título de mera satisfacción personal: tiene nombre —sustancia— de misión».
 
 **Contexto y pertinencia:** El texto trata explícitamente de la misión de los cristianos en la historia. Se conecta con la experiencia fundacional de Josemaría el 2 de octubre de 1928, sin presentar el carisma particular del Opus Dei como una obligación para todos ni como una nueva doctrina.
 
@@ -138,7 +138,7 @@ Se conservan los nueve temas, títulos e intenciones del JSON. La secuencia part
 
 **Lectura:** Camino, punto 91 — Camino.
 
-**Cita:** «Orar es hablar con Dios».
+**Cita:** «En dos palabras: conocerle y conocerte: “¡tratarse!”».
 
 **Contexto y pertinencia:** El punto 91 define la oración mediante el diálogo con Dios y enumera experiencias concretas de la vida. Corresponde al tema de encontrar a Dios en medio de la jornada.
 
@@ -152,7 +152,7 @@ Se conservan los nueve temas, títulos e intenciones del JSON. La secuencia part
 
 **Compromiso del día:** Haz hoy una pausa breve durante tu jornada para orar conscientemente por una persona que necesite ayuda.
 
-**Advertencia de contexto y derechos:** Cita auténtica de San Josemaría Escrivá, Camino, punto 91. Se conserva la frase breve; el contexto inmediato explica la oración como diálogo personal con Dios, no como fórmula automática. La web escriva.org identifica a Fundación Studium como titular y declara reservados los derechos de propiedad intelectual; sus condiciones dicen que puede considerarse tácitamente permitido citar fragmentos de estos escritos si el uso no es comercial y se menciona explícitamente la fuente. No obstante, queda pendiente confirmar la compatibilidad de esa autorización con la licencia CC BY-NC-SA 4.0 del proyecto, el alcance de la cita y la distribución en la PWA. No se declara permiso definitivo ni dominio público.
+**Advertencia de contexto y derechos:** Cita auténtica de San Josemaría Escrivá, Camino, punto 91. Se selecciona la respuesta del autor —«En dos palabras: conocerle y conocerte: “¡tratarse!”»—; la expresión inicial «orar es hablar con Dios» aparece como frase que otra persona le escribió, no como formulación propia de San Josemaría. El contexto inmediato explica la oración como diálogo personal con Dios, no como fórmula automática. La web escriva.org identifica a Fundación Studium como titular y declara reservados los derechos de propiedad intelectual; sus condiciones dicen que puede considerarse tácitamente permitido citar fragmentos de estos escritos si el uso no es comercial y se menciona explícitamente la fuente. No obstante, queda pendiente confirmar la compatibilidad de esa autorización con la licencia CC BY-NC-SA 4.0 del proyecto, el alcance de la cita y la distribución en la PWA. No se declara permiso definitivo ni dominio público.
 
 ---
 
