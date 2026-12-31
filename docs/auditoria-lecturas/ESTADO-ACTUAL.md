@@ -19,7 +19,7 @@
 - Se documentó diferencia cronológica: Dicasterio resume fundación en 1523; Juan Pablo II fecha la profesión solemne fundacional el 14-09-1524. Se utiliza esta última con precisión y se informa la discrepancia.
 - Se evita afirmar categóricamente que Cayetano fundó el Monte de Piedad napolitano; la devoción por pan y trabajo se presenta como tradición popular argentina, no como patronazgo universal formal.
 - Comparación semántica global frente a las otras 105 novenas pendiente.
-- Matriz: nueve filas con verificación documental; día 5 con reserva de cotejo primario; revisión editorial `por_revisar`, derechos `cita_por_evaluar`, integración `no_integrada`.
+- Matriz: ocho jornadas con verificación documental; día 5 queda `por_verificar` hasta el cotejo directo de la página impresa 31 de la edición de cartas; revisión editorial `por_revisar`, derechos `cita_por_evaluar`, integración `no_integrada`.
 - Fuentes añadidas al catálogo general: 14; total esperado 162 IDs únicos.
 - Propuesta: `docs/auditoria-lecturas/PROPUESTA-EDITORIAL-SAN-CAYETANO.md`. Análisis: `docs/auditoria-lecturas/ANALISIS-INTEGRAL-SAN-CAYETANO.md`.
 - Avance verificado desde matriz: preparación estructural 117/1.071 (10,92%); aprobación editorial, tras San Carlo, 117/1.071 (10,92%; trece novenas); auditoría completa 0/1.071 (0,00%); novenas completamente cerradas 0/119 (0,00%). San Cayetano: propuesta 9/9, aprobación 0/9, derechos pendientes 9/9, integración 0/9.
