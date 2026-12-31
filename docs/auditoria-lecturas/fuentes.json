@@ -6885,6 +6885,30 @@
       "rights_status": "cita_por_evaluar",
       "copyright_notice": "Contenido institucional moderno; utilizado como fuente de hechos y paráfrasis, no reproducido extensamente.",
       "note": "Fuente secundaria oficial. Los relatos de fenómenos extraordinarios se atribuyen a la tradición biográfica."
+    },
+    {
+      "id": "patrick-confessio-confessio-ie",
+      "title": "Confessio (Liber primus: Confessio)",
+      "author": "Patricius (San Patricio)",
+      "organization": "St Patrick’s Confessio — Royal Irish Academy / University College Cork",
+      "url": "https://confessio.ie/etexts/confessio_latin",
+      "type": "primary-historical-text-digital-edition",
+      "location": "Secciones 1–62; especialmente §§1–2, 4, 14, 16, 34, 42–43, 56, 61–62",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Texto latino de la Confessio atribuido a Patricio, con traducción inglesa paralela en el portal. Las jornadas usan paráfrasis editoriales originales basadas en las secciones indicadas; no se presenta ninguna traducción moderna como texto libre ni se atribuye a Patricio la Lorica posterior."
+    },
+    {
+      "id": "bible-pueblo-dios-vatican-1990",
+      "title": "El libro del Pueblo de Dios — traducción argentina (1990)",
+      "author": "Equipo de traducción de El libro del Pueblo de Dios",
+      "organization": "Vatican.va — archivo bíblico",
+      "url": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+      "type": "catholic-bible-translation",
+      "location": "Mateo 4; Mateo 16; Lucas 22; Juan 21; Hechos 4; Romanos 8 y 10; 1 Corintios 4 y 13; 2 Corintios 4; Gálatas 1 y 3; Filipenses 3; 1 Pedro 1, 4 y 5",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Única edición bíblica autorizada por el usuario para esta auditoría. Las formulaciones de la matriz son paráfrasis originales, no citas literales. La consulta pública no concede por sí sola permiso de reproducción."
     }
   ]
 }
