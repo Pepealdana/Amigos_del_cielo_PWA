@@ -244,3 +244,13 @@ En cada informe de trabajo y en cada actualización de esta bitácora, mostrar p
 - `CONTROL-DE-CALIDAD.md`: lista de aprobación por jornada.
 
 **Regla final:** ninguna conversación, resumen o memoria personal sustituye los archivos y commits de GitHub. El repositorio es el registro persistente del proyecto.
+
+
+## Aprobación editorial con derechos pendientes (regla añadida 2026-12-31)
+
+La aprobación editorial del usuario puede registrarse aunque la evaluación de derechos siga abierta. No confundir los estados:
+- revision_editorial = aprobada_por_usuario: el usuario acepta el contenido editorial propuesto.
+- estado_derechos = cita_por_evaluar o estado pendiente equivalente: el permiso, titularidad o excepción de cita aún no se ha resuelto.
+- integracion_app = no_integrada: no se ha incorporado a la PWA.
+
+Cuando una frase o cita tenga duda de derechos, la matriz y la propuesta deben mostrar una advertencia explícita inmediatamente junto a esa frase, además de registrar el detalle en observaciones. No alterar el contenido aprobado solo para ocultar la incertidumbre. La estrategia de presentación pública (nota junto a cada cita, menú central de fuentes y permisos, o solución mixta) se decidirá de forma transversal al finalizar las 119 novenas. Hasta entonces no declarar permiso, dominio público ni autorización de publicación.
