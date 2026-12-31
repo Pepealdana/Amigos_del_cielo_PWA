@@ -10,7 +10,7 @@ La traducción bíblica de referencia para las novenas es **El libro del Pueblo 
 Fuente oficial de consulta:  
 https://www.vatican.va/archive/ESL0506/_INDEX.HTM
 
-La ficha oficial identifica expresamente la obra como «Traducción argentina», edición 1990. La traducción fue aprobada para uso litúrgico por las conferencias episcopales del Cono Sur y contiene el canon católico completo de 73 libros.
+La ficha oficial identifica expresamente la obra como «Traducción argentina», edición 1990. La traducción fue aprobada por la Conferencia Episcopal Argentina y se utiliza en textos litúrgicos de países del Cono Sur. La transcripción electrónica de Vatican.va está rotulada como edición 1990; la editorial Verbo Divino identifica la primera edición de la traducción en 1981. El índice vaticano presenta los 73 libros del canon católico.
 
 ## Criterios obligatorios
 
@@ -25,9 +25,9 @@ La ficha oficial identifica expresamente la obra como «Traducción argentina»,
 
 La consulta pública en Vatican.va no concede por sí sola permiso para copiar el texto en Amigos del Cielo.
 
-- La ficha de créditos de la transcripción electrónica vaticana identifica «Copyright © Libreria Editrice Vaticana (2007)».
-- La edición impresa identifica derechos del texto bíblico de Fundación Palabra de Vida y Editorial Verbo Divino.
-- Un ejemplar consultado indica que la reproducción total o parcial requiere autorización expresa.
+- El índice oficial de Vatican.va identifica «Copyright © Libreria Editrice Vaticana (2007)» y señala que la fuente de la transcripción electrónica no está disponible; en los detalles de publicación indica que puede imprimirse de la Conferencia Episcopal Argentina.
+- La edición impresa actual identifica los derechos del texto bíblico de Fundación Palabra de Vida y Editorial Verbo Divino.
+- La publicación consultada prohíbe la reproducción total o parcial sin autorización expresa.
 
 Por tanto, **todas las citas literales tomadas de esta traducción deben permanecer en `cita_por_evaluar`** hasta que se documente autorización, licencia o una evaluación jurídica aplicable a cada uso. La brevedad de un fragmento no se considerará automáticamente permiso de reproducción.
 
