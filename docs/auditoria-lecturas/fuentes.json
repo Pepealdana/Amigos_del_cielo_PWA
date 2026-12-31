@@ -126,6 +126,54 @@
       "copyright_notice": "La transcripción electrónica vaticana identifica Copyright © Libreria Editrice Vaticana (2007). Una atribución de uso de la traducción argentina de 1990 por USCCB identifica Copyright © 1990 Libreria Editrice Vaticana. Otras ediciones posteriores identifican también a Fundación Palabra de Vida y Editorial Verbo Divino para el texto bíblico. Confirmar el titular y las condiciones de la versión exacta antes de reproducir.",
       "rights_status": "cita_por_evaluar",
       "note": "Candidata para el cierre del día 9. Es una invitación bíblica general a confiar en Dios, no una frase sobre San José."
+    },
+    {
+      "id": "sermones-san-antonio-obra-autentica",
+      "title": "Sermones dominicales y festivos de San Antonio de Padua",
+      "author": "San Antonio de Padua",
+      "organization": "Basílica Pontificia de San Antonio / Centro Studi Antoniani",
+      "url": "https://www.santantonio.org/es/content/sermones",
+      "type": "primary-authentic-writings",
+      "location": "Colección de Sermones dominicales y festivos; consulta del índice y textos latinos mediante el portal de la Basílica",
+      "accessed": "2026-12-31",
+      "rights_status": "no_determinado",
+      "note": "La Basílica identifica los Sermones como obra literaria y teológica escrita por Antonio para la formación cristiana de sus hermanos. El texto conservado está en latín medieval. Priorizar el original latino y una traducción propia de trabajo; no copiar traducciones modernas sin identificar edición y derechos."
+    },
+    {
+      "id": "sermones-san-antonio-edicion-espanola-itm",
+      "title": "Sermones dominicales y festivos de San Antonio de Padua — edición española",
+      "author": "San Antonio de Padua; traducción y edición de Rafael Sanz Valdivieso OFM, Juan Ortín García y Francisco Martínez Fresneda OFM",
+      "organization": "Editorial Espigas / Instituto Teológico de Murcia OFM",
+      "url": "https://www.itmfranciscano.org/edicion-de-los-sermones-de-san-antonio-de-padua/",
+      "type": "modern-translated-edition",
+      "location": "Edición española de los Sermones dominicales y festivos",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Se confirma que existe una edición española moderna con traductores identificados. Deben verificarse ISBN, año, paginación, titularidad y condiciones de cita antes de extraer texto."
+    },
+    {
+      "id": "benedicto-xvi-audiencia-san-antonio-2010",
+      "title": "Audiencia general del 10 de febrero de 2010: San Antonio de Padua",
+      "author": "Benedicto XVI",
+      "organization": "Santa Sede",
+      "url": "https://www.vatican.va/content/benedict-xvi/es/audiences/2010/documents/hf_ben-xvi_aud_20100210.html",
+      "type": "official-ecclesial-document",
+      "location": "Audiencia general; referencias a Sermones Dominicales et Festivi II, Messaggero, Padua 1979, pp. 29 y 37",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Fuente oficial que reproduce y atribuye a San Antonio breves pasajes de sus Sermones, entre ellos una frase sobre la caridad y la fe. La atribución debe cotejarse con la edición primaria citada. La audiencia pontificia no concede por sí sola licencia para reproducir."
+    },
+    {
+      "id": "sermones-san-antonio-transcripcion-web",
+      "title": "Sermones de San Antonio de Padua — transcripción digital en español",
+      "author": "San Antonio de Padua; traductor no identificado en el archivo consultado",
+      "organization": "Copia alojada en mscperu.org, enlazada a una transcripción de Biblioteca Mística",
+      "url": "https://www.mscperu.org/espirit/santos_y_sabios/Antonio_de_Padua_San/sermones-de-san-antonio-de-padua.pdf",
+      "type": "secondary-digital-transcription",
+      "location": "Prólogo pp. 25–29; sermones y secciones localizados en el índice digital",
+      "accessed": "2026-12-31",
+      "rights_status": "no_determinado",
+      "note": "Sirve como pista para localizar pasajes, no como base para publicar citas. El archivo no identifica claramente traductor, edición ni derechos de la versión española; no usar sus formulaciones hasta cotejarlas con una edición identificada o traducir directamente desde el latín."
     }
   ]
 }
