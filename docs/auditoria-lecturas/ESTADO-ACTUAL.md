@@ -1,3 +1,12 @@
+### 2026-12-31 — aprobación editorial de San Expedito
+
+- El usuario aprobó integralmente las nueve jornadas. Las nueve filas quedan `revision_editorial = aprobada_por_usuario`; se mantienen `estado_derechos = cita_por_evaluar` e `integracion_app = no_integrada`.
+- La propuesta distingue el testimonio martirológico antiguo del desarrollo tardío de la iconografía y la leyenda Hodie/Cras; no atribuye escritos personales ni biografía detallada no demostrada.
+- Preparación estructural: 135/1.071 (12,60%). Propuestas aprobadas editorialmente: 135/1.071 (12,60%; 15 novenas). Auditoría completa: 0/1.071 (0,00%). Novenas completamente cerradas: 0/119 (0,00%).
+- San Expedito: propuesta 9/9, aprobación 9/9, derechos pendientes 9/9, integración 0/9.
+- Siguiente novena según catálogo maestro: San José Gregorio Hernández (`san-jose-gregorio-hernandez`), archivo `data/san-jose-gregorio-hernandez.json`.
+- PR #246 permanece abierto, draft y sin fusionar. No fusionar sin autorización explícita.
+
 ### 2026-12-31 — propuesta integral de San Expedito preparada
 
 - San Expedito es la novena n.º 15 del catálogo maestro, después de San Cayetano. Archivo `data/san-expedito.json`; SHA cotejado `9e238e83ad09700a9ffc8065ff5fac00a903700c`; JSON sin modificar.
