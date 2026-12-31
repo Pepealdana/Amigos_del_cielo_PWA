@@ -1,3 +1,12 @@
+### 2026-12-31 — aprobación editorial de Santa Rita de Casia y avance a Santa Rosa de Lima
+
+- Aprobación editorial global de Santa Rita de Casia recibida: 9/9 jornadas con `revision_editorial = aprobada_por_usuario`.
+- Se mantienen los nueve registros con `estado_derechos = cita_por_evaluar` y `integracion_app = no_integrada`. La aprobación editorial no equivale a autorización de reproducción ni a autorización de integración.
+- El JSON `data/santa-rita-de-casia.json` permanece sin modificar. Se conserva como observación pendiente la desalineación biográfica de los días 6 y 7; no se corrige sin autorización técnica específica.
+- Aprobación editorial acumulada: 180/1.071 jornadas (16,81%; 20/119 novenas). Verificación documental: 179/1.071 filas verificadas; una permanece por verificar. Jornadas con propuesta/documentación: 180. Derechos pendientes: 180; integración: 0.
+- La siguiente novena publicada en el orden real de `data/catalog/santos.json` es **Santa Rosa de Lima**, `data/santa-rosa-de-lima.json`.
+- PR #246 sigue abierto, Draft y sin fusionar.
+
 ### 2026-12-31 — aprobación de Frassati y propuesta de Santa Rita de Casia
 
 - Se registró aprobación editorial global de San Pier Giorgio Frassati: 9/9 jornadas aprobadas. Derechos 9/9 siguen en evaluación transversal; integración 0/9.
