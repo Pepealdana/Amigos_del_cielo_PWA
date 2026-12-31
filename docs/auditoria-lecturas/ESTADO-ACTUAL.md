@@ -1,3 +1,19 @@
+### 2026-12-31 — propuesta integral de San Expedito preparada
+
+- San Expedito es la novena n.º 15 del catálogo maestro, después de San Cayetano. Archivo `data/san-expedito.json`; SHA cotejado `9e238e83ad09700a9ffc8065ff5fac00a903700c`; JSON sin modificar.
+- Se leyeron los nueve días completos y se conservaron temas, títulos e intenciones.
+- Distinción histórica central: el texto antiguo conocido como *Martyrologium Hieronymianum* registra el nombre *Expediti* el 19 de abril entre mártires de Melitene, pero no aporta biografía. La tesis de Roberto López Menéndez (UNSAM, 2012) señala que la edición 2001 del Martirologio Romano no incluye a Expedito. Se registra como afirmación de estudio secundario, no como cotejo directo de la edición oficial.
+- La escena del cuervo «Cras» y la respuesta «Hodie» se trata como tradición hagiográfica/iconográfica, no como episodio histórico probado. La tesis documenta representaciones europeas desde mediados del siglo XVIII y material gráfico de Acireale de 1781.
+- No se identificaron escritos personales auténticos de Expedito; no se inventan citas ni se atribuyen frases al mártir.
+- Nueve referencias bíblicas: Eclesiastés 3,1-8; Hebreos 3,7-15; Proverbios 6,6-11; Colosenses 3,23-24; Eclesiástico 6,32-37; Amós 5,14-15.24; Colosenses 3,12-15; Josué 1,7-9; Gálatas 6,9-10. Todas distintas entre sí y sin coincidencia exacta con las referencias de las catorce novenas anteriores.
+- Fuentes nuevas registradas: tesis UNSAM, texto martirológico antiguo/transcripción PL 30, análisis académico de la edición 2001 del Martirologio Romano, Catedral de Pescia/Avvenire, Arquidiócesis de Bogotá, índice de La Civiltà Cattolica y ocho referencias bíblicas (Colosenses 3 se registra como una fuente con dos perícopas).
+- Comparación semántica global de reflexiones frente a las otras 126 jornadas pendiente.
+- Matriz: nueve filas con verificación documental de las paráfrasis bíblicas, revisión editorial `por_revisar`, derechos `cita_por_evaluar`, integración `no_integrada`.
+- Propuesta: `docs/auditoria-lecturas/PROPUESTA-EDITORIAL-SAN-EXPEDITO.md`. Análisis: `docs/auditoria-lecturas/ANALISIS-INTEGRAL-SAN-EXPEDITO.md`.
+- Avance global antes de aprobación: preparación estructural 135/1.071 (12,60%); propuestas aprobadas 126/1.071 (11,76%; catorce novenas); auditoría completa 0/1.071 (0,00%); novenas completamente cerradas 0/119 (0,00%). San Expedito: propuesta 9/9, aprobación 0/9, derechos pendientes 9/9, integración 0/9.
+- Próximo paso: presentar la propuesta completa y esperar aprobación global. No avanzar a la siguiente novena hasta recibirla.
+- PR #246 permanece abierto, draft y sin fusionar. No fusionar sin autorización expresa.
+
 ### 2026-12-31 — aprobación editorial de San Cayetano de Thiene
 
 - El usuario aprobó integralmente las nueve jornadas. Las nueve filas quedan `revision_editorial = aprobada_por_usuario`; se mantienen `estado_derechos = cita_por_evaluar` e `integracion_app = no_integrada`.
