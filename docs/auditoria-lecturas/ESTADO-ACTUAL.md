@@ -1,3 +1,13 @@
+### 2026-12-31 — Santa Catalina de Siena y Santa Eduviges completadas
+
+- Santa Catalina de Siena (n.º 24): 9/9 jornadas completadas con cotejo directo de la edición castellana de 1797 del `Diálogo`. Se corrigieron localizaciones y, sobre todo, la atribución de voces: se distingue la narración de Catalina, su oración y las intervenciones del Padre Eterno como personaje dialogal. Se registraron nueve jornadas aprobadas por autorización general; derechos 9/9 `cita_por_evaluar`; integración 0/9. Se añadieron cuatro fuentes al inventario. JSON sin cambios.
+- Santa Eduviges de Silesia (n.º 25): 9/9 jornadas completadas. Se reemplazaron las nueve citas Reina-Valera 1909 del borrador histórico por pasajes católicos de `El libro del Pueblo de Dios (1990)`, cotejados en el archivo de la Santa Sede. No se atribuyen citas bíblicas a Eduviges, pues no se conocen escritos propios. Derechos 9/9 `cita_por_evaluar`; integración 0/9. Se añadieron once fuentes al inventario. JSON sin cambios.
+- En Eduviges se revisó el contexto biográfico: seis hijos, pérdidas familiares, atención a pobres, refugios y hospicios, viudez y entrada a Trzebnica; la muerte de Enrique el Pío en Legnica (1241), la muerte de Eduviges (1243) y la canonización (1267) se cotejaron con fuentes vaticanas. El duelo no se presenta como requisito de santidad ni como algo que deba ocultarse.
+- Conteos recalculados desde la matriz: aprobación editorial 225/1.071 (21,01%; 25/119 novenas); verificación documental 224/1.071 (20,91%); jornadas con propuesta/documentación 225/1.071 (21,01%); derechos pendientes 225; integración pendiente 225.
+- El inventario de fuentes contiene 256 registros.
+- Siguiente novena del catálogo de santos: **Santa Faustina Kowalska** (n.º 26), `data/santa-faustina-kowalska.json`. Esta novena de la santa es distinta de la novena a la Divina Misericordia, que permanece excluida del alcance estándar.
+- PR #246 sigue abierto, Draft y sin fusionar. Rama `audit/lecturas-diarias-matriz-base` con 267 commits ahead y 0 behind de `main`.
+
 ### 2026-12-31 — Santa Teresita de Lisieux completada y siguiente novena identificada
 
 - Se completaron las nueve jornadas de Santa Teresita de Lisieux (n.º 23) en la matriz. Se priorizaron Ms A, Ms B, Ms C, PN 17 y las cartas LT 197, LT 221 y LT 244. Se añadieron nueve fuentes al registro, que ahora contiene 241 entradas.
