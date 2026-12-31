@@ -18,7 +18,7 @@ Se utiliza *El libro del Pueblo de Dios* (traducción argentina, 1990) como refe
 - **Referencia:** Convento del Espíritu Santo, Los Andes, 8 de mayo de 1919.
 - **Autor/fuente:** Santa Teresa de Jesús de Los Andes, Carta 94 a su padre.
 - **Lectura:** «He encontrado, por fin, el cielo en la tierra.»
-- **Verificación:** pasaje consultado en la URL oficial indicada; paráfrasis original, no transcripción literal.
+- **Verificación:** fragmento cotejado en la transcripción de la Carta 94, con destinatario, fecha y número de carta identificados; los derechos de la transcripción permanecen pendientes.
 - **Pertinencia pastoral:** Al ingresar al Carmelo, Teresa comunicó a su padre la alegría y la paz que experimentaba. La frase expresa su vivencia personal en aquel momento y no debe convertirse en una promesa de que toda vocación estará libre de dificultades. Su amistad con Cristo la impulsó a amar a su familia y a la Iglesia.
 - **Observaciones:** Fragmento breve de carta auténtica. El texto completo no se reproduce; derechos de la transcripción permanecen cita_por_evaluar.
 
@@ -90,7 +90,7 @@ Se utiliza *El libro del Pueblo de Dios* (traducción argentina, 1990) como refe
 - **Referencia:** 2 Cor 5,14-15.
 - **Autor/fuente:** San Pablo apóstol, Segunda carta a los Corintios.
 - **Lectura:** Pablo enseña que el amor de Cristo transforma la manera de vivir: ya no se trata de centrarse en uno mismo, sino de vivir para Aquel que murió y resucitó por todos.
-- **Verificación:** pasaje consultado en la URL oficial indicada; paráfrasis original, no transcripción literal.
+- **Verificación:** fragmento cotejado en la transcripción de la Carta 114, con destinataria, fecha y número de carta identificados; los derechos de la transcripción permanecen pendientes.
 - **Pertinencia pastoral:** En su carta 114 a Rebeca, Teresa la anima con una expresión sencilla: obrar por amor a Cristo. La frase «Solo Dios basta», que aparece en esa misma carta, retoma una expresión de santa Teresa de Ávila; no debe presentarse como una creación verbal de Teresa de Los Andes. Su testimonio invita a vivir el amor en la vocación concreta de cada persona.
 - **Observaciones:** Fragmento breve «Obra por amor a Él». La frase «Solo Dios basta» se reconoce como eco de santa Teresa de Ávila, no como expresión original de Teresa de Los Andes.
 
