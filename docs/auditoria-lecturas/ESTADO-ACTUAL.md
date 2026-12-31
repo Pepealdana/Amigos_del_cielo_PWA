@@ -1,3 +1,17 @@
+### 2026-12-31 — aprobación de San Josemaría y propuesta de San Judas Tadeo
+
+- Aprobación editorial de San Josemaría Escrivá registrada: 9/9 filas con `revision_editorial = aprobada_por_usuario`; derechos 9/9 pendientes de cierre transversal; integración 0/9.
+- Siguiente novena confirmada por el catálogo maestro: San Judas Tadeo, n.º 18. Se recuperaron las nueve propuestas históricas y se cotejaron los temas, títulos, intenciones, compromisos y oraciones contra `data/san-judas-tadeo.json`.
+- Se preparó una nueva propuesta integral de nueve jornadas, sustituyendo las citas bíblicas de la propuesta histórica por fragmentos breves de obras patrísticas en ediciones impresas antiguas (1885–1890) y traducciones españolas propias. No se atribuyen frases a Judas Tadeo que pertenezcan a otros autores.
+- Para la jornada 3 se evitó reutilizar `Confesiones` III, 6, ya registrada en otra novena; se eligió `Sobre la oración del Señor`, §11, de Cipriano. No se detectaron coincidencias literales de citas ni duplicados de obra/localización contra las 153 citas ya registradas.
+- El contexto histórico se cotejó con la audiencia general de Benedicto XVI del 11-10-2006: datos escasos sobre Judas Tadeo, variantes del nombre, su pregunta en la última Cena y atribución tradicional de la Carta de Judas. No se afirma certeza sobre la autoría de esa carta ni sobre detalles de su martirio.
+- Se añadió a las instrucciones maestras la prioridad de fuentes de bajo riesgo jurídico, considerando que la licencia actual del repositorio es MIT. Se prefieren dominio público verificable, CC0 y licencias compatibles; se evitan CC BY-NC/CC BY-SA sin revisión, traducciones modernas sin permiso y la confusión entre acceso público y permiso de reutilización.
+- Las nueve citas de San Judas Tadeo proceden de ediciones históricas de bajo riesgo y traducciones españolas propias. Aun así, se mantienen `estado_derechos = cita_por_evaluar` en 9/9, conforme a la instrucción de no declarar autorización o dominio público definitivo antes del cierre transversal. Integración 0/9.
+- Avance estructural: 162/1.071 (15,13%). Aprobación editorial: 153/1.071 (14,29%; 17 novenas). Auditoría completa: 0/1.071 (0,00%). Novenas con aprobación global: 17/119 (14,29%).
+- San José Gregorio Hernández: aprobación 9/9; derechos pendientes 9/9; integración 0/9. San Josemaría Escrivá: aprobación 9/9; derechos pendientes 9/9; integración 0/9. San Judas Tadeo: propuesta y verificación documental 9/9; aprobación 0/9; derechos pendientes 9/9; integración 0/9.
+- Siguiente paso: presentar la propuesta integral de San Judas Tadeo y esperar aprobación global. No iniciar la novena siguiente ni integrar contenido en la PWA antes de esa decisión.
+- PR #246 sigue abierto, Draft y sin fusionar. No fusionar sin autorización explícita.
+
 ### 2026-12-31 — cotejo literal final de San Josemaría
 
 - Se cotejaron directamente los puntos de escriva.org usados en las nueve jornadas. En el día 3 se restituyó la expresión «—sustancia—» para reproducir íntegramente el fragmento del n.º 98 de *Es Cristo que pasa*.
