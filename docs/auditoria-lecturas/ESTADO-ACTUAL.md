@@ -1,3 +1,13 @@
+### 2026-12-31 — aprobación editorial de San Francisco de Asís; inicio de San Ignacio de Loyola
+
+- El usuario aprobó integralmente las nueve jornadas de San Francisco de Asís. Las nueve filas de la matriz quedan `revision_editorial = aprobada_por_usuario`; se mantienen `estado_derechos = cita_por_evaluar` e `integracion_app = no_integrada`.
+- La aprobación editorial no resuelve derechos ni autoriza integración o publicación. El JSON `data/san-francisco-de-asis.json` permanece sin cambios.
+- Se verificó el PR #246: abierto, draft, sin fusionar; rama `audit/lecturas-diarias-matriz-base`, head `a36d3480c3e6a7b603c20dc3ebdb7444e9e75546`.
+- Orden del catálogo maestro `data/catalog/santos.json`: la sexta novena es **San Ignacio de Loyola**, archivo `data/san-ignacio-de-loyola.json`. Se leyó el JSON vigente (SHA `0e3516eaf1f366e47bf8add3fa2926f68c932599`), con nueve jornadas. No se modificó.
+- Avance tras la aprobación: preparación estructural 54/1.071 (5,04%); propuestas aprobadas editorialmente 45/1.071 (4,20%; San José, San Antonio, San Agustín, San Benito y San Francisco); auditoría completa 0/1.071 (0,00%); novenas completamente cerradas 0/119 (0,00%). San Francisco: propuesta 9/9, aprobación 9/9, derechos pendientes 9/9, integración 0/9.
+- San Ignacio queda como la sexta novena en curso. La siguiente entrega al usuario será la propuesta integral de sus nueve jornadas; no se harán aprobaciones parciales.
+- Se mantienen las reglas: Biblia únicamente `El libro del Pueblo de Dios` (1990); escritos auténticos y fuentes eclesiales con referencia exacta; advertencia visible donde los derechos estén pendientes; no modificar JSON ni publicar contenido sin resolver derechos; no fusionar PR #246 sin autorización expresa.
+
 ### 2026-12-31 — propuesta integral de San Francisco de Asís preparada
 
 - Se confirmó en el catálogo maestro que San Francisco de Asís es la quinta novena del recorrido de `santos.json`, después de San Benito Abad.
