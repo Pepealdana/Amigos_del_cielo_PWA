@@ -146,7 +146,7 @@ function renderDia(
                             ${renderOracion("Intención del día", dia.intention.text)}
                         `
                         : ""}
-                    ${dia.action ? renderListaSeccion("Compromiso del día", [dia.action]) : ""}
+                    
                     ${renderTransicionNovena("Presentemos ahora nuestra súplica, confiando en la intercesión y el ejemplo que hemos contemplado.")}
                     ${renderOracionesDelDia(novena, dia)}
                     ${novena.id === "beata-clara-fey" && novena.intercessionPrayer?.text
