@@ -1,3 +1,12 @@
+### 2026-12-31 — aprobación de San Juan Bautista e inicio de San Juan Bosco
+
+- El usuario aprobó integralmente las nueve jornadas de San Juan Bautista. Las nueve filas de matriz quedan `revision_editorial = aprobada_por_usuario`; derechos `cita_por_evaluar`; integración `no_integrada`.
+- La octava novena según el orden maestro es San Juan Bosco (`data/san-juan-bosco.json`), inmediatamente después de San Juan Bautista en `data/catalog/santos.json`.
+- Se leyó el JSON vigente de San Juan Bosco, SHA `d29106f8f293dfc1a54906eb14dc1cc4711402b6`; no se modificó.
+- Avance actualizado: preparación estructural 72/1.071 (6,72%); propuestas aprobadas editorialmente 63/1.071 (5,88%; siete novenas); auditoría completa 0/1.071 (0,00%); novenas completamente cerradas 0/119 (0,00%). San Juan Bautista: propuesta 9/9, aprobación 9/9, derechos pendientes 9/9, integración 0/9.
+- San Juan Bosco queda como octava novena en curso. Se investigarán las nueve jornadas como una unidad y se presentará una sola propuesta integral para aprobación. No iniciar la novena siguiente hasta aprobación.
+- PR #246 permanece abierto, draft y sin fusionar. No fusionar sin autorización expresa.
+
 ### 2026-12-31 — propuesta integral de San Juan Bautista preparada
 
 - Se confirmó en el catálogo maestro que San Juan Bautista es la séptima novena de `santos.json`, después de San Ignacio de Loyola. Archivo `data/san-juan-bautista.json`, SHA cotejado `9333d71a49bb08bc30e7b42dc8d25ffe9bbd1ca2`; el JSON no se modificó.
