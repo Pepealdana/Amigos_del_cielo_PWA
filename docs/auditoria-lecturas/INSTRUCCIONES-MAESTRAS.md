@@ -134,6 +134,44 @@ Reglas obligatorias:
 
 **No aprobar por adelantado.** Una fuente encontrada no significa que la jornada esté terminada. Una fila rellenada no significa que esté verificada. Una cita verificada no significa que sus derechos estén resueltos. Una edición del JSON no significa que la interfaz esté validada.
 
+
+
+## 10.1. Método de auditoría integral por novena
+
+**La unidad principal de análisis y planificación es la novena completa (sus nueve jornadas), no una jornada aislada.** La revisión de cada jornada se conserva, pero se realiza después de comprender el recorrido total.
+
+### Fase A — lectura panorámica y mapa narrativo/espiritual
+
+1. Leer íntegramente el JSON de la novena y cotejar las nueve jornadas con sus filas de matriz.
+2. Identificar el hilo conductor de principio a fin: punto de partida, desarrollo, profundización y cierre espiritual.
+3. Resumir la función propia de cada día y qué aporta que no aportan los demás.
+4. Detectar solapamientos entre temas, títulos, virtudes, intenciones, reflexiones, acciones y preguntas. Proponer ajustes editoriales cuando sean necesarios, sin cambiar el JSON hasta documentar y justificar la propuesta.
+5. Investigar primero los escritos auténticos del titular de la novena y determinar qué materiales primarios existen para el conjunto. En San José, dejar asentado que los Evangelios no conservan discursos ni escritos suyos.
+
+### Fase B — arquitectura de fuentes y citas para los nueve días
+
+6. Construir una tabla de trabajo de nueve jornadas que asigne a cada una un enfoque, una fuente candidata y una función dentro de la progresión. No aprobar citas por anticipado.
+7. Comparar las nueve citas entre sí para evitar repeticiones literales, temáticas o de argumento, y comprobar que cada una ilumine un aspecto diferente.
+8. Evaluar el equilibrio del conjunto: no concentrar todas las citas en una misma fuente si existen fuentes primarias pertinentes diversas; no forzar diversidad si una fuente es la más adecuada.
+9. Investigar fuentes adicionales solo donde el mapa revele una necesidad. Priorizar escritos propios auténticos, Escritura en la edición obligatoria, documentos oficiales y fuentes primarias.
+
+### Fase C — verificación individual dentro del conjunto
+
+10. Verificar cada candidata: literalidad, autoría, obra, ubicación, edición, contexto, procedencia, URL y fecha.
+11. Evaluar derechos por cada texto y edición. Una cita pendiente de derechos no se integra.
+12. Redactar reflexión y pregunta originales para cada jornada, comprobando su contribución específica a la progresión global.
+13. Ejecutar control de duplicados dentro de la novena y contra la matriz global de las 1.071 jornadas.
+14. Completar la matriz y el registro de fuentes. Mantener estados pendientes cuando falte una prueba.
+
+### Fase D — revisión de conjunto y cierre
+
+15. Leer consecutivamente las nueve propuestas como si fueran una sola experiencia de oración. Verificar continuidad, variedad, profundidad creciente y coherencia del cierre.
+16. Revisar que cada día tenga identidad propia, que no haya saltos de argumento ni reiteraciones, y que las preguntas y acciones acompañen el itinerario.
+17. Integrar en el JSON solo el conjunto aprobado, manteniendo trazabilidad entre matriz, fuentes y aplicación.
+18. Validar estructura, contenido, derechos, duplicados, diff y funcionamiento. Cerrar la novena únicamente cuando sus nueve jornadas superen los controles.
+
+**Eficiencia sin pérdida de rigor:** investigar y comparar las nueve jornadas en una misma fase; no repetir nueve veces la búsqueda panorámica de fuentes ni declarar aprobada una jornada antes de revisar el conjunto completo. La verificación documental y de derechos sigue siendo específica para cada cita.
+
 ## 11. Estados de la matriz
 
 Usar únicamente los valores definidos en `schema-matriz.json`. Como guía:
