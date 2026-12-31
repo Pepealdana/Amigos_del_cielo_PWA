@@ -1,3 +1,11 @@
+### 2026-12-31 — aprobación editorial de San Camilo de Lelis
+
+- El usuario aprobó integralmente las nueve jornadas de San Camilo de Lelis. Nueve filas quedan `revision_editorial = aprobada_por_usuario`; derechos `cita_por_evaluar`; integración `no_integrada`.
+- Siguiente novena según el orden maestro: San Carlo Acutis (`san-carlo-acutis`), catálogo `data/catalog/santos.json`, archivo `data/san-carlo-acutis.json`.
+- Avance editorial aprobado: 108/1.071 (10,08%; doce novenas con nueve jornadas aprobadas). Preparación estructural: 117/1.071 (10,92%). Auditoría completa: 0/1.071 (0,00%). Novenas completamente cerradas: 0/119 (0,00%).
+- San Camilo: propuesta 9/9, aprobación 9/9, derechos pendientes 9/9, integración 0/9.
+- PR #246 sigue abierto, draft y sin fusionar. No fusionar sin autorización expresa.
+
 ### 2026-12-31 — propuesta integral de San Camilo de Lelis preparada
 
 - Se confirmó en el catálogo maestro que San Camilo de Lelis es la duodécima novena, después de San Pedro Claver. Archivo `data/san-camilo-de-lelis.json`, SHA `4760789a8b98cba4115dbd84e507a4289e814f27`; no se modificó.
