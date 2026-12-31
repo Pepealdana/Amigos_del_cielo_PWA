@@ -18,7 +18,7 @@
 - Santa Marta: se mantuvo su cita bíblica de perfil correctamente atribuida a Marta en Jn 11,21. Se tuvo en cuenta que desde 2021 el calendario romano celebra conjuntamente a Marta, María y Lázaro el 29 de julio.
 - Estado del bloque: 27/27 propuestas documentadas; 27/27 en revisión editorial; derechos 27/27 `cita_por_evaluar`; integración de las lecturas en los JSON 0/27. La corrección de atribución del campo de perfil de Teresa es una rectificación factual, no la integración de las lecturas diarias.
 - Los tres JSON no recibieron lecturas diarias nuevas. Se actualizó el perfil de Teresa para corregir la atribución y se añadieron fuentes a Teresa y Javier. No se modificó el JSON de Marta.
-- Matriz: 1.071 filas de datos conservadas; 27 filas del bloque 7 completadas. Inventario de fuentes: 524 registros.
+- Matriz: 1.071 filas de datos conservadas; 27 filas del bloque 7 completadas. Inventario de fuentes: 521 registros.
 - Avance editorial aprobado: 46/119 novenas (38,66 %), 414/1.071 jornadas (38,66 %); quedan 73 novenas y 657 jornadas por aprobar. Bloque 7: 0/9 jornadas aprobadas. Preparación documental/estructural con contenido en matriz: 468/1.071 jornadas (43,70 %), indicador separado que no se suma al avance aprobado.
 - No se ejecutaron pruebas E2E ni validación visual; las propuestas aún no están integradas. No se ha fusionado el PR #246, que permanece abierto como Draft hacia `main`.
 - Commits de este bloque: matriz `0df978318be08edb4253971e28abd5142f6e6e46`; fuentes `49b80768f1f86c41b4b8c3e100648faa029b0ae0`; corrección del JSON de Teresa `9daf8d9e1e1a39dce5ceae5f237b75ff11a1b124`; fuentes del JSON de Javier `0ae70b65bf9cf7f6723bb77321fd201768de7987`.
