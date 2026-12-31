@@ -83,6 +83,7 @@ No ordenar alfabéticamente ni reconstruir el orden de memoria. Inventario confi
 - Se verificó en el JSON de San José que los Evangelios no conservan discursos ni escritos suyos. La primera jornada trata «La justicia»; el texto bíblico actual procede de Torres Amat y debe sustituirse, no basta con cambiar sus metadatos.
 - Para el día 1 se localizó en la edición obligatoria El libro del Pueblo de Dios el texto de Mateo 1,19: «José, su esposo, que era un hombre justo y no quería denunciarla públicamente, resolvió abandonarla en secreto». Se registra como candidata documental, no como jornada aprobada: derechos pendientes de evaluación, control global de duplicados pendiente, revisión editorial pendiente e integración aún no realizada. Fuente: https://www.vatican.va/archive/ESL0506/_PUB.HTM.
 - Avance verificado al iniciar esta sesión: auditoría editorial aprobada: 0/1.071 = 0,00%; faltan 1.071 jornadas. Novenas completas: 0/119 = 0,00%; faltan 119. San José: 0/9 jornadas aprobadas = 0,00%; faltan 9. Preparación estructural: 9/1.071 = 0,84%; faltan 1.062 filas por cotejar en ese aspecto. Las nueve filas estructurales de San José no cuentan como auditoría editorial.
+- Se registraron las fuentes bíblica y magisterial consultadas en fuentes.json; commit confirmado: ea489baccb8e93e7a2de48e03f9309845ae603f4.
 - No se ha integrado ni aprobado todavía ninguna de las nueve jornadas de San José. No se modificó el JSON de la aplicación.
 - Próximo paso: resolver derechos y completar controles del día 1; después continuar secuencialmente con los días 2–9.
 
