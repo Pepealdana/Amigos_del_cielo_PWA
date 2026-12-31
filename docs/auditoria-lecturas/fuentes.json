@@ -547,6 +547,84 @@
       "copyright_notice": "La consulta de la página de la Santa Sede no implica permiso de reproducción.",
       "rights_status": "cita_por_evaluar",
       "note": "Fuente oficial para el contexto biográfico y la interpretación espiritual de la Regla. Benedicto XVI advierte que los Diálogos no son una biografía en sentido clásico, sino una obra orientada a mostrar un modelo de vida contemplativa."
+    },
+    {
+      "id": "franciscanos-escritos-completos-san-francisco",
+      "title": "Escritos completos de San Francisco de Asís",
+      "author": "San Francisco de Asís",
+      "organization": "Directorio Franciscano",
+      "url": "https://www.franciscanos.org/esfa/escritossf.html",
+      "type": "primary-corpus-transcription",
+      "location": "Oración ante el Crucifijo; Regla bulada I,1; Testamento §§1–3 y 23; Admoniciones XXIV, XXVII §3 y VI §§1–2; Cántico del Hermano Sol §§3–4; Alabanzas del Dios Altísimo forma A §4",
+      "accessed": "2026-12-31",
+      "copyright_notice": "La página ofrece transcripciones y traducciones españolas, pero no identifica de forma suficiente la edición/traductor de cada texto ni una licencia general de reutilización. Obra medieval original histórica; derechos de transcripción, aparato editorial y traducciones por evaluar.",
+      "rights_status": "cita_por_evaluar",
+      "note": "Fuente textual consultada para las nueve ubicaciones. No se asume que una obra medieval implique que toda transcripción o traducción moderna sea de dominio público."
+    },
+    {
+      "id": "capdox-francis-writings-esser",
+      "title": "Writings of Francis of Assisi — notas introductorias y referencias a la edición crítica de Esser",
+      "author": "Capuchin Franciscan Friars / CapDox",
+      "organization": "CapDox",
+      "url": "https://www.capdox.capuchin.org.au/francescanea/writings-of-francis-of-assisi/",
+      "type": "scholarly-franciscan-reference",
+      "location": "Prayer before the Crucifix; referencias a Kajetan Esser, Die Opuscula des hl. Franziskus von Assisi, 2.ª ed. 1989",
+      "accessed": "2026-12-31",
+      "copyright_notice": "Contenido editorial y traducciones del sitio sujetos a sus condiciones; se utiliza para referencias bibliográficas y evaluación de tradición textual, no para reproducir traducciones.",
+      "rights_status": "cita_por_evaluar",
+      "note": "Describe la oración ante el Crucifijo como uno de los primeros escritos atribuidos a Francisco, tradicionalmente vinculado a su conversión, y remite al texto de la edición crítica de Esser, p. 357."
+    },
+    {
+      "id": "esser-opuscula-critical-edition-1976",
+      "title": "Die Opuscula des hl. Franziskus von Assisi: neue textkritische Edition",
+      "author": "San Francisco de Asís; editor Kajetan Esser OFM",
+      "organization": "Editiones Collegii S. Bonaventurae ad Claras Aquas",
+      "url": "https://books.google.com/books/about/Opuscula.html?id=AqtkzwEACAAJ",
+      "type": "critical-edition-bibliography",
+      "location": "Edición crítica de los escritos franciscanos; Grottaferrata, Roma, 1976; 487 páginas",
+      "accessed": "2026-12-31",
+      "copyright_notice": "Edición crítica moderna con derechos editoriales; no se reproduce su aparato ni se declara de dominio público.",
+      "rights_status": "cita_por_evaluar",
+      "note": "Referencia bibliográfica para cotejar el corpus y distinguir el texto histórico de las ediciones y traducciones modernas."
+    },
+    {
+      "id": "esser-admoniciones-23-26-franciscanos",
+      "title": "K. Esser: Admonición de San Francisco 23, 24, 25 y 26",
+      "author": "Kajetan Esser OFM; traducción y comentario en Directorio Franciscano",
+      "organization": "Directorio Franciscano",
+      "url": "https://www.franciscanos.org/espiritualidad/EsserK-Admoniciones-23-26.htm",
+      "type": "scholarly-commentary",
+      "location": "Admoniciones XXIV–XXV; contexto del amor fraterno sin interés de recompensa",
+      "accessed": "2026-12-31",
+      "copyright_notice": "Traducción y comentario modernos con derechos por evaluar.",
+      "rights_status": "cita_por_evaluar",
+      "note": "Ayuda a precisar el sentido de la Admonición XXIV y advierte que el texto latino es oscuro y presenta variantes históricas de transmisión."
+    },
+    {
+      "id": "benedicto-xvi-audiencia-francisco-2010",
+      "title": "Audiencia general del 27 de enero de 2010 — San Francisco de Asís",
+      "author": "Benedicto XVI",
+      "organization": "Santa Sede",
+      "url": "https://www.vatican.va/content/benedict-xvi/es/audiences/2010/documents/hf_ben-xvi_aud_20100127.html",
+      "type": "official-pontifical-catechesis",
+      "location": "Conversión progresiva; encuentro con leprosos; pobreza y predicación; comunión eclesial; diálogo con el sultán; estigmas; Cántico y fraternidad universal",
+      "accessed": "2026-12-31",
+      "copyright_notice": "La consulta de la página de la Santa Sede no implica permiso de reproducción.",
+      "rights_status": "cita_por_evaluar",
+      "note": "Fuente oficial de contexto biográfico y espiritual. Se utiliza mediante paráfrasis; los episodios transmitidos por la tradición se distinguen de los escritos autobiográficos."
+    },
+    {
+      "id": "unito-historical-francis-sources",
+      "title": "Francis of Assisi, eight centuries on: the history beyond the myth",
+      "author": "Università degli Studi di Torino",
+      "organization": "Università degli Studi di Torino",
+      "url": "https://www.otto.unito.it/en/articles/francis-assisi-eight-centuries-history-beyond-myth",
+      "type": "academic-historical-context",
+      "location": "Diferencia entre escritos propios de Francisco, fuentes hagiográficas y relatos posteriores; cronología de Regla, Testamento y Cántico",
+      "accessed": "2026-12-31",
+      "copyright_notice": "Contenido editorial sujeto a derechos; se utiliza mediante paráfrasis.",
+      "rights_status": "cita_por_evaluar",
+      "note": "Síntesis académica reciente sobre el problema histórico franciscano. Destaca que los escritos propios son la fuente primaria más directa y distingue Reglas, Testamento, oraciones y Cántico."
     }
   ]
 }
