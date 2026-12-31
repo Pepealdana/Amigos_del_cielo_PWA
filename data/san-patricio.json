@@ -42,8 +42,8 @@
     "extended": "San Patricio nació en Gran Bretaña hacia el final del siglo IV. Según su propia Confesión, durante su juventud fue llevado cautivo a Irlanda y obligado a trabajar como pastor. Allí profundizó en la oración y en su relación con Dios.\n\nDespués de recuperar la libertad regresó a su tierra y posteriormente se preparó para el ministerio cristiano. Más tarde volvió a Irlanda como evangelizador. La tradición eclesial lo recuerda como uno de los principales responsables de la expansión del cristianismo en la isla durante el siglo V.\n\nLa fuente autobiográfica más importante es su Confesión, escrita por el propio Patricio. En ella expresa su conciencia de haber recibido una misión de Dios y relata las dificultades, críticas y peligros que acompañaron su servicio pastoral. El texto permite distinguir mejor la historia del santo de algunas leyendas desarrolladas posteriormente.\n\nLa fecha exacta de su muerte no es segura. Una tradición antigua la sitúa alrededor del año 461 y vincula su memoria con Downpatrick, en Irlanda. El 17 de marzo se convirtió en la fecha tradicional de su celebración y posteriormente se difundió por comunidades irlandesas de todo el mundo.\n\nSan Patricio puede ser contemplado como modelo de evangelización paciente: alguien que, después de haber sufrido cautiverio en Irlanda, regresó a esa tierra para anunciar allí el Evangelio. Su historia pone de relieve la fuerza de la gracia, el perdón y la perseverancia misionera."
   },
   "quote": {
-    "text": "Cristo conmigo, Cristo delante de mí, Cristo detrás de mí.",
-    "reference": "Confesión de San Patricio, tradición textual transmitida en el capítulo 34; formulación usada como tema espiritual, no como cita bíblica."
+    "text": "Patricio explica que regresó a Irlanda movido por el Evangelio y las promesas de Dios.",
+    "reference": "Paráfrasis editorial original de Confessio, §61; no es cita textual. No confundir con la Lorica o Coraza de San Patricio, oración de tradición posterior cuya autoría no debe atribuirse directamente al santo."
   },
   "search": [
     "san patricio",
@@ -212,6 +212,14 @@
       "organization": "USCCB",
       "url": "https://bible.usccb.org/es/bible/lecturas/0317-memoria-patricio.cfm",
       "type": "official"
+    },
+    {
+      "title": "Confessio (Liber primus: Confessio)",
+      "organization": "St Patrick’s Confessio — Royal Irish Academy / University College Cork",
+      "url": "https://confessio.ie/etexts/confessio_latin",
+      "type": "primary-historical-text",
+      "location": "Texto latino, secciones 1–62; en especial §§2, 16, 34, 43, 56 y 61–62",
+      "note": "Fuente primaria atribuida a Patricio. Las propuestas del proyecto son paráfrasis editoriales originales basadas en secciones identificadas; no son citas literales ni traducciones españolas."
     }
   ],
   "days": [
