@@ -63,9 +63,9 @@ El trabajo previo de PR #243 comparó las nueve referencias con las 162 jornadas
 
 - Verificación documental: 9/9.
 - Propuesta editorial: 9/9.
-- Aprobación del usuario: 0/9; pendiente.
+- Aprobación del usuario: 9/9; aprobada globalmente el 31-12-2026.
 - Derechos: 9/9 con `cita_por_evaluar`.
 - Integración en PWA: 0/9 (`no_integrada`).
 - JSON y código de la aplicación: sin modificaciones.
 
-**Siguiente paso:** presentar esta propuesta al usuario y esperar aprobación global. No integrar contenido en la PWA ni declarar resueltos los derechos antes del cierre transversal.
+**Decisión:** propuesta aprobada globalmente por el usuario el 31-12-2026. Derechos 9/9 pendientes de cierre transversal; integración en PWA 0/9. No modificar el JSON ni integrar contenido antes de la autorización correspondiente.
