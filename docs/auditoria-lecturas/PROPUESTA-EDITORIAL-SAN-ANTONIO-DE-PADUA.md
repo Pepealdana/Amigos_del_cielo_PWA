@@ -1,6 +1,6 @@
 # Propuesta editorial integral — San Antonio de Padua
 
-**Estado:** propuesta para aprobación del usuario; no aprobada ni integrada.  
+**Estado:** APROBADA EDITORIALMENTE POR EL USUARIO el 2026-12-31. Derechos pendientes; no integrada ni autorizada para publicación.  
 **Orden en catálogo:** 2 de 119.  
 **Archivo de aplicación cotejado:** `data/san-antonio-de-padua.json`.  
 **Fecha de investigación:** 2026-12-31.  
