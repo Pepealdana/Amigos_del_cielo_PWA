@@ -109,3 +109,56 @@
         padding: 1rem;
     }
 }
+
+
+/* Ajustes de lectura de novenas: limpieza visual y ritmo vertical compacto. */
+#view .novena-day-page #novena-day-title {
+    margin: .45rem 0 .7rem;
+    padding: 0;
+    border: 0 !important;
+    outline: 0;
+    box-shadow: none !important;
+    background: transparent !important;
+}
+#view .novena-day-page #novena-day-title::before,
+#view .novena-day-page #novena-day-title::after {
+    content: none !important;
+    display: none !important;
+    border: 0 !important;
+}
+#view .novena-day-page > .divider,
+#view .novena-day-page > #novena-day-title + .divider {
+    display: none !important;
+}
+#view .novena-day-page .prayer,
+#view .novena-day-page .spiritual-companion,
+#view .novena-day-page .biblical-reading,
+#view .novena-day-page .novena-bible-reading,
+#view .novena-day-page .novena-prayer-transition,
+#view .novena-day-page .common-prayers {
+    margin-block: .65rem !important;
+}
+#view .novena-day-page .prayer {
+    padding: .85rem .95rem;
+}
+#view .novena-day-page .prayer-title,
+#view .novena-day-page .spiritual-companion h3,
+#view .novena-day-page .biblical-reading h3 {
+    margin: 0 0 .35rem !important;
+}
+#view .novena-day-page .prayer-content,
+#view .novena-day-page .prayer-content p {
+    line-height: 1.65;
+}
+@media (max-width: 600px) {
+    #view .novena-day-page .prayer,
+    #view .novena-day-page .spiritual-companion,
+    #view .novena-day-page .biblical-reading,
+    #view .novena-day-page .novena-bible-reading {
+        margin-block: .55rem !important;
+        padding: .8rem;
+    }
+    #view .novena-day-page #novena-day-title {
+        margin-block: .35rem .55rem;
+    }
+}
