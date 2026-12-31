@@ -79,3 +79,8 @@ No se detectaron coincidencias literales exactas de referencias o fragmentos con
 - Integración: `no_integrada` en 9/9.
 - JSON de aplicación: sin cambios.
 - Próximo paso: esperar aprobación o ajustes del usuario. No avanzar a Santa Teresita de Lisieux antes de la decisión.
+
+
+## 10. Aprobación editorial
+
+El 31-12-2026 el usuario otorgó aprobación editorial general para las propuestas que superen los controles establecidos, sin revisión individual de cada novena. La propuesta de Santa Teresa de Ávila queda registrada como aprobada editorialmente (9/9). Los derechos siguen pendientes (9/9 `cita_por_evaluar`) y la integración en la PWA permanece en 0/9. Esta aprobación no autoriza la publicación de textos con derechos no resueltos ni modifica el JSON.
