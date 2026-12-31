@@ -154,11 +154,11 @@ Lucas 2,16 es una escena de la Sagrada Familia encontrada por los pastores. No s
 ### Día 5 — Custodiar la vida en el peligro
 **Tema:** La protección  
 **Virtud:** Custodia  
-**Cita bíblica:** «José se levantó, tomó de noche al niño y a su madre, y se fue a Egipto» (Mateo 2,14).  
+**Cita bíblica:** «José se levantó, tomó al niño y a su madre, y entró en la tierra de Israel» (Mateo 2,21).  
 **Procedencia:** *El libro del Pueblo de Dios*, traducción argentina (1990).
 
 **Conozcamos su vida**  
-Mateo cuenta que José recibió en sueños la advertencia de que la vida del niño estaba amenazada. Se levantó durante la noche, tomó a Jesús y a María y partió hacia Egipto. Más adelante, cuando recibió nuevas indicaciones, emprendió el regreso y buscó un lugar seguro para establecerse.
+Mateo cuenta que, después de la muerte de Herodes, José recibió la indicación de regresar a Israel. Se levantó, tomó al niño y a su madre y emprendió el regreso. El relato completa la huida a Egipto y muestra que la responsabilidad de custodiar a su familia continuó también durante el retorno.
 
 **¿Qué podemos aprender?**  
 Proteger significa reconocer los riesgos y actuar oportunamente para cuidar la vida y la dignidad. No consiste en controlar a los demás, sino en asumir responsabilidades, buscar ayuda cuando sea necesario y tomar decisiones que reduzcan el peligro.
@@ -184,11 +184,11 @@ Mateo 2,14 narra la acción de José ante una amenaza explícita. Es una cita di
 ### Día 6 — La fidelidad de cada día
 **Tema:** La vida cotidiana  
 **Virtud:** Fidelidad  
-**Cita bíblica:** «El regresó con sus padres a Nazaret y vivía sujeto a ellos» (Lucas 2,51).  
+**Cita bíblica:** «Sus padres iban todos los años a Jerusalén en la fiesta de la Pascua» (Lucas 2,41).  
 **Procedencia:** *El libro del Pueblo de Dios*, traducción argentina (1990).
 
 **Conozcamos su vida**  
-Lucas relata que Jesús regresó con María y José a Nazaret y vivía sujeto a ellos. El Evangelio no ofrece un registro detallado de las tareas diarias de José. La tradición y la enseñanza de la Iglesia contemplan en él al padre que acompañó la crianza, la formación y la vida familiar de Jesús.
+Lucas señala que los padres de Jesús acudían cada año a Jerusalén para la fiesta de la Pascua. Este dato muestra una práctica religiosa familiar y constante. Los Evangelios no ofrecen un registro detallado de las tareas diarias de José; la enseñanza de la Iglesia contempla su responsabilidad en la formación y la vida familiar de Jesús.
 
 **¿Qué podemos aprender?**  
 La fidelidad se construye también en la vida ordinaria. Las tareas familiares, el cuidado, la educación, el respeto y el cumplimiento de los deberes cotidianos pueden convertirse en expresiones concretas del amor. No todo servicio importante recibe reconocimiento público.
@@ -197,7 +197,7 @@ La fidelidad se construye también en la vida ordinaria. Las tareas familiares, 
 A veces damos por sentado el trabajo silencioso que sostiene un hogar. Valorar esas tareas significa reconocer a quienes las realizan y participar responsablemente en ellas, sin esperar siempre agradecimientos o recompensas.
 
 **Pregunta de oración**  
-¿Qué tarea cotidiana sostiene el bienestar de mi familia y necesita de mi participación más generosa?
+¿Qué práctica de fe o responsabilidad familiar necesito sostener con mayor constancia?
 
 **Intención del día**  
 Por las familias que buscan crecer en unidad, por los hogares que atraviesan dificultades y por quienes cuidan de sus seres queridos.
@@ -320,8 +320,8 @@ Todas las citas fueron cotejadas en la edición obligatoria. Las referencias son
 | 2 | Mateo 1,21 | https://www.vatican.va/archive/ESL0506/_PUB.HTM |
 | 3 | Mateo 1,24 | https://www.vatican.va/archive/ESL0506/_PUB.HTM |
 | 4 | Lucas 2,16 | https://press.vatican.va/archive/ESL0506/_PVK.HTM |
-| 5 | Mateo 2,14 | https://www.vatican.va/archive/ESL0506/_PUC.HTM |
-| 6 | Lucas 2,51 | https://press.vatican.va/archive/ESL0506/_PVK.HTM |
+| 5 | Mateo 2,21 | https://www.vatican.va/archive/ESL0506/_PUC.HTM |
+| 6 | Lucas 2,41 | https://press.vatican.va/archive/ESL0506/_PVK.HTM |
 | 7 | Mateo 13,55 | https://www.vatican.va/archive/ESL0506/_PUN.HTM |
 | 8 | Mateo 2,22 | https://www.vatican.va/archive/ESL0506/_PUC.HTM |
 | 9 | Salmo 37,5 | https://press.vatican.va/archive/ESL0506/_PH6.HTM |
