@@ -1,5 +1,16 @@
 # Estado actual — Auditoría de lecturas y reflexiones
 
+### 2026-12-31 — revisión literal global de reflexiones, preguntas y acciones
+
+- Se amplió la búsqueda en el repositorio principal para las frases representativas de las nueve reflexiones, preguntas y acciones propuestas.
+- Se detectaron preguntas repetidas en los días 6 y 7 y expresiones/acciones coincidentes en los días 2, 4, 5, 7 y 8. Se reescribieron y se volvieron a buscar; las frases finales revisadas no devolvieron coincidencias literales en otras novenas.
+- Se revisaron falsos positivos por subcadenas y resultados contextuales. Las coincidencias literales de referencias que sí eran duplicados (Mt 2,14 y Lc 2,51-52 en Divino Niño Jesús) ya habían sido sustituidas por Mt 2,21 y Lc 2,41.
+- Se actualizaron la propuesta editorial y la matriz para registrar el control literal; commits `9ebf8e6699decad34677ba83e13115d7e6d4bd58` y `c2247c104778107c8e4656d5c5ff1a4a19fb63dc`.
+- Resultado: sin coincidencias literales detectadas en las frases finales consultadas frente a las demás novenas. Esto no garantiza ausencia absoluta de similitud semántica; el criterio editorial de progresión también se aplicó dentro de San José.
+- Derechos de la traducción bíblica siguen pendientes de confirmación/permiso; no se modifica el JSON ni se declara integración validada.
+- Avance editorial aprobado: 0/1.071 (0,00%); novenas completas: 0/119 (0,00%); San José: 0/9 (0,00%); preparación estructural: 9/1.071 (0,84%).
+
+
 ### 2026-12-31 — control de repeticiones de citas y ajustes finales de la propuesta
 
 - La búsqueda de referencias en los archivos del repositorio detectó que `Mateo 2,13-15` ya está utilizado en `data/divino-nino-jesus.json`; por tanto, la candidata Mateo 2,14 para San José se descartó y se sustituyó por Mateo 2,21.
@@ -202,4 +213,4 @@ Copiar y pegar el siguiente texto sin modificar:
 **Novenas completas:** 0/119 (0,00%); 119 pendientes.  
 **San José:** 0/9 jornadas aprobadas (0,00%); 9 pendientes.  
 **Preparación estructural:** 9/1.071 (0,84%); 1.062 pendientes.  
-**Siguiente paso:** revisar y aprobar la propuesta integral de San José; resolver derechos y cotejo global de reflexiones/preguntas antes de integración.
+**Siguiente paso:** revisar y aprobar la propuesta integral de San José; resolver derechos de la edición bíblica antes de integrar el contenido en la aplicación.
