@@ -1062,3 +1062,7 @@ Copiar y pegar el siguiente texto sin modificar:
 - Pendientes antes de declarar el bloque completo: comparación global de duplicados literales y semánticos contra toda la matriz; cotejo directo de cada referencia bíblica con el capítulo de Vatican.va (la matriz conserva el índice general como localizador, por lo que falta normalizar URLs por libro/capítulo); verificación de que la carta 1 Pedro se presenta con prudencia respecto de la autoría histórica; lectura consecutiva y ajuste final del itinerario; aprobación del usuario y evaluación de derechos.
 - No se integraron las lecturas diarias en los JSON de San Pedro ni San Pablo; el JSON de San Patricio solo recibió la corrección de atribución en el perfil. No se ejecutaron pruebas E2E ni visuales porque el contenido de las jornadas no está integrado en la PWA.
 - PR #246 continúa abierto como Draft y sin fusionar.
+
+- Ajuste de control interno: se separaron Juan 21,15-17 (San Pedro, día 4) y Juan 21,18-19 (día 9), eliminando el solapamiento de versículos que tenía la primera propuesta.
+- Se añadieron fichas independientes para el texto latino de la Confessio y su traducción inglesa digital, ya que la matriz utiliza esta última como apoyo de lectura. Ambas mantienen derechos pendientes.
+- La Primera carta de Pedro se emplea como texto canónico transmitido bajo el nombre del apóstol; la matriz no presenta como resuelta la discusión académica sobre su autoría histórica.
