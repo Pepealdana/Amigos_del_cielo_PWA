@@ -9,7 +9,7 @@
 
 Se priorizan homilías auténticas de Romero conservadas por el Archbishop Romero Trust, con sus fechas y contextos, y se complementan con la carta de beatificación de Francisco y la homilía de canonización. La novena no lo presenta como emblema de partido o ideología: sitúa su ministerio en la historia concreta de violencia salvadoreña, destaca la defensa de la dignidad humana y rechaza la violencia, el odio y la instrumentalización política de su memoria.
 
-Se aplica la estructura común: lectura y reflexión, pregunta para meditar, intención, compromiso y oración. Las citas bíblicas proceden de Félix Torres Amat, edición Barcelona 1883–1884, transcripción Emendatio CC0-1.0. Las citas de Romero y de documentos pontificios se mantienen breves y con fecha, autor y localización.
+Se aplica la estructura común: lectura y reflexión, pregunta para meditar, intención, compromiso y oración. Las lecturas bíblicas se migraron a paráfrasis editoriales originales basadas en El libro del Pueblo de Dios, La Biblia (traducción argentina; ficha digital Vatican.va, edición 1990). Las lecturas se presentan como paráfrasis editoriales originales, no como citas textuales. Los derechos de la traducción permanecen sujetos a evaluación.0. Las citas de Romero y de documentos pontificios se mantienen breves y con fecha, autor y localización.
 
 ## Propuesta de las nueve jornadas
 
@@ -49,10 +49,10 @@ Se aplica la estructura común: lectura y reflexión, pregunta para meditar, int
 
 ### Día 3. La Eucaristía — Encontrar a Cristo en la Eucaristía
 
-**Lectura:** «haced esto en memoria mia»
+**Lectura:** *Paráfrasis editorial original (no cita textual):* Pablo transmite lo que recibió del Señor: Jesús dio gracias, partió el pan y pidió a sus discípulos que repitieran ese gesto en memoria de él.
 
-**Fuente:** San Pablo apóstol, *Primera carta a los Corintios*, 1 Cor 11,24.  
-**Consulta:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/1CO/11/
+**Fuente:** San Pablo apóstol, *Primera carta a los Corintios*, 1 Cor 11,24. Traducción de referencia: *El libro del Pueblo de Dios* (Argentina, 1990).
+**Consulta:** https://www.vatican.va/archive/ESL0506/_PYA.HTM
 
 **Lectura y reflexión del día:** Pablo transmite las palabras de Jesús en la institución de la Eucaristía. La comunión con Cristo impulsa a vivir la entrega y la reconciliación; recibir a Jesús en el sacramento compromete a construir comunión y a rechazar la violencia.
 
@@ -103,7 +103,7 @@ Se aplica la estructura común: lectura y reflexión, pregunta para meditar, int
 **Lectura:** «La paz es el fruto de la justicia»
 
 **Fuente:** San Óscar Arnulfo Romero, *Homilía «La paz»*, 3 de julio de 1977, explicación de Isaías 32,17.  
-**Consulta:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/1CO/11/
+**Consulta:** https://www.vatican.va/archive/ESL0506/_INDEX.HTM
 
 **Lectura y reflexión del día:** Romero explica que la paz no es simplemente ausencia de guerra ni equilibrio basado en el miedo. La paz auténtica necesita justicia, respeto y reconciliación. No se construye silenciando a las víctimas ni justificando nuevas violencias.
 
@@ -167,9 +167,13 @@ Se aplica la estructura común: lectura y reflexión, pregunta para meditar, int
 **Oración del día:** San Óscar Romero, intercede para que seamos constructores de reconciliación. Ayúdanos a superar las divisiones y trabajar por una paz que haga visible el amor de Cristo.
 
 
+## Migración bíblica — 31-12-2026
+
+Las nueve referencias de esta novena se revisaron frente a *El libro del Pueblo de Dios* (traducción argentina, 1990). Las formulaciones literales de Torres Amat fueron sustituidas por paráfrasis editoriales originales. Las referencias se mantienen salvo ajustes de numeración para concordar con la edición de referencia. La aprobación editorial previa se conserva; los derechos continúan en evaluación y no se autoriza la integración en la PWA.
+
 ## Derechos y reutilización
 
-- Las citas bíblicas de Torres Amat 1883–1884 son de dominio público; la transcripción de Emendatio declara licencia CC0-1.0. Conservar referencia de edición y atribución.
+- Las lecturas bíblicas se migraron a paráfrasis editoriales originales basadas en El libro del Pueblo de Dios, La Biblia (traducción argentina; ficha digital Vatican.va, edición 1990). Las lecturas se presentan como paráfrasis editoriales originales, no como citas textuales. Los derechos de la traducción permanecen sujetos a evaluación.0. Conservar referencia de edición y atribución.
 - Las homilías de Romero se encuentran en transcripciones de un archivo especializado. El acceso abierto no equivale a permiso de reproducción; confirmar derechos de la edición/transcripción.
 - Los documentos pontificios oficiales se citan mediante fragmentos breves; verificar condiciones de reproducción antes de publicarlos.
 - La licencia MIT del código de la PWA no cubre textos editoriales ni traducciones contemporáneas.
