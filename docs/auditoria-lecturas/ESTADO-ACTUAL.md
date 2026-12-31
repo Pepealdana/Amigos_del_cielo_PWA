@@ -1,3 +1,14 @@
+### 2026-12-31 — Migración bíblica de 37 jornadas
+
+- Migradas las 37 jornadas identificadas con citas de Torres Amat / Emendatio: San Pier Giorgio Frassati (9), Santa Rita de Casia (9), San Pedro de San José de Betancur (9), San Óscar Arnulfo Romero (1) y Santa Mariana de Jesús (9).
+- Las formulaciones literales de Torres Amat se sustituyeron en la matriz por paráfrasis editoriales originales basadas en El libro del Pueblo de Dios (traducción argentina, 1990), consultada en Vatican.va. No se copian literalmente los pasajes de esa traducción.
+- Se ajustó la numeración de los Salmos a la edición de referencia: Frassati, Sal 18,3 (Vulgata 17,3); Rita, Sal 34,15 (Vulgata 33,15) y Sal 55,23 (Vulgata 54,23). Santa Mariana: Eclo 3,20 pasa a Eclo 3,18 según la numeración de la edición.
+- Se corrigieron atribuciones: Jn 15,4 en Santa Mariana corresponde a Jesús en el Evangelio según san Juan, no a Pablo; Heb 10,23 se atribuye al autor de Hebreos, sin adjudicarlo a Pablo.
+- Aprobación editorial previa conservada: 37/37. Verificación documental: 37/37. Derechos: 37/37 `cita_por_evaluar`. Integración: 0/37. No se modificó ningún JSON.
+- Se actualizaron las cinco propuestas y los cinco análisis integrales; la matriz y el inventario de fuentes se actualizan en este mismo cambio de auditoría.
+- Tras esta migración, las 40 novenas aprobadas y documentadas quedan alineadas con la traducción bíblica de referencia. Quedan 79 novenas por completar de las 119 estándar.
+- Inventario de fuentes: 395 registros.
+
 ### 2026-12-31 — Bloque editorial 3: novenas 38–40
 
 - Se completó el tercer bloque en orden de catálogo: Santo Toribio de Mogrovejo, San Juan Macías y Santa Teresa de Jesús de Los Andes.
