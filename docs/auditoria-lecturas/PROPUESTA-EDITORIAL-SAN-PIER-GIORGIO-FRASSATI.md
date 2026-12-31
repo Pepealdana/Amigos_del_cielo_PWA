@@ -29,7 +29,7 @@ No se atribuyen a Frassati frases bíblicas. Las nueve lecturas proceden de la B
 
 **Fuente:** Autor sapiencial, Libro de los Proverbios, Prov 3,5-6.  
 **Edición:** Félix Torres Amat, La Sagrada Biblia, nueva edición ilustrada por Gustavo Doré, Barcelona, Montaner y Simón, 1883–1884 (reimpresión de la 2.ª edición, Madrid 1832–1835). Transcripción de Emendatio, licencia CC0-1.0.  
-**Cotejo:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/PRO/3/
+**Cotejo:** https://www.vatican.va/archive/ESL0506/_INDEX.HTM
 
 **Lectura y reflexión del día:** Sustitución RVR1909 por Félix Torres Amat; texto cotejado literalmente con la transcripción Emendatio CC0-1.0. Se seleccionó una referencia pertinente sin duplicado transversal en el CSV. La vida espiritual no comienza solamente después de una gran crisis. También puede crecer poco a poco, mediante la oración, los sacramentos, el estudio y las decisiones diarias.
 
@@ -51,7 +51,7 @@ No se atribuyen a Frassati frases bíblicas. Las nueve lecturas proceden de la B
 
 **Fuente:** Jesucristo, según san Juan, Evangelio según san Juan, Jn 6,35.  
 **Edición:** Félix Torres Amat, La Sagrada Biblia, nueva edición ilustrada por Gustavo Doré, Barcelona, Montaner y Simón, 1883–1884 (reimpresión de la 2.ª edición, Madrid 1832–1835). Transcripción de Emendatio, licencia CC0-1.0.  
-**Cotejo:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/JHN/6/
+**Cotejo:** https://www.vatican.va/archive/ESL0506/_INDEX.HTM
 
 **Lectura y reflexión del día:** Sustitución RVR1909 por Félix Torres Amat; texto cotejado literalmente con la transcripción Emendatio CC0-1.0. Se seleccionó una referencia pertinente sin duplicado transversal en el CSV. La oración cristiana no es una pausa aislada de la vida. Puede convertirse en la fuente desde la cual aprendemos a mirar a los demás con mayor atención y misericordia.
 
@@ -73,7 +73,7 @@ No se atribuyen a Frassati frases bíblicas. Las nueve lecturas proceden de la B
 
 **Fuente:** San Juan, Primera carta de san Juan, 1 Jn 4,12.  
 **Edición:** Félix Torres Amat, La Sagrada Biblia, nueva edición ilustrada por Gustavo Doré, Barcelona, Montaner y Simón, 1883–1884 (reimpresión de la 2.ª edición, Madrid 1832–1835). Transcripción de Emendatio, licencia CC0-1.0.  
-**Cotejo:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/1JN/4/
+**Cotejo:** https://www.vatican.va/archive/ESL0506/_INDEX.HTM
 
 **Lectura y reflexión del día:** Sustitución RVR1909 por Félix Torres Amat; texto cotejado literalmente con la transcripción Emendatio CC0-1.0. Se seleccionó una referencia pertinente sin duplicado transversal en el CSV. La caridad puede comenzar con acciones sencillas: escuchar, visitar, compartir, acompañar y reconocer la dignidad de quien atraviesa una necesidad.
 
@@ -95,7 +95,7 @@ No se atribuyen a Frassati frases bíblicas. Las nueve lecturas proceden de la B
 
 **Fuente:** Autor sapiencial, Libro de los Proverbios, Prov 16,3.  
 **Edición:** Félix Torres Amat, La Sagrada Biblia, nueva edición ilustrada por Gustavo Doré, Barcelona, Montaner y Simón, 1883–1884 (reimpresión de la 2.ª edición, Madrid 1832–1835). Transcripción de Emendatio, licencia CC0-1.0.  
-**Cotejo:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/PRO/16/
+**Cotejo:** https://www.vatican.va/archive/ESL0506/_INDEX.HTM
 
 **Lectura y reflexión del día:** Sustitución RVR1909 por Félix Torres Amat; texto cotejado literalmente con la transcripción Emendatio CC0-1.0. Se seleccionó una referencia pertinente sin duplicado transversal en el CSV. Cumplir bien nuestras responsabilidades también puede formar parte de una vida cristiana. El estudio y el trabajo pueden convertirse en espacios de disciplina, servicio y crecimiento.
 
@@ -117,7 +117,7 @@ No se atribuyen a Frassati frases bíblicas. Las nueve lecturas proceden de la B
 
 **Fuente:** Autor sapiencial, Libro de los Proverbios, Prov 17,17.  
 **Edición:** Félix Torres Amat, La Sagrada Biblia, nueva edición ilustrada por Gustavo Doré, Barcelona, Montaner y Simón, 1883–1884 (reimpresión de la 2.ª edición, Madrid 1832–1835). Transcripción de Emendatio, licencia CC0-1.0.  
-**Cotejo:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/PRO/17/
+**Cotejo:** https://www.vatican.va/archive/ESL0506/_INDEX.HTM
 
 **Lectura y reflexión del día:** Sustitución RVR1909 por Félix Torres Amat; texto cotejado literalmente con la transcripción Emendatio CC0-1.0. Se seleccionó una referencia pertinente sin duplicado transversal en el CSV. Una amistad sana ayuda a crecer. También puede ser un lugar donde aprendemos a escuchar, corregirnos con respeto, compartir la fe y acompañarnos en las dificultades.
 
@@ -139,7 +139,7 @@ No se atribuyen a Frassati frases bíblicas. Las nueve lecturas proceden de la B
 
 **Fuente:** Autor de la Carta a los Hebreos, Carta a los Hebreos, Heb 12,14.  
 **Edición:** Félix Torres Amat, La Sagrada Biblia, nueva edición ilustrada por Gustavo Doré, Barcelona, Montaner y Simón, 1883–1884 (reimpresión de la 2.ª edición, Madrid 1832–1835). Transcripción de Emendatio, licencia CC0-1.0.  
-**Cotejo:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/HEB/12/
+**Cotejo:** https://www.vatican.va/archive/ESL0506/_INDEX.HTM
 
 **Lectura y reflexión del día:** Sustitución RVR1909 por Félix Torres Amat; texto cotejado literalmente con la transcripción Emendatio CC0-1.0. Se seleccionó una referencia pertinente sin duplicado transversal en el CSV. La fe puede llevarnos a asumir responsabilidades en nuestra comunidad. Servir al bien común también exige respeto, diálogo, responsabilidad y atención a quienes quedan al margen.
 
@@ -161,7 +161,7 @@ No se atribuyen a Frassati frases bíblicas. Las nueve lecturas proceden de la B
 
 **Fuente:** San Pablo, Carta a los Filipenses, Flp 4,4.  
 **Edición:** Félix Torres Amat, La Sagrada Biblia, nueva edición ilustrada por Gustavo Doré, Barcelona, Montaner y Simón, 1883–1884 (reimpresión de la 2.ª edición, Madrid 1832–1835). Transcripción de Emendatio, licencia CC0-1.0.  
-**Cotejo:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/PHP/4/
+**Cotejo:** https://www.vatican.va/archive/ESL0506/_INDEX.HTM
 
 **Lectura y reflexión del día:** Sustitución RVR1909 por Félix Torres Amat; texto cotejado literalmente con la transcripción Emendatio CC0-1.0. Se seleccionó una referencia pertinente sin duplicado transversal en el CSV. Crecer requiere camino, esfuerzo y paciencia. También necesitamos aprender a disfrutar sanamente de la vida, agradecer, compartir con otros y mantener una dirección.
 
@@ -183,7 +183,7 @@ No se atribuyen a Frassati frases bíblicas. Las nueve lecturas proceden de la B
 
 **Fuente:** Salmista, según el Salmo, Libro de los Salmos, Sal 17,3 (Vulgata; Sal 18,2 en numeración hebrea).  
 **Edición:** Félix Torres Amat, La Sagrada Biblia, nueva edición ilustrada por Gustavo Doré, Barcelona, Montaner y Simón, 1883–1884 (reimpresión de la 2.ª edición, Madrid 1832–1835). Transcripción de Emendatio, licencia CC0-1.0.  
-**Cotejo:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/PSA/17/
+**Cotejo:** https://www.vatican.va/archive/ESL0506/_INDEX.HTM
 
 **Lectura y reflexión del día:** Sustitución RVR1909 por Félix Torres Amat; texto cotejado literalmente con la transcripción Emendatio CC0-1.0. Se seleccionó una referencia pertinente sin duplicado transversal en el CSV. No siempre podemos elegir las circunstancias que atravesamos, pero sí podemos buscar maneras de conservar la esperanza, pedir ayuda y permanecer unidos a quienes nos acompañan.
 
@@ -205,7 +205,7 @@ No se atribuyen a Frassati frases bíblicas. Las nueve lecturas proceden de la B
 
 **Fuente:** Jesucristo, según san Juan, Evangelio según san Juan, Jn 14,4.  
 **Edición:** Félix Torres Amat, La Sagrada Biblia, nueva edición ilustrada por Gustavo Doré, Barcelona, Montaner y Simón, 1883–1884 (reimpresión de la 2.ª edición, Madrid 1832–1835). Transcripción de Emendatio, licencia CC0-1.0.  
-**Cotejo:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/JHN/14/
+**Cotejo:** https://www.vatican.va/archive/ESL0506/_INDEX.HTM
 
 **Lectura y reflexión del día:** Sustitución RVR1909 por Félix Torres Amat; texto cotejado literalmente con la transcripción Emendatio CC0-1.0. Se seleccionó una referencia pertinente sin duplicado transversal en el CSV. La santidad no exige una vida apartada de las responsabilidades ordinarias. Podemos orientar hacia Dios nuestro estudio, trabajo, amistades, tiempo libre, servicio y decisiones.
 
