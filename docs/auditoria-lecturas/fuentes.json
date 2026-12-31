@@ -2651,6 +2651,32 @@
       "copyright_notice": "La edición impresa de 1883–1884 es histórica y de dominio público. Emendatio declara CC0-1.0 para su transcripción, identifica canon católico y versificación Vulgata. La página de proyecto registra la procedencia y los escaneos de los cuatro volúmenes.",
       "rights_status": "cita_por_evaluar",
       "note": "Base bíblica de la propuesta editorial de San Pier Giorgio Frassati. Las nueve citas fueron cotejadas con los capítulos correspondientes. Mantener el estado cita_por_evaluar hasta el cierre jurídico transversal, aunque la edición y transcripción tengan riesgo bajo."
+    },
+    {
+      "id": "vatican-state-santa-rita-2026",
+      "title": "22 de mayo: Santa Rita de Casia",
+      "author": "Portal del Estado de la Ciudad del Vaticano",
+      "organization": "Estado de la Ciudad del Vaticano",
+      "url": "https://vaticanstate.va/es/component/content/article/22-de-mayo-santa-rita-de-casia.html?Itemid=356&catid=57",
+      "type": "official-ecclesial-biographical-source",
+      "location": "Biografía: vida familiar, reconciliación, ingreso en el monasterio y tradición de la espina",
+      "accessed": "2026-12-31",
+      "copyright_notice": "Fuente institucional consultada solo para verificación factual y paráfrasis propias; no se reproducen fragmentos extensos.",
+      "rights_status": "referencia_bibliografica_sin_reproduccion",
+      "note": "Fuente principal de contexto biográfico para Santa Rita. Señala nacimiento en 1381 y distingue etapas de esposa, madre, viuda y religiosa."
+    },
+    {
+      "id": "vatican-news-santa-rita",
+      "title": "Santa Rita de Casia, religiosa agustina",
+      "author": "Vatican News",
+      "organization": "Dicasterio para la Comunicación, Santa Sede",
+      "url": "https://www.vaticannews.va/es/santos/05/22/s--rita-de-casia--religiosa-agustina.html",
+      "type": "official-ecclesial-biographical-source",
+      "location": "Biografía y tradición devocional",
+      "accessed": "2026-12-31",
+      "copyright_notice": "Fuente institucional consultada solo para verificación factual y paráfrasis propias; no se reproducen fragmentos extensos.",
+      "rights_status": "referencia_bibliografica_sin_reproduccion",
+      "note": "La página menciona 1371 como año de nacimiento, discrepante con la ficha del Estado de la Ciudad del Vaticano que indica 1381. Registrar la discrepancia y no presentar el año como dato incontrovertido."
     }
   ]
 }
