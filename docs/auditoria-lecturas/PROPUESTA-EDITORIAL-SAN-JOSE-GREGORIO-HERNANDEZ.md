@@ -56,7 +56,7 @@ Se conservan los nueve temas, títulos e intenciones del JSON. La secuencia part
 
 **Pertinencia:** El pasaje ilumina el tema de la fe recibida y el agradecimiento por quienes nos formaron. Su aplicación debe considerar el contexto patriarcal antiguo y no justificar relaciones familiares dañinas.
 
-**Lectura y reflexión:** La fe no suele comenzar como una idea aislada: muchas veces llega a través de personas que nos enseñan a orar, a confiar y a tratar con dignidad a los demás. La tradición biográfica de José Gregorio recuerda la influencia de su madre en su formación cristiana. También nosotros podemos reconocer a quienes nos transmitieron valores y nos ayudaron a crecer. Agradecer esa herencia no significa idealizar a todas las familias ni ocultar sus heridas; significa acoger el bien recibido y procurar transmitirlo con respeto y libertad.
+**Lectura y reflexión:** La fe no suele comenzar como una idea aislada: muchas veces llega a través de personas que nos enseñan a orar, a confiar y a tratar con dignidad a los demás. La biografía oficial del Dicasterio señala que su madre le dio una sólida educación cristiana y recoge un testimonio en el que él reconoce su influencia; esa página no identifica la obra original de esa declaración. También nosotros podemos reconocer a quienes nos transmitieron valores y nos ayudaron a crecer. Agradecer esa herencia no significa idealizar a todas las familias ni ocultar sus heridas; significa acoger el bien recibido y procurar transmitirlo con respeto y libertad.
 
 **Para meditar:** ¿Qué persona me enseñó, con sus palabras o con su ejemplo, a vivir la fe y la caridad?
 
