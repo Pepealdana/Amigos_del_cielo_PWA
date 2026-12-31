@@ -4904,6 +4904,138 @@
       "accessed": "2026-12-31",
       "rights_status": "cita_por_evaluar",
       "note": "Capítulo consultado para cotejar referencia y redactar paráfrasis editorial original; no se reproduce literalmente la traducción. Acceso público no concede permiso de reproducción."
+    },
+    {
+      "id": "alberto-hurtado-vatican-biography",
+      "title": "Alberto Hurtado Cruchaga (1901-1952) — Biografía",
+      "author": "Santa Sede",
+      "organization": "Santa Sede",
+      "url": "https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_20051023_cruchaga_sp.html",
+      "type": "official-biography",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Biografía oficial: vida, servicio a los pobres, Hogar de Cristo, sindicalismo y enfermedad."
+    },
+    {
+      "id": "alberto-hurtado-canonization-homily",
+      "title": "23 de octubre de 2005 — Canonización de cinco beatos",
+      "author": "Benedicto XVI",
+      "organization": "Santa Sede",
+      "url": "https://www.vatican.va/content/benedict-xvi/es/homilies/2005/documents/hf_ben-xvi_hom_20051023_canonizations.html",
+      "type": "official-canonization-homily",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Contexto de oración, adoración eucarística y servicio a los pobres."
+    },
+    {
+      "id": "alberto-hurtado-beatification-homily",
+      "title": "Beatificación de cinco religiosos — Alberto Hurtado",
+      "author": "San Juan Pablo II",
+      "organization": "Santa Sede",
+      "url": "https://www.vatican.va/content/john-paul-ii/es/homilies/1994/documents/hf_jp-ii_hom_19941016_beatificazione.html",
+      "type": "official-beatification-homily",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Contexto del servicio, formación de laicos y justicia social."
+    },
+    {
+      "id": "brochero-canonization-libretto",
+      "title": "José Gabriel del Rosario Brochero — Librito de canonización",
+      "author": "Santa Sede",
+      "organization": "Santa Sede",
+      "url": "https://www.vatican.va/news_services/liturgy/libretti/2016/20161016-libretto-canonizzazione.pdf#page=20",
+      "type": "official-canonization-biography",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Biografía oficial: misión pastoral, obras comunitarias, Ejercicios Espirituales y enfermedad."
+    },
+    {
+      "id": "brochero-canonization-homily",
+      "title": "Santa Misa y canonización de José Gabriel del Rosario Brochero",
+      "author": "Papa Francisco",
+      "organization": "Santa Sede",
+      "url": "https://www.vatican.va/content/francesco/es/homilies/2016/documents/papa-francesco_20161016_omelia-canonizzazione.html",
+      "type": "official-canonization-homily",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Documento pontificio del rito de canonización."
+    },
+    {
+      "id": "brochero-jubilee-second-meditation",
+      "title": "Retiro espiritual del Jubileo de los sacerdotes — Segunda meditación",
+      "author": "Papa Francisco",
+      "organization": "Santa Sede",
+      "url": "https://www.vatican.va/content/francesco/es/speeches/2016/june/documents/papa-francesco_20160602_giubileo-sacerdoti-seconda-meditazione.html",
+      "type": "official-papal-meditation",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Recoge expresiones atribuidas a Brochero; se usa como testimonio secundario, no como fuente autógrafa."
+    },
+    {
+      "id": "brochero-jubilee-third-meditation",
+      "title": "Retiro espiritual del Jubileo de los sacerdotes — Tercera meditación",
+      "author": "Papa Francisco",
+      "organization": "Santa Sede",
+      "url": "https://www.vatican.va/content/francesco/es/speeches/2016/june/documents/papa-francesco_20160602_giubileo-sacerdoti-terza-meditazione.html",
+      "type": "official-papal-meditation",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Recoge una expresión atribuida a Brochero sobre caridad pastoral; no se reproduce literalmente."
+    },
+    {
+      "id": "brochero-beatification-angelus",
+      "title": "Ángelus, 15 de septiembre de 2013",
+      "author": "Papa Francisco",
+      "organization": "Santa Sede",
+      "url": "https://www.vatican.va/content/francesco/es/angelus/2013/documents/papa-francesco_angelus_20130915.html",
+      "type": "official-papal-angelus",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Describe su cercanía a las comunidades y la difusión de los Ejercicios Espirituales."
+    },
+    {
+      "id": "carmen-canonization-libretto",
+      "title": "María Carmen Rendiles Martínez — Librito de canonización",
+      "author": "Santa Sede",
+      "organization": "Santa Sede",
+      "url": "https://www.vatican.va/news_services/liturgy/libretti/2025/20251019-libretto-canonizzazione.pdf#page=21",
+      "type": "official-canonization-biography",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Biografía oficial de canonización: vocación, carisma eucarístico, servicio, discapacidad y accidente."
+    },
+    {
+      "id": "carmen-canonization-homily",
+      "title": "Santa Misa con el Rito de Canonización de siete beatos",
+      "author": "Papa León XIV",
+      "organization": "Santa Sede",
+      "url": "https://press.vatican.va/content/salastampa/es/bollettino/pubblico/2025/10/19/191025A.html",
+      "type": "official-canonization-homily",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Homilía de canonización de 19 de octubre de 2025."
+    },
+    {
+      "id": "carmen-beatification-angelus",
+      "title": "Ángelus, 17 de junio de 2018",
+      "author": "Papa Francisco",
+      "organization": "Santa Sede",
+      "url": "https://www.vatican.va/content/francesco/es/angelus/2018/documents/papa-francesco_angelus_20180617.html",
+      "type": "official-papal-angelus",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Reconoce el servicio de Carmen y sus hermanas en parroquias, escuelas y junto a los necesitados."
+    },
+    {
+      "id": "carmen-miracle-decree",
+      "title": "Decretos de la Congregación para las Causas de los Santos",
+      "author": "Santa Sede",
+      "organization": "Santa Sede",
+      "url": "https://press.vatican.va/content/salastampa/es/bollettino/pubblico/2025/03/31/250331b.html",
+      "type": "official-decree",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Documento oficial sobre el milagro atribuido a la intercesión de María Carmen Rendiles."
     }
   ]
 }
