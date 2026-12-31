@@ -1,3 +1,11 @@
+### 2026-12-31 — aprobación editorial de Santa Rosa de Lima y avance a Santa Teresa de Ávila
+
+- El usuario aprobó globalmente las nueve jornadas de Santa Rosa de Lima. Se registraron 9/9 con `revision_editorial = aprobada_por_usuario`.
+- Derechos 9/9 permanecen `cita_por_evaluar`; integración 0/9 `no_integrada`. El JSON de aplicación no se modifica.
+- Aprobación editorial acumulada: 189/1.071 jornadas (17,65 %; 21/119 novenas). Verificación documental: 188/1.071. Jornadas con propuesta/documentación: 189. Derechos pendientes: 189; integración: 0.
+- La siguiente novena del catálogo maestro es **Santa Teresa de Ávila**, `data/santa-teresa-de-avila.json`. Se recuperaron nueve propuestas históricas del registro editorial de 2026-12-30, que serán cotejadas con fuentes primarias y el JSON vigente antes de presentar una nueva propuesta.
+- PR #246 sigue abierto, Draft y sin fusionar.
+
 ### 2026-12-31 — propuesta integral de Santa Rosa de Lima preparada
 
 - Se recuperó el trabajo documental previo de nueve jornadas desde PR #243 y el registro histórico `docs/registro-cotejo-novenas-v2.csv`; no se repitió la investigación ya hecha.
