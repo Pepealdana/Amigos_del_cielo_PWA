@@ -88,7 +88,7 @@ Las citas se mantienen breves y con localización precisa. Cuando la cita proced
 
 ### Día 5. La vocación y el amor — Descubrir el amor como centro de la vocación
 
-**Lectura:** «El amor lo abarca todo y reúne todas las vocaciones»
+**Lectura:** «El amor contenía todas las vocaciones»
 
 **Fuente:** Santa Teresa del Niño Jesús, *Manuscrito B*, Ms B, 3v; reflexión sobre las vocaciones en la Iglesia.  
 **Edición / procedencia:** Texto francés original del siglo XIX; traducción de trabajo propia, pendiente de cotejo con facsímil y edición crítica.  
@@ -160,7 +160,7 @@ Las citas se mantienen breves y con localización precisa. Cuando la cita proced
 
 ### Día 9. La misión y el legado — Servir y llevar esperanza más allá de uno mismo
 
-**Lectura:** «Quisiera salvar almas y olvidarme por ellas; quisiera ayudarlas incluso después de mi muerte»
+**Lectura:** «Quisiera salvar almas y olvidarme por ellas; quisiera salvarlas incluso después de mi muerte»
 
 **Fuente:** Santa Teresa del Niño Jesús, *Carta 221 al presbítero Adolphe Roulland*, LT 221, 19 de marzo de 1897; reflexión sobre la misión y la intercesión.  
 **Edición / procedencia:** Original francés del siglo XIX; traducción de trabajo propia cotejada con la transcripción archivística.  
