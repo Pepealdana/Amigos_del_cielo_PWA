@@ -1,3 +1,14 @@
+### 2026-12-31 — aprobación editorial de San José y continuidad con San Antonio de Padua
+
+- El usuario aprobó íntegramente la propuesta editorial de San José, con la instrucción de conservar el contenido tal como está propuesto.
+- Se registra aprobación editorial del usuario en las nueve filas de San José (revision_editorial = aprobada_por_usuario). Esto no equivale a aprobación para publicación ni a cierre de auditoría: los derechos de la edición bíblica siguen pendientes y las citas no se integran en la PWA.
+- Se añadió junto a cada una de las nueve citas de la propuesta la advertencia DERECHOS PENDIENTES; confirmar titular y condiciones de reproducción de la edición exacta de El libro del Pueblo de Dios (traducción argentina, 1990), y resolver si se solicita permiso o procede una cita limitada tras revisión jurídica. La estrategia de mostrar notas por cita, menú central de fuentes/permisos o una combinación se decidirá al completar las 119 novenas.
+- No se alteró el texto aprobado ni se modificó data/san-jose.json.
+- Según el orden real de data/catalog/santos.json, la siguiente novena es San Antonio de Padua (san-antonio-de-padua), archivo data/san-antonio-de-padua.json.
+- Se cotejaron contra el JSON los temas, títulos e intenciones de sus nueve jornadas y se completaron esas 27 celdas en la matriz. Este es únicamente avance estructural; el análisis editorial, fuentes, citas, derechos y control global de duplicados de San Antonio siguen pendientes.
+- La matriz mantiene separados los estados de aprobación editorial, derechos e integración.
+- Porcentajes verificados tras completar la estructura de San Antonio: auditoría editorial cerrada 0/1.071 (0,00%); novenas completamente cerradas 0/119 (0,00%); San José 0/9 jornadas con auditoría completa (0,00%); preparación estructural 18/1.071 (1,68%). Faltan 1.071 jornadas de auditoría editorial, 119 novenas completas y 1.053 filas de preparación estructural.
+
 # Estado actual — Auditoría de lecturas y reflexiones
 
 ### 2026-12-31 — revisión literal global de reflexiones, preguntas y acciones
@@ -211,6 +222,6 @@ Copiar y pegar el siguiente texto sin modificar:
 **Última actualización registrada:** 2026-12-31.  
 **Avance editorial aprobado:** 0/1.071 (0,00%); 1.071 pendientes.  
 **Novenas completas:** 0/119 (0,00%); 119 pendientes.  
-**San José:** 0/9 jornadas aprobadas (0,00%); 9 pendientes.  
-**Preparación estructural:** 9/1.071 (0,84%); 1.062 pendientes.  
-**Siguiente paso:** revisar y aprobar la propuesta integral de San José; resolver derechos de la edición bíblica antes de integrar el contenido en la aplicación.
+**San José:** propuesta editorial aprobada por el usuario 9/9; auditoría editorial completa 0/9 (0,00%), derechos pendientes e integración no realizada.  
+**Preparación estructural:** 18/1.071 (1,68%); 1.053 pendientes.  
+**Siguiente paso:** auditoría integral de San Antonio de Padua, siguiendo el orden maestro.
