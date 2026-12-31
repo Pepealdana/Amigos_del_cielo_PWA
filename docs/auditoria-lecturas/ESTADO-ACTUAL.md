@@ -1,3 +1,18 @@
+### 2026-12-31 — propuesta integral de San Camilo de Lelis preparada
+
+- Se confirmó en el catálogo maestro que San Camilo de Lelis es la duodécima novena, después de San Pedro Claver. Archivo `data/san-camilo-de-lelis.json`, SHA `4760789a8b98cba4115dbd84e507a4289e814f27`; no se modificó.
+- Se revisaron las nueve jornadas y se conservan sus temas, títulos e intenciones.
+- Se localizó una fuente propia del santo: *Regole della Compagnia delli Servi delli Infermi* (1584), Regla XXXIX, en la edición P. S. Vanti (1964). El editor explica que se conserva una copia muy fiel presentada por Camilo, no un autógrafo.
+- Propuesta: ocho pasajes bíblicos de El libro del Pueblo de Dios (1990) y una fuente propia del santo. Referencias: Salmo 51,12-15; Lucas 15,17-24; Eclesiástico 38,1-14; Regla XXXIX (1584); Efesios 4,11-16; Lucas 10,30-37; 2 Corintios 1,3-7; Gálatas 6,2-10; 1 Pedro 4,8-11.
+- Se consultaron fuentes vaticanas, camilianas, la edición de escritos de Vanti y estudios históricos de Donnelly (2021) y Cambridge University Press (2026).
+- Nueve referencias sin coincidencia exacta con las 99 referencias registradas de las once novenas anteriores. Revisión semántica global contra las restantes 108 novenas pendiente.
+- Nueve filas de matriz: `verificacion_documental = verificada`, `revision_editorial = por_revisar`, `estado_derechos = cita_por_evaluar`, `integracion_app = no_integrada`.
+- Fuentes añadidas al registro general; total esperado 133 IDs únicos.
+- Propuesta: `docs/auditoria-lecturas/PROPUESTA-EDITORIAL-SAN-CAMILO-DE-LELIS.md`. Análisis: `docs/auditoria-lecturas/ANALISIS-INTEGRAL-SAN-CAMILO-DE-LELIS.md`.
+- Avance al cierre: preparación estructural 117/1.071 (10,92%); propuestas aprobadas editorialmente 99/1.071 (9,24%; once novenas); auditoría completa 0/1.071 (0,00%); novenas completamente cerradas 0/119 (0,00%). San Camilo: propuesta 9/9, aprobación 0/9, derechos pendientes 9/9, integración 0/9.
+- Siguiente paso: presentar propuesta integral y esperar aprobación global. No iniciar la decimotercera novena hasta recibirla.
+- PR #246 permanece abierto, draft y sin fusionar. No fusionar sin autorización expresa.
+
 ### 2026-12-31 — aprobación editorial de San Pedro Claver e inicio de la siguiente novena
 
 - El usuario aprobó integralmente las nueve jornadas de San Pedro Claver. Las nueve filas quedan `revision_editorial = aprobada_por_usuario`; derechos `cita_por_evaluar`; integración `no_integrada`.
