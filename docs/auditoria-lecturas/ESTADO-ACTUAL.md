@@ -1,3 +1,19 @@
+### 2026-12-31 — propuesta integral de San Josemaría Escrivá preparada
+
+- San Josemaría Escrivá es la novena n.º 17 del catálogo maestro de santos, después de San José Gregorio Hernández. Archivo `data/san-josemaria-escriva.json`; SHA cotejado `a7e488e671f16f0b47c1d4c28e5224657e5ce76b`; JSON sin modificar.
+- Se leyeron los nueve días completos y se conservaron temas, títulos e intenciones.
+- Se cotejaron nueve referencias de escritos auténticos: *Camino* puntos 903, 359, 91 y 1; *Es Cristo que pasa* números 79, 98, 22 y 120; *Vía Crucis*, II Estación.
+- La biografía oficial del Vaticano confirma nacimiento, formación, discernimiento vocacional a partir de las huellas del carmelita, ordenación sacerdotal el 28 de marzo de 1925, servicio pastoral en Madrid, fundación del Opus Dei el 2 de octubre de 1928, muerte el 26 de junio de 1975 y canonización por Juan Pablo II el 6 de octubre de 2002.
+- Se distinguió el carisma particular del Opus Dei de la llamada universal a la santidad de todos los bautizados. Se contextualizó el sacerdocio ministerial con Lumen gentium 10.
+- El aviso legal de escriva.org identifica a Fundación Studium como titular, reserva derechos y señala permiso tácito para citar fragmentos no comerciales con atribución explícita. Compatibilidad de esta autorización con CC BY-NC-SA 4.0 del proyecto y distribución PWA pendiente. Las nueve citas mantienen `cita_por_evaluar`.
+- Las nueve referencias son distintas entre sí y no repiten exactamente obra/localización de las 135 jornadas anteriores con cita registrada. Control semántico global de reflexiones pendiente.
+- Fuentes nuevas registradas: nueve escritos auténticos, biografía oficial del Vaticano, bibliografía del Instituto Histórico San Josemaría, aviso legal de Fundación Studium y Lumen gentium 10.
+- Matriz: nueve filas con verificación documental `verificada`, revisión editorial `por_revisar`, derechos `cita_por_evaluar`, integración `no_integrada`.
+- Propuesta: `docs/auditoria-lecturas/PROPUESTA-EDITORIAL-SAN-JOSEMARIA-ESCRIVA.md`. Análisis: `docs/auditoria-lecturas/ANALISIS-INTEGRAL-SAN-JOSEMARIA-ESCRIVA.md`.
+- Avance global al preparar esta propuesta: preparación estructural 153/1.071 (14,29%); propuestas aprobadas editorialmente 144/1.071 (13,45%; 16 novenas); auditoría completa 0/1.071 (0,00%); novenas completamente cerradas 0/119 (0,00%). San Josemaría: propuesta 9/9, aprobación 0/9, derechos pendientes 9/9, integración 0/9.
+- Próximo paso: presentar la propuesta completa y esperar aprobación global. No iniciar la siguiente novena hasta recibirla.
+- PR #246 permanece abierto, draft y sin fusionar. No fusionar sin autorización expresa.
+
 ### 2026-12-31 — aprobación editorial de San José Gregorio Hernández
 
 - El usuario aprobó integralmente las nueve jornadas. Las nueve filas quedan `revision_editorial = aprobada_por_usuario`; se mantienen `estado_derechos = cita_por_evaluar` e `integracion_app = no_integrada`.
