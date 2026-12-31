@@ -1,3 +1,15 @@
+### 2026-12-31 — propuesta integral de Santa Teresa de Ávila preparada
+
+- Se recuperaron nueve propuestas históricas del registro editorial anterior y se cotejaron nuevamente con las fuentes textuales disponibles. La matriz actual tenía nueve filas vacías; se completaron.
+- Se priorizaron escritos auténticos de Teresa: `Libro de la vida`, `Camino de perfección` y `Las moradas`. Se retiró «la obediencia da fuerzas» porque la localización exacta en `Fundaciones` no estaba demostrada; se sustituyó por «amigo de ánimas animosas», `Vida` 13,2. No se incorporó el poema «Nada te turbe» como cita debido a las cautelas de atribución y variantes.
+- Se prepararon `PROPUESTA-EDITORIAL-SANTA-TERESA-DE-AVILA.md` y `ANALISIS-INTEGRAL-SANTA-TERESA-DE-AVILA.md`; se añadieron ocho fuentes a `fuentes.json`.
+- Santa Teresa: 9/9 con localización textual identificada y verificación documental registrada; 0/9 aprobadas, derechos 9/9 `cita_por_evaluar`, integración 0/9. El cotejo crítico de las ediciones/transcripciones sigue pendiente. JSON de la aplicación sin cambios.
+- Control literal: no se detectaron duplicados exactos entre las nueve propuestas ni contra las referencias y fragmentos registrados en la matriz actual. La revisión semántica global sigue pendiente.
+- Santa Rosa de Lima recibió aprobación editorial global: 9/9 `aprobada_por_usuario`; derechos 9/9 `cita_por_evaluar`; integración 0/9.
+- Aprobación editorial acumulada: 189/1.071 jornadas (17,65%; 21/119 novenas). Verificación documental: 197/1.071; propuestas/documentación: 198/1.071; derechos pendientes: 198; integración: 0.
+- La siguiente novena es Santa Teresita de Lisieux. No comenzar hasta que el usuario apruebe o solicite ajustes a Santa Teresa de Ávila.
+- PR #246 sigue abierto, Draft y sin fusionar.
+
 ### 2026-12-31 — aprobación editorial de Santa Rosa de Lima y avance a Santa Teresa de Ávila
 
 - El usuario aprobó globalmente las nueve jornadas de Santa Rosa de Lima. Se registraron 9/9 con `revision_editorial = aprobada_por_usuario`.
