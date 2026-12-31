@@ -1,3 +1,19 @@
+### 2026-12-31 — propuesta integral de San José Gregorio Hernández preparada
+
+- San José Gregorio Hernández es la novena n.º 16 del catálogo maestro de santos, después de San Expedito. Archivo `data/san-jose-gregorio-hernandez.json`; SHA cotejado `bcc65f1cced7d1499301dd697b92c8d402bbb80b`; JSON sin modificar.
+- Se leyeron los nueve días completos y se conservaron temas, títulos e intenciones.
+- Se verificó una cita auténtica de *Elementos de Filosofía*, Prólogo, p. 31 (original de 1912): «Esta filosofía me ha hecho posible la vida». La reimpresión de la Universidad Simón Bolívar (2022) declara licencia CC BY 4.0; compatibilidad con CC BY-NC-SA 4.0 del proyecto pendiente.
+- Fuentes biográficas oficiales confirman su formación médica y científica, docencia, atención gratuita a personas pobres, práctica de oración, intentos de vida religiosa interrumpidos por salud, muerte el 29 de junio de 1919 mientras llevaba medicina a un enfermo y canonización por León XIV el 19 de octubre de 2025.
+- El decreto oficial recoge el testimonio de que había ofrecido su vida a Dios por la paz en Europa. No se localizó la carta primaria; la propuesta lo presenta como testimonio transmitido, no como intercambio causal o explicación sobrenatural de su muerte.
+- Ocho referencias bíblicas: Eclesiástico 3,1-6; Efesios 2,8-10; Eclesiástico 7,32-33; Marcos 2,1-12; Marcos 1,35-39; Juan 14,27-31; Filipenses 2,12-16; 2 Corintios 9,6-11. Todas se cotejaron en *El libro del Pueblo de Dios* (1990), no coinciden exactamente con las referencias de las quince novenas anteriores ni entre sí.
+- Fuentes nuevas registradas: ocho referencias bíblicas, edición auténtica de *Elementos de Filosofía*, biografía/decreto/canonización del Dicasterio y artículo de la Sociedad Venezolana de Historia de la Medicina.
+- Comparación semántica global de reflexiones frente a las otras 135 jornadas pendiente.
+- Matriz: nueve filas con verificación documental `verificada`, revisión editorial `por_revisar`, derechos `cita_por_evaluar`, integración `no_integrada`.
+- Propuesta: `docs/auditoria-lecturas/PROPUESTA-EDITORIAL-SAN-JOSE-GREGORIO-HERNANDEZ.md`. Análisis: `docs/auditoria-lecturas/ANALISIS-INTEGRAL-SAN-JOSE-GREGORIO-HERNANDEZ.md`.
+- Avance global antes de aprobación: preparación estructural 144/1.071 (13,45%); propuestas aprobadas editorialmente 135/1.071 (12,60%; quince novenas); auditoría completa 0/1.071 (0,00%); novenas completamente cerradas 0/119 (0,00%). San José Gregorio Hernández: propuesta 9/9, aprobación 0/9, derechos pendientes 9/9, integración 0/9.
+- Próximo paso: presentar la propuesta completa y esperar aprobación global. No avanzar a la siguiente novena hasta recibirla.
+- PR #246 permanece abierto, draft y sin fusionar. No fusionar sin autorización expresa.
+
 ### 2026-12-31 — aprobación editorial de San Expedito
 
 - El usuario aprobó integralmente las nueve jornadas. Las nueve filas quedan `revision_editorial = aprobada_por_usuario`; se mantienen `estado_derechos = cita_por_evaluar` e `integracion_app = no_integrada`.
