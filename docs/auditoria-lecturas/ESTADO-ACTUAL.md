@@ -49,10 +49,11 @@ No ordenar alfabéticamente ni reconstruir el orden de memoria. Inventario confi
 ## 5. Punto exacto de reanudación
 
 - Novena que corresponde abordar primero: **San José** (`san-jose`).
-- Estado de San José: **pendiente de iniciar**.
-- Días de San José aprobados: ninguno registrado.
-- Siguiente acción obligatoria: abrir el catálogo vigente, confirmar el `sourceFile` de San José, leer el JSON real de contenido y cotejar sus nueve jornadas. Transcribir a las nueve filas correspondientes de la matriz los valores exactos de tema, título e intención (`tema_dia`, `titulo_dia`, `intencion_dia`). No proponer citas ni reflexiones antes de completar ese cotejo inicial.
-- Después, trabajar las jornadas de San José con el procedimiento de `INSTRUCCIONES-MAESTRAS.md` y `CONTROL-DE-CALIDAD.md`.
+- Estado de San José: **cotejo estructural inicial completado; auditoría editorial de citas todavía pendiente**.
+- Días cotejados con el JSON vigente: 1–9. Se transcribieron a la matriz los temas, títulos e intenciones de cada jornada.
+- Commit de matriz confirmado: `0e44bcefb3918bf91cb471d0ba262fb5826c5445`.
+- Hallazgo pendiente: en `data/san-jose.json`, el campo global `metadata.bibleTranslation` declara `Reina-Valera 1909`, mientras que las nueve entradas `days[].bible.translation` declaran `Torres Amat (edición de 1836)`. No se ha modificado el JSON. Debe auditarse y resolverse esta contradicción antes de considerar fiables las referencias bíblicas existentes.
+- Siguiente acción: revisar la coherencia de referencias bíblicas y metadatos de San José; después comenzar la investigación de citas/reflexiones para cada jornada conforme a `INSTRUCCIONES-MAESTRAS.md` y `CONTROL-DE-CALIDAD.md`.
 - Guardar los cambios en GitHub mediante commits frecuentes en la rama de trabajo. Confirmar cada commit y actualizar esta bitácora.
 - No fusionar PR #246 ni cambios posteriores a `main` sin revisión, validaciones y autorización explícita del usuario.
 
@@ -87,6 +88,17 @@ Mantener las entradas nuevas en orden cronológico inverso. Registrar solo traba
 - La matriz se validó estructuralmente con 1.071 filas de datos, 119 identificadores y 9 días por novena.
 - La matriz inicial no contiene todavía los temas, títulos e intenciones cotejados desde los JSON.
 
+
+
+### 2026-12-31 — primer cotejo de San José
+
+- Se verificó en `data/catalog/santos.json` que San José es el primer registro publicado y que su `sourceFile` es `data/san-jose.json`.
+- Se leyó el JSON vigente en `main` y se cotejaron sus nueve días.
+- Se completaron en las nueve filas de San José los campos `tema_dia`, `titulo_dia` e `intencion_dia` de la matriz.
+- Commit de matriz confirmado: `0e44bcefb3918bf91cb471d0ba262fb5826c5445`.
+- Hallazgo para revisar: el JSON tiene una contradicción entre `metadata.bibleTranslation` (Reina-Valera 1909) y `days[].bible.translation` (Torres Amat, edición de 1836). No se modificó el JSON; se debe resolver documentalmente antes de validar sus citas bíblicas.
+- No se ha seleccionado ni aprobado ninguna cita nueva. Las nueve jornadas siguen pendientes de auditoría editorial.
+
 ## 8. Instrucción breve para abrir un chat nuevo
 
 Copiar y pegar el siguiente texto sin modificar:
@@ -106,4 +118,4 @@ Copiar y pegar el siguiente texto sin modificar:
 ---
 
 **Última actualización registrada:** 2026-12-31.  
-**Siguiente paso:** cotejar las nueve jornadas de San José con el JSON vigente y completar en la matriz tema, título e intención antes de investigar citas.
+**Siguiente paso:** auditar la contradicción de traducción bíblica en San José y continuar con la investigación documental de sus nueve jornadas.
