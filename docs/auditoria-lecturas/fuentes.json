@@ -11,7 +11,7 @@
       "type": "biblical-primary-source",
       "location": "Mateo 1,19; 1,21; 1,24",
       "accessed": "2026-12-31",
-      "copyright_notice": "La página oficial de transcripción electrónica indica Copyright © Libreria Editrice Vaticana (2007). Una atribución de uso de la traducción de 1990 por USCCB identifica Copyright © 1990 Libreria Editrice Vaticana. Confirmar titularidad y condiciones aplicables a la edición exacta.",
+      "copyright_notice": "La transcripción electrónica vaticana identifica Copyright © Libreria Editrice Vaticana (2007). Una atribución de uso de la traducción argentina de 1990 por USCCB identifica Copyright © 1990 Libreria Editrice Vaticana. Otras ediciones posteriores identifican también a Fundación Palabra de Vida y Editorial Verbo Divino para el texto bíblico. Confirmar el titular y las condiciones de la versión exacta antes de reproducir.",
       "rights_status": "cita_por_evaluar",
       "note": "Texto cotejado literalmente para la jornada 1 de San José. La consulta oficial verifica la edición y el texto, pero no concede permiso de reproducción. No integrar hasta resolver el uso y los derechos."
     },
@@ -31,12 +31,12 @@
       "id": "biblia-pueblo-de-dios-mt-2",
       "title": "El libro del Pueblo de Dios — Evangelio según san Mateo, capítulo 2",
       "author": "Traducción argentina (1990)",
-      "organization": "Santa Sede / Libreria Editrice Vaticana",
+      "organization": "Libreria Editrice Vaticana; titularidad exacta de la edición a confirmar",
       "url": "https://www.vatican.va/archive/ESL0506/_PUC.HTM",
       "type": "biblical-primary-source",
       "location": "Mateo 2,13-23",
       "accessed": "2026-12-31",
-      "copyright_notice": "La edición consultada indica Copyright © Libreria Editrice Vaticana.",
+      "copyright_notice": "La transcripción electrónica vaticana identifica Copyright © Libreria Editrice Vaticana (2007). Una atribución de uso de la traducción argentina de 1990 por USCCB identifica Copyright © 1990 Libreria Editrice Vaticana. Otras ediciones posteriores identifican también a Fundación Palabra de Vida y Editorial Verbo Divino para el texto bíblico. Confirmar el titular y las condiciones de la versión exacta antes de reproducir.",
       "rights_status": "cita_por_evaluar",
       "note": "Fuente candidata para la huida a Egipto y el regreso; verificar el pasaje concreto y el alcance de reproducción antes de integrar."
     },
@@ -44,12 +44,12 @@
       "id": "biblia-pueblo-de-dios-lc-2",
       "title": "El libro del Pueblo de Dios — Evangelio según san Lucas, capítulo 2",
       "author": "Traducción argentina (1990)",
-      "organization": "Santa Sede / Libreria Editrice Vaticana",
+      "organization": "Libreria Editrice Vaticana; titularidad exacta de la edición a confirmar",
       "url": "https://press.vatican.va/archive/ESL0506/_PVK.HTM",
       "type": "biblical-primary-source",
       "location": "Lucas 2,7; 2,16; 2,19; 2,51-52",
       "accessed": "2026-12-31",
-      "copyright_notice": "La edición consultada indica Copyright © Libreria Editrice Vaticana.",
+      "copyright_notice": "La transcripción electrónica vaticana identifica Copyright © Libreria Editrice Vaticana (2007). Una atribución de uso de la traducción argentina de 1990 por USCCB identifica Copyright © 1990 Libreria Editrice Vaticana. Otras ediciones posteriores identifican también a Fundación Palabra de Vida y Editorial Verbo Divino para el texto bíblico. Confirmar el titular y las condiciones de la versión exacta antes de reproducir.",
       "rights_status": "cita_por_evaluar",
       "note": "Candidata para las escenas de Belén y Nazaret. Lucas 2,19 atribuye expresamente a María el guardar y meditar en el corazón; no atribuir esa acción a José."
     },
@@ -57,12 +57,12 @@
       "id": "biblia-pueblo-de-dios-mt-13",
       "title": "El libro del Pueblo de Dios — Evangelio según san Mateo, capítulo 13",
       "author": "Traducción argentina (1990)",
-      "organization": "Santa Sede / Libreria Editrice Vaticana",
+      "organization": "Libreria Editrice Vaticana; titularidad exacta de la edición a confirmar",
       "url": "https://www.vatican.va/archive/ESL0506/_PUN.HTM",
       "type": "biblical-primary-source",
       "location": "Mateo 13,55",
       "accessed": "2026-12-31",
-      "copyright_notice": "La edición consultada indica Copyright © Libreria Editrice Vaticana.",
+      "copyright_notice": "La transcripción electrónica vaticana identifica Copyright © Libreria Editrice Vaticana (2007). Una atribución de uso de la traducción argentina de 1990 por USCCB identifica Copyright © 1990 Libreria Editrice Vaticana. Otras ediciones posteriores identifican también a Fundación Palabra de Vida y Editorial Verbo Divino para el texto bíblico. Confirmar el titular y las condiciones de la versión exacta antes de reproducir.",
       "rights_status": "cita_por_evaluar",
       "note": "El pasaje identifica a Jesús como hijo del carpintero; no describe directamente una escena laboral de José."
     },
@@ -115,19 +115,6 @@
       "note": "Fuente oficial de contexto histórico que identifica el decreto Quemadmodum Deus y su fecha. No es el documento primario de 1870."
     },
     {
-      "id": "biblia-pueblo-de-dios-mt-1",
-      "title": "El libro del Pueblo de Dios — Evangelio según san Mateo, capítulo 1",
-      "author": "Traducción argentina (1990); texto bíblico atribuido a los evangelistas",
-      "organization": "Libreria Editrice Vaticana; titularidad exacta de la edición a confirmar",
-      "url": "https://www.vatican.va/archive/ESL0506/_PUB.HTM",
-      "type": "biblical-primary-source",
-      "location": "Mateo 1,19; 1,21; 1,24",
-      "accessed": "2026-12-31",
-      "copyright_notice": "La página oficial de transcripción electrónica indica Copyright © Libreria Editrice Vaticana (2007). Una atribución de uso de la traducción de 1990 por USCCB identifica Copyright © 1990 Libreria Editrice Vaticana. Confirmar titularidad y condiciones aplicables a la edición exacta.",
-      "rights_status": "cita_por_evaluar",
-      "note": "Candidatas para días 1, 2 y 3. Textos cotejados literalmente en la edición indicada. No integrar hasta resolver el uso de cita o permiso."
-    },
-    {
       "id": "biblia-pueblo-de-dios-salmo-37",
       "title": "El libro del Pueblo de Dios — Salmo 37",
       "author": "Salmo atribuido tradicionalmente a David; traducción argentina (1990)",
@@ -136,7 +123,7 @@
       "type": "biblical-primary-source",
       "location": "Salmo 37,5",
       "accessed": "2026-12-31",
-      "copyright_notice": "La transcripción electrónica vaticana identifica copyright de Libreria Editrice Vaticana; confirmar titularidad y condiciones de la traducción de 1990.",
+      "copyright_notice": "La transcripción electrónica vaticana identifica Copyright © Libreria Editrice Vaticana (2007). Una atribución de uso de la traducción argentina de 1990 por USCCB identifica Copyright © 1990 Libreria Editrice Vaticana. Otras ediciones posteriores identifican también a Fundación Palabra de Vida y Editorial Verbo Divino para el texto bíblico. Confirmar el titular y las condiciones de la versión exacta antes de reproducir.",
       "rights_status": "cita_por_evaluar",
       "note": "Candidata para el cierre del día 9. Es una invitación bíblica general a confiar en Dios, no una frase sobre San José."
     }
