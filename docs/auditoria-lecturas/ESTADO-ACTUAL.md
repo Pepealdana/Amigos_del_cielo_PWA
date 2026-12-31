@@ -1,3 +1,11 @@
+### 2026-12-31 — aprobación editorial de San Pío de Pietrelcina e inicio de la siguiente novena
+
+- El usuario aprobó integralmente las nueve jornadas de San Pío de Pietrelcina. Las nueve filas quedan `revision_editorial = aprobada_por_usuario`; derechos `cita_por_evaluar`; integración `no_integrada`.
+- La siguiente novena en el orden del catálogo maestro `data/catalog/santos.json` es San Pedro Claver (`san-pedro-claver`), archivo `data/san-pedro-claver.json`.
+- Avance: preparación estructural 99/1.071 (9,24%); propuestas aprobadas editorialmente 90/1.071 (8,40%; diez novenas); auditoría completa 0/1.071 (0,00%); novenas completamente cerradas 0/119 (0,00%).
+- San Pío: propuesta 9/9, aprobación 9/9, derechos pendientes 9/9, integración 0/9.
+- PR #246 permanece abierto, draft y sin fusionar. No fusionar sin autorización expresa.
+
 ### 2026-12-31 — propuesta integral de San Pío de Pietrelcina preparada
 
 - Se confirmó en el catálogo maestro que San Pío de Pietrelcina es la décima novena, después de San Martín de Porres. Archivo `data/san-pio-de-pietrelcina.json`, SHA `43d32efba471aaaa2703aea9f5e2ad88b80f5a1e`; no se modificó.
