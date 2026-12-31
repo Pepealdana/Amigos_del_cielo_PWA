@@ -2,6 +2,16 @@
 
 > **Bitácora operativa.** Actualizar este archivo al terminar cada sesión de trabajo y después de cada avance persistente relevante. Los datos de esta bitácora son una referencia de continuidad: antes de actuar, comprobar siempre GitHub y los archivos reales.
 
+### 2026-12-31 — análisis panorámico de San José y mapa preliminar de fuentes
+
+- Verificados nuevamente PR #246 (abierto, draft, no fusionado), rama `audit/lecturas-diarias-matriz-base` y head `5a5b033c5ca651ce9cbec804e77bdb3c6f13e01d` antes de iniciar.
+- Leído íntegramente el contenido de `data/san-jose.json`: nueve jornadas; cotejados los campos estructurales de la matriz.
+- Completado el diagnóstico panorámico: hilo conductor propuesto y función diferenciada para cada jornada. Se detectaron solapamientos entre días 1–3, 4–5 y 6–7; el día 8 requiere corregir el fundamento porque Lucas 2,19 se refiere a María, no a José; el día 9 debe cerrar con síntesis y compromiso, no repetir las jornadas.
+- Construido un mapa preliminar de fuentes para los nueve días. Se localizaron fuentes oficiales: El libro del Pueblo de Dios en Vatican.va, `Patris corde`, `Redemptoris custos` y una catequesis sobre San José trabajador.
+- El mapa es una propuesta de investigación, no una aprobación de citas. Derechos, literalidad/contexto de cada pasaje, comparación global de duplicados y revisión editorial siguen pendientes.
+- Se creó `docs/auditoria-lecturas/ANALISIS-INTEGRAL-SAN-JOSE.md` para conservar el diagnóstico y las fuentes candidatas. No se modificó `data/san-jose.json`, no se integró ninguna cita y no se marcó ninguna jornada como aprobada.
+- Avance verificado: auditoría editorial 0/1.071 (0,00%); novenas completas 0/119 (0,00%); San José 0/9 (0,00%); preparación estructural 9/1.071 (0,84%).
+
 ## 1. Estado general
 
 - Proyecto: Amigos del Cielo (PWA).
@@ -55,7 +65,7 @@ No ordenar alfabéticamente ni reconstruir el orden de memoria. Inventario confi
 - Hallazgo registrado: el JSON de San José mezcla una declaración global Reina-Valera 1909 con metadatos diarios Torres Amat (edición de 1836). Ambas traducciones quedan descartadas como fuente para esta auditoría.
 - **Regla bíblica vigente:** utilizar exclusivamente _El libro del Pueblo de Dios_ (traducción argentina, 1990), en la versión indicada por el usuario y consultada en Vatican.va: https://www.vatican.va/archive/ESL0506/_INDEX.HTM?hl=es-CO. Nunca usar Reina-Valera ni Torres Amat. Las citas bíblicas antiguas se reemplazarán durante la auditoría, jornada por jornada, después de cotejar el pasaje en la edición autorizada y evaluar los derechos. No basta con cambiar la etiqueta de traducción.
 - No se ha modificado todavía `data/san-jose.json` para reemplazar citas bíblicas. Esa sustitución se realizará como parte de la auditoría documentada de cada jornada.
-- Siguiente acción: iniciar la revisión de las citas bíblicas de San José y sustituir las que procedan de versiones descartadas por citas cotejadas con _El libro del Pueblo de Dios_; completar fuente, derechos y pertinencia antes de integrarlas.
+- Siguiente acción: revisar el mapa preliminar de nueve fuentes, verificar cada candidata en contexto y evaluar derechos; después proponer ajustes editoriales y documentar la arquitectura definitiva antes de editar el JSON.
 - Guardar los cambios en GitHub mediante commits frecuentes en la rama de trabajo. Confirmar cada commit y actualizar esta bitácora.
 - No fusionar PR #246 ni cambios posteriores a `main` sin revisión, validaciones y autorización explícita del usuario.
 
@@ -160,4 +170,4 @@ Copiar y pegar el siguiente texto sin modificar:
 **Novenas completas:** 0/119 (0,00%); 119 pendientes.  
 **San José:** 0/9 jornadas aprobadas (0,00%); 9 pendientes.  
 **Preparación estructural:** 9/1.071 (0,84%); 1.062 pendientes.  
-**Siguiente paso:** auditar y sustituir las citas bíblicas de San José conforme a la edición obligatoria _El libro del Pueblo de Dios_, y continuar con la investigación documental de sus nueve jornadas.
+**Siguiente paso:** verificar en contexto las fuentes candidatas de las nueve jornadas de San José, evaluar derechos y cerrar la propuesta editorial integral antes de modificar el JSON.
