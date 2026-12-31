@@ -4469,9 +4469,9 @@
       "type": "biblical-catholic-translation",
       "location": "Biblia completa; 73 libros del canon católico",
       "accessed": "2026-12-31",
-      "copyright_notice": "Vatican.va identifica Copyright © Libreria Editrice Vaticana (2007) para la transcripción electrónica. La edición impresa de la traducción identifica © Fundación Palabra de Vida y Editorial Verbo Divino; un ejemplar consultado prohíbe la reproducción total o parcial sin autorización expresa. No asumir que el alojamiento en Vatican.va concede licencia para reproducir en la PWA.",
+      "copyright_notice": "El índice oficial de Vatican.va identifica Copyright © Libreria Editrice Vaticana (2007), indica que la fuente de la transcripción electrónica no está disponible y señala que puede imprimirse de la Conferencia Episcopal Argentina. La edición impresa actual identifica © del texto bíblico a Fundación Palabra de Vida y Editorial Verbo Divino y prohíbe reproducción sin autorización expresa.",
       "rights_status": "cita_por_evaluar",
-      "note": "Traducción argentina de 1990, elegida como referencia editorial por su lenguaje contemporáneo y su canon católico. Usar para cotejo textual y referencia; cualquier fragmento destinado a la PWA permanece pendiente de autorización o evaluación jurídica documentada."
+      "note": "La ficha digital vaticana presenta la traducción argentina con fecha 1990. La Editorial Verbo Divino informa que la primera edición de la traducción apareció en 1981 y que fue aprobada por la Conferencia Episcopal Argentina; AICA indica su uso en textos litúrgicos de países del Cono Sur. Se adopta como referencia editorial por su lenguaje actual y canon católico completo. No es de libre reproducción."
     },
     {
       "id": "lpd-toribio-jn10",
@@ -4700,6 +4700,30 @@
       "accessed": "2026-12-31",
       "rights_status": "cita_por_evaluar",
       "note": "Carta auténtica; el uso de «Solo Dios basta» se identifica como eco de santa Teresa de Ávila, no como frase original de Teresa de Los Andes. Derechos de transcripción/edición digital por verificar."
+    },
+    {
+      "id": "lpd-verbo-divino-edicion",
+      "title": "La Biblia. Libro del Pueblo de Dios — ficha editorial",
+      "author": "Armando J. Levoratti y Alfredo B. Trusso",
+      "organization": "Editorial Verbo Divino",
+      "url": "https://verbodivino.es/libro/2274/la-biblia-libro-del-pueblo-de-dios",
+      "type": "publisher-catalogue",
+      "location": "Traducción desde las lenguas originales; aprobación de la Conferencia Episcopal Argentina; primera edición de la traducción en 1981",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Fuente editorial para autoría, origen, aprobación episcopal y edición. No constituye licencia de reproducción."
+    },
+    {
+      "id": "lpd-aica-approval-liturgical",
+      "title": "Nueva edición de La Biblia. Libro del Pueblo de Dios",
+      "author": "Agencia Informativa Católica Argentina",
+      "organization": "AICA",
+      "url": "https://aica.org/noticia-nueva-edicin-de-la-biblia-libro-del-pueblo-dios",
+      "type": "institutional-news",
+      "location": "16 de febrero de 2016",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Confirma aprobación por la Conferencia Episcopal Argentina, uso litúrgico en países del Cono Sur y selección por Vatican.va para su sitio."
     }
   ]
 }
