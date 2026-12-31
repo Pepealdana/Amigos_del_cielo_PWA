@@ -66,7 +66,7 @@ Se aplica la estructura común: lectura y reflexión, pregunta para meditar, int
 
 ### Día 4. El servicio a los pobres — Poner los dones al servicio de los más vulnerables
 
-**Lectura:** «No mirando cada uno por lo que es suyo propio, sino por lo de los otros»
+**Lectura:** «Atendiendo cada cual no solamente al bien de sí mismo, sino á lo que redunda en bien del prójimo»
 
 **Fuente:** San Pablo apóstol, *Carta a los Filipenses*, Flp 2,4.  
 **Consulta:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/PHP/2/
@@ -83,9 +83,9 @@ Se aplica la estructura común: lectura y reflexión, pregunta para meditar, int
 
 ### Día 5. La oración — Encontrar en Dios la fuerza para servir
 
-**Lectura:** «ora en secreto á tu Padre»
+**Lectura:** «Orad sin intermision»
 
-**Fuente:** San Pablo apóstol, *Carta a los Romanos*, Mt 6,6.  
+**Fuente:** San Pablo apóstol, *Carta a los Romanos*, 1 Tes 5,17.  
 **Consulta:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/ROM/12/
 
 **Lectura y reflexión del día:** La oración sostiene la vida cristiana y ayuda a discernir cómo servir. En la homilía de canonización, Juan Pablo II destacó la profunda vida de oración del Hermano Pedro y recordó que su contemplación de Belén y de la Cruz alimentó su misericordia. La oración no sustituye la acción ni la responsabilidad.
@@ -100,7 +100,7 @@ Se aplica la estructura común: lectura y reflexión, pregunta para meditar, int
 
 ### Día 6. La atención a los enfermos — Acompañar la fragilidad con dignidad
 
-**Lectura:** «Honra al médico por la necesidad»
+**Lectura:** «Honra al médico; porque le necesitas»
 
 **Fuente:** Ben Sirá, *Libro del Eclesiástico*, Eclo 38,1.  
 **Consulta:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/SIR/38/
@@ -134,7 +134,7 @@ Se aplica la estructura común: lectura y reflexión, pregunta para meditar, int
 
 ### Día 8. La perseverancia — Continuar haciendo el bien aunque el camino sea difícil
 
-**Lectura:** «No nos cansemos, pues, de hacer bien»
+**Lectura:** «No nos cansemos pues de hacer bien»
 
 **Fuente:** San Pablo apóstol, *Carta a los Gálatas*, Gál 6,9.  
 **Consulta:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/GAL/6/
@@ -151,9 +151,9 @@ Se aplica la estructura común: lectura y reflexión, pregunta para meditar, int
 
 ### Día 9. Una vida hecha caridad — Hacer de la fe un servicio cotidiano
 
-**Lectura:** «Todas vuestras cosas háganse con caridad»
+**Lectura:** «Comunique cada cual al prójimo la gracia ó don, segun que la recibió»
 
-**Fuente:** San Pablo apóstol, *Carta a los Colosenses*, 1 Cor 16,14.  
+**Fuente:** San Pablo apóstol, *Carta a los Colosenses*, 1 Pe 4,10.  
 **Consulta:** https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/COL/3/
 
 **Lectura y reflexión del día:** Pablo invita a realizar las tareas con rectitud, no para agradar a los hombres. La homilía de canonización presentó al Hermano Pedro como ejemplo de misericordia humilde y de servicio a los más pobres. Su testimonio invita a convertir la fe en una práctica cotidiana, no en una búsqueda de reconocimiento.
