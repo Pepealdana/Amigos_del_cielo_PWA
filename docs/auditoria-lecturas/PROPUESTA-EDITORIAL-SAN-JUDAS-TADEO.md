@@ -227,3 +227,11 @@ La propuesta conserva los nueve temas, títulos, intenciones, compromisos y orac
 - JSON de la aplicación sin modificar. Integración en la PWA: 0/9.
 
 **Decisión solicitada:** aprobación editorial global de las nueve jornadas. Esta aprobación no autoriza por sí sola la integración ni sustituye el cierre jurídico transversal.
+
+
+## Registro de decisión editorial
+
+- **Estado:** aprobada globalmente por el usuario el 31-12-2026 (9/9 jornadas).
+- **Alcance:** aprobación editorial de la propuesta; no constituye autorización jurídica ni aprobación de integración en la PWA.
+- **Derechos:** 9/9 continúan en evaluación transversal.
+- **Integración:** 0/9; JSON de aplicación sin modificar.
