@@ -75,6 +75,17 @@ No ordenar alfabéticamente ni reconstruir el orden de memoria. Inventario confi
 
 ## 7. Registro de sesiones y commits
 
+### 2026-12-31 — cambio del método: auditoría integral por novena
+
+- Por indicación del usuario, se adopta la novena completa como unidad principal de análisis. Se deja de trabajar mediante investigación aislada y secuencial de cada día.
+- El nuevo procedimiento comienza con lectura integral de los nueve días, definición del hilo conductor y progresión espiritual, identificación de la función de cada jornada y detección de redundancias.
+- Después se construye una arquitectura comparativa de fuentes y citas para los nueve días, con control de repeticiones interno y global. La verificación de literalidad, autoría, contexto y derechos se mantiene individual para cada cita.
+- La novena se revisará de nuevo como conjunto antes de integrar y cerrar sus nueve jornadas.
+- Se actualizaron INSTRUCCIONES-MAESTRAS.md, CONTROL-DE-CALIDAD.md y README.md para fijar el método.
+- El trabajo previo del día 1 de San José queda como candidato preliminar, no aprobado. No se continúa aislando el día 1: el siguiente paso es analizar de manera panorámica los nueve días de San José y construir su mapa de progresión.
+- Porcentajes al cierre: auditoría editorial aprobada 0/1.071 (0,00%); novenas completas 0/119 (0,00%); San José 0/9 (0,00%); preparación estructural 9/1.071 (0,84%).
+
+
 ### 2026-12-31 — criterios de autoría y seguimiento porcentual; inicio de San José
 
 - Se confirmó nuevamente que PR #246 sigue abierto, draft y sin fusionar; rama audit/lecturas-diarias-matriz-base; head previo c170634711bd94b3ba5316d360f6a49e4b883f54.
