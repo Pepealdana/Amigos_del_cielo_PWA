@@ -1,3 +1,16 @@
+### 2026-12-31 — reconciliación de matriz y continuidad tras San José Gregorio Hernández
+
+- Se confirmó la aprobación editorial global de San José Gregorio Hernández: nueve jornadas con `revision_editorial = aprobada_por_usuario`; los derechos permanecen `cita_por_evaluar` y la integración `no_integrada`.
+- Se corrigió en la matriz el error de serialización de las nueve intenciones de San José Gregorio Hernández (`[object Object]`), recuperándolas literalmente desde `data/san-jose-gregorio-hernandez.json`. No se modificó ese JSON ni la propuesta aprobada.
+- Se confirmó que la siguiente novena del catálogo maestro es San Josemaría Escrivá (n.º 17). Se reutilizó el análisis y la propuesta integral ya existentes en esta rama; no se repitió la investigación ni se sustituyeron sus citas.
+- Se sincronizaron las nueve filas de San Josemaría en la matriz con las citas, obras, localizaciones, reflexiones y preguntas de `PROPUESTA-EDITORIAL-SAN-JOSEMARIA-ESCRIVA.md` y `ANALISIS-INTEGRAL-SAN-JOSEMARIA-ESCRIVA.md`. Se mantuvieron `revision_editorial = por_revisar`, `estado_derechos = cita_por_evaluar` e `integracion_app = no_integrada`.
+- Se retiraron del registro de fuentes nueve entradas alternativas que no pertenecían a la propuesta existente y no se utilizan en la matriz.
+- Control literal de San Josemaría: nueve referencias distintas entre sí y sin coincidencia exacta de obra/localización con las 135 jornadas previas registradas; el control semántico global sigue pendiente.
+- Avance: preparación estructural 153/1.071 (14,29%); propuestas aprobadas editorialmente 144/1.071 (13,45%; 16 novenas); auditoría completa 0/1.071 (0,00%); novenas completamente cerradas 0/119 (0,00%).
+- San José Gregorio Hernández: propuesta y aprobación 9/9; derechos pendientes 9/9; integración 0/9. San Josemaría: propuesta 9/9; aprobación 0/9; derechos pendientes 9/9; integración 0/9.
+- Siguiente paso: presentar al usuario la propuesta integral de San Josemaría y esperar aprobación global. No iniciar la novena siguiente ni integrar contenido en la PWA antes de esa decisión.
+- PR #246 sigue abierto, draft y sin fusionar. No fusionar sin autorización explícita.
+
 ### 2026-12-31 — propuesta integral de San Josemaría Escrivá preparada
 
 - San Josemaría Escrivá es la novena n.º 17 del catálogo maestro de santos, después de San José Gregorio Hernández. Archivo `data/san-josemaria-escriva.json`; SHA cotejado `a7e488e671f16f0b47c1d4c28e5224657e5ce76b`; JSON sin modificar.
