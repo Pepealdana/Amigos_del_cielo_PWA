@@ -7,7 +7,7 @@
 - Aprobación editorial: 27/27 por autorización general. Verificación documental: 27/27. Derechos: 27/27 `cita_por_evaluar`. Integración: 0/27. Los tres JSON permanecen sin modificaciones.
 - Se añadieron al inventario las fuentes bíblicas y primarias del bloque.
 - Conteo de propuestas aprobadas y documentadas: 40/119 novenas (360/1.071 jornadas). Sin embargo, cinco novenas anteriores (37 jornadas) siguen con migración bíblica desde Torres Amat pendiente; por ello, el total plenamente alineado con la nueva política es 35/119 novenas, con 84 pendientes o reabiertas por migración. No mezclar este conteo con la sustitución transversal independiente de 63 novenas.
-- Inventario de fuentes: 378 registros.
+- Inventario de fuentes: 380 registros.
 - Siguiente bloque en orden de catálogo: San Alberto Hurtado, San José Gabriel del Rosario Brochero y Santa Carmen Rendiles Martínez.
 - PR #246 permanece abierto, Draft y sin fusionar.
 
