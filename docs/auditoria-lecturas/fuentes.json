@@ -625,6 +625,84 @@
       "copyright_notice": "Contenido editorial sujeto a derechos; se utiliza mediante paráfrasis.",
       "rights_status": "cita_por_evaluar",
       "note": "Síntesis académica reciente sobre el problema histórico franciscano. Destaca que los escritos propios son la fuente primaria más directa y distingue Reglas, Testamento, oraciones y Cántico."
+    },
+    {
+      "id": "autobiografia-san-ignacio-bastero-2022",
+      "title": "Autobiografía de San Ignacio de Loyola (Relato del peregrino)",
+      "author": "San Ignacio de Loyola; relato recogido por Luis Gonçalves da Câmara; edición de Juan Jesús Bastero Monserrat, S.J.",
+      "organization": "Comunidad S.J. del Salvador",
+      "url": "https://jesuitaszaragoza.es/wp-content/uploads/2024/01/DIGITAL_JJB-Autobiografia-Ignacio.pdf",
+      "type": "primary-autobiographical-testimony-edited",
+      "location": "§§1, 2, 8, 35 y 85",
+      "accessed": "2026-12-31",
+      "copyright_notice": "La edición digital de Juan Jesús Bastero Monserrat (Zaragoza, 2022) declara CC BY-NC-ND 4.0. La Autobiografía es un relato oral de Ignacio recogido por Luis Gonçalves da Câmara entre 1553 y 1555, no un texto escrito directamente por Ignacio. Evaluar si el uso de fragmentos es compatible con la licencia y con CC BY-NC-SA 4.0 del proyecto.",
+      "rights_status": "cita_por_evaluar",
+      "note": "Fuente primaria mediada: testimonio oral de Ignacio transcrito en tercera persona por Câmara. Cotejada para las jornadas 1, 2, 3, 4 y 7."
+    },
+    {
+      "id": "ejercicios-espirituales-ignacio-loyola-global",
+      "title": "Ejercicios Espirituales de San Ignacio de Loyola",
+      "author": "San Ignacio de Loyola",
+      "organization": "Centro de Espiritualidad Loyola / Loyola Global",
+      "url": "https://loyola.global/es/descargas/send/2-textos/76-ejercicios-espirituales-de-san-ignacio-de-loyola",
+      "type": "primary-spiritual-work",
+      "location": "Anotación 1; números [233] y [235], Contemplación para alcanzar amor",
+      "accessed": "2026-12-31",
+      "copyright_notice": "La transcripción española consultada no declara licencia explícita de reutilización. La obra original es del siglo XVI, pero los derechos de transcripción, edición y traducción moderna deben evaluarse por separado.",
+      "rights_status": "cita_por_evaluar",
+      "note": "Fuente primaria para el propósito de los Ejercicios y la Contemplación para alcanzar amor. Los números [233] y [235] se seleccionan para temas distintos y no se presenta el lema final fuera de contexto."
+    },
+    {
+      "id": "carta-ignacio-bobadilla-1543-iparraguirre",
+      "title": "Carta 24 al P. Nicolás Bobadilla, Roma, 1543",
+      "author": "San Ignacio de Loyola",
+      "organization": "Obras completas de San Ignacio de Loyola; edición de Ignacio Iparraguirre, S.J.; reproducción en Biblioteca Digital de Pedagogía Ignaciana",
+      "url": "https://pedagogiaignaciana.com/biblioteca-digital/biblioteca-general?catid=8&filename=Iparraguire+I.+1963+San-Ignacio-Obras-completas-617-1056.pdf&id=1985%3Aobras-completas-de-san-ignacio-de-loyola-parte-iii&view=file#page=63",
+      "type": "primary-letter",
+      "location": "Apartado 5.º; Obras completas, vol. III, pp. 658–662, especialmente p. 660; Epp. 1, 277–282",
+      "accessed": "2026-12-31",
+      "copyright_notice": "Edición moderna de Ignacio Iparraguirre, Madrid, 1963; la reproducción digital no concede permiso de reutilización. Derechos editoriales y condiciones de reproducción pendientes.",
+      "rights_status": "cita_por_evaluar",
+      "note": "Carta auténtica a un compañero. El fragmento expresa la disposición de Ignacio a recibir corrección fraterna; no debe aislarse para justificar humillación o abuso de autoridad."
+    },
+    {
+      "id": "francisco-audiencia-discernimiento-ignacio-2022",
+      "title": "Audiencia general del 7 de septiembre de 2022 — Catequesis sobre el discernimiento 2. Un ejemplo: Ignacio de Loyola",
+      "author": "Papa Francisco",
+      "organization": "Santa Sede",
+      "url": "https://www.vatican.va/content/francesco/es/audiences/2022/documents/20220907-udienza-generale.html",
+      "type": "official-pontifical-catechesis",
+      "location": "Convalecencia, Autobiografía §8, nacimiento del discernimiento y escucha de la propia historia",
+      "accessed": "2026-12-31",
+      "copyright_notice": "La consulta de Vatican.va no implica permiso de reproducción. Utilizada como fuente de contexto y paráfrasis, no para reproducir fragmentos extensos.",
+      "rights_status": "cita_por_evaluar",
+      "note": "Fuente pontificia oficial para interpretar el episodio de la convalecencia y evitar entender el discernimiento como oráculo o fatalismo."
+    },
+    {
+      "id": "jesuitas-global-san-ignacio-biografia",
+      "title": "San Ignacio de Loyola",
+      "author": "Tom Rochford, S.J.; traducción de Luis López-Yarto, S.J.",
+      "organization": "Compañía de Jesús",
+      "url": "https://www.jesuits.global/es/saint-blessed/saint-ignatius-of-loyola/",
+      "type": "official-institutional-biography",
+      "location": "Juventud, herida de Pamplona, convalecencia, peregrinación, compañeros y fundación de la Compañía",
+      "accessed": "2026-12-31",
+      "copyright_notice": "Contenido institucional sujeto a derechos; se utiliza mediante paráfrasis para contexto, no como fuente de citas literales de Ignacio.",
+      "rights_status": "cita_por_evaluar",
+      "note": "Síntesis biográfica oficial de la Compañía de Jesús; sirve para contextualizar la trayectoria y no sustituye el cotejo de fuentes primarias."
+    },
+    {
+      "id": "jesuitas-global-encontrar-dios-todas-cosas",
+      "title": "Encontrar a Dios en todas las cosas",
+      "author": "Compañía de Jesús",
+      "organization": "Curia General de la Compañía de Jesús",
+      "url": "https://www.jesuits.global/es/espiritualidad/encontrar-a-dios-en-todas-las-cosas/",
+      "type": "official-institutional-spirituality-reference",
+      "location": "Espiritualidad ignaciana, contemplación en la acción, justicia, paz y reconciliación",
+      "accessed": "2026-12-31",
+      "copyright_notice": "Contenido institucional sujeto a derechos; utilizado mediante paráfrasis, sin reproducir extractos.",
+      "rights_status": "cita_por_evaluar",
+      "note": "Fuente institucional para contextualizar el sentido de encontrar a Dios en la vida cotidiana y la relación entre contemplación y acción."
     }
   ]
 }
