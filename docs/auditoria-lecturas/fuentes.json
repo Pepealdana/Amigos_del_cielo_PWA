@@ -7329,6 +7329,30 @@
       "accessed": "2026-12-31",
       "rights_status": "cita_por_evaluar",
       "note": "Don Bosco dice haber tenido en sus manos y transcribe los recuerdos atribuidos a Savio. La fórmula italiana «La morte, ma non peccati» se conserva como recuerdo transmitido por su biógrafo; no se afirma que sobreviva el cuaderno autógrafo."
+    },
+    {
+      "id": "vatican-bible-hebrews11",
+      "title": "El libro del Pueblo de Dios — Hebreos 11",
+      "author": "El libro del Pueblo de Dios, traducción argentina (1990)",
+      "organization": "Vatican.va — archivo bíblico",
+      "url": "https://press.vatican.va/archive/ESL0506/_P109.HTM",
+      "type": "catholic-bible-primary-source",
+      "location": "Hebreos 11,13-16",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Pasaje cotejado en la traducción católica autorizada para el proyecto. La jornada utiliza paráfrasis original; consulta pública no equivale a permiso de reproducción."
+    },
+    {
+      "id": "alfonso-pratica-amare-gesu-capo-vi-upper",
+      "title": "Pratica di amar Gesù Cristo",
+      "author": "San Alfonso María de Ligorio",
+      "organization": "Opera Omnia — IntraText",
+      "url": "https://www.intratext.com/IXT/ITASA0000/_P2T4.HTM",
+      "type": "authentic-spiritual-work",
+      "location": "Capo VI, Caritas benigna est",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Misma página de la obra propia publicada en Nápoles en 1768; se conserva esta variante de URL exactamente como quedó registrada en la matriz. Paráfrasis original, derechos de transcripción pendientes."
     }
   ]
 }
