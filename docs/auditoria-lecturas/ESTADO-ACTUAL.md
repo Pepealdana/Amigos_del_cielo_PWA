@@ -4,69 +4,59 @@
 
 - Repositorio: `Pepealdana/Amigos_del_cielo_PWA`.
 - Rama: `audit/lecturas-diarias-matriz-base`.
-- Último commit verificado antes de esta actualización: `fae268be72483b84e07257feb80abd7ecf9922e2` — documentación de la estructura JSON y del bloqueo de renderizado de Fátima.
-- Matriz maestra: blob SHA `66e227e1617e54864e46f40a86ae01225431f8bd`; 1.071 registros y 29 columnas.
-- Propuesta editorial de Fátima: blob SHA `654cdbd8016a70c8af3c62101f914557cfbb826f`.
-- README operativo: blob SHA `12e2aeb850093ae4190333b507616eca4de1f135`.
-- JSON de Fátima `data/virgen-de-fatima.json`: blob SHA `6f374a6b237cda675ae6e802d150996b7adb322e`; sin cambios.
-- JSON de Carmen `data/virgen-del-carmen.json`: blob SHA `d3117c375133be027407b13f2bdb999c53207985`; sin cambios.
-- Registro `fuentes.json`: SHA original `d3af97222b7fdc8c18be5a32cd8d2328fbcf51f6`; sin cambio neto.
-- PR #246: abierto como Draft, no fusionado; su rama de origen coincide con la rama auditada.
+- Último commit verificado antes de esta actualización: `bd888bfec8072a42120664f6b69f167ebb59c240` — README actualizado con aprobación de Fátima y propuesta de Lourdes.
+- Matriz maestra: blob SHA `13661b1d542f13607750ec8ed320c40c7bfa7d9f`; 1.071 registros, 29 columnas, 1.071 claves únicas, 119 novenas y nueve jornadas por novena.
+- Propuesta integral de Fátima: `PROPUESTA-EDITORIAL-NUESTRA-SENORA-DE-FATIMA.md`; aprobada globalmente por el usuario.
+- Propuesta integral de Lourdes: `PROPUESTA-EDITORIAL-NUESTRA-SENORA-DE-LOURDES.md`; nueve jornadas en propuesta, pendiente de aprobación.
+- JSON de Fátima `data/virgen-de-fatima.json`: SHA `6f374a6b237cda675ae6e802d150996b7adb322e`; sin cambios.
+- JSON de Lourdes `data/virgen-de-lourdes.json`: SHA `fbc79d3479f39a43bb71ed3255f00ed6cb0cbb8f`; sin cambios.
+- JSON de Carmen `data/virgen-del-carmen.json`: SHA `d3117c375133be027407b13f2bdb999c53207985`; sin cambios.
+- Registro `fuentes.json`: SHA `d3af97222b7fdc8c18be5a32cd8d2328fbcf51f6`; sin cambio neto.
+- PR #246: abierto como Draft, no fusionado; la rama de origen coincide con la rama auditada.
 
 ## Avance editorial global recalculado desde la matriz
 
-- **79/119 novenas aprobadas**.
-- **711/1.071 jornadas aprobadas (66,39 %)**.
-- Quedan 40 novenas y 360 jornadas sin aprobación: nueve jornadas de Fátima en propuesta y 351 jornadas aún sin auditoría iniciada.
-- Nuestra Señora del Carmen (79) fue aprobada globalmente por el usuario el 2027-01-01; sus nueve filas están en `aprobada_por_usuario`.
-- El bloque 47–71 permanece aprobado globalmente; sus 225 jornadas están normalizadas.
-- Nuestra Señora de Fátima (80) es la novena actualmente en auditoría y no se suma todavía al avance aprobado.
+- **80/119 novenas aprobadas**.
+- **720/1.071 jornadas aprobadas (67,23 %)**.
+- Quedan 39 novenas y 351 jornadas sin aprobación: nueve jornadas de Lourdes en propuesta y 342 jornadas (82–119) aún sin auditoría iniciada.
+- Nuestra Señora del Carmen (79) y Nuestra Señora de Fátima (80) están en `aprobada_por_usuario`, nueve jornadas cada una.
+- Nuestra Señora de Lourdes (81) es la novena actual; sus nueve jornadas están completas documentalmente, pero siguen en `propuesta_en_revision` y no se suman al avance aprobado.
 
-## Resultado documental de Nuestra Señora de Fátima
+## Aprobación de Nuestra Señora de Fátima (80)
+
+El usuario aprobó globalmente la propuesta integral el 2027-01-01. Las nueve filas quedaron en `revision_editorial=aprobada_por_usuario`. Se mantienen `verificacion_documental=verificada`, `estado_derechos=cita_por_evaluar` e `integracion_app=no_integrada`. No se modificó el JSON ni se autorizó integración o publicación.
+
+## Auditoría documental de Nuestra Señora de Lourdes (81)
 
 - Se cotejaron los nueve temas, títulos e intenciones diarias con `days[n].theme`, `days[n].title` y `days[n].intention` del JSON; las nueve coincidencias son exactas.
-- Las nueve lecturas bíblicas vigentes se cotejaron en *El libro del Pueblo de Dios* (traducción argentina, 1990): Lucas 11,1-4; Marcos 1,14-15; Lucas 2,19; Romanos 12,1-2; Romanos 12,21; Filipenses 4,8-9; Romanos 5,3-5; Mateo 5,9; Hebreos 12,1-3.
-- Se seleccionaron nueve fuentes distintas y trazables: Biblia católica, catequesis y audiencias pontificias, el acto de consagración de san Juan Pablo II, una página institucional del Santuario de Fátima y documentos pontificios del viaje de Francisco a Fátima en 2017.
-- La propuesta distingue la Revelación pública de las revelaciones privadas: Fátima no completa la Revelación de Cristo ni exige adhesión de fe; su discernimiento se hace por su orientación al Evangelio.
-- La penitencia se explica como conversión libre, prudente y evangélica, nunca como búsqueda del dolor o daño corporal. La reparación se presenta como fruto de la misericordia y de la unión con Cristo.
-- Se compararon citas, reflexiones, preguntas e intenciones propuestas con las otras 1.062 jornadas. No se detectaron duplicados literales exactos. Los máximos de similitud léxica quedaron por debajo del umbral de revisión 0,45; el filtro no sustituye la lectura humana.
+- Se cotejaron las nueve referencias bíblicas vigentes en *El libro del Pueblo de Dios* (traducción argentina, 1990): Lucas 11,1-4; Marcos 1,14-15; Romanos 12,1-2; Juan 14,27; Romanos 12,15; Lucas 1,46-49; Romanos 5,3-5; 2 Corintios 1,3-4; Hebreos 12,1-3.
+- Se documentaron nueve fuentes distintas y trazables: oración atribuida a santa Bernardita reproducida por el Santuario; dos homilías de Benedicto XVI en Lourdes; una página institucional del Santuario; mensajes y homilías de san Juan Pablo II; un mensaje del papa Francisco.
+- Tres fuentes se marcan `C_secundaria_trazable` (días 1, 4 y 7) porque la página institucional o la cita papal no proporcionan el manuscrito o la edición primaria completa. Las otras seis se registran `A_primaria_oficial`.
+- Se revisó la cronología: dieciocho apariciones entre 11-02-1858 y 16-07-1858; juicio eclesial del obispo Laurence en 1862; fundación de la Oficina de Constataciones Médicas en 1883; Bernardita nació en 1844, murió en 1879 y fue canonizada en 1933.
+- Se explicó que el dogma de la Inmaculada Concepción fue proclamado por Pío IX en 1854, antes de las apariciones. El testimonio de 1858 no origina el dogma.
+- La propuesta advierte que el agua de Lourdes es agua natural y no debe presentarse como objeto mágico ni como garantía de curación. También distingue el reconocimiento eclesial de las apariciones del procedimiento médico para estudiar curaciones.
+- Control transversal de las nueve propuestas frente a las otras 1.062 jornadas: cero citas duplicadas literalmente. Máximos Jaccard: cita 0,286; reflexión 0,212; pregunta 0,400; intención alternativa 0,385. Todos por debajo del umbral 0,45; el filtro no sustituye revisión humana.
 - Las nueve filas están completas y mantienen `verificacion_documental=verificada`, `revision_editorial=propuesta_en_revision`, `estado_derechos=cita_por_evaluar` e `integracion_app=no_integrada`.
-- La propuesta editorial está registrada en `PROPUESTA-EDITORIAL-NUESTRA-SENORA-DE-FATIMA.md`; no está aprobada por el usuario.
+- La propuesta está registrada en `PROPUESTA-EDITORIAL-NUESTRA-SENORA-DE-LOURDES.md`; pendiente de aprobación global del usuario.
 
-## Observaciones históricas, editoriales y técnicas
+## Observaciones técnicas y restricciones de integración
 
-- El Santuario documenta las manifestaciones del Ángel en 1916 y el ciclo de apariciones de la Señora del Rosario entre mayo y octubre de 1917.
-- Francisco Marto murió el 04-04-1919 y Jacinta Marto el 20-02-1920, tras enfermar en el contexto de la epidemia de 1918. Conservar sus fechas individuales en futuras revisiones biográficas.
-- Lucía murió en el Carmelo de Santa Teresa, en Coimbra, el 13-02-2005. Francisco y Jacinta fueron canonizados el 13-05-2017.
-- El arreglo raíz `intentions[]` del JSON es la lista general y permanece separado de `days[n].intention`, que es la intención de cada jornada.
-- En el JSON vigente, `days[n].reflection` contiene preguntas breves, no reflexiones desarrolladas. La propuesta separa reflexión original y pregunta «Para meditar»; no se modifica el JSON.
-- **Incidencia técnica de renderizado aplicable a Carmen y Fátima:** `js/render/novena/dia.js` consulta `dia.intention?.text`, mientras los dos JSON almacenan `days[n].intention` como texto simple. Con el contrato actual, la intención diaria no se presenta mediante esa condición. No se modificó el JSON ni el renderizador; se requiere autorización, corrección compatible y pruebas de regresión antes de integrar.
-- El resto de los bloques `learning` y `life` de Fátima se conserva. Sus datos históricos principales fueron contrastados con la cronología y la documentación del Santuario.
+- En los JSON de Carmen, Fátima y Lourdes, `days[n].intention` es texto simple, mientras `js/render/novena/dia.js` consulta `dia.intention?.text`. La intención diaria no se presenta mediante esa condición. No se modificó ningún JSON ni el renderizador; se requiere autorización, corrección compatible y pruebas de regresión.
+- El arreglo raíz `intentions[]` se mantiene separado de `days[n].intention`; la matriz conserva la intención diaria literal del JSON.
+- La revisión jurídica transversal de citas bíblicas, documentos pontificios y contenidos del Santuario sigue pendiente. La aprobación editorial no resuelve derechos.
+- No modificar JSON de aplicación ni `fuentes.json`; no integrar contenido en la PWA; no fusionar PR #246.
+- Solicitar aprobación global explícita para Lourdes antes de cambiar sus nueve estados editoriales.
+- La siguiente novena en el orden del catálogo, una vez aprobada Lourdes, es la 82: Nuestra Señora de Luján (`virgen-de-lujan`), confirmada en `data/catalog/maria.json`.
 
-## Pendientes que bloquean integración y publicación
+## Commits relevantes de esta sesión
 
-1. **Revisión jurídica transversal:** evaluar permisos y límites de reproducción de citas bíblicas, documentos pontificios y contenidos del Santuario. Los nueve registros de Fátima y los nueve de Carmen siguen `cita_por_evaluar`.
-2. **Incidencia técnica del renderizador:** corregir, con autorización, la incompatibilidad de `dia.intention?.text` con las intenciones almacenadas como texto simple; probar Carmen y Fátima en regresión y revisar el diff.
-3. **Trazabilidad de fuentes de Carmen:** la ficha de Lucas 2 no enumera Lucas 2,19; la ficha del Ángelus de 1987 registra n. 2, mientras matriz y propuesta consignan nn. 2–3. El registro `fuentes.json` permanece sin modificar.
-4. **QA de integración:** no integrar ni fusionar hasta resolver derechos, compatibilidad de datos y pruebas.
-
-## Restricciones y continuidad
-
-- No modificar JSON de aplicación ni `fuentes.json`.
-- No integrar contenido en la PWA.
-- No fusionar PR #246.
-- Solicitar aprobación global explícita para las nueve jornadas de Fátima antes de cambiar sus estados editoriales.
-- Tras cerrar Fátima, confirmar en los catálogos el orden de la siguiente novena antes de comenzar.
-- Mantener separados aprobación editorial, verificación documental, derechos e integración técnica.
-
-## Commits relevantes
-
-- Aprobación editorial de Carmen: matriz `412b0112a084bf87253ea21eff939e9a2a9a737b`; propuesta `3f64a6f047cf60690c0580fa44b8fde4669e0b9f`.
-- Inicio de auditoría de Fátima: `055fee237f4133d9e7c5c984dd9e4b46ca2e6d0d`.
-- Cotejo bíblico y control semántico de Fátima: `b4192ee8499ddcb431dc48d3bb4f71fdde950939`.
-- Normalización del nivel de fuente: `e64ff1980a3583e523505811236824547d57bbc6`.
-- Propuesta integral de Fátima: `93c8cabe28fd0a8dbb732c69483a05e2083630a9`.
-- Documentación de estructura y renderizado: `fae268be72483b84e07257feb80abd7ecf9922e2`.
+- Aprobación de Fátima en matriz: `b46b9105fdf81e5845b1ed972e391706eeb64bef`.
+- Aprobación registrada en propuesta de Fátima: `28211336dfb89adde72c2e67920495d72c2fdce1`.
+- Inicio de auditoría de Lourdes: `7e3b58ee7e3a88edae5fef79db48d0bef9b420a1`.
+- Ajustes semánticos de Lourdes: `4cc995b9b1bdbe74add2cefbe4ab6224ef06d1dc`, `9c0d557d87d044e948ffa2749f9085d3e713b215`, `1759bc322e7068d53285f7500b3956a7f0dfaa0f`.
+- Cotejo transversal y niveles de fuente de Lourdes: `30376d033331e4c8bc77c82ea633fe4f31425be2`.
+- Propuesta integral de Lourdes: `5bb5a8e4f0eb416f847b59077e1c38b54a7fd212`.
+- README actualizado: `bd888bfec8072a42120664f6b69f167ebb59c240`.
 
 
 ---
