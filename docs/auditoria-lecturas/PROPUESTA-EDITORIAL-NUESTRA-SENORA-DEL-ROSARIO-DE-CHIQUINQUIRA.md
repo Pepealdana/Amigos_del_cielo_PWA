@@ -245,7 +245,7 @@ El hogar se construye mediante cuidado, escucha y responsabilidad compartida. Ca
 
 **Para meditar**
 
-¿Qué necesita hoy mi familia de mí: escucha, presencia, ayuda o una conversación pendiente?
+¿Qué hábito mío contribuye a la armonía del hogar y cuál debería corregir?
 
 **Intención del día**
 
