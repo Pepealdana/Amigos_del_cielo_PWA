@@ -35,12 +35,12 @@ La fe juvenil conduce a valentía, discernimiento, trabajo digno, confianza no s
 **Compromiso:** Pide orientación a una persona de confianza sobre una meta importante.  
 **Oración:** San Pancracio, acompaña a quienes están construyendo su futuro. Amén.
 
-### Día 4 — Trabajo: Buscar con responsabilidad
-**Lectura y reflexión:** El trabajo digno forma parte de la responsabilidad humana y debe respetar la justicia; buscar empleo no es motivo de vergüenza.  
+### Día 4 — Trabajo: Prepararse para una oportunidad
+**Lectura y reflexión:** La búsqueda laboral puede incluir preparación, aprendizaje y hábitos responsables. La falta de empleo no disminuye la dignidad de nadie ni debe convertirse en motivo de culpa.  
 **Fuente:** 2 Tesalonicenses 3,6–13; *El libro del Pueblo de Dios* (1990), paráfrasis original.  
-**Para meditar:** ¿Qué paso realista puedo dar hoy en mi búsqueda de empleo o formación?  
-**Intención:** Por las personas desempleadas y por quienes buscan mejores oportunidades laborales.  
-**Compromiso:** Actualiza una hoja de vida, consulta una oportunidad o fortalece una habilidad laboral.  
+**Para meditar:** ¿Qué habilidad concreta puedo fortalecer para ampliar mis oportunidades?  
+**Intención:** Por las personas desempleadas y por quienes necesitan formación para acceder a un trabajo digno.  
+**Compromiso:** Elige una habilidad y define un paso verificable para desarrollarla esta semana.  
 **Oración:** San Pancracio, acompaña a quienes buscan trabajo digno y oportunidades. Amén.
 
 ### Día 5 — Necesidades: Confiar sin superstición
