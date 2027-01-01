@@ -1106,3 +1106,5 @@ Copiar y pegar el siguiente texto sin modificar:
 - No se integraron las 27 lecturas diarias en la PWA ni se ejecutaron pruebas E2E o visuales. Se validó la sintaxis JSON, el número de jornadas y la consistencia matriz/fuentes. Los cambios en los JSON se limitaron a correcciones de citas de perfil y coherencia editorial ya existente.
 - PR #246 continúa abierto, Draft y sin fusionar.
 - No iniciar el bloque 12 hasta recibir aprobación expresa del usuario para el bloque 11.
+
+- Actualización final de fuentes del bloque 11: se localizaron y verificaron los capítulos directos que inicialmente tenían solo enlace al índice (Salmo 16, Eclesiástico 6, Proverbios 4, 1 Juan 3, Lucas 11, Efesios 4 y 2 Timoteo 4). Las 18 jornadas bíblicas del bloque ahora enlazan directamente al capítulo correspondiente de Vatican.va; las nueve jornadas de San Alfonso enlazan a sus escritos propios y la jornada autobiográfica de Domingo a la fuente salesiana de Don Bosco. Resultado actualizado: 600 fichas de fuentes, 600 IDs únicos y 27/27 URL de matriz cubiertas.
