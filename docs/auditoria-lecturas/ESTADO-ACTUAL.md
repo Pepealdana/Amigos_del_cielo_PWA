@@ -1,3 +1,15 @@
+# Hallazgo técnico separado de la auditoría editorial — 2027-01-01
+
+Al cotejar el contrato de datos con el renderizador se encontró una incompatibilidad que debe resolverse antes de integrar o validar la novena en la PWA:
+
+- En `data/virgen-del-carmen.json`, cada `days[n].intention` está almacenado como texto simple.
+- En `js/render/novena/dia.js`, `renderDia()` consulta `dia.intention?.text` y renderiza la intención diaria solo cuando esa propiedad existe.
+- Para el valor actual de Carmen, `dia.intention?.text` resulta indefinido; por tanto, el renderizador no presenta esa intención diaria con el contrato actual. La lista raíz `intentions[]` se presenta en otra sección y no reemplaza la intención del día.
+
+No se modificó ningún JSON ni código. Registrar como incidencia técnica de integración/QA, no como defecto editorial ni como aprobación. Antes de integrar, habrá que decidir y autorizar una corrección compatible (normalizar el JSON o adaptar el renderizador), probarla y revisar el diff. Se mantiene `integracion_app=no_integrada`.
+
+---
+
 # Corrección de trazabilidad — intenciones generales y diarias de Nuestra Señora del Carmen — 2027-01-01
 
 Durante la auditoría se detectó que `data/virgen-del-carmen.json` contiene dos estructuras distintas: `intentions[]`, usada por `js/render/novena/intenciones.js` como lista general, y `days[].intention`, usada por `js/render/novena/dia.js` dentro de cada jornada. La matriz estaba copiando el arreglo general a `intencion_dia`, lo que no correspondía al campo diario consumido por la PWA.
