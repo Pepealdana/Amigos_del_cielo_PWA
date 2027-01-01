@@ -7785,6 +7785,30 @@
       "accessed": "2026-12-31",
       "rights_status": "cita_por_evaluar",
       "note": "Estudio de 2003 que advierte que varias catequesis y partes de homilías fueron anotadas por oyentes y que Monnin resumió algunos manuscritos con retoques. Se usa para mantener cautela de transmisión y atribución."
+    },
+    {
+      "id": "newman-apologia-chapter1",
+      "title": "Apologia pro Vita Sua (1865)",
+      "author": "San John Henry Newman",
+      "organization": "Newman Reader",
+      "url": "https://newmanreader.org/works/apologia65/chapter1.html",
+      "type": "authentic-autobiographical-work",
+      "location": "Chapter 1, History of My Religious Opinions to the Year 1833",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Obra autobiográfica propia. El sitio Newman Reader declara derechos reservados sobre su edición digital; se emplea paráfrasis original y no cita literal."
+    },
+    {
+      "id": "newman-apologia-chapter4-1",
+      "title": "Apologia pro Vita Sua (1865)",
+      "author": "San John Henry Newman",
+      "organization": "Newman Reader",
+      "url": "https://newmanreader.org/works/apologia65/chapter4-1.html",
+      "type": "authentic-autobiographical-work",
+      "location": "Chapter 4, § 1: History of My Religious Opinions from 1841 to 1845",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Obra autobiográfica propia. El sitio Newman Reader declara derechos reservados sobre su edición digital; se emplea paráfrasis original y no cita literal."
     }
   ]
 }
