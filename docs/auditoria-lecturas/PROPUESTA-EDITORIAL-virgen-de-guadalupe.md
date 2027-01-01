@@ -95,8 +95,8 @@ No se detectaron coincidencias exactas de estas nueve referencias con otras jorn
 **Intención:** Por quienes viven angustia, enfermedad, dificultades económicas o incertidumbre.
 
 **Lectura bíblica:** Salmo 91,1-6 — *El libro del Pueblo de Dios* (1990).  
-**Fuente narrativa:** *Nican Mopohua*, §§118–121, consuelo a Juan Diego ante la enfermedad de su tío.  
-**Paráfrasis editorial:** Ante el temor de Juan Diego por la enfermedad de su tío, la Señora le ofrece consuelo y le pide que no permita que la angustia domine su corazón. El salmo presenta a Dios como refugio en medio del temor.
+**Fuente narrativa:** *Nican Mopohua*, §§94–117, preocupación de Juan Diego por la enfermedad de su tío y búsqueda de un sacerdote.  
+**Paráfrasis editorial:** Al conocer la enfermedad de su tío, Juan Diego se preocupa y busca un sacerdote para que pueda recibir atención. El salmo presenta a Dios como refugio en medio del temor, sin prometer que el sufrimiento desaparezca.
 
 **Reflexión:** El miedo no desaparece siempre con una frase ni la fe garantiza que una enfermedad o dificultad económica se resuelva como esperamos. La confianza puede ayudarnos a pedir apoyo y dar el siguiente paso posible. La devoción debe impulsar acompañamiento real, no sustituir la atención médica ni la ayuda social.
 
@@ -111,8 +111,8 @@ No se detectaron coincidencias exactas de estas nueve referencias con otras jorn
 **Intención:** Por las personas enfermas, solas o afligidas y por quienes las acompañan.
 
 **Lectura bíblica:** Eclesiástico 4,1-10 — *El libro del Pueblo de Dios* (1990).  
-**Fuente narrativa:** *Nican Mopohua*, §§111–117, preocupación de Juan Diego por su tío enfermo.  
-**Paráfrasis editorial:** Juan Diego explica a la Señora que su tío está gravemente enfermo y que necesita buscar un sacerdote para atenderlo. El Eclesiástico exhorta a no apartar el rostro del pobre ni rechazar la súplica del afligido.
+**Fuente narrativa:** *Nican Mopohua*, §§118–121, consuelo de la Señora a Juan Diego ante la enfermedad de su tío.  
+**Paráfrasis editorial:** La Señora sale al encuentro de Juan Diego, lo consuela por la enfermedad de su tío y lo anima a continuar la misión. El Eclesiástico exhorta a no apartar el rostro del pobre ni rechazar la súplica del afligido.
 
 **Reflexión:** La compasión no consiste solo en sentir pena. Se expresa al escuchar, acompañar, buscar ayuda y respetar las necesidades de quien está enfermo o afligido, sin invadir decisiones ni reemplazar la atención profesional.
 
