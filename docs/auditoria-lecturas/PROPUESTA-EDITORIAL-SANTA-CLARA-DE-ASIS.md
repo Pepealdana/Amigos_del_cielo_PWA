@@ -1,7 +1,8 @@
 # Propuesta editorial integral — Santa Clara de Asís (novena 48)
 
 **JSON cotejado:** `data/santa-clara-de-asis.json` (SHA `cb6984b87aa6cc07d4ae35e036c3b62caf39f722`).  
-**Estado:** propuesta integral para aprobación global; JSON no modificado; integración no realizada.
+**Estado:** aprobada globalmente por el usuario el 2027-01-01.
+**Aprobación global:** aprobada por el usuario el 2027-01-01. Las nueve filas de la matriz están en `aprobada_por_usuario`; `integracion_app=no_integrada`. Los derechos siguen pendientes de revisión jurídica transversal.
 
 ## Criterio documental
 Clara dejó escritos auténticos: Regla, Testamento y cuatro cartas conservadas a Inés de Praga. Se priorizan esos documentos y se identifican sus localizaciones mediante el mensaje de Juan Pablo II de 2003 y la audiencia de Benedicto XVI de 2010. No se le atribuyen frases populares sin localización. Las referencias bíblicas son paráfrasis originales de *El libro del Pueblo de Dios* (1990), no citas literales. [Mensaje pontificio](https://www.vatican.va/content/john-paul-ii/es/speeches/2003/august/documents/hf_jp-ii_spe_20030811_santa-chiara.html); [audiencia](https://www.vatican.va/content/benedict-xvi/es/audiences/2010/documents/hf_ben-xvi_aud_20100915.html).
