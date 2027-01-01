@@ -4,7 +4,7 @@
 
 - Repositorio: `Pepealdana/Amigos_del_cielo_PWA`.
 - Rama: `audit/lecturas-diarias-matriz-base`.
-- Último commit verificado antes de esta actualización: `bd888bfec8072a42120664f6b69f167ebb59c240` — README actualizado con aprobación de Fátima y propuesta de Lourdes.
+- Último commit verificado antes de esta actualización: `c90b0b3e541e9fb3bcfd891e0ba50b38579c3532` — README actualizado con aprobación de Fátima y propuesta de Lourdes.
 - Matriz maestra: blob SHA `13661b1d542f13607750ec8ed320c40c7bfa7d9f`; 1.071 registros, 29 columnas, 1.071 claves únicas, 119 novenas y nueve jornadas por novena.
 - Propuesta integral de Fátima: `PROPUESTA-EDITORIAL-NUESTRA-SENORA-DE-FATIMA.md`; aprobada globalmente por el usuario.
 - Propuesta integral de Lourdes: `PROPUESTA-EDITORIAL-NUESTRA-SENORA-DE-LOURDES.md`; nueve jornadas en propuesta, pendiente de aprobación.
@@ -16,11 +16,11 @@
 
 ## Avance editorial global recalculado desde la matriz
 
-- **80/119 novenas aprobadas**.
-- **720/1.071 jornadas aprobadas (67,23 %)**.
-- Quedan 39 novenas y 351 jornadas sin aprobación: nueve jornadas de Lourdes en propuesta y 342 jornadas (82–119) aún sin auditoría iniciada.
+- **81/119 novenas aprobadas**.
+- **729/1.071 jornadas aprobadas (68,07 %)**.
+- Quedan 38 novenas y 342 jornadas sin aprobación (82–119).
 - Nuestra Señora del Carmen (79) y Nuestra Señora de Fátima (80) están en `aprobada_por_usuario`, nueve jornadas cada una.
-- Nuestra Señora de Lourdes (81) es la novena actual; sus nueve jornadas están completas documentalmente, pero siguen en `propuesta_en_revision` y no se suman al avance aprobado.
+- Nuestra Señora de Lourdes (81) fue aprobada globalmente por el usuario el 2027-01-01; sus nueve filas están en `aprobada_por_usuario`. Derechos: `cita_por_evaluar`; integración: `no_integrada`.
 
 ## Aprobación de Nuestra Señora de Fátima (80)
 
@@ -1909,3 +1909,17 @@ Esta sección **sustituye el diagnóstico preliminar anterior** del bloque 13. S
 - Resultado final del filtro: **cero pares inter-novena por encima del umbral léxico 0,45**. Las coincidencias temáticas restantes se clasificaron como ejes pastorales intencionales y con enfoques diferenciados, no como duplicación de textos.
 - Informe detallado: `docs/auditoria-lecturas/INFORME-COTEJO-TRANSVERSAL-47-71.md`, commit `155d6636065f401a1b4238a0109b3cf1301eef4d`.
 - Los estados editoriales siguen `propuesta_en_revision`; no se cambia el porcentaje aprobado, no se modifican JSON, no se integra contenido y PR #246 permanece sin fusionar.
+
+
+## Aprobación de Nuestra Señora de Lourdes (81)
+
+- El usuario aprobó globalmente las nueve jornadas el 2027-01-01.
+- Las nueve filas de la matriz quedaron en `revision_editorial=aprobada_por_usuario`; commit de matriz `69f8b15b62f0b0ca75cb15b3dc8b127fee76880b`.
+- La propuesta integral registra la aprobación; commit `c90b0b3e541e9fb3bcfd891e0ba50b38579c3532`.
+- Se mantienen `verificacion_documental=verificada`, `estado_derechos=cita_por_evaluar` e `integracion_app=no_integrada`. JSON intacto.
+
+## Continuidad: Nuestra Señora de Luján (82)
+
+- Confirmada en el catálogo `data/catalog/maria.json` como `virgen-de-lujan`, inmediatamente después de Lourdes; JSON `data/virgen-de-lujan.json`, SHA `910d19bc3332ccfb80180a02faef19ba5b78e3fc`.
+- Sus nueve filas existen en la matriz y están pendientes de auditoría editorial.
+- Se inicia el diagnóstico integral de la novena 82. No modificar JSON, no integrar contenido y no fusionar PR #246. Mantener separados aprobación editorial, derechos y QA técnico.
