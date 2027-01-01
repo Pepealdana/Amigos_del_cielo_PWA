@@ -59,6 +59,87 @@
       "organization": "Estado de la Ciudad del Vaticano",
       "url": "https://www.vaticanstate.va/es/component/content/article/30-de-septiembre-san-jeronimo-doctor-de-la-iglesia.html?Itemid=356&catid=57",
       "type": "official"
+    },
+    {
+      "title": "Epistula 22, Ad Eustochium",
+      "author": "San Jerónimo",
+      "organization": "Nicene and Post-Nicene Fathers, Second Series, vol. 6; New Advent",
+      "url": "https://www.newadvent.org/fathers/3001022.htm",
+      "location": "§ 30, relato autobiográfico de su experiencia de conversión",
+      "type": "primary-patristic-work",
+      "note": "Traducción inglesa NPNF II.6 (1893); paráfrasis editorial original, no cita literal. Carta auténtica; el episodio se presenta como testimonio personal de Jerónimo, no como comprobación externa."
+    },
+    {
+      "title": "Epistula 122, Ad Rusticum",
+      "author": "San Jerónimo",
+      "organization": "Nicene and Post-Nicene Fathers, Second Series, vol. 6; New Advent",
+      "url": "https://www.newadvent.org/fathers/3001122.htm",
+      "location": "Pasaje sobre arrepentimiento, renovación y retorno del hijo pródigo",
+      "type": "primary-patristic-work",
+      "note": "Traducción inglesa NPNF II.6 (1893); paráfrasis editorial original, no cita literal. Carta auténtica a Rusticus; no confundir con el destinatario de la carta 125."
+    },
+    {
+      "title": "Epistula 53, Ad Paulinum",
+      "author": "San Jerónimo",
+      "organization": "Nicene and Post-Nicene Fathers, Second Series, vol. 6; New Advent",
+      "url": "https://www.newadvent.org/fathers/3001053.htm",
+      "location": "Carta completa, exposición de los libros bíblicos",
+      "type": "primary-patristic-work",
+      "note": "Traducción inglesa NPNF II.6 (1893); paráfrasis editorial original, no cita literal. Carta auténtica sobre el estudio diligente de las Escrituras."
+    },
+    {
+      "title": "Epistula 57, Ad Pammachium",
+      "author": "San Jerónimo",
+      "organization": "Nicene and Post-Nicene Fathers, Second Series, vol. 6; New Advent",
+      "url": "https://www.newadvent.org/fathers/3001057.htm",
+      "location": "§ 5, criterio de traducir el sentido y no palabra por palabra",
+      "type": "primary-patristic-work",
+      "note": "Traducción inglesa NPNF II.6 (1893); paráfrasis editorial original, no cita literal. Carta auténtica sobre teoría y práctica de la traducción."
+    },
+    {
+      "title": "Epistula 58, Ad Paulinum",
+      "author": "San Jerónimo",
+      "organization": "Nicene and Post-Nicene Fathers, Second Series, vol. 6; New Advent",
+      "url": "https://www.newadvent.org/fathers/3001058.htm",
+      "location": "§ 1, reflexión sobre edad, sabiduría y discernimiento",
+      "type": "primary-patristic-work",
+      "note": "Traducción inglesa NPNF II.6 (1893); paráfrasis editorial original, no cita literal. Carta auténtica."
+    },
+    {
+      "title": "Epistula 125, Ad Rusticum",
+      "author": "San Jerónimo",
+      "organization": "Nicene and Post-Nicene Fathers, Second Series, vol. 6; New Advent",
+      "url": "https://www.newadvent.org/fathers/3001125.htm",
+      "location": "§§ 34–35, vida de los monjes cenobitas: oración, salmos, Escritura y cuidado comunitario",
+      "type": "primary-patristic-work",
+      "note": "Traducción inglesa NPNF II.6 (1893); paráfrasis editorial original, no cita literal. Carta auténtica a un joven monje de Toulouse llamado Rusticus, distinto del destinatario de la carta 122."
+    },
+    {
+      "title": "Epistula 52, Ad Nepotianum",
+      "author": "San Jerónimo",
+      "organization": "Nicene and Post-Nicene Fathers, Second Series, vol. 6; New Advent",
+      "url": "https://www.newadvent.org/fathers/3001052.htm",
+      "location": "Carta completa, consejos sobre formación y deberes del clérigo",
+      "type": "primary-patristic-work",
+      "note": "Traducción inglesa NPNF II.6 (1893); paráfrasis editorial original, no cita literal. Carta auténtica, tratado sobre los deberes del clero."
+    },
+    {
+      "title": "Epistula 106, Ad Sunniam et Fretelam",
+      "author": "San Jerónimo",
+      "organization": "Nicene and Post-Nicene Fathers, Second Series, vol. 6; New Advent",
+      "url": "https://www.newadvent.org/fathers/3001106.htm",
+      "location": "Carta completa, respuestas sobre variantes del Salterio",
+      "type": "primary-patristic-work",
+      "note": "Traducción inglesa NPNF II.6 (1893); paráfrasis editorial original, no cita literal. Carta auténtica sobre crítica textual y comparación de versiones del Salterio."
+    },
+    {
+      "title": "De viris illustribus",
+      "author": "San Jerónimo",
+      "organization": "Nicene and Post-Nicene Fathers, Second Series, vol. 6; New Advent",
+      "url": "https://www.newadvent.org/fathers/2708.htm",
+      "location": "Prólogo a Dexter y capítulo 135, catálogo de las propias obras",
+      "type": "primary-patristic-work",
+      "note": "Traducción inglesa NPNF II.6 (1893); paráfrasis editorial original, no cita literal. Obra auténtica de Jerónimo; registra escritores cristianos y enumera sus propias obras."
     }
   ],
   "days": [
@@ -70,10 +151,7 @@
         "title": "Conozcamos su vida",
         "text": "Jerónimo nació hacia el año 347 en Estridón, localidad situada en una región fronteriza del Imperio romano. Su familia cristiana procuró que recibiera una educación sólida, y fue enviado a Roma para estudiar gramática, retórica y literatura. Aquella formación clásica le proporcionó herramientas que más tarde pondría al servicio de la lectura y explicación de las Escrituras."
       },
-      "learning": {
-        "title": "¿Qué podemos aprender?",
-        "text": "Jerónimo relata una experiencia de conversión que le hizo reconocer que su formación clásica no podía ocupar el lugar de su identidad cristiana."
-      },
+      "learning": "En su carta 22 a Eustoquio (§ 30), Jerónimo relata una experiencia autobiográfica en la que reconoce que su apego a la literatura clásica había desplazado su atención de la Escritura.",
       "virtue": "Búsqueda de la verdad",
       "reflection": "La conversión no exige despreciar los conocimientos adquiridos, sino ordenarlos para que sirvan a la verdad y a la vida en Cristo. Reconocer una contradicción entre lo que decimos creer y la manera en que vivimos puede ser el comienzo de un cambio real.",
       "intention": {
@@ -94,7 +172,7 @@
         "title": "Conozcamos su vida",
         "text": "Durante su juventud conoció de cerca la cultura y la vida urbana de Roma. Después recibió el bautismo y comenzó a orientar su vida hacia la búsqueda espiritual. Su camino no fue lineal: las tensiones interiores y el deseo de una vida más entregada lo llevaron a explorar distintas formas de comunidad y disciplina cristiana."
       },
-      "learning": "En su carta 125 a Rustico, Jerónimo anima a reconocer y corregir los defectos propios en vez de reaccionar con enojo contra quien los señala.",
+      "learning": "En su carta 122 a Rusticus, Jerónimo reflexiona sobre el arrepentimiento y la posibilidad de renovarse después de una caída; advierte contra la desesperación y anima a volver al bien.",
       "virtue": "Conversión",
       "reflection": "Reconocer un error no disminuye nuestra dignidad; nos permite actuar con mayor verdad. La corrección se vuelve fecunda cuando dejamos de buscar excusas, escuchamos lo que puede ayudarnos y traducimos lo aprendido en una conducta mejor.",
       "intention": {
@@ -115,10 +193,7 @@
         "title": "Conozcamos su vida",
         "text": "Jerónimo se vinculó a un grupo de cristianos ascetas en Aquileya y luego viajó hacia Oriente. En Antioquía profundizó su conocimiento del griego y vivió experiencias de retiro y estudio. Estos años ampliaron su comprensión de la tradición cristiana oriental y prepararon su trabajo posterior con los textos bíblicos."
       },
-      "learning": {
-        "title": "¿Qué podemos aprender?",
-        "text": "En su carta 53 a Paulino, Jerónimo anima al estudio diligente de las Escrituras y recorre la riqueza de sus libros."
-      },
+      "learning": "En su carta 53 a Paulino de Nola, Jerónimo anima al estudio diligente de las Escrituras y recorre la riqueza de sus libros.",
       "virtue": "Amor a la Escritura",
       "reflection": "La Biblia no se estudia para acumular datos religiosos, sino para conocer mejor a Dios y orientar la vida. La lectura atenta necesita tiempo, contexto y disposición para dejar que la Palabra cuestione nuestras decisiones.",
       "intention": {
@@ -184,10 +259,7 @@
         "title": "Conozcamos su vida",
         "text": "Tras la muerte del papa Dámaso, Jerónimo dejó Roma y se estableció en Belén alrededor del año 386. En Tierra Santa pudo continuar sus investigaciones cerca de los lugares vinculados a la historia bíblica. Su residencia en Belén se convirtió en un centro de estudio, vida monástica y acogida de peregrinos."
       },
-      "learning": {
-        "title": "¿Qué podemos aprender?",
-        "text": "En su carta 125 a Rustico, Jerónimo exhorta a aprender los salmos, orar sin cesar, mantener la atención interior y acompañar la oración con el trabajo cotidiano."
-      },
+      "learning": "En su carta 125 a un joven monje llamado Rusticus, Jerónimo describe la vida comunitaria y su relación con la oración, los salmos, la lectura de la Escritura y el cuidado fraterno.",
       "virtue": "Oración",
       "reflection": "La oración no es una actividad aislada de la vida diaria. Jerónimo propone unir la lectura de los salmos, la atención del corazón y el trabajo honesto. La disciplina espiritual no busca aparentar perfección, sino ordenar las ocupaciones para vivir con mayor constancia delante de Dios.",
       "intention": {
