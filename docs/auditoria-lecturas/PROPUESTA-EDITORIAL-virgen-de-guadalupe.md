@@ -100,7 +100,7 @@ Enlaces bíblicos:
 
 ### Día 4 — María lleva a Cristo
 **Título:** Ser presencia que consuela  
-**Lectura y reflexión del día:** **Eclesiástico 4,1-10 — El libro del Pueblo de Dios (1990).** El texto sapiencial exhorta a no apartar la mirada del pobre y a responder a la súplica de quien sufre. El decreto de la Santa Sede de 1999 destaca la solicitud de la devoción guadalupana por los pobres y necesitados.  
+**Lectura y reflexión del día:** **Eclesiástico 4,1-10 — El libro del Pueblo de Dios (1990).** El texto sapiencial exhorta a no apartar la mirada del pobre y a responder a la súplica de quien sufre. El Nican Mopohua (§§94–117) narra la preocupación de Juan Diego por su tío enfermo y su búsqueda de un sacerdote; el decreto de la Santa Sede de 1999 destaca la solicitud de la devoción guadalupana por los pobres y necesitados.  
 **Reflexión:** La devoción a María no se demuestra solo con palabras o peregrinaciones. También se expresa en la forma de tratar a quien está enfermo, solo o afligido. Acompañar comienza por escuchar, permanecer cerca y facilitar la ayuda que la persona necesita.  
 **Para meditar:** ¿Quién necesita hoy que me acerque, escuche y ofrezca una ayuda concreta sin invadir su libertad?  
 **Intención del día:** Por las personas enfermas, solas o afligidas y por quienes las acompañan.  
@@ -108,7 +108,7 @@ Enlaces bíblicos:
 
 ### Día 5 — Una casita sagrada
 **Título:** Hacer de la familia un lugar de encuentro  
-**Lectura y reflexión del día:** **Proverbios 24,3-4 — El libro del Pueblo de Dios (1990).** El pasaje relaciona la construcción de una casa con la sabiduría y la comprensión. El Nican Mopohua narra la petición de una casa de oración en el Tepeyac; esta referencia se relaciona por analogía con hogares que acogen, dialogan y cuidan, sin identificar el santuario con una vivienda doméstica.  
+**Lectura y reflexión del día:** **Proverbios 24,3-4 — El libro del Pueblo de Dios (1990).** El pasaje relaciona la construcción de una casa con la sabiduría y la comprensión. El Nican Mopohua narra la petición de una casa de oración (§§26–33), la solicitud de una señal al obispo (§§74–93) y la recolección de flores (§§124–142). Esta referencia se relaciona por analogía con hogares que acogen, dialogan y cuidan, sin identificar el santuario con una vivienda doméstica.  
 **Reflexión:** Una casa se vuelve lugar de encuentro cuando sus integrantes pueden hablar con respeto, pedir perdón y cuidar a quien atraviesa una dificultad. La narración del Nican Mopohua sobre la petición de una casa de oración (§§26–33), la solicitud de una señal al obispo (§§74–93) y la recolección de flores (§§124–142) se utiliza como contexto devocional. Proverbios 24,3-4 aporta una analogía sapiencial sobre construir con sabiduría; no se identifica el santuario del Tepeyac con una vivienda doméstica.  
 **Para meditar:** ¿Qué conversación, gesto de reconciliación o hábito de cuidado ayudaría a que mi hogar fuera un lugar más acogedor?  
 **Intención del día:** Por las familias que necesitan reconciliación, diálogo y paz.  
