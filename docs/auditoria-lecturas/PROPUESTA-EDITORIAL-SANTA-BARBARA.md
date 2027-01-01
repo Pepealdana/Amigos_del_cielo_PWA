@@ -1,7 +1,8 @@
 # Propuesta editorial integral — Santa Bárbara (novena 56)
 
 **JSON cotejado:** `data/santa-barbara.json` (SHA `26d838e293317a6933b96a9771ae167aa120429b`).  
-**Estado:** propuesta integral para aprobación global; JSON intacto; no integrada.
+**Estado:** aprobada globalmente por el usuario el 2027-01-01.
+**Aprobación global:** aprobada por el usuario el 2027-01-01. Las nueve filas de la matriz están en `aprobada_por_usuario`; `integracion_app=no_integrada`. Los derechos siguen pendientes de revisión jurídica transversal.
 
 ## Criterio documental
 La existencia histórica de Bárbara no puede reconstruirse con seguridad a partir de fuentes contemporáneas. La propuesta distingue memoria del culto, relatos hagiográficos y símbolos iconográficos. No presenta a Dióscoro, la torre ni detalles del martirio como hechos probados. Se priorizan el estudio histórico de la tradición y el testimonio del culto; el desarrollo del culto no demuestra por sí solo todos los episodios biográficos. Fuentes de control: el estudio historiográfico de Andréia Cristina Lopes Frazão da Silva, «A Legenda beate Barbare Virginis et Martiris do legendário abreviado de Juan Gil de Zamora (XIII-XIV)», *Specula. Revista de Humanidades y Espiritualidad* (2022), DOI [10.46583/specula_2022.3.1023](https://doi.org/10.46583/specula_2022.3.1023). El artículo analiza la circulación medieval del culto y una narración hagiográfica concreta; sirve para estudiar la tradición, no para demostrar los episodios biográficos como hechos. Se elimina la referencia genérica no verificable a UCM.
