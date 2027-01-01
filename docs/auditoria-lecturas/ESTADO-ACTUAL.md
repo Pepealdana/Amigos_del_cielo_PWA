@@ -2042,3 +2042,15 @@ No modificar JSON ni `fuentes.json`; no integrar contenido en la PWA; no fusiona
 - Métricas Jaccard finales contra las otras 1.062 jornadas: reflexión máximo 0.306; pregunta máximo 0.368; paráfrasis máximo 0.375. Intención vigente d8 coincide exactamente con Chiquinquirá 83 d8; la alternativa propuesta reduce el máximo Jaccard a 0.429 y permanece pendiente de aprobación.
 - Commit de matriz con controles finales: `e3292ff860f0e3ae8f0e8ce3cef4aaed48d9e0f9`; blob SHA `3ed1f40d8efab26bbac37d4f39094c17a4fe5bb5`.
 - No se modificó el JSON ni se integró contenido. La propuesta sigue pendiente de aprobación global.
+
+
+## Aprobación de Nuestra Señora de Coromoto (84) — 2027-01-01
+
+- Aprobación global expresa del usuario para las nueve jornadas, incluidas las alternativas editoriales de intención d3 y d8.
+- Nueve filas actualizadas a `revision_editorial=aprobada_por_usuario`; commit de matriz `3975e0d3480b6ca339e325b275b94079914e9d4c`.
+- Propuesta actualizada para registrar la decisión; commit `46abcc933e25481f9341a66e41a3e17306615e8e`.
+- Se mantienen 9/9 `verificacion_documental=verificada`, 9/9 `estado_derechos=cita_por_evaluar` y 9/9 `integracion_app=no_integrada`.
+- JSON de Coromoto sin cambios, SHA `12da4ad9111c2408b147e86dd557daa217f6597f` es del archivo siguiente y no del JSON de Coromoto; el SHA de Coromoto permanece `15cf79ea138bc5246892a613bb1d6afb0e8aa6fa`.
+- Recuento recalculado desde matriz: **84/119 novenas y 756/1.071 jornadas aprobadas (70.59 %)**. Pendientes: 35 novenas y 315 jornadas.
+- Siguiente entrada confirmada en catálogo: **Nuestra Señora de Suyapa** (virgen-de-suyapa), archivo `data/virgen-de-suyapa.json`.
+- No se modifica ningún JSON, no se integra contenido y PR #246 permanece sin fusionar.
