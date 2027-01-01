@@ -67,6 +67,16 @@ Este método evita búsquedas panorámicas repetidas y permite detectar redundan
 
 ## Estados controlados
 - `verificacion_documental`: `por_verificar`, `verificada`, `no_verificable`.
+- `revision_editorial`: `por_revisar`, `propuesta_en_revision`, `aprobada`, `aprobada_por_usuario`, `rechazada`.
+- `integracion_app`: `no_integrada`, `integrada`, `validada`.
+- `nivel_fuente`: `A_primaria_oficial`, `B_edicion_identificada`, `C_secundaria_trazable`, `no_verificable`.
+- `estado_derechos`: `dominio_publico_confirmado`, `licencia_compatible`, `cita_por_evaluar`, `permiso_requerido`, `no_determinado`.
+
+## Continuidad entre conversaciones
+La matriz maestra y la bitácora de GitHub son la fuente persistente del avance. Antes de continuar en un chat nuevo, pegar el contenido de `COMANDO-CONTINUIDAD-NUEVO-CHAT.md`. Consultar los documentos vigentes de la rama indicada y verificar el último commit; no utilizar recuentos históricos del chat. Al cerrar, actualizar matriz, propuesta, informe y bitácora según corresponda, y dejar indicada la siguiente novena pendiente.
+
+
+- `verificacion_documental`: `por_verificar`, `verificada`, `no_verificable`.
 - `revision_editorial`: `por_revisar`, `aprobada`, `rechazada`.
 - `integracion_app`: `no_integrada`, `integrada`, `validada`.
 - `nivel_fuente`: `A_primaria_oficial`, `B_edicion_identificada`, `C_secundaria_trazable`, `no_verificable`.
