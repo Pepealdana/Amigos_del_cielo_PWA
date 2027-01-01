@@ -1,3 +1,15 @@
+# Corrección de fuente — 2027-01-01
+
+Durante la comprobación final de las fuentes se confirmó la URL canónica del Mensaje de san Juan Pablo II a la Orden del Carmen (26-03-2001). Se sustituyó la ruta provisional por la URL oficial bajo `/messages/pont_messages/2001/` en la jornada 6 de la matriz y en la ficha correspondiente de `fuentes.json`. El texto citado y su localizador (n. 5) se cotejaron con el documento oficial. El resto de la propuesta y los estados no cambian.
+
+- Commit de corrección de matriz: `100445041bdbcac5a0588474cb57dd286d64455e`.
+- Commit de corrección del registro de fuentes: `beaa668112896a775fae4e2e91d57eb3f9e4312a`.
+- URL canónica: https://www.vatican.va/content/john-paul-ii/es/messages/pont_messages/2001/documents/hf_jp-ii_mes_20010326_ordine-carmelo.html
+- JSON sin modificar; PR #246 permanece abierto como Draft.
+
+
+---
+
 # Actualización operativa — 2027-01-01 — Novena 79 Nuestra Señora del Carmen
 
 ## Verificación de continuidad en GitHub
