@@ -66,7 +66,7 @@ La devoción a María debe conducir a Jesucristo. En Caná, María orienta a los
 
 Las cuatro referencias bíblicas (1 Reyes 18,36-39, Lucas 2,19, Lucas 1,38 y Juan 2,5) se cotejaron en **El libro del Pueblo de Dios (traducción argentina, 1990)**, consultado en Vatican.va. Se utilizan paráfrasis editoriales originales, no citas literales. Se descartan como citas principales Salmo 121,1-8, Gálatas 3,27 y Hebreos 12,1-3 por antecedentes de repetición o solapamiento ya identificados.
 
-**Nota de trazabilidad del registro de fuentes:** `fuentes.json` contiene una ficha reutilizable para Lucas 2, pero su localizador enumera Lucas 2,16 y 2,41, no Lucas 2,19. El versículo 2,19 sí está presente y fue cotejado en el capítulo oficial de *El libro del Pueblo de Dios*; queda pendiente sincronizar el localizador de esa ficha. La ficha existente de Juan 2,5 también está disponible. No se modifica `fuentes.json` ni ningún JSON de la aplicación en esta fase.
+**Nota de trazabilidad del registro de fuentes:** `fuentes.json` contiene una ficha reutilizable para Lucas 2, pero su localizador enumera Lucas 2,16 y 2,41, no Lucas 2,19. El versículo 2,19 sí está presente y fue cotejado en el capítulo oficial de *El libro del Pueblo de Dios*; queda pendiente sincronizar el localizador de esa ficha. La ficha existente de Juan 2,5 también está disponible. Además, la ficha `carmen79-jp2-angelus-1987` registra por ahora el n. 2, mientras que la reflexión del día 4 también parafrasea el n. 3; el localizador de esa ficha deberá ampliarse a nn. 2–3. No se modifica `fuentes.json` ni ningún JSON de la aplicación en esta fase.
 
 **Nota de fecha documental:** la página oficial del Mensaje a la Orden del Carmen está catalogada como 26-03-2001, mientras que el texto termina con la firma «Vaticano, 25 de marzo de 2001». Se conservan ambas referencias para evitar ocultar la discrepancia.
 
@@ -177,7 +177,7 @@ Después de orar y buscar consejo prudente, da un paso concreto hacia una decisi
 > «La Madre del Señor camina delante de nosotros para mostrarnos la senda que conduce a Cristo y hacérnosla accesible con su constante intercesión»
 
 *Procedencia:* San Juan Pablo II, Ángelus, 11 de octubre de 1987, n. 2.  
-*Localizador:* n. 2, María muestra la senda que conduce a Cristo  
+*Localizador:* nn. 2–3; n. 2, María muestra la senda que conduce a Cristo; n. 3, justicia, amor y paz  
 *Fuente:* https://www.vatican.va/content/john-paul-ii/es/angelus/1987/documents/hf_jp-ii_ang_19871011.html  
 *Relevancia:* El Papa presenta a María como quien muestra la senda hacia Cristo y orienta a los fieles a cumplir la voluntad del Hijo; corresponde directamente al tema y evita repetir la paráfrasis de Juan 2,5 ya utilizada en otra novena.
 
@@ -363,7 +363,7 @@ Escribe un compromiso sencillo y medible de oración o servicio y revísalo dent
 
 ## 6. Revisión transversal de repeticiones
 
-Se compararon localizadores, citas, reflexiones, preguntas e intenciones de las nueve jornadas con la matriz completa de 1.071 registros. La primera pasada detectó proximidades que exigían ajustes: la paráfrasis de Juan 2,5 del día 4 se aproximaba a la jornada 3 de San Juan Pablo II (novena 44); la intención vigente del día 9 coincide literalmente con Nuestra Señora de Guadalupe (novena 78, día 9); la intención vigente del día 8 compartía estructura con San Cayetano (14, día 4) y Santa Cecilia (55, día 7); además, algunas preguntas de los días 1, 2, 3, 7, 8 y 9 tenían formulaciones cercanas a otras novenas. Se resolvieron sustituyendo la fuente editorial del día 4 y reformulando las preguntas e intenciones propuestas de los días 1–4 y 7–9. Las intenciones originales del JSON se conservan en la matriz como dato vigente; las alternativas se presentan separadamente para aprobación. La comparación léxica es orientativa y no sustituye la revisión humana final.
+Se compararon localizadores, citas, reflexiones, preguntas e intenciones de las nueve jornadas con la matriz completa de 1.071 registros. La primera pasada detectó proximidades que exigían ajustes: la paráfrasis de Juan 2,5 del día 4 se aproximaba a la jornada 3 de San Juan Pablo II (novena 44); la intención vigente del día 9 coincide literalmente con Nuestra Señora de Guadalupe (novena 78, día 9); la intención vigente del día 8 compartía estructura con San Cayetano (14, día 4) y Santa Cecilia (55, día 7); además, algunas preguntas de los días 1, 2, 3, 7, 8 y 9 tenían formulaciones cercanas a otras novenas. Se resolvieron sustituyendo la fuente editorial del día 4 y reformulando las preguntas e intenciones propuestas de los días 1–4 y 7–9. Las intenciones originales del JSON se conservan en la matriz como dato vigente; las alternativas se presentan separadamente para aprobación. La revisión semántica humana de conjunto, realizada el 2027-01-01 sobre la versión actualizada de las nueve jornadas, confirma que sus funciones pastorales son diferenciadas y que no queda una duplicación sustancial que obligue a descartar la propuesta. La comparación léxica es orientativa y complementa, pero no sustituye, el juicio editorial.
 
 La jornada 8 utiliza una catequesis sobre la comunión eclesial, pero no vuelve a presentar como cita el texto de Hechos 1,14 ya empleado en otra novena. La jornada 9 evita Hebreos 12,1-3; la jornada 6 evita Gálatas 3,27; la jornada 5 no recicla Salmo 121,1-8.
 
