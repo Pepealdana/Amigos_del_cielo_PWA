@@ -2000,3 +2000,19 @@ No modificar JSON ni `fuentes.json`; no integrar contenido en la PWA; no fusiona
 - Avance editorial recalculado desde la matriz: **83/119 novenas y 747/1.071 jornadas (69,75 %)**. Quedan 36 novenas y 324 jornadas pendientes.
 - Siguiente novena según el orden del catálogo: **84, Nuestra Señora de Coromoto** (`virgen-de-coromoto`).
 - PR #246 permanece abierto como Draft, no fusionado. No se modificó ningún JSON ni `fuentes.json`.
+
+
+## Auditoría documental de Nuestra Señora de Coromoto (84) — 2027-01-01
+
+- Confirmada como la siguiente novena en `data/catalog/maria.json`, inmediatamente después de Chiquinquirá; ID `virgen-de-coromoto`.
+- JSON vigente `data/virgen-de-coromoto.json`, SHA `15cf79ea138bc5246892a613bb1d6afb0e8aa6fa`; leído íntegramente y sin modificación.
+- Propuesta integral creada en `PROPUESTA-EDITORIAL-NUESTRA-SENORA-DE-COROMOTO.md`; commit `cf9913909c3f9fbc1f8641d7070c8e8c6a4ab227`.
+- Nueve filas documentadas en la matriz; commit `34531ed0857b792f9cf32ea48fb1de2ec2837d89`, blob SHA `96bca4e70888d0724d3fee7a6309b60ab9ec5d2e`.
+- Las nueve filas conservan literalmente tema, título e intención diaria de `days[n]` del JSON; se registran 9/9 `verificacion_documental=verificada`, 9/9 `revision_editorial=propuesta_en_revision`, 9/9 `estado_derechos=cita_por_evaluar` y 9/9 `integracion_app=no_integrada`.
+- Se proponen alternativas de intención para los días 3 y 8 por solapamientos; no se cambió el JSON ni la intención vigente de la matriz.
+- Las seis referencias bíblicas propuestas son únicas dentro de la novena y se cotejaron en `El libro del Pueblo de Dios` (1990): Lucas 1,39-45; Santiago 1,2-4; Juan 17,20-23; Mateo 5,7-9; Hechos 10,34-35; Colosenses 3,12-17.
+- Se distingue la proclamación episcopal del patronazgo (1-05-1942), la confirmación pontificia (1944), la coronación canónica (11-09-1952) y la inauguración del Santuario (10-02-1996). La tradición de 1652 se presenta como tradición eclesial, no como hecho demostrado por fuentes independientes.
+- Control transversal Jaccard contra las otras 1.062 jornadas: reflexiones máximo 0.306; preguntas máximo 0.625; paráfrasis máximo 0.375. La intención vigente del día 8 coincide literalmente con Chiquinquirá 83 d8; se deja registrada una alternativa no integrada. Las alternativas de intención de los días 3 y 8 quedan pendientes de aprobación.
+- Pendiente: aprobación editorial global del usuario. Derechos por evaluar; integración no autorizada. No modificar JSON ni `fuentes.json`; no fusionar PR #246.
+- Avance editorial global sin cambio por esta propuesta: **83/119 novenas aprobadas; 747/1.071 jornadas (69,75 %)**. Quedan 36 novenas y 324 jornadas pendientes de aprobación.
+- PR #246 permanece abierto como Draft, no fusionado.
