@@ -74,7 +74,7 @@
     },
     "intencion_dia": {
       "type": "string",
-      "description": "Intención actual de la jornada, cotejada con el JSON."
+      "description": "Intención propia de la jornada, cotejada con el campo days[n].intention del JSON vigente. No tomar del arreglo raíz intentions[], que alimenta la sección general de intenciones y es un dato independiente."
     },
     "enfoque_espiritual": {
       "type": "string",
