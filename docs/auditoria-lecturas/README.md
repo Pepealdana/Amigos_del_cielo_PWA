@@ -13,6 +13,8 @@ Esta carpeta es el registro editorial y documental permanente de las lecturas qu
 ## Regla editorial fundamental
 No se dará por terminada ni se publicará una jornada con una frase genérica, una atribución dudosa, una procedencia incompleta o una reflexión desconectada de la jornada. El objetivo de trabajo es completar las 1.071 jornadas; no se considerará que una novena está auditada hasta que sus nueve registros cumplan los criterios de calidad.
 
+Para `intencion_dia`, cotejar específicamente `days[n].intention` del JSON, que es la intención presentada dentro de la jornada. El arreglo raíz `intentions[]` alimenta la sección general «Intenciones» y se mantiene como dato independiente; no se debe confundir con la intención diaria.
+
 La matriz inicial crea los 1.071 identificadores de trabajo y conserva la relación con cada JSON de contenido. En esta primera carga todavía no se han transcrito a la tabla los temas, títulos e intenciones que ya existen en los JSON; esa transcripción debe cotejarse con cada archivo antes de proponer una nueva lectura. Los campos de investigación y redacción también se completan durante la auditoría. Una celda vacía significa **dato todavía no incorporado a la matriz**, no aprobación ni permiso para publicar. No se debe interpretar la existencia de una fila como una jornada ya auditada.
 
 ## Procedencia visible en la aplicación
