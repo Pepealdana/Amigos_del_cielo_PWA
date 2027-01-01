@@ -164,7 +164,7 @@ La unidad no exige que todos pensemos, actuemos o tengamos las mismas capacidade
 
 **Para meditar**
 
-¿Qué capacidad puedo poner al servicio de mi comunidad y qué aporte de otra persona necesito aprender a valorar?
+¿Qué actitud mía dificulta que personas diferentes colaboren por un mismo bien?
 
 **Intención del día**
 
