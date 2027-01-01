@@ -1638,3 +1638,22 @@ Esta sección **sustituye el diagnóstico preliminar anterior** del bloque 13. S
 - Las novenas 48, 49, 56, 57 y 58 aún requieren cierre editorial completo y documento integral consolidado; las filas de la matriz no bastan para declarar aprobadas las propuestas. La novena 47 sigue pendiente de aprobación global del usuario.
 - **Advertencia de integridad CSV:** la matriz contiene líneas físicas adicionales que no corresponden a registros de 29 columnas cuando se divide por saltos de línea. Hay fragmentos de observaciones/advertencias separados de sus filas (se identificaron al menos 130 líneas físicas no conformes). No se hará una reparación masiva sin reconstrucción y validación controladas, porque podría alterar datos de novenas ya aprobadas. Las diez novenas pendientes sí tienen nueve filas lógicas recuperables en la lectura CSV actual y los campos de identificación/tema/título/intención cotejan con sus JSON.
 - Estados editoriales de las diez novenas: continúan `propuesta_en_revision`; integración: `no_integrada`. No se cambia el avance de aprobación global ni se autoriza pasar a las novenas 79–119.
+
+
+---
+
+### 2027-01-01 — Recuperación documental del bloque pendiente 47–71
+
+- Se recuperó y cotejó el JSON de las novenas 48, 49, 56, 57, 58, 68, 69, 70 y 71 en la rama de auditoría. No se modificó ningún JSON de la aplicación.
+- Se crearon cinco propuestas integrales que no existían como archivos independientes: Santa Clara de Asís (48), San Chárbel Makhlouf (49), Santa Bárbara (56), San Roque (57) y San Pancracio (58). Cada documento presenta las nueve jornadas, conserva temas/títulos/intenciones del JSON, propone lectura/paráfrasis, fuente, reflexión, pregunta, compromiso y oración.
+- Santa Clara: se priorizaron sus escritos auténticos (Regla, Testamento y cartas a Inés de Praga). Las localizaciones se identifican por obra y sección; la edición crítica española debe cotejarse antes de cualquier cita literal.
+- San Chárbel: no se atribuyen escritos ni frases personales no documentadas. Se utilizan paráfrasis bíblicas y fuentes del Dicasterio de las Causas de los Santos y Vatican News.
+- Santa Bárbara: se distingue memoria del culto, leyenda hagiográfica e historia documentada; no se presentan como hechos probados Dióscoro, la torre ni detalles narrativos del martirio.
+- San Roque: se registra la advertencia de la Biblioteca Nacional de Francia sobre la cronología no verificable y el carácter tardío de las vidas hagiográficas. No se atribuyen escritos al santo.
+- San Pancracio: se distingue la memoria martirial antigua de las asociaciones populares con empleo y prosperidad; no se promete resultado material ni se atribuyen escritos al santo.
+- San Nicolás de Tolentino (68): la propuesta previa se conserva; los ajustes de intención de los días 2, 3, 6 y 7 deben ser aprobados explícitamente antes de reemplazar las intenciones vigentes del JSON. El día 8 requiere revisión menor.
+- Clara Fey (69) y Chiara Luce Badano (70): se conservan sus propuestas y análisis. Para Chiara no se inventan páginas de la recopilación de 2019; las citas literales quedan excluidas hasta cotejar la edición. Para Clara Fey se identifican los documentos congregacionales, sin presentar «Manete in me» como tratado autógrafo.
+- Michael McGivney (71): se reescribió la propuesta para dejar de utilizar la carta de 1878 como fuente de las nueve jornadas. Cada día identifica una fuente institucional o bíblica pertinente y distingue la autoría de los documentos pontificios.
+- Santa Bernardita (47): se conserva la propuesta integral existente, pendiente de aprobación.
+- Los cinco documentos nuevos y la corrección de McGivney se guardaron en esta rama mediante commits. No se fusionó el PR ni se modificaron los JSON.
+- **Pendiente de control antes de presentar el bloque para aprobación:** reconciliar las 90 filas (10 novenas × 9 días) de la matriz con las propuestas completas, normalizar las columnas y verificar las URL/ubicaciones. No declarar aún las diez novenas como cerradas ni modificar el porcentaje global. La aprobación editorial del usuario sigue pendiente; derechos e integración continúan separados.
