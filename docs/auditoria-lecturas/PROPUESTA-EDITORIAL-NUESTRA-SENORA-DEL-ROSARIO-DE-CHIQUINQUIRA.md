@@ -110,7 +110,7 @@ El Rosario no es una repetición vacía ni una forma de sustituir el Evangelio. 
 
 **Para meditar**
 
-¿Qué misterio de la vida de Jesús necesito contemplar hoy para orientar una decisión concreta?
+¿Qué actitud del Señor quiero aprender a vivir en mi familia al rezar el Rosario?
 
 **Intención del día**
 
@@ -218,7 +218,7 @@ La devoción mariana se vuelve fecunda cuando transforma nuestra manera de trata
 
 **Para meditar**
 
-¿A quién puedo servir hoy sin esperar reconocimiento ni imponer mi manera de ayudar?
+¿Qué situación de mi entorno requiere que deje la comodidad y me ponga a disposición de otros?
 
 **Intención del día**
 
