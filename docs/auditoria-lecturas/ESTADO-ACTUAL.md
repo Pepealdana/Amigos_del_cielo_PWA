@@ -4,8 +4,8 @@
 
 - Repositorio: `Pepealdana/Amigos_del_cielo_PWA`.
 - Rama: `audit/lecturas-diarias-matriz-base`.
-- Último commit verificado antes de esta actualización: `d756b5ac7604b3aaa411760814128d4dca0dc004` — registro de aprobación editorial de Luján.
-- Matriz maestra: blob SHA `de15781fb5d816d4140a799d160ec50943d866e0`; 1.071 registros, 29 columnas, 1.071 claves únicas, 119 novenas y nueve jornadas por novena.
+- Último commit verificado antes de esta actualización: `f7e1464210f479f40a44140a24336f8996d1d568` — consolidación del control transversal de Chiquinquirá.
+- Matriz maestra: blob SHA `e61f43ada3b9e2ed0ead1c1cd42a138d15de0d86`; 1.071 registros, 29 columnas, 1.071 claves únicas, 119 novenas y nueve jornadas por novena.
 - Propuesta integral de Fátima: `PROPUESTA-EDITORIAL-NUESTRA-SENORA-DE-FATIMA.md`; aprobada globalmente por el usuario.
 - Propuesta integral de Lourdes: `PROPUESTA-EDITORIAL-NUESTRA-SENORA-DE-LOURDES.md`; aprobada globalmente por el usuario.
 - JSON de Fátima `data/virgen-de-fatima.json`: SHA `6f374a6b237cda675ae6e802d150996b7adb322e`; sin cambios.
@@ -1960,3 +1960,31 @@ No modificar JSON ni `fuentes.json`; no integrar contenido en la PWA; no fusiona
 - ID `virgen-de-chiquinquira`; JSON `data/virgen-de-chiquinquira.json`, SHA `205953631f5926f723c187c35de1ce5811ec80dc`, sin cambios.
 - Diagnóstico inicial: nueve jornadas en matriz, verificar cotejo de temas, títulos e intenciones con JSON; auditar referencias bíblicas actuales y su especificidad; comprobar cronología y fuentes oficiales del Santuario y la Conferencia Episcopal de Colombia; revisar similitudes con las otras 1.062 jornadas, especialmente citas marianas repetidas y formulaciones generales; proponer lecturas propias de Chiquinquirá y evitar duplicar citas ya usadas en otras advocaciones.
 - No modificar JSON, no integrar contenido ni fusionar PR #246. Mantener separadas aprobación editorial, verificación documental, derechos e integración.
+
+
+## Aprobación de Nuestra Señora de Luján (82)
+
+- Aprobación global expresa del usuario: 2027-01-01.
+- Las nueve filas quedaron en `revision_editorial=aprobada_por_usuario`; commit de matriz `963ad5f040281896584439f088d0390189f8441d`.
+- Propuesta integral con aprobación registrada: `PROPUESTA-EDITORIAL-NUESTRA-SENORA-DE-LUJAN.md`; commit `d756b5ac7604b3aaa411760814128d4dca0dc004`.
+- Derechos: `cita_por_evaluar`; integración: `no_integrada`. JSON intacto, SHA `910d19bc3332ccfb80180a02faef19ba5b78e3fc`.
+
+## Auditoría en curso: Nuestra Señora del Rosario de Chiquinquirá (83)
+
+- Confirmada en `data/catalog/maria.json` inmediatamente después de Luján; posición 6 del catálogo mariano y número 83 del inventario general.
+- JSON `data/virgen-de-chiquinquira.json`, SHA `205953631f5926f723c187c35de1ce5811ec80dc`, sin cambios.
+- Propuesta integral: `PROPUESTA-EDITORIAL-NUESTRA-SENORA-DEL-ROSARIO-DE-CHIQUINQUIRA.md`, blob SHA `b0267dc0b60d504ebf258e432cb47d6795b09a3a`.
+- Nueve temas, títulos e intenciones cotejados exactamente con JSON. Nueve filas completas en matriz; 9/9 `verificacion_documental=verificada`, 9/9 `revision_editorial=propuesta_en_revision`, 9/9 `estado_derechos=cita_por_evaluar`, 9/9 `integracion_app=no_integrada`.
+- Referencias propuestas: Hebreos 11,1-6; homilía de Juan Pablo II en Chiquinquirá (1986); 2 Corintios 4,7-10; Filipenses 2,1-4; Isaías 32,15-18; Marcos 10,42-45; audiencia de Juan Pablo II (1982); 1 Pedro 3,15-16; Santiago 1,22-25. Las siete referencias bíblicas aparecen una sola vez en la matriz y no se repiten en otra novena.
+- Control transversal frente a las otras 1.062 jornadas: máximos Jaccard 0,184 (reflexiones), 0,222 (preguntas), 0,333 (paráfrasis/citas). La intención actual del día 1 coincide exactamente con Luján 82 d1; se conserva en matriz por fidelidad al JSON y se propone una alternativa específica para Chiquinquirá, con máximo 0,125.
+- La propuesta distingue la tradición de la renovación del lienzo (26-12-1586), la coronación del 9-07-1919 y la fiesta del 9 de julio. No se modifica JSON ni se integra contenido.
+- Pendiente: aprobación global del usuario. Derechos y QA técnico continúan como estados independientes.
+
+## Siguiente en catálogo tras Chiquinquirá: Nuestra Señora de Coromoto (84)
+
+- Confirmada como siguiente entrada de `data/catalog/maria.json`: ID `virgen-de-coromoto`, archivo `data/virgen-de-coromoto.json`, fiesta 11 de septiembre con solemnidad propia del calendario venezolano (no universal).
+- No iniciar ni modificar su propuesta hasta que Chiquinquirá (83) sea aprobada, manteniendo el orden del catálogo.
+
+## Restricciones vigentes
+
+No modificar JSON ni `fuentes.json`; no integrar contenido en la PWA; no fusionar PR #246. PR #246 continúa abierto como Draft, sin fusionar, con `head=audit/lecturas-diarias-matriz-base` y `base=main`. Mantener separados aprobación editorial, verificación documental, derechos e integración técnica.
