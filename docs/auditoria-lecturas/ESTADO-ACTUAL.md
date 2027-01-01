@@ -2137,3 +2137,14 @@ El usuario aprobó globalmente las nueve jornadas. Las nueve filas se actualizar
 - Avance recalculado desde matriz: **86/119 novenas; 774/1.071 jornadas (72.27 %)**. Pendientes: 33 novenas y 297 jornadas.
 - Siguiente en catálogo: **Nuestra Señora de El Quinche**, ID `virgen-de-el-quinche`, archivo `data/virgen-de-el-quinche.json`.
 - PR #246 sigue abierto como Draft; no fusionar. Derechos e integración continúan pendientes.
+
+
+## Auditoría documental de Nuestra Señora de El Quinche (87) — 2027-01-01
+
+- JSON leído íntegramente, SHA `52b7f71b31d3d36bb8c75abbda1771b276d0be12`, nueve jornadas; no modificado.
+- Propuesta: `PROPUESTA-EDITORIAL-NUESTRA-SENORA-DE-EL-QUINCHE.md`, commit `dac7ed10962a60a39c56136bf4f67c9ba2c3d44a`.
+- Matriz: commit `35e2aab7607beb14da7aea218f94baa8a827fe35`, blob SHA `237dd4b956308059e8d4b6971a98e2d10f03562d`; nueve jornadas documentadas, 207/207 campos obligatorios completos, vacíos 0.
+- Estados 9/9: `verificacion_documental=verificada`, `revision_editorial=propuesta_en_revision`, `estado_derechos=cita_por_evaluar`, `integracion_app=no_integrada`.
+- Historia cotejada con Ángelus de san Juan Pablo II (12-07-1992) y discurso del papa Francisco en el santuario (08-07-2015). La fecha de coronación de 1931 queda pendiente de fuente primaria específica.
+- Avance editorial: 86/119 novenas aprobadas; 774/1.071 jornadas (72.27 %). Esta propuesta no cuenta como aprobada.
+- PR #246 sigue abierto como Draft; no fusionar. JSON sin modificaciones.
