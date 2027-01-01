@@ -111,8 +111,8 @@ No se detectaron coincidencias exactas de estas nueve referencias con otras jorn
 **Intención:** Por las personas enfermas, solas o afligidas y por quienes las acompañan.
 
 **Lectura bíblica:** Eclesiástico 4,1-10 — *El libro del Pueblo de Dios* (1990).  
-**Fuente narrativa:** *Nican Mopohua*, §§118–121, consuelo de la Señora a Juan Diego ante la enfermedad de su tío.  
-**Paráfrasis editorial:** La Señora sale al encuentro de Juan Diego, lo consuela por la enfermedad de su tío y lo anima a continuar la misión. El Eclesiástico exhorta a no apartar el rostro del pobre ni rechazar la súplica del afligido.
+**Fuentes:** *Nican Mopohua*, §§94–117, enfermedad del tío de Juan Diego y búsqueda de un sacerdote; decreto de la Santa Sede Prot. 803/99/L, 25 de marzo de 1999.  
+**Paráfrasis editorial:** Eclesiástico exhorta a no apartar la mirada de las personas pobres y afligidas y a responder a su necesidad. El Nican Mopohua narra la preocupación de Juan Diego por su tío enfermo y su búsqueda de un sacerdote. El decreto recuerda que la tradición guadalupana presenta a María como ejemplo de solicitud por los pobres y necesitados.
 
 **Reflexión:** La compasión no consiste solo en sentir pena. Se expresa al escuchar, acompañar, buscar ayuda y respetar las necesidades de quien está enfermo o afligido, sin invadir decisiones ni reemplazar la atención profesional.
 
@@ -127,8 +127,8 @@ No se detectaron coincidencias exactas de estas nueve referencias con otras jorn
 **Intención:** Por las familias que necesitan reconciliación, diálogo y paz.
 
 **Lectura bíblica:** Proverbios 24,3-4 — *El libro del Pueblo de Dios* (1990).  
-**Fuente narrativa:** *Nican Mopohua*, §§26–37, petición de una casa o templo en el Tepeyac.  
-**Paráfrasis editorial:** En el relato, María pide que se levante en el Tepeyac una casa o templo donde pueda mostrar y entregar a su Hijo. Proverbios enseña que una casa se construye con sabiduría y se mantiene firme con inteligencia.
+**Fuentes narrativas:** *Nican Mopohua*, §§26–33, petición de una casa de oración; §§74–93, diálogo con el obispo y solicitud de una señal. El episodio de las flores y la imagen queda para el día 6.  
+**Paráfrasis editorial:** En el relato, María pide que se levante en el Tepeyac una casa o templo donde pueda mostrar y entregar a su Hijo. Después, el obispo pide una señal para considerar la solicitud. Proverbios enseña que una casa se construye con sabiduría y se mantiene firme con inteligencia.
 
 **Reflexión:** La casita sagrada del relato es un lugar de encuentro con Dios y de acogida. Sin confundir el santuario con el hogar, la lectura invita a que la familia se construya con sabiduría, diálogo, perdón y oración. Un hogar cristiano se vuelve lugar de encuentro cuando sus miembros se escuchan, se reconcilian y cuidan a los vulnerables.
 
