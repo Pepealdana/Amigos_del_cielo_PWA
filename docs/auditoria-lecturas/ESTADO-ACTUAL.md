@@ -2050,7 +2050,24 @@ No modificar JSON ni `fuentes.json`; no integrar contenido en la PWA; no fusiona
 - Nueve filas actualizadas a `revision_editorial=aprobada_por_usuario`; commit de matriz `3975e0d3480b6ca339e325b275b94079914e9d4c`.
 - Propuesta actualizada para registrar la decisión; commit `46abcc933e25481f9341a66e41a3e17306615e8e`.
 - Se mantienen 9/9 `verificacion_documental=verificada`, 9/9 `estado_derechos=cita_por_evaluar` y 9/9 `integracion_app=no_integrada`.
-- JSON de Coromoto sin cambios, SHA `12da4ad9111c2408b147e86dd557daa217f6597f` es del archivo siguiente y no del JSON de Coromoto; el SHA de Coromoto permanece `15cf79ea138bc5246892a613bb1d6afb0e8aa6fa`.
+- JSON de Coromoto sin cambios, SHA `15cf79ea138bc5246892a613bb1d6afb0e8aa6fa`.
 - Recuento recalculado desde matriz: **84/119 novenas y 756/1.071 jornadas aprobadas (70.59 %)**. Pendientes: 35 novenas y 315 jornadas.
 - Siguiente entrada confirmada en catálogo: **Nuestra Señora de Suyapa** (virgen-de-suyapa), archivo `data/virgen-de-suyapa.json`.
 - No se modifica ningún JSON, no se integra contenido y PR #246 permanece sin fusionar.
+
+
+## Auditoría documental de Nuestra Señora de Suyapa (85) — 2027-01-01
+
+- Confirmada como siguiente novena del inventario: posición 8 del catálogo mariano, inmediatamente después de Nuestra Señora de Coromoto; ID `virgen-de-suyapa`.
+- JSON vigente `data/virgen-de-suyapa.json`, SHA `c4f9fb5641ff130be81cb95bcfc4fb2c91f9008c`; leído íntegramente y sin modificación.
+- Propuesta integral creada en `PROPUESTA-EDITORIAL-NUESTRA-SENORA-DE-SUYAPA.md`; commit `ef64218956b3057c72978afe88d9a99a750d90b1`.
+- Nueve filas documentadas en matriz; commit `80f39c292000eb17730fd0fbd6bb79b1daf1cc41`, blob SHA `aed6caff2726d9a7801d5a164cf0cdecbf8e2e4c`.
+- Campos obligatorios completados: 207/207; vacíos: 0.
+- Estados Suyapa: 9/9 `verificacion_documental=verificada`; 9/9 `revision_editorial=propuesta_en_revision`; 9/9 `estado_derechos=cita_por_evaluar`; 9/9 `integracion_app=no_integrada`.
+- Se propone alternativa de intención para d6 por solapamiento con d7 y se conserva la intención vigente del JSON en matriz.
+- Se documenta discrepancia histórica: el JSON atribuye el patronazgo a Pío XI en 1925; el breve pontificio primario de Pío XII en AAS 45 (1953), pp. 782-783, fechado 25-04-1953, la elige Patrona principal de Honduras. No se modifica JSON sin autorización.
+- Seis referencias bíblicas únicas frente a las otras novenas: Lucas 6,36-38; Colosenses 3,18-21; Romanos 8,24-27; 1 Pedro 4,8-10; 1 Tesalonicenses 5,14-18; Filipenses 2,1-5.
+- Control Jaccard contra las otras 1.062 jornadas: reflexiones máximo 0.288; preguntas máximo 0.563; paráfrasis máximo 0.372; intenciones vigentes máximo 1.000. Alternativa de intención d6 máximo 0.267. Son alertas léxicas, no dictámenes semánticos.
+- Pendiente de aprobación editorial global. Derechos por evaluar; integración no autorizada. No modificar JSON ni `fuentes.json`; no fusionar PR #246.
+- Avance editorial global sin cambio por esta propuesta: 84/119 novenas aprobadas; 756/1.071 jornadas (70.59 %). Quedan 35 novenas y 315 jornadas pendientes de aprobación.
+- PR #246 permanece abierto como Draft, no fusionado.
