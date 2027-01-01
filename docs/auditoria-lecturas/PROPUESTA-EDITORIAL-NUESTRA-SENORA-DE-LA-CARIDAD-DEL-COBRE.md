@@ -1,7 +1,7 @@
 # Propuesta editorial integral — Nuestra Señora de la Caridad del Cobre (novena 86)
 
 **Fecha:** 2027-01-01  
-**Estado:** propuesta en revisión; pendiente de aprobación global.  
+**Estado:** aprobada globalmente por el usuario el 2027-01-01.  
 **Repositorio:** `Pepealdana/Amigos_del_cielo_PWA`  
 **Rama:** `audit/lecturas-diarias-matriz-base`  
 **Catálogo:** `data/catalog/maria.json`, posición 9 del catálogo mariano; novena 86 del inventario general.  
