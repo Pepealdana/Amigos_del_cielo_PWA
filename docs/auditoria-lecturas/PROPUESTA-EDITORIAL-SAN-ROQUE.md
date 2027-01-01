@@ -1,7 +1,8 @@
 # Propuesta editorial integral — San Roque (novena 57)
 
 **JSON cotejado:** `data/san-roque.json` (SHA `d5fb556951276dee93caa6e4510f0d59bca5e624`).  
-**Estado:** propuesta integral para aprobación global; JSON intacto; no integrada.
+**Estado:** aprobada globalmente por el usuario el 2027-01-01.
+**Aprobación global:** aprobada por el usuario el 2027-01-01. Las nueve filas de la matriz están en `aprobada_por_usuario`; `integracion_app=no_integrada`. Los derechos siguen pendientes de revisión jurídica transversal.
 
 ## Criterio documental
 No se conservan escritos personales auténticos de Roque. Las biografías latinas conocidas son posteriores: los *Acta breviora* (anónimos, posteriores a 1430) y la *Vita* de Francesco Diedo (1478), que transmiten una tradición hagiográfica y no una biografía contemporánea. La Biblioteca Nacional de Francia advierte que la cronología de su vida no puede establecerse con seguridad y que el culto aparece documentado en Montpellier hacia 1420. [BnF, autoridad «Roch (saint)»](https://catalogue.bnf.fr/ark:/12148/cb119405002). No se presenta como probado cada episodio de la peregrinación, contagio o prisión.
