@@ -10,7 +10,7 @@
 
 El hilo conductor propuesto es: **buscar a Dios en la oración → escuchar su Palabra → responder libremente → dejarse conducir a Cristo → caminar con prudencia → vivir el escapulario como compromiso → acompañar el sufrimiento → construir comunión → perseverar en Cristo**.
 
-Se cotejaron las nueve jornadas del JSON vigente y sus nueve filas de matriz. El principal problema es que el JSON mantiene nueve intenciones en una lista independiente cuyo orden no corresponde a los temas diarios. La intención por conductores aparece en la segunda posición aunque el tema de caminos corresponde al día 5; la intención por enfermos aparece antes de la jornada 7; la intención vocacional aparece antes de la jornada 3. La propuesta reorganiza y ajusta las nueve intenciones. No se modifica el JSON.
+Se cotejaron las nueve jornadas del JSON vigente y sus nueve filas de matriz. El JSON contiene nueve intenciones en una lista ordenada por jornada, pero varias no corresponden semánticamente al tema de ese día: la intención por conductores aparece en el día 2 aunque los caminos son el tema del día 5; la intención por enfermos aparece en el día 4 aunque el acompañamiento al sufrimiento es el tema del día 7; la intención vocacional aparece en el día 7 aunque el discernimiento vocacional corresponde al día 3. La matriz conserva en `intencion_dia` el texto vigente del JSON y registra por separado, en `observaciones`, la intención propuesta. No se modifica el JSON.
 
 - **Día 1:** 1 Reyes 18,36-39 se relaciona con Elías en el Monte Carmelo, pero el aprendizaje actual deriva hacia el silencio contemplativo sin explicar el vínculo. Se centra la lectura editorial en oración y contemplación. La lectura bíblica 1 Reyes 18,36-39 se conserva: el episodio transcurre en el monte Carmelo y presenta la oración de Elías. Se cotejó en El libro del Pueblo de Dios (traducción argentina, 1990). No se sustituye por 1 Reyes 19, que corresponde al Horeb.
 - **Día 2:** Lucas 2,19 es pertinente a María como mujer que escucha y medita; el aprendizaje actual se desvía hacia la construcción comunitaria.
@@ -22,7 +22,23 @@ Se cotejaron las nueve jornadas del JSON vigente y sus nueve filas de matriz. El
 - **Día 8:** se reemplaza el retorno al escapulario por oración comunitaria, comunión y servicio.
 - **Día 9:** el cierre se centra en Cristo desde la Regla del Carmen, sin repetir el día 1 ni reutilizar Hebreos 12,1-3, ya presente en otra novena.
 
-## 2. Criterio histórico, carmelitano y doctrinal
+## 2. Cotejo de intenciones: JSON vigente frente a propuesta
+
+| Día | Intención vigente en el JSON | Intención propuesta |
+|---:|---|---|
+| 1 | Por nuestras familias, para que vivan unidas en la fe, el respeto y el amor. | Por quienes buscan a Dios y necesitan recuperar la esperanza y una vida de oración. |
+| 2 | Por conductores, transportadores y viajeros, para que recorran sus caminos con prudencia y regresen con bien a sus hogares. | Por quienes necesitan discernir decisiones, aprender a escuchar antes de actuar y acompañar con prudencia a sus familias. |
+| 3 | Por marineros, pescadores, navegantes y comunidades que viven del mar y de los ríos. | Por quienes buscan discernir su vocación, su trabajo, su vida familiar o una forma concreta de servicio. |
+| 4 | Por los enfermos y por quienes los acompañan. | Por nuestras familias y por quienes desean renovar su vida cristiana, para que encuentren en Jesús su guía. |
+| 5 | Por quienes atraviesan peligros, miedo, soledad o incertidumbre. | Por conductores, transportadores, viajeros, marineros, pescadores y quienes atraviesan peligros o incertidumbre, para que cuiden responsablemente la vida. |
+| 6 | Por los carmelitas y por quienes viven una vocación de oración y servicio. | Por los carmelitas y por quienes viven una vocación de oración, fraternidad y servicio. |
+| 7 | Por quienes buscan discernir su vocación y el camino que Dios les propone. | Por los enfermos, las personas en duelo y quienes acompañan a alguien que atraviesa un sufrimiento prolongado. |
+| 8 | Por quienes necesitan recuperar la esperanza y acercarse nuevamente a Dios. | Por nuestras comunidades, para que crezcan en unidad, oración, esperanza y servicio, y para que nadie quede aislado. |
+| 9 | Por nuestras intenciones personales y para que aprendamos a vivir como discípulos de Cristo siguiendo el ejemplo de María. | Por las intenciones personales de quienes concluyen esta novena y para que la devoción a María conduzca a una vida más unida a Cristo. |
+
+La propuesta conserva los temas y títulos originales. Las intenciones vigentes quedan registradas literalmente en la columna `intencion_dia` de la matriz; las nuevas intenciones son propuestas y se guardan en la propuesta editorial y en las observaciones de cada fila. La jornada 5 reúne los motivos de conductores/viajeros, marineros/pescadores y personas en peligro; la jornada 6 conserva a la familia carmelitana; la jornada 7 recibe la intención por enfermos; la jornada 3 recibe la intención vocacional. Las jornadas 2 y 8 reciben intenciones nuevas para alinearse con su tema.
+
+## 3. Criterio histórico, carmelitano y doctrinal
 
 El Monte Carmelo está vinculado a la tradición bíblica de Elías y a los orígenes de la familia carmelitana. Benedicto XVI, en el Ángelus del 16-07-2006, presenta a María del Monte Carmelo como modelo de oración, contemplación y entrega a Dios. La Regla del Carmen, atribuida a san Alberto de Jerusalén, es el texto fundacional de la forma de vida carmelitana; la Provincia Carmelita de San Juan de la Cruz indica que la versión vigente corresponde al texto aprobado por Inocencio IV en 1247, con modificaciones respecto de la carta original.
 
@@ -30,7 +46,7 @@ El escapulario es signo exterior de relación filial con María, oración y comp
 
 La devoción a María debe conducir a Jesucristo. En Caná, María orienta a los servidores hacia Jesús; en la cruz recibe una misión materna respecto de los discípulos; en la primera comunidad aparece vinculada a la oración y a la comunión. No existe un corpus de escritos personales de María que pueda utilizarse como fuente de citas; se priorizan Escritura, documentos pontificios y fuentes oficiales carmelitanas o episcopales, identificando al autor real.
 
-## 3. Arquitectura comparativa de fuentes
+## 4. Arquitectura comparativa de fuentes
 
 | Día | Fuente y localizador | Función |
 |---:|---|---|
@@ -46,7 +62,7 @@ La devoción a María debe conducir a Jesucristo. En Caná, María orienta a los
 
 Las tres referencias bíblicas se cotejaron en **El libro del Pueblo de Dios (traducción argentina, 1990)**, consultado en Vatican.va. Se utilizan paráfrasis editoriales originales, no citas literales. Se descartan como citas principales Salmo 121,1-8, Gálatas 3,27 y Hebreos 12,1-3 por antecedentes de repetición o solapamiento ya identificados.
 
-## 4. Propuesta de las nueve jornadas
+## 5. Propuesta de las nueve jornadas
 
 ### Día 1. El Carmelo: buscar a Dios
 
@@ -337,17 +353,17 @@ Escribe un compromiso sencillo y medible de oración o servicio y revísalo dent
 
 
 
-## 5. Revisión transversal de repeticiones
+## 6. Revisión transversal de repeticiones
 
 Se compararon los localizadores propuestos con la matriz completa vigente. No se encontraron coincidencias exactas para los nuevos localizadores. Se revisaron similitudes léxicas de citas, reflexiones, preguntas e intenciones frente a los registros existentes; no apareció un solapamiento que obligue a descartar la propuesta. Esta comprobación automática no demuestra ausencia absoluta de similitud semántica y no reemplaza la revisión editorial humana.
 
 La jornada 8 utiliza una catequesis sobre la comunión eclesial, pero no vuelve a presentar como cita el texto de Hechos 1,14 ya empleado en otra novena. La jornada 9 evita Hebreos 12,1-3; la jornada 6 evita Gálatas 3,27; la jornada 5 no recicla Salmo 121,1-8.
 
-## 6. Derechos de autor
+## 7. Derechos de autor
 
 Los documentos pontificios contemporáneos, la publicación de la CEC, la traducción bíblica de 1990 y la versión española de la Regla carmelitana tienen condiciones de uso que deben revisarse. La atribución y la brevedad no equivalen por sí solas a permiso. Las nueve filas quedan con `estado_derechos=cita_por_evaluar`. La incertidumbre no impide aprobación editorial, pero sí impide integrar o publicar hasta la revisión jurídica transversal.
 
-## 7. Cambios propuestos frente al JSON actual
+## 8. Cambios propuestos frente al JSON actual
 
 - Reorganizar las intenciones para que correspondan a los temas diarios.
 - Reescribir los aprendizajes de los días 2, 5, 6, 7 y 8 por desalineación temática.
@@ -356,6 +372,6 @@ Los documentos pontificios contemporáneos, la publicación de la CEC, la traduc
 - Conservar 1 Reyes 18,36-39 como lectura bíblica del día 1: se cotejó en El libro del Pueblo de Dios (1990) y su relación con el monte Carmelo es directa. La cita editorial breve del día es complementaria: Benedicto XVI, Ángelus del 16-07-2006.
 - No cambiar JSON, estructura, recursos ni metadatos de aplicación en esta fase.
 
-## 8. Estado y decisión solicitada
+## 9. Estado y decisión solicitada
 
 Esta es una **propuesta editorial integral**, no una aprobación ni una integración. La matriz registra las nueve jornadas como `propuesta_en_revision`, con verificación documental y derechos separados. El JSON permanece intacto. La aprobación debe ser global para las nueve jornadas; después se actualizarán las nueve filas a `aprobada_por_usuario` si el usuario la concede. La revisión jurídica transversal seguirá pendiente y será obligatoria antes de integrar en la PWA o fusionar el PR #246.
