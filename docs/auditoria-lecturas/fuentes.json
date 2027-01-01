@@ -8512,6 +8512,45 @@
       "accessed": "2026-12-31",
       "rights_status": "pendiente_revision_global",
       "note": "Fuente eclesial oficial para contextualizar espiritualidad y servicio."
+    },
+    {
+      "id": "vatican-jpii-ana-beatification-homily",
+      "title": "Homilía en la beatificación de Ana de los Ángeles Monteagudo",
+      "author": "San Juan Pablo II",
+      "organization": "Santa Sede",
+      "url": "https://www.vatican.va/content/john-paul-ii/es/homilies/1985/documents/hf_jp-ii_hom_19850202_ana-de-los-angeles.html",
+      "type": "official-papal-beatification-homily",
+      "location": "Arequipa, 2-02-1985, §§5-7: vida contemplativa dominicana, caridad, consejo, enfermos, perdón y oración por los difuntos",
+      "accessed": "2026-12-31",
+      "rights_status": "pendiente_revision_global",
+      "copyright_notice": "Documento pontificio; su disponibilidad en Vatican.va no equivale a permiso de reproducción.",
+      "note": "Se utiliza para paráfrasis editoriales originales, no para reproducir citas literales."
+    },
+    {
+      "id": "vatican-jpii-ana-exoptatus-quidem",
+      "title": "Exoptatus quidem — Carta apostólica de beatificación de Ana de los Ángeles Monteagudo",
+      "author": "San Juan Pablo II",
+      "organization": "Santa Sede",
+      "url": "https://www.vatican.va/content/john-paul-ii/la/apost_letters/1985/documents/hf_jp-ii_apl_19850202_exoptatus-quidem.html",
+      "type": "official-apostolic-letter-latin",
+      "location": "2-02-1985, §§1-9 del texto: formación, discernimiento vocacional, servicios monásticos, gobierno, dificultades, enfermedad y perseverancia",
+      "accessed": "2026-12-31",
+      "rights_status": "pendiente_revision_global",
+      "copyright_notice": "Documento pontificio en latín; disponibilidad pública no concede permiso de reproducción.",
+      "note": "Fuente oficial primaria consultada en su original latino. La propuesta utiliza paráfrasis editoriales propias en español y no las presenta como traducción oficial."
+    },
+    {
+      "id": "dominicos-ana-monteagudo-biography",
+      "title": "Beata Ana de los Ángeles Monteagudo",
+      "author": "Orden de Predicadores",
+      "organization": "Orden de Predicadores",
+      "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/10-1-2018/beata-ana-de-los-angeles-monteagudo/",
+      "type": "official-order-biography",
+      "location": "Perfil biográfico: ingreso en el monasterio a los dieciséis años; cargos de sacristana, maestra de novicias y priora; reforma comunitaria, caridad, consejo, oración por difuntos y enfermedad final",
+      "accessed": "2026-12-31",
+      "rights_status": "pendiente_revision_global",
+      "copyright_notice": "Biografía institucional web; la consulta no implica licencia de reproducción.",
+      "note": "Fuente institucional en español usada para corroborar cronología y cargos; las propuestas son paráfrasis editoriales originales."
     }
   ]
 }
