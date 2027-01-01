@@ -12,7 +12,7 @@ El hilo conductor propuesto es: **buscar a Dios en la oración → escuchar su P
 
 Se cotejaron las nueve jornadas del JSON vigente y sus nueve filas de matriz. El principal problema es que el JSON mantiene nueve intenciones en una lista independiente cuyo orden no corresponde a los temas diarios. La intención por conductores aparece en la segunda posición aunque el tema de caminos corresponde al día 5; la intención por enfermos aparece antes de la jornada 7; la intención vocacional aparece antes de la jornada 3. La propuesta reorganiza y ajusta las nueve intenciones. No se modifica el JSON.
 
-- **Día 1:** 1 Reyes 18,36-39 se relaciona con Elías en el Monte Carmelo, pero el aprendizaje actual deriva hacia el silencio contemplativo sin explicar el vínculo. Se centra la lectura editorial en oración y contemplación. La posible sustitución por 1 Reyes 19,9-13 queda para cotejo posterior en la edición bíblica obligatoria.
+- **Día 1:** 1 Reyes 18,36-39 se relaciona con Elías en el Monte Carmelo, pero el aprendizaje actual deriva hacia el silencio contemplativo sin explicar el vínculo. Se centra la lectura editorial en oración y contemplación. La lectura bíblica 1 Reyes 18,36-39 se conserva: el episodio transcurre en el monte Carmelo y presenta la oración de Elías. Se cotejó en El libro del Pueblo de Dios (traducción argentina, 1990). No se sustituye por 1 Reyes 19, que corresponde al Horeb.
 - **Día 2:** Lucas 2,19 es pertinente a María como mujer que escucha y medita; el aprendizaje actual se desvía hacia la construcción comunitaria.
 - **Día 3:** Lucas 1,38 es pertinente. Se conserva la respuesta de María, destacando libertad, discernimiento y disponibilidad.
 - **Día 4:** Juan 2,1-11 es pertinente. Se refuerza que María dirige a los servidores hacia Jesús y que la devoción mariana no sustituye la centralidad de Cristo.
@@ -34,7 +34,7 @@ La devoción a María debe conducir a Jesucristo. En Caná, María orienta a los
 
 | Día | Fuente y localizador | Función |
 |---:|---|---|
-| 1 | Benedicto XVI, Ángelus 16-07-2006 | Oración, contemplación y búsqueda de Dios. |
+| 1 | 1 Reyes 18,36-39 (lectura bíblica del JSON, LPD 1990) y Benedicto XVI, Ángelus 16-07-2006 (cita editorial) | Elías en el monte Carmelo; oración, contemplación y búsqueda de Dios. |
 | 2 | Lucas 2,19, *El libro del Pueblo de Dios* (1990) | María escucha, conserva y medita. |
 | 3 | Lucas 1,38, *El libro del Pueblo de Dios* (1990) | Respuesta libre y disponibilidad. |
 | 4 | Juan 2,5, *El libro del Pueblo de Dios* (1990) | María conduce a Cristo. |
@@ -353,7 +353,7 @@ Los documentos pontificios contemporáneos, la publicación de la CEC, la traduc
 - Reescribir los aprendizajes de los días 2, 5, 6, 7 y 8 por desalineación temática.
 - Ajustar reflexiones y preguntas para evitar generalidades y solapamientos.
 - Mantener el escapulario en el día 6 y los caminos en el día 5.
-- Revisar la lectura bíblica del día 1: 1 Reyes 18,36-39 es vinculada al Carmelo, pero debe decidirse si se conserva o se cambia por 1 Reyes 19,9-13 tras cotejo en la edición obligatoria.
+- Conservar 1 Reyes 18,36-39 como lectura bíblica del día 1: se cotejó en El libro del Pueblo de Dios (1990) y su relación con el monte Carmelo es directa. La cita editorial breve del día es complementaria: Benedicto XVI, Ángelus del 16-07-2006.
 - No cambiar JSON, estructura, recursos ni metadatos de aplicación en esta fase.
 
 ## 8. Estado y decisión solicitada
