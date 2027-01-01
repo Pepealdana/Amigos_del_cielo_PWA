@@ -1,7 +1,8 @@
 # Propuesta editorial integral — San Chárbel Makhlouf (novena 49)
 
 **JSON cotejado:** `data/san-charbel-makhlouf.json` (SHA `00debd40285100a5bd61a7c2612560540c10ab6f`).  
-**Estado:** propuesta integral para aprobación global; JSON intacto; no integrada.
+**Estado:** aprobada globalmente por el usuario el 2027-01-01.
+**Aprobación global:** aprobada por el usuario el 2027-01-01. Las nueve filas de la matriz están en `aprobada_por_usuario`; `integracion_app=no_integrada`. Los derechos siguen pendientes de revisión jurídica transversal.
 
 ## Criterio documental
 No se conoce un corpus de escritos personales auténticos de Chárbel que permita atribuirle frases. Se evita inventar citas. La propuesta usa paráfrasis bíblicas originales y fuentes oficiales/institucionales para los hechos biográficos. La Congregación de las Causas de los Santos ofrece perfil, beatificación y canonización; Vatican News y la Santa Sede describen su vida monástica y ermitaña. [Dicasterio](https://www.causesanti.va/it/santi-e-beati/charbel-makhluf.html); [Vatican News](https://www.vaticannews.va/en/church/news/2025-11/pope-leo-xiv-lebanon-saint-charbel-monastery-annaya.html).
