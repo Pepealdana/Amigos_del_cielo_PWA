@@ -1402,3 +1402,13 @@ Esta sección **sustituye el diagnóstico preliminar anterior** del bloque 13. S
 - Commits de la propuesta de Laura: matriz `89c42f266de122d1f45b25c2ef6fdb7e936f66aa`; fuentes `b235d6d862e34086d057f9f3d060721748d672b4`; propuesta `16aaef2e21872bd6c32f1bd68d6524d72fa0e040`.
 - Avance editorial aprobado, actualizado tras la aprobación de Ana: **567/1.071 jornadas (52,94 %)**; **63/119 novenas completas (52,94 %)**. Preparación de la novena actual se reporta por separado: 9/9 jornadas propuestas, aún no aprobadas.
 - Siguiente paso tras aprobación global del usuario: novena 76, Beata Guadalupe Ortiz de Landázuri.
+
+
+### 2026-12-31 — Aprobación editorial global de novena 75: Beata Laura Vicuña
+
+- El usuario aprobó expresamente la propuesta integral de la novena 75.
+- Se actualizaron sus nueve filas de `matriz-lecturas.csv` a `revision_editorial=aprobada_por_usuario`; commit `9b8d911a1e85b8427ce40d441a139328365af393`.
+- La aprobación es editorial; no autoriza integrar el JSON. `data/beata-laura-vicuna.json` permanece intacto.
+- Derechos y licencias continúan diferidos a la revisión transversal al finalizar las 119 novenas, según instrucción expresa del usuario.
+- El avance aprobado pasa a 576/1.071 jornadas (53,78 %) y 64/119 novenas completas (53,78 %). No se mezcla con el indicador de preparación documental.
+- Siguiente novena en orden de catálogo: 76, Beata Guadalupe Ortiz de Landázuri. Se inicia su diagnóstico; no se modifica el JSON ni se integra contenido.
