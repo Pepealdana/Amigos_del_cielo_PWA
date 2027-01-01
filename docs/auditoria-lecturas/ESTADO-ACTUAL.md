@@ -2153,3 +2153,10 @@ El usuario aprobó globalmente las nueve jornadas. Las nueve filas se actualizar
 ### Ajustes de similitud transversal — El Quinche (87)
 
 Se afinó la paráfrasis del día 3 y la reflexión/pregunta del día 9 tras revisar las alertas Jaccard. Máximos finales: reflexión 0.296 (d9); pregunta 0.538 (d3); paráfrasis 0.400 (d2); intención vigente 0.500 (d2). La intención diaria es texto del JSON y se conserva. Commit matriz `ee61db3859475d00d9e27b26875c36935cac2456`; propuesta `ff3ee04295abcba3bb40c8bf9f3a716d577de7e8`.
+
+
+### Validación final de El Quinche (87) — 2027-01-01
+
+- Pregunta del día 3 afinada tras cotejo transversal; máximos Jaccard finales: reflexión 0.296 (d9); pregunta 0.444 (d4); paráfrasis 0.400 (d2); intención vigente 0.500 (d2).
+- Matriz revalidada: nueve filas, 207/207 campos obligatorios completos, 0 vacíos. Commit matriz `2c10d9cd180e9bf424c3ed8d4749d66e000ac6a1`; propuesta `0daefa5cae716caf64be11c93995b111a049db29`.
+- La fecha de coronación indicada en JSON (1931) continúa como dato a confirmar con fuente primaria específica; no se cambió el JSON.
