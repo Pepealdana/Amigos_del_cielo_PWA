@@ -21,6 +21,15 @@ Una jornada solo puede quedar aprobada cuando se cumplen todos los puntos:
 
 
 
+## Aprobación y compuertas de cierre
+
+- La aprobación global explícita del usuario de una novena completa cambia las nueve filas de `revision_editorial` a `aprobada_por_usuario` en un mismo commit.
+- La aprobación editorial no cambia `estado_derechos`, `verificacion_documental` ni `integracion_app`; no autoriza por sí sola editar JSON, publicar ni fusionar el PR.
+- Después de aprobar, recalcular el avance desde las 1.071 filas reales y comprobar que la novena tiene exactamente nueve jornadas aprobadas.
+- Registrar la aprobación en la propuesta de la novena, en la matriz y en `ESTADO-ACTUAL.md`. Actualizar el informe transversal si fue el cierre de un bloque.
+- El siguiente bloque se determina por el orden de los catálogos actuales y por el primer grupo pendiente, nunca por el último número que aparezca en el chat.
+- No saltar novenas pendientes anteriores ni volver a auditar las aprobadas salvo que se detecte una inconsistencia concreta.
+
 ## Control de avance y porcentajes
 
 En cada cierre de sesión registrar cantidades y porcentajes verificables, con denominador explícito:
