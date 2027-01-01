@@ -2024,3 +2024,10 @@ No modificar JSON ni `fuentes.json`; no integrar contenido en la PWA; no fusiona
 - Commit de matriz: `b6a6400dca0bb2875b7bc97c801faffe9151822b`; commit de propuesta: `6c2e6194bd66b6f207c40a8780d37b6593a7c728`.
 - Máximos Jaccard recalculados contra las otras 1.062 jornadas: reflexión 0.306 (d3, 53 san-luis-gonzaga d8); pregunta 0.500 (d3, 83 virgen-de-chiquinquira d3); paráfrasis 0.375 (d9, 51 santa-teresa-de-calcuta d8).
 - La intención vigente d8 conserva coincidencia literal con Chiquinquirá 83 d8; se mantiene por fidelidad al JSON y se presenta alternativa en propuesta, pendiente de aprobación. Las alternativas d3 y d8 no se integran.
+
+
+### Ajuste de pregunta del día 3 de Coromoto (84) — 2027-01-01
+
+- Se sustituyó la pregunta que presentaba similitud con Chiquinquirá 83 d3 por: «¿Qué verdad del Evangelio puede sostenerme cuando no encuentro una solución inmediata?».
+- Commit de matriz: `e935ba5365cdaae8f9182decec3fff10b296fe3d`; commit de propuesta: `1c7e3f287202a6b151c8012ce9563964e491ea4f`.
+- Máximo Jaccard de preguntas recalculado contra las otras 1.062 jornadas: 0.368 (día 4, 37 santa-mariana-de-jesus d4).
