@@ -20,7 +20,7 @@ La versión anterior repetía la carta de 1878 a Rev. Alphonse Magnien como fuen
 ### Día 2 — La vida parroquial: Una fe cercana a las personas
 - **Intención:** Por nuestras parroquias, comunidades y grupos cristianos.
 - **Lectura y reflexión:** La comunidad cristiana crece cuando sus miembros se conocen, oran y se acompañan. El ministerio de McGivney estuvo vinculado a comunidades parroquiales concretas y a sus necesidades.
-- **Fuente:** Hechos 2,42–47, *El libro del Pueblo de Dios* (1990), paráfrasis editorial original; datos de su asignación a St. Mary's Church en New Haven en Knights of Columbus, «Our Founder».
+- **Fuente:** 1 Pedro 2,4–10, *El libro del Pueblo de Dios* (1990), paráfrasis editorial original; datos de su asignación a St. Mary's Church en New Haven en Knights of Columbus, «Our Founder». [Texto bíblico](https://www.vatican.va/archive/ESL0506/_P10I.HTM).
 - **Para meditar:** ¿Qué persona de mi comunidad necesita ser escuchada o acompañada?
 - **Compromiso:** Acércate a alguien de tu comunidad con quien hayas perdido contacto.
 - **Oración:** Beato Michael, enséñanos a vivir una fe cercana y fraterna. Amén.
