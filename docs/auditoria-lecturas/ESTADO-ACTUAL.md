@@ -1,3 +1,18 @@
+# Corrección de trazabilidad — intenciones generales y diarias de Nuestra Señora del Carmen — 2027-01-01
+
+Durante la auditoría se detectó que `data/virgen-del-carmen.json` contiene dos estructuras distintas: `intentions[]`, usada por `js/render/novena/intenciones.js` como lista general, y `days[].intention`, usada por `js/render/novena/dia.js` dentro de cada jornada. La matriz estaba copiando el arreglo general a `intencion_dia`, lo que no correspondía al campo diario consumido por la PWA.
+
+- Se corrigieron las nueve filas de la novena 79: `intencion_dia` ahora reproduce literalmente `days[n].intention`; el elemento correspondiente de `intentions[]` se conserva en `observaciones` como dato separado.
+- Se corrigieron la propuesta editorial, `schema-matriz.json`, `INSTRUCCIONES-MAESTRAS.md` y `README.md` para fijar esta distinción y evitar que vuelva a ocurrir.
+- Ningún JSON fue modificado.
+- La novena 79 continúa en `revision_editorial=propuesta_en_revision` (9/9); no se cuenta como aprobada. Derechos `cita_por_evaluar`; integración `no_integrada`.
+- Matriz: 1.071 registros, 29 columnas, 1.071 claves únicas. Aprobación editorial global: 78/119 novenas, 702/1.071 jornadas (65,55 %); sin cambio.
+- Commit de corrección de matriz: `0abb81175540a921432bd355a001f91d4320b196`; blob actualizado de matriz: `abeaccdb260ef21326e86e08f88234dfc1693c7d`.
+
+La propuesta queda pendiente de revisión editorial humana final y aprobación global del usuario. No iniciar la novena 80. PR #246 permanece abierto como Draft; no fusionar. La revisión jurídica transversal sigue pendiente.
+
+---
+
 # Indicador de preparación estructural — 2027-01-01
 
 La matriz contiene ahora 711/1.071 filas con `tema_dia`, `titulo_dia` e `intencion_dia` transcritos/cotejados contra el JSON vigente (66,39 %). De esas 711, 702 corresponden a jornadas aprobadas y 9 a la novena 79 en propuesta. Este indicador es independiente de la aprobación editorial: el avance aprobado sigue siendo 702/1.071 jornadas (65,55 %). La matriz mantiene 1.071 filas y 29 columnas; 360 filas aún carecen de al menos un campo obligatorio del esquema.
