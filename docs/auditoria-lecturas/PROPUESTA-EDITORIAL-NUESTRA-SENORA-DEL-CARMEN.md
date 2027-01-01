@@ -60,7 +60,7 @@ La devoción a María debe conducir a Jesucristo. En Caná, María orienta a los
 | 8 | San Juan Pablo II, Audiencia general (29-01-1992), n. 5 | Oración compartida y comunión eclesial. |
 | 9 | San Alberto de Jerusalén, Regla del Carmen, cap. 2 | Cristo como centro de la vida carmelitana. |
 
-Las tres referencias bíblicas se cotejaron en **El libro del Pueblo de Dios (traducción argentina, 1990)**, consultado en Vatican.va. Se utilizan paráfrasis editoriales originales, no citas literales. Se descartan como citas principales Salmo 121,1-8, Gálatas 3,27 y Hebreos 12,1-3 por antecedentes de repetición o solapamiento ya identificados.
+Las cuatro referencias bíblicas (1 Reyes 18,36-39, Lucas 2,19, Lucas 1,38 y Juan 2,5) se cotejaron en **El libro del Pueblo de Dios (traducción argentina, 1990)**, consultado en Vatican.va. Se utilizan paráfrasis editoriales originales, no citas literales. Se descartan como citas principales Salmo 121,1-8, Gálatas 3,27 y Hebreos 12,1-3 por antecedentes de repetición o solapamiento ya identificados.
 
 ## 5. Propuesta de las nueve jornadas
 
