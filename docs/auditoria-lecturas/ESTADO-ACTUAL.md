@@ -2031,3 +2031,14 @@ No modificar JSON ni `fuentes.json`; no integrar contenido en la PWA; no fusiona
 - Se sustituyó la pregunta que presentaba similitud con Chiquinquirá 83 d3 por: «¿Qué verdad del Evangelio puede sostenerme cuando no encuentro una solución inmediata?».
 - Commit de matriz: `e935ba5365cdaae8f9182decec3fff10b296fe3d`; commit de propuesta: `1c7e3f287202a6b151c8012ce9563964e491ea4f`.
 - Máximo Jaccard de preguntas recalculado contra las otras 1.062 jornadas: 0.368 (día 4, 37 santa-mariana-de-jesus d4).
+
+
+### Validación final de Coromoto (84) — 2027-01-01
+
+- Matriz validada con parser CSV: 1071 filas de datos, 29 columnas, 1071 claves únicas; Coromoto 9/9 filas y nueve jornadas.
+- Campos obligatorios del esquema completados en Coromoto: 198/198; vacíos: 0.
+- Estados de Coromoto: 9/9 `verificacion_documental=verificada`; 9/9 `revision_editorial=propuesta_en_revision`; 9/9 `estado_derechos=cita_por_evaluar`; 9/9 `integracion_app=no_integrada`.
+- Recuento global recalculado desde la matriz: 83/119 novenas aprobadas; 747/1.071 jornadas aprobadas (69.75 %). Quedan 36 novenas y 324 jornadas pendientes de aprobación.
+- Métricas Jaccard finales contra las otras 1.062 jornadas: reflexión máximo 0.306; pregunta máximo 0.368; paráfrasis máximo 0.375. Intención vigente d8 coincide exactamente con Chiquinquirá 83 d8; la alternativa propuesta reduce el máximo Jaccard a 0.429 y permanece pendiente de aprobación.
+- Commit de matriz con controles finales: `e3292ff860f0e3ae8f0e8ce3cef4aaed48d9e0f9`; blob SHA `3ed1f40d8efab26bbac37d4f39094c17a4fe5bb5`.
+- No se modificó el JSON ni se integró contenido. La propuesta sigue pendiente de aprobación global.
