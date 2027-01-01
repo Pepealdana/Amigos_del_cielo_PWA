@@ -2096,3 +2096,15 @@ El usuario aprobó globalmente las nueve jornadas de Nuestra Señora de Suyapa, 
 - Recuento recalculado: **85/119 novenas aprobadas; 765/1.071 jornadas (71.43 %)**. Pendientes: 34 novenas / 306 jornadas.
 - Siguiente novena según el orden de `data/catalog/maria.json`: **Nuestra Señora de la Caridad del Cobre (86)**, ID `virgen-de-la-caridad-del-cobre`, archivo `data/virgen-de-la-caridad-del-cobre.json`.
 - PR #246 continúa abierto como Draft; no fusionar. Revisión jurídica transversal e integración permanecen pendientes.
+
+
+## Auditoría documental de Nuestra Señora de la Caridad del Cobre (86) — 2027-01-01
+
+- Novena 86 confirmada en el orden del catálogo mariano, posición 9; ID `virgen-de-la-caridad-del-cobre`.
+- JSON leído íntegramente, SHA `7e4c1ca909d1daa02c049e6b00f316a8c514028d`; no modificado.
+- Propuesta integral: `PROPUESTA-EDITORIAL-NUESTRA-SENORA-DE-LA-CARIDAD-DEL-COBRE.md`, commit `a6864a6f1cc57aabbff7a3e5ebc3b882abdfb8bc`.
+- Matriz actualizada: commit `f7ac51f964e9567216862d9538ae6cb28d3511e2`, blob SHA `50bcf79bf7b799ceb0b403c911aed742d2bff020`; nueve filas documentadas, campos obligatorios completos 198/207, vacíos 9.
+- Estados: 9/9 `verificacion_documental=verificada`; 9/9 `revision_editorial=propuesta_en_revision`; 9/9 `estado_derechos=cita_por_evaluar`; 9/9 `integracion_app=no_integrada`.
+- Se documenta tradición del hallazgo del siglo XVII, patronazgo de Benedicto XV (10-05-1916), coronación de san Juan Pablo II (24-01-1998) y fiesta del 8 de septiembre, con alcance litúrgico cubano.
+- Avance editorial: 85/119 novenas aprobadas; 765/1.071 jornadas (71,43 %). Esta propuesta no suma aprobaciones hasta decisión del usuario.
+- PR #246 abierto como Draft; no fusionar. Sin modificación de JSON ni integración PWA.
