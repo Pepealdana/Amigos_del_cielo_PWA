@@ -68,3 +68,10 @@ Se reconstruyeron los 90 registros del alcance en `matriz-lecturas-bloque-47-71-
 San Nicolás de Tolentino conserva exactamente las intenciones del JSON vigente en sus nueve días. Derechos: `cita_por_evaluar` por separado. Integración: `no_integrada`. No se modificaron JSON ni se fusionó el PR.
 
 **Decisión:** el archivo reconstruido queda como matriz de trabajo normalizada del bloque, no como sustituto automático de la matriz maestra ni como declaración de aprobación editorial. Para cerrar el bloque todavía hace falta el cotejo documental individual de los campos señalados y la aprobación global del usuario.
+
+
+### Segunda validación estructural del consolidado
+
+El consolidado se volvió a validar después de recuperar las reflexiones desde los JSON cuando la propuesta no tenía un campo separado y de marcar expresamente las justificaciones que no estaban documentadas. Resultado final comprobado en GitHub: 90 filas, 29 columnas por fila, 90 claves únicas, ninguna fila malformada. Los diez registros de San Nicolás mantienen las intenciones del JSON.
+
+Quedan **63 celdas de edición/traducción** y **50 celdas de URL directa** sin dato individual verificable en los documentos de trabajo. No se rellenaron con datos inferidos. El estado documental de esos registros no puede elevarse por la sola reconstrucción del CSV. El control de repetición permanece pendiente de cotejo global. La matriz maestra original continúa intacta; el consolidado es el artefacto normalizado de trabajo.
