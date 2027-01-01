@@ -2086,3 +2086,13 @@ No modificar JSON ni `fuentes.json`; no integrar contenido en la PWA; no fusiona
 - La propuesta fue reconciliada con los controles recalculados tras los últimos ajustes: reflexiones máximo 0.288; preguntas máximo 0.391; paráfrasis máximo 0.348; intenciones vigentes máximo 1.000 (d6 con Coromoto 84 d6). Alternativa d6: máximo 0.267.
 - La pregunta d6 y la paráfrasis d9 son las versiones actuales; el texto de continuidad ya no refiere a un ajuste de pregunta d7.
 - Commit de propuesta corregida: `9b574eb18c91a4f7720ff47cdf57ee275b5dc831`.
+
+
+## Aprobación global de Nuestra Señora de Suyapa (85) — 2027-01-01
+
+El usuario aprobó globalmente las nueve jornadas de Nuestra Señora de Suyapa, incluida la alternativa editorial de intención del día 6. Las nueve filas de la matriz se actualizaron a `revision_editorial=aprobada_por_usuario`. Se mantienen `verificacion_documental=verificada`, `estado_derechos=cita_por_evaluar` e `integracion_app=no_integrada`. No se modificó `data/virgen-de-suyapa.json`, ni se integró contenido a la PWA.
+
+- Commit de matriz: `043c3593a4702fcf0473413689612192e7c2149a`; blob SHA: `56b844e11b7eadeb301821cd9a40456006662749`.
+- Recuento recalculado: **85/119 novenas aprobadas; 765/1.071 jornadas (71.43 %)**. Pendientes: 34 novenas / 306 jornadas.
+- Siguiente novena según el orden de `data/catalog/maria.json`: **Nuestra Señora de la Caridad del Cobre (86)**, ID `virgen-de-la-caridad-del-cobre`, archivo `data/virgen-de-la-caridad-del-cobre.json`.
+- PR #246 continúa abierto como Draft; no fusionar. Revisión jurídica transversal e integración permanecen pendientes.
