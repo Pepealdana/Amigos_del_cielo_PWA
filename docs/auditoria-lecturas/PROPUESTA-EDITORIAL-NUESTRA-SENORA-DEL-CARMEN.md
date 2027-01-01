@@ -35,7 +35,7 @@ La columna «Intención diaria vigente» transcribe `days[].intention`, que es e
 | 3 | Por quienes buscan discernir su vocación, trabajo, familia o servicio. | Por quienes buscan discernir su vocación, su trabajo, su vida familiar o una forma concreta de servicio. |
 | 4 | Por quienes desean renovar su vida cristiana y por nuestras familias. | Por nuestras familias y por quienes desean renovar su vida cristiana, para que encuentren en Jesús su guía. |
 | 5 | Por conductores, transportadores, viajeros, marineros, pescadores y todos quienes trabajan en caminos y ríos. | Por conductores, transportadores, viajeros, marineros, pescadores y quienes atraviesan peligros o incertidumbre, para que cuiden responsablemente la vida. |
-| 6 | Por todos los devotos del Carmen, para que vivan su fe con coherencia y caridad. | Por los carmelitas y por quienes viven una vocación de oración, fraternidad y servicio. |
+| 6 | Por todos los devotos del Carmen, para que vivan su fe con coherencia y caridad. | Por todos los devotos del Carmen, especialmente quienes reciben o llevan el escapulario, para que vivan su fe con coherencia, oración y caridad. |
 | 7 | Por enfermos, personas en duelo y quienes atraviesan sufrimientos prolongados. | Por los enfermos, las personas en duelo y quienes acompañan a alguien que atraviesa un sufrimiento prolongado. |
 | 8 | Por nuestras parroquias, comunidades, familias y grupos de servicio. | Por nuestras comunidades, para que crezcan en unidad, oración, esperanza y servicio, y para que nadie quede aislado. |
 | 9 | Por todas nuestras intenciones y para que María nos ayude a permanecer cerca de Cristo. | Por las intenciones personales de quienes concluyen esta novena y para que la devoción a María conduzca a una vida más unida a Cristo. |
@@ -65,6 +65,10 @@ La devoción a María debe conducir a Jesucristo. En Caná, María orienta a los
 | 9 | San Alberto de Jerusalén, Regla del Carmen, cap. 2 | Cristo como centro de la vida carmelitana. |
 
 Las cuatro referencias bíblicas (1 Reyes 18,36-39, Lucas 2,19, Lucas 1,38 y Juan 2,5) se cotejaron en **El libro del Pueblo de Dios (traducción argentina, 1990)**, consultado en Vatican.va. Se utilizan paráfrasis editoriales originales, no citas literales. Se descartan como citas principales Salmo 121,1-8, Gálatas 3,27 y Hebreos 12,1-3 por antecedentes de repetición o solapamiento ya identificados.
+
+**Nota de trazabilidad del registro de fuentes:** `fuentes.json` contiene una ficha reutilizable para Lucas 2, pero su localizador enumera Lucas 2,16 y 2,41, no Lucas 2,19. El versículo 2,19 sí está presente y fue cotejado en el capítulo oficial de *El libro del Pueblo de Dios*; queda pendiente sincronizar el localizador de esa ficha. La ficha existente de Juan 2,5 también está disponible. No se modifica `fuentes.json` ni ningún JSON de la aplicación en esta fase.
+
+**Nota de fecha documental:** la página oficial del Mensaje a la Orden del Carmen está catalogada como 26-03-2001, mientras que el texto termina con la firma «Vaticano, 25 de marzo de 2001». Se conservan ambas referencias para evitar ocultar la discrepancia.
 
 ## 5. Propuesta de las nueve jornadas
 
@@ -236,7 +240,7 @@ Antes de desplazarte, revisa las condiciones de seguridad y evita toda conducta 
 
 > «debe constituir un “hábito”, es decir, una orientación permanente de la conducta cristiana»
 
-*Procedencia:* San Juan Pablo II, Mensaje a la Orden del Carmen, 26-03-2001, n. 5.  
+*Procedencia:* San Juan Pablo II, Mensaje a la Orden del Carmen, n. 5 (página oficial catalogada el 26-03-2001; firma del documento: 25-03-2001).  
 *Localizador:* n. 5, explicación del escapulario como síntesis de espiritualidad mariana  
 *Fuente:* https://www.vatican.va/content/john-paul-ii/es/messages/pont_messages/2001/documents/hf_jp-ii_mes_20010326_ordine-carmelo.html  
 *Relevancia:* El mensaje pontificio vincula el escapulario con una orientación estable de la conducta cristiana y evita interpretaciones mágicas.
@@ -251,7 +255,7 @@ El escapulario es un signo de devoción y pertenencia, no un amuleto ni una gara
 
 **Intención del día**
 
-Por los carmelitas y por quienes viven una vocación de oración, fraternidad y servicio.
+Por todos los devotos del Carmen, especialmente quienes reciben o llevan el escapulario, para que vivan su fe con coherencia, oración y caridad.
 
 **Compromiso del día**
 
@@ -359,7 +363,7 @@ Escribe un compromiso sencillo y medible de oración o servicio y revísalo dent
 
 ## 6. Revisión transversal de repeticiones
 
-Se compararon los localizadores propuestos con la matriz completa vigente. No se encontraron coincidencias exactas para los nuevos localizadores. Se revisaron similitudes léxicas de citas, reflexiones, preguntas e intenciones frente a los registros existentes; no apareció un solapamiento que obligue a descartar la propuesta. Esta comprobación automática no demuestra ausencia absoluta de similitud semántica y no reemplaza la revisión editorial humana.
+Se compararon los localizadores propuestos con la matriz completa vigente. No se encontraron coincidencias exactas para los nuevos localizadores. Se revisaron similitudes léxicas de citas, reflexiones, preguntas e intenciones frente a los registros existentes; no apareció un solapamiento que obligue a descartar la propuesta. La revisión editorial humana de conjunto realizada el 2027-01-01 confirma que las nueve jornadas tienen funciones diferenciadas: oración y búsqueda, escucha, respuesta libre, centralidad de Cristo, prudencia en los caminos, compromiso del escapulario, acompañamiento del sufrimiento, comunión y perseverancia. La relación entre los días 1 y 9 no constituye repetición: el primero abre el itinerario de oración y el último lo orienta a la fidelidad cotidiana. Esta valoración no sustituye la aprobación global del usuario.
 
 La jornada 8 utiliza una catequesis sobre la comunión eclesial, pero no vuelve a presentar como cita el texto de Hechos 1,14 ya empleado en otra novena. La jornada 9 evita Hebreos 12,1-3; la jornada 6 evita Gálatas 3,27; la jornada 5 no recicla Salmo 121,1-8.
 
