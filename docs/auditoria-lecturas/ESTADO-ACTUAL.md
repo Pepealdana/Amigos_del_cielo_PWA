@@ -1473,7 +1473,7 @@ Esta sección **sustituye el diagnóstico preliminar anterior** del bloque 13. S
 - La obra *Calvary and the Mass* se utiliza solo en el prólogo para la reflexión eucarística; se excluyeron secciones con formulaciones históricas sobre salud mental que podrían confundirse con consejo médico.
 - Los derechos de las obras de Sheen, transcripciones y traducción bíblica siguen `pendiente_revision_global`. No se presume dominio público ni licencia de reproducción.
 - Estado de Fulton Sheen: 9/9 jornadas documentadas, 0/9 aprobadas por el usuario y 0/9 integradas. No se modificó el JSON ni se ejecutaron pruebas de integración o visuales.
-- Avance editorial aprobado se mantiene en **585/1.071 jornadas (54,62 %)** y **65/119 novenas completas (54,62 %)**. La preparación de Fulton Sheen se informa por separado.
+- Avance editorial aprobado antes de la aprobación de Fulton Sheen: **576/1.071 jornadas (53,78 %)** y **64/119 novenas completas (53,78 %)**. La novena 77 se informa por separado como propuesta pendiente.
 - El PR #246 continúa abierto, en Draft y sin fusionar.
 - **Siguiente paso:** presentar la propuesta para aprobación global. No iniciar la novena 78 hasta recibir aprobación expresa.
 
