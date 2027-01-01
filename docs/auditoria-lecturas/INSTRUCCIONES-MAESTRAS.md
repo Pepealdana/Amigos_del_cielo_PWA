@@ -19,6 +19,12 @@ La matriz es el registro central de auditoría y trazabilidad. El contenido que 
 
 ## 3. Fuentes de verdad y precedencia
 
+**Regla de continuidad entre chats:** nunca retomar el trabajo desde el resumen de una conversación ni desde un porcentaje recordado. Antes de cada sesión se debe consultar GitHub en la rama de trabajo y leer, como mínimo, `ESTADO-ACTUAL.md`, `INSTRUCCIONES-MAESTRAS.md`, `CONTROL-DE-CALIDAD.md`, `README.md`, `schema-matriz.json` y `matriz-lecturas.csv`. La matriz maestra es el registro operativo de estados por jornada; la bitácora es el índice del estado y de la siguiente tarea. El comando de recuperación está en `COMANDO-CONTINUIDAD-NUEVO-CHAT.md`.
+
+**No confiar en datos de contexto que contradigan los archivos actuales de GitHub.** Al comenzar y cerrar una sesión, registrar la rama, el último commit y el SHA de la matriz. Si no se puede leer GitHub, no editar ni afirmar avance; pedir que se restablezca acceso o trabajar solo con evidencia local identificada, sin sobrescribir la rama.
+
+
+
 Consultar siempre los archivos actuales del repositorio; no confiar en copias antiguas del chat.
 
 1. **Catálogos maestros**: determinan identidad, categoría y orden de las novenas.
