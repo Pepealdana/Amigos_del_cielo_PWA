@@ -85,3 +85,8 @@ La fe juvenil conduce a valentía, discernimiento, trabajo digno, confianza no s
 
 ## Control de conjunto
 Se conservan las nueve intenciones del JSON. Las referencias bíblicas son distintas dentro de la novena y se ofrecen como paráfrasis. Se evita presentar la intercesión como promesa de empleo o prosperidad; no se atribuyen escritos ni frases a Pancracio. La revisión histórica debe mantener separados el culto antiguo, las tradiciones hagiográficas y la devoción popular.
+
+
+## 5. Aprobación editorial global
+
+**Estado: APROBADA POR EL USUARIO — 2027-01-01.** La propuesta completa de nueve jornadas fue aprobada como parte del bloque 47–71. Las nueve filas correspondientes de `matriz-lecturas.csv` están en `revision_editorial=aprobada_por_usuario`. Los estados de derechos se mantienen por separado; la novena continúa `integracion_app=no_integrada`. Esta aprobación no autoriza modificar el JSON, publicar ni fusionar el PR.
