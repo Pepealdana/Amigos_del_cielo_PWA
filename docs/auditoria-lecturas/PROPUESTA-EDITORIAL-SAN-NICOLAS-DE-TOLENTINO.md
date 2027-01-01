@@ -318,3 +318,8 @@ La oración y el servicio no compiten. La oración orienta el corazón y las obr
 - Derechos de las fuentes pendientes de evaluación.
 - No se modificó el JSON ni se integró contenido a la PWA.
 - La propuesta requiere aprobación global del usuario antes de iniciar la siguiente novena. Las intenciones de los días 2, 3, 6 y 7 se presentan como ajustes editoriales; la matriz conserva en `intencion_dia` la intención vigente del JSON hasta que el usuario apruebe la propuesta.
+
+
+## 5. Aprobación editorial global
+
+**Estado: APROBADA POR EL USUARIO — 2027-01-01.** La propuesta completa de nueve jornadas fue aprobada como parte del bloque 47–71. Las nueve filas correspondientes de `matriz-lecturas.csv` están en `revision_editorial=aprobada_por_usuario`. Los estados de derechos se mantienen por separado; la novena continúa `integracion_app=no_integrada`. Esta aprobación no autoriza modificar el JSON, publicar ni fusionar el PR.
