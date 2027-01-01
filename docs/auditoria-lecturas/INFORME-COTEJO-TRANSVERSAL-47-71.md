@@ -43,37 +43,30 @@ Se actualizaron las filas de la matriz maestra, el consolidado y las propuestas 
 
 **Resultado del nuevo control exacto:** cero referencias bíblicas repetidas entre novenas en las 1.071 jornadas, según la extracción de referencias explícitas del campo `obra`. Esto no equivale a una revisión semántica completa de todas las paráfrasis.
 
-## 3. Pendientes documentales reales del bloque 47–71
+## 3. Cierre documental y aprobación del bloque 47–71
 
-Después de completar las cuatro nuevas referencias bíblicas y normalizar la matriz, siguen vacías:
-- 59 celdas de `edicion_o_traduccion`.
-- 46 celdas de `url_fuente`.
+La revisión posterior completó los 18 campos de edición/traducción y los 46 localizadores directos que estaban vacíos. En las 90 jornadas del bloque el resultado es:
 
-Se concentran principalmente en fuentes personales o institucionales sin edición/localizador individual en la propuesta, además de referencias bíblicas que todavía necesitan completar su campo separado de edición. No se inventaron páginas, ediciones ni direcciones web. Deben completarse con consulta documental individual antes de declarar cerradas las diez novenas.
+- `edicion_o_traduccion`: 90/90 completas.
+- `url_fuente`: 90/90 completas.
+- Filas con campos documentales vacíos: 0.
+- Las fuentes personales de Bernardita se identifican como reproducción manuscrita y transcripción pastoral, con traducción propia y sin presentarlas como edición crítica.
+- Para Clara de Asís se identifica la traducción española de Joaquín M. Beltrán, O.F.M. (Directorio Franciscano, 1998), con la cautela sobre la edición crítica.
+- Para Michael McGivney se distingue el Ángelus del papa Francisco del 1-11-2020 de la información biográfica de Knights of Columbus; no se atribuyen al beato palabras del Papa.
+- Los localizadores bíblicos identifican *El libro del Pueblo de Dios* (1990) y apuntan al capítulo concreto en el repositorio bíblico de la Santa Sede.
 
-Puntos de atención:
-- Santa Bernardita: cotejo visual final de reproducciones manuscritas y carta.
-- Santa Clara: identificar edición crítica y localizadores verificables de sus escritos.
-- San Chárbel: no atribuirle escritos personales no documentados.
-- Santa Bárbara: mantener separadas tradición de culto y biografía legendaria.
-- San Roque: mantener la cautela cronológica indicada por la BnF.
-- San Pancracio: distinguir memoria martirial, tradición y asociaciones populares.
-- San Nicolás: conservar las intenciones del JSON vigente; los cambios propuestos no están aprobados.
-- Clara Fey: comprobar cada atribución y localización institucional.
-- Chiara Luce: no inventar paginación de la edición española de 2019.
-- Michael McGivney: diferenciar fuentes pontificias e institucionales de los escritos del beato.
+El usuario aprobó globalmente el bloque completo el 2027-01-01. Las 90 filas quedaron en `revision_editorial=aprobada_por_usuario`. Esta aprobación no altera los estados de derechos ni autoriza la integración en la PWA.
 
-## 4. Estados y alcance
+## 4. Estado y alcance después de la aprobación
 
-- Matriz maestra: normalizada y validada estructuralmente, 1.071/1.071 registros.
-- Duplicados bíblicos exactos: resueltos en el control de referencias explícitas de las 1.071 jornadas.
-- Bloque 47–71: las 90 filas están sincronizadas y estructuralmente válidas; siguen pendientes 59 datos de edición/traducción y 46 URL directas.
-- Las diez novenas del bloque continúan `revision_editorial=propuesta_en_revision`; no se declara aprobación automática.
-- Derechos de autor siguen separados y no bloquean la aprobación editorial.
-- No se modificaron los JSON de contenido, no se integró contenido en la PWA y no se fusionó el PR #246.
+- Las novenas 47, 48, 49, 56, 57, 58, 68, 69, 70 y 71 están aprobadas editorialmente, nueve jornadas cada una.
+- La matriz maestra conserva 1.071 registros, 29 columnas, claves únicas y cero filas malformadas.
+- Los duplicados bíblicos exactos entre novenas siguen en cero según el control de referencias explícitas.
+- Las diez novenas conservan sus estados individuales de derechos. La revisión jurídica transversal sigue siendo una compuerta previa a integrar/publicar.
+- Los JSON permanecen intactos y `integracion_app=no_integrada`.
+- El PR #246 permanece abierto, Draft y sin fusionar.
 
-**Conclusión:** quedan resueltas las inconsistencias estructurales de la matriz y las cinco repeticiones exactas de referencias detectadas. No se declara cerrado el bloque editorial mientras falten los datos documentales individualizados señalados.
-
+**Siguiente paso:** continuar con la primera novena todavía pendiente según el orden vigente de los catálogos y la matriz. No saltar ninguna novena pendiente ni comenzar por el número más alto del bloque.
 
 ## 5. Revisión semántica de similitudes
 
@@ -93,5 +86,5 @@ La revisión semántica es un control editorial de similitud textual y temática
 - Matriz maestra: 1.071 filas, 29 columnas, cero filas malformadas y cero claves duplicadas.
 - Referencias bíblicas explícitas duplicadas entre novenas: cero en el control automático de la matriz completa.
 - Similitud léxica inter-novena superior a 0,45 para las 90 jornadas: cero después de las correcciones.
-- Las diez novenas permanecen `propuesta_en_revision`; la documentación completa no equivale a aprobación del contenido.
+- Las diez novenas están `aprobada_por_usuario` tras la aprobación global del 2027-01-01.
 - JSON intactos, sin integración y PR #246 sin fusionar.
