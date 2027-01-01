@@ -1500,3 +1500,19 @@ Esta sección **sustituye el diagnóstico preliminar anterior** del bloque 13. S
 - El relato guadalupano se tratará distinguiendo la tradición devocional, el texto del `Nican Mopohua`, la documentación histórica y las formulaciones oficiales de la Santa Sede. No se presentará la atribución del `Nican Mopohua` a Antonio Valeriano ni su datación como certeza incontrovertida: la historiografía consultada registra debates y cronologías de publicación distintas.
 - El JSON no se modifica hasta aprobación editorial expresa; los derechos de fuentes y traducciones siguen pendientes de revisión global. El PR #246 permanece abierto como Draft y sin fusionar.
 - **Siguiente paso:** completar la propuesta editorial de las nueve jornadas de Nuestra Señora de Guadalupe, registrar fuentes y resultados de duplicados, y presentarla para aprobación global. No iniciar la novena 79 hasta recibir esa aprobación.
+
+
+### 2026-12-31 — Aprobación de la novena 77 y preparación integral de la novena 78
+
+- El usuario aprobó globalmente **Beato Fulton J. Sheen (novena 77)**. Las nueve filas de la matriz están en `revision_editorial=aprobada_por_usuario`; siguen sin integración y con derechos pendientes de revisión global.
+- Conteo recalculado directamente desde la matriz: **65/119 novenas completas y aprobadas**, equivalentes a **585/1.071 jornadas (54,62 %)**. La posición 77 del catálogo no significa que haya 77 novenas aprobadas o corregidas; el número aprobado real es 65.
+- Orden del catálogo confirmado: 68 santos y 9 beatos suman 77. La primera entrada mariana es **Nuestra Señora de Guadalupe**, novena **78**.
+- Se completó el diagnóstico y la propuesta editorial de las nueve jornadas de Nuestra Señora de Guadalupe. La matriz contiene 9/9 filas nuevas, todas con 29 columnas y estado `revision_editorial=por_revisar`; 0/9 aprobadas y 0/9 integradas.
+- Se detectaron desajustes de coherencia en los días 3, 4, 5 y 6. Se propone corregir los aprendizajes de esos días y, para el día 5, alinear tema, título e intención con el episodio de la señal solicitada por el obispo y las flores.
+- Se priorizó el `Nican Mopohua` con localizaciones por párrafo, cuatro documentos pontificios específicos de Guadalupe y nueve referencias bíblicas cotejadas en `El libro del Pueblo de Dios` (1990). Se añadieron 15 fichas de fuentes; `fuentes.json` queda en 750 registros con IDs únicos.
+- Cautela histórica: el `Nican Mopohua` se conoce por su inclusión en `Huei tlamahuiçoltica` (1649), de Luis Lasso de la Vega. La autoría no se considera establecida; la atribución tradicional a Antonio Valeriano está discutida. Andrew Laird (2016) argumenta que Valeriano no pudo escribir el relato. Se usa como fuente de la tradición guadalupana, no como prueba documental contemporánea independiente de cada detalle de 1531.
+- Barrido de las referencias bíblicas actuales del JSON: se detectaron duplicados o solapamientos con otras jornadas en Lucas 1,26-38; Lucas 1,46-55/Lucas 1,46-47; Isaías 41,10; Juan 2,1-11/Juan 2,5; Hebreos 12,1-3; Mateo 28,19-20 y Juan 19,25-27/Juan 19,26-27. La propuesta sustituye esas referencias por pasajes LPD 1990 distintos; se conserva Efesios 2,13-18.
+- Archivos y commits: matriz `2d19a7d38d363f27568da8dba72c8c648708fc1d`; fuentes `435581ac0be1c9e05cd58203a39ae6741ebc8244`; propuesta `3ed0a16b655c6459fb0217d6fbb8a04749ef1ddc`. Propuesta: `docs/auditoria-lecturas/PROPUESTA-EDITORIAL-virgen-de-guadalupe.md`.
+- El JSON `data/virgen-de-guadalupe.json` permanece intacto (SHA verificado: `ea26f85ba062c0f351babde2146c12c7320f1c44`). No se integró contenido ni se ejecutaron pruebas E2E/visuales. Derechos de la traducción del Nican, documentos pontificios y traducción bíblica: `pendiente_revision_global`.
+- El PR #246 continúa abierto, en Draft y sin fusionar.
+- **Siguiente paso:** presentar la novena 78 para aprobación global. No iniciar la novena 79 hasta recibir aprobación expresa.
