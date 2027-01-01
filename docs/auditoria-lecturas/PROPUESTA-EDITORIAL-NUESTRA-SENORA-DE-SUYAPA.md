@@ -221,7 +221,7 @@ La caridad no se mide solo por lo que sentimos, sino por la manera como ponemos 
 
 **Para meditar**
 
-¿Qué capacidad o recurso puedo poner hoy al servicio de alguien que lo necesita?
+¿Qué habilidad puedo compartir esta semana para apoyar a una persona o comunidad?
 
 **Intención del día vigente en el JSON**
 
@@ -299,7 +299,7 @@ Renuncia a una reacción agresiva y da un paso concreto para resolver un desacue
 
 **Lectura y reflexión del día**
 
-Paráfrasis editorial original de Filipenses 2,1-5: Pablo invita a la comunidad a dejar la rivalidad y la vanidad, vivir en comunión y considerar el bien de los demás siguiendo el ejemplo de Cristo.
+Paráfrasis editorial original de Filipenses 2,1-5: Pablo exhorta a cultivar una misma disposición comunitaria, sin rivalidad ni vanagloria, y a mirar por el bien ajeno según el ejemplo de Cristo.
 
 *Procedencia:* Carta a los Filipenses 2,1-5; El libro del Pueblo de Dios (1990).  
 *Localizador:* Capítulo 2, versículos 1-5  
