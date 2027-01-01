@@ -1487,3 +1487,16 @@ Esta sección **sustituye el diagnóstico preliminar anterior** del bloque 13. S
 - La categoría siguiente después de beatos es `data/catalog/maria.json`; su primer elemento es Nuestra Señora de Guadalupe, que corresponde a la novena 78.
 - El JSON de Guadalupe y el de Fulton permanecen sin integración de las lecturas auditadas. Derechos pendientes de revisión global. El PR #246 permanece abierto como Draft y sin fusionar.
 - **Siguiente paso:** presentar la propuesta de Fulton Sheen (77) para aprobación global. No iniciar la novena 78 hasta que la novena 77 sea aprobada.
+
+
+### 2026-12-31 — Aprobación de la novena 77 y comienzo de la novena 78
+
+- El usuario aprobó globalmente la propuesta editorial de **Beato Fulton J. Sheen (novena 77)**. Las nueve filas de `beato-fulton-j-sheen` ya están registradas como `revision_editorial=aprobada_por_usuario` en la matriz vigente; se verificaron los nueve días y no se modificó nuevamente la matriz.
+- El conteo real de la matriz es **65/119 novenas completas y aprobadas (585/1.071 jornadas; 54,62 %)**. Quedan 54 novenas y 486 jornadas por aprobar. Este porcentaje refleja aprobación editorial en la matriz, no derechos resueltos ni integración en la PWA.
+- La secuencia del catálogo mariano confirma que la **novena 78 es Nuestra Señora de Guadalupe**, archivo `data/virgen-de-guadalupe.json`, primera entrada de `data/catalog/maria.json`.
+- Se leyó íntegramente el JSON de Guadalupe y se cotejó el inventario de nueve días. Las nueve filas de la matriz para la novena 78 existen, pero sus campos editoriales están vacíos; no se contabilizan como propuestas ni aprobaciones.
+- Diagnóstico preliminar del JSON: los días 3, 4 y 5 presentan desajustes entre el aprendizaje y el tema/intención (contexto histórico del Nican Mopohua en día 3; misión en día 4; discernimiento de señales en día 5). Los días 6 y 8 requieren revisar la relación entre el aprendizaje, la intención y el tema de unidad/evangelización. Se comprobarán los nueve días como itinerario, no solo por separado.
+- Las referencias bíblicas existentes en el JSON incluyen dos duplicados exactos en la matriz global: Isaías 41,10 (Santa Bárbara, novena 56, día 9) y Hebreos 12,1-3 (San Carlo Acutis, novena 13, día 9). Se buscarán alternativas católicas en `El libro del Pueblo de Dios` (1990) y se verificará la totalidad de las nueve referencias.
+- El relato guadalupano se tratará distinguiendo la tradición devocional, el texto del `Nican Mopohua`, la documentación histórica y las formulaciones oficiales de la Santa Sede. No se presentará la atribución del `Nican Mopohua` a Antonio Valeriano ni su datación como certeza incontrovertida: la historiografía consultada registra debates y cronologías de publicación distintas.
+- El JSON no se modifica hasta aprobación editorial expresa; los derechos de fuentes y traducciones siguen pendientes de revisión global. El PR #246 permanece abierto como Draft y sin fusionar.
+- **Siguiente paso:** completar la propuesta editorial de las nueve jornadas de Nuestra Señora de Guadalupe, registrar fuentes y resultados de duplicados, y presentarla para aprobación global. No iniciar la novena 79 hasta recibir esa aprobación.
