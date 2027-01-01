@@ -1241,3 +1241,54 @@ Copiar y pegar el siguiente texto sin modificar:
 - El bloque 12 está aprobado por el usuario y registrado en la matriz (27/27 `aprobada_por_usuario`); sus derechos siguen pendientes y continúa no integrado. Avance editorial aprobado: 61/119 novenas = 549/1.071 jornadas (51,26 %). La preparación estructural es un indicador separado.
 - Último commit de esta sesión: `5ce7457ca69d57a48c8ff929c2757dc56bb41483` (precisión de fuentes y hallazgos del bloque 13). Rama: `audit/lecturas-diarias-matriz-base`; PR #246 sigue abierto, Draft y sin fusionar.
 - Próximo paso registrado: cotejar las nueve referencias bíblicas de San Nicolás con la edición obligatoria; localizar páginas exactas de las obras de Clara Fey y de Chiara Badano; completar la revisión semántica transversal; ajustar las propuestas según los hallazgos y volver a validar las 27 jornadas antes de presentar el bloque para aprobación.
+
+
+
+### 2026-12-31 — Corrección y cierre de la propuesta documental del bloque 13 (novenas 68–70)
+
+Esta sección **sustituye el diagnóstico preliminar anterior** del bloque 13. Se corrigieron los campos mal alineados de las primeras filas y se volvió a cotejar la matriz completa contra los tres JSON.
+
+#### 1. San Nicolás de Tolentino (68)
+
+- La Orden de San Agustín confirma que no destacó por escritos o ciencia; se eliminó cualquier atribución de palabras propias. Las nueve lecturas son paráfrasis originales de pasajes bíblicos.
+- Referencias cotejadas en *El libro del Pueblo de Dios* (1990): Lc 6,12-16; Lc 10,25-37; Mt 25,31-46; Lc 7,11-17; Rom 12,9-13; Lc 16,10-13; 2 Mac 12,38-46; 1 Tes 5,11-15; Sant 2,14-18.
+- Se sustituyeron referencias repetidas en otras novenas: Lc 11,1-13, Hch 2,42-47 y Gál 6,7-10 no se mantienen en este bloque porque ya aparecen en la matriz.
+- Se documentaron desajustes de intención del JSON en los días 2, 3, 6 y 7 y se propusieron nuevas intenciones alineadas con los temas. El JSON no se modificó; los cambios requieren aprobación del usuario.
+
+#### 2. Beata Clara Fey (69)
+
+- Fuentes primarias transmitidas por la congregación: conferencia del 29-01-1854 (sección «¿Quiénes somos?», líneas 84-86); carta al confesor del 05-12-1850, citada por Otto Pfülf S.J., p. 90; conferencia a sus hermanas del 08-09-1850 (página «Eucaristía»); y la enseñanza de La Práctica explicada por la congregación.
+- Se respetó la precisión documental: Clara no escribió un tratado sobre La Práctica; la transmitió mediante meditaciones, conferencias y cartas. «Manete in me» no se atribuye como frase original de Clara.
+- Se incorporó una referencia bíblica distinta para el día 3 (Lc 18,15-17) para no repetir Mc 10,13-16, ya presente en otra novena.
+- El día 2 se apoya en el perfil biográfico oficial del Dicasterio de las Causas de los Santos para la dimensión educativa de su misión.
+
+#### 3. Beata Chiara Luce Badano (70)
+
+- Se priorizó el volumen verificado por la Fundación Chiara Badano: *Nel mio stare il vostro andare. Vita e pensieri di Chiara «Luce» Badano* (Città Nuova/San Paolo, 2019). La Fundación declara que reúne escritos y pensamientos verificados por padres y testigos; las páginas exactas de la edición española no se han consultado y no se inventaron.
+- Para las propuestas actuales se utilizaron localizaciones precisas en la biografía del Movimiento de los Focolares (14-10-2014), la homilía del cardenal Tarcisio Bertone (26-09-2010) y el Ángelus de Benedicto XVI (26-09-2010). Se distingue en cada jornada quién es el autor real del texto fuente.
+- No se atribuyen a Chiara palabras del Papa, del cardenal ni de sus biógrafos. Los testimonios se presentan como testimonios; las paráfrasis no se muestran entre comillas.
+
+#### 4. Validación documental y editorial
+
+- Matriz: 1.071 registros, 29 columnas; 27/27 filas del bloque 13 con campos obligatorios completos y sin valores `[object Object]`.
+- Correspondencia JSON: 27/27 temas, títulos e intenciones vigentes cotejados exactamente con los JSON de `main`.
+- Fuentes: 27/27 URLs incluidas en el registro de fuentes; `fuentes.json` queda en 681 registros con 681 IDs únicos.
+- Estado documental del bloque 13: 11/27 `verificada` (pasajes bíblicos cotejados) y 16/27 `verificada_con_fuente_institucional` (fuentes eclesiales/congregacionales localizadas y atribución/contexto cotejados).
+- Derechos: 27/27 `cita_por_evaluar`. La disponibilidad de Vatican.va, páginas congregacionales o documentos eclesiales no se interpreta como permiso de reproducción.
+- Revisión editorial: 27/27 `propuesta_en_revision`. Integración: 27/27 `no_integrada`.
+- Control de duplicados: no hay referencias bíblicas repetidas dentro del bloque ni coincidencias exactas de paráfrasis, reflexiones o preguntas frente al resto de la matriz. Se revisaron las similitudes semánticas residuales y se ajustaron preguntas con formulaciones cercanas a otras novenas. Las fuentes institucionales reutilizadas corresponden a localizaciones y aspectos distintos.
+- Se crearon seis documentos de trabajo: `ANALISIS-INTEGRAL-` y `PROPUESTA-EDITORIAL-` para cada una de las tres novenas. Cada propuesta contiene las nueve jornadas, fuente, localización, contexto, reflexión, pregunta, intención, compromiso y advertencia de derechos.
+
+#### 5. Estado de integración y porcentajes globales
+
+- No se modificaron los JSON de la PWA. No se ejecutaron pruebas E2E, visuales ni de integración porque el contenido no ha sido aprobado ni integrado.
+- La matriz registra 495 jornadas con `revision_editorial=aprobada_por_usuario`, pero no pueden contarse como auditoría completa: la totalidad de los registros sigue sin integración y conserva derechos pendientes. Aplicando estrictamente el criterio de INSTRUCCIONES-MAESTRAS.md y CONTROL-DE-CALIDAD.md, el avance global completamente aprobado es **0/1.071 (0,00 %)**; novenas completamente cerradas: **0/119**. No se suman las propuestas ni las aprobaciones editoriales aisladas.
+- El conteo de preparación estructural cotejada no se recalcula a partir de celdas llenas: requiere evidencia de cotejo por jornada y no debe inferirse de la presencia de tema, título e intención.
+- El bloque 12 (65–67) permanece con 27 aprobaciones editoriales del usuario, pero no se contabiliza como terminado mientras continúe sin derechos e integración resueltos.
+
+#### 6. Archivos y siguiente paso
+
+- Actualizados: `matriz-lecturas.csv`, `fuentes.json`, `ESTADO-ACTUAL.md`.
+- Creados: análisis integral y propuesta editorial para San Nicolás de Tolentino, Clara Fey y Chiara Luce Badano.
+- Los tres JSON de aplicación permanecen intactos.
+- **Bloque 13 completo como propuesta documental y listo para revisión/aprobación global del usuario.** No avanzar al bloque 14 hasta recibir aprobación.
