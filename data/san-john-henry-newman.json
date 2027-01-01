@@ -66,6 +66,78 @@
       "organization": "Vatican News",
       "url": "https://www.vaticannews.va/en/church/news/2019-10/biography-cardinal-john-henry-newman-anglican-catholic.html",
       "type": "official"
+    },
+    {
+      "title": "Apologia pro Vita Sua",
+      "author": "San John Henry Newman",
+      "organization": "Newman Reader",
+      "url": "https://newmanreader.org/works/apologia/index.html",
+      "location": "Parte VI, secciones 1 y 2, búsqueda religiosa y recepción en la Iglesia católica",
+      "type": "primary-autobiographical-or-theological-work",
+      "note": "Se utiliza paráfrasis editorial original, no texto literal. Obra autobiográfica de Newman publicada en 1864–1865; la edición digital señala variantes entre versiones."
+    },
+    {
+      "title": "A Letter Addressed to His Grace the Duke of Norfolk",
+      "author": "San John Henry Newman",
+      "organization": "Newman Reader",
+      "url": "https://www.newmanreader.org/works/anglicans/volume2/gladstone/section5.html",
+      "location": "Parte V, sección 5: Conscience (1875)",
+      "type": "primary-autobiographical-or-theological-work",
+      "note": "Se utiliza paráfrasis editorial original, no texto literal. Obra católica sobre conciencia y autoridad; distingue la conciencia de la autosuficiencia subjetiva."
+    },
+    {
+      "title": "Holiness Necessary for Future Blessedness",
+      "author": "San John Henry Newman",
+      "organization": "Newman Reader",
+      "url": "https://www.newmanreader.org/works/parochial/volume1/sermon1.html",
+      "location": "Parochial and Plain Sermons, vol. I, sermón 1 (1834)",
+      "type": "primary-autobiographical-or-theological-work",
+      "note": "Se utiliza paráfrasis editorial original, no texto literal. Sermón de la etapa anglicana de Newman; se identifica expresamente ese contexto."
+    },
+    {
+      "title": "An Essay in Aid of a Grammar of Assent",
+      "author": "San John Henry Newman",
+      "organization": "Newman Reader",
+      "url": "https://www.newmanreader.org/works/grammar/chapter10-2.html",
+      "location": "Parte II, capítulo 10, § 2: Revealed Religion (1870)",
+      "type": "primary-autobiographical-or-theological-work",
+      "note": "Se utiliza paráfrasis editorial original, no texto literal. Obra publicada durante su etapa católica."
+    },
+    {
+      "title": "Christian Sympathy",
+      "author": "San John Henry Newman",
+      "organization": "Newman Reader",
+      "url": "https://www.newmanreader.org/works/parochial/volume5/sermon9.html",
+      "location": "Parochial and Plain Sermons, vol. V, sermón 9 (1840)",
+      "type": "primary-autobiographical-or-theological-work",
+      "note": "Se utiliza paráfrasis editorial original, no texto literal. Sermón de la etapa anglicana de Newman; contexto histórico explícito."
+    },
+    {
+      "title": "The Ventures of Faith",
+      "author": "San John Henry Newman",
+      "organization": "Newman Reader",
+      "url": "https://www.newmanreader.org/works/parochial/volume4/sermon20.html",
+      "location": "Parochial and Plain Sermons, vol. IV, sermón 20",
+      "type": "primary-autobiographical-or-theological-work",
+      "note": "Se utiliza paráfrasis editorial original, no texto literal. Sermón de la etapa anglicana de Newman; contexto histórico explícito."
+    },
+    {
+      "title": "The Yoke of Christ",
+      "author": "San John Henry Newman",
+      "organization": "Newman Reader",
+      "url": "https://www.newmanreader.org/works/parochial/volume7/sermon8.html",
+      "location": "Parochial and Plain Sermons, vol. VII, sermón 8",
+      "type": "primary-autobiographical-or-theological-work",
+      "note": "Se utiliza paráfrasis editorial original, no texto literal. Sermón de la etapa anglicana de Newman; contexto histórico explícito."
+    },
+    {
+      "title": "Endurance, the Christian's Portion",
+      "author": "San John Henry Newman",
+      "organization": "Newman Reader",
+      "url": "https://www.newmanreader.org/works/parochial/volume5/sermon20.html",
+      "location": "Parochial and Plain Sermons, vol. V, sermón 20",
+      "type": "primary-autobiographical-or-theological-work",
+      "note": "Se utiliza paráfrasis editorial original, no texto literal. Sermón de la etapa anglicana de Newman; contexto histórico explícito."
     }
   ],
   "days": [
