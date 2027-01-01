@@ -1127,3 +1127,14 @@ Copiar y pegar el siguiente texto sin modificar:
 - Avance editorial aprobado: 58/119 novenas = 522/1.071 jornadas (48,74 %). Preparación estructural: 603/1.071 jornadas (56,30 %). Son indicadores distintos y no significan que derechos o integración estén resueltos.
 - PR #246 permanece abierto, Draft y sin fusionar; último head verificado antes de esta actualización de bitácora: `4e2ac176e6824f2112fadde440529ffc317c1b5e`.
 - No iniciar el bloque 13 hasta recibir aprobación expresa del usuario para el bloque 12.
+
+
+### 2026-12-31 — Aprobación editorial del bloque 11 y revalidación del bloque 12
+
+- El usuario aprobó expresamente el bloque 11 (Santiago Apóstol 62, Santo Domingo Savio 63 y San Alfonso María de Ligorio 64). Se actualizó la matriz: 27/27 jornadas `revision_editorial=aprobada_por_usuario`. Se mantienen los derechos `cita_por_evaluar` y la integración `no_integrada`.
+- Relectura del bloque 12 (San Jerónimo 65, San John Henry Newman 66 y San Juan María Vianney 67): 27 filas en matriz, nueve por novena; los tres JSON parsean correctamente y conservan nueve días cada uno. Los campos tema, título e intención coinciden en las 27 jornadas entre JSON y matriz.
+- Se confirmó que las 27 URL del bloque 12 tienen ficha en `fuentes.json`; el registro contiene 631 fuentes con 631 identificadores únicos. Las 27 jornadas permanecen `verificacion_documental=verificada`, `revision_editorial=propuesta_en_revision`, `estado_derechos=cita_por_evaluar` e `integracion_app=no_integrada`.
+- Control de duplicados exactos contra las 1.071 filas: sin coincidencias en localización de fuente, paráfrasis, reflexión o pregunta para las jornadas del bloque 12. La comparación léxica/semántica y lectura consecutiva del conjunto requieren criterio editorial y no se sustituyen por el cotejo exacto.
+- Avance editorial aprobado actualizado: 58/119 novenas (522/1.071 jornadas = 48,74 %). Se cuentan tanto `aprobada_por_usuario` como `aprobada` en la matriz. Preparación estructural: 603/1.071 jornadas (56,30 %), indicador separado.
+- PR #246 sigue abierto, Draft y sin fusionar. Head confirmado tras el registro de aprobación del bloque 11: `8ec62fb5d02ceff99e2a8ce0c4d4c0d3bd198589`.
+- El bloque 12 se presenta ahora para aprobación editorial. No integrar las lecturas diarias ni ejecutar E2E/visuales hasta que se apruebe y se resuelva la evaluación de derechos.
