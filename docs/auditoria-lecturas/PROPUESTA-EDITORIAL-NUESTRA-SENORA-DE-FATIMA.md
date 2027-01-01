@@ -1,7 +1,7 @@
 # Propuesta editorial integral — Nuestra Señora de Fátima (novena 80)
 
 **Fecha de auditoría:** 2027-01-01  
-**Estado:** propuesta editorial en revisión; no aprobada por el usuario.  
+**Estado:** aprobada globalmente por el usuario el 2027-01-01; nueve jornadas aprobadas en matriz.  
 **Repositorio:** `Pepealdana/Amigos_del_cielo_PWA`  
 **Rama:** `audit/lecturas-diarias-matriz-base`  
 **JSON de aplicación:** `data/virgen-de-fatima.json`, consultado en SHA `6f374a6b237cda675ae6e802d150996b7adb322e`; permanece intacto.  
@@ -394,3 +394,15 @@ No modificar `data/virgen-de-fatima.json`, no integrar contenido en la PWA y no 
 - Se verificó una incidencia técnica que afecta también a Fátima: `js/render/novena/dia.js` consulta `dia.intention?.text`, pero `days[n].intention` en `data/virgen-de-fatima.json` es texto simple. Con el contrato actual, la intención diaria no se presenta por esa condición. No se modificó el JSON ni el renderizador. Debe decidirse y autorizarse una corrección compatible y ejecutar pruebas de regresión antes de integrar.
 - El resto de los bloques `learning` y `life` del JSON conserva contenido educativo e histórico que no se modifica en esta auditoría. Sus datos principales fueron contrastados con la cronología y la documentación del Santuario de Fátima; las propuestas de lectura/reflexión no sustituyen esos bloques.
 
+
+
+## 11. Registro de aprobación editorial global
+
+**Aprobación:** el usuario aprobó globalmente la propuesta integral de Nuestra Señora de Fátima el 2027-01-01. La aprobación comprende las nueve jornadas de la novena 80, en su versión registrada en esta propuesta.
+
+- Las nueve filas de `matriz-lecturas.csv` quedaron en `revision_editorial=aprobada_por_usuario` en un mismo commit.
+- Se conserva `verificacion_documental=verificada` en las nueve filas.
+- Se conserva `estado_derechos=cita_por_evaluar` en las nueve filas; la aprobación editorial no resuelve derechos de reproducción.
+- Se conserva `integracion_app=no_integrada` en las nueve filas; no se modificó el JSON ni se autorizó integración, publicación o fusión.
+- El arreglo raíz `intentions[]` y los nueve campos diarios del JSON permanecen intactos.
+- La aprobación no elimina los pendientes técnicos del renderizador ni la revisión jurídica transversal descritos en esta propuesta y en `ESTADO-ACTUAL.md`.
