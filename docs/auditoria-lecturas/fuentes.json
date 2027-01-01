@@ -9591,6 +9591,84 @@
       "rights_status": "cita_por_evaluar",
       "copyright_notice": "La consulta en Vatican.va no equivale a permiso de reproducción; se usa paráfrasis editorial original.",
       "note": "Pasaje cotejado para la jornada 7; traducción argentina de 1990."
+    },
+    {
+      "id": "carmen79-benedict-xvi-angelus-2006",
+      "title": "Ángelus, 16 de julio de 2006",
+      "author": "Benedicto XVI",
+      "organization": "Santa Sede",
+      "url": "https://www.vatican.va/content/benedict-xvi/es/angelus/2006/documents/hf_ben-xvi_ang_20060716.html",
+      "type": "official-papal-angelus",
+      "location": "16-07-2006, párrafo sobre la espiritualidad carmelitana y María",
+      "accessed": "2027-01-01",
+      "rights_status": "cita_por_evaluar",
+      "copyright_notice": "Documento pontificio contemporáneo; la disponibilidad en Vatican.va no concede permiso de reproducción.",
+      "note": "Fuente primaria oficial para la relación entre la Virgen del Carmen, oración, contemplación y entrega a Dios. Fragmento breve; derechos pendientes de revisión transversal."
+    },
+    {
+      "id": "carmen79-cec-colombia-devotion-2026",
+      "title": "Entre el mar, los ríos y las carreteras: así celebraron los colombianos a la Virgen del Carmen",
+      "author": "Conferencia Episcopal de Colombia",
+      "organization": "Conferencia Episcopal de Colombia",
+      "url": "https://www.cec.org.co/sistema-informativo/actualidad/entre-el-mar-los-rios-y-las-carreteras-asi-celebraron-los",
+      "type": "official-episcopal-news",
+      "location": "22-07-2026, párrafos iniciales sobre celebraciones marítimas, fluviales y viales en Colombia",
+      "accessed": "2027-01-01",
+      "rights_status": "cita_por_evaluar",
+      "copyright_notice": "Artículo institucional contemporáneo; no se presume licencia de reproducción.",
+      "note": "Se utiliza únicamente para una paráfrasis editorial original de hechos documentados, no como fuente de una promesa de protección ni como permiso de reproducción."
+    },
+    {
+      "id": "carmen79-jp2-message-carmel-2001",
+      "title": "Mensaje a la Orden del Carmen, 26 de marzo de 2001",
+      "author": "San Juan Pablo II",
+      "organization": "Santa Sede",
+      "url": "https://www.vatican.va/content/john-paul-ii/es/speeches/2001/march/documents/hf_jp-ii_spe_20010326_ordine-carmelo.html",
+      "type": "official-papal-message",
+      "location": "26-03-2001, n. 5; sentido espiritual del escapulario",
+      "accessed": "2027-01-01",
+      "rights_status": "cita_por_evaluar",
+      "copyright_notice": "Documento pontificio contemporáneo; la disponibilidad en Vatican.va no concede permiso de reproducción.",
+      "note": "Fuente primaria para explicar el escapulario como compromiso estable de conducta cristiana, oración y vida interior. Derechos pendientes de revisión transversal."
+    },
+    {
+      "id": "carmen79-jp2-audience-mary-cross-1997",
+      "title": "Audiencia general, «Mujer, he ahí a tu hijo», 23 de abril de 1997",
+      "author": "San Juan Pablo II",
+      "organization": "Santa Sede",
+      "url": "https://www.vatican.va/content/john-paul-ii/es/audiences/1997/documents/hf_jp-ii_aud_23041997.html",
+      "type": "official-papal-catechesis",
+      "location": "23-04-1997, n. 3; maternidad espiritual de María",
+      "accessed": "2027-01-01",
+      "rights_status": "cita_por_evaluar",
+      "copyright_notice": "Documento pontificio contemporáneo; la disponibilidad en Vatican.va no concede permiso de reproducción.",
+      "note": "Fuente primaria para la maternidad espiritual de María y el acompañamiento cristiano. Fragmento breve; derechos pendientes de revisión transversal."
+    },
+    {
+      "id": "carmen79-jp2-audience-communion-1992",
+      "title": "Audiencia general, «El primer germen de la comunión eclesial», 29 de enero de 1992",
+      "author": "San Juan Pablo II",
+      "organization": "Santa Sede",
+      "url": "https://www.vatican.va/content/john-paul-ii/es/audiences/1992/documents/hf_jp-ii_aud_19920129.html",
+      "type": "official-papal-catechesis",
+      "location": "29-01-1992, n. 5; oración comunitaria y comunión eclesial",
+      "accessed": "2027-01-01",
+      "rights_status": "cita_por_evaluar",
+      "copyright_notice": "Documento pontificio contemporáneo; la disponibilidad en Vatican.va no concede permiso de reproducción.",
+      "note": "Fuente primaria para la relación entre oración compartida y construcción de la comunión. No se reutiliza como cita literal Hechos 1,14, ya empleado en otra novena."
+    },
+    {
+      "id": "carmen79-rule-albert-jerusalem",
+      "title": "Regla del Carmen — San Alberto de Jerusalén",
+      "author": "San Alberto de Jerusalén",
+      "organization": "Provincia Carmelita de San Juan de la Cruz",
+      "url": "https://www.carmelitas.es/historia/regla",
+      "type": "carmelite-rule-primary-text",
+      "location": "Regla del Carmen, capítulo 2; versión vigente aprobada por Inocencio IV en 1247, con modificaciones a la carta original",
+      "accessed": "2027-01-01",
+      "rights_status": "cita_por_evaluar",
+      "copyright_notice": "Texto histórico en traducción española publicada por la Provincia Carmelita; los derechos de la traducción y condiciones del sitio deben confirmarse.",
+      "note": "Fuente carmelitana primaria para el cristocentrismo de la Regla. La fecha medieval del texto no permite inferir que esta traducción española sea de dominio público."
     }
   ]
 }
