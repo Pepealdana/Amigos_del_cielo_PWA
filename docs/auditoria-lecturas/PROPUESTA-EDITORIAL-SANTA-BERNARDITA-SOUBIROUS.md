@@ -122,3 +122,8 @@ Correcciones principales:
 ## 4. Resultado solicitado
 
 La novena queda lista para revisión y aprobación editorial global. Si se aprueba, se registrarán las nueve jornadas como `aprobada_por_usuario`; los derechos seguirán en su registro separado y la integración continuará en `no_integrada` hasta superar la revisión jurídica previa a la fusión.
+
+
+## 5. Aprobación editorial global
+
+**Estado: APROBADA POR EL USUARIO — 2027-01-01.** La propuesta completa de nueve jornadas fue aprobada como parte del bloque 47–71. Las nueve filas correspondientes de `matriz-lecturas.csv` están en `revision_editorial=aprobada_por_usuario`. Los estados de derechos se mantienen por separado; la novena continúa `integracion_app=no_integrada`. Esta aprobación no autoriza modificar el JSON, publicar ni fusionar el PR.
