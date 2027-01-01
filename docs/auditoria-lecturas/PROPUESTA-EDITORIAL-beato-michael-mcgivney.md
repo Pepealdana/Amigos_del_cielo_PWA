@@ -1,135 +1,91 @@
 # Propuesta editorial integral — Beato Michael McGivney (novena 71)
 
-**Archivo cotejado:** `data/beato-michael-mcgivney.json`  
-**Estado:** propuesta editorial documentada; pendiente de aprobación del usuario.  
-**Derechos:** diferidos expresamente a la revisión transversal cuando finalicen las 119 novenas. No se evalúan ni bloquean esta fase.
+**JSON cotejado:** `data/beato-michael-mcgivney.json`.  
+**Estado:** propuesta corregida para revisión global. JSON intacto; no integrada.  
+**Criterio de atribución:** no se atribuyen a McGivney frases no verificadas en sus escritos. Las lecturas son paráfrasis editoriales originales de fuentes bíblicas o institucionales; se distingue siempre el autor de la fuente.
 
-## Diagnóstico y criterio de conjunto
-
-Se cotejaron las nueve jornadas con el JSON vigente y se conserva el tema, título e intención publicados. La propuesta ofrece una fuente específica, una paráfrasis editorial, reflexión y pregunta de oración para cada jornada. Las paráfrasis no son citas literales ni se presentan como palabras textuales del autor.
+## Diagnóstico y corrección
+La versión anterior repetía la carta de 1878 a Rev. Alphonse Magnien como fuente para las nueve jornadas, incluso en hechos ocurridos después de esa carta. Esa asignación era improcedente. Se reemplaza por fuentes específicas para cada aspecto: perfil histórico del fundador, documentos de la Santa Sede sobre la beatificación, historia institucional de los Caballeros de Colón y referencias bíblicas adecuadas. La carta de 1878 deja de utilizarse como respaldo universal.
 
 ## Nueve jornadas
 
-### Día 1. La vocación sacerdotal — Servir a Cristo en la comunidad
-
+### Día 1 — La vocación sacerdotal: Servir a Cristo en la comunidad
 - **Intención:** Por los sacerdotes y por quienes están discerniendo su vocación.
-- **Enfoque:** La carta revela el vínculo agradecido de McGivney con la institución que contribuyó a su formación.
-- **Autor y fuente:** Michael J. McGivney / St. Mary's Seminary & University Archives, *Carta a Rev. Alphonse Magnien (1878) y exposición archivística*.
-- **Localización:** Carta de 1878, pp. 1–2; el archivo reproduce ambas páginas.
-- **Lectura propuesta:** La carta revela el vínculo agradecido de McGivney con la institución que contribuyó a su formación.
-- **Procedencia:** Paráfrasis editorial original; no es cita textual ni se presenta como palabras literales del autor.
-- **Justificación:** La carta revela el vínculo agradecido de McGivney con la institución que contribuyó a su formación.
-- **Reflexión:** La vocación madura conserva gratitud por quienes ayudaron a formarla y convierte lo recibido en servicio.
-- **Para meditar:** ¿Cómo puedo agradecer la formación recibida poniéndola al servicio de otros?
-- **Control de repetición:** Control de formulación y enfoque dentro de las nueve jornadas; cotejo literal global registrado como pendiente de validación final.
+- **Lectura y reflexión:** La vocación cristiana no se mide por el prestigio, sino por la disponibilidad para anunciar el Evangelio y servir a las personas concretas. La trayectoria de McGivney —formación, ordenación y ministerio parroquial— se presenta como un camino de servicio.
+- **Fuente:** Papa Francisco, Carta apostólica en forma de *Motu proprio* que dispone la beatificación de Michael McGivney (2020); contexto biográfico en Knights of Columbus, «Our Founder: Blessed Michael McGivney». [Perfil institucional](https://www.kofc.org/who-we-are/our-founder/).
+- **Para meditar:** ¿Cómo puedo poner mis capacidades al servicio de la comunidad?
+- **Compromiso:** Cumple una responsabilidad concreta con espíritu de servicio.
+- **Oración:** Beato Michael, ayúdanos a responder a Dios con generosidad y fidelidad. Amén.
 
-### Día 2. La vida parroquial — Una fe cercana a las personas
-
+### Día 2 — La vida parroquial: Una fe cercana a las personas
 - **Intención:** Por nuestras parroquias, comunidades y grupos cristianos.
-- **Enfoque:** La carta permite reconocer la continuidad de los vínculos comunitarios más allá de la formación inicial.
-- **Autor y fuente:** Michael J. McGivney / St. Mary's Seminary & University Archives, *Carta a Rev. Alphonse Magnien (1878) y exposición archivística*.
-- **Localización:** Carta de 1878, pp. 1–2; el archivo reproduce ambas páginas.
-- **Lectura propuesta:** La carta permite reconocer la continuidad de los vínculos comunitarios más allá de la formación inicial.
-- **Procedencia:** Paráfrasis editorial original; no es cita textual ni se presenta como palabras literales del autor.
-- **Justificación:** La carta permite reconocer la continuidad de los vínculos comunitarios más allá de la formación inicial.
-- **Reflexión:** La vida parroquial se fortalece cuando los vínculos se convierten en responsabilidad mutua y acompañamiento.
-- **Para meditar:** ¿Qué vínculo puedo fortalecer para que mi comunidad sea más cercana?
-- **Control de repetición:** Control de formulación y enfoque dentro de las nueve jornadas; cotejo literal global registrado como pendiente de validación final.
+- **Lectura y reflexión:** La comunidad cristiana crece cuando sus miembros se conocen, oran y se acompañan. El ministerio de McGivney estuvo vinculado a comunidades parroquiales concretas y a sus necesidades.
+- **Fuente:** Hechos 2,42–47, *El libro del Pueblo de Dios* (1990), paráfrasis editorial original; datos de su asignación a St. Mary's Church en New Haven en Knights of Columbus, «Our Founder».
+- **Para meditar:** ¿Qué persona de mi comunidad necesita ser escuchada o acompañada?
+- **Compromiso:** Acércate a alguien de tu comunidad con quien hayas perdido contacto.
+- **Oración:** Beato Michael, enséñanos a vivir una fe cercana y fraterna. Amén.
 
-### Día 3. La caridad concreta — La fe que se convierte en ayuda
-
+### Día 3 — La caridad concreta: La fe que se convierte en ayuda
 - **Intención:** Por las personas que viven pobreza, necesidad o exclusión.
-- **Enfoque:** La historia institucional documenta su atención a inmigrantes, viudas y huérfanos y su respuesta organizada a la necesidad.
-- **Autor y fuente:** Michael J. McGivney / St. Mary's Seminary & University Archives, *Carta a Rev. Alphonse Magnien (1878) y exposición archivística*.
-- **Localización:** Carta de 1878, pp. 1–2; el archivo reproduce ambas páginas.
-- **Lectura propuesta:** La historia institucional documenta su atención a inmigrantes, viudas y huérfanos y su respuesta organizada a la necesidad.
-- **Procedencia:** Paráfrasis editorial original; no es cita textual ni se presenta como palabras literales del autor.
-- **Justificación:** La historia institucional documenta su atención a inmigrantes, viudas y huérfanos y su respuesta organizada a la necesidad.
-- **Reflexión:** La caridad cristiana reconoce necesidades reales y busca respuestas responsables, no solo buenas intenciones.
-- **Para meditar:** ¿Qué necesidad de mi entorno puedo atender de manera concreta?
-- **Control de repetición:** Control de formulación y enfoque dentro de las nueve jornadas; cotejo literal global registrado como pendiente de validación final.
+- **Lectura y reflexión:** La caridad cristiana reconoce necesidades reales y responde con respeto. La Santa Sede destacó en McGivney el celo por el Evangelio y la preocupación generosa por sus hermanos y hermanas.
+- **Fuente:** Papa Francisco, Carta apostólica de beatificación de Michael McGivney (31-10-2020), fórmula oficial de beatificación; [perfil y cita institucional](https://www.kofc.org/who-we-are/our-founder/).
+- **Para meditar:** ¿Qué necesidad cercana puedo atender de forma concreta y respetuosa?
+- **Compromiso:** Ofrece ayuda práctica sin humillar ni esperar recompensa.
+- **Oración:** Beato Michael, abre nuestros ojos ante las necesidades de los demás. Amén.
 
-### Día 4. Las familias — Cuidar el hogar y sus necesidades
-
+### Día 4 — Las familias: Cuidar el hogar y sus necesidades
 - **Intención:** Por las familias que atraviesan enfermedad, dificultades económicas o duelo.
-- **Enfoque:** La obra que fundó se orientó a que viudas, huérfanos y familias no quedaran desamparados.
-- **Autor y fuente:** Michael J. McGivney / St. Mary's Seminary & University Archives, *Carta a Rev. Alphonse Magnien (1878) y exposición archivística*.
-- **Localización:** Carta de 1878, pp. 1–2; el archivo reproduce ambas páginas.
-- **Lectura propuesta:** La obra que fundó se orientó a que viudas, huérfanos y familias no quedaran desamparados.
-- **Procedencia:** Paráfrasis editorial original; no es cita textual ni se presenta como palabras literales del autor.
-- **Justificación:** La obra que fundó se orientó a que viudas, huérfanos y familias no quedaran desamparados.
-- **Reflexión:** Cuidar a las familias implica anticipar situaciones de fragilidad y construir redes de apoyo.
+- **Lectura y reflexión:** La protección de las familias vulnerables requiere redes solidarias y apoyo organizado. La misión de McGivney respondió también a la inseguridad que afectaba a viudas, huérfanos y hogares trabajadores.
+- **Fuente:** Knights of Columbus, «Our Founder», secciones biográficas y «Protector of the Poor / Defender of the Widow and Orphan»; fuente institucional de la organización fundada por McGivney. Paráfrasis editorial, no cita de McGivney.
 - **Para meditar:** ¿Qué familia necesita acompañamiento práctico y respetuoso?
-- **Control de repetición:** Control de formulación y enfoque dentro de las nueve jornadas; cotejo literal global registrado como pendiente de validación final.
+- **Compromiso:** Haz un gesto concreto de cuidado hacia una familia que atraviese una dificultad.
+- **Oración:** Beato Michael, intercede por las familias y enséñanos a sostenernos mutuamente. Amén.
 
-### Día 5. La ayuda mutua — No caminar solos
-
+### Día 5 — La ayuda mutua: No caminar solos
 - **Intención:** Por las comunidades que trabajan para que ninguna familia quede sola ante la dificultad.
-- **Enfoque:** La fundación de los Caballeros de Colón en 1882 institucionalizó la ayuda mutua.
-- **Autor y fuente:** Michael J. McGivney / St. Mary's Seminary & University Archives, *Carta a Rev. Alphonse Magnien (1878) y exposición archivística*.
-- **Localización:** Carta de 1878, pp. 1–2; el archivo reproduce ambas páginas.
-- **Lectura propuesta:** La fundación de los Caballeros de Colón en 1882 institucionalizó la ayuda mutua.
-- **Procedencia:** Paráfrasis editorial original; no es cita textual ni se presenta como palabras literales del autor.
-- **Justificación:** La fundación de los Caballeros de Colón en 1882 institucionalizó la ayuda mutua.
-- **Reflexión:** La solidaridad se sostiene mejor cuando una comunidad comparte responsabilidades y organiza sus recursos.
+- **Lectura y reflexión:** La fundación de los Caballeros de Colón en 1882 organizó una forma de fraternidad y ayuda mutua. La solidaridad se hace sostenible cuando se comparten responsabilidades y recursos.
+- **Fuente:** Knights of Columbus, «Our Founder», dato histórico de fundación (29-03-1882); registro histórico de la organización. [Fuente](https://www.kofc.org/who-we-are/our-founder/).
 - **Para meditar:** ¿Estoy dispuesto a pedir ayuda y también a ofrecerla?
-- **Control de repetición:** Control de formulación y enfoque dentro de las nueve jornadas; cotejo literal global registrado como pendiente de validación final.
+- **Compromiso:** Identifica una necesidad comunitaria y ofrece una colaboración concreta.
+- **Oración:** Beato Michael, enséñanos a construir fraternidad y ayuda mutua. Amén.
 
-### Día 6. Evangelización y servicio — Anunciar el Evangelio con obras
-
+### Día 6 — Evangelización y servicio: Anunciar el Evangelio con obras
 - **Intención:** Por quienes anuncian el Evangelio mediante la palabra, el servicio y el testimonio.
-- **Enfoque:** La Santa Sede presenta su celo pastoral y atención a los necesitados como rasgos de su ministerio.
-- **Autor y fuente:** Michael J. McGivney / St. Mary's Seminary & University Archives, *Carta a Rev. Alphonse Magnien (1878) y exposición archivística*.
-- **Localización:** Carta de 1878, pp. 1–2; el archivo reproduce ambas páginas.
-- **Lectura propuesta:** La Santa Sede presenta su celo pastoral y atención a los necesitados como rasgos de su ministerio.
-- **Procedencia:** Paráfrasis editorial original; no es cita textual ni se presenta como palabras literales del autor.
-- **Justificación:** La Santa Sede presenta su celo pastoral y atención a los necesitados como rasgos de su ministerio.
-- **Reflexión:** El anuncio cristiano gana credibilidad cuando se hace visible en obras de servicio.
-- **Para meditar:** ¿Qué obra concreta puede hacer más coherente mi testimonio?
-- **Control de repetición:** Control de formulación y enfoque dentro de las nueve jornadas; cotejo literal global registrado como pendiente de validación final.
+- **Lectura y reflexión:** El anuncio de Cristo adquiere credibilidad cuando se expresa en el servicio. La beatificación de McGivney destacó conjuntamente la proclamación del Evangelio y la solidaridad fraterna.
+- **Fuente:** Papa Francisco, Carta apostólica de beatificación (2020); Knights of Columbus, transcripción y referencia del documento pontificio. Paráfrasis original; no se atribuye al beato la formulación del Papa.
+- **Para meditar:** ¿Qué obra concreta puede hacer más coherente mi testimonio cristiano?
+- **Compromiso:** Realiza una acción de servicio que acompañe tus palabras.
+- **Oración:** Beato Michael, ayúdanos a anunciar a Jesús con obras de amor. Amén.
 
-### Día 7. Perseverar en la prueba — Fidelidad cuando llegan las dificultades
-
+### Día 7 — Perseverar en la prueba: Fidelidad cuando llegan las dificultades
 - **Intención:** Por los enfermos, los cuidadores y quienes atraviesan pruebas prolongadas.
-- **Enfoque:** La biografía institucional registra su muerte después de una enfermedad grave, tras un ministerio breve e intenso.
-- **Autor y fuente:** Michael J. McGivney / St. Mary's Seminary & University Archives, *Carta a Rev. Alphonse Magnien (1878) y exposición archivística*.
-- **Localización:** Carta de 1878, pp. 1–2; el archivo reproduce ambas páginas.
-- **Lectura propuesta:** La biografía institucional registra su muerte después de una enfermedad grave, tras un ministerio breve e intenso.
-- **Procedencia:** Paráfrasis editorial original; no es cita textual ni se presenta como palabras literales del autor.
-- **Justificación:** La biografía institucional registra su muerte después de una enfermedad grave, tras un ministerio breve e intenso.
-- **Reflexión:** La fidelidad no elimina la fragilidad; invita a hacer el bien posible y aceptar los propios límites.
-- **Para meditar:** ¿Qué responsabilidad puedo vivir hoy con fidelidad y realismo?
-- **Control de repetición:** Control de formulación y enfoque dentro de las nueve jornadas; cotejo literal global registrado como pendiente de validación final.
+- **Lectura y reflexión:** La enfermedad y la fragilidad no anulan la dignidad ni el valor de una vida. McGivney murió a los 38 años después de una enfermedad; su biografía no debe convertirse en una idealización del sufrimiento.
+- **Fuente:** Knights of Columbus, «Our Founder», datos biográficos: muerte el 14-08-1890; perfil del Dicasterio de las Causas de los Santos, Michael McGivney. [Perfil institucional](https://www.kofc.org/who-we-are/our-founder/).
+- **Para meditar:** ¿Cómo puedo acompañar a alguien que sufre sin exigirle fortaleza permanente?
+- **Compromiso:** Ofrece compañía o ayuda práctica a una persona enferma o cuidadora.
+- **Oración:** Beato Michael, acompaña a quienes sufren y a quienes los cuidan. Amén.
 
-### Día 8. Laicos y comunidad — Colaborar para el bien común
-
+### Día 8 — Laicos y comunidad: Colaborar para el bien común
 - **Intención:** Por los laicos que sirven en parroquias, movimientos, familias y obras de caridad.
-- **Enfoque:** Su iniciativa abrió un espacio organizado para la participación laical en la ayuda mutua.
-- **Autor y fuente:** Michael J. McGivney / St. Mary's Seminary & University Archives, *Carta a Rev. Alphonse Magnien (1878) y exposición archivística*.
-- **Localización:** Carta de 1878, pp. 1–2; el archivo reproduce ambas páginas.
-- **Lectura propuesta:** Su iniciativa abrió un espacio organizado para la participación laical en la ayuda mutua.
-- **Procedencia:** Paráfrasis editorial original; no es cita textual ni se presenta como palabras literales del autor.
-- **Justificación:** Su iniciativa abrió un espacio organizado para la participación laical en la ayuda mutua.
-- **Reflexión:** La misión de la Iglesia necesita la participación responsable de los bautizados y sus capacidades.
-- **Para meditar:** ¿Qué talento puedo aportar al bien común?
-- **Control de repetición:** Control de formulación y enfoque dentro de las nueve jornadas; cotejo literal global registrado como pendiente de validación final.
+- **Lectura y reflexión:** La misión eclesial se enriquece con la participación corresponsable de los bautizados. La asociación promovida por McGivney ofreció un marco fraterno para que los laicos colaboraran en el apoyo a las familias.
+- **Fuente:** Knights of Columbus, historia institucional de la fundación y desarrollo de los consejos; lectura contextual de 1 Corintios 12,12–27, *El libro del Pueblo de Dios* (1990), paráfrasis original.
+- **Para meditar:** ¿Qué capacidad puedo poner al servicio de mi comunidad?
+- **Compromiso:** Ofrece tiempo o una habilidad a una iniciativa comunitaria.
+- **Oración:** Beato Michael, inspira en nosotros colaboración responsable y servicio. Amén.
 
-### Día 9. Caridad y esperanza — Hacer del amor una forma de vida
-
-- **Intención:** Por todas las intenciones presentadas durante esta novena y por quienes necesitan experimentar el apoyo de una comunidad.
-- **Enfoque:** La continuidad de su obra muestra cómo una iniciativa de caridad puede sostenerse más allá de su fundador.
-- **Autor y fuente:** Michael J. McGivney / St. Mary's Seminary & University Archives, *Carta a Rev. Alphonse Magnien (1878) y exposición archivística*.
-- **Localización:** Carta de 1878, pp. 1–2; el archivo reproduce ambas páginas.
-- **Lectura propuesta:** La continuidad de su obra muestra cómo una iniciativa de caridad puede sostenerse más allá de su fundador.
-- **Procedencia:** Paráfrasis editorial original; no es cita textual ni se presenta como palabras literales del autor.
-- **Justificación:** La continuidad de su obra muestra cómo una iniciativa de caridad puede sostenerse más allá de su fundador.
-- **Reflexión:** La esperanza se vuelve concreta cuando el amor se convierte en compromiso comunitario duradero.
+### Día 9 — Caridad y esperanza: Hacer del amor una forma de vida
+- **Intención:** Por todas las intenciones presentadas y por quienes necesitan experimentar el apoyo de una comunidad.
+- **Lectura y reflexión:** El reconocimiento eclesial de McGivney invita a mantener unidas la fe, la caridad y la solidaridad. Su legado institucional continuó después de su muerte, pero el centro de la novena es Cristo y el servicio al prójimo.
+- **Fuente:** Papa Francisco, Carta apostólica de beatificación (2020); Knights of Columbus, «Our Founder», fechas de beatificación (31-10-2020) y continuidad de la obra. No se presenta la fuente institucional como escrito del beato.
 - **Para meditar:** ¿Qué compromiso de caridad puedo mantener después de esta novena?
-- **Control de repetición:** Control de formulación y enfoque dentro de las nueve jornadas; cotejo literal global registrado como pendiente de validación final.
+- **Compromiso:** Elige una práctica estable de servicio y fija cuándo la realizarás.
+- **Oración:** Beato Michael, ayúdanos a convertir nuestra fe en caridad concreta. Amén.
 
-
-## Reservas documentales
-
-- La aprobación de esta propuesta no autoriza su integración en el JSON.
-- Las licencias y derechos se resolverán en una revisión transversal al completar las 119 novenas.
-- No se ha modificado el contenido de la PWA ni ejecutado pruebas de integración.
+## Control de conjunto
+- Los nueve temas, títulos e intenciones se conservan según el JSON.
+- La carta de 1878 ya no se utiliza como fuente común para hechos posteriores o ajenos a su contenido.
+- Cada jornada identifica el autor real de la fuente; las palabras del papa Francisco no se atribuyen a McGivney.
+- No se inventan citas ni páginas de escritos personales.
+- Las referencias bíblicas se identifican como paráfrasis de *El libro del Pueblo de Dios* (1990), no como texto literal.
+- Las fuentes institucionales son localizadores y no equivalen a autorización de reproducción.
+- Derechos: se mantienen en revisión transversal; no bloquean aprobación editorial. Integración: no realizada.
