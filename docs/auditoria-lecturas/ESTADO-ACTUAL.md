@@ -4,10 +4,10 @@
 
 - Repositorio: `Pepealdana/Amigos_del_cielo_PWA`.
 - Rama: `audit/lecturas-diarias-matriz-base`.
-- Último commit verificado antes de esta actualización: `c90b0b3e541e9fb3bcfd891e0ba50b38579c3532` — README actualizado con aprobación de Fátima y propuesta de Lourdes.
-- Matriz maestra: blob SHA `13661b1d542f13607750ec8ed320c40c7bfa7d9f`; 1.071 registros, 29 columnas, 1.071 claves únicas, 119 novenas y nueve jornadas por novena.
+- Último commit verificado antes de esta actualización: `f4f718386e1f3448500ba0338470ae44df5d4605` — registro del cotejo transversal de Luján.
+- Matriz maestra: blob SHA `d237db4f55a04f677268f8e5af749a1575dfeb25`; 1.071 registros, 29 columnas, 1.071 claves únicas, 119 novenas y nueve jornadas por novena.
 - Propuesta integral de Fátima: `PROPUESTA-EDITORIAL-NUESTRA-SENORA-DE-FATIMA.md`; aprobada globalmente por el usuario.
-- Propuesta integral de Lourdes: `PROPUESTA-EDITORIAL-NUESTRA-SENORA-DE-LOURDES.md`; nueve jornadas en propuesta, pendiente de aprobación.
+- Propuesta integral de Lourdes: `PROPUESTA-EDITORIAL-NUESTRA-SENORA-DE-LOURDES.md`; aprobada globalmente por el usuario.
 - JSON de Fátima `data/virgen-de-fatima.json`: SHA `6f374a6b237cda675ae6e802d150996b7adb322e`; sin cambios.
 - JSON de Lourdes `data/virgen-de-lourdes.json`: SHA `fbc79d3479f39a43bb71ed3255f00ed6cb0cbb8f`; sin cambios.
 - JSON de Carmen `data/virgen-del-carmen.json`: SHA `d3117c375133be027407b13f2bdb999c53207985`; sin cambios.
@@ -1923,3 +1923,25 @@ Esta sección **sustituye el diagnóstico preliminar anterior** del bloque 13. S
 - Confirmada en el catálogo `data/catalog/maria.json` como `virgen-de-lujan`, inmediatamente después de Lourdes; JSON `data/virgen-de-lujan.json`, SHA `910d19bc3332ccfb80180a02faef19ba5b78e3fc`.
 - Sus nueve filas existen en la matriz y están pendientes de auditoría editorial.
 - Se inicia el diagnóstico integral de la novena 82. No modificar JSON, no integrar contenido y no fusionar PR #246. Mantener separados aprobación editorial, derechos y QA técnico.
+
+
+## Aprobación de Nuestra Señora de Lourdes (81)
+
+- Aprobación global expresa del usuario: 2027-01-01.
+- Nueve filas en `revision_editorial=aprobada_por_usuario`; derechos `cita_por_evaluar`; integración `no_integrada`.
+- Commit de matriz: `69f8b15b62f0b0ca75cb15b3dc8b127fee76880b`; commit de propuesta con aprobación: `c90b0b3e541e9fb3bcfd891e0ba50b38579c3532`.
+- JSON de Lourdes intacto: `fbc79d3479f39a43bb71ed3255f00ed6cb0cbb8f`.
+
+## Auditoría en curso: Nuestra Señora de Luján (82)
+
+- Confirmada en el catálogo mariano después de Lourdes; novena 82 en el inventario general. JSON `data/virgen-de-lujan.json`, SHA `910d19bc3332ccfb80180a02faef19ba5b78e3fc`, sin cambios.
+- Se cotejaron nueve temas, títulos e intenciones vigentes. Se elaboró propuesta integral de nueve jornadas en `PROPUESTA-EDITORIAL-NUESTRA-SENORA-DE-LUJAN.md`, blob SHA `e096fcbc3fc094df6aa06dc1fbfd93d6318c9d6f`.
+- Las nueve referencias se documentaron en matriz; ocho referencias bíblicas de *El libro del Pueblo de Dios* (1990) y un videomensaje oficial de Francisco sobre Luján. La matriz registra 9/9 `verificacion_documental=verificada`, 9/9 `revision_editorial=propuesta_en_revision`, 9/9 `estado_derechos=cita_por_evaluar` y 9/9 `integracion_app=no_integrada`.
+- Se sustituyó una referencia inicial de Romanos 15,13 por 1 Pedro 1,3-9 al detectar similitud con otra paráfrasis existente. La pregunta del día 2 también se reformuló tras el control transversal.
+- Cotejo Jaccard final contra las otras 1.062 jornadas: máximos 0,238 (reflexiones), 0,143 (preguntas), 0,333 (paráfrasis/citas) y 0,200 (intención alternativa propuesta del día 9). La intención literal heredada del JSON del día 9 presenta 0,714 con una fórmula genérica de San Alberto Hurtado 41 d9; se conserva en matriz por fidelidad al JSON y se propone alternativa específica para Luján. No se modificó JSON.
+- Las nueve referencias seleccionadas no se repiten literalmente entre sí. Los filtros automáticos no sustituyen la lectura semántica humana.
+- Pendiente: aprobación global del usuario. Derechos siguen separados y requieren revisión jurídica transversal antes de integrar o fusionar.
+
+## Restricciones vigentes
+
+No modificar JSON ni `fuentes.json`; no integrar contenido en la PWA; no fusionar PR #246. Mantener separados aprobación editorial, verificación documental, derechos e integración técnica.
