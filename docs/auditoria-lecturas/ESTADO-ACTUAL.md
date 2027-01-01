@@ -1,50 +1,53 @@
-# Revisión humana y conciliación de la novena 79 — 2027-01-01
+# Estado actual de auditoría editorial — 2027-01-01
 
-## Estado de GitHub verificado antes de esta actualización
+## Estado de GitHub al cierre de la aprobación de Nuestra Señora del Carmen
 
 - Rama: `audit/lecturas-diarias-matriz-base`.
-- Commit de trabajo previo a este registro: `b51faca8d93d278a5605910f43863b77f56ad334`.
-- Matriz maestra: blob SHA `bc262bd5cebede77f4682fc295bf4c1d371ca1b7`.
-- Propuesta editorial de Nuestra Señora del Carmen: blob SHA `3630220661bd47d899a7c46512be70e86f981ff0`.
-- Registro `fuentes.json`: SHA original restaurado `d3af97222b7fdc8c18be5a32cd8d2328fbcf51f6`; sin cambio neto.
-- JSON de aplicación `data/virgen-del-carmen.json`: SHA `d3117c375133be027407b13f2bdb999c53207985`; intacto.
-- PR #246: abierto como Draft, sin fusionar; su rama de origen coincide con la rama auditada.
+- Commit previo a esta actualización: `3f64a6f047cf60690c0580fa44b8fde4669e0b9f`.
+- Matriz maestra: SHA actualizado tras registrar la aprobación; 1.071 registros y 29 columnas.
+- Propuesta editorial de Nuestra Señora del Carmen: aprobada globalmente por el usuario el 2027-01-01.
+- JSON de aplicación `data/virgen-del-carmen.json`: sin modificar.
+- Registro `fuentes.json`: restaurado a su SHA original `d3af97222b7fdc8c18be5a32cd8d2328fbcf51f6`; sin cambio neto.
+- PR #246: abierto como Draft, no fusionado.
 
-## Avance editorial global conciliado
+## Avance editorial global recalculado desde la matriz
 
-- **78/119 novenas aprobadas**.
-- **702/1.071 jornadas aprobadas (65,55 %)**.
-- Quedan 41 novenas y 369 jornadas: nueve jornadas de Carmen en propuesta y 360 jornadas sin auditoría iniciada.
-- El bloque 47–71 está aprobado globalmente: 25 novenas y 225 jornadas. Se normalizaron 54 registros de las novenas 50–55 desde `aprobada` a `aprobada_por_usuario`. Se actualizaron los diez documentos individuales de propuesta existentes para registrar la aprobación.
-- Nuestra Señora del Carmen es la posición 79; no se suma al avance aprobado.
+- **79/119 novenas aprobadas**.
+- **711/1.071 jornadas aprobadas (66,39 %)**.
+- Quedan 40 novenas y 360 jornadas por aprobar/auditar.
+- Las novenas 1–79 están aprobadas editorialmente; las jornadas 80–119 permanecen pendientes.
+- El bloque 47–71 continúa aprobado globalmente. Se normalizaron sus estados editoriales y se actualizaron las propuestas individuales existentes.
+- Nuestra Señora del Carmen, novena 79, se incorporó al recuento tras la aprobación explícita global del usuario.
 
-## Resultado de la auditoría de Nuestra Señora del Carmen
+## Registro de aprobación de Nuestra Señora del Carmen
 
-- La matriz conserva 1.071 registros, 29 columnas y claves únicas; las nueve filas de la novena 79 tienen completos los campos obligatorios de auditoría.
-- Tema, título e intención diaria cotejan con `days[n].theme`, `days[n].title` y `days[n].intention` del JSON vigente.
-- Las nueve jornadas están `verificada`, `propuesta_en_revision`, `cita_por_evaluar` y `no_integrada`. No se ha aprobado la novena 79 ni se ha integrado contenido.
-- El día 4 utiliza el Ángelus de Juan Pablo II del 11-10-1987. La cita procede del n. 2 y la reflexión también parafrasea el n. 3; matriz y propuesta registran los localizadores nn. 2–3. La lectura bíblica Juan 2,1–11 del JSON se conserva.
-- El día 6 mantiene una intención propuesta inclusiva para todos los devotos del Carmen, en especial quienes reciben o llevan el escapulario.
-- El día 8 contiene ahora un fragmento continuo y literal de la audiencia de Juan Pablo II del 29-01-1992, n. 5.
-- Revisión de similitud léxica sobre los campos de cita, reflexión, pregunta e intención propuesta frente a las otras 1.062 jornadas: máximos observados de 0,273 en citas, 0,150 en reflexiones, 0,333 en preguntas y 0,333 en intenciones propuestas. No quedan pares por encima del umbral de revisión 0,45; no hay localizadores exactos repetidos en las nueve jornadas. Es un filtro de apoyo, no una prueba de ausencia absoluta de similitud semántica; se conserva la revisión humana final.
-- Se detectó una incompatibilidad técnica independiente del contenido editorial: el renderizador diario consulta `dia.intention?.text`, mientras el JSON actual almacena `days[n].intention` como texto simple. No se modificó el JSON ni el renderizador; debe resolverse y probarse antes de integrar.
+- Las nueve filas de la novena 79 tienen `revision_editorial=aprobada_por_usuario`.
+- Las nueve jornadas mantienen `verificacion_documental=verificada`.
+- Las nueve jornadas mantienen `estado_derechos=cita_por_evaluar`.
+- Las nueve jornadas mantienen `integracion_app=no_integrada`.
+- La propuesta editorial refleja la aprobación global del usuario.
+- No se modificó `data/virgen-del-carmen.json`, ningún otro JSON de aplicación ni `fuentes.json`.
+- La aprobación es editorial y no constituye autorización de integración, publicación ni fusión.
 
-## Metadatos jurídicos y de fuentes pendientes
+## Pendientes que bloquean integración y publicación
 
-- Todos los derechos de las nueve jornadas siguen `cita_por_evaluar`; la disponibilidad pública de los documentos pontificios, la traducción bíblica de 1990, la publicación de la CEC y la traducción española de la Regla no equivale a permiso de reproducción.
-- La ficha de Lucas 2 en `fuentes.json` enumera Lucas 2,16 y 2,41, pero no incluye Lucas 2,19 en su localizador. El versículo sí fue cotejado directamente en el capítulo oficial de *El libro del Pueblo de Dios*.
-- La ficha del Ángelus de 1987 en `fuentes.json` conserva el localizador n. 2, mientras que matriz y propuesta consignan nn. 2–3 porque la reflexión también parafrasea el n. 3. El registro de fuentes no se modifica por la restricción expresa de no modificar JSON.
-- `fuentes.json` fue restaurado a su SHA original; no hay cambio neto en ese archivo ni en ningún JSON de aplicación.
+1. **Revisión jurídica transversal:** evaluar permisos y límites de reproducción de todas las citas, traducciones y fuentes contemporáneas. Los nueve registros de Carmen siguen `cita_por_evaluar`.
+2. **Incidencia técnica del renderizador:** `js/render/novena/dia.js` consulta `dia.intention?.text`, mientras que `days[].intention` en el JSON de Carmen es texto simple. Debe decidirse y autorizarse una corrección compatible, seguida de pruebas y revisión de diff.
+3. **Trazabilidad de fuentes:** la ficha de Lucas 2 no enumera Lucas 2,19 en su localizador; la ficha del Ángelus de 1987 registra n. 2, mientras matriz y propuesta consignan nn. 2–3. El registro JSON de fuentes permanece sin modificar por la restricción vigente.
+4. **QA de integración:** no iniciar integración ni fusión hasta resolver los puntos anteriores y ejecutar regresión.
 
-## Restricciones vigentes y siguiente paso
+## Restricciones vigentes y continuidad
 
-No modificar JSON de aplicación ni de registro, no integrar contenido y no fusionar PR #246. La aprobación editorial de la novena 79 debe ser global y explícita. La revisión jurídica transversal sigue siendo obligatoria antes de integrar o publicar. La siguiente novena, la 80 Nuestra Señora de Fátima, no se inicia hasta cerrar la 79.
+- No modificar JSON.
+- No integrar contenido en la PWA.
+- No fusionar PR #246.
+- La siguiente novena del catálogo es la 80, Nuestra Señora de Fátima. Su auditoría puede comenzar en el plano documental, sin alterar los bloqueos anteriores.
+- Mantener separados el avance de aprobación editorial, la verificación documental, los derechos y la integración técnica.
 
-Commits de esta revisión:
-- Conciliación de estados del bloque 47–71: `7ab351c3c0cc05426efed49ab24d9ec1ceea31b9`.
-- Revisión semántica y citas de Carmen: `ea964923ea36d8d46d48f6a25c44d1595a923171`.
-- Restauración de `fuentes.json` al SHA original: `4091f1cb1e85a99de376f77ebd3e20685cf51c04`.
-- Sincronización de observaciones del día 4: `b51faca8d93d278a5605910f43863b77f56ad334`.
+## Commits relevantes
+
+- Registro de aprobación en la matriz: `412b0112a084bf87253ea21eff939e9a2a9a737b`.
+- Actualización de propuesta editorial de Carmen: `3f64a6f047cf60690c0580fa44b8fde4669e0b9f`.
 
 ---
 
