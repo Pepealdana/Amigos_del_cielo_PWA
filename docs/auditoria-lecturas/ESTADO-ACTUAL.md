@@ -1,3 +1,41 @@
+# Revisión humana de la novena 79 — 2027-01-01
+
+## Estado de GitHub al cierre de esta revisión
+
+- Rama: `audit/lecturas-diarias-matriz-base`.
+- Último commit verificado antes de esta actualización: `016025e10eb092f8a924a7d2d5cdca96afb89612` — revisión semántica humana de Nuestra Señora del Carmen.
+- Matriz maestra: blob SHA `1dfd0740f922f4fe0f8263418cb6313c56c11ff1`.
+- Propuesta editorial: blob SHA `3ae7bdbb57a6d06e8ffb36ac100ce179af81b1da`.
+- JSON de aplicación `data/virgen-del-carmen.json): blob SHA `d3117c375133be027407b13f2bdb999c53207985`; no se modificó.
+- PR #246 permanece abierto como Draft, sin fusionar.
+
+## Resultado del cotejo de la novena 79
+
+- Se verificaron nueve filas, nueve jornadas y 29 columnas en la matriz maestra.
+- Tema, título e intención diaria de cada fila coinciden literalmente con `days[n].theme`, `days[n].title` y `days[n].intention` del JSON vigente.
+- Los campos obligatorios de las nueve jornadas están completos.
+- Las nueve filas continúan en `revision_editorial=propuesta_en_revision`, `estado_derechos=cita_por_evaluar` e `integracion_app=no_integrada`.
+- Se cotejaron las fuentes bíblicas y eclesiales de las nueve jornadas con sus localizadores. La revisión semántica humana confirma una progresión diferenciada: oración y búsqueda, escucha, respuesta libre, centralidad de Cristo, prudencia, compromiso del escapulario, acompañamiento del sufrimiento, comunión y perseverancia.
+- Se afinó la intención propuesta del día 6 para conservar el alcance de todos los devotos del Carmen y vincularla expresamente con quienes reciben o llevan el escapulario.
+- El Mensaje a la Orden del Carmen aparece catalogado por la Santa Sede con fecha 26-03-2001, pero su firma final dice «Vaticano, 25 de marzo de 2001». La propuesta ahora conserva ambas referencias.
+
+## Observación de trazabilidad pendiente
+
+`fuentes.json` contiene una ficha reutilizable para el capítulo 2 de Lucas, pero el campo de localizador enumera Lucas 2,16 y 2,41 y aún no incluye Lucas 2,19. El versículo sí fue comprobado directamente en el capítulo oficial de `El libro del Pueblo de Dios`. La ficha de Juan 2,5 ya existe. No se modificó `fuentes.json` ni ningún JSON de la aplicación; la sincronización de ese localizador queda pendiente de autorización.
+
+## Avance y restricciones
+
+- Aprobación global: **78/119 novenas (702/1.071 jornadas; 65,55 %)**. La novena 79 no se suma al avance.
+- Derechos e integración permanecen separados de la aprobación editorial.
+- No modificar JSON de aplicación, no integrar contenido y no fusionar PR #246.
+- La propuesta queda lista para decisión editorial global del usuario, con la observación de trazabilidad anterior pendiente de resolver documentalmente.
+
+Commits de esta revisión:
+- Propuesta: `3e85f2d7c0a5c5559d05c792e22fc158a08824ec`.
+- Matriz: `016025e10eb092f8a924a7d2d5cdca96afb89612`.
+
+---
+
 # Hallazgo técnico separado de la auditoría editorial — 2027-01-01
 
 Al cotejar el contrato de datos con el renderizador se encontró una incompatibilidad que debe resolverse antes de integrar o validar la novena en la PWA:
