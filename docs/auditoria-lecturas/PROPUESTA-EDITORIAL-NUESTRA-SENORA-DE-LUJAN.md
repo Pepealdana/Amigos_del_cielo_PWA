@@ -145,8 +145,8 @@ Realiza un gesto concreto de servicio o escucha en tu familia, respetando los l�
 
 Paráfrasis editorial original de 1 Pedro 1,3-9: por la resurrección de Jesucristo, Dios hace renacer a una esperanza viva; la fe puede atravesar pruebas y permanecer orientada a la salvación.
 
-*Procedencia:* Carta de san Pablo a los Romanos.  
-*Localizador:* Romanos 15,13.  
+*Procedencia:* Primera carta de san Pedro.  
+*Localizador:* 1 Pedro 1,3-9.  
 *Edición:* *El libro del Pueblo de Dios*, traducción argentina, 1990.  
 *Fuente:* https://www.vatican.va/archive/ESL0506/_P10H.HTM
 
@@ -309,7 +309,7 @@ Las intenciones propuestas como texto de la novena se conservan literalmente en 
 
 ## 6. Control bíblico y transversal de referencias
 
-Las siete referencias bíblicas seleccionadas para los días 1, 2, 4, 5, 6, 7 y 8, más la del día 9, se cotejan en *El libro del Pueblo de Dios* (traducción argentina, 1990), consultado en el archivo bíblico de Vatican.va. La referencia del día 3 es un documento pontificio oficial. Las nueve jornadas emplean fuentes distintas y no repiten una cita bíblica dentro de la novena.
+Las ocho referencias bíblicas seleccionadas para los días 1, 2, 4, 5, 6, 7, 8 y 9, se cotejan en *El libro del Pueblo de Dios* (traducción argentina, 1990), consultado en el archivo bíblico de Vatican.va. La referencia del día 3 es un documento pontificio oficial. Las nueve jornadas emplean fuentes distintas y no repiten una cita bíblica dentro de la novena.
 
 **Referencias seleccionadas:** Lucas 1,46-49; Salmo 37,3-7; videomensaje de Francisco (06-05-2021); Efesios 6,1-4; 1 Pedro 1,3-9; Hechos 1,12-14; Mateo 25,35-40; Efesios 4,1-6; Juan 2,1-11.
 
