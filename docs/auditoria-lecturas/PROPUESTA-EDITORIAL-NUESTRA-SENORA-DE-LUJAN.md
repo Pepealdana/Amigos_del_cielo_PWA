@@ -76,7 +76,7 @@ Confiar en Dios no significa negar los problemas ni esperar pasivamente que otro
 
 **Para meditar**
 
-¿Qué preocupación necesito entregar a Dios y qué paso prudente puedo dar para afrontarla?
+¿Qué decisión concreta me ayudaría a vivir hoy la confianza en Dios sin evadir mis responsabilidades?
 
 **Intención del día**
 
@@ -143,16 +143,16 @@ Realiza un gesto concreto de servicio o escucha en tu familia, respetando los l�
 
 **Lectura y reflexión del día**
 
-Paráfrasis editorial original de Romanos 15,13: Pablo pide que el Dios de la esperanza colme a la comunidad de alegría y paz en la fe, para que la esperanza crezca por la fuerza del Espíritu Santo.
+Paráfrasis editorial original de 1 Pedro 1,3-9: por la resurrección de Jesucristo, Dios hace renacer a una esperanza viva; la fe puede atravesar pruebas y permanecer orientada a la salvación.
 
 *Procedencia:* Carta de san Pablo a los Romanos.  
 *Localizador:* Romanos 15,13.  
 *Edición:* *El libro del Pueblo de Dios*, traducción argentina, 1990.  
-*Fuente:* https://www.vatican.va/archive/ESL0506/_PXY.HTM
+*Fuente:* https://www.vatican.va/archive/ESL0506/_P10H.HTM
 
 **Reflexión original**
 
-La esperanza cristiana no promete que todo saldrá como deseamos ni niega el dolor. Nos sostiene para atravesar la incertidumbre, buscar ayuda y reconocer posibilidades de bien. La historia del santuario, levantado y cuidado durante generaciones, puede recordarnos que la esperanza también se expresa en la paciencia y en el trabajo compartido.
+La esperanza cristiana nace de la resurrección de Cristo; no promete que todo saldrá como deseamos ni niega el dolor. Nos sostiene para atravesar la incertidumbre, buscar ayuda y reconocer posibilidades de bien. La historia del santuario, levantado y cuidado durante generaciones, puede recordarnos que la esperanza también se expresa en la paciencia y en el trabajo compartido.
 
 **Para meditar**
 
@@ -266,9 +266,9 @@ En Caná, María dirige la atención hacia Jesús y anima a los servidores a aco
 
 ¿Qué enseñanza de Jesús quiero llevar a la práctica después de terminar esta novena?
 
-**Intención del día**
+**Intención del día propuesta (alternativa específica; el JSON vigente conserva su texto actual)**
 
-Por todas las intenciones presentadas durante esta novena y por quienes peregrinan buscando a Dios.
+Por quienes llegan al santuario de Luján con una petición, por quienes no pueden peregrinar y por quienes necesitan reencontrar el camino hacia Dios.
 
 **Compromiso del día**
 
@@ -311,9 +311,9 @@ Las intenciones propuestas como texto de la novena se conservan literalmente en 
 
 Las siete referencias bíblicas seleccionadas para los días 1, 2, 4, 5, 6, 7 y 8, más la del día 9, se cotejan en *El libro del Pueblo de Dios* (traducción argentina, 1990), consultado en el archivo bíblico de Vatican.va. La referencia del día 3 es un documento pontificio oficial. Las nueve jornadas emplean fuentes distintas y no repiten una cita bíblica dentro de la novena.
 
-**Referencias seleccionadas:** Lucas 1,46-49; Salmo 37,3-7; videomensaje de Francisco (06-05-2021); Efesios 6,1-4; Romanos 15,13; Hechos 1,12-14; Mateo 25,35-40; Efesios 4,1-6; Juan 2,1-11.
+**Referencias seleccionadas:** Lucas 1,46-49; Salmo 37,3-7; videomensaje de Francisco (06-05-2021); Efesios 6,1-4; 1 Pedro 1,3-9; Hechos 1,12-14; Mateo 25,35-40; Efesios 4,1-6; Juan 2,1-11.
 
-El control literal inicial contra la matriz no encontró coincidencias para las referencias bíblicas elegidas, salvo que debe volver a ejecutarse sobre el texto definitivo de todas las columnas. El filtro automático de similitud no sustituye la lectura semántica humana. La comparación de las nueve reflexiones, preguntas e intenciones alternativas contra las otras 1.062 jornadas queda registrada como tarea de cierre de este bloque.
+El control de referencias contra la matriz detectó una similitud excesiva en la primera formulación de la jornada 5, que usaba Romanos 15,13, ya empleado en una paráfrasis de otra novena. Se sustituyó por 1 Pedro 1,3-9 y se actualizó matriz y propuesta. También se reformuló la pregunta del día 2 por proximidad con otra pregunta existente. El día 9 conserva en la matriz la intención literal del JSON, que es una fórmula general coincidente con otra novena; se propone una alternativa más específica, sin modificar el JSON. El control Jaccard es una alerta de lectura, no una prueba definitiva de duplicación. La comparación final debe repetirse tras estas correcciones.
 
 ## 7. Derechos, atribución y estado de integración
 
@@ -329,3 +329,10 @@ El control literal inicial contra la matriz no encontró coincidencias para las 
 Esta es una **propuesta editorial integral pendiente de aprobación global del usuario**. No declarar la novena aprobada hasta recibir su aprobación expresa y registrar las nueve filas en un mismo commit.
 
 No modificar JSON, no integrar contenido en la PWA y no fusionar el PR #246. La revisión jurídica transversal continúa siendo independiente y obligatoria antes de integrar o publicar.
+
+
+## 9. Ajustes derivados del control de similitud
+
+- La primera selección de Romanos 15,13 en el día 5 produjo similitud alta con una paráfrasis ya usada en otra novena. Se reemplazó por 1 Pedro 1,3-9, pasaje distinto y cotejado en la traducción argentina. La matriz se actualizó en el commit `b31a912e39971b0dc14ab89e464b1f5f2a69c98b`.
+- La pregunta del día 2 se reformuló para evitar proximidad léxica con una pregunta ya existente.
+- La intención literal vigente del día 9 se conserva en la matriz por fidelidad al JSON; en esta propuesta se plantea una alternativa más específica, pendiente de autorización para cualquier cambio de aplicación.
