@@ -2079,3 +2079,10 @@ No modificar JSON ni `fuentes.json`; no integrar contenido en la PWA; no fusiona
 - Commit matriz `97a07fe2f6b427de5b9ae0410bc7abf45157e936`; commit propuesta `a81c205ece33007e5ab305daa3b2cd099a678a9d`.
 - Máximos Jaccard finales frente a las otras 1.062 jornadas: reflexiones 0.288 (d4, 70 beata-chiara-luce-badano d3); preguntas 0.391 (d9, 30 santa-margarita-maria-alacoque d9); paráfrasis 0.348 (d5, 54 santa-lucia-de-siracusa d9); intenciones vigentes 1.000 (d6, 84 virgen-de-coromoto d6).
 - La intención vigente d6 coincide con Coromoto 84 d6; se conserva por fidelidad al JSON y se ofrece alternativa con Jaccard máximo 0.267 (73 beato-ceferino-namuncura d6), pendiente de aprobación.
+
+
+### Reconciliación final de métricas de Suyapa (85) — 2027-01-01
+
+- La propuesta fue reconciliada con los controles recalculados tras los últimos ajustes: reflexiones máximo 0.288; preguntas máximo 0.391; paráfrasis máximo 0.348; intenciones vigentes máximo 1.000 (d6 con Coromoto 84 d6). Alternativa d6: máximo 0.267.
+- La pregunta d6 y la paráfrasis d9 son las versiones actuales; el texto de continuidad ya no refiere a un ajuste de pregunta d7.
+- Commit de propuesta corregida: `9b574eb18c91a4f7720ff47cdf57ee275b5dc831`.
