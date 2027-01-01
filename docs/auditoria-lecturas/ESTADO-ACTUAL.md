@@ -1701,5 +1701,5 @@ Esta sección **sustituye el diagnóstico preliminar anterior** del bloque 13. S
 - Los localizadores bíblicos se completaron con enlaces directos a capítulos de *El libro del Pueblo de Dios* (1990) en el archivo IntraText de la Santa Sede, incluidos Salmo 56 y 1 Corintios 12.
 - Revisión semántica: comparación de las 90 jornadas del bloque contra las 1.071 jornadas de la matriz, mediante similitud léxica y revisión editorial de los pares destacados. Se diferenciaron los cierres de Santa Bárbara, San Roque, Michael McGivney y Clara Fey, y se precisaron los enfoques de San Pancracio, McGivney, Clara Fey y San Chárbel.
 - Resultado final del filtro: **cero pares inter-novena por encima del umbral léxico 0,45**. Las coincidencias temáticas restantes se clasificaron como ejes pastorales intencionales y con enfoques diferenciados, no como duplicación de textos.
-- Informe detallado: `docs/auditoria-lecturas/INFORME-COTEJO-TRANSVERSAL-47-71.md`, commit `b2abff78cccd93e9da3d1ed5c1a4a98af7c8f311`.
+- Informe detallado: `docs/auditoria-lecturas/INFORME-COTEJO-TRANSVERSAL-47-71.md`, commit `155d6636065f401a1b4238a0109b3cf1301eef4d`.
 - Los estados editoriales siguen `propuesta_en_revision`; no se cambia el porcentaje aprobado, no se modifican JSON, no se integra contenido y PR #246 permanece sin fusionar.
