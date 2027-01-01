@@ -2108,3 +2108,11 @@ El usuario aprobó globalmente las nueve jornadas de Nuestra Señora de Suyapa, 
 - Se documenta tradición del hallazgo del siglo XVII, patronazgo de Benedicto XV (10-05-1916), coronación de san Juan Pablo II (24-01-1998) y fiesta del 8 de septiembre, con alcance litúrgico cubano.
 - Avance editorial: 85/119 novenas aprobadas; 765/1.071 jornadas (71,43 %). Esta propuesta no suma aprobaciones hasta decisión del usuario.
 - PR #246 abierto como Draft; no fusionar. Sin modificación de JSON ni integración PWA.
+
+
+### Ajustes finales de similitud y localizadores — Caridad del Cobre (86)
+
+- Se completaron los nueve URL de fuente en matriz; se sustituyó la referencia del día 9 por Santiago 1,22-25 y se afinó la paráfrasis del día 4 y la pregunta del día 2.
+- Commit matriz: `9ce2438b2f5dfc24e607eb312f4187dbb5cb9c3a`; commit propuesta: `92a37213336c97146513ff3dd6ca696787d07b71`.
+- Máximos Jaccard recalculados: reflexión 0.345 (d6); pregunta 0.417 (d6); paráfrasis 0.436 (d9); intención vigente 0.455 (d8).
+- Los máximos de intención corresponden al texto vigente del JSON, que se conserva sin modificaciones. Las métricas son alertas léxicas, no dictámenes semánticos.
