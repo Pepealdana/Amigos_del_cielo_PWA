@@ -1671,3 +1671,12 @@ Esta sección **sustituye el diagnóstico preliminar anterior** del bloque 13. S
 
 
 - Segunda validación del consolidado `matriz-lecturas-bloque-47-71-reconstruida.csv` (SHA `8e9ae35087317a1aaebe5ce783d6d92e7b3f3e39`): 90 filas, 29 columnas, 90 claves únicas, cero filas malformadas. Se recuperaron las reflexiones faltantes desde el JSON vigente. Quedan 63 campos de edición/traducción y 50 URL directas sin dato individual verificable; se mantienen vacíos y no se inventan. Control de repetición global pendiente. El consolidado no reemplaza aún la matriz maestra.
+
+
+### 2027-01-01 — Saneamiento de la matriz reconstruida 47–71
+
+- La inspección de contenido detectó concatenaciones indebidas de fuente, pregunta, compromiso, oración y notas generales dentro de varias celdas; el problema no era solo de formato CSV.
+- Se saneó el consolidado de 90 jornadas. El día 9 de Michael McGivney se reconstruyó a partir de su sección propia en la propuesta editorial. Se normalizaron las observaciones redundantes.
+- Validación repetida: 90 registros, 29 columnas, 90 claves únicas, ninguna fila malformada y ningún bloque general de control incrustado en el CSV. Commit de matriz: f708cfcc3985b7187b1fcae951c968b1533e12fc.
+- El informe de cotejo documenta la reparación (commit 434667d1646d388351855854ba577cfcbee06852).
+- La reparación es estructural y de separación de campos; no certifica las fuentes que aún carecen de localizador individual ni completa el cotejo de repetición contra las 1.071 jornadas. Las diez novenas permanecen en propuesta_en_revision; no se modifica ningún JSON, no se integra contenido y no se fusiona el PR #246.
