@@ -344,12 +344,12 @@ Elige un compromiso de servicio que puedas sostener durante las próximas semana
 Se compararon las nueve jornadas con las otras 1.062 jornadas de la matriz mediante Jaccard léxico para reflexiones, preguntas, paráfrasis e intenciones. Este indicador detecta coincidencias de vocabulario; no es una conclusión automática de similitud semántica.
 
 - Máximo Jaccard de reflexiones: 0.288 (día 4, frente a 70 beata-chiara-luce-badano d3).
-- Máximo Jaccard de preguntas: 0.563 (día 6, frente a 33 san-juan-diego d4).
-- Máximo Jaccard de paráfrasis: 0.372 (día 9, frente a 51 santa-teresa-de-calcuta d5).
+- Máximo Jaccard de preguntas: 0.391 (día 9, frente a 30 santa-margarita-maria-alacoque d9).
+- Máximo Jaccard de paráfrasis: 0.348 (día 5, frente a 54 santa-lucia-de-siracusa d9).
 - Máximo Jaccard de intenciones vigentes: 1.000 (día 6, frente a 84 virgen-de-coromoto d6).
 - Alternativa propuesta para intención d6: Jaccard máximo 0.267 frente a 73 beato-ceferino-namuncura d6; la intención vigente se conserva por fidelidad al JSON.
 
-La pregunta del día 7 y la paráfrasis del día 9 se ajustaron después de detectar coincidencias léxicas elevadas. Se mantienen los máximos como alertas para revisión humana; no se afirma ausencia absoluta de semejanza semántica.
+La pregunta del día 6 y la paráfrasis del día 9 se ajustaron después de detectar coincidencias léxicas elevadas. Se mantienen los máximos como alertas para revisión humana; no se afirma ausencia absoluta de semejanza semántica.
 
 ## 6. Derechos, integración y decisiones pendientes
 
