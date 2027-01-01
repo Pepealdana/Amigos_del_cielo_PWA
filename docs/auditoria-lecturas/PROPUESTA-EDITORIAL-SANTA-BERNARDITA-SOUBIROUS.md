@@ -1,8 +1,9 @@
 # Propuesta editorial — Santa Bernardita Soubirous (novena 47)
 
-**Estado:** propuesta integral corregida, pendiente de aprobación global del usuario.  
+**Estado:** aprobada globalmente por el usuario el 2027-01-01.
+**Aprobación global:** aprobada por el usuario el 2027-01-01. Las nueve filas de la matriz están en `aprobada_por_usuario`; `integracion_app=no_integrada`. Los derechos siguen pendientes de revisión jurídica transversal.
 **JSON de referencia:** `data/santa-bernardita-soubirous.json` (sin modificar).  
-**Matriz:** nueve jornadas documentadas y verificadas; `revision_editorial=propuesta_en_revision`; `integracion_app=no_integrada`.  
+**Matriz:** nueve jornadas documentadas y verificadas; `revision_editorial=aprobada_por_usuario`; `integracion_app=no_integrada`.  
 **Criterio jurídico:** los derechos se registran por separado y no bloquean la aprobación editorial. La revisión jurídica transversal deberá cerrarse antes de integrar o fusionar a `main`.
 
 ## 1. Diagnóstico del conjunto
