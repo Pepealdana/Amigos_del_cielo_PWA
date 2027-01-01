@@ -7353,6 +7353,90 @@
       "accessed": "2026-12-31",
       "rights_status": "cita_por_evaluar",
       "note": "Misma página de la obra propia publicada en Nápoles en 1768; se conserva esta variante de URL exactamente como quedó registrada en la matriz. Paráfrasis original, derechos de transcripción pendientes."
+    },
+    {
+      "id": "vatican-bible-psalm16",
+      "title": "El libro del Pueblo de Dios — Salmo 16",
+      "author": "El libro del Pueblo de Dios, traducción argentina (1990)",
+      "organization": "Vatican.va — archivo bíblico",
+      "url": "https://press.vatican.va/archive/ESL0506/_PGL.HTM",
+      "type": "catholic-bible-primary-source",
+      "location": "Salmo 16,7-11",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Pasaje cotejado directamente en el capítulo de la traducción católica autorizada para el proyecto. La jornada utiliza paráfrasis editorial original, no cita literal; consulta pública no equivale a permiso de reproducción."
+    },
+    {
+      "id": "vatican-bible-sirach6",
+      "title": "El libro del Pueblo de Dios — Eclesiástico 6",
+      "author": "El libro del Pueblo de Dios, traducción argentina (1990)",
+      "organization": "Vatican.va — archivo bíblico",
+      "url": "https://press.vatican.va/archive/ESL0506/_PSS.HTM",
+      "type": "catholic-bible-primary-source",
+      "location": "Eclesiástico 6,14-17",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Pasaje cotejado directamente en el capítulo de la traducción católica autorizada para el proyecto. La jornada utiliza paráfrasis editorial original, no cita literal; consulta pública no equivale a permiso de reproducción."
+    },
+    {
+      "id": "vatican-bible-proverbs4",
+      "title": "El libro del Pueblo de Dios — Proverbios 4",
+      "author": "El libro del Pueblo de Dios, traducción argentina (1990)",
+      "organization": "Vatican.va — archivo bíblico",
+      "url": "https://press.vatican.va/archive/ESL0506/_PLM.HTM",
+      "type": "catholic-bible-primary-source",
+      "location": "Proverbios 4,1-9",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Pasaje cotejado directamente en el capítulo de la traducción católica autorizada para el proyecto. La jornada utiliza paráfrasis editorial original, no cita literal; consulta pública no equivale a permiso de reproducción."
+    },
+    {
+      "id": "vatican-bible-1john3",
+      "title": "El libro del Pueblo de Dios — 1 Juan 3",
+      "author": "El libro del Pueblo de Dios, traducción argentina (1990)",
+      "organization": "Vatican.va — archivo bíblico",
+      "url": "https://press.vatican.va/archive/ESL0506/_P10R.HTM",
+      "type": "catholic-bible-primary-source",
+      "location": "1 Juan 3,1-3",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Pasaje cotejado directamente en el capítulo de la traducción católica autorizada para el proyecto. La jornada utiliza paráfrasis editorial original, no cita literal; consulta pública no equivale a permiso de reproducción."
+    },
+    {
+      "id": "vatican-bible-luke11",
+      "title": "El libro del Pueblo de Dios — Lucas 11",
+      "author": "El libro del Pueblo de Dios, traducción argentina (1990)",
+      "organization": "Vatican.va — archivo bíblico",
+      "url": "https://press.vatican.va/archive/ESL0506/_PVT.HTM",
+      "type": "catholic-bible-primary-source",
+      "location": "Lucas 11,1-13",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Pasaje cotejado directamente en el capítulo de la traducción católica autorizada para el proyecto. La jornada utiliza paráfrasis editorial original, no cita literal; consulta pública no equivale a permiso de reproducción."
+    },
+    {
+      "id": "vatican-bible-ephesians4",
+      "title": "El libro del Pueblo de Dios — Efesios 4",
+      "author": "El libro del Pueblo de Dios, traducción argentina (1990)",
+      "organization": "Vatican.va — archivo bíblico",
+      "url": "https://press.vatican.va/archive/ESL0506/_PZ2.HTM",
+      "type": "catholic-bible-primary-source",
+      "location": "Efesios 4,1-7",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Pasaje cotejado directamente en el capítulo de la traducción católica autorizada para el proyecto. La jornada utiliza paráfrasis editorial original, no cita literal; consulta pública no equivale a permiso de reproducción."
+    },
+    {
+      "id": "vatican-bible-2timothy4",
+      "title": "El libro del Pueblo de Dios — 2 Timoteo 4",
+      "author": "El libro del Pueblo de Dios, traducción argentina (1990)",
+      "organization": "Vatican.va — archivo bíblico",
+      "url": "https://press.vatican.va/archive/ESL0506/_PZU.HTM",
+      "type": "catholic-bible-primary-source",
+      "location": "2 Timoteo 4,7-8",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Pasaje cotejado directamente en el capítulo de la traducción católica autorizada para el proyecto. La jornada utiliza paráfrasis editorial original, no cita literal; consulta pública no equivale a permiso de reproducción."
     }
   ]
 }
