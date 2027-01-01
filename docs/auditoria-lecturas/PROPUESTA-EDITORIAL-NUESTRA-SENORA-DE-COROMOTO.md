@@ -316,7 +316,7 @@ La novena termina, pero la entrega cristiana continúa en decisiones pequeñas y
 
 **Para meditar**
 
-¿Qué práctica concreta de oración, reconciliación o servicio voy a sostener después de esta novena?
+¿Qué decisión sencilla puedo sostener cada semana para vivir con más compasión y gratitud?
 
 **Intención del día vigente en el JSON**
 
@@ -352,7 +352,7 @@ Elige un compromiso realista para las próximas semanas, fija cuándo lo realiza
 Se compararon las nueve propuestas con las otras 1.062 jornadas existentes en la matriz. Se utilizó Jaccard léxico sobre reflexiones, preguntas, paráfrasis e intenciones. Es un filtro de coincidencias de vocabulario, no un detector concluyente de similitud semántica.
 
 - Máximo Jaccard de reflexiones: 0.306 (día 3, frente a 53 san-luis-gonzaga d8).
-- Máximo Jaccard de preguntas: 0.625 (día 9, frente a 10 san-pio-de-pietrelcina d9).
+- Máximo Jaccard de preguntas: 0.500 (día 3, frente a 83 virgen-de-chiquinquira d3).
 - Máximo Jaccard de paráfrasis: 0.375 (día 9, frente a 51 santa-teresa-de-calcuta d8).
 - La intención vigente del día 8 coincide literalmente con Chiquinquirá 83, día 8 (Jaccard 1,000). Se conserva en la matriz por fidelidad al JSON, y se propone una alternativa cuya máxima similitud es 0.429 frente a 41 san-alberto-hurtado d7.
 - La alternativa de intención del día 3 alcanza máximo Jaccard 0.444 frente a 8 san-juan-bosco d8.
