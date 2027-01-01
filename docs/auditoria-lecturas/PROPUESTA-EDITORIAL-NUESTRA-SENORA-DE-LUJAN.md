@@ -1,7 +1,7 @@
 # Propuesta editorial integral — Nuestra Señora de Luján (novena 82)
 
 **Fecha de auditoría:** 2027-01-01  
-**Estado:** propuesta editorial en revisión; pendiente de aprobación global del usuario.  
+**Estado:** aprobada globalmente por el usuario el 2027-01-01. Aprobación editorial; no constituye autorización jurídica ni de integración.  
 **Repositorio:** `Pepealdana/Amigos_del_cielo_PWA`  
 **Rama:** `audit/lecturas-diarias-matriz-base`  
 **JSON vigente:** `data/virgen-de-lujan.json`, SHA `910d19bc3332ccfb80180a02faef19ba5b78e3fc`; sin cambios.  
@@ -341,3 +341,8 @@ No modificar JSON, no integrar contenido en la PWA y no fusionar el PR #246. La 
 ## 10. Resultado cuantitativo del control transversal
 
 La matriz fue comparada jornada por jornada: nueve jornadas de Luján frente a 1.062 registros ajenos. Los máximos Jaccard finales son 0,238 para reflexiones (Luján d7 / San Alfonso María de Ligorio 64 d2), 0,143 para preguntas (Luján d2 / San Pancracio 58 d7), 0,333 para paráfrasis/citas (Luján d5 / San Pedro Apóstol 60 d6) y 0,200 para la intención alternativa del día 9 (Luján / Nuestra Señora de Guadalupe 78 d1). La intención literal de JSON del día 9 mantiene un solapamiento de 0,714 con San Alberto Hurtado 41 d9; se registra como fórmula general heredada y se propone una formulación específica para Luján, sin tocar el JSON. Ninguno de estos indicadores automatizados equivale a un juicio definitivo de similitud semántica.
+
+
+## 11. Registro de aprobación editorial
+
+El usuario aprobó globalmente las nueve jornadas el 2027-01-01. Las nueve filas de `matriz-lecturas.csv` se actualizaron a `revision_editorial=aprobada_por_usuario` en el commit `963ad5f040281896584439f088d0390189f8441d`. Se mantienen `verificacion_documental=verificada`, `estado_derechos=cita_por_evaluar` e `integracion_app=no_integrada`. El JSON de aplicación no fue modificado. La revisión jurídica transversal sigue pendiente y bloquea cualquier integración o fusión.
