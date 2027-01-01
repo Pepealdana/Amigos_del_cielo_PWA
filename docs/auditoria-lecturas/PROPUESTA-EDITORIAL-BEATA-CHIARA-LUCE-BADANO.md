@@ -3,7 +3,8 @@
 **Novena n.º 70 del catálogo maestro.**  
 **Archivo cotejado:** `data/beata-chiara-luce-badano.json`  
 **SHA del JSON vigente:** `a8ace9290f92a1c4ef236a906e30c2e18fdd8ebc`  
-**Estado:** propuesta completa pendiente de aprobación global. No integrada.  
+**Estado:** aprobada globalmente por el usuario el 2027-01-01.
+**Aprobación global:** aprobada por el usuario el 2027-01-01. Las nueve filas de la matriz están en `aprobada_por_usuario`; `integracion_app=no_integrada`. Los derechos siguen pendientes de revisión jurídica transversal.
 **Fecha de cotejo:** 2026-12-31.
 
 ## Hilo conductor
