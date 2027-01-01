@@ -1209,3 +1209,19 @@ Copiar y pegar el siguiente texto sin modificar:
 - No se integraron las nuevas lecturas diarias en la PWA ni se ejecutaron E2E o pruebas visuales. Los cambios en JSON se limitaron a correcciones de trazabilidad/fuentes y de notas de aprendizaje ya existentes.
 - PR #246 continúa abierto, Draft y sin fusionar.
 - No iniciar el bloque 13 hasta recibir aprobación expresa del usuario para el bloque 12.
+
+
+
+### 2026-12-31 — Aprobación del bloque 12 y apertura del bloque 13 (novenas 68–70)
+
+- El usuario aprobó expresamente el bloque 12: San Jerónimo (65), San John Henry Newman (66) y San Juan María Vianney (67). Se actualizaron las 27 filas correspondientes de `matriz-lecturas.csv` a `revision_editorial=aprobada_por_usuario`.
+- La aprobación editorial no resuelve derechos ni autoriza por sí sola la publicación: las 27 jornadas mantienen `estado_derechos=cita_por_evaluar` e `integracion_app=no_integrada`. No se integró el contenido de matriz en la PWA.
+- Avance editorial aprobado actualizado: 61/119 novenas = 549/1.071 jornadas (51,26 %). La preparación estructural sigue siendo un indicador independiente; no se recalculó en esta actualización.
+- Se verificó el orden de los cuatro catálogos maestros (santos, beatos, María y devociones) en `main`. El bloque 13 corresponde a: 68 San Nicolás de Tolentino (`san-nicolas-de-tolentino`), 69 Beata Clara Fey (`beata-clara-fey`) y 70 Beata Chiara Luce Badano (`beata-chiara-luce-badano`).
+- Las 27 filas de estas tres novenas ya existen en la matriz, pero sus campos editoriales están vacíos. No se encontraron propuestas anteriores en esas filas; por tanto, el trabajo del bloque 13 comienza con diagnóstico integral de los tres JSON, sin repetir contenido de los bloques anteriores.
+- Diagnóstico preliminar de San Nicolás: no se identifica un corpus de escritos propios conservados; la fuente agustiniana consultada indica que destacó por predicación, confesión, atención pastoral y servicio a pobres y enfermos. El JSON actual presenta varios desajustes entre tema e intención (especialmente días 2, 3, 6, 7 y 8), que deben documentarse como propuestas de ajuste, sin alterar el JSON antes de aprobación.
+- Diagnóstico preliminar de Clara Fey: la congregación conserva y difunde referencias a sus cartas, conferencias y meditaciones; se priorizarán esos materiales auténticos, en particular la conferencia del 29-01-1854 y las cartas sobre Eucaristía y la práctica de permanecer en Cristo. No reducir su espiritualidad a una frase aislada ni atribuirle como propia la expresión bíblica «Manete in me».
+- Diagnóstico preliminar de Chiara Luce Badano: existe un volumen de escritos y pensamientos verificados por sus padres y testigos (`Nel mio stare il vostro andare`, 2019), y la Fundación Chiara Badano lo identifica como fuente de referencia. Se priorizarán textos propios localizables; las frases difundidas sin ubicación concreta no se presentarán como citas verificadas.
+- Fuentes iniciales consultadas: Orden de los Agustinos en España (San Nicolás), Hermanas del Niño Jesús Pobre (Clara Fey), Fundación Chiara Badano, Movimiento de los Focolares y Santa Sede (Chiara Badano). Las referencias y derechos deberán verificarse individualmente antes de marcar cada jornada como documentalmente verificada.
+- PR #246 continúa abierto, Draft y sin fusionar. Rama de trabajo: `audit/lecturas-diarias-matriz-base`. Commit previo verificado: `fbc8f445c0713078aeeaba6dd132b0c483f83fc9`; nuevo commit de aprobación del bloque 12: `a5108b78a4f77698cbdcf6ee234fe98140e2b499`.
+- Siguiente trabajo: completar el diagnóstico panorámico de las nueve jornadas de cada novena del bloque 13, diseñar la asignación de fuentes, verificar cada candidata, redactar reflexiones y preguntas originales, cotejar duplicados globales y actualizar matriz/fuentes. No integrar contenido nuevo en JSON ni declarar derechos resueltos sin evidencia y aprobación correspondiente.
