@@ -68,7 +68,7 @@ El pasaje se refiere directamente al trabajo fiel en la enseñanza de la Palabra
 
 **Lectura y reflexión del día**
 
-**2 Timoteo 2,2 — El libro del Pueblo de Dios (1990).** El texto propone transmitir lo aprendido a personas responsables y capaces de compartirlo después con otras; la formación se convierte así en una cadena de servicio y aprendizaje.
+**Tito 2,7-8 — El libro del Pueblo de Dios (1990).** La carta invita a que quien enseña ofrezca un ejemplo de buena conducta y una enseñanza íntegra y coherente.
 
 Educar no consiste en acumular información ni en imponer una forma única de pensar. Es acompañar, ofrecer herramientas y ayudar a que otras personas desarrollen criterio y capacidad para compartir lo aprendido. Guadalupe dedicó parte importante de su vida a la docencia y a la formación de jóvenes en España y México.
 
@@ -192,6 +192,7 @@ Perseverar no significa hacerlo todo sin ayuda. La esperanza cristiana se sostie
 - Proverbios 16: https://press.vatican.va/archive/ESL0506/_PLY.HTM
 - Santiago 1: https://press.vatican.va/archive/ESL0506/_P10C.HTM
 - 2 Timoteo 2: https://press.vatican.va/archive/ESL0506/_PZS.HTM
+- Tito 2: https://press.vatican.va/archive/ESL0506/_PZW.HTM
 - Filipenses 2: https://press.vatican.va/archive/ESL0506/_PZ6.HTM
 - 1 Tesalonicenses 5: https://press.vatican.va/archive/ESL0506/_PZH.HTM
 - 2 Tesalonicenses 3: https://press.vatican.va/archive/ESL0506/_PZK.HTM
