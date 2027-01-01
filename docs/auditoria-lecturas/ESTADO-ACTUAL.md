@@ -1478,13 +1478,12 @@ Esta sección **sustituye el diagnóstico preliminar anterior** del bloque 13. S
 - **Siguiente paso:** presentar la propuesta para aprobación global. No iniciar la novena 78 hasta recibir aprobación expresa.
 
 
-### 2026-12-31 — Aprobación de la novena 77 y corrección del cómputo de avance
+### 2026-12-31 — Confirmación de aprobación de la novena 76 y verificación del siguiente número
 
-- El usuario aprobó globalmente la propuesta editorial de **Beato Fulton J. Sheen (novena 77)**.
-- Se actualizaron las nueve filas de Fulton Sheen en `docs/auditoria-lecturas/matriz-lecturas.csv` a `revision_editorial=aprobada_por_usuario`. Commit: `d10e4de59e7cce7ab2fcc201afa170e60d3858c0`.
-- Se corrigió una cifra errónea de la entrada anterior: el conteo verificable de la matriz antes de aprobar Fulton era **64/119 novenas completas (576/1.071 jornadas; 53,78 %)**, no 65. El estado anterior había contado una novena de más. La matriz actual ya contiene las nueve jornadas aprobadas de Guadalupe (76), y ahora también las nueve de Fulton (77).
-- **Avance editorial aprobado actualizado: 65/119 novenas completas, equivalentes a 585/1.071 jornadas (54,62 %).** El cálculo considera novenas con nueve filas y estado editorial aprobado (`aprobada` o `aprobada_por_usuario`); no cuenta propuestas pendientes ni integración.
-- Orden del catálogo confirmado: 68 novenas en `santos.json` y 9 en `beatos.json`; Fulton Sheen ocupa la posición global 77. La categoría siguiente es `maria.json`; su primer elemento es **Nuestra Señora de Guadalupe**, que corresponde a la **novena 78**.
-- Derechos de las fuentes de Fulton y de la traducción bíblica siguen pendientes de revisión global. El JSON de Fulton permanece intacto y no se integró contenido en la PWA; no se ejecutaron pruebas de integración ni visuales.
-- El PR #246 permanece abierto como Draft y sin fusionar.
-- **Siguiente paso:** iniciar diagnóstico integral de la novena 78, Nuestra Señora de Guadalupe, cotejando catálogo, JSON, matriz, fuentes y duplicados. No avanzar a la 79 hasta presentar y recibir aprobación global de la 78.
+- El usuario confirmó la aprobación global de **Beata Guadalupe Ortiz de Landázuri (novena 76)**. Sus nueve filas ya constaban correctamente como `revision_editorial=aprobada_por_usuario`; no fue necesario modificar la matriz.
+- El conteo verificable de novenas completas y aprobadas en la matriz es **64/119 novenas (576/1.071 jornadas; 53,78 %)**. Esta cifra incluye la novena 76 y considera novenas con nueve filas y estado editorial `aprobada` o `aprobada_por_usuario`.
+- La cifra de **65/119** que aparecía en una anotación anterior era incorrecta y queda rectificada. No se debe sumar Fulton Sheen todavía: sus nueve filas permanecen en `revision_editorial=por_revisar`.
+- Orden del catálogo confirmado: 68 novenas en `data/catalog/santos.json` y 9 en `data/catalog/beatos.json`. Por tanto, **Beato Fulton J. Sheen es la novena 77**, archivo `data/beato-fulton-j-sheen.json`, y sigue pendiente de aprobación global.
+- La categoría siguiente después de beatos es `data/catalog/maria.json`; su primer elemento es Nuestra Señora de Guadalupe, que corresponde a la novena 78.
+- El JSON de Guadalupe y el de Fulton permanecen sin integración de las lecturas auditadas. Derechos pendientes de revisión global. El PR #246 permanece abierto como Draft y sin fusionar.
+- **Siguiente paso:** presentar la propuesta de Fulton Sheen (77) para aprobación global. No iniciar la novena 78 hasta que la novena 77 sea aprobada.
