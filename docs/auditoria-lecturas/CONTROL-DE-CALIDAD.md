@@ -11,7 +11,7 @@ Una jornada solo puede quedar aprobada cuando se cumplen todos los puntos:
 - [ ] Si reemplaza una cita bíblica anterior, texto, referencia y metadatos actualizados en matriz y JSON; no se cambió solo la etiqueta de traducción.
 - [ ] Procedencia legible preparada para mostrarse debajo de la frase.
 - [ ] Contexto de la cita revisado para evitar interpretaciones engañosas.
-- [ ] Derechos/licencia evaluados; atribución no confundida con permiso.
+- [ ] Estado de derechos y datos disponibles registrados por separado; la resolución jurídica no bloquea la aprobación editorial y se completará en la revisión transversal antes de fusionar a `main`.
 - [ ] Relevancia específica para la novena y el día explicada.
 - [ ] Reflexión original, pastoralmente prudente y no redundante.
 - [ ] Pregunta de oración concreta y coherente con el tema.
@@ -30,7 +30,7 @@ En cada cierre de sesión registrar cantidades y porcentajes verificables, con d
 - Novena actual: jornadas aprobadas / 9.
 - Preparación estructural: jornadas con tema, título e intención cotejados con JSON / 1.071, reportada por separado.
 
-No contar una fuente candidata, un borrador, una cita sin derechos resueltos ni una fila estructural como jornada aprobada. Calcular desde la matriz real y expresar porcentaje a dos decimales. Mostrar también lo que falta. El indicador principal del proyecto es la auditoría editorial aprobada, no la preparación estructural.
+No contar una fuente candidata, un borrador ni una fila estructural como jornada aprobada. Una cita con derechos aún no resueltos sí puede recibir aprobación editorial, siempre que su contenido y fuente estén documentalmente verificados; la revisión jurídica se reporta aparte y debe resolverse antes de integrar/publicar. Calcular desde la matriz real y expresar porcentaje a dos decimales. Mostrar también lo que falta. El indicador principal del proyecto es la auditoría editorial aprobada, no la preparación estructural.
 
 ## Verificación de escritos propios
 
@@ -57,13 +57,13 @@ Antes de aprobar jornadas individuales, revisar la novena completa como unidad:
 - [ ] Las citas no se repiten y cada una ilumina un aspecto distinto; se revisó también el conjunto global de la matriz.
 - [ ] Reflexiones, preguntas y acciones forman un itinerario coherente y no nueve piezas aisladas.
 - [ ] La lectura consecutiva de la novena confirma continuidad, variedad, progresión y un cierre adecuado.
-- [ ] Cada cita, sin excepción, tiene su propia verificación documental y de derechos.
+- [ ] Cada cita, sin excepción, tiene su propia verificación documental. El estado de derechos se registra individualmente, pero su resolución queda para la revisión jurídica transversal previa a la fusión a `main`.
 - [ ] Solo después de la revisión integral se aprueban e integran las nueve jornadas.
 
 El análisis panorámico se realiza una vez por novena y reduce búsquedas repetidas. No sustituye la verificación individual de cada fuente ni permite aprobar en bloque una cita no comprobada.
 
 ## Criterio de cierre
-No declarar auditada una novena hasta que sus nueve jornadas estén aprobadas e integradas. No declarar terminada la matriz hasta completar las 1.071 jornadas.
+No declarar editorialmente cerrada una novena hasta que sus nueve jornadas estén verificadas, completas y aprobadas por el usuario. La integración y la revisión jurídica son compuertas posteriores. No declarar terminada la matriz hasta completar las 1.071 jornadas.
 
 ## Regla obligatoria para citas bíblicas
 
