@@ -1138,3 +1138,14 @@ Copiar y pegar el siguiente texto sin modificar:
 - Avance editorial aprobado actualizado: 58/119 novenas (522/1.071 jornadas = 48,74 %). Se cuentan tanto `aprobada_por_usuario` como `aprobada` en la matriz. Preparación estructural: 603/1.071 jornadas (56,30 %), indicador separado.
 - PR #246 sigue abierto, Draft y sin fusionar. Head confirmado tras el registro de aprobación del bloque 11: `8ec62fb5d02ceff99e2a8ce0c4d4c0d3bd198589`.
 - El bloque 12 se presenta ahora para aprobación editorial. No integrar las lecturas diarias ni ejecutar E2E/visuales hasta que se apruebe y se resuelva la evaluación de derechos.
+
+
+### Corrección de control editorial — bloque 12 (2026-12-31)
+
+- En una revisión de consistencia posterior al primer guardado se detectó que el campo `action` de las 27 jornadas había quedado con el texto de la pregunta de meditación, en vez de un compromiso práctico diferenciado. No se considera válido el registro anterior de compromisos.
+- Se corrigieron los nueve campos `action` de cada JSON (San Jerónimo, San John Henry Newman y San Juan María Vianney) y se sincronizó `observaciones` en las 27 filas de matriz con el compromiso correcto.
+- Validación posterior: 27/27 temas, títulos e intenciones de JSON coinciden con matriz; 27/27 compromisos están presentes, son distintos de sus preguntas y coinciden exactamente entre JSON y matriz; los tres JSON mantienen nueve jornadas.
+- Recuento actualizado: 1.071 filas de matriz, 29 columnas, 631 fuentes con 631 IDs únicos, 27/27 URL del bloque con ficha en `fuentes.json`; 27/27 filas completas, 27 verificadas documentalmente, 27 en propuesta editorial, 27 con derechos por evaluar y 27 no integradas.
+- No hay duplicados exactos en referencias, paráfrasis, reflexiones ni preguntas frente al corpus completo. La comprobación léxica previa no detectó alertas; sigue pendiente la lectura semántica humana final.
+- Avance editorial aprobado tras aprobación del bloque 11: 58/119 novenas = 522/1.071 jornadas (48,74 %). Preparación estructural: 603/1.071 (56,30 %). No confundir estos indicadores ni contarlos como derechos resueltos o integración.
+- No se integró el contenido del bloque 12 en la PWA y no se ejecutaron pruebas E2E/visuales. Mantener el bloque en revisión hasta aprobación expresa y evaluación de derechos.
