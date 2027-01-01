@@ -12,7 +12,7 @@ La versión anterior repetía la carta de 1878 a Rev. Alphonse Magnien como fuen
 ### Día 1 — Una vocación sacerdotal al servicio de las familias
 - **Intención:** Por los sacerdotes y por quienes están discerniendo su vocación.
 - **Lectura y reflexión:** La vocación sacerdotal de McGivney se desarrolló en una comunidad parroquial marcada por familias trabajadoras e inmigrantes. Su ministerio buscó acompañarlas pastoralmente y responder a sus necesidades concretas.
-- **Fuente:** Papa Francisco, Carta apostólica en forma de *Motu proprio* que dispone la beatificación de Michael McGivney (2020); contexto biográfico en Knights of Columbus, «Our Founder: Blessed Michael McGivney». [Perfil institucional](https://www.kofc.org/who-we-are/our-founder/).
+- **Fuente:** Papa Francisco, Ángelus del 1-11-2020 (anuncio de la beatificación); contexto biográfico en Knights of Columbus, «Our Founder: Blessed Michael McGivney». [Ángelus](https://press.vatican.va/content/francesco/es/angelus/2020/documents/papa-francesco_angelus_20201101.html); [perfil institucional](https://www.kofc.org/who-we-are/our-founder/).
 - **Para meditar:** ¿Cómo puedo poner mis capacidades al servicio de la comunidad?
 - **Compromiso:** Cumple una responsabilidad concreta con espíritu de servicio.
 - **Oración:** Beato Michael, ayúdanos a responder a Dios con generosidad y fidelidad. Amén.
@@ -28,7 +28,7 @@ La versión anterior repetía la carta de 1878 a Rev. Alphonse Magnien como fuen
 ### Día 3 — La caridad concreta: La fe que se convierte en ayuda
 - **Intención:** Por las personas que viven pobreza, necesidad o exclusión.
 - **Lectura y reflexión:** La caridad cristiana reconoce necesidades reales y responde con respeto. La Santa Sede destacó en McGivney el celo por el Evangelio y la preocupación generosa por sus hermanos y hermanas.
-- **Fuente:** Papa Francisco, Carta apostólica de beatificación de Michael McGivney (31-10-2020), fórmula oficial de beatificación; [perfil y cita institucional](https://www.kofc.org/who-we-are/our-founder/).
+- **Fuente:** Papa Francisco, Ángelus del 1-11-2020 (proclamación del beato); [perfil institucional](https://www.kofc.org/who-we-are/our-founder/).
 - **Para meditar:** ¿Qué necesidad cercana puedo atender de forma concreta y respetuosa?
 - **Compromiso:** Ofrece ayuda práctica sin humillar ni esperar recompensa.
 - **Oración:** Beato Michael, abre nuestros ojos ante las necesidades de los demás. Amén.
@@ -52,7 +52,7 @@ La versión anterior repetía la carta de 1878 a Rev. Alphonse Magnien como fuen
 ### Día 6 — Evangelización y servicio: Anunciar el Evangelio con obras
 - **Intención:** Por quienes anuncian el Evangelio mediante la palabra, el servicio y el testimonio.
 - **Lectura y reflexión:** El anuncio de Cristo adquiere credibilidad cuando se expresa en el servicio. La beatificación de McGivney destacó conjuntamente la proclamación del Evangelio y la solidaridad fraterna.
-- **Fuente:** Papa Francisco, Carta apostólica de beatificación (2020); Knights of Columbus, transcripción y referencia del documento pontificio. Paráfrasis original; no se atribuye al beato la formulación del Papa.
+- **Fuente:** Papa Francisco, Ángelus del 1-11-2020 (evangelización y ayuda mutua); Knights of Columbus, «Our Founder». Paráfrasis original; no se atribuye al beato la formulación del Papa.
 - **Para meditar:** ¿Qué obra concreta puede hacer más coherente mi testimonio cristiano?
 - **Compromiso:** Realiza una acción de servicio que acompañe tus palabras.
 - **Oración:** Beato Michael, ayúdanos a anunciar a Jesús con obras de amor. Amén.
@@ -76,7 +76,7 @@ La versión anterior repetía la carta de 1878 a Rev. Alphonse Magnien como fuen
 ### Día 9 — Caridad y esperanza: Hacer del amor una forma de vida
 - **Intención:** Por todas las intenciones presentadas y por quienes necesitan experimentar el apoyo de una comunidad.
 - **Lectura y reflexión:** El reconocimiento eclesial de McGivney invita a mantener unidas la fe, la caridad y la solidaridad. Su legado institucional continuó después de su muerte, pero el centro de la novena es Cristo y el servicio al prójimo.
-- **Fuente:** Papa Francisco, Carta apostólica de beatificación (2020); Knights of Columbus, «Our Founder», fechas de beatificación (31-10-2020) y continuidad de la obra. No se presenta la fuente institucional como escrito del beato.
+- **Fuente:** Papa Francisco, Ángelus del 1-11-2020 (beatificación y caridad); Knights of Columbus, «Our Founder». No se presenta la fuente institucional como escrito del beato.
 - **Para meditar:** ¿Qué compromiso de caridad puedo mantener después de esta novena?
 - **Compromiso:** Elige una práctica estable de servicio y fija cuándo la realizarás.
 - **Oración:** Beato Michael, ayúdanos a convertir nuestra fe en caridad concreta. Amén.
