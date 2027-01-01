@@ -1,8 +1,8 @@
 # Propuesta editorial integral — Nuestra Señora del Carmen (novena 79)
 
-**Estado:** propuesta integral en revisión; no aprobada todavía.  
+**Estado:** aprobada globalmente por el usuario el 2027-01-01.  
 **JSON de aplicación:** sin modificar.  
-**Matriz:** nueve filas como `propuesta_en_revision`; ninguna cuenta como aprobada.  
+**Matriz:** nueve filas como `aprobada_por_usuario`; 9/9 jornadas se suman al avance editorial aprobado.  
 **Integración PWA:** `no_integrada` en las nueve jornadas.  
 **Derechos:** `cita_por_evaluar` en las nueve jornadas; revisión jurídica transversal pendiente.
 
@@ -382,7 +382,7 @@ Los documentos pontificios contemporáneos, la publicación de la CEC, la traduc
 
 ## 9. Estado y decisión solicitada
 
-Esta es una **propuesta editorial integral pendiente de aprobación del usuario**. La matriz registra las nueve jornadas como `propuesta_en_revision`, con verificación documental y derechos separados. El JSON permanece intacto. La aprobación debe ser global para las nueve jornadas. La revisión jurídica transversal seguirá pendiente y será obligatoria antes de integrar en la PWA o fusionar el PR #246.
+Esta propuesta editorial integral fue **aprobada globalmente por el usuario el 2027-01-01**. Las nueve jornadas quedaron registradas en la matriz como `aprobada_por_usuario`; la verificación documental permanece separada de la revisión jurídica. El JSON permanece intacto y las nueve jornadas continúan `no_integrada`. Los derechos siguen `cita_por_evaluar`; la revisión jurídica transversal es obligatoria antes de integrar en la PWA o fusionar el PR #246.
 
 
 ## 10. Correcciones de la revisión semántica complementaria — 2027-01-01
@@ -392,3 +392,8 @@ Esta es una **propuesta editorial integral pendiente de aprobación del usuario*
 - Día 9: se propuso una intención propia para evitar la coincidencia literal de la intención vigente con Guadalupe 78 d9; la pregunta se reformuló frente a Santa Marta 50 d9 y San Patricio 59 d9.
 - Días 1–3 y 7: se diferenciaron preguntas e intenciones propuestas frente a las coincidencias léxicas señaladas en la matriz; la pregunta del día 7 se afinó también frente a Santa Teresita de Lisieux 23 d8. Las intenciones originales de `days[].intention` se mantienen intactas en la matriz y en el JSON.
 - Estado: las nueve jornadas siguen en `propuesta_en_revision`; no se ha aprobado ni integrado contenido.
+
+
+## 11. Aprobación global del usuario — 2027-01-01
+
+El usuario aprobó globalmente las nueve jornadas de Nuestra Señora del Carmen. Se registró `revision_editorial=aprobada_por_usuario` en las nueve filas de la matriz maestra. Esta aprobación es exclusivamente editorial: no autoriza cambios en JSON, integración de contenido, publicación ni fusión del PR #246. Los nueve registros conservan `estado_derechos=cita_por_evaluar` e `integracion_app=no_integrada`. La revisión jurídica transversal y la resolución de la incidencia técnica del renderizador permanecen pendientes.
