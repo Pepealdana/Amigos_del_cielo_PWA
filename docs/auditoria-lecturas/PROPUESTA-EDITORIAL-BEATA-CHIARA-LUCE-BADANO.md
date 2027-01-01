@@ -64,7 +64,7 @@ Paráfrasis editorial original: en una carta a Chiara Lubich, la joven Chiara ex
 Chiara Luce Badano, *Carta a Chiara Lubich, citada en la biografía institucional del Movimiento de los Focolares*. Carta de 1981, pasaje sobre el descubrimiento del Evangelio, reproducido en la biografía del 14 de octubre de 2014, línea 17.  
 [Consultar fuente](https://www.focolare.org/conosur/print.php?print=111427)
 
-**Edición o traducción:** Transcripción congregacional que remite a Otto Pfülf S.J., edición citada, p. 90; texto propio de Clara en paráfrasis, edición y derechos por verificar.
+**Edición o traducción:** Carta de Chiara Luce Badano de 1981, conocida aquí mediante la transcripción reproducida por el Movimiento de los Focolares en su biografía institucional del 14 de octubre de 2014. La edición original y los derechos de la carta deben cotejarse con el volumen *Nel mio stare il vostro andare. Vita e pensieri di Chiara «Luce» Badano* (Città Nuova/San Paolo, 2019); no se asigna página porque no se ha consultado directamente esa edición.
 
 **Contexto y pertinencia:** La biografía del Movimiento de los Focolares reproduce un fragmento de una carta de 1981. Se usa la idea en paráfrasis y se identifica a Chiara como autora, no al biógrafo.
 
