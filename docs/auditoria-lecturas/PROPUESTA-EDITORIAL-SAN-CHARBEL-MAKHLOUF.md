@@ -53,7 +53,7 @@ La vocación maronita de Chárbel une silencio, liturgia, trabajo, pobreza, vida
 
 ### Día 6 — Sufrimiento: Atravesar la prueba con esperanza
 **Lectura y reflexión:** La comunidad está llamada a acompañar las cargas de los demás; la oración no reemplaza la atención médica ni obliga a ocultar el dolor.  
-**Fuente:** Gálatas 6,1–5; *El libro del Pueblo de Dios* (1990), paráfrasis original.  
+**Fuente:** Romanos 12,15–18; *El libro del Pueblo de Dios* (1990), paráfrasis original. [Texto bíblico](https://www.vatican.va/archive/ESL0506/_PXV.HTM).  
 **Para meditar:** ¿Cómo puedo acompañar a una persona enferma sin juzgar su manera de vivir la prueba?  
 **Intención:** Por los enfermos, sus familias, cuidadores y profesionales de la salud.  
 **Compromiso:** Ofrece compañía o ayuda práctica a una persona enferma o cuidadora.  
