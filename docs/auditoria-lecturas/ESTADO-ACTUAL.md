@@ -2016,3 +2016,11 @@ No modificar JSON ni `fuentes.json`; no integrar contenido en la PWA; no fusiona
 - Pendiente: aprobación editorial global del usuario. Derechos por evaluar; integración no autorizada. No modificar JSON ni `fuentes.json`; no fusionar PR #246.
 - Avance editorial global sin cambio por esta propuesta: **83/119 novenas aprobadas; 747/1.071 jornadas (69,75 %)**. Quedan 36 novenas y 324 jornadas pendientes de aprobación.
 - PR #246 permanece abierto como Draft, no fusionado.
+
+
+### Ajuste final del control transversal de Coromoto (84) — 2027-01-01
+
+- Se afinó la pregunta de la jornada 9 para reducir similitud léxica con otra jornada de la matriz. Nueva formulación: «¿Qué decisión sencilla puedo sostener cada semana para vivir con más compasión y gratitud?».
+- Commit de matriz: `b6a6400dca0bb2875b7bc97c801faffe9151822b`; commit de propuesta: `6c2e6194bd66b6f207c40a8780d37b6593a7c728`.
+- Máximos Jaccard recalculados contra las otras 1.062 jornadas: reflexión 0.306 (d3, 53 san-luis-gonzaga d8); pregunta 0.500 (d3, 83 virgen-de-chiquinquira d3); paráfrasis 0.375 (d9, 51 santa-teresa-de-calcuta d8).
+- La intención vigente d8 conserva coincidencia literal con Chiquinquirá 83 d8; se mantiene por fidelidad al JSON y se presenta alternativa en propuesta, pendiente de aprobación. Las alternativas d3 y d8 no se integran.
