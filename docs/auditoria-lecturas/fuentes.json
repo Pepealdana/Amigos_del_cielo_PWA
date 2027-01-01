@@ -718,11 +718,11 @@
       "organization": "Libreria Editrice Vaticana",
       "url": "https://press.vatican.va/archive/ESL0506/_PYY.HTM",
       "type": "biblical-primary-source",
-      "location": "Gal 6,7-10",
+      "location": "Gálatas 6,1-10; ayuda mutua, llevar las cargas y perseverar en el bien",
       "accessed": "2026-12-31",
       "rights_status": "cita_por_evaluar",
       "copyright_notice": "El archivo electrónico de Vatican.va identifica Copyright © Libreria Editrice Vaticana. La consulta y el uso de paráfrasis no conceden por sí mismos permiso de reproducción; confirmar las condiciones aplicables antes de cualquier cita literal.",
-      "note": "Capítulo consultado como fuente de las paráfrasis editoriales originales del bloque 7. No se reproduce literalmente la traducción. Los derechos de la edición/traducción siguen pendientes de evaluación."
+      "note": "La paráfrasis de esta novena se apoya en el contexto completo del capítulo, no solo en un versículo aislado."
     },
     {
       "id": "b7-lpd-jn11",
@@ -770,11 +770,11 @@
       "organization": "Libreria Editrice Vaticana",
       "url": "https://www.vatican.va/archive/ESL0506/_PVS.HTM",
       "type": "biblical-primary-source",
-      "location": "Lc 10,38-42",
+      "location": "Lucas 10,25-37; parábola del samaritano",
       "accessed": "2026-12-31",
       "rights_status": "cita_por_evaluar",
       "copyright_notice": "El archivo electrónico de Vatican.va identifica Copyright © Libreria Editrice Vaticana. La consulta y el uso de paráfrasis no conceden por sí mismos permiso de reproducción; confirmar las condiciones aplicables antes de cualquier cita literal.",
-      "note": "Capítulo consultado como fuente de las paráfrasis editoriales originales del bloque 7. No se reproduce literalmente la traducción. Los derechos de la edición/traducción siguen pendientes de evaluación."
+      "note": "Se amplía la referencia para abarcar la parábola completa utilizada en la novena."
     },
     {
       "id": "b7-lpd-lc11",
@@ -822,11 +822,11 @@
       "organization": "Libreria Editrice Vaticana",
       "url": "https://www.vatican.va/archive/ESL0506/_PUZ.HTM",
       "type": "biblical-primary-source",
-      "location": "Mt 25,31-40",
+      "location": "Mateo 25,31-46; juicio de las naciones y servicio a quienes necesitan ayuda",
       "accessed": "2026-12-31",
       "rights_status": "cita_por_evaluar",
       "copyright_notice": "El archivo electrónico de Vatican.va identifica Copyright © Libreria Editrice Vaticana. La consulta y el uso de paráfrasis no conceden por sí mismos permiso de reproducción; confirmar las condiciones aplicables antes de cualquier cita literal.",
-      "note": "Capítulo consultado como fuente de las paráfrasis editoriales originales del bloque 7. No se reproduce literalmente la traducción. Los derechos de la edición/traducción siguen pendientes de evaluación."
+      "note": "Se amplía la referencia para indicar el contexto completo de la parábola."
     },
     {
       "id": "b7-lpd-rom10",
@@ -874,11 +874,11 @@
       "organization": "Libreria Editrice Vaticana",
       "url": "https://press.vatican.va/archive/ESL0506/_P10D.HTM",
       "type": "biblical-primary-source",
-      "location": "Sant 2,1-5",
+      "location": "Santiago 2,14-18; relación entre fe y obras",
       "accessed": "2026-12-31",
       "rights_status": "cita_por_evaluar",
       "copyright_notice": "El archivo electrónico de Vatican.va identifica Copyright © Libreria Editrice Vaticana. La consulta y el uso de paráfrasis no conceden por sí mismos permiso de reproducción; confirmar las condiciones aplicables antes de cualquier cita literal.",
-      "note": "Capítulo consultado como fuente de las paráfrasis editoriales originales del bloque 7. No se reproduce literalmente la traducción. Los derechos de la edición/traducción siguen pendientes de evaluación."
+      "note": "La localización se amplía para corresponder al pasaje usado en la novena."
     },
     {
       "id": "b7-marta-decreto-calendario-2021",
@@ -4451,10 +4451,10 @@
       "organization": "Libreria Editrice Vaticana; derechos del texto bíblico también identificados a Fundación Palabra de Vida y Editorial Verbo Divino en ediciones impresas",
       "url": "https://press.vatican.va/archive/ESL0506/_PS0.HTM",
       "type": "biblical-catholic-translation-chapter",
-      "location": "2 Macabeos 12",
+      "location": "2 Macabeos 12,38-46; relato de la oración y ofrenda por los difuntos (capítulo 12)",
       "accessed": "2026-12-31",
       "rights_status": "cita_por_evaluar",
-      "note": "Capítulo consultado para verificar la referencia y redactar una paráfrasis editorial original; no se copia literalmente la traducción. La consulta pública no concede permiso de reproducción."
+      "note": "La edición católica incluye este pasaje; se utiliza como paráfrasis y no como prueba aislada sin contexto."
     },
     {
       "id": "lpd-juan-lc14",
@@ -6029,10 +6029,10 @@
       "organization": "Libreria Editrice Vaticana",
       "url": "https://www.vatican.va/archive/ESL0506/_PWT.HTM",
       "type": "biblical-primary-source",
-      "location": "Hechos de los Apóstoles 2,42-47",
+      "location": "Hechos de los Apóstoles 2,42-47; vida de la primera comunidad cristiana",
       "accessed": "2026-12-31",
       "rights_status": "cita_por_evaluar",
-      "note": "Vida de la primera comunidad: enseñanza, comunión, fracción del pan, oración y bienes compartidos."
+      "note": "Fuente bíblica de referencia; en este bloque se utiliza para el tema de vida comunitaria."
     },
     {
       "id": "vatican-bible-amos-5-expedito",
@@ -8202,11 +8202,11 @@
       "organization": "Hermanas del Niño Jesús Pobre",
       "url": "https://www.pijcolombia.org/conoc",
       "type": "foundress-conference-transcription",
-      "location": "Conferencia del 29 de enero de 1854, citada en la sección Nuestra historia",
+      "location": "Conferencia del 29 de enero de 1854; transcripción congregacional en «¿Quiénes somos?», párrafos sobre oración interior, acogida y unión de vida contemplativa y activa (página web, líneas 84-86)",
       "accessed": "2026-12-31",
       "rights_status": "cita_por_evaluar",
       "copyright_notice": "Transcripción congregacional; identificar edición impresa, traductor y derechos.",
-      "note": "Fuente primaria transmitida por la congregación; priorizar paráfrasis hasta cotejar el original y la edición."
+      "note": "La transcripción permite localizar el pasaje y la fecha, pero no sustituye la identificación de la edición impresa, traducción ni derechos de reproducción."
     },
     {
       "id": "pij-clara-fey-manete-in-me",
@@ -8215,11 +8215,11 @@
       "organization": "Hermanas del Niño Jesús Pobre",
       "url": "https://www.pijcolombia.org/manete-in-me",
       "type": "institutional-spirituality-resource",
-      "location": "Secciones La práctica y su aplicación a la vida cotidiana",
+      "location": "Página institucional «Manete in me»: La Práctica, su transmisión por meditaciones, conferencias y cartas (líneas 80-81), ejercicios cotidianos (líneas 86-101)",
       "accessed": "2026-12-31",
       "rights_status": "cita_por_evaluar",
       "copyright_notice": "Contenido institucional web; derechos y edición de las fuentes primarias por identificar.",
-      "note": "Explica que Clara transmitió su práctica espiritual mediante meditaciones, conferencias y cartas; no atribuirle como frase original el texto bíblico Manete in me."
+      "note": "La congregación afirma que Clara no escribió un tratado sobre La Práctica; el sitio resume su enseñanza y sus fuentes. No atribuirle la frase bíblica Manete in me como creación propia."
     },
     {
       "id": "pij-clara-fey-eucaristia",
@@ -8228,11 +8228,11 @@
       "organization": "Hermanas del Niño Jesús Pobre",
       "url": "https://www.pijcolombia.org/eucaristia",
       "type": "foundress-letter-transcription",
-      "location": "Carta al confesor, 5 de diciembre de 1850, pasaje sobre la comunión",
+      "location": "Carta de Clara Fey al confesor, 5 de diciembre de 1850, pasaje sobre la comunión, citado en Otto Pfülf S.J., La Madre Clara Fey del Niño Jesús Pobre y su fundación (1815–1894), p. 90; conferencia a sus hermanas del 8 de septiembre de 1850, párrafos finales",
       "accessed": "2026-12-31",
       "rights_status": "cita_por_evaluar",
       "copyright_notice": "La página cita una edición biográfica impresa; edición, traductor y derechos pendientes.",
-      "note": "Fuente para paráfrasis sobre espiritualidad eucarística; no reproducir literalmente hasta localizar la edición citada."
+      "note": "La web congregacional ofrece una transcripción/cita y referencia bibliográfica, pero se requiere identificar edición, traductor y derechos antes de reproducir fragmentos."
     },
     {
       "id": "chiara-badano-foundation-book-2019",
@@ -8241,11 +8241,11 @@
       "organization": "Fondazione Chiara Badano; Città Nuova / San Paolo",
       "url": "https://www.chiarabadano.org/es/libros/",
       "type": "verified-writings-collection",
-      "location": "Edición española de 2019; páginas concretas por cotejar",
+      "location": "Nel mio stare il vostro andare. Vita e pensieri di Chiara «Luce» Badano, Fundación Chiara Badano, Città Nuova/San Paolo, 2019; páginas de la edición española no consultadas",
       "accessed": "2026-12-31",
       "rights_status": "cita_por_evaluar",
       "copyright_notice": "Edición comercial contemporánea con derechos reservados; no reproducir citas sin permiso o análisis de excepción.",
-      "note": "La Fundación afirma que los hechos y escritos de este volumen fueron verificados por los padres y testigos; fuente prioritaria para localizar escritos auténticos de Chiara."
+      "note": "La Fundación declara que reunió escritos y pensamientos verificados por sus padres y testigos. Es la fuente primaria prioritaria para futuras citas textuales; no inventar páginas ni atribuciones."
     },
     {
       "id": "focolare-chiara-badano-2014",
@@ -8254,11 +8254,11 @@
       "organization": "Movimiento de los Focolares",
       "url": "https://www.focolare.org/conosur/print.php?print=111427",
       "type": "institutional-biographical-source",
-      "location": "Biografía y carta de 1981 a Chiara Lubich",
+      "location": "Biografía institucional publicada el 14 de octubre de 2014: carta de 1981 a Chiara Lubich (párrafo 4); enfermedad y testimonios de amigos (párrafos siguientes); testimonio sobre los jóvenes (cierre)",
       "accessed": "2026-12-31",
       "rights_status": "cita_por_evaluar",
       "copyright_notice": "Contenido institucional web; condiciones de reproducción por evaluar.",
-      "note": "Fuente de contexto y localizador de una carta juvenil; la carta debe cotejarse en la colección verificada antes de usar texto literal."
+      "note": "La biografía reproduce pasajes de cartas y testimonios. Para citar literalmente, cotejar con el volumen verificado de la Fundación y evaluar derechos."
     },
     {
       "id": "vatican-benedict-angelus-chiara-2010",
@@ -8285,6 +8285,58 @@
       "rights_status": "cita_por_evaluar",
       "copyright_notice": "Texto pontificio; condiciones de reproducción por evaluar.",
       "note": "Fuente de contexto para la recepción eclesial del testimonio de Chiara; no atribuir al beato palabras del pontífice."
+    },
+    {
+      "id": "agustinos-san-nicolas-tolentino",
+      "title": "San Nicolás de Tolentino",
+      "author": "Orden de San Agustín — Agustinos de España",
+      "organization": "Orden de San Agustín",
+      "url": "https://agustinos.es/san-nicolas-de-tolentino/",
+      "type": "official-order-biography",
+      "location": "Sección «San Nicolás de Tolentino», párrafos sobre predicación, confesión, atención a pobres, moribundos y enfermos; también declara que no destacó por escritos o ciencia",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "copyright_notice": "Biografía institucional web; no equivale a licencia de reproducción.",
+      "note": "Fuente oficial de la Orden para su perfil pastoral y para dejar constancia de que no se le atribuyen escritos propios."
+    },
+    {
+      "id": "lpd-lucas-7-nicolas",
+      "title": "El libro del Pueblo de Dios — Lucas 7",
+      "author": "El libro del Pueblo de Dios; Armando J. Levoratti y Alfredo B. Trusso",
+      "organization": "Santa Sede / edición argentina 1990",
+      "url": "https://press.vatican.va/archive/ESL0506/_PVP.HTM",
+      "type": "catholic-bible-chapter",
+      "location": "Lucas 7,11-17; Jesús se compadece de la viuda de Naín",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "copyright_notice": "La consulta pública en Vatican.va no concede permiso para reproducir la traducción.",
+      "note": "Paráfrasis editorial original para la jornada 4 de San Nicolás."
+    },
+    {
+      "id": "lpd-lucas-16-nicolas",
+      "title": "El libro del Pueblo de Dios — Lucas 16",
+      "author": "El libro del Pueblo de Dios; Armando J. Levoratti y Alfredo B. Trusso",
+      "organization": "Santa Sede / edición argentina 1990",
+      "url": "https://press.vatican.va/archive/ESL0506/_PVY.HTM",
+      "type": "catholic-bible-chapter",
+      "location": "Lucas 16,10-13; fidelidad en lo poco y servicio a Dios",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "copyright_notice": "La consulta pública en Vatican.va no concede permiso para reproducir la traducción.",
+      "note": "Paráfrasis editorial original para la jornada 6 de San Nicolás."
+    },
+    {
+      "id": "vatican-bertone-chiara-badano-2010",
+      "title": "Santa Messa di ringraziamento per la beatificazione di Chiara Badano",
+      "author": "Cardenal Tarcisio Bertone",
+      "organization": "Santa Sede",
+      "url": "https://www.vatican.va/roman_curia/secretariat_state/card-bertone/2010/documents/rc_seg-st_20100926_chiara-badano_it.html",
+      "type": "official-church-homily",
+      "location": "Basílica de San Pablo Extramuros, 26 de septiembre de 2010; párrafos 6-30 sobre juventud, formación, comunidad, cartas y enfermedad de Chiara",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "copyright_notice": "Documento oficial de la Santa Sede; disponibilidad pública no equivale a permiso de reproducción.",
+      "note": "Fuente eclesial contemporánea que transmite y localiza testimonios y fragmentos de cartas de Chiara; usar paráfrasis hasta verificar edición y derechos."
     }
   ]
 }
