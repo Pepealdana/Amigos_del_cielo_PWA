@@ -7749,6 +7749,42 @@
       "accessed": "2026-12-31",
       "rights_status": "cita_por_evaluar",
       "note": "Documento pontificio oficial; no es un escrito de Vianney."
+    },
+    {
+      "id": "vianney-sermons-manuscripts-introduction",
+      "title": "The Sermons of the Curé of Ars — Introduction",
+      "author": "François Trochu",
+      "organization": "Wikisource, edición inglesa de 1960",
+      "url": "https://en.wikisource.org/wiki/The_Sermons_of_the_Cur%C3%A9_of_Ars/Introduction",
+      "type": "historical-critical-introduction",
+      "location": "Introducción, historia de los manuscritos de sermones, §§ sobre el corpus conservado y publicación de 1882",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "La introducción informa de manuscritos autógrafos, de un corpus de sermones conservados y de su publicación en cuatro volúmenes en 1882; debe leerse junto con estudios críticos posteriores y no equiparar automáticamente todo catecismo o dicho transmitido con un autógrafo."
+    },
+    {
+      "id": "vianney-sermons-french-tome2",
+      "title": "Sermons du vénérable serviteur de Dieu Jean-Baptiste-Marie Vianney, curé d'Ars, tome 2",
+      "author": "San Juan María Vianney",
+      "organization": "Edición francesa digitalizada, Liberius",
+      "url": "https://www.liberius.net/livres/Sermons_du_venerable_serviteur_de_Dieu_Jean-Baptiste-Marie_Vianney_cure_d_Ars_%28tome_2%29_000000935.pdf#page=71",
+      "type": "primary-sermon-manuscript-edition",
+      "location": "V dimanche après Pâques, sermon sobre la oración; página PDF indicada",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Edición francesa histórica de sermones atribuidos al corpus manuscrito. Se incorpora como contraste del texto inglés traducido; la consulta pública no resuelve por sí sola los derechos del archivo digital."
+    },
+    {
+      "id": "vianney-critical-source-caratge-2003",
+      "title": "Le Curé d'Ars et l'Eucharistie",
+      "author": "Philippe Caratgé",
+      "organization": "Société Jean-Marie Vianney / Annales d'Ars",
+      "url": "https://www.arsnet.org/wp-content/uploads/2023/09/cure_d_ars_eucharistie.pdf",
+      "type": "historical-source-criticism",
+      "location": "Introducción, §§ 1–2 y notas bibliográficas",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Estudio de 2003 que advierte que varias catequesis y partes de homilías fueron anotadas por oyentes y que Monnin resumió algunos manuscritos con retoques. Se usa para mantener cautela de transmisión y atribución."
     }
   ]
 }
