@@ -1,3 +1,17 @@
+### 2026-12-31 — Aprobación de la novena 78 y conciliación del avance global
+
+- El usuario aprobó globalmente la novena 78, Nuestra Señora de Guadalupe. Se registró `revision_editorial=aprobada_por_usuario` en sus nueve jornadas. La propuesta editorial se actualizó para reflejar la aprobación. El JSON `data/virgen-de-guadalupe.json` permanece intacto; la integración PWA no se ha realizado.
+- Se cotejó el inventario completo de la matriz con el catálogo: 1.071 registros de jornada, 119 novenas y nueve jornadas por novena. No faltan filas de día en el inventario; el faltante es de trabajo editorial/aprobación.
+- Recuento reconciliado de la matriz vigente: 68 novenas completamente aprobadas (612/1.071 jornadas; 57,14 %). Se consideran aprobados los estados `aprobada` y `aprobada_por_usuario`; se normalizaron a `aprobada_por_usuario` los 18 registros de las novenas 72 y 73, que estaban guardados con la variante fechada `aprobada_por_usuario_2026-12-31`. Las propuestas documentales de ambas novenas también se actualizaron para eliminar el estado obsoleto «pendiente de aprobación».
+- Novenas con propuestas completas o sustancialmente documentadas, pero todavía pendientes de aprobación: 47 Santa Bernardita Soubirous; 48 Santa Clara de Asís; 49 San Chárbel Makhlouf; 56 Santa Bárbara; 57 San Roque; 58 San Pancracio; 68 San Nicolás de Tolentino; 69 Beata Clara Fey; 70 Beata Chiara Luce Badano; 71 Beato Michael McGivney. Sus nueve filas existen; el estado editorial es `propuesta_en_revision`. No reiniciar estas auditorías: recuperar, validar la integridad de sus propuestas y presentarlas al usuario para aprobación.
+- Novenas sin auditoría editorial iniciada en la matriz: 79–119 (41 novenas, 369 jornadas). Las nueve filas de identificación existen, pero los campos editoriales están vacíos. La siguiente en el orden del catálogo es 79, Nuestra Señora del Carmen (`data/virgen-del-carmen.json`).
+- Las 68 aprobadas son las posiciones 1–46, 50–55, 59–67 y 72–78. Las 51 pendientes son 47–49, 56–58, 68–71 y 79–119. No hay que interpretar la posición ordinal del catálogo como cantidad de novenas aprobadas.
+- Discrepancia de informes: las cifras 52/119 y 59/119 de entradas anteriores son fotografías antiguas y no describen el estado de la matriz vigente. También había una diferencia de nomenclatura en las aprobaciones 72 y 73; se normalizó. Este registro y la matriz actual prevalecen sobre los porcentajes históricos del chat.
+- Estados separados: aprobación editorial no significa derechos resueltos ni integración en la PWA. Los derechos siguen pendientes de revisión transversal y las novenas aprobadas 72–78 continúan `no_integrada`, salvo cambios documentados por separado.
+- Próximo paso operativo: comenzar el diagnóstico integral de la novena 79 según el método por novena completa de las Instrucciones Maestras. No alterar el JSON hasta completar la auditoría, obtener aprobación y contar con autorización expresa para integrar.
+
+---
+
 ### 2026-12-31 — Aprobación de la novena 77 y preparación de la novena 78
 
 - El usuario aprobó globalmente la propuesta editorial de la novena 77, Beato Fulton J. Sheen. La matriz confirma sus nueve jornadas (1–9) con `revision_editorial=aprobada_por_usuario`. La propuesta documental también quedó actualizada para reflejar esa aprobación.
