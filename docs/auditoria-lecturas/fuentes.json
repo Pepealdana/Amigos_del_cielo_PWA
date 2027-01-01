@@ -8157,6 +8157,30 @@
       "accessed": "2026-12-31",
       "rights_status": "cita_por_evaluar",
       "note": "Sermón sobre oración comunitaria por buenos pastores, transmitido por edición histórica. Se utiliza paráfrasis editorial original, no cita literal; derechos de la edición/transcripción digital por evaluar."
+    },
+    {
+      "id": "vatican-audience-vianney-2009",
+      "title": "Audiencia general del 5 de agosto de 2009: San Juan María Vianney, cura de Ars",
+      "author": "Benedicto XVI",
+      "organization": "Santa Sede — Vatican.va",
+      "url": "https://www.vatican.va/content/benedict-xvi/es/audiences/2009/documents/hf_ben-xvi_aud_20090805.html",
+      "location": "Pasaje sobre dificultades de formación y ordenación sacerdotal",
+      "type": "official-papal-catechesis",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Fuente eclesial oficial que documenta el deseo de Vianney de ser sacerdote, los obstáculos que encontró y la ayuda de sacerdotes prudentes. Se utiliza paráfrasis original, no cita literal."
+    },
+    {
+      "id": "newman-vatican-doctor-2025",
+      "title": "San John Henry Newman proclamado Doctor de la Iglesia e inscrito en el Calendario Romano General",
+      "author": "Dicasterio para el Culto Divino y la Disciplina de los Sacramentos",
+      "organization": "Santa Sede — Vatican.va",
+      "url": "https://www.vatican.va/content/romancuria/es/dicasteri/dicastero-culto-divino-e-disciplina-sacramenti/documenti/20260203-commento-decreto-iscrizione-newman.html",
+      "location": "Comentario del prefecto, 3 de febrero de 2026; proclamación del 1 de noviembre de 2025 y memoria el 9 de octubre",
+      "type": "official-vatican-liturgical-record",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Confirma la proclamación de Newman como Doctor de la Iglesia por León XIV el 1 de noviembre de 2025 y su inscripción en el Calendario Romano General con memoria facultativa el 9 de octubre."
     }
   ]
 }
