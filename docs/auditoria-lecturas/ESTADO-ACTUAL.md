@@ -2148,3 +2148,8 @@ El usuario aprobó globalmente las nueve jornadas. Las nueve filas se actualizar
 - Historia cotejada con Ángelus de san Juan Pablo II (12-07-1992) y discurso del papa Francisco en el santuario (08-07-2015). La fecha de coronación de 1931 queda pendiente de fuente primaria específica.
 - Avance editorial: 86/119 novenas aprobadas; 774/1.071 jornadas (72.27 %). Esta propuesta no cuenta como aprobada.
 - PR #246 sigue abierto como Draft; no fusionar. JSON sin modificaciones.
+
+
+### Ajustes de similitud transversal — El Quinche (87)
+
+Se afinó la paráfrasis del día 3 y la reflexión/pregunta del día 9 tras revisar las alertas Jaccard. Máximos finales: reflexión 0.296 (d9); pregunta 0.538 (d3); paráfrasis 0.400 (d2); intención vigente 0.500 (d2). La intención diaria es texto del JSON y se conserva. Commit matriz `ee61db3859475d00d9e27b26875c36935cac2456`; propuesta `ff3ee04295abcba3bb40c8bf9f3a716d577de7e8`.
