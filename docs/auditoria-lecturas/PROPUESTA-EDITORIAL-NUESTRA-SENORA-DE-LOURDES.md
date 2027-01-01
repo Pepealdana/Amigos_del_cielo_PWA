@@ -1,7 +1,7 @@
 # Propuesta editorial integral — Nuestra Señora de Lourdes (novena 81)
 
 **Fecha de auditoría:** 2027-01-01  
-**Estado:** propuesta editorial en revisión; pendiente de aprobación global del usuario.  
+**Estado:** aprobada globalmente por el usuario el 2027-01-01. Aprobación editorial; no constituye autorización jurídica ni de integración.  
 **Repositorio:** `Pepealdana/Amigos_del_cielo_PWA`  
 **Rama:** `audit/lecturas-diarias-matriz-base`  
 **JSON vigente:** `data/virgen-de-lourdes.json`, SHA `fbc79d3479f39a43bb71ed3255f00ed6cb0cbb8f`; sin cambios.  
@@ -359,3 +359,8 @@ Esta es una **propuesta editorial integral pendiente de aprobación global del u
 
 No modificar `data/virgen-de-lourdes.json`, no integrar contenido en la PWA y no fusionar el PR #246. La revisión jurídica transversal continúa siendo obligatoria antes de integrar o publicar. También debe resolverse, con autorización y pruebas, la incidencia general del renderizador que consulta `dia.intention?.text` mientras los JSON guardan `days[n].intention` como texto simple.
 
+
+
+## 10. Registro de aprobación editorial
+
+El usuario aprobó globalmente las nueve jornadas el 2027-01-01. Las nueve filas de `matriz-lecturas.csv` se actualizaron a `revision_editorial=aprobada_por_usuario` en el commit `69f8b15b62f0b0ca75cb15b3dc8b127fee76880b`. Se mantienen sin cambios `verificacion_documental=verificada`, `estado_derechos=cita_por_evaluar` e `integracion_app=no_integrada`. No se modificó el JSON de aplicación. La revisión jurídica transversal continúa pendiente y bloquea cualquier integración o fusión.
