@@ -17,7 +17,7 @@ Las intenciones diarias vigentes ya mantienen una relación general con sus resp
 - **Día 1:** 1 Reyes 18,36-39 se relaciona con Elías en el Monte Carmelo, pero el aprendizaje actual deriva hacia el silencio contemplativo sin explicar el vínculo. Se centra la lectura editorial en oración y contemplación. La lectura bíblica 1 Reyes 18,36-39 se conserva: el episodio transcurre en el monte Carmelo y presenta la oración de Elías. Se cotejó en *El libro del Pueblo de Dios* (traducción argentina, 1990). No se sustituye por 1 Reyes 19, que corresponde al Horeb.
 - **Día 2:** Lucas 2,19 es pertinente a María como mujer que escucha y medita; se refuerza el vínculo entre escucha, memoria y discernimiento.
 - **Día 3:** Lucas 1,38 es pertinente. Se conserva la respuesta de María, destacando libertad, discernimiento y disponibilidad.
-- **Día 4:** Juan 2,1-11 es pertinente. Se refuerza que María dirige a los servidores hacia Jesús y que la devoción mariana no sustituye la centralidad de Cristo.
+- **Día 4:** se conserva Juan 2,1-11 como lectura bíblica vigente del JSON. Para la lectura editorial se sustituye la paráfrasis de Juan 2,5 por el Ángelus de san Juan Pablo II del 11-10-1987, n. 2, que presenta a María mostrando la senda que conduce a Cristo y evita repetir el pasaje ya trabajado en otra novena.
 - **Día 5:** la intención diaria por conductores, transportadores, viajeros, marineros y pescadores corresponde a esta jornada. Se usa una fuente de la Conferencia Episcopal de Colombia que documenta celebraciones en carreteras, mares y ríos. No se promete inmunidad ante accidentes: la oración debe ir unida a prudencia y responsabilidad.
 - **Día 6:** el contenido sobre el escapulario se mantiene aquí y se explica como signo de pertenencia, oración y compromiso cristiano, nunca como amuleto ni garantía automática.
 - **Día 7:** la intención diaria por enfermos y personas que sufren corresponde a esta jornada; el aprendizaje se centra en presencia, escucha y compasión.
@@ -30,15 +30,15 @@ La columna «Intención diaria vigente» transcribe `days[].intention`, que es e
 
 | Día | Intención diaria vigente (`days[].intention`) | Intención diaria propuesta |
 |---:|---|---|
-| 1 | Por quienes necesitan recuperar una vida de oración y por quienes buscan a Dios. | Por quienes buscan a Dios y necesitan recuperar la esperanza y una vida de oración. |
-| 2 | Por quienes necesitan discernir decisiones y aprender a escuchar antes de actuar. | Por quienes necesitan discernir decisiones, aprender a escuchar antes de actuar y acompañar con prudencia a sus familias. |
-| 3 | Por quienes buscan discernir su vocación, trabajo, familia o servicio. | Por quienes buscan discernir su vocación, su trabajo, su vida familiar o una forma concreta de servicio. |
-| 4 | Por quienes desean renovar su vida cristiana y por nuestras familias. | Por nuestras familias y por quienes desean renovar su vida cristiana, para que encuentren en Jesús su guía. |
+| 1 | Por quienes necesitan recuperar una vida de oración y por quienes buscan a Dios. | Por quienes viven en medio de muchas preocupaciones y necesitan recuperar un espacio de silencio para encontrarse con Dios. |
+| 2 | Por quienes necesitan discernir decisiones y aprender a escuchar antes de actuar. | Por quienes atraviesan cambios o noticias difíciles, para que puedan discernirlos a la luz de la Palabra y con serenidad. |
+| 3 | Por quienes buscan discernir su vocación, trabajo, familia o servicio. | Por quienes temen responder a una llamada de servicio o asumir una responsabilidad que exige generosidad. |
+| 4 | Por quienes desean renovar su vida cristiana y por nuestras familias. | Por quienes han perdido el rumbo de su vida o se han alejado de Cristo, para que encuentren acompañamiento y un camino de regreso a la fe. |
 | 5 | Por conductores, transportadores, viajeros, marineros, pescadores y todos quienes trabajan en caminos y ríos. | Por conductores, transportadores, viajeros, marineros, pescadores y quienes atraviesan peligros o incertidumbre, para que cuiden responsablemente la vida. |
 | 6 | Por todos los devotos del Carmen, para que vivan su fe con coherencia y caridad. | Por todos los devotos del Carmen, especialmente quienes reciben o llevan el escapulario, para que vivan su fe con coherencia, oración y caridad. |
-| 7 | Por enfermos, personas en duelo y quienes atraviesan sufrimientos prolongados. | Por los enfermos, las personas en duelo y quienes acompañan a alguien que atraviesa un sufrimiento prolongado. |
-| 8 | Por nuestras parroquias, comunidades, familias y grupos de servicio. | Por nuestras comunidades, para que crezcan en unidad, oración, esperanza y servicio, y para que nadie quede aislado. |
-| 9 | Por todas nuestras intenciones y para que María nos ayude a permanecer cerca de Cristo. | Por las intenciones personales de quienes concluyen esta novena y para que la devoción a María conduzca a una vida más unida a Cristo. |
+| 7 | Por enfermos, personas en duelo y quienes atraviesan sufrimientos prolongados. | Por quienes cuidan a un familiar enfermo durante largo tiempo y por quienes viven un duelo que no han podido compartir. |
+| 8 | Por nuestras parroquias, comunidades, familias y grupos de servicio. | Por las comunidades donde la devoción a Nuestra Señora del Carmen reúne a distintas generaciones, para que sus celebraciones se traduzcan en acogida y participación de todos. |
+| 9 | Por todas nuestras intenciones y para que María nos ayude a permanecer cerca de Cristo. | Por quienes han vivido esta novena con una intención particular, para que encuentren en Cristo la fuerza de perseverar en el bien. |
 
 La propuesta mantiene la distinción entre las intenciones generales de `intentions[]` y las intenciones diarias de `days[].intention`. No se propone reordenar ni sustituir el arreglo raíz como si fuera una lista de intenciones diarias. Los cambios de la tabla son propuestas editoriales para los nueve días; no se han integrado en el JSON.
 
@@ -57,7 +57,7 @@ La devoción a María debe conducir a Jesucristo. En Caná, María orienta a los
 | 1 | 1 Reyes 18,36-39 (lectura bíblica del JSON, LPD 1990) y Benedicto XVI, Ángelus 16-07-2006 (cita editorial) | Elías en el monte Carmelo; oración, contemplación y búsqueda de Dios. |
 | 2 | Lucas 2,19, *El libro del Pueblo de Dios* (1990) | María escucha, conserva y medita. |
 | 3 | Lucas 1,38, *El libro del Pueblo de Dios* (1990) | Respuesta libre y disponibilidad. |
-| 4 | Juan 2,5, *El libro del Pueblo de Dios* (1990) | María conduce a Cristo. |
+| 4 | Juan 2,1-11 (lectura vigente del JSON) y san Juan Pablo II, Ángelus 11-10-1987, n. 2 | María muestra la senda que conduce a Cristo y orienta hacia la voluntad del Hijo. |
 | 5 | Conferencia Episcopal de Colombia, artículo del 22-07-2026 | Devoción colombiana en carreteras, mares y ríos. |
 | 6 | San Juan Pablo II, Mensaje a la Orden del Carmen (2001), n. 5 | Escapulario como compromiso cristiano. |
 | 7 | San Juan Pablo II, Audiencia general (23-04-1997), n. 3 | Maternidad espiritual y acompañamiento. |
@@ -91,11 +91,11 @@ La experiencia del Carmelo recuerda que buscar a Dios requiere abrirle un espaci
 
 **Para meditar**
 
-¿Qué espacio concreto estoy reservando para escuchar a Dios y dejar que su Palabra oriente mi vida?
+¿Qué momento de silencio puedo proteger hoy para presentar a Dios aquello que más me inquieta?
 
 **Intención del día**
 
-Por quienes buscan a Dios y necesitan recuperar la esperanza y una vida de oración.
+Por quienes viven en medio de muchas preocupaciones y necesitan recuperar un espacio de silencio para encontrarse con Dios.
 
 **Compromiso del día**
 
@@ -123,11 +123,11 @@ María no pasa de largo ante lo que sucede: conserva y medita. Escuchar la Palab
 
 **Para meditar**
 
-¿Qué palabra del Evangelio necesito guardar hoy para orientar una decisión concreta?
+¿Qué acontecimiento de mi vida necesito conservar y volver a mirar con calma delante de Dios?
 
 **Intención del día**
 
-Por quienes necesitan discernir decisiones, aprender a escuchar antes de actuar y acompañar con prudencia a sus familias.
+Por quienes atraviesan cambios o noticias difíciles, para que puedan discernirlos a la luz de la Palabra y con serenidad.
 
 **Compromiso del día**
 
@@ -155,11 +155,11 @@ El sí de María no es pasividad ni renuncia a la libertad: es una respuesta con
 
 **Para meditar**
 
-¿Qué paso concreto de bien reconozco y sigo aplazando por temor o inseguridad?
+¿Qué responsabilidad buena he reconocido como parte de mi vocación y qué primer paso puedo asumir hoy?
 
 **Intención del día**
 
-Por quienes buscan discernir su vocación, su trabajo, su vida familiar o una forma concreta de servicio.
+Por quienes temen responder a una llamada de servicio o asumir una responsabilidad que exige generosidad.
 
 **Compromiso del día**
 
@@ -174,30 +174,30 @@ Después de orar y buscar consejo prudente, da un paso concreto hacia una decisi
 
 **Lectura y reflexión del día**
 
-> Paráfrasis editorial original: María orienta a los servidores hacia Jesús y los invita a actuar conforme a su palabra.
+> «La Madre del Señor camina delante de nosotros para mostrarnos la senda que conduce a Cristo y hacérnosla accesible con su constante intercesión»
 
-*Procedencia:* El libro del Pueblo de Dios, Juan 2,5; traducción argentina (1990).  
-*Localizador:* Juan 2,5  
-*Fuente:* https://press.vatican.va/archive/ESL0506/_PW8.HTM  
-*Relevancia:* Juan 2,5 recoge la intervención de María en Caná y su orientación explícita hacia Jesús.
+*Procedencia:* San Juan Pablo II, Ángelus, 11 de octubre de 1987, n. 2.  
+*Localizador:* n. 2, María muestra la senda que conduce a Cristo  
+*Fuente:* https://www.vatican.va/content/john-paul-ii/es/angelus/1987/documents/hf_jp-ii_ang_19871011.html  
+*Relevancia:* El Papa presenta a María como quien muestra la senda hacia Cristo y orienta a los fieles a cumplir la voluntad del Hijo; corresponde directamente al tema y evita repetir la paráfrasis de Juan 2,5 ya utilizada en otra novena.
 
 **Reflexión original**
 
-En Caná, María no se coloca en el centro: orienta a los servidores hacia Jesús. La devoción mariana es auténtica cuando nos dispone a escuchar a Cristo y traducir su palabra en gestos de fe y caridad. Mirar a María debe ayudarnos a seguir mejor a su Hijo.
+María camina delante de la Iglesia y muestra la senda hacia Cristo. Su intercesión no nos dispensa de responder: nos ayuda a reconocer qué exigencias del Evangelio debemos asumir para que la fe se traduzca en justicia, amor y paz. Seguir su ejemplo significa orientar nuestras decisiones hacia el bien concreto de quienes nos rodean.
 
 **Para meditar**
 
-¿Qué enseñanza de Jesús necesito poner hoy en práctica mediante un acto concreto de amor?
+¿Qué exigencia concreta del Evangelio necesito asumir para que mi manera de vivir señale a Cristo?
 
 **Intención del día**
 
-Por nuestras familias y por quienes desean renovar su vida cristiana, para que encuentren en Jesús su guía.
+Por quienes han perdido el rumbo de su vida o se han alejado de Cristo, para que encuentren acompañamiento y un camino de regreso a la fe.
 
 **Compromiso del día**
 
-Pon en práctica una enseñanza de Jesús en una relación familiar o comunitaria.
+Comparte con alguien una palabra del Evangelio y acompáñala con un gesto concreto de servicio.
 
-**Estado documental y jurídico:** verificación documental registrada; derechos `cita_por_evaluar`. Paráfrasis original, no cita literal; derechos de la edición para revisión transversal.
+**Estado documental y jurídico:** verificación documental registrada; derechos `cita_por_evaluar`. Documento pontificio contemporáneo; consulta pública no concede permiso de reproducción.
 
 
 ### Día 5. María acompaña los caminos
@@ -283,11 +283,11 @@ Al pie de la cruz, María permanece en el dolor y recibe una misión materna que
 
 **Para meditar**
 
-¿A quién puedo acompañar con respeto, sin juzgar ni imponer respuestas que no necesita?
+¿Qué presencia concreta puedo ofrecer hoy a alguien que atraviesa una enfermedad o un duelo?
 
 **Intención del día**
 
-Por los enfermos, las personas en duelo y quienes acompañan a alguien que atraviesa un sufrimiento prolongado.
+Por quienes cuidan a un familiar enfermo durante largo tiempo y por quienes viven un duelo que no han podido compartir.
 
 **Compromiso del día**
 
@@ -302,7 +302,7 @@ Escucha y acompaña hoy a una persona enferma, sola o en duelo, respetando sus n
 
 **Lectura y reflexión del día**
 
-> «La oración de la comunidad primitiva expresa y está al servicio de la “comunión” espiritual y, al mismo tiempo, la crea, profundiza y consolida»
+> «expresa y está al servicio de la “comunión” espiritual y, al mismo tiempo, la crea, profundiza y consolida»
 
 *Procedencia:* San Juan Pablo II, Audiencia general, 29-01-1992, n. 5.  
 *Localizador:* n. 5, significado comunitario de la oración  
@@ -315,11 +315,11 @@ La comunidad apostólica se reúne en oración, con María presente. La oración
 
 **Para meditar**
 
-¿Qué puedo aportar para fortalecer la unidad de mi familia, parroquia o comunidad?
+¿Quién está quedando al margen de mi comunidad y qué paso concreto puedo dar para integrarlo?
 
 **Intención del día**
 
-Por nuestras comunidades, para que crezcan en unidad, oración, esperanza y servicio, y para que nadie quede aislado.
+Por las comunidades donde la devoción a Nuestra Señora del Carmen reúne a distintas generaciones, para que sus celebraciones se traduzcan en acogida y participación de todos.
 
 **Compromiso del día**
 
@@ -347,11 +347,11 @@ La Regla carmelitana coloca a Jesucristo en el centro: vivir en su obsequio sign
 
 **Para meditar**
 
-¿Qué hábito de oración y qué gesto de servicio voy a mantener después de terminar esta novena?
+Al terminar la novena, ¿qué práctica concreta de oración, fraternidad o servicio voy a sostener durante las próximas cuatro semanas?
 
 **Intención del día**
 
-Por las intenciones personales de quienes concluyen esta novena y para que la devoción a María conduzca a una vida más unida a Cristo.
+Por quienes han vivido esta novena con una intención particular, para que encuentren en Cristo la fuerza de perseverar en el bien.
 
 **Compromiso del día**
 
@@ -363,7 +363,7 @@ Escribe un compromiso sencillo y medible de oración o servicio y revísalo dent
 
 ## 6. Revisión transversal de repeticiones
 
-Se compararon los localizadores propuestos con la matriz completa vigente. No se encontraron coincidencias exactas para los nuevos localizadores. Se revisaron similitudes léxicas de citas, reflexiones, preguntas e intenciones frente a los registros existentes; no apareció un solapamiento que obligue a descartar la propuesta. La revisión editorial humana de conjunto realizada el 2027-01-01 confirma que las nueve jornadas tienen funciones diferenciadas: oración y búsqueda, escucha, respuesta libre, centralidad de Cristo, prudencia en los caminos, compromiso del escapulario, acompañamiento del sufrimiento, comunión y perseverancia. La relación entre los días 1 y 9 no constituye repetición: el primero abre el itinerario de oración y el último lo orienta a la fidelidad cotidiana. Esta valoración no sustituye la aprobación global del usuario.
+Se compararon localizadores, citas, reflexiones, preguntas e intenciones de las nueve jornadas con la matriz completa de 1.071 registros. La primera pasada detectó proximidades que exigían ajustes: la paráfrasis de Juan 2,5 del día 4 se aproximaba a la jornada 3 de San Juan Pablo II (novena 44); la intención vigente del día 9 coincide literalmente con Nuestra Señora de Guadalupe (novena 78, día 9); la intención vigente del día 8 compartía estructura con San Cayetano (14, día 4) y Santa Cecilia (55, día 7); además, algunas preguntas de los días 1, 2, 3, 7, 8 y 9 tenían formulaciones cercanas a otras novenas. Se resolvieron sustituyendo la fuente editorial del día 4 y reformulando las preguntas e intenciones propuestas de los días 1–4 y 7–9. Las intenciones originales del JSON se conservan en la matriz como dato vigente; las alternativas se presentan separadamente para aprobación. La comparación léxica es orientativa y no sustituye la revisión humana final.
 
 La jornada 8 utiliza una catequesis sobre la comunión eclesial, pero no vuelve a presentar como cita el texto de Hechos 1,14 ya empleado en otra novena. La jornada 9 evita Hebreos 12,1-3; la jornada 6 evita Gálatas 3,27; la jornada 5 no recicla Salmo 121,1-8.
 
@@ -382,4 +382,13 @@ Los documentos pontificios contemporáneos, la publicación de la CEC, la traduc
 
 ## 9. Estado y decisión solicitada
 
-Esta es una **propuesta editorial integral**, no una aprobación ni una integración. La matriz registra las nueve jornadas como `propuesta_en_revision`, con verificación documental y derechos separados. El JSON permanece intacto. La aprobación debe ser global para las nueve jornadas; después se actualizarán las nueve filas a `aprobada_por_usuario` si el usuario la concede. La revisión jurídica transversal seguirá pendiente y será obligatoria antes de integrar en la PWA o fusionar el PR #246.
+Esta es una **propuesta editorial integral pendiente de aprobación del usuario**. La matriz registra las nueve jornadas como `propuesta_en_revision`, con verificación documental y derechos separados. El JSON permanece intacto. La aprobación debe ser global para las nueve jornadas. La revisión jurídica transversal seguirá pendiente y será obligatoria antes de integrar en la PWA o fusionar el PR #246.
+
+
+## 10. Correcciones de la revisión semántica complementaria — 2027-01-01
+
+- Día 4: la fuente editorial se cambió a San Juan Pablo II, Ángelus del 11-10-1987, n. 2. Se conserva Juan 2,1-11 como lectura vigente del JSON; la cita editorial ya no repite la paráfrasis de Juan 2,5 detectada en la novena 44.
+- Día 8: la cita del n. 5 de la audiencia del 29-01-1992 se ajustó a un fragmento continuo y literal. Se reformularon la intención y la pregunta propuestas para evitar proximidad con San Cayetano 14 d4, Santa Cecilia 55 d7 y Santa Carmen Rendiles 43 d8.
+- Día 9: se propuso una intención propia para evitar la coincidencia literal de la intención vigente con Guadalupe 78 d9; la pregunta se reformuló frente a Santa Marta 50 d9 y San Patricio 59 d9.
+- Días 1–3 y 7: se diferenciaron preguntas e intenciones propuestas frente a las coincidencias léxicas señaladas en la matriz. Las intenciones originales de `days[].intention` se mantienen intactas en la matriz y en el JSON.
+- Estado: las nueve jornadas siguen en `propuesta_en_revision`; no se ha aprobado ni integrado contenido.
