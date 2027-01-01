@@ -1,6 +1,6 @@
 # Propuesta editorial integral — Beato Michael McGivney (novena 71)
 
-**Archivo cotejado:** `v=>v`  
+**Archivo cotejado:** `data/beato-michael-mcgivney.json`  
 **Estado:** propuesta editorial documentada; pendiente de aprobación del usuario.  
 **Derechos:** diferidos expresamente a la revisión transversal cuando finalicen las 119 novenas. No se evalúan ni bloquean esta fase.
 
