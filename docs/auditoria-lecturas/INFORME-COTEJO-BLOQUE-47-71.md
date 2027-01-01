@@ -53,3 +53,18 @@ No se sobrescribe la matriz maestra con una reparación heurística. Antes de su
 ## Estado
 
 Este informe registra el cotejo y los hallazgos; **no declara el bloque cerrado ni modifica estados de aprobación**. La matriz maestra no se reemplaza en esta operación porque el desplazamiento de campos hace insegura una corrección parcial. No se modificaron los diez JSON, no se integró contenido en la PWA y no se fusionó el PR.
+
+
+## Reconstrucción estructural controlada — 2027-01-01
+
+Se conservó una copia byte a byte de la matriz original en `respaldo-matriz-lecturas-antes-reconstruccion-2027-01-01.csv` (commit `959e0497da283a6ab56853af359c1941052a35a4`). La matriz maestra no fue sobrescrita.
+
+Se reconstruyeron los 90 registros del alcance en `matriz-lecturas-bloque-47-71-reconstruida.csv` (commit `9398b75ec80bbc27ced70279bc7b84c290ea7934`), usando los diez JSON vigentes como fuente de tema, título e intención y las diez propuestas editoriales como base para las lecturas, reflexiones, preguntas, compromisos y oraciones.
+
+**Validación estructural ejecutada:** 90 registros; 29 columnas por registro; 10 identificadores; nueve días por identificador; 90 claves `novena_id + dia` únicas; CSV serializado con comillas y escape de comillas dobles. No se detectaron filas con columnas adicionales ni claves duplicadas.
+
+**Límite documental que no se oculta:** la reconstrucción normaliza el esquema, pero no convierte en verificadas las fuentes que la propuesta no localiza de forma individual. En varios registros faltan edición/traducción, URL directa o justificación documental individual; el control de repetición global tampoco se ha vuelto a ejecutar sobre las 1.071 jornadas. Esos campos permanecen vacíos cuando no hay dato verificable en la fuente de trabajo, y el estado de revisión se conserva como `propuesta_en_revision`; el control de repetición se marca `pendiente_de_cotejo_global`. No se inventan autores, páginas ni enlaces.
+
+San Nicolás de Tolentino conserva exactamente las intenciones del JSON vigente en sus nueve días. Derechos: `cita_por_evaluar` por separado. Integración: `no_integrada`. No se modificaron JSON ni se fusionó el PR.
+
+**Decisión:** el archivo reconstruido queda como matriz de trabajo normalizada del bloque, no como sustituto automático de la matriz maestra ni como declaración de aprobación editorial. Para cerrar el bloque todavía hace falta el cotejo documental individual de los campos señalados y la aprobación global del usuario.
