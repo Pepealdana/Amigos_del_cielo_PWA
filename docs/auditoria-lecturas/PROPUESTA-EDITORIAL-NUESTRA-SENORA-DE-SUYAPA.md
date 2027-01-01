@@ -1,7 +1,7 @@
 # Propuesta editorial integral — Nuestra Señora de Suyapa (novena 85)
 
 **Fecha de auditoría:** 2027-01-01  
-**Estado:** propuesta editorial en revisión; pendiente de aprobación global del usuario.  
+**Estado:** aprobada globalmente por el usuario el 2027-01-01.  
 **Repositorio:** `Pepealdana/Amigos_del_cielo_PWA`  
 **Rama:** `audit/lecturas-diarias-matriz-base`  
 **Catálogo:** `data/catalog/maria.json`, posición 8 del catálogo mariano; novena 85 del inventario general, inmediatamente después de Coromoto.  
@@ -358,7 +358,7 @@ La pregunta del día 6 y la paráfrasis del día 9 se ajustaron después de dete
 - Integración: `no_integrada`. No modificar JSON, `fuentes.json`, renderizadores ni otros archivos de aplicación sin autorización expresa.
 - La alternativa de intención del día 6 requiere aprobación editorial antes de sustituir cualquier texto publicado.
 - Se deja documentada una corrección histórica necesaria en `history.extended` del JSON, pero no se modifica el archivo en esta fase.
-- Pendiente de aprobación global del usuario de las nueve jornadas.
+- Aprobación global del usuario registrada el 2027-01-01 en las nueve jornadas; derechos e integración permanecen pendientes.
 - PR #246 permanece abierto como Draft; no fusionar ni cambiar su estado sin autorización.
 
 ## 7. Resultado del cotejo
