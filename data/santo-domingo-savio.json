@@ -31,7 +31,7 @@
   },
   "quote": {
     "text": "La muerte, pero no los pecados.",
-    "reference": "Traducción editorial propia del recuerdo de Primera Comunión atribuido a Domingo Savio, transcrito por san Juan Bosco en Vita del giovanetto Savio Domenico, cap. III (primera edición, 1859). No es un texto autobiográfico publicado autónomamente; se conserva como recuerdo transmitido por su biógrafo."
+    "reference": "Traducción editorial propia de «La morte, ma non peccati», recuerdo de Primera Comunión atribuido a Domingo Savio y transcrito por san Juan Bosco en Vita del giovanetto Savio Domenico, cap. III (primera edición, 1859, pp. 15–16). Don Bosco afirma que tuvo los recuerdos en sus manos; no se conserva aquí el cuaderno autógrafo."
   },
   "patronages": [
     "Jóvenes, especialmente en la tradición salesiana",
@@ -210,6 +210,14 @@
       "url": "https://www.sdb.org/es/Don_Bosco/Scritti/Escritos/Vita_Domenico_Savio_es",
       "location": "Capítulo III, recuerdos de la Primera Comunión",
       "note": "Don Bosco afirma que los recuerdos fueron escritos por Domingo y los transcribe. La frase de perfil es una traducción editorial propia; derechos de la transcripción digital pendientes."
+    },
+    {
+      "title": "Vita del giovanetto Savio Domenico",
+      "author": "San Juan Bosco",
+      "organization": "Edizione digitale di Scritti di Don Bosco",
+      "url": "https://donboscosanto.eu/Scritti/don_bosco-vita_del_giovanetto_savio_domenico.html",
+      "location": "Cap. III, ricordi della Prima Comunione del 1849; prima edizione 1859, pp. 15–16",
+      "note": "Don Bosco dice haber tenido en sus manos y transcribe los recuerdos atribuidos a Savio. La fórmula italiana «La morte, ma non peccati» se conserva como recuerdo transmitido por su biógrafo; no se afirma que sobreviva el cuaderno autógrafo."
     }
   ],
   "audio": {
