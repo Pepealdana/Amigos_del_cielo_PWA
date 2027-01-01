@@ -1,7 +1,7 @@
 # Propuesta editorial integral — Nuestra Señora de Coromoto (novena 84)
 
 **Fecha de auditoría:** 2027-01-01  
-**Estado:** propuesta editorial en revisión; pendiente de aprobación global del usuario.  
+**Estado:** aprobada globalmente por el usuario el 2027-01-01; derechos e integración pendientes.  
 **Repositorio:** `Pepealdana/Amigos_del_cielo_PWA`  
 **Rama:** `audit/lecturas-diarias-matriz-base`  
 **Catálogo:** `data/catalog/maria.json`, siguiente entrada tras Chiquinquirá; novena 84 del inventario general.  
@@ -373,3 +373,8 @@ Se compararon las nueve propuestas con las otras 1.062 jornadas existentes en la
 - Catálogo: posición 7 del catálogo mariano, inmediatamente después de Chiquinquirá; novena 84 del inventario.
 - Matriz: nueve filas documentadas; 9/9 verificadas documentalmente, 9/9 en propuesta editorial, 9/9 con derechos por evaluar y 9/9 no integradas.
 - No se modificó ningún archivo JSON de la aplicación.
+
+
+## Aprobación global del usuario — 2027-01-01
+
+El usuario aprobó las nueve jornadas de Nuestra Señora de Coromoto, incluidas las alternativas editoriales de intención propuestas para los días 3 y 8. La matriz registra `revision_editorial=aprobada_por_usuario` en las nueve filas. Se mantienen `estado_derechos=cita_por_evaluar` e `integracion_app=no_integrada`. El JSON `data/virgen-de-coromoto.json` no se modificó; PR #246 no se fusiona ni cambia de estado.
