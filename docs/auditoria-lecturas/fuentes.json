@@ -8428,6 +8428,90 @@
       "rights_status": "cita_por_evaluar",
       "copyright_notice": "Documento pontificio alojado en Vatican.va; disponibilidad pública no equivale a permiso de reproducción.",
       "note": "Paráfrasis original para Chiara Badano, jornada 7."
+    },
+    {
+      "id": "stmarys-mcgivney-archive-1878",
+      "title": "Carta de Michael J. McGivney a Rev. Alphonse Magnien (1878)",
+      "author": "Michael J. McGivney",
+      "organization": "St. Mary's Seminary & University Archives",
+      "url": "https://stmarys.edu/archives/online-exhibits/blessed-michael-j-mcgivney-st-marys-seminary-university/",
+      "type": "archival-primary-source",
+      "location": "Carta de 1878, pp. 1–2; exposición reproduce ambas páginas y transcribe el cierre",
+      "accessed": "2026-12-31",
+      "rights_status": "pendiente_revision_global",
+      "note": "Carta auténtica conservada en archivo; se usa como contexto y paráfrasis, no como transcripción literal."
+    },
+    {
+      "id": "stmarys-mcgivney-history",
+      "title": "History of St. Mary's — Michael J. McGivney",
+      "author": "St. Mary's Seminary & University",
+      "organization": "St. Mary's Seminary & University",
+      "url": "https://stmarys.edu/about/history/",
+      "type": "institutional-history",
+      "location": "Sección 1877 y biografía de McGivney: ministerio, atención a familias y fundación de Caballeros de Colón",
+      "accessed": "2026-12-31",
+      "rights_status": "pendiente_revision_global",
+      "note": "Fuente institucional para contexto biográfico."
+    },
+    {
+      "id": "causesanti-marianito-profile",
+      "title": "Mariano de Jesús Euse Hoyos — perfil biográfico",
+      "author": "Dicasterio de las Causas de los Santos",
+      "organization": "Santa Sede",
+      "url": "https://www.causesanti.va/it/santi-e-beati/mariano-de-jesus-euse-hoyos.html",
+      "type": "official-dicastery-biography",
+      "location": "Oración, estudios, formación de niños, evangelización de campesinos, pobreza y Angostura",
+      "accessed": "2026-12-31",
+      "rights_status": "pendiente_revision_global",
+      "note": "Fuente oficial; no se atribuyen escritos personales no localizados."
+    },
+    {
+      "id": "dsro-marianito-history",
+      "title": "Beato Padre Marianito — biografía diocesana",
+      "author": "Diócesis de Santa Rosa de Osos",
+      "organization": "Diócesis de Santa Rosa de Osos",
+      "url": "https://dsro.org/beato-padre-marianito/",
+      "type": "diocesan-biography",
+      "location": "Cronología y secciones sobre Angostura, enfermos y muerte el 13-07-1926",
+      "accessed": "2026-12-31",
+      "rights_status": "pendiente_revision_global",
+      "note": "La página muestra un rótulo contradictorio de fiesta 27 de enero; el Dicasterio fija memoria litúrgica el 13 de julio."
+    },
+    {
+      "id": "salesianos-ceferino-letters-1903",
+      "title": "Cartas de Ceferino Namuncurá a Juan Beraldi (1903)",
+      "author": "Ceferino Namuncurá",
+      "organization": "Edición salesiana digitalizada",
+      "url": "https://bs.salesianos.es/files/original/5c6b1240d9c1a02076f9fab1d03aad99782c3fb1.pdf#page=20",
+      "type": "primary-letters-edition",
+      "location": "Cartas desde Viedma: 30-04-1903 y 18-07-1903",
+      "accessed": "2026-12-31",
+      "rights_status": "pendiente_revision_global",
+      "note": "Cartas auténticas; propuesta de paráfrasis, sin reproducción literal."
+    },
+    {
+      "id": "vatican-ceferino-biography-es",
+      "title": "Ceferino Namuncurá (1886-1905) — biografía",
+      "author": "Santa Sede",
+      "organization": "Santa Sede",
+      "url": "https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_20071111_zefferino_sp.html",
+      "type": "official-vatican-biography",
+      "location": "Espiritualidad salesiana, estudio, Primera Comunión, vocación y servicio al pueblo mapuche",
+      "accessed": "2026-12-31",
+      "rights_status": "pendiente_revision_global",
+      "note": "La fuente indica nacimiento el 25 de agosto; otras fuentes salesianas usan el 26, discrepancia documentada."
+    },
+    {
+      "id": "vatican-ceferino-beatification-homily",
+      "title": "Homilía de beatificación de Ceferino Namuncurá",
+      "author": "Cardenal Tarcisio Bertone",
+      "organization": "Santa Sede",
+      "url": "https://press.vatican.va/roman_curia/secretariat_state/card-bertone/2007/documents/rc_seg-st_20071111_beatif-zeffirino_sp.html",
+      "type": "official-beatification-homily",
+      "location": "Chimpay, 11-11-2007: alegría, estudio, Eucaristía y servicio al pueblo mapuche",
+      "accessed": "2026-12-31",
+      "rights_status": "pendiente_revision_global",
+      "note": "Fuente eclesial oficial para contextualizar espiritualidad y servicio."
     }
   ]
 }
