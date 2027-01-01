@@ -75,3 +75,14 @@ San Nicolás de Tolentino conserva exactamente las intenciones del JSON vigente 
 El consolidado se volvió a validar después de recuperar las reflexiones desde los JSON cuando la propuesta no tenía un campo separado y de marcar expresamente las justificaciones que no estaban documentadas. Resultado final comprobado en GitHub: 90 filas, 29 columnas por fila, 90 claves únicas, ninguna fila malformada. Los diez registros de San Nicolás mantienen las intenciones del JSON.
 
 Quedan **63 celdas de edición/traducción** y **50 celdas de URL directa** sin dato individual verificable en los documentos de trabajo. No se rellenaron con datos inferidos. El estado documental de esos registros no puede elevarse por la sola reconstrucción del CSV. El control de repetición permanece pendiente de cotejo global. La matriz maestra original continúa intacta; el consolidado es el artefacto normalizado de trabajo.
+
+
+### Corrección posterior — saneamiento de campos contaminados (2027-01-01)
+
+Se volvió a inspeccionar el CSV normalizado completo, no solo su número de columnas. Se detectó que algunas celdas de fuente y pregunta contenían también los apartados «Para meditar», «Compromiso», «Oración» y, en el día 9 de Michael McGivney, el bloque «Control de conjunto». Esos contenidos estaban concatenados dentro de campos que debían ser independientes.
+
+Se corrigieron los 90 registros: se separaron las referencias de obra/localización/procedencia de las preguntas y compromisos; se eliminaron de observaciones las copias redundantes de compromisos y oraciones; y se reconstruyó específicamente el día 9 de McGivney a partir de su sección correspondiente en la propuesta editorial. No se modificaron los JSON.
+
+**Validación posterior al saneamiento:** 90 filas; 29 columnas por fila; 90 claves únicas; ninguna fila malformada; no queda el encabezado «Control de conjunto» incrustado en la matriz. Commit: f708cfcc3985b7187b1fcae951c968b1533e12fc.
+
+Esta reparación corrige la contaminación estructural detectada, pero no convierte automáticamente las fuentes en verificadas. Se mantienen pendientes el cotejo documental individual de las referencias, los datos de edición/traducción que no estén expresamente identificados en las propuestas y el control transversal de repetición frente a las 1.071 jornadas. Por ello, las 10 novenas siguen en propuesta_en_revision, con integracion_app=no_integrada, y el bloque no se declara aprobado.
