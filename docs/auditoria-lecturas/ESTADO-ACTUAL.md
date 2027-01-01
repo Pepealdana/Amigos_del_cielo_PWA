@@ -1446,3 +1446,15 @@ Esta sección **sustituye el diagnóstico preliminar anterior** del bloque 13. S
 - Se registraron en `fuentes.json` la edición epistolar, el estudio académico de Adelaida Sagarra Gamazo y el artículo histórico de Mercedes Montero sobre la labor en México. La edición de cartas declara copyright 2018; derechos pendientes de revisión global.
 - La matriz de Guadalupe contiene 9/9 filas completas, revisión `por_revisar`, derechos `pendiente_revision_global` e integración `no_integrada`. Commit de la matriz: `aa88e10674e224b9ddb4229070769b12d611d3a9`. Commit del registro de fuentes: `2c9605473ede7f8ffa963f8bb3148e1748f068c6`. Propuesta actualizada: `5fa73b9b852dd739a4de053fabc1714be9459d82`.
 - No se modificó el JSON ni se integró contenido. Avance editorial aprobado: 576/1.071 jornadas (53,78 %) y 64/119 novenas completas (53,78 %). La novena 76 sigue pendiente de aprobación global.
+
+
+### 2026-12-31 — Aprobación editorial global de novena 76: Beata Guadalupe Ortiz de Landázuri
+
+- El usuario aprobó expresamente la propuesta integral de la novena 76.
+- Se actualizaron sus nueve filas en `docs/auditoria-lecturas/matriz-lecturas.csv` a `revision_editorial=aprobada_por_usuario`. Commit: `2149de446550862287b086fbb1fbd4d5775eb2fc`.
+- El JSON `data/beata-guadalupe-ortiz-de-landazuri.json` permanece intacto. La aprobación editorial no autoriza integración en la PWA ni resuelve los derechos; estos continúan diferidos a la revisión global acordada.
+- Se verificó la matriz real: hay registros históricos con estados `aprobada`, `aprobada_por_usuario` y un conjunto de 27 filas con 30 campos frente al encabezado de 29; además, existen fragmentos de líneas por saltos de línea no escapados. No se saneó contenido ajeno ni se recalcularon cifras a partir de una lectura parcial defectuosa.
+- Considerando los registros aprobados ya existentes y los nueve días de Guadalupe, el avance de auditoría aprobado es **585/1.071 jornadas (54,62 %)** y **65/119 novenas completas (54,62 %)**. Este conteo incluye estados históricos aprobados y las filas con columna adicional; debe conservarse la distinción y realizarse un saneamiento controlado de CSV en una fase propia, sin alterar las decisiones editoriales.
+- Orden maestro verificado en `data/catalog/beatos.json`: la novena 77 es **Beato Fulton J. Sheen**, archivo `data/beato-fulton-j-sheen.json`. Su JSON fue leído para iniciar diagnóstico; no se modificó.
+- El PR #246 permanece abierto, en Draft y sin fusionar. No se integró contenido ni se ejecutaron pruebas E2E/visuales.
+- Siguiente paso: diagnóstico integral de la novena 77, cotejo de los nueve temas e intenciones con el JSON y revisión de fuentes primarias/auténticas de Fulton J. Sheen, con prioridad de materiales de bajo riesgo jurídico.
