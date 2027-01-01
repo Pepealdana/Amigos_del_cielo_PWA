@@ -1378,3 +1378,27 @@ Esta sección **sustituye el diagnóstico preliminar anterior** del bloque 13. S
 - Commits verificados: matriz `ab7cff60fd4f9a20e6a2cad1056ec0e9f074f749`; fuentes `199e20c0f38f2022e4c445f19062806a8874a66e`; propuesta `9a517d777476e8e3bdd6617aaa65d7d45aca7699`; bitácora `cd64d3ae0f7e4971a586833346624443f5da1c4b`.
 - Incidencia preexistente de formato en la matriz: se detectaron 121 líneas de continuación no escapadas como campos multilínea y 27 registros de las novenas 71–73 con 30 campos frente a los 29 definidos en el encabezado. Las nueve filas nuevas de Ana se verificaron con 29 campos. No se repararon registros ajenos al alcance para evitar alterar contenido previamente aprobado; se requiere saneamiento controlado antes de confiar en parseos automáticos globales.
 - Siguiente paso, tras aprobación global del usuario: continuar con la novena 75, Beata Laura Vicuña.
+
+
+### 2026-12-31 — Aprobación editorial global de novena 74: Beata Ana de los Ángeles Monteagudo
+
+- El usuario aprobó expresamente la propuesta integral de la novena 74.
+- Se actualizaron sus nueve filas de matriz a `revision_editorial=aprobada_por_usuario`.
+- La aprobación es editorial; no equivale a autorización de derechos ni a integración en la PWA.
+- Commit de aprobación en matriz: `50785c55f765a71360f8e07f298ace027f281f5e`.
+- La propuesta de Ana permanece documentada y su JSON sigue sin modificar.
+
+### 2026-12-31 — Novena 75: Beata Laura Vicuña — propuesta documentada
+
+- Se verificó el orden del catálogo `data/catalog/beatos.json`: Laura Vicuña sigue inmediatamente a Ana de los Ángeles Monteagudo.
+- Se cotejaron los nueve temas, títulos e intenciones con `data/beata-laura-vicuna.json`; no se modificó el JSON.
+- Se documentaron las nueve jornadas en `matriz-lecturas.csv`, con pasajes bíblicos distintos, cotejados en El libro del Pueblo de Dios (traducción argentina, 1990), y paráfrasis editoriales originales.
+- Fuentes incorporadas a `fuentes.json`: Dicasterio para las Causas de los Santos (biografía y homilía de beatificación), formulario litúrgico salesiano con referencia al *Summarium* de la causa y formulario de la Misa propia; se registró también la edición bíblica católica utilizada.
+- No se localizó un corpus de escritos autógrafos de Laura. Los dichos que transmite la documentación se identifican como testimonios biográficos recogidos por su directora y por Augusto Crestanello, no como obras escritas por Laura.
+- Se ajustaron cuatro riesgos editoriales: lenguaje sobre la situación de la madre; pureza y dignidad sin culpabilizar víctimas; ofrecimiento de la propia vida sin promover autolesión ni sacrificios impuestos; distinción entre deseo vocacional, votos privados y profesión religiosa pública.
+- Control literal de las nueve referencias bíblicas contra la matriz: sin repetición exacta detectada. Lecturas, reflexiones y preguntas sin coincidencias literales exactas detectadas frente a los registros documentados y entre sí. El cotejo semántico global de las 1.071 jornadas sigue pendiente.
+- Derechos: `pendiente_revision_global`, diferidos por decisión expresa del usuario hasta concluir las 119 novenas. No se declara dominio público ni permiso de reproducción.
+- Estado novena 75: 9/9 jornadas documentadas; 0/9 aprobadas; 0/9 integradas. No se ejecutaron pruebas de integración ni visuales.
+- Commits de la propuesta de Laura: matriz `89c42f266de122d1f45b25c2ef6fdb7e936f66aa`; fuentes `b235d6d862e34086d057f9f3d060721748d672b4`; propuesta `16aaef2e21872bd6c32f1bd68d6524d72fa0e040`.
+- Avance editorial aprobado, actualizado tras la aprobación de Ana: **567/1.071 jornadas (52,94 %)**; **63/119 novenas completas (52,94 %)**. Preparación de la novena actual se reporta por separado: 9/9 jornadas propuestas, aún no aprobadas.
+- Siguiente paso tras aprobación global del usuario: novena 76, Beata Guadalupe Ortiz de Landázuri.
