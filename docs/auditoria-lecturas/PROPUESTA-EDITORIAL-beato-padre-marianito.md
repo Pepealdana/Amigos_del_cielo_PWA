@@ -1,7 +1,7 @@
 # Propuesta editorial integral — Beato Padre Marianito (novena 72)
 
 **Archivo cotejado:** `data/beato-padre-marianito.json`  
-**Estado:** propuesta editorial documentada; pendiente de aprobación del usuario.  
+**Estado:** propuesta editorial aprobada globalmente por el usuario el 31-12-2026.  
 **Derechos:** diferidos expresamente a la revisión transversal cuando finalicen las 119 novenas. No se evalúan ni bloquean esta fase.
 
 ## Diagnóstico y criterio de conjunto
