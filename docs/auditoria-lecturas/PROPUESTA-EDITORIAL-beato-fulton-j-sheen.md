@@ -1,6 +1,6 @@
 # Propuesta editorial — Novena 77: Beato Fulton J. Sheen
 
-**Estado:** propuesta para revisión y aprobación global del usuario.  
+**Estado:** propuesta editorial aprobada globalmente por el usuario el 31-12-2026.  
 **JSON cotejado:** `data/beato-fulton-j-sheen.json` (sin modificaciones).  
 **Catálogo:** `data/catalog/beatos.json`; posición 77, después de Beata Guadalupe Ortiz de Landázuri.
 
@@ -129,7 +129,7 @@ Las lecturas bíblicas se cotejaron en *El libro del Pueblo de Dios* (traducció
 - 9/9 jornadas documentadas en matriz con referencias bíblicas católicas distintas y fuentes propias de Sheen cuando se pudieron cotejar.
 - 9/9 referencias bíblicas cotejadas en *El libro del Pueblo de Dios* (1990), sin duplicados exactos con las referencias registradas en las filas consultables de la matriz.
 - Se identificaron y corrigieron en la propuesta los desajustes de intención/aprendizaje de los días 2, 5, 6 y 8; no se modificó el JSON.
-- Revisión editorial: `por_revisar`; aprobación del usuario pendiente.
+- Revisión editorial: `aprobada_por_usuario`; aprobación global concedida el 31-12-2026 y registrada en las nueve filas de la matriz.
 - Integración PWA: `no_integrada`; JSON sin modificar.
 - Derechos: `pendiente_revision_global`.
 - La revisión semántica transversal de las 1.071 jornadas continúa pendiente.
