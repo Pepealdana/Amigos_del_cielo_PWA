@@ -27,16 +27,16 @@ La vocación maronita de Chárbel une silencio, liturgia, trabajo, pobreza, vida
 **Compromiso:** Apaga durante un rato las notificaciones y dedica ese tiempo a la oración y a escuchar a alguien.  
 **Oración:** San Chárbel, enséñanos a buscar a Dios en el silencio y a regresar al servicio. Amén.
 
-### Día 3 — Eucaristía: Poner a Cristo en el centro
-**Lectura y reflexión:** La comunidad cristiana persevera en la enseñanza apostólica, la comunión, la fracción del pan y la oración; la liturgia alimenta la vida y la misión.  
+### Día 3 — Liturgia: La oración como vida de comunión
+**Lectura y reflexión:** La vida monástica de Chárbel se desarrolló en una comunidad maronita cuya oración litúrgica sostenía la vida fraterna. La comunión cristiana se expresa en la oración compartida y en el cuidado mutuo.  
 **Fuente:** Hechos 2,42–47; *El libro del Pueblo de Dios* (1990), paráfrasis original.  
 **Para meditar:** ¿Cómo se refleja en mi vida diaria la Eucaristía que celebro?  
 **Intención:** Por quienes desean crecer en su amor a la Eucaristía y por las comunidades de fe.  
 **Compromiso:** Participa en la Eucaristía si te es posible y realiza después un gesto concreto de comunión.  
 **Oración:** San Chárbel, ayúdanos a poner a Cristo en el centro de nuestra vida. Amén.
 
-### Día 4 — Trabajo: Santificar lo cotidiano
-**Lectura y reflexión:** El trabajo realizado con responsabilidad puede convertirse en servicio; la vida monástica de Chárbel integró oración, labores y responsabilidades comunitarias.  
+### Día 4 — Tradición maronita: La riqueza de la oración oriental
+**Lectura y reflexión:** La tradición maronita de Chárbel recuerda que la comunión con Cristo se vive también en una tradición litúrgica oriental concreta. Conocer sus formas de oración amplía nuestra comprensión de la unidad de la Iglesia.  
 **Fuente:** Colosenses 3,12–17; *El libro del Pueblo de Dios* (1990), paráfrasis original.  
 **Para meditar:** ¿Qué tarea cotidiana puedo realizar con mayor cuidado y sentido de servicio?  
 **Intención:** Por trabajadores, estudiantes, cuidadores y quienes sostienen a sus familias.  
