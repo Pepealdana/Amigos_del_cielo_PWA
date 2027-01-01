@@ -9683,6 +9683,19 @@
       "rights_status": "cita_por_evaluar",
       "copyright_notice": "La consulta pública no concede permiso de reproducción; la traducción de 1990 tiene derechos que deben evaluarse antes de reutilizar texto literal.",
       "note": "Lectura bíblica que ya figura en el JSON de Nuestra Señora del Carmen, día 1. Cotejada en el capítulo exacto; se conserva por su relación directa con el monte Carmelo. No se reproduce literalmente en la propuesta editorial."
+    },
+    {
+      "id": "carmen79-jp2-angelus-1987",
+      "title": "Ángelus de san Juan Pablo II, 11 de octubre de 1987",
+      "author": "San Juan Pablo II",
+      "organization": "Santa Sede",
+      "url": "https://www.vatican.va/content/john-paul-ii/es/angelus/1987/documents/hf_jp-ii_ang_19871011.html",
+      "type": "official-papal-teaching",
+      "location": "Ángelus 11-10-1987, n. 2; María muestra la senda que conduce a Cristo",
+      "accessed": "2027-01-01",
+      "rights_status": "cita_por_evaluar",
+      "copyright_notice": "Documento pontificio contemporáneo; la disponibilidad en Vatican.va no concede permiso de reproducción.",
+      "note": "Fuente primaria para la jornada 4 de Nuestra Señora del Carmen. Sustituye la paráfrasis de Juan 2,5 para evitar proximidad con una jornada de la novena de San Juan Pablo II; la lectura bíblica Juan 2,1-11 del JSON se conserva."
     }
   ]
 }
