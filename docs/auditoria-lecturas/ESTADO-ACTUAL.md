@@ -1307,3 +1307,19 @@ Esta sección **sustituye el diagnóstico preliminar anterior** del bloque 13. S
 - La matriz conserva 1.071 filas de inventario; 27 filas del bloque 14 ahora tienen propuesta documental. La aprobación editorial del usuario está pendiente: 0/3 novenas aprobadas en este bloque; 0/3 novenas cerradas.
 - Control de repetición: se redactaron enfoques distintos por jornada y se hizo revisión de conjunto preliminar. La comprobación automatizada literal contra las 1.071 filas y la revisión semántica final deben completarse antes de presentar el bloque como listo para aprobación.
 - Próximo paso: ejecutar cotejo global de duplicados, crear/terminar las tres propuestas legibles de novena y presentar las 27 jornadas juntas para aprobación.
+
+
+### 2026-12-31 — Cierre de la propuesta editorial del bloque 14 (novenas 71–73)
+
+- **Novenas y orden verificado en el catálogo:** 71 Beato Michael McGivney; 72 Beato Padre Marianito; 73 Beato Ceferino Namuncurá.
+- **27/27 jornadas documentadas en la matriz.** Se cotejaron tema, título e intención contra los tres JSON vigentes y se completaron fuente, autor, obra, localización, paráfrasis editorial, procedencia, enfoque, justificación, reflexión y pregunta de oración.
+- Se crearon tres documentos de propuesta integral, cada uno con las nueve jornadas: `PROPUESTA-EDITORIAL-beato-michael-mcgivney.md`, `PROPUESTA-EDITORIAL-beato-padre-marianito.md` y `PROPUESTA-EDITORIAL-beato-ceferino-namuncura.md`.
+- Se incorporaron siete fichas de fuentes al registro `fuentes.json`: archivo de St. Mary's y su historia institucional; perfil del Dicasterio y biografía diocesana de Marianito; cartas de Ceferino a Juan Beraldi; biografía vaticana y homilía de beatificación de Ceferino. El registro queda en 688 fichas.
+- **Escritos propios:** McGivney cuenta con una carta auténtica conservada en St. Mary's (1878). Ceferino cuenta con cartas auténticas a Juan Beraldi (1903), consultadas en una edición salesiana digitalizada. Para Marianito no se localizó un corpus personal verificable; se utilizan fuentes eclesiales e institucionales sin inventar atribuciones.
+- **Discrepancias documentales:** Marianito: la página diocesana muestra un rótulo de fiesta 27 de enero, pero el Dicasterio de las Causas de los Santos establece memoria litúrgica el 13 de julio; se conserva la fecha oficial del Dicasterio. Ceferino: las fuentes difieren entre 25 y 26 de agosto como fecha de nacimiento; no se altera el JSON y la discrepancia queda documentada.
+- **Control automatizado literal:** 27/27 filas con los campos editoriales requeridos completos; cero coincidencias exactas de las propuestas de lectura, reflexiones o preguntas contra el contenido de las otras filas de la matriz. Este resultado no sustituye una revisión semántica humana exhaustiva.
+- **Derechos/licencias:** por instrucción expresa del usuario, se difieren a una revisión transversal al terminar las 119 novenas. Se registran como `pendiente_revision_global`; no se evalúan ni bloquean la propuesta actual. No se declara permiso ni licencia resueltos.
+- **Estado editorial:** 27/27 jornadas documentadas como propuesta en revisión; aprobación del usuario pendiente: 0/3 novenas aprobadas en este bloque, 0/3 cerradas. No confundir propuesta documentada con aprobación.
+- **Integración:** los tres JSON permanecen intactos. No se integró contenido a la PWA ni se ejecutaron pruebas E2E, visuales o de integración. No se fusionó ni modificó el PR #246.
+- **Commits de cierre:** matriz y fuentes actualizadas; tres propuestas integrales creadas y verificadas; esta bitácora actualizada. Rama: `audit/lecturas-diarias-matriz-base`.
+- **Bloque 14 listo para revisión y aprobación global del usuario.** Tras su aprobación, continuar con el bloque 15 en el orden del catálogo. La integración en JSON requerirá autorización explícita aparte.
