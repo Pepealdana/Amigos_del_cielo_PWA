@@ -1544,3 +1544,14 @@ Esta sección **sustituye el diagnóstico preliminar anterior** del bloque 13. S
 - El JSON `data/virgen-de-guadalupe.json` permanece intacto (SHA `ea26f85ba062c0f351babde2146c12c7320f1c44`). No se integró contenido en la PWA ni se ejecutaron pruebas E2E o visuales. Derechos de traducciones, documentos pontificios y fuentes institucionales siguen pendientes de revisión global.
 - El PR #246 continúa abierto, en Draft y sin fusionar.
 - **Siguiente paso:** presentar la novena 78 para aprobación global. No iniciar la novena 79 hasta recibir aprobación expresa. La aprobación editorial no autoriza integración ni resuelve derechos.
+
+### 2026-12-31 — Corrección de secuencia narrativa y cierre de propuesta de Guadalupe (78)
+
+- Se corrigió la secuencia de los episodios del Nican Mopohua para respetar su orden narrativo: **día 3, §§94–117** (preocupación de Juan Diego por su tío y búsqueda de un sacerdote); **día 4, §§118–121** (consuelo de la Señora ante la enfermedad del tío). Matriz y propuesta quedaron sincronizadas.
+- La novena 78 mantiene 9/9 filas completas, 29 columnas por fila; todas siguen `por_revisar`, con derechos `pendiente_revision_global` e integración `no_integrada`.
+- Las nueve referencias bíblicas finales fueron cotejadas en `El libro del Pueblo de Dios` (1990), son distintas entre sí y no tienen coincidencias literales en las demás filas consultadas. La revisión semántica global sigue abierta.
+- `fuentes.json`: 765 fichas, 765 IDs únicos. JSON `data/virgen-de-guadalupe.json` intacto (SHA `ea26f85ba062c0f351babde2146c12c7320f1c44`). No se integró contenido ni se ejecutaron pruebas E2E/visuales.
+- SHAs verificados: matriz `7dc0d9c451635e05b7ed92b151259b01f2f17a08`; propuesta `b686eefe1df6b84883b564d7d404e29a8496f0aa`; fuentes `4bee7a65d06a06023b2f393fe9d99ddfe4587a1a`. Último commit de esta corrección: `f2885d287661b820506aacc57d7d78a0f49ce094`.
+- PR #246: abierto, Draft, sin fusionar.
+- Avance aprobado sin cambios: **65/119 novenas (54,62 %), 585/1.071 jornadas (54,62 %)**; faltan 54 novenas y 486 jornadas.
+- **Siguiente paso:** aprobación global del usuario para la novena 78. No iniciar la novena 79 hasta recibirla. Aprobación editorial no equivale a autorización de integración ni resuelve derechos.
