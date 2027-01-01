@@ -150,7 +150,7 @@ Enlaces bíblicos:
 - Se reemplazaron las nueve referencias que aparecían en el JSON. Dos de las referencias anteriores tenían coincidencias exactas ya registradas en la matriz; la selección nueva también aplica el criterio transversal de evitar repetir referencias entre advocaciones marianas.
 - Las nueve referencias nuevas son distintas entre sí y no presentan coincidencias literales con las 693 ubicaciones no vacías consultadas en la matriz previa. La revisión semántica global de las 1.071 jornadas continúa abierta.
 - Las nueve jornadas tienen sus temas, títulos e intenciones cotejados con el JSON y sus filas están completas en la matriz. La propuesta no modifica el JSON.
-- Se añadieron 15 fichas al inventario de fuentes: nueve capítulos bíblicos y seis fuentes eclesiales, narrativas e historiográficas. El inventario pasa de 735 a 750 registros.
+- Se añadieron 15 fichas al inventario de fuentes: nueve capítulos bíblicos y seis fuentes eclesiales, narrativas e historiográficas. El inventario pasa de 750 a 765 registros, según el archivo verificado en GitHub al cierre de esta propuesta.
 - **Derechos:** los derechos de la traducción de *El libro del Pueblo de Dios* (1990), los documentos pontificios, las páginas institucionales y la traducción publicada del Nican Mopohua permanecen `pendiente_revision_global`. No se presume dominio público ni autorización de reproducción. Las lecturas son paráfrasis originales.
 - **Integración:** 0/9 jornadas integradas. El JSON permanece intacto. No se ejecutaron pruebas E2E ni revisión visual porque no hay aprobación ni autorización de integración.
 - La aprobación editorial, cuando se conceda, no resolverá los derechos ni autorizará por sí sola la integración en la PWA.
