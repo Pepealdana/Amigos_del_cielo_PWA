@@ -856,3 +856,9 @@ Identificadores del corte Santiago: CSV SHA `9dcac47d0963d75d7fe25b709137895759d
 **Conciliación de avance:** la nota anterior del seguimiento indicaba 62/119 propuestas preparadas, pero el CSV disponible en la rama no respalda ese total: al contar registros con estado PROPUESTA_PREPARADA aparecen 249 jornadas distribuidas en 41 novenas; solo 20 novenas tienen sus nueve filas completas y 21 conservan filas parciales. Tras este bloque, las tres novenas 65–67 quedan completas en el CSV. No se debe presentar 65/119 como cifra verificada hasta reconciliar las restantes notas históricas con las filas efectivas del CSV. La cifra histórica de 62/119 queda en observación, no se borra ni se da por válida.
 
 **Estado del bloque 65–67:** propuestas editoriales completas y listas para revisión/aprobación humana; no son todavía contenido publicable. El PR #243 permanece abierto y en Draft. No fusionar sin autorización expresa.
+
+
+
+### Advertencia de integridad del PR #243 — 31-12-2026
+
+La comparación actual de la rama con `main` indica que la rama está 388 commits por delante y 2 por detrás; el estado es `diverged`. Además de los documentos de auditoría, el PR incluye un cambio preexistente en `data/san-judas-tadeo.json` que introduce una cita identificada como Félix Torres Amat (Jn 14,23). Ese cambio no pertenece al bloque 65–67 y no fue realizado en esta intervención. Debe revisarse por separado porque la política editorial vigente prioriza traducciones católicas de español actual y exige cotejo y derechos antes de publicar. No fusionar el PR ni declarar el alcance estrictamente documental hasta resolver este cambio y actualizar la rama con `main`.
