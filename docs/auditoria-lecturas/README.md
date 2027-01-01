@@ -2,13 +2,14 @@
 
 ## Estado operativo verificado — 2027-01-01
 
-- Avance editorial aprobado: **79/119 novenas; 711/1.071 jornadas (66,39 %)**.
+- Avance editorial aprobado: **80/119 novenas; 720/1.071 jornadas (67,23 %)**.
 - Nuestra Señora del Carmen (79): aprobada globalmente por el usuario; derechos `cita_por_evaluar`; integración `no_integrada`.
-- Nuestra Señora de Fátima (80): auditoría documental iniciada; 9/9 jornadas en `propuesta_en_revision`, 9/9 con verificación documental registrada, 9/9 derechos `cita_por_evaluar`, 9/9 `no_integrada`.
-- Quedan 351 jornadas sin auditoría iniciada (81–119). Las nueve jornadas de Fátima están en propuesta y no cuentan como aprobadas.
-- La propuesta de Fátima está en `PROPUESTA-EDITORIAL-NUESTRA-SENORA-DE-FATIMA.md`.
+- Nuestra Señora de Fátima (80): aprobada globalmente por el usuario; 9/9 filas `aprobada_por_usuario`, derechos `cita_por_evaluar`, integración `no_integrada`.
+- Nuestra Señora de Lourdes (81): propuesta integral documentada; 9/9 jornadas `propuesta_en_revision`, 9/9 con verificación documental, 9/9 derechos `cita_por_evaluar`, 9/9 `no_integrada`.
+- Quedan 39 novenas y 351 jornadas sin aprobación: nueve jornadas de Lourdes en propuesta y 342 jornadas (82–119) aún sin auditoría iniciada.
+- Propuesta de Fátima: `PROPUESTA-EDITORIAL-NUESTRA-SENORA-DE-FATIMA.md`.
+- Propuesta de Lourdes: `PROPUESTA-EDITORIAL-NUESTRA-SENORA-DE-LOURDES.md`.
 - No se han modificado JSON de aplicación ni el registro `fuentes.json`. PR #246 permanece abierto como Draft y sin fusionar.
-
 
 ## Propósito
 Esta carpeta es el registro editorial y documental permanente de las lecturas que acompañarán las jornadas de oración de **Amigos del Cielo**. La matriz no es un documento accesorio: constituye la base de trazabilidad para seleccionar, verificar, redactar, revisar e integrar las frases y reflexiones de la aplicación.
