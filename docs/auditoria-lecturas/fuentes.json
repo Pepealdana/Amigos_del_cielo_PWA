@@ -8337,6 +8337,71 @@
       "rights_status": "cita_por_evaluar",
       "copyright_notice": "Documento oficial de la Santa Sede; disponibilidad pública no equivale a permiso de reproducción.",
       "note": "Fuente eclesial contemporánea que transmite y localiza testimonios y fragmentos de cartas de Chiara; usar paráfrasis hasta verificar edición y derechos."
+    },
+    {
+      "id": "lpd-lucas-6-nicolas",
+      "title": "El libro del Pueblo de Dios — Lucas 6",
+      "author": "Armando J. Levoratti y Alfredo B. Trusso",
+      "organization": "Santa Sede / edición argentina 1990",
+      "url": "https://www.vatican.va/archive/ESL0506/_PVO.HTM",
+      "type": "catholic-bible-chapter",
+      "location": "Lucas 6,12-16; Jesús ora antes de elegir a los Doce",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "copyright_notice": "La consulta pública en Vatican.va no concede permiso para reproducir la traducción.",
+      "note": "Paráfrasis editorial original para San Nicolás, jornada 1."
+    },
+    {
+      "id": "lpd-romanos-12-nicolas",
+      "title": "El libro del Pueblo de Dios — Romanos 12",
+      "author": "Apóstol Pablo; traducción de Armando J. Levoratti y Alfredo B. Trusso",
+      "organization": "Santa Sede / edición argentina 1990",
+      "url": "https://www.vatican.va/archive/ESL0506/_PXV.HTM",
+      "type": "catholic-bible-chapter",
+      "location": "Romanos 12,9-13; amor fraterno y servicio comunitario",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "copyright_notice": "La consulta pública en Vatican.va no concede permiso para reproducir la traducción.",
+      "note": "Paráfrasis editorial original para San Nicolás, jornada 5; evita repetir Hechos 2,42-47."
+    },
+    {
+      "id": "lpd-1tesalonicenses-5-nicolas",
+      "title": "El libro del Pueblo de Dios — 1 Tesalonicenses 5",
+      "author": "Apóstol Pablo; traducción de Armando J. Levoratti y Alfredo B. Trusso",
+      "organization": "Santa Sede / edición argentina 1990",
+      "url": "https://press.vatican.va/archive/ESL0506/_PZH.HTM",
+      "type": "catholic-bible-chapter",
+      "location": "1 Tesalonicenses 5,11-15; animarse, sostener a los débiles y ser pacientes",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "copyright_notice": "La consulta pública en Vatican.va no concede permiso para reproducir la traducción.",
+      "note": "Paráfrasis editorial original para San Nicolás, jornada 8."
+    },
+    {
+      "id": "lpd-lucas-18-clara",
+      "title": "El libro del Pueblo de Dios — Lucas 18",
+      "author": "Evangelista Lucas; traducción de Armando J. Levoratti y Alfredo B. Trusso",
+      "organization": "Santa Sede / edición argentina 1990",
+      "url": "https://press.vatican.va/archive/ESL0506/_PW0.HTM",
+      "type": "catholic-bible-chapter",
+      "location": "Lucas 18,15-17; Jesús recibe y bendice a los niños",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "copyright_notice": "La consulta pública en Vatican.va no concede permiso para reproducir la traducción.",
+      "note": "Paráfrasis editorial original para Clara Fey, jornada 3; el texto bíblico no se atribuye a Clara."
+    },
+    {
+      "id": "causesanti-clara-fey",
+      "title": "Clara Fey — perfil biográfico para su beatificación",
+      "author": "Dicasterio de las Causas de los Santos",
+      "organization": "Santa Sede",
+      "url": "https://www.causesanti.va/it/santi-e-beati/clara-fey.html",
+      "type": "official-dicastery-biography",
+      "location": "Sección «Una vita per i bambini poveri» y párrafos sobre la misión educativa y fundación",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "copyright_notice": "Perfil institucional de la Santa Sede; no equivale a permiso de reproducción.",
+      "note": "Fuente oficial para contextualizar la labor educativa y social de Clara Fey."
     }
   ]
 }
