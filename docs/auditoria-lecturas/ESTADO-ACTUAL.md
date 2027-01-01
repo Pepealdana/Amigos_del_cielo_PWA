@@ -2126,3 +2126,14 @@ El usuario aprobó globalmente las nueve jornadas de Nuestra Señora de Suyapa, 
 - Propuesta actual `c56e739732451a075d4d93c0f02d920f46d85782`; matriz actual `aa64daf877c01a0f95d86e4967a028900c263a99`.
 
 - Corrección de trazabilidad: la propuesta se actualizó al último recuento validado de 207/207 campos obligatorios completos y cero vacíos; commit `e1a83224d7d07af3f52f9a67030631a86a0be8ac`.
+
+
+## Aprobación global de Nuestra Señora de la Caridad del Cobre (86) — 2027-01-01
+
+El usuario aprobó globalmente las nueve jornadas. Las nueve filas se actualizaron a `revision_editorial=aprobada_por_usuario`. Se mantienen `verificacion_documental=verificada`, `estado_derechos=cita_por_evaluar` e `integracion_app=no_integrada`. No se modificó el JSON ni se autorizó integración.
+
+- Commit matriz: `000476f02383f4d46a9e5a9bbc851fd50dbe144e`; blob SHA: `d85ed15857f4e0e4dba80bbbfe0452db8ddc4c7e`.
+- Commit de propuesta: `4abcecc6a0e3641101bed3e59167a5cd58c86136`.
+- Avance recalculado desde matriz: **86/119 novenas; 774/1.071 jornadas (72.27 %)**. Pendientes: 33 novenas y 297 jornadas.
+- Siguiente en catálogo: **Nuestra Señora de El Quinche**, ID `virgen-de-el-quinche`, archivo `data/virgen-de-el-quinche.json`.
+- PR #246 sigue abierto como Draft; no fusionar. Derechos e integración continúan pendientes.
