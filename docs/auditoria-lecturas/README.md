@@ -1,5 +1,15 @@
 # Auditoría de lecturas y reflexiones diarias
 
+## Estado operativo verificado — 2027-01-01
+
+- Avance editorial aprobado: **79/119 novenas; 711/1.071 jornadas (66,39 %)**.
+- Nuestra Señora del Carmen (79): aprobada globalmente por el usuario; derechos `cita_por_evaluar`; integración `no_integrada`.
+- Nuestra Señora de Fátima (80): auditoría documental iniciada; 9/9 jornadas en `propuesta_en_revision`, 9/9 con verificación documental registrada, 9/9 derechos `cita_por_evaluar`, 9/9 `no_integrada`.
+- Quedan 351 jornadas sin auditoría iniciada (81–119). Las nueve jornadas de Fátima están en propuesta y no cuentan como aprobadas.
+- La propuesta de Fátima está en `PROPUESTA-EDITORIAL-NUESTRA-SENORA-DE-FATIMA.md`.
+- No se han modificado JSON de aplicación ni el registro `fuentes.json`. PR #246 permanece abierto como Draft y sin fusionar.
+
+
 ## Propósito
 Esta carpeta es el registro editorial y documental permanente de las lecturas que acompañarán las jornadas de oración de **Amigos del Cielo**. La matriz no es un documento accesorio: constituye la base de trazabilidad para seleccionar, verificar, redactar, revisar e integrar las frases y reflexiones de la aplicación.
 
@@ -79,7 +89,7 @@ La matriz maestra y la bitácora de GitHub son la fuente persistente del avance.
 
 
 - `verificacion_documental`: `por_verificar`, `verificada`, `no_verificable`.
-- `revision_editorial`: `por_revisar`, `aprobada`, `rechazada`.
+- `revision_editorial`: `por_revisar`, `propuesta_en_revision`, `aprobada`, `aprobada_por_usuario`, `rechazada`.
 - `integracion_app`: `no_integrada`, `integrada`, `validada`.
 - `nivel_fuente`: `A_primaria_oficial`, `B_edicion_identificada`, `C_secundaria_trazable`, `no_verificable`.
 - `estado_derechos`: `dominio_publico_confirmado`, `licencia_compatible`, `cita_por_evaluar`, `permiso_requerido`, `no_determinado`.
