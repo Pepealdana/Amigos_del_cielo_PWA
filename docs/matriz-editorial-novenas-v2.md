@@ -2329,3 +2329,50 @@ Se completaron 9/9 propuestas respetando los temas, intenciones y acciones origi
 El barrido del CSV detectó **310 registros** cuya edición, localización o URL identifica Reina-Valera, distribuidos en **43 novenas**. Todos fueron marcados CORRECCION_BIBLICA_PENDIENTE y con decisión de no aprobación, para impedir que se interpreten como citas listas para publicar. Esta marca es una cuarentena editorial, **no una corrección textual**.
 
 Además, hay citas bíblicas con traducción/edición sin identificar o pendiente de cotejo; deben pasar por la misma verificación antes de aprobarse. No se avanzará a nuevas novenas hasta completar el cotejo y la sustitución del corpus bíblico afectado.
+
+
+## Bloque solicitado — 65. San Jerónimo, 66. San John Henry Newman y 67. San Juan María Vianney (31-12-2026)
+
+Se prepararon las 27 filas de propuesta en el CSV v2, respetando el orden del catálogo maestro indicado por el responsable editorial. La numeración 65–67 se conserva como orden de trabajo del catálogo maestro; no se recalcula a partir de la posición de estos registros en `data/novenas.json`.
+
+### 65. San Jerónimo — 9/9 propuestas
+
+Criterio: se reconoce como fuente central su trabajo de traducción, exégesis y divulgación de la Escritura. La carta apostólica *Scripturae Sacrae affectus* de Francisco (30-09-2020) es fuente eclesial principal para contextualizar su legado. No se inventan frases ni se atribuyen al santo formulaciones devocionales sin localización verificable. Se propusieron nueve lecturas bíblicas distintas: Sal 119,9-16; Sal 119,33-40; Sal 119,97-105; 2 Tim 3,14-17; Esd 7,10; Sal 19,8-11; Lc 24,25-27; St 1,19-25; Jn 17,17-19.
+
+La secuencia acompaña búsqueda de la verdad, conversión, amor a la Escritura, estudio, humildad, oración, servicio, perseverancia y transmisión de la fe. Se diferenciaron preguntas, intenciones, compromisos y oraciones diarias; no se reemplazaron los temas ni se alteraron las biografías existentes.
+
+### 66. San John Henry Newman — 9/9 propuestas
+
+Criterio: Newman dejó un corpus intelectual auténtico y amplio. Para no atribuirle frases de circulación popular ni copiar traducciones modernas sin permiso, se registran como fuentes de contexto sus escritos y los documentos oficiales sobre su reconocimiento como Doctor de la Iglesia. Las lecturas bíblicas propuestas son: Rom 12,1-2; Rom 2,14-16; Hch 17,10-12; Jn 8,31-32; 1 Cor 2,10-16; Flp 1,9-11; Ef 4,1-6; Rom 8,24-25; Flp 1,3-6.
+
+La secuencia desarrolla búsqueda de la verdad, conciencia, conversión intelectual, libertad, relación entre fe y razón, comunión, vocación, esperanza y fidelidad. Se evitó presentar el discernimiento de conciencia como subjetivismo: exige formación, verdad y responsabilidad. Las preguntas, intenciones y compromisos se individualizaron por jornada.
+
+### 67. San Juan María Vianney — 9/9 propuestas
+
+Criterio: se priorizaron como fuentes eclesiales la audiencia de Benedicto XVI del 5-08-2009 y los textos pontificios sobre el ministerio sacerdotal. Se evita reproducir como cita literal cualquier frase popular atribuida al Cura de Ars sin una localización comprobable en una fuente primaria. Las lecturas bíblicas propuestas son: Lc 5,1-11; 2 Cor 12,7-10; Lc 11,1-4; Lc 15,1-7; 2 Cor 1,3-7; Mc 10,42-45; Jn 10,11-16; Gál 6,7-10; Jn 21,15-17.
+
+La secuencia recorre vocación, perseverancia, oración, misericordia, acompañamiento del sufrimiento, servicio, anuncio, fidelidad y oración por los sacerdotes. Se añadió cautela pastoral: la misericordia no obliga a tolerar abusos; el servicio no justifica autoexplotación; la fidelidad incluye límites prudentes y descanso.
+
+### Cotejo transversal del bloque
+
+- Se asignaron 27 referencias bíblicas distintas; no hay duplicados de referencia dentro de las tres novenas.
+- La búsqueda literal de las 27 referencias en el CSV previo no encontró coincidencias exactas.
+- Esto no certifica ausencia de similitud semántica ni de fragmentos coincidentes en otras traducciones. El cotejo de texto completo queda condicionado a fijar una edición católica concreta.
+- Para las citas bíblicas se mantiene la política vigente: Biblia Latinoamericana o Libro del Pueblo de Dios; quedan excluidas Reina-Valera y otras traducciones no católicas.
+- En esta etapa no se copió texto bíblico literal. El CSV identifica cada lectura y marca expresamente que la transcripción queda pendiente de cotejo con la edición elegida. No se debe presentar el campo de referencia como una cita textual ya verificada.
+- Los escritos de Newman y Jerónimo, así como las traducciones modernas de cualquier autor, requieren identificación de edición, traductor y licencia antes de reproducir fragmentos.
+- Las fuentes oficiales de contexto no equivalen por sí mismas a autorización de reproducción.
+
+### Fuentes principales
+
+- Francisco, carta apostólica *Scripturae Sacrae affectus* (30-09-2020): https://www.vatican.va/content/francesco/es/apost_letters/documents/papa-francesco-lettera-ap_20200930_scripturae-sacrae-affectus.html
+- Benedicto XVI, audiencia general sobre san Jerónimo (7-11-2007): https://www.vatican.va/content/benedict-xvi/es/audiences/2007/documents/hf_ben-xvi_aud_20071107.html
+- Santa Sede, comentario del decreto de inscripción de Newman en el Calendario Romano General: https://www.vatican.va/content/romancuria/en/dicasteri/dicastero-culto-divino-e-disciplina-sacramenti/documenti/20260203-commento-decreto-iscrizione-newman.html
+- Sala de Prensa de la Santa Sede, concesión del título de Doctor de la Iglesia a Newman (31-07-2025): https://press.vatican.va/content/salastampa/es/bollettino/pubblico/2025/07/31/310725c.html
+- Benedicto XVI, audiencia general sobre san Juan María Vianney (5-08-2009): https://www.vatican.va/content/benedict-xvi/es/audiences/2009/documents/hf_ben-xvi_aud_20090805.html
+- Benedicto XVI, oración para el Año Sacerdotal que incluye una oración atribuida al Cura de Ars: https://www.vatican.va/content/benedict-xvi/es/prayers/documents/hf_ben-xvi_20090619_prayer-anno-sac.html
+- Biblia, Libro del Pueblo de Dios, edición consultable en el archivo de la Santa Sede: https://press.vatican.va/archive/ESL0506/_PJG.HTM
+
+### Estado y alcance
+
+Las 27 propuestas quedan en `PROPUESTA_PREPARADA`, no aprobadas para publicación. Se completó la preparación editorial de las preguntas, intenciones, compromisos y referencias. No se modificaron los JSON, servicios, catálogo de la aplicación ni `main`. Antes de implementar: cotejar la transcripción literal de cada pasaje en una edición católica definida, resolver derechos, revisar la similitud semántica y verificar cómo el servicio dinámico presenta cada lectura.
