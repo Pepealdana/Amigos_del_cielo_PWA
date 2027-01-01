@@ -36,6 +36,8 @@ Consultar siempre los archivos actuales del repositorio; no confiar en copias an
 
 Si hay discrepancias entre la bitácora y GitHub, prevalecen los archivos, commits, ramas y estados reales de GitHub. Si la matriz y un JSON discrepan en tema, título o intención, no sobrescribir a ciegas: cotejar el JSON vigente, documentar la discrepancia y corregir la matriz mediante commit.
 
+**Distinción obligatoria de intenciones:** para la columna `intencion_dia`, la fuente es `days[n].intention` del JSON, porque es la intención que se muestra dentro de la jornada diaria. El arreglo raíz `intentions[]` alimenta una sección general independiente («Intenciones»); no debe asignarse a los días por su posición ni copiarse en `intencion_dia`. Si ambos datos difieren, conservarlos diferenciados y documentar la relación en `observaciones`.
+
 ## 4. Criterios de selección de citas
 
 - Buscar primero escritos auténticos del santo o beato cuando existan y sean pertinentes a la jornada.
