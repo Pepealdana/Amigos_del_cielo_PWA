@@ -2124,3 +2124,5 @@ El usuario aprobó globalmente las nueve jornadas de Nuestra Señora de Suyapa, 
 - Recuento recalculado en la matriz completa: 85/119 novenas y 765/1.071 jornadas aprobadas (71.43 %). La novena 86 sigue pendiente de aprobación.
 - JSON de Caridad del Cobre conserva SHA `7e4c1ca909d1daa02c049e6b00f316a8c514028d`; sin modificaciones.
 - Propuesta actual `c56e739732451a075d4d93c0f02d920f46d85782`; matriz actual `aa64daf877c01a0f95d86e4967a028900c263a99`.
+
+- Corrección de trazabilidad: la propuesta se actualizó al último recuento validado de 207/207 campos obligatorios completos y cero vacíos; commit `e1a83224d7d07af3f52f9a67030631a86a0be8ac`.
