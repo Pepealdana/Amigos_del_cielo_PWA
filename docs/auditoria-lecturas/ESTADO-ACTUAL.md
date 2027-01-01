@@ -1680,3 +1680,15 @@ Esta sección **sustituye el diagnóstico preliminar anterior** del bloque 13. S
 - Validación repetida: 90 registros, 29 columnas, 90 claves únicas, ninguna fila malformada y ningún bloque general de control incrustado en el CSV. Commit de matriz: f708cfcc3985b7187b1fcae951c968b1533e12fc.
 - El informe de cotejo documenta la reparación (commit 434667d1646d388351855854ba577cfcbee06852).
 - La reparación es estructural y de separación de campos; no certifica las fuentes que aún carecen de localizador individual ni completa el cotejo de repetición contra las 1.071 jornadas. Las diez novenas permanecen en propuesta_en_revision; no se modifica ningún JSON, no se integra contenido y no se fusiona el PR #246.
+
+
+### 2027-01-01 — Resolución del cotejo transversal de referencias y saneamiento del CSV maestro
+
+- Se reconstruyó `matriz-lecturas.csv`: se recuperaron 130 fragmentos que habían quedado como líneas físicas separadas y se incorporaron al campo `observaciones` de la jornada anterior, identificados como fragmentos recuperados. Se sincronizaron las 90 filas del bloque 47–71 desde el consolidado saneado.
+- Validación posterior: **1.071 registros, 29 columnas, 1.071 claves únicas y cero filas malformadas**. La matriz maestra vuelve a ser procesable como CSV. Commit: `62556d376d89feb39c27fecfd16688892792ad63`; la actualización posterior de Santa Marta está en `c2ac1e4a3d8d99d663486f6f0158fc5d514c186e`.
+- El cotejo exacto de referencias bíblicas explícitas encontró cinco coincidencias entre novenas: Gálatas 6,1–5 (San Chárbel 49 d6 / San Roque 57 d5), Hechos 2,42–47 (San Chárbel 49 d3 / Michael McGivney 71 d2), 1 Corintios 12,12–27 (San Roque 57 d7 / Michael McGivney 71 d8) y Salmo 34 (San Cosme y San Damián 32 d5 / Santa Marta de Betania 50 d7), además de las tres del bloque que incluyen las anteriores.
+- Se resolvieron mediante pasajes católicos distintos y localizados: San Chárbel d6 → Romanos 12,15–18; San Roque d5 → Eclesiástico 7,35; McGivney d2 → 1 Pedro 2,4–10; McGivney d8 → Efesios 4,1–6; Santa Marta d7 → Lucas 10,38–42. Se actualizaron matriz y propuestas disponibles. Las cinco nuevas referencias se cotejaron en *El libro del Pueblo de Dios* (1990), archivo de la Santa Sede.
+- Reejecución del control sobre las **1.071 jornadas**: cero duplicados exactos entre novenas en las referencias bíblicas explícitas del campo `obra`. Esto no certifica ausencia de similitud semántica entre todas las paráfrasis.
+- El consolidado 47–71 conserva 90 filas y 29 columnas. Después de completar las referencias nuevas, siguen pendientes 59 celdas de edición/traducción y 46 URL directas, principalmente por localizadores individuales de fuentes personales/institucionales aún no cotejados. No se inventaron.
+- Informe completo: `docs/auditoria-lecturas/INFORME-COTEJO-TRANSVERSAL-47-71.md`, commit `63bf1a084ef4ab867ff6211631d2f6b0f0d3ba4a`.
+- Las diez novenas del bloque siguen `propuesta_en_revision`; no se modifica el porcentaje aprobado, no se modifican JSON, no se integra contenido y PR #246 permanece sin fusionar. Los derechos siguen separados.
