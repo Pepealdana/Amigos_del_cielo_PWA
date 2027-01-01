@@ -1,3 +1,24 @@
+# Estado operativo vigente — 2027-01-01
+
+## Último cierre confirmado
+
+- **Aprobación global del usuario:** novenas 47 Santa Bernardita Soubirous, 48 Santa Clara de Asís, 49 San Chárbel Makhlouf, 56 Santa Bárbara, 57 San Roque, 58 San Pancracio, 68 San Nicolás de Tolentino, 69 Beata Clara Fey, 70 Beata Chiara Luce Badano y 71 Beato Michael McGivney. Aprobadas las 90 jornadas, nueve por novena.
+- En `matriz-lecturas.csv`, las 90 filas tienen `revision_editorial=aprobada_por_usuario`. Las diez propuestas individuales también registran la aprobación.
+- Se completaron los **18 campos de edición/traducción** y **46 localizadores directos** que faltaban en el bloque. Cero vacíos en esos dos campos entre las 90 jornadas.
+- Revisión semántica de similitudes completada contra la matriz de 1.071 jornadas; se ajustaron solapamientos y el último filtro léxico no dejó pares inter-novena por encima de 0,45. La similitud automática no sustituye revisión editorial.
+- Matriz validada: 1.071 registros, 29 columnas, 1.071 claves únicas, cero filas malformadas. No se alteraron los JSON.
+- **Avance editorial esperado tras esta aprobación:** 78/119 novenas = 702/1.071 jornadas = 65,55 %. Recalcular siempre desde la matriz real antes de usar este valor.
+- **Siguiente novena esperada:** 79, Nuestra Señora del Carmen. Confirmar orden en `data/catalog/maria.json` y estado en la matriz antes de iniciar.
+- **GitHub:** repositorio `Pepealdana/Amigos_del_cielo_PWA`; rama `audit/lecturas-diarias-matriz-base`; PR #246 abierto como Draft, sin fusionar. No fusionar.
+- Derechos de autor permanecen separados y pendientes de revisión transversal. Integración PWA `no_integrada`; no modificar JSON ni publicar sin autorización.
+- Comando para recuperar el proyecto en chats nuevos: `docs/auditoria-lecturas/COMANDO-CONTINUIDAD-NUEVO-CHAT.md`.
+
+## Regla de continuidad
+
+Antes de cada sesión, verificar el último commit y SHA de la matriz en GitHub; leer instrucciones maestras, control de calidad, README, schema y esta bitácora. La matriz real es la fuente de estados por jornada. No confiar en porcentajes antiguos del chat ni saltar novenas pendientes. Al cerrar, actualizar los documentos maestros y este estado.
+
+---
+
 ### 2026-12-31 — Nuevo criterio de cierre y recuperación de novenas pendientes
 
 - Acuerdo del usuario: validar, corregir y completar cada novena que tenga trabajo pendiente antes de avanzar a la siguiente. La unidad de aprobación sigue siendo la novena completa de nueve jornadas.
