@@ -1,6 +1,6 @@
 # Propuesta editorial integral — Beato Ceferino Namuncurá (novena 73)
 
-**Archivo cotejado:** `v=>v`  
+**Archivo cotejado:** `data/beato-ceferino-namuncura.json`  
 **Estado:** propuesta editorial documentada; pendiente de aprobación del usuario.  
 **Derechos:** diferidos expresamente a la revisión transversal cuando finalicen las 119 novenas. No se evalúan ni bloquean esta fase.
 
