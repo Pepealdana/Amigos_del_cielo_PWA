@@ -68,7 +68,7 @@ La versión anterior repetía la carta de 1878 a Rev. Alphonse Magnien como fuen
 ### Día 8 — Laicos y comunidad: Colaborar para el bien común
 - **Intención:** Por los laicos que sirven en parroquias, movimientos, familias y obras de caridad.
 - **Lectura y reflexión:** La misión eclesial se enriquece con la participación corresponsable de los bautizados. La asociación promovida por McGivney ofreció un marco fraterno para que los laicos colaboraran en el apoyo a las familias.
-- **Fuente:** Knights of Columbus, historia institucional de la fundación y desarrollo de los consejos; lectura contextual de 1 Corintios 12,12–27, *El libro del Pueblo de Dios* (1990), paráfrasis original.
+- **Fuente:** Knights of Columbus, historia institucional de la fundación y desarrollo de los consejos; Efesios 4,1–6, *El libro del Pueblo de Dios* (1990), paráfrasis original. [Texto bíblico](https://www.vatican.va/archive/ESL0506/_PZ2.HTM).
 - **Para meditar:** ¿Qué capacidad puedo poner al servicio de mi comunidad?
 - **Compromiso:** Ofrece tiempo o una habilidad a una iniciativa comunitaria.
 - **Oración:** Beato Michael, inspira en nosotros colaboración responsable y servicio. Amén.
