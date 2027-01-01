@@ -8551,6 +8551,58 @@
       "rights_status": "pendiente_revision_global",
       "copyright_notice": "Biografía institucional web; la consulta no implica licencia de reproducción.",
       "note": "Fuente institucional en español usada para corroborar cronología y cargos; las propuestas son paráfrasis editoriales originales."
+    },
+    {
+      "id": "vatican-dicastery-laura-vicuna",
+      "title": "Laura Vicuña — biografía y homilía de beatificación",
+      "author": "San Juan Pablo II; Dicasterio para las Causas de los Santos",
+      "organization": "Santa Sede",
+      "url": "https://www.causesanti.va/it/santi-e-beati/laura-vicuna.html",
+      "type": "official-beatification-biography-and-homily",
+      "location": "Biografía y homilía de beatificación, Colle Don Bosco, 3-09-1988, especialmente §§1-6",
+      "accessed": "2026-12-31",
+      "rights_status": "pendiente_revision_global",
+      "copyright_notice": "Documento oficial de la Santa Sede; disponibilidad pública no equivale a permiso de reproducción.",
+      "note": "Fuente oficial para formación salesiana, deseos de consagración, vida familiar, ofrecimiento, agresión sufrida, enfermedad y beatificación. Se utilizan paráfrasis editoriales propias."
+    },
+    {
+      "id": "salesian-liturgical-office-laura-vicuna-es",
+      "title": "Beata Laura Vicuña — Oficio de lectura y formulario litúrgico del 22 de enero",
+      "author": "Familia Salesiana; texto biográfico de Augusto Crestanello",
+      "organization": "Archivo Salesiano",
+      "url": "https://archive.sdb.org/Documenti/Santita/liturgia/pdf/Vicuna_Colletta_Ufficio_es.pdf",
+      "type": "official-liturgical-office-and-biographical-testimony",
+      "location": "Oficio de lectura, segunda lectura, pp. 227 ss. del Summarium de 1969 citado; Laudes, lectura breve y preces",
+      "accessed": "2026-12-31",
+      "rights_status": "pendiente_revision_global",
+      "copyright_notice": "Formulario litúrgico y biografía reproducidos en archivo institucional; no se presume licencia de reutilización.",
+      "note": "La fuente transmite dichos orales de Laura según su directora y el primer biógrafo. No constituye un corpus de escritos personales de Laura."
+    },
+    {
+      "id": "salesian-mass-laura-vicuna-es",
+      "title": "Beata Laura Vicuña — formulario de la Misa del 22 de enero",
+      "author": "Familia Salesiana",
+      "organization": "Archivo Salesiano",
+      "url": "https://archive.sdb.org/ESP/pdf/Vicuna_Messa_es.pdf",
+      "type": "official-liturgical-mass-formulary",
+      "location": "Memoria litúrgica, relato biográfico, oración colecta, prefacio y antífonas",
+      "accessed": "2026-12-31",
+      "rights_status": "pendiente_revision_global",
+      "copyright_notice": "Formulario litúrgico institucional; consulta pública no concede permiso de reproducción.",
+      "note": "Fuente para el contexto eucarístico, cronología y tradición litúrgica de la memoria."
+    },
+    {
+      "id": "bible-pueblo-dios-1990-vatican-archive",
+      "title": "El libro del Pueblo de Dios — traducción argentina (1990)",
+      "author": "Equipo de traducción de El libro del Pueblo de Dios",
+      "organization": "Archivo bíblico de Vatican.va",
+      "url": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+      "type": "catholic-bible-translation",
+      "location": "Pasajes de 1 Jn 3,18; Jn 6,51-58; 1 Pe 1,14-16; Ef 4,31-32; Mc 8,34-35; 2 Co 12,9-10; Rm 12,4-8; Lc 15,11-32; Jn 15,1-8",
+      "accessed": "2026-12-31",
+      "rights_status": "pendiente_revision_global",
+      "copyright_notice": "La consulta en Vatican.va no equivale a permiso de reproducción; mantener paráfrasis originales y revisar derechos antes de integrar.",
+      "note": "Los nueve pasajes fueron cotejados en las páginas de capítulo correspondientes del archivo bíblico del Vaticano. Se evitan citas textuales extensas."
     }
   ]
 }
