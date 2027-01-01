@@ -3,7 +3,8 @@
 **Novena n.º 69 del catálogo maestro.**  
 **Archivo cotejado:** `data/beata-clara-fey.json`  
 **SHA del JSON vigente:** `8b103d831938ab0b031540eda8c861e569f2872e`  
-**Estado:** propuesta completa pendiente de aprobación global. No integrada.  
+**Estado:** aprobada globalmente por el usuario el 2027-01-01.
+**Aprobación global:** aprobada por el usuario el 2027-01-01. Las nueve filas de la matriz están en `aprobada_por_usuario`; `integracion_app=no_integrada`. Los derechos siguen pendientes de revisión jurídica transversal.
 **Fecha de cotejo:** 2026-12-31.
 
 ## Hilo conductor
