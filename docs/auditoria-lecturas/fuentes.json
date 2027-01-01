@@ -8798,6 +8798,45 @@
       "rights_status": "pendiente_revision_global",
       "copyright_notice": "La consulta pública no equivale a permiso de reproducción; se utilizan paráfrasis editoriales originales.",
       "note": "Pasaje cotejado en el capítulo exacto; referencia asignada a la jornada 4 sobre la coherencia y el ejemplo en la enseñanza."
+    },
+    {
+      "id": "guadalupe-letras-a-un-santo-2018",
+      "title": "Letras a un santo. Cartas de Guadalupe Ortiz de Landázuri a san Josemaría Escrivá",
+      "author": "Guadalupe Ortiz de Landázuri; selección y edición de María del Rincón y María Teresa Escobar",
+      "organization": "Oficina de Información del Opus Dei",
+      "url": "https://multimedia.opusdei.org/pdf/es/letras-a-un-santo.pdf",
+      "type": "published-primary-correspondence",
+      "location": "Selección de cartas conservadas en el Archivo General de la Prelatura; correspondencia 19-03-1944 a 22-06-1975; referencias concretas registradas por día en matriz",
+      "accessed": "2026-12-31",
+      "rights_status": "pendiente_revision_global",
+      "copyright_notice": "© Oficina de Información del Opus Dei, 2018. La publicación de cartas y su consulta pública no concede permiso de reproducción. Las propuestas de la matriz son paráfrasis editoriales propias; revisar derechos al finalizar las 119 novenas.",
+      "note": "Fuente primaria mediada: son cartas auténticas de Guadalupe, pero la selección, transcripción y notas proceden de la edición de 2018. La propia publicación indica que las cartas se conservan en el Archivo General de la Prelatura. No se consultaron los facsímiles originales."
+    },
+    {
+      "id": "guadalupe-sagarra-cartas-trabajo-2019",
+      "title": "Guadalupe Ortiz de Landázuri, ciudadana de su tiempo. La santificación del trabajo desde sus cartas a San Josemaría",
+      "author": "Adelaida Sagarra Gamazo",
+      "organization": "Romana; Biblioteca Virtual Josemaría Escrivá de Balaguer y Opus Dei",
+      "url": "https://cedejbiblioteca.unav.edu/web/centro-de-estudios-josemaria-escriva/biblioteca-virtual/high.raw?attachment=Guadalupe+Ortiz+de+Land%C3%A1zuri%2C+ciudadana+de+su+tiempo.+La+santificaci%C3%B3n+del+trabajo+desde+sus+cartas+a+San+Josemar%C3%ADa..pdf&id=0000015930&name=00000001.original.pdf",
+      "type": "academic-study-primary-source-analysis",
+      "location": "Romana, enero-junio 2019, pp. 161–167; análisis histórico de su correspondencia",
+      "accessed": "2026-12-31",
+      "rights_status": "pendiente_revision_global",
+      "copyright_notice": "Artículo académico protegido; se utiliza como fuente bibliográfica y de contexto, sin reproducir fragmentos extensos.",
+      "note": "Estudio de Adelaida Sagarra Gamazo que analiza la correspondencia de Guadalupe como fuente histórica para comprender su trabajo profesional y su espiritualidad laical."
+    },
+    {
+      "id": "guadalupe-montero-mujeres-mexicanas-2023",
+      "title": "Mujeres mexicanas del Opus Dei en otras repúblicas americanas (1951–1956)",
+      "author": "Mercedes Montero",
+      "organization": "Studia et Documenta 17 (2023); Biblioteca Virtual Josemaría Escrivá de Balaguer y Opus Dei",
+      "url": "https://cedejbiblioteca.unav.edu/web/centro-de-estudios-josemaria-escriva/biblioteca-virtual/high.raw?attachment=Mujeres+mexicanas+del+Opus+Dei+en+otras+rep%C3%BAblicas+americanas+%281951-1956%29..pdf&id=0000016692&name=00000001.original.pdf",
+      "type": "academic-historical-study-primary-sources",
+      "location": "SetD 17 (2023), pp. 111–130; investigación basada en correspondencia conservada en el Archivo General de la Prelatura",
+      "accessed": "2026-12-31",
+      "rights_status": "pendiente_revision_global",
+      "copyright_notice": "Artículo académico protegido; se utiliza para contexto y verificación, sin reproducción extensa.",
+      "note": "Estudio basado en cartas de Guadalupe y de otras mujeres que participaron en los inicios de la labor en México y otros países; permite contextualizar la agencia y colaboración de mujeres mexicanas."
     }
   ]
 }
