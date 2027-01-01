@@ -1,3 +1,14 @@
+# Indicador de preparación estructural — 2027-01-01
+
+La matriz contiene ahora 711/1.071 filas con `tema_dia`, `titulo_dia` e `intencion_dia` transcritos/cotejados contra el JSON vigente (66,39 %). De esas 711, 702 corresponden a jornadas aprobadas y 9 a la novena 79 en propuesta. Este indicador es independiente de la aprobación editorial: el avance aprobado sigue siendo 702/1.071 jornadas (65,55 %). La matriz mantiene 1.071 filas y 29 columnas; 360 filas aún carecen de al menos un campo obligatorio del esquema.
+
+La novena 79 tiene sus nueve filas con los campos obligatorios completos. En `intencion_dia` se conserva el texto original del JSON; la intención nueva se registra separadamente como propuesta en `observaciones` y en la propuesta editorial. El JSON no se modificó.
+
+- Commit de propuesta con conteo bíblico corregido: `47e1a2c8500e88945d8f96d2c0fd565eca5ad59e`.
+
+
+---
+
 # Corrección de trazabilidad de intenciones — 2027-01-01
 
 Se ajustó la matriz para respetar el esquema: `intencion_dia` conserva ahora literalmente la intención vigente del JSON por posición de jornada. La intención nueva no se presenta como dato ya existente; se registra por separado en `observaciones` y en la tabla comparativa de la propuesta. Los temas y títulos se mantienen cotejados con el JSON. No se modificó ningún JSON.
