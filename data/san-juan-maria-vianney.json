@@ -59,6 +59,105 @@
       "organization": "Santa Sede — Benedicto XVI",
       "url": "https://www.vatican.va/content/benedict-xvi/es/audiences/2009/documents/hf_ben-xvi_aud_20090805.html",
       "type": "official"
+    },
+    {
+      "title": "Préface aux sermons du bienheureux curé d'Ars",
+      "author": "San Juan María Vianney / edición histórica de Sermons du Curé d'Ars",
+      "organization": "Livres-Mystiques",
+      "url": "https://livres-mystiques.com/partieTEXTES/Ars/Sermons/tome1/preface.html",
+      "location": "Prefacio: origen y conservación de los manuscritos; composición en Ars entre 1818 y 1827",
+      "type": "primary-sermon-manuscript-transmitted",
+      "note": "El prefacio refiere el testimonio de contemporáneos y afirma que la inspección de los manuscritos confirma que Vianney escribió los sermones. No presentar la transcripción web como facsímil. Paráfrasis editorial original; derechos de la transcripción digital por evaluar."
+    },
+    {
+      "title": "Approbation de la première édition des Sermons du Curé d'Ars",
+      "author": "San Juan María Vianney / edición histórica de Sermons du Curé d'Ars",
+      "organization": "Livres-Mystiques",
+      "url": "https://livres-mystiques.com/partieTEXTES/Ars/Sermons/tome1/approb.html",
+      "location": "Aprobación del 20 de agosto de 1882; se indica que el manuscrito fue entregado a la imprenta",
+      "type": "primary-sermon-manuscript-transmitted",
+      "note": "La aprobación eclesiástica de la primera edición no equivale a una licencia de reproducción de la transcripción digital. Paráfrasis editorial original; derechos de la transcripción digital por evaluar."
+    },
+    {
+      "title": "Sur le service de Dieu",
+      "author": "San Juan María Vianney / edición histórica de Sermons du Curé d'Ars",
+      "organization": "Livres-Mystiques",
+      "url": "https://livres-mystiques.com/partieTEXTES/Ars/Sermons/Tome3/sermon5.htm",
+      "location": "Tomo III, 13.º domingo después de Pentecostés",
+      "type": "primary-sermon-manuscript-transmitted",
+      "note": "Sermón transmitido por la edición histórica de los manuscritos de Vianney. Paráfrasis editorial original; derechos de la transcripción digital por evaluar."
+    },
+    {
+      "title": "Sur les tentations",
+      "author": "San Juan María Vianney / edición histórica de Sermons du Curé d'Ars",
+      "organization": "Livres-Mystiques",
+      "url": "https://livres-mystiques.com/partieTEXTES/Ars/Sermons/tome1/tentation16.html",
+      "location": "Tomo I, primer domingo de Cuaresma, primer sermón",
+      "type": "primary-sermon-manuscript-transmitted",
+      "note": "Sermón transmitido por la edición histórica de los manuscritos de Vianney. Paráfrasis editorial original; derechos de la transcripción digital por evaluar."
+    },
+    {
+      "title": "Sur les ennemis de notre salut",
+      "author": "San Juan María Vianney / edición histórica de Sermons du Curé d'Ars",
+      "organization": "Livres-Mystiques",
+      "url": "https://livres-mystiques.com/partieTEXTES/Ars/Sermons/tome1/ennemi13.html",
+      "location": "Tomo I, cuarto domingo después de Epifanía",
+      "type": "primary-sermon-manuscript-transmitted",
+      "note": "Sermón transmitido por la edición histórica de los manuscritos de Vianney. Paráfrasis editorial original; derechos de la transcripción digital por evaluar."
+    },
+    {
+      "title": "Sur la Pénitence",
+      "author": "San Juan María Vianney / edición histórica de Sermons du Curé d'Ars",
+      "organization": "Livres-Mystiques",
+      "url": "https://livres-mystiques.com/partieTEXTES/Ars/Sermons/tome1/penite15.html",
+      "location": "Tomo I, Miércoles de Ceniza",
+      "type": "primary-sermon-manuscript-transmitted",
+      "note": "Sermón transmitido por la edición histórica de los manuscritos de Vianney. Paráfrasis editorial original; derechos de la transcripción digital por evaluar."
+    },
+    {
+      "title": "Sur l'amour du prochain",
+      "author": "San Juan María Vianney / edición histórica de Sermons du Curé d'Ars",
+      "organization": "Livres-Mystiques",
+      "url": "https://livres-mystiques.com/partieTEXTES/Ars/Sermons/Tome3/sermon3.htm",
+      "location": "Tomo III, 12.º domingo después de Pentecostés, tercer sermón",
+      "type": "primary-sermon-manuscript-transmitted",
+      "note": "Sermón transmitido por la edición histórica de los manuscritos de Vianney. Paráfrasis editorial original; derechos de la transcripción digital por evaluar."
+    },
+    {
+      "title": "Sur l'humilité",
+      "author": "San Juan María Vianney / edición histórica de Sermons du Curé d'Ars",
+      "organization": "Livres-Mystiques",
+      "url": "https://livres-mystiques.com/partieTEXTES/Ars/Sermons/Tome3/sermon8.htm",
+      "location": "Tomo III, 16.º domingo después de Pentecostés",
+      "type": "primary-sermon-manuscript-transmitted",
+      "note": "Sermón transmitido por la edición histórica de los manuscritos de Vianney. Paráfrasis editorial original; derechos de la transcripción digital por evaluar."
+    },
+    {
+      "title": "Sur la parole de Dieu",
+      "author": "San Juan María Vianney / edición histórica de Sermons du Curé d'Ars",
+      "organization": "Livres-Mystiques",
+      "url": "https://livres-mystiques.com/partieTEXTES/Ars/Sermons/tome1/parole14.html",
+      "location": "Tomo I, domingo de Sexagésima",
+      "type": "primary-sermon-manuscript-transmitted",
+      "note": "Sermón transmitido por la edición histórica de los manuscritos de Vianney. Paráfrasis editorial original; derechos de la transcripción digital por evaluar."
+    },
+    {
+      "title": "Sur la Sanctification du Chrétien",
+      "author": "San Juan María Vianney / edición histórica de Sermons du Curé d'Ars",
+      "organization": "Livres-Mystiques",
+      "url": "https://livres-mystiques.com/partieTEXTES/Ars/Sermons/tome1/sanctif8.html",
+      "location": "Tomo I, primer domingo del año",
+      "type": "primary-sermon-manuscript-transmitted",
+      "note": "Sermón transmitido por la edición histórica de los manuscritos de Vianney. Paráfrasis editorial original; derechos de la transcripción digital por evaluar."
+    },
+    {
+      "title": "Sur les Rogations et les Processions",
+      "author": "San Juan María Vianney / edición histórica de Sermons du Curé d'Ars",
+      "organization": "Livres-Mystiques",
+      "url": "https://www.livres-mystiques.com/partieTEXTES/Ars/Sermons/tome2/rogation5.html",
+      "location": "Tomo II, sección sobre rogativas, abstinencia y petición de buenos sacerdotes",
+      "type": "primary-sermon-manuscript-transmitted",
+      "note": "Sermón transmitido por la edición histórica de los manuscritos de Vianney. Paráfrasis editorial original; derechos de la transcripción digital por evaluar."
     }
   ],
   "days": [
