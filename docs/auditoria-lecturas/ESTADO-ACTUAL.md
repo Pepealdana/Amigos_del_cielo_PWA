@@ -1476,3 +1476,15 @@ Esta sección **sustituye el diagnóstico preliminar anterior** del bloque 13. S
 - Avance editorial aprobado se mantiene en **585/1.071 jornadas (54,62 %)** y **65/119 novenas completas (54,62 %)**. La preparación de Fulton Sheen se informa por separado.
 - El PR #246 continúa abierto, en Draft y sin fusionar.
 - **Siguiente paso:** presentar la propuesta para aprobación global. No iniciar la novena 78 hasta recibir aprobación expresa.
+
+
+### 2026-12-31 — Aprobación de la novena 77 y corrección del cómputo de avance
+
+- El usuario aprobó globalmente la propuesta editorial de **Beato Fulton J. Sheen (novena 77)**.
+- Se actualizaron las nueve filas de Fulton Sheen en `docs/auditoria-lecturas/matriz-lecturas.csv` a `revision_editorial=aprobada_por_usuario`. Commit: `d10e4de59e7cce7ab2fcc201afa170e60d3858c0`.
+- Se corrigió una cifra errónea de la entrada anterior: el conteo verificable de la matriz antes de aprobar Fulton era **64/119 novenas completas (576/1.071 jornadas; 53,78 %)**, no 65. El estado anterior había contado una novena de más. La matriz actual ya contiene las nueve jornadas aprobadas de Guadalupe (76), y ahora también las nueve de Fulton (77).
+- **Avance editorial aprobado actualizado: 65/119 novenas completas, equivalentes a 585/1.071 jornadas (54,62 %).** El cálculo considera novenas con nueve filas y estado editorial aprobado (`aprobada` o `aprobada_por_usuario`); no cuenta propuestas pendientes ni integración.
+- Orden del catálogo confirmado: 68 novenas en `santos.json` y 9 en `beatos.json`; Fulton Sheen ocupa la posición global 77. La categoría siguiente es `maria.json`; su primer elemento es **Nuestra Señora de Guadalupe**, que corresponde a la **novena 78**.
+- Derechos de las fuentes de Fulton y de la traducción bíblica siguen pendientes de revisión global. El JSON de Fulton permanece intacto y no se integró contenido en la PWA; no se ejecutaron pruebas de integración ni visuales.
+- El PR #246 permanece abierto como Draft y sin fusionar.
+- **Siguiente paso:** iniciar diagnóstico integral de la novena 78, Nuestra Señora de Guadalupe, cotejando catálogo, JSON, matriz, fuentes y duplicados. No avanzar a la 79 hasta presentar y recibir aprobación global de la 78.
