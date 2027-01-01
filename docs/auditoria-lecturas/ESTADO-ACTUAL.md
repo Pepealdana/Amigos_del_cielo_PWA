@@ -1,3 +1,22 @@
+### 2026-12-31 — Inicio del diagnóstico integral de la novena 79
+
+- Confirmado en `data/catalog/maria.json` y `data/virgen-del-carmen.json`: la siguiente novena del orden maestro es 79, Nuestra Señora del Carmen; nueve jornadas en el JSON. No existe todavía propuesta editorial independiente ni contenido de auditoría en las nueve filas de la matriz.
+- Diagnóstico preliminar de coherencia del JSON:
+  - Día 1: el tema «El Carmelo: buscar a Dios» se relaciona mejor con la experiencia de Elías y la escucha de Dios en el silencio (1 Re 19,9-13) que con el episodio del fuego de 1 Re 18,36-39. Candidato pendiente de cotejo final en la edición bíblica autorizada.
+  - Día 2: «María escucha la Palabra» y su intención se refieren a la escucha y el discernimiento; el aprendizaje actual deriva hacia la construcción comunitaria. Revisar para que la reflexión corresponda a María como oyente de la Palabra.
+  - Día 3: «María dice sí» y la intención vocacional mantienen coherencia; conservar el énfasis en libertad, discernimiento y disponibilidad, sin convertir la obediencia en pasividad.
+  - Día 4: «María conduce a Cristo» y Caná son pertinentes; reforzar el vínculo entre las palabras de María y la obediencia a Jesús, sin presentar a María como centro autónomo.
+  - Día 5: «María acompaña los caminos» tiene una intención concreta por conductores, transportadores, viajeros, marineros y pescadores. La enseñanza actual trata del escapulario; reubicarla o reescribirla para insistir en prudencia, cuidado de la vida y confianza sin prometer inmunidad ante accidentes.
+  - Día 6: «El escapulario como compromiso» es el lugar adecuado para explicar el escapulario como signo de pertenencia, oración y compromiso cristiano, no como amuleto ni garantía automática. El aprendizaje actual sobre seguridad en los viajes está desalineado.
+  - Día 7: «María junto al que sufre» e intención por enfermos, personas en duelo y sufrimiento prolongado requieren una reflexión sobre presencia, escucha y compasión; el aprendizaje actual se desvía hacia la identidad de la devoción popular.
+  - Día 8: «María y la comunidad» pide desarrollar la oración compartida de María con los discípulos y la comunión eclesial; la sección histórica actual vuelve al escapulario.
+  - Día 9: el cierre debe integrar oración, perseverancia y servicio, con Cristo como destino del camino; evitar repetir el desarrollo del día 1.
+- Se detectaron referencias bíblicas del JSON con posibles repeticiones en la matriz: Salmo 121,1-8 (ya utilizado en otra novena), Gálatas 3,27 (varias coincidencias) y Hebreos 12,1-3 (varias coincidencias). Lucas 2,19 también aparece en un registro histórico de sustitución. No reutilizar estas referencias sin una justificación excepcional; priorizar pasajes distintos y cotejados en `El libro del Pueblo de Dios` (1990).
+- Fuentes oficiales localizadas para el mapa temático: Ángelus de Juan Pablo II (24-07-1988), Mensaje a la Orden del Carmen (26-03-2001), Directorio sobre la piedad popular y la liturgia (2002, n. 205), catequesis de Juan Pablo II sobre la comunidad apostólica en oración (21-06-1989) y documentación de la Conferencia Episcopal de Colombia sobre la devoción en caminos, ríos y mares. Estas fuentes orientan la investigación, pero no equivalen a permiso de reproducción.
+- La propuesta integral aún no está redactada ni aprobada. No se modificó `data/virgen-del-carmen.json` ni se marcaron filas de matriz como verificadas o aprobadas. Próximo paso: completar la investigación comparativa de las nueve jornadas, validar pasajes bíblicos no repetidos en la traducción obligatoria, redactar propuesta integral y documentar las nueve filas antes de presentarla al usuario.
+
+---
+
 ### 2026-12-31 — Aprobación de la novena 78 y conciliación del avance global
 
 - El usuario aprobó globalmente la novena 78, Nuestra Señora de Guadalupe. Se registró `revision_editorial=aprobada_por_usuario` en sus nueve jornadas. La propuesta editorial se actualizó para reflejar la aprobación. El JSON `data/virgen-de-guadalupe.json` permanece intacto; la integración PWA no se ha realizado.
