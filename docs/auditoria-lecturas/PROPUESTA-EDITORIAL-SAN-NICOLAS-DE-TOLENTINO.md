@@ -74,7 +74,7 @@ La caridad no se limita a sentir pena ni a hablar de solidaridad. Exige reconoce
 
 **Para meditar:** ¿Qué forma de compartir mis recursos puedo ofrecer sin exponer ni infantilizar a quien recibe?
 
-**Intención del día:** Por quienes atraviesan procesos de conversión y necesitan fortaleza.
+**Intención del día (propuesta de ajuste):** Por quienes viven pobreza, abandono o necesidades materiales y espirituales.
 
 **Compromiso del día:** Reconoce una decisión que necesitas cambiar y da hoy un primer paso posible.
 
@@ -107,7 +107,7 @@ La persona enferma no se reduce a su diagnóstico ni a la ayuda que necesita. Ac
 
 **Para meditar:** ¿Qué necesita una persona enferma para sentirse acompañada como persona y no tratada solamente como un caso?
 
-**Intención del día:** Por estudiantes, docentes y personas que buscan la verdad.
+**Intención del día (propuesta de ajuste):** Por las personas enfermas, quienes las cuidan y quienes trabajan por su dignidad.
 
 **Compromiso del día:** Lee un pasaje del Evangelio y anota una frase que ilumine tu jornada.
 
@@ -204,7 +204,7 @@ La fidelidad se construye en las tareas ordinarias: cumplir la palabra, trabajar
 
 **Para meditar:** ¿Qué pequeño compromiso he dejado a medias y cómo puedo retomarlo hoy con honestidad?
 
-**Intención del día:** Por quienes viven dificultades y necesitan humildad para pedir ayuda.
+**Intención del día (propuesta de ajuste):** Por quienes buscan vivir con fidelidad y responsabilidad en sus tareas cotidianas.
 
 **Compromiso del día:** Reconoce un error y, si es posible, busca repararlo con humildad.
 
@@ -237,7 +237,7 @@ La esperanza cristiana no niega la tristeza por la muerte. Nos permite llorar, r
 
 **Para meditar:** ¿Qué persona fallecida deseo recordar en mi oración y a quién puedo acompañar en su memoria?
 
-**Intención del día:** Por enfermos, pobres y personas que necesitan acompañamiento.
+**Intención del día (propuesta de ajuste):** Por los difuntos y por quienes atraviesan el duelo.
 
 **Compromiso del día:** Acompaña a alguien que necesite ser escuchado o ayudado.
 
@@ -317,4 +317,4 @@ La oración y el servicio no compiten. La oración orienta el corazón y las obr
 - Reflexiones y preguntas comparadas contra el resto de la matriz; se corrigieron similitudes de formulación.
 - Derechos de las fuentes pendientes de evaluación.
 - No se modificó el JSON ni se integró contenido a la PWA.
-- La propuesta requiere aprobación global del usuario antes de iniciar la siguiente novena.
+- La propuesta requiere aprobación global del usuario antes de iniciar la siguiente novena. Las intenciones de los días 2, 3, 6 y 7 se presentan como ajustes editoriales; la matriz conserva en `intencion_dia` la intención vigente del JSON hasta que el usuario apruebe la propuesta.
