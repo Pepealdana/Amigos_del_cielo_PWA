@@ -1412,3 +1412,13 @@ Esta sección **sustituye el diagnóstico preliminar anterior** del bloque 13. S
 - Derechos y licencias continúan diferidos a la revisión transversal al finalizar las 119 novenas, según instrucción expresa del usuario.
 - El avance aprobado pasa a 576/1.071 jornadas (53,78 %) y 64/119 novenas completas (53,78 %). No se mezcla con el indicador de preparación documental.
 - Siguiente novena en orden de catálogo: 76, Beata Guadalupe Ortiz de Landázuri. Se inicia su diagnóstico; no se modifica el JSON ni se integra contenido.
+
+
+### 2026-12-31 — Aprobación editorial global de novena 75: Beata Laura Vicuña
+
+- El usuario aprobó expresamente la propuesta integral de la novena 75.
+- Se actualizaron las nueve filas de la matriz a `revision_editorial=aprobada_por_usuario`; commit `572874b0435b5bf8a2f22b92f9b07d634f935e5f`.
+- La aprobación es editorial: no autoriza integrar el JSON ni resuelve los derechos. `data/beata-laura-vicuna.json` permanece intacto.
+- Los derechos continúan diferidos a la revisión transversal al finalizar las 119 novenas, según instrucción expresa del usuario.
+- El avance aprobado pasa a 576/1.071 jornadas (53,78 %) y 64/119 novenas completas (53,78 %). Este indicador no se mezcla con la preparación documental.
+- Siguiente novena en orden de catálogo: 76, Beata Guadalupe Ortiz de Landázuri. Se inicia su diagnóstico; no se modifica su JSON ni se integra contenido.
