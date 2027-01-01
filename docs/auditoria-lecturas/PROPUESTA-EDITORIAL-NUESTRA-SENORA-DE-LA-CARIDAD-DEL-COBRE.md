@@ -329,6 +329,6 @@ Elige un compromiso sencillo y medible de oración o servicio, y fija cuándo lo
 ## 6. Resultado de validación
 
 - JSON leído: nueve jornadas, SHA `7e4c1ca909d1daa02c049e6b00f316a8c514028d`, sin cambios.
-- Matriz: 198/207 campos obligatorios completados; vacíos: 9.
+- Matriz: 207/207 campos obligatorios completados; vacíos: 0.
 - Catálogo: novena entrada mariana, novena 86 del inventario.
 - Nueve filas documentadas, cada una con fuente, localizador, paráfrasis original, reflexión, pregunta e intención diaria cotejada.
