@@ -1988,3 +1988,15 @@ No modificar JSON ni `fuentes.json`; no integrar contenido en la PWA; no fusiona
 ## Restricciones vigentes
 
 No modificar JSON ni `fuentes.json`; no integrar contenido en la PWA; no fusionar PR #246. PR #246 continúa abierto como Draft, sin fusionar, con `head=audit/lecturas-diarias-matriz-base` y `base=main`. Mantener separados aprobación editorial, verificación documental, derechos e integración técnica.
+
+
+## Aprobación de Nuestra Señora del Rosario de Chiquinquirá (83) — 2027-01-01
+
+- El usuario aprobó globalmente las nueve jornadas.
+- Las nueve filas de la matriz quedaron en `revision_editorial=aprobada_por_usuario`; commit de matriz: `fec40b673faf83145f2e3c585664ba599b6f2240`.
+- Propuesta integral actualizada para registrar la aprobación; commit: `7321fe140a6f598ebf2ea73cf6b5ed7c2d5d98c7`.
+- Se mantienen `verificacion_documental=verificada`, `estado_derechos=cita_por_evaluar` e `integracion_app=no_integrada`.
+- JSON `data/virgen-de-chiquinquira.json` intacto, SHA `205953631f5926f723c187c35de1ce5811ec80dc`.
+- Avance editorial recalculado desde la matriz: **83/119 novenas y 747/1.071 jornadas (69,75 %)**. Quedan 36 novenas y 324 jornadas pendientes.
+- Siguiente novena según el orden del catálogo: **84, Nuestra Señora de Coromoto** (`virgen-de-coromoto`).
+- PR #246 permanece abierto como Draft, no fusionado. No se modificó ningún JSON ni `fuentes.json`.
