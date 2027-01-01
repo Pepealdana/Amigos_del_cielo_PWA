@@ -102,7 +102,7 @@ Retoma una tarea valiosa que hayas dejado inconclusa y define un paso realista p
 
 **Lectura y reflexión del día**
 
-Paráfrasis editorial original de 1 Pedro 4,10-11: cada persona ha recibido dones que debe poner al servicio de los demás, como buen administrador de la gracia de Dios.
+Paráfrasis editorial original de 1 Pedro 4,10-11: cada creyente ha recibido una capacidad que debe ejercer en favor de otros, administrando con fidelidad el don confiado por Dios.
 
 *Procedencia:* Primera carta de Pedro 4,10-11; El libro del Pueblo de Dios (1990).  
 *Localizador:* Capítulo 4, versículos 10-11  
@@ -285,11 +285,11 @@ Paráfrasis editorial original de Filipenses 3,12-16: Pablo reconoce que aún no
 
 **Reflexión original**
 
-Terminar una novena no significa haber alcanzado la meta espiritual. La oración debe prolongarse en decisiones concretas, servicio y fidelidad al Evangelio. María, primera discípula, orienta hacia Jesús y enseña a mantener el rumbo incluso cuando el camino exige paciencia y conversión.
+La novena llega a su término, pero la relación con Cristo continúa en las decisiones ordinarias. La oración necesita encontrar espacio en la agenda, el servicio debe llegar a personas concretas y la fe requiere ser alimentada con la Palabra y la comunidad. La imagen de María niña recuerda que el discipulado es un camino que se aprende y se renueva.
 
 **Para meditar**
 
-¿Qué compromiso concreto quiero mantener para seguir caminando hacia Cristo después de esta novena?
+¿Qué práctica sencilla puede ayudarme a mantener viva la fe en mi vida diaria?
 
 **Intención del día**
 
@@ -302,13 +302,7 @@ Elige una práctica sencilla de oración o servicio y establece cuándo la reali
 
 ## 4. Control transversal
 
-Se compararon las reflexiones, preguntas, paráfrasis e intenciones frente a las otras 1.062 jornadas de la matriz. Máximos Jaccard:
-- Reflexión: 0.317 (día 9, 86 virgen-de-la-caridad-del-cobre d9).
-- Pregunta: 0.643 (día 9, 35 san-pedro-de-san-jose-de-betancur d9).
-- Paráfrasis: 0.545 (día 3, 35 san-pedro-de-san-jose-de-betancur d9).
-- Intención vigente: 0.500 (día 2, 42 san-jose-gabriel-del-rosario-brochero d6).
-
-Son alertas léxicas, no dictámenes semánticos. Las intenciones se conservan como aparecen en el JSON, aunque el cotejo pueda detectar semejanzas.
+Se compararon las reflexiones, preguntas, paráfrasis e intenciones frente a las otras 1.062 jornadas de la matriz. Máximos Jaccard: reflexión 0.296 (día 9, 83 virgen-de-chiquinquira d9); pregunta 0.538 (día 3, 71 beato-michael-mcgivney d8); paráfrasis 0.400 (día 2, 51 santa-teresa-de-calcuta d4); intención vigente 0.500 (día 2, 42 san-jose-gabriel-del-rosario-brochero d6). Son alertas léxicas, no dictámenes semánticos. Las intenciones se conservan como aparecen en el JSON, aunque el cotejo pueda detectar semejanzas.
 
 ## 5. Estados y límites
 
