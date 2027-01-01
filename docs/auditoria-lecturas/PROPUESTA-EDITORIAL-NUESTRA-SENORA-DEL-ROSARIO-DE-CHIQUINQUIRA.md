@@ -299,7 +299,7 @@ La novena concluye, pero el camino de la fe continúa. La imagen de Chiquinquir�
 
 **Para meditar**
 
-¿Qué compromiso concreto de fe, oración o servicio voy a mantener después de terminar esta novena?
+¿Qué decisión de esta semana demostrará que he acogido el Evangelio y quiero vivirlo con constancia?
 
 **Intención del día**
 
@@ -349,4 +349,9 @@ No modificar JSON, no integrar contenido en la PWA y no fusionar PR #246.
 
 ## 7. Control de similitud transversal y ajustes
 
-El control se ejecutó sobre las nueve jornadas de Chiquinquirá frente a las otras 1.062 filas de la matriz. Se corrigieron las siguientes coincidencias: intención del día 1 (idéntica a Luján 82 d1; se propone alternativa específica sin cambiar el JSON), pregunta del día 5 (proximidad con Luján 82 d8), paráfrasis del día 6 (proximidad con Santa Teresa de Jesús de los Andes 40 d5), paráfrasis del día 4 (proximidad con Santa Cecilia 55 d1; se sustituyó la referencia por Filipenses 2,1-4) y pregunta del día 8 (proximidad con San Antonio de Padua 2 d5). Los resultados cuantitativos finales se incorporarán tras repetir el cálculo sobre la matriz ya actualizada. Los indicadores léxicos sirven como alertas y no sustituyen el juicio semántico.
+El control se ejecutó sobre las nueve jornadas de Chiquinquirá frente a las otras 1.062 filas de la matriz. Se corrigieron las siguientes coincidencias: intención del día 1 (idéntica a Luján 82 d1; se propone alternativa específica sin cambiar el JSON), pregunta del día 5 (proximidad con Luján 82 d8), paráfrasis del día 6 (proximidad con Santa Teresa de Jesús de los Andes 40 d5), paráfrasis del día 4 (proximidad con Santa Cecilia 55 d1; se sustituyó la referencia por Filipenses 2,1-4) y pregunta del día 8 (proximidad con San Antonio de Padua 2 d5). Los máximos Jaccard finales, tras las correcciones, son: reflexiones 0,184; preguntas 0,154; paráfrasis/citas 0,333. La intención vigente del día 1 permanece como coincidencia literal (1,000) con Luján 82 d1; la alternativa editorial específica propuesta para Chiquinquirá debe ser considerada al aprobar el conjunto. Estos valores son alertas léxicas y no sustituyen el juicio semántico humano. Los indicadores léxicos sirven como alertas y no sustituyen el juicio semántico.
+
+
+## 8. Resultado cuantitativo del control transversal
+
+La matriz contiene 1.071 registros y 1.071 claves únicas. Se compararon las nueve jornadas de Chiquinquirá con las otras 1.062. Máximos Jaccard finales: reflexiones 0,184 (día 5 frente a Fátima 80 d8), preguntas 0,154 (día 9 frente a San Francisco de Asís 5 d3), paráfrasis/citas 0,333 (día 4 frente a San José Gabriel del Rosario Brochero 42 d8). La intención literal del día 1 coincide exactamente con Luján 82 d1 (1,000); no se altera la matriz porque debe reflejar el JSON, pero se propone una intención propia de Chiquinquirá para decisión del usuario. Las siete referencias bíblicas seleccionadas aparecen una sola vez en la matriz y no se repiten en otra novena. Los valores Jaccard son indicadores de similitud léxica, no conclusiones automáticas de duplicación semántica.
