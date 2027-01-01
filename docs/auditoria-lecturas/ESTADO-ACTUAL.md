@@ -1375,5 +1375,6 @@ Esta sección **sustituye el diagnóstico preliminar anterior** del bloque 13. S
 - Control literal automatizado de las nueve lecturas, reflexiones y preguntas contra los registros documentados de la matriz y entre sí: cero coincidencias exactas. La revisión semántica global exhaustiva de las 1.071 jornadas sigue pendiente.
 - Derechos: se mantienen `pendiente_revision_global`, diferidos por decisión expresa del usuario hasta concluir las 119 novenas. No se declara permiso ni licencia.
 - Estado: 9/9 propuestas documentadas; 0/9 aprobadas por el usuario; 0/9 integradas. No se ejecutaron pruebas de integración ni visuales.
-- Commits de esta actualización: se registran en el encabezado de continuidad tras verificar cada escritura en GitHub.
+- Commits verificados: matriz `ab7cff60fd4f9a20e6a2cad1056ec0e9f074f749`; fuentes `199e20c0f38f2022e4c445f19062806a8874a66e`; propuesta `9a517d777476e8e3bdd6617aaa65d7d45aca7699`; bitácora `cd64d3ae0f7e4971a586833346624443f5da1c4b`.
+- Incidencia preexistente de formato en la matriz: se detectaron 121 líneas de continuación no escapadas como campos multilínea y 27 registros de las novenas 71–73 con 30 campos frente a los 29 definidos en el encabezado. Las nueve filas nuevas de Ana se verificaron con 29 campos. No se repararon registros ajenos al alcance para evitar alterar contenido previamente aprobado; se requiere saneamiento controlado antes de confiar en parseos automáticos globales.
 - Siguiente paso, tras aprobación global del usuario: continuar con la novena 75, Beata Laura Vicuña.
