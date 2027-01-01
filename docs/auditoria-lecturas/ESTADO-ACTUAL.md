@@ -1342,3 +1342,23 @@ Esta sección **sustituye el diagnóstico preliminar anterior** del bloque 13. S
 - Esta aprobación es editorial; **no autoriza integrar el JSON**. El archivo `data/beato-padre-marianito.json` permanece intacto.
 - Derechos/licencias continúan diferidos a la revisión transversal al terminar las 119 novenas.
 - Próximo paso: presentar para aprobación la propuesta completa de la novena 73, Beato Ceferino Namuncurá.
+
+### 2026-12-31 — Aprobación editorial de la novena 73: Beato Ceferino Namuncurá
+
+- El usuario aprobó la propuesta editorial completa de la novena 73 (nueve jornadas) el 31-12-2026.
+- Las nueve filas de `matriz-lecturas.csv` se actualizaron a `revision_editorial=aprobada_por_usuario_2026-12-31`.
+- El bloque 14 queda con 3/3 novenas aprobadas (27/27 jornadas). La aprobación es editorial; no autoriza integrar los JSON de McGivney, Marianito ni Ceferino, que permanecen intactos.
+- Derechos/licencias continúan diferidos a la revisión transversal al terminar las 119 novenas.
+
+### 2026-12-31 — Apertura y diagnóstico inicial del bloque 15 (novenas 74–76)
+
+- Orden confirmado en `data/catalog/beatos.json`: 74 Beata Ana de los Ángeles Monteagudo; 75 Beata Laura Vicuña; 76 Beata Guadalupe Ortiz de Landázuri.
+- Se recuperaron y leyeron los tres JSON vigentes. La matriz ya contiene las 27 filas de inventario, con los campos editoriales aún vacíos. No se modificaron los JSON.
+- **Ana de los Ángeles Monteagudo:** el JSON contiene nueve temas sobre contemplación, vocación, servicio, consejo, caridad, sufrimiento, reconciliación, difuntos y perseverancia. Hay desajustes que requieren cotejo: el día 3 (obediencia/servicio) se apoya en un relato de discernimiento vocacional; el día 4 (consejo) presenta principalmente su profesión religiosa y espiritualidad dominicana; el día 5 (caridad) describe el gobierno del monasterio; los días 6–7 requieren separar testimonio documentado de tradición devocional, especialmente al tratar experiencias místicas. Las tres fuentes actuales son institucionales (Santa Sede y Orden de Predicadores); se buscarán localizaciones concretas en la homilía de beatificación y la carta apostólica, sin atribuir escritos personales no verificados.
+- **Laura Vicuña:** el JSON tiene nueve temas coherentes en términos generales con su biografía salesiana, pero exige especial cuidado editorial en los días 3 y 5. La dignidad de Laura debe presentarse desde la protección de niñas y adolescentes y la responsabilidad de los adultos, sin culpabilizar a la menor ni convertir la violencia o la vulnerabilidad en una virtud. El ofrecimiento de su vida por la conversión de su madre debe contextualizarse históricamente y no presentarse como recomendación de buscar, aceptar o provocar sufrimiento. Se verificarán las fuentes salesianas y eclesiales primarias disponibles, y las localizaciones exactas de los testimonios.
+- **Guadalupe Ortiz de Landázuri:** el JSON presenta una secuencia temática consistente (vida cotidiana, oración, ciencia, educación, misión, dificultad, trabajo, acogida y perseverancia). Las fuentes actuales son principalmente documentos institucionales de la Santa Sede. Se priorizarán homilía de beatificación, Regina Coeli y documentación biográfica fiable; no se atribuirán frases a Guadalupe sin fuente y localización verificables.
+- **Control transversal preliminar:** las referencias bíblicas listadas en los JSON (Ana: Mt 11,28-30; Jn 15,9-17; Lc 10,38-42; Flp 4,4-9; 1 Co 13; St 2; Rom 12; 2 Co 4; Jn 15,1-8; Guadalupe: Mt 5,13-16; Col 3; 1 Co 10; Jn 15; Flp 4; Rom 12; Prov 31; 2 Co 4; Mt 25) incluyen pasajes de uso frecuente en otras novenas. No se reutilizarán automáticamente: cada jornada requerirá cotejo contra la matriz global y selección diferenciada. Para Laura, el JSON no ofrece lista bíblica separada; se asignarán referencias solo tras diagnóstico de fuentes y temas.
+- **Estado inicial:** 27/27 filas de inventario localizadas; 0/27 propuestas editoriales completadas. Aún no se declara ningún día verificado, ni se ha hecho el control global de duplicados del bloque.
+- Derechos/licencias: revisión diferida por instrucción expresa del usuario hasta completar las 119 novenas; no se considera bloqueo en esta fase.
+- No se integró contenido, no se ejecutaron pruebas E2E ni visuales y no se modificó ni fusionó el PR #246.
+- Próximo paso: cotejar las nueve jornadas de cada JSON con fuentes primarias/institucionales, documentar desajustes, construir las propuestas completas y realizar el control literal y semántico de repeticiones antes de solicitar aprobación global del bloque.
