@@ -89,3 +89,8 @@ Escuchar la llamada, elegir lo esencial, vivir en comunidad, contemplar a Cristo
 - No se reproducen citas literales extensas; todas las lecturas propuestas son paráfrasis editoriales originales.
 - La fecha y numeración de secciones se basan en las localizaciones citadas; antes de integrar se debe cotejar la edición crítica concreta de los escritos.
 - Derechos e integración se mantienen como registros separados; no bloquean aprobación editorial.
+
+
+## 5. Aprobación editorial global
+
+**Estado: APROBADA POR EL USUARIO — 2027-01-01.** La propuesta completa de nueve jornadas fue aprobada como parte del bloque 47–71. Las nueve filas correspondientes de `matriz-lecturas.csv` están en `revision_editorial=aprobada_por_usuario`. Los estados de derechos se mantienen por separado; la novena continúa `integracion_app=no_integrada`. Esta aprobación no autoriza modificar el JSON, publicar ni fusionar el PR.
