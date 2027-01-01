@@ -4,8 +4,8 @@
 
 - Repositorio: `Pepealdana/Amigos_del_cielo_PWA`.
 - Rama: `audit/lecturas-diarias-matriz-base`.
-- Último commit verificado antes de esta actualización: `f4f718386e1f3448500ba0338470ae44df5d4605` — registro del cotejo transversal de Luján.
-- Matriz maestra: blob SHA `d237db4f55a04f677268f8e5af749a1575dfeb25`; 1.071 registros, 29 columnas, 1.071 claves únicas, 119 novenas y nueve jornadas por novena.
+- Último commit verificado antes de esta actualización: `d756b5ac7604b3aaa411760814128d4dca0dc004` — registro de aprobación editorial de Luján.
+- Matriz maestra: blob SHA `de15781fb5d816d4140a799d160ec50943d866e0`; 1.071 registros, 29 columnas, 1.071 claves únicas, 119 novenas y nueve jornadas por novena.
 - Propuesta integral de Fátima: `PROPUESTA-EDITORIAL-NUESTRA-SENORA-DE-FATIMA.md`; aprobada globalmente por el usuario.
 - Propuesta integral de Lourdes: `PROPUESTA-EDITORIAL-NUESTRA-SENORA-DE-LOURDES.md`; aprobada globalmente por el usuario.
 - JSON de Fátima `data/virgen-de-fatima.json`: SHA `6f374a6b237cda675ae6e802d150996b7adb322e`; sin cambios.
@@ -16,9 +16,9 @@
 
 ## Avance editorial global recalculado desde la matriz
 
-- **81/119 novenas aprobadas**.
-- **729/1.071 jornadas aprobadas (68,07 %)**.
-- Quedan 38 novenas y 342 jornadas sin aprobación (82–119).
+- **82/119 novenas aprobadas**.
+- **738/1.071 jornadas aprobadas (68,91 %)**.
+- Quedan 37 novenas y 333 jornadas sin aprobación (83–119).
 - Nuestra Señora del Carmen (79) y Nuestra Señora de Fátima (80) están en `aprobada_por_usuario`, nueve jornadas cada una.
 - Nuestra Señora de Lourdes (81) fue aprobada globalmente por el usuario el 2027-01-01; sus nueve filas están en `aprobada_por_usuario`. Derechos: `cita_por_evaluar`; integración: `no_integrada`.
 
@@ -1945,3 +1945,18 @@ Esta sección **sustituye el diagnóstico preliminar anterior** del bloque 13. S
 ## Restricciones vigentes
 
 No modificar JSON ni `fuentes.json`; no integrar contenido en la PWA; no fusionar PR #246. Mantener separados aprobación editorial, verificación documental, derechos e integración técnica.
+
+
+## Aprobación de Nuestra Señora de Luján (82)
+
+- Aprobación global expresa del usuario: 2027-01-01.
+- Las nueve filas quedaron en `revision_editorial=aprobada_por_usuario`; commit de matriz `963ad5f040281896584439f088d0390189f8441d`.
+- Propuesta integral con aprobación registrada: `PROPUESTA-EDITORIAL-NUESTRA-SENORA-DE-LUJAN.md`, commit `d756b5ac7604b3aaa411760814128d4dca0dc004`.
+- Derechos: `cita_por_evaluar`; integración: `no_integrada`. JSON intacto, SHA `910d19bc3332ccfb80180a02faef19ba5b78e3fc`.
+
+## Siguiente bloque: Nuestra Señora del Rosario de Chiquinquirá (83)
+
+- Confirmada en `data/catalog/maria.json` inmediatamente después de Luján; posición 6 del catálogo mariano y número 83 del inventario general.
+- ID `virgen-de-chiquinquira`; JSON `data/virgen-de-chiquinquira.json`, SHA `205953631f5926f723c187c35de1ce5811ec80dc`, sin cambios.
+- Diagnóstico inicial: nueve jornadas en matriz, verificar cotejo de temas, títulos e intenciones con JSON; auditar referencias bíblicas actuales y su especificidad; comprobar cronología y fuentes oficiales del Santuario y la Conferencia Episcopal de Colombia; revisar similitudes con las otras 1.062 jornadas, especialmente citas marianas repetidas y formulaciones generales; proponer lecturas propias de Chiquinquirá y evitar duplicar citas ya usadas en otras advocaciones.
+- No modificar JSON, no integrar contenido ni fusionar PR #246. Mantener separadas aprobación editorial, verificación documental, derechos e integración.
