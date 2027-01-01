@@ -1,3 +1,14 @@
+# Verificación bíblica del día 1 — 2027-01-01
+
+Se cotejó la lectura que ya figura en el JSON, 1 Reyes 18,36-39, directamente en *El libro del Pueblo de Dios* (traducción argentina, 1990), capítulo 18, archivo oficial Vatican.va (`_P8Q.HTM`). El pasaje ocurre en el monte Carmelo y presenta la oración de Elías; por tanto, es pertinente y se conserva. Se eliminó de la propuesta la sugerencia provisional de sustituirla por 1 Reyes 19,9-13, que pertenece al episodio del Horeb. La cita editorial breve del día 1 sigue siendo el Ángelus de Benedicto XVI de 2006. El JSON permanece intacto.
+
+- Commit de matriz: `77ab93d533b2dfc47df0dfa9bbc99e95686eeba5`.
+- Commit de registro de fuentes: `3b54bb5335755de4b60cf8390da90790cc9b28b1`.
+- Commit de propuesta: `56e4fd63b7278c80a9ac0bde92f75ff40f07b466`.
+
+
+---
+
 # Corrección final de localizador en propuesta — 2027-01-01
 
 Se actualizó también la URL del Mensaje de san Juan Pablo II en la propuesta editorial para que coincida con la página canónica de la Santa Sede. No cambian el fragmento, el localizador (n. 5), la valoración documental ni el estado jurídico.
