@@ -7317,6 +7317,18 @@
       "accessed": "2026-12-31",
       "rights_status": "cita_por_evaluar",
       "note": "Pasaje cotejado en la traducción católica autorizada para el proyecto. Las jornadas usan paráfrasis originales, no citas literales; consulta pública no equivale a permiso de reproducción."
+    },
+    {
+      "id": "domingo-savio-don-bosco-vita-originale",
+      "title": "Vita del giovanetto Savio Domenico",
+      "author": "San Juan Bosco",
+      "organization": "Edizione digitale di Scritti di Don Bosco",
+      "url": "https://donboscosanto.eu/Scritti/don_bosco-vita_del_giovanetto_savio_domenico.html",
+      "type": "primary-contemporary-biography-original-italian",
+      "location": "Cap. III, ricordi della Prima Comunione del 1849; prima edizione 1859, pp. 15–16",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "Don Bosco dice haber tenido en sus manos y transcribe los recuerdos atribuidos a Savio. La fórmula italiana «La morte, ma non peccati» se conserva como recuerdo transmitido por su biógrafo; no se afirma que sobreviva el cuaderno autógrafo."
     }
   ]
 }
