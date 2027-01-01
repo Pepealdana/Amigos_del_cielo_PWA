@@ -85,3 +85,8 @@ Caridad, servicio, compasión, camino, acompañamiento en la enfermedad, esperan
 
 ## Control de conjunto
 Se cotejaron los nueve temas, títulos e intenciones del JSON. Se distingue tradición hagiográfica de dato histórico y no se atribuyen escritos al santo. Las referencias bíblicas no se repiten dentro de la novena; son paráfrasis originales, no citas literales.
+
+
+## 5. Aprobación editorial global
+
+**Estado: APROBADA POR EL USUARIO — 2027-01-01.** La propuesta completa de nueve jornadas fue aprobada como parte del bloque 47–71. Las nueve filas correspondientes de `matriz-lecturas.csv` están en `revision_editorial=aprobada_por_usuario`. Los estados de derechos se mantienen por separado; la novena continúa `integracion_app=no_integrada`. Esta aprobación no autoriza modificar el JSON, publicar ni fusionar el PR.
