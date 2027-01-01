@@ -1555,3 +1555,17 @@ Esta sección **sustituye el diagnóstico preliminar anterior** del bloque 13. S
 - PR #246: abierto, Draft, sin fusionar.
 - Avance aprobado sin cambios: **65/119 novenas (54,62 %), 585/1.071 jornadas (54,62 %)**; faltan 54 novenas y 486 jornadas.
 - **Siguiente paso:** aprobación global del usuario para la novena 78. No iniciar la novena 79 hasta recibirla. Aprobación editorial no equivale a autorización de integración ni resuelve derechos.
+
+
+### 2026-12-31 — Conciliación final de la propuesta 78 y control de consistencia
+
+- Se confirma el avance aprobado vigente después de registrar la aprobación del usuario para Fulton J. Sheen: **65/119 novenas completas (585/1.071 jornadas; 54,62 %)**. La posición 77 del catálogo no significa 77 novenas aprobadas.
+- Se cotejó la propuesta editorial actual con las nueve filas de la matriz y se corrigieron las localizaciones narrativas para evitar solapamientos: día 3, Nican Mopohua §§118–121 (consuelo ante el temor); día 4, §§94–117 (enfermedad del tío y búsqueda de un sacerdote); día 5, §§26–33 (petición de la casa de oración) y §§74–93 (diálogo con el obispo y solicitud de señal); día 6, §§124–184 (flores e imagen según el relato). Así, el episodio de las flores no se duplica en los días 5 y 6.
+- Día 4 conserva Eclesiástico 4,1-10 y el decreto Prot. 803/99/L (25-03-1999), que presenta a Guadalupe como ejemplo de solicitud por los pobres y necesitados. Día 6 usa Miqueas 4,1-5, la homilía de León XIV del 12-12-2026 y el decreto continental. Día 7 usa Salmo 122,1-9 y el Ángelus de san Juan Pablo II del 26-01-1992. Día 8 usa 1 Pedro 2,9-10 y la homilía de beatificación de Juan Diego del 6-05-1990. Día 9 usa Gálatas 4,4-7, la homilía de León XIV y el Directorio sobre la piedad popular y la liturgia, §§183–186.
+- La propuesta completa se actualizó para reflejar la matriz y explicitar los compromisos diarios, la cautela histórica sobre el Nican Mopohua y el criterio doctrinal de que la devoción mariana conduce a Cristo. Se mantienen las nueve referencias finales: Isaías 50,4-5; 1 Samuel 2,1-10; Salmo 91,1-6; Eclesiástico 4,1-10; Proverbios 24,3-4; Miqueas 4,1-5; Salmo 122,1-9; 1 Pedro 2,9-10; Gálatas 4,4-7. No hay duplicados exactos entre ellas ni frente a las filas consultadas.
+- Matriz: nueve filas de Nuestra Señora de Guadalupe, 29 columnas cada una; todas completas y en `revision_editorial=por_revisar`, derechos `pendiente_revision_global`, integración `no_integrada`. El día 5 conserva tema, título e intención del JSON; se vincula la casa de oración con la vida familiar mediante analogía espiritual explícita.
+- Inventario `fuentes.json`: **765 fichas y 765 IDs únicos**. Las URL utilizadas por las nueve filas están presentes en el registro. Se conserva la trazabilidad de entradas bibliográficas repetidas del mismo texto; no se eliminan registros en esta fase.
+- Commits recientes: matriz, separación de episodios narrativos de los días 5 y 6 `8cf9d64dae30b4196c42a663bfacd07bed96d033`; propuesta editorial actualizada `f17c10cbc784606d19a429627a1cfe8854d03068`.
+- JSON `data/virgen-de-guadalupe.json` intacto, SHA `ea26f85ba062c0f351babde2146c12c7320f1c44`. No se integró contenido ni se ejecutaron pruebas E2E/visuales. Derechos pendientes de revisión global.
+- El PR #246 sigue abierto, en Draft y sin fusionar.
+- **Siguiente paso:** presentar la novena 78 para aprobación global. No iniciar la novena 79 hasta recibir aprobación expresa.
