@@ -1292,3 +1292,18 @@ Esta sección **sustituye el diagnóstico preliminar anterior** del bloque 13. S
 - Creados: análisis integral y propuesta editorial para San Nicolás de Tolentino, Clara Fey y Chiara Luce Badano.
 - Los tres JSON de aplicación permanecen intactos.
 - **Bloque 13 completo como propuesta documental y listo para revisión/aprobación global del usuario.** No avanzar al bloque 14 hasta recibir aprobación.
+
+
+### 2026-12-31 — Bloque 14 (novenas 71–73): propuesta editorial documentada
+
+- Orden confirmado en `data/catalog/beatos.json`: 71 Beato Michael McGivney; 72 Beato Padre Marianito; 73 Beato Ceferino Namuncurá.
+- Se cotejaron los nueve temas, títulos e intenciones de cada JSON vigente y se completaron las 27 filas de la matriz con enfoque, fuente, localización, paráfrasis propuesta, reflexión, pregunta, control de repetición preliminar y estados editoriales.
+- Fuentes añadidas al registro: carta archivística de McGivney (1878), historia institucional de St. Mary's, perfil oficial del Dicasterio para Marianito, biografía de la Diócesis de Santa Rosa de Osos, cartas de Ceferino a Juan Beraldi (1903), biografía vaticana y homilía de beatificación de Ceferino.
+- Marianito: no se atribuyen escritos personales porque no se ha localizado un corpus auténtico verificable. Se conserva como fuente la biografía oficial y la documentación eclesial.
+- Ceferino: las cartas de 1903 constituyen escritos propios auténticos; se proponen paráfrasis, no citas literales. Se conserva la discrepancia documental sobre su fecha de nacimiento (25/26 de agosto), sin alterar el JSON.
+- Marianito: el Dicasterio de las Causas de los Santos señala memoria litúrgica el 13 de julio; la página diocesana contiene además un rótulo contradictorio de 27 de enero. Se registra la discrepancia y no se modifica el JSON.
+- **Derechos y licencias:** quedan expresamente diferidos a la revisión transversal al terminar las 119 novenas, por decisión del usuario del 31-12-2026. No se consideran criterio de bloqueo en esta fase. El campo de matriz queda como `pendiente_revision_global`; no se declara licencia resuelta.
+- No se modificaron los tres JSON de la PWA. No se integró contenido, no se ejecutaron pruebas E2E ni visuales y no se modificó ni fusionó el PR #246.
+- La matriz conserva 1.071 filas de inventario; 27 filas del bloque 14 ahora tienen propuesta documental. La aprobación editorial del usuario está pendiente: 0/3 novenas aprobadas en este bloque; 0/3 novenas cerradas.
+- Control de repetición: se redactaron enfoques distintos por jornada y se hizo revisión de conjunto preliminar. La comprobación automatizada literal contra las 1.071 filas y la revisión semántica final deben completarse antes de presentar el bloque como listo para aprobación.
+- Próximo paso: ejecutar cotejo global de duplicados, crear/terminar las tres propuestas legibles de novena y presentar las 27 jornadas juntas para aprobación.
