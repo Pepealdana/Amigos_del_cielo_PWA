@@ -1323,3 +1323,13 @@ Esta sección **sustituye el diagnóstico preliminar anterior** del bloque 13. S
 - **Integración:** los tres JSON permanecen intactos. No se integró contenido a la PWA ni se ejecutaron pruebas E2E, visuales o de integración. No se fusionó ni modificó el PR #246.
 - **Commits de cierre:** matriz y fuentes actualizadas; tres propuestas integrales creadas y verificadas; esta bitácora actualizada. Rama: `audit/lecturas-diarias-matriz-base`.
 - **Bloque 14 listo para revisión y aprobación global del usuario.** Tras su aprobación, continuar con el bloque 15 en el orden del catálogo. La integración en JSON requerirá autorización explícita aparte.
+
+
+### 2026-12-31 — Aprobación editorial de la novena 71: Beato Michael McGivney
+
+- El usuario aprobó la propuesta editorial completa de la novena 71 (nueve jornadas) el 31-12-2026.
+- Las nueve filas de `matriz-lecturas.csv` se actualizaron a `revision_editorial=aprobada_por_usuario_2026-12-31`.
+- Estado del bloque 14: 1/3 novenas aprobadas (9/27 jornadas); quedan pendientes de aprobación las novenas 72, Beato Padre Marianito, y 73, Beato Ceferino Namuncurá.
+- Esta aprobación es editorial; **no autoriza integrar el JSON**. El archivo `data/beato-michael-mcgivney.json` permanece intacto.
+- Derechos/licencias continúan diferidos a la revisión transversal al terminar las 119 novenas.
+- Próximo paso: presentar para aprobación la propuesta completa de la novena 72, Beato Padre Marianito.
