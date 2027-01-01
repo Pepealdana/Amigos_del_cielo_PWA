@@ -9513,6 +9513,84 @@
       "rights_status": "pendiente_revision_global",
       "copyright_notice": "La consulta pública no equivale a permiso de reproducción; se utiliza paráfrasis editorial original.",
       "note": "Pasaje cotejado en el capítulo exacto; referencia asignada al día 9."
+    },
+    {
+      "id": "bernardita-carnet-notes-intimes-archive",
+      "title": "Carnet de notes intimes — Santa Bernardita Soubirous",
+      "author": "Santa Bernardita Soubirous",
+      "organization": "Archives de Saint-Gildard — Hermanas de la Caridad de Nevers",
+      "url": "https://www.editions-beatitudes.com/wp-content/uploads/2026/04/Extrait_-Bernadette-sa-vie-apre%CC%80s-Lourdes.pdf#page=17",
+      "type": "primary-manuscript-photographic-reproduction",
+      "location": "Carnet de notes intimes (1873–1874), pp. 6–7; reproducción fotográfica de la oración manuscrita en el extracto editorial, p. 17 del PDF",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "copyright_notice": "Reproducción fotográfica de un manuscrito conservado por Archives de Saint-Gildard; la disponibilidad del extracto no autoriza reproducción en la PWA.",
+      "note": "Se usa una traducción propia de un fragmento breve de la oración autógrafa. La referencia bibliográfica del carnet se corrobora en el catálogo de la BnF. Derechos diferidos a revisión transversal previa a la fusión a main."
+    },
+    {
+      "id": "bernardita-letter-laurence-1866-lourdes",
+      "title": "Carta de Bernardita Soubirous a Monseñor Laurence, obispo de Tarbes",
+      "author": "Santa Bernardita Soubirous",
+      "organization": "Santuario de Nuestra Señora de Lourdes — Pastoral de los Jóvenes",
+      "url": "https://www.lourdes-france.com/wp-content/uploads/2023/03/Parcours-Bernadette-un-chemin-de-vie.pdf#page=7",
+      "type": "primary-personal-letter-transcription",
+      "location": "Lourdes, 26 de junio de 1866; transcripción en Bernadette, un chemin de vie, p. 7 del PDF, líneas 385–403",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "copyright_notice": "Transcripción publicada en un material pastoral del Santuario de Lourdes; la consulta pública no equivale a permiso de reproducción.",
+      "note": "La carta es un escrito personal de Bernardita. Se utiliza traducción propia del francés y se conserva el contexto: agradecimiento al obispo y petición de bendición antes de partir a Nevers."
+    },
+    {
+      "id": "bible-lpd-1990-luke1-bernardita",
+      "title": "El libro del Pueblo de Dios — Evangelio según san Lucas 1",
+      "author": "Equipo de traducción de El libro del Pueblo de Dios",
+      "organization": "Archivo bíblico de la Santa Sede",
+      "url": "https://press.vatican.va/archive/ESL0506/_PVJ.HTM",
+      "type": "catholic-bible-translation",
+      "location": "Lucas 1,26–38; anuncio del ángel y respuesta de María",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "copyright_notice": "La consulta en Vatican.va no equivale a permiso de reproducción; se usa paráfrasis editorial original.",
+      "note": "Pasaje cotejado para la jornada 3; traducción argentina de 1990."
+    },
+    {
+      "id": "bible-lpd-1990-matthew11-bernardita",
+      "title": "El libro del Pueblo de Dios — Evangelio según san Mateo 11",
+      "author": "Equipo de traducción de El libro del Pueblo de Dios",
+      "organization": "Archivo bíblico de la Santa Sede",
+      "url": "https://press.vatican.va/archive/ESL0506/_PUL.HTM",
+      "type": "catholic-bible-translation",
+      "location": "Mateo 11,28–30; invitación de Jesús a los cansados y agobiados",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "copyright_notice": "La consulta en Vatican.va no equivale a permiso de reproducción; se usa paráfrasis editorial original.",
+      "note": "Pasaje cotejado para la jornada 4; traducción argentina de 1990."
+    },
+    {
+      "id": "bible-lpd-1990-isaiah55-bernardita",
+      "title": "El libro del Pueblo de Dios — Libro de Isaías 55",
+      "author": "Equipo de traducción de El libro del Pueblo de Dios",
+      "organization": "Archivo bíblico de la Santa Sede",
+      "url": "https://press.vatican.va/archive/ESL0506/_PB5.HTM",
+      "type": "catholic-bible-translation",
+      "location": "Isaías 55,6–9; invitación a buscar al Señor y abandonar el camino injusto",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "copyright_notice": "La consulta en Vatican.va no equivale a permiso de reproducción; se usa paráfrasis editorial original.",
+      "note": "Pasaje cotejado para la jornada 5; traducción argentina de 1990."
+    },
+    {
+      "id": "bible-lpd-1990-philippians1-bernardita",
+      "title": "El libro del Pueblo de Dios — Carta a los Filipenses 1",
+      "author": "Equipo de traducción de El libro del Pueblo de Dios",
+      "organization": "Archivo bíblico de la Santa Sede",
+      "url": "https://www.vatican.va/archive/ESL0506/_PZ5.HTM",
+      "type": "catholic-bible-translation",
+      "location": "Filipenses 1,6; confianza en que Dios llevará a término la obra buena iniciada en la comunidad",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "copyright_notice": "La consulta en Vatican.va no equivale a permiso de reproducción; se usa paráfrasis editorial original.",
+      "note": "Pasaje cotejado para la jornada 7; traducción argentina de 1990."
     }
   ]
 }
