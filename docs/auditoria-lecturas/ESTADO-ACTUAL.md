@@ -1362,3 +1362,18 @@ Esta sección **sustituye el diagnóstico preliminar anterior** del bloque 13. S
 - Derechos/licencias: revisión diferida por instrucción expresa del usuario hasta completar las 119 novenas; no se considera bloqueo en esta fase.
 - No se integró contenido, no se ejecutaron pruebas E2E ni visuales y no se modificó ni fusionó el PR #246.
 - Próximo paso: cotejar las nueve jornadas de cada JSON con fuentes primarias/institucionales, documentar desajustes, construir las propuestas completas y realizar el control literal y semántico de repeticiones antes de solicitar aprobación global del bloque.
+
+
+### 2026-12-31 — Novena 74: Beata Ana de los Ángeles Monteagudo — propuesta documentada
+
+- Se verificó el orden de la novena 74 en el catálogo de beatos y se cotejaron sus nueve temas, títulos e intenciones con `data/beata-ana-de-los-angeles-monteagudo.json`.
+- Se completaron las nueve filas correspondientes de `matriz-lecturas.csv` con enfoque espiritual, fuente, autor, obra, localización, paráfrasis editorial original, procedencia, edición/idioma, URL, fecha de consulta, justificación, reflexión, pregunta, compromiso y observaciones.
+- Se creó `docs/auditoria-lecturas/PROPUESTA-EDITORIAL-beata-ana-de-los-angeles-monteagudo.md` con el análisis integral y las nueve jornadas.
+- Fuentes incorporadas a `fuentes.json`: homilía pontificia de beatificación (1985), carta apostólica `Exoptatus quidem` (original latino) y perfil biográfico de la Orden de Predicadores.
+- En las fuentes consultadas no se localizó un corpus de escritos personales auténticos y verificables de Ana; no se le atribuyen frases.
+- Se detectaron y corrigieron en la propuesta los desajustes de enfoque de los días 3 y 4. El JSON no se modificó.
+- Control literal automatizado de las nueve lecturas, reflexiones y preguntas contra los registros documentados de la matriz y entre sí: cero coincidencias exactas. La revisión semántica global exhaustiva de las 1.071 jornadas sigue pendiente.
+- Derechos: se mantienen `pendiente_revision_global`, diferidos por decisión expresa del usuario hasta concluir las 119 novenas. No se declara permiso ni licencia.
+- Estado: 9/9 propuestas documentadas; 0/9 aprobadas por el usuario; 0/9 integradas. No se ejecutaron pruebas de integración ni visuales.
+- Commits de esta actualización: se registran en el encabezado de continuidad tras verificar cada escritura en GitHub.
+- Siguiente paso, tras aprobación global del usuario: continuar con la novena 75, Beata Laura Vicuña.
