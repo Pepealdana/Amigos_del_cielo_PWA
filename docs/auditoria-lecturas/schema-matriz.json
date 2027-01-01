@@ -146,15 +146,20 @@
     },
     "revision_editorial": {
       "type": "string",
-      "description": "Estado de pertinencia, claridad y fidelidad."
+      "description": "Estado de aprobación editorial. Valores habituales: por_revisar, propuesta_en_revision, aprobada, aprobada_por_usuario, rechazada. La aprobación global explícita del usuario se registra en las nueve filas de la novena. No modifica derechos ni integración."
     },
     "integracion_app": {
       "type": "string",
-      "description": "Estado de integración y prueba en la PWA. La aprobación editorial no autoriza integración; mantener no_integrada hasta superar la revisión jurídica transversal y autorizar el cambio."
+      "description": "Estado de integración y prueba en la PWA. La aprobación editorial no autoriza integración; mantener no_integrada hasta superar la revisión jurídica transversal y contar con autorización expresa."
     },
     "observaciones": {
       "type": "string",
       "description": "Notas, reservas o decisiones justificadas."
     }
+  },
+  "workflow": {
+    "approval": "La aprobación global explícita del usuario de una novena completa actualiza revision_editorial a aprobada_por_usuario en sus nueve jornadas y se registra en la propuesta y ESTADO-ACTUAL.md.",
+    "separation": "revision_editorial, verificacion_documental, estado_derechos e integracion_app son estados independientes.",
+    "continuity": "Antes de cada sesión consultar la rama real, ESTADO-ACTUAL.md, INSTRUCCIONES-MAESTRAS.md, CONTROL-DE-CALIDAD.md, README.md y esta matriz. El comando reproducible está en COMANDO-CONTINUIDAD-NUEVO-CHAT.md."
   }
 }
