@@ -9,9 +9,9 @@ La versión anterior repetía la carta de 1878 a Rev. Alphonse Magnien como fuen
 
 ## Nueve jornadas
 
-### Día 1 — La vocación sacerdotal: Servir a Cristo en la comunidad
+### Día 1 — Una vocación sacerdotal al servicio de las familias
 - **Intención:** Por los sacerdotes y por quienes están discerniendo su vocación.
-- **Lectura y reflexión:** La vocación cristiana no se mide por el prestigio, sino por la disponibilidad para anunciar el Evangelio y servir a las personas concretas. La trayectoria de McGivney —formación, ordenación y ministerio parroquial— se presenta como un camino de servicio.
+- **Lectura y reflexión:** La vocación sacerdotal de McGivney se desarrolló en una comunidad parroquial marcada por familias trabajadoras e inmigrantes. Su ministerio buscó acompañarlas pastoralmente y responder a sus necesidades concretas.
 - **Fuente:** Papa Francisco, Carta apostólica en forma de *Motu proprio* que dispone la beatificación de Michael McGivney (2020); contexto biográfico en Knights of Columbus, «Our Founder: Blessed Michael McGivney». [Perfil institucional](https://www.kofc.org/who-we-are/our-founder/).
 - **Para meditar:** ¿Cómo puedo poner mis capacidades al servicio de la comunidad?
 - **Compromiso:** Cumple una responsabilidad concreta con espíritu de servicio.
