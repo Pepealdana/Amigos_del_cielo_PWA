@@ -89,3 +89,8 @@ La versión anterior repetía la carta de 1878 a Rev. Alphonse Magnien como fuen
 - Las referencias bíblicas se identifican como paráfrasis de *El libro del Pueblo de Dios* (1990), no como texto literal.
 - Las fuentes institucionales son localizadores y no equivalen a autorización de reproducción.
 - Derechos: se mantienen en revisión transversal; no bloquean aprobación editorial. Integración: no realizada.
+
+
+## 5. Aprobación editorial global
+
+**Estado: APROBADA POR EL USUARIO — 2027-01-01.** La propuesta completa de nueve jornadas fue aprobada como parte del bloque 47–71. Las nueve filas correspondientes de `matriz-lecturas.csv` están en `revision_editorial=aprobada_por_usuario`. Los estados de derechos se mantienen por separado; la novena continúa `integracion_app=no_integrada`. Esta aprobación no autoriza modificar el JSON, publicar ni fusionar el PR.
