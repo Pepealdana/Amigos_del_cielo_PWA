@@ -1,170 +1,242 @@
-# Propuesta editorial — Novena 78: Nuestra Señora de Guadalupe
+# Propuesta editorial — Nuestra Señora de Guadalupe (novena 78)
 
-**Estado:** propuesta integral para aprobación global del usuario.  
-**JSON cotejado:** `data/virgen-de-guadalupe.json` (sin modificaciones).  
-**Catálogo:** `data/catalog/maria.json`; primera entrada mariana, posición global 78.  
-**Matriz:** nueve filas completas; 29 columnas por fila; `revision_editorial=por_revisar`; derechos `pendiente_revision_global`; integración `no_integrada`.
+**Estado:** propuesta integral para aprobación del usuario.  
+**Alcance:** nueve jornadas de la novena 78.  
+**JSON:** sin modificar.  
+**Matriz:** nueve filas completas, pendientes de aprobación editorial.  
+**Integración en la PWA:** no realizada.  
+**Derechos:** pendientes de revisión global.
 
-## Diagnóstico editorial
+## 1. Diagnóstico del conjunto
 
-Se conservaron los nueve temas, títulos e intenciones originales del JSON. Se corrigieron en la propuesta los desajustes entre el aprendizaje, la reflexión y la intención:
+Se leyó el JSON vigente y se revisó la progresión completa: escucha y acogida; humildad de Juan Diego; confianza en medio del temor; consuelo a quien sufre; la petición de una casa de oración; unidad de los pueblos; peregrinación; misión evangelizadora; y centralidad de Cristo.
 
-- **Día 1 — María escucha y acoge:** se mantiene el eje de escucha y respuesta. La referencia bíblica no se atribuye a María.
-- **Día 2 — La humildad de Juan Diego:** se evita presentar humildad como falta de dignidad o aceptación de humillaciones. Se destaca la dignidad personal y el servicio.
-- **Día 3 — No tengas miedo:** el aprendizaje del JSON se desviaba hacia la crítica de fuentes históricas. Se reorienta hacia el temor y la confianza, sin prometer que la fe elimina enfermedades o dificultades ni sustituye la ayuda humana.
-- **Día 4 — María lleva a Cristo:** el aprendizaje se centraba en la misión de Juan Diego, no en el consuelo de personas enfermas o solas. Se reorienta hacia caridad y acompañamiento respetuoso.
-- **Día 5 — Una casita sagrada:** el aprendizaje trataba sobre discernimiento de señales y no sobre hogar y familia. Se relaciona la imagen narrativa de la casa de oración con hogares que practican diálogo, reconciliación y cuidado. Se conservan tema, título e intención del JSON.
-- **Día 6 — Una madre para los pueblos:** se explicita que unidad no significa uniformidad cultural ni supresión de lenguas, identidades o tradiciones.
-- **Día 7 — Peregrinar con esperanza:** se refuerza el fruto cotidiano de la peregrinación: regresar con mayor disposición para construir paz y acompañar a otros.
-- **Día 8 — Llevar el Evangelio con respeto:** se refuerza la libertad de las personas, el servicio previo al anuncio y el respeto a las culturas.
-- **Día 9 — María nos conduce a Cristo:** se hace explícito que la devoción mariana conduce a Jesucristo y se prolonga en un compromiso concreto.
+Se identificaron desajustes en los días 3, 4 y 5, y oportunidades de mayor precisión en los días 6 y 8:
 
-## Fuentes y cautelas históricas
+- **Día 3:** el aprendizaje del JSON trataba sobre crítica de fuentes, no sobre el tema «No tengas miedo». Se propone centrarlo en confianza, sin convertir el salmo en promesa de inmunidad ante enfermedad o peligro.
+- **Día 4:** el aprendizaje hablaba de una misión demasiado grande, mientras la intención pide consuelo para enfermos y personas solas. Se alinea con la preocupación de Juan Diego por su tío enfermo y la compasión concreta.
+- **Día 5:** la versión anterior se concentraba en la señal de las flores, pero el tema publicado es «Una casita sagrada» y la intención se refiere a las familias. Se recupera el episodio anterior del relato: la petición de una casa o templo en el Tepeyac (Nican Mopohua §§26–37). La relación con el hogar familiar se presenta como analogía espiritual, no como equivalencia entre santuario y vivienda.
+- **Día 6:** se precisa la relación entre la tradición de las flores y la imagen, la dignidad de los pueblos y la construcción de paz.
+- **Día 8:** se refuerza que la misión cristiana es testimonio y servicio, no imposición cultural o religiosa.
 
-### Nican Mopohua y tradición guadalupana
+Los días 1, 2, 7 y 9 conservan su función principal, con una selección bíblica más ajustada a cada tema.
 
-La Basílica de Santa María de Guadalupe presenta el **Nican Mopohua** como relato narrativo principal de las apariciones y ofrece el texto náhuatl y traducciones. Se utiliza como fuente de contexto mediante paráfrasis originales, sin copiar la traducción publicada.
+## 2. Criterio histórico y documental
 
-La página institucional de la Basílica atribuye tradicionalmente el texto a Antonio Valeriano y propone una composición del siglo XVI, posiblemente hacia 1556. Esa atribución no se presenta como certeza incontrovertida. El estudio de Andrew Laird, publicado en *Estudios de Cultura Náhuatl* 52 (2016), cuestiona que Valeriano haya escrito el Nican Mopohua y advierte que no hay evidencia firme de la existencia del relato antes de su publicación en 1649. La matriz registra expresamente este debate.
+El **Nican Mopohua** es la fuente narrativa central de la tradición guadalupana. La Basílica de Guadalupe publica el texto náhuatl y una traducción española de Mons. José Luis Guerrero Rosado. El relato se conoce por su inclusión en *Huei tlamahuiçoltica* (1649), de Luis Lasso de la Vega.
 
-La tradición sitúa los acontecimientos en el Tepeyac en diciembre de 1531. Se conserva la formulación de tradición eclesial y devocional; no se convierte cada detalle narrativo en una afirmación histórica o científica independiente.
+La autoría no se presenta como un hecho establecido. La atribución tradicional a Antonio Valeriano está discutida. El estudio de Andrew Laird (2016), publicado en *Estudios de Cultura Náhuatl* 52, pp. 23–74, argumenta que la carta de 1561 atribuida a Valeriano impide sostener que él escribiera el Nican Mopohua. Se registra como una posición académica argumentada, no como consenso historiográfico definitivo.
 
-Fuentes principales:
-- Basílica de Guadalupe, [El Relato — Nican Mopohua](https://virgendeguadalupe.org.mx/el-relato/).
-- Basílica de Guadalupe, [Documentos Históricos Guadalupanos](https://virgendeguadalupe.org.mx/documentos-historicos/).
-- Andrew Laird, [Nahua Humanism and Ethnohistory: Antonio Valeriano and a Letter from the Rulers of Azcapotzalco to Philip II, 1561](https://nahuatl.historicas.unam.mx/index.php/ecn/article/download/77806/68855/228738), *Estudios de Cultura Náhuatl* 52 (2016), pp. 23–74.
-- León XIV, [Homilía en la fiesta de Nuestra Señora de Guadalupe](https://www.vatican.va/content/leo-xiv/es/homilies/2026/documents/20261212-messa-guadalupe.html), 12-12-2026.
-- Santa Sede, [Decreto sobre la celebración de la fiesta de Guadalupe en el continente americano](https://www.vatican.va/content/dam/wss/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20000628_guadalupe_sp.html), fechado 25-03-1999.
-- San Juan Pablo II, [Ángelus del 13 de diciembre de 1987](https://www.vatican.va/content/john-paul-ii/es/angelus/1987/documents/hf_jp-ii_ang_19871213.html), n. 3, sobre comunión, respeto de derechos y solidaridad.
-- San Juan Pablo II, [Homilía en el 450.º aniversario de las apariciones de Guadalupe](https://www.vatican.va/content/john-paul-ii/es/homilies/1981/documents/hf_jp-ii_hom_19811212_guadalupe.html), 12-12-1981, n. 6, sobre la orientación de la piedad guadalupana hacia Cristo.
-- Santa Sede, [Directorio sobre la piedad popular y la liturgia](https://press.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20020513_vers-direttorio_sp.html), 2002.
+Por ello:
 
-No se conocen escritos personales de María que puedan utilizarse como fuente documental de esta novena. El Nican Mopohua no se presenta como un escrito de María ni de Juan Diego: es un relato narrativo en náhuatl, con autoría discutida.
+- El Nican Mopohua se usa como **fuente de la tradición narrativa y devocional**, no como prueba documental contemporánea e independiente de cada detalle de 1531.
+- Las escenas de la petición del templo, la enfermedad del tío, las flores y la imagen se introducen con fórmulas como «el relato narra» o «según la tradición».
+- No se atribuyen a Juan Diego escritos autógrafos ni palabras históricas verificadas fuera de la transmisión narrativa.
+- La homilía de León XIV del 12 de diciembre de 2026 se usa como interpretación eclesial contemporánea de la devoción, no como corroboración histórica independiente de los acontecimientos narrados.
 
-### Criterio doctrinal
+El decreto de la Santa Sede Prot. 803/99/L establece la celebración de la fiesta de Nuestra Señora de Guadalupe el 12 de diciembre en las diócesis del continente americano. No se afirma que el decreto convierta esa fecha en fiesta universal de toda la Iglesia.
 
-El Directorio sobre la piedad popular y la liturgia exige que la piedad mariana permanezca vinculada a la Escritura, manifieste su dimensión cristológica y conduzca a Cristo. La propuesta evita presentar la devoción como sustituto de la adoración debida a Dios, de la liturgia o de la responsabilidad humana.
+El *Directorio sobre la piedad popular y la liturgia* (2002), §§183–186, ofrece el criterio doctrinal: la piedad mariana brota de la fe y del amor a Cristo y comprende la relación vital entre el Hijo y la Madre. La devoción debe conducir a Cristo y armonizarse con la liturgia, no sustituirla.
 
-## Referencias bíblicas nuevas
+## 3. Selección bíblica y control de repeticiones
 
-Las nueve referencias se cotejaron en **El libro del Pueblo de Dios (traducción argentina, 1990)**, en los capítulos exactos consultados en Vatican.va. Se redactaron paráfrasis editoriales originales, no citas literales.
+Las nueve referencias se cotejaron en **El libro del Pueblo de Dios (traducción argentina, 1990)**, consultado en Vatican.va. Se reemplaza el primer conjunto de candidatas por uno más directamente relacionado con la función espiritual de cada jornada:
 
-| Día | Referencia | Función dentro del itinerario |
-|---|---|---|
-| 1 | Isaías 50,4-5 | Escuchar como discípulos y ofrecer una palabra de aliento. |
-| 2 | 1 Samuel 2,1-10 | Dios levanta a los humildes; canto de Ana con resonancias temáticas del Magníficat, sin identificar ambos textos. |
-| 3 | Salmo 91,1-6 | Confianza en Dios en medio del temor, sin prometer inmunidad ante el sufrimiento. |
-| 4 | Eclesiástico 4,1-10 | Atención concreta a pobres, afligidos y personas necesitadas. |
-| 5 | Proverbios 24,3-4 | Construir la casa con sabiduría y comprensión. |
-| 6 | Miqueas 4,1-5 | Los pueblos aprenden los caminos del Señor y transforman la violencia en paz. |
+| Día | Referencia propuesta | Función dentro de la jornada |
+|---:|---|---|
+| 1 | Isaías 50,4-5 | Escucha del discípulo y palabra que sostiene al cansado. |
+| 2 | 1 Samuel 2,1-10 | El canto de Ana como paralelo bíblico sobre la acción de Dios que levanta a los humildes; no se identifica con el Magníficat. |
+| 3 | Salmo 91,1-6 | Confianza en Dios como refugio en medio del temor; no es promesa de inmunidad ante el sufrimiento. |
+| 4 | Eclesiástico 4,1-10 | Atención al pobre, al afligido y a quien necesita ayuda. |
+| 5 | Proverbios 24,3-4 | La casa se construye con sabiduría e inteligencia. |
+| 6 | Miqueas 4,1-5 | Los pueblos que acuden a la casa del Señor y el horizonte de paz. |
 | 7 | Salmo 122,1-9 | Canto de peregrinación y oración por la paz. |
-| 8 | 1 Pedro 2,9-10 | Identidad del pueblo bautizado y llamado a anunciar las obras de Dios. |
-| 9 | Gálatas 4,4-7 | El Hijo, nacido de mujer, nos hace hijos de Dios; cierre cristológico. |
+| 8 | 1 Pedro 2,9-10 | Identidad comunitaria y anuncio de las obras de Dios. |
+| 9 | Gálatas 4,4-7 | El Hijo, nacido de mujer, y la adopción de los creyentes como hijos de Dios. |
 
-Enlaces bíblicos:
-- [Isaías 50](https://www.vatican.va/archive/ESL0506/_PB0.HTM)
-- [1 Samuel 2](https://www.vatican.va/archive/ESL0506/_P6Q.HTM)
-- [Salmo 91](https://www.vatican.va/archive/ESL0506/_PIO.HTM)
-- [Eclesiástico 4](https://www.vatican.va/archive/ESL0506/_PSQ.HTM)
-- [Proverbios 24](https://www.vatican.va/archive/ESL0506/_PM6.HTM)
-- [Miqueas 4](https://www.vatican.va/archive/ESL0506/_PFA.HTM)
-- [Salmo 122](https://www.vatican.va/archive/ESL0506/_PJJ.HTM)
-- [1 Pedro 2](https://www.vatican.va/archive/ESL0506/_P10I.HTM)
-- [Gálatas 4](https://www.vatican.va/archive/ESL0506/_PYW.HTM)
+No se detectaron coincidencias exactas de estas nueve referencias con otras jornadas de la matriz consultada ni entre sí. La revisión semántica transversal de todo el corpus sigue abierta; una coincidencia temática general no equivale necesariamente a duplicado, pero debe revisarse al cierre global.
 
-## Las nueve jornadas propuestas
+## 4. Propuesta de las nueve jornadas
 
 ### Día 1 — María escucha y acoge
 **Título:** Abrir el corazón a Dios  
-**Lectura y reflexión del día:** **Isaías 50,4-5 — El libro del Pueblo de Dios (1990).** El pasaje presenta al discípulo cuyo oído es despertado para escuchar y cuya palabra puede alentar al fatigado. Esta lectura no se atribuye a María; la homilía de León XIV del 12-12-2026 ofrece el contexto mariano de su disponibilidad ante la palabra de Dios.  
-**Reflexión:** Escuchar a Dios requiere detenerse y permitir que su Palabra cuestione nuestras respuestas. María aparece en el Evangelio como una mujer que escucha y responde con disponibilidad. Su ejemplo invita a discernir y actuar con libertad y confianza.  
-**Para meditar:** ¿Qué ruido, preocupación o prejuicio necesito dejar a un lado para escuchar mejor y responder con responsabilidad?  
-**Intención del día:** Por quienes necesitan reconocer con serenidad el camino que Dios les propone.  
-**Compromiso del día:** Reserva unos minutos de silencio, lee un pasaje del Evangelio y anota una acción concreta que puedas realizar a partir de lo que has meditado.
+**Intención:** Por quienes necesitan reconocer con serenidad el camino que Dios les propone.
+
+**Lectura bíblica:** Isaías 50,4-5 — *El libro del Pueblo de Dios* (1990).  
+**Fuente narrativa:** *Nican Mopohua*, §§13–24, primer encuentro de Juan Diego con la Señora.  
+**Paráfrasis editorial:** Juan Diego escucha una llamada, se acerca a la Señora y entra en diálogo con ella. Isaías presenta al discípulo cuyo oído se despierta cada mañana para escuchar y cuya palabra sostiene al cansado.
+
+**Reflexión:** La escucha creyente no es pasividad ni aceptar cualquier impresión. Exige detenerse, abrirse a la Palabra, reconocer qué necesita la persona que tenemos delante y discernir con libertad el siguiente paso.
+
+**Para meditar:** ¿Qué ruido, preocupación o prisa necesito dejar a un lado para escuchar mejor a Dios?
+
+**Compromiso:** Guarda unos minutos de silencio y lee lentamente un pasaje del Evangelio antes de tomar una decisión importante.
+
+**Advertencia de derechos:** traducción del Nican Mopohua y edición bíblica pendientes de revisión global.
 
 ### Día 2 — La humildad de Juan Diego
 **Título:** Dios mira a los pequeños  
-**Lectura y reflexión del día:** **1 Samuel 2,1-10 — El libro del Pueblo de Dios (1990).** El canto de Ana proclama que Dios derriba la arrogancia y levanta a quienes son pequeños. La homilía de León XIV del 12-12-2026 relaciona esta lógica bíblica con la humildad de María y de Juan Diego. El canto de Ana tiene resonancias temáticas con el Magníficat, pero no se identifica con él.  
-**Reflexión:** La humildad cristiana no consiste en pensar que valemos poco ni en aceptar que otros nos humillen. Consiste en reconocer que nuestra dignidad viene de Dios y que los dones recibidos pueden ponerse al servicio de los demás.  
-**Para meditar:** ¿En qué situación necesito reconocer mi dignidad sin buscar imponerme ni depender del aplauso de los demás?  
-**Intención del día:** Por quienes se sienten poco valorados, especialmente personas sencillas y vulnerables.  
-**Compromiso del día:** Reconoce hoy el aporte de una persona que suele pasar inadvertida y agradécele de manera concreta, sin convertir el gesto en una búsqueda de reconocimiento.
+**Intención:** Por quienes se sienten poco valorados, especialmente personas sencillas y vulnerables.
+
+**Lectura bíblica:** 1 Samuel 2,1-10 — *El libro del Pueblo de Dios* (1990).  
+**Fuentes:** *Nican Mopohua*, §§55–63; homilía de León XIV en la fiesta de Nuestra Señora de Guadalupe, 12 de diciembre de 2026.  
+**Paráfrasis editorial:** Juan Diego reconoce sus límites y propone que el encargo se confíe a alguien de mayor reconocimiento; la Señora le reafirma que él debe llevarlo. El canto de Ana celebra a Dios que levanta a los humildes. León XIV relaciona la confianza humilde de María y Juan Diego con los pobres del Señor.
+
+**Reflexión:** Ser humilde no es considerarse sin valor ni aceptar humillaciones. Es reconocer los propios límites y dones, recibir ayuda y ofrecer capacidades para el bien común. La grandeza cristiana se mide por la confianza en Dios y el servicio, no por el prestigio.
+
+**Para meditar:** ¿En qué situación me cuesta reconocer mis capacidades o aceptar una responsabilidad que puedo asumir?
+
+**Compromiso:** Realiza un servicio discreto y reconoce una capacidad que puedas poner al servicio de otra persona.
+
+**Advertencia de derechos:** traducción del Nican, homilía y edición bíblica pendientes de revisión global.
 
 ### Día 3 — No tengas miedo
 **Título:** Confiar en el cuidado de Dios  
-**Lectura y reflexión del día:** **Salmo 91,1-6 — El libro del Pueblo de Dios (1990).** El salmo expresa la confianza en Dios como refugio en medio del temor. La homilía de León XIV reconoce los temores de Juan Diego y presenta el consuelo de María como impulso para continuar la misión. El salmo no promete ausencia de enfermedad, peligro o sufrimiento.  
-**Reflexión:** Confiar no significa negar el miedo ni fingir que todo está bien. La oración puede darnos serenidad para buscar ayuda, conversar con personas de confianza y afrontar paso a paso lo que nos preocupa. La devoción mariana acompaña el camino y conduce a la confianza en Dios.  
-**Para meditar:** ¿Qué temor necesito presentar a Dios y qué ayuda concreta puedo buscar para afrontarlo?  
-**Intención del día:** Por quienes viven angustia, enfermedad, dificultades económicas o incertidumbre.  
-**Compromiso del día:** Presenta a Dios una preocupación concreta y da hoy un paso responsable: pedir orientación, buscar apoyo o atender una necesidad que has estado aplazando.
+**Intención:** Por quienes viven angustia, enfermedad, dificultades económicas o incertidumbre.
+
+**Lectura bíblica:** Salmo 91,1-6 — *El libro del Pueblo de Dios* (1990).  
+**Fuente narrativa:** *Nican Mopohua*, §§118–121, consuelo a Juan Diego ante la enfermedad de su tío.  
+**Paráfrasis editorial:** Ante el temor de Juan Diego por la enfermedad de su tío, la Señora le ofrece consuelo y le pide que no permita que la angustia domine su corazón. El salmo presenta a Dios como refugio en medio del temor.
+
+**Reflexión:** El miedo no desaparece siempre con una frase ni la fe garantiza que una enfermedad o dificultad económica se resuelva como esperamos. La confianza puede ayudarnos a pedir apoyo y dar el siguiente paso posible. La devoción debe impulsar acompañamiento real, no sustituir la atención médica ni la ayuda social.
+
+**Para meditar:** ¿Qué temor necesito compartir con alguien de confianza y qué ayuda concreta puedo pedir o brindar?
+
+**Compromiso:** Presenta a Dios una preocupación concreta y da un paso responsable para afrontarla; si necesitas ayuda, pídela a una persona o servicio adecuado.
+
+**Advertencia de derechos:** la imagen bíblica de protección no debe presentarse como garantía de curación ni como motivo para culpabilizar a quien continúa sufriendo. Derechos pendientes.
 
 ### Día 4 — María lleva a Cristo
 **Título:** Ser presencia que consuela  
-**Lectura y reflexión del día:** **Eclesiástico 4,1-10 — El libro del Pueblo de Dios (1990).** El texto sapiencial exhorta a no apartar la mirada del pobre y a responder a la súplica de quien sufre. El Nican Mopohua (§§94–117) narra la preocupación de Juan Diego por su tío enfermo y su búsqueda de un sacerdote; el decreto de la Santa Sede de 1999 destaca la solicitud de la devoción guadalupana por los pobres y necesitados.  
-**Reflexión:** La devoción a María no se demuestra solo con palabras o peregrinaciones. También se expresa en la forma de tratar a quien está enfermo, solo o afligido. Acompañar comienza por escuchar, permanecer cerca y facilitar la ayuda que la persona necesita.  
-**Para meditar:** ¿Quién necesita hoy que me acerque, escuche y ofrezca una ayuda concreta sin invadir su libertad?  
-**Intención del día:** Por las personas enfermas, solas o afligidas y por quienes las acompañan.  
-**Compromiso del día:** Llama, visita o ayuda a una persona que esté enferma o sola; antes de decidir por ella, pregúntale qué necesita y respeta su respuesta.
+**Intención:** Por las personas enfermas, solas o afligidas y por quienes las acompañan.
+
+**Lectura bíblica:** Eclesiástico 4,1-10 — *El libro del Pueblo de Dios* (1990).  
+**Fuente narrativa:** *Nican Mopohua*, §§111–117, preocupación de Juan Diego por su tío enfermo.  
+**Paráfrasis editorial:** Juan Diego explica a la Señora que su tío está gravemente enfermo y que necesita buscar un sacerdote para atenderlo. El Eclesiástico exhorta a no apartar el rostro del pobre ni rechazar la súplica del afligido.
+
+**Reflexión:** La compasión no consiste solo en sentir pena. Se expresa al escuchar, acompañar, buscar ayuda y respetar las necesidades de quien está enfermo o afligido, sin invadir decisiones ni reemplazar la atención profesional.
+
+**Para meditar:** ¿Quién necesita que me acerque, escuche y ayude de una manera concreta y respetuosa?
+
+**Compromiso:** Visita, llama o ayuda a una persona enferma o sola, respetando su voluntad y sus necesidades.
+
+**Advertencia de derechos:** la oración no sustituye atención médica, acompañamiento psicosocial ni servicios de salud. Derechos pendientes.
 
 ### Día 5 — Una casita sagrada
 **Título:** Hacer de la familia un lugar de encuentro  
-**Lectura y reflexión del día:** **Proverbios 24,3-4 — El libro del Pueblo de Dios (1990).** El pasaje relaciona la construcción de una casa con la sabiduría y la comprensión. El Nican Mopohua narra la petición de una casa de oración (§§26–33), la solicitud de una señal al obispo (§§74–93) y la recolección de flores (§§124–142). Esta referencia se relaciona por analogía con hogares que acogen, dialogan y cuidan, sin identificar el santuario con una vivienda doméstica.  
-**Reflexión:** Una casa se vuelve lugar de encuentro cuando sus integrantes pueden hablar con respeto, pedir perdón y cuidar a quien atraviesa una dificultad. La narración del Nican Mopohua sobre la petición de una casa de oración (§§26–33), la solicitud de una señal al obispo (§§74–93) y la recolección de flores (§§124–142) se utiliza como contexto devocional. Proverbios 24,3-4 aporta una analogía sapiencial sobre construir con sabiduría; no se identifica el santuario del Tepeyac con una vivienda doméstica.  
-**Para meditar:** ¿Qué conversación, gesto de reconciliación o hábito de cuidado ayudaría a que mi hogar fuera un lugar más acogedor?  
-**Intención del día:** Por las familias que necesitan reconciliación, diálogo y paz.  
-**Compromiso del día:** Propicia hoy un momento de diálogo en tu hogar: escucha sin interrumpir y acuerda un gesto concreto de reconciliación, oración o servicio compartido.
+**Intención:** Por las familias que necesitan reconciliación, diálogo y paz.
+
+**Lectura bíblica:** Proverbios 24,3-4 — *El libro del Pueblo de Dios* (1990).  
+**Fuente narrativa:** *Nican Mopohua*, §§26–37, petición de una casa o templo en el Tepeyac.  
+**Paráfrasis editorial:** En el relato, María pide que se levante en el Tepeyac una casa o templo donde pueda mostrar y entregar a su Hijo. Proverbios enseña que una casa se construye con sabiduría y se mantiene firme con inteligencia.
+
+**Reflexión:** La casita sagrada del relato es un lugar de encuentro con Dios y de acogida. Sin confundir el santuario con el hogar, la lectura invita a que la familia se construya con sabiduría, diálogo, perdón y oración. Un hogar cristiano se vuelve lugar de encuentro cuando sus miembros se escuchan, se reconcilian y cuidan a los vulnerables.
+
+**Para meditar:** ¿Qué puedo cambiar en mi hogar para hacerlo más acogedor, reconciliador y abierto a Dios?
+
+**Compromiso:** Propicia un momento de diálogo o de oración familiar y da un paso concreto hacia la reconciliación.
+
+**Advertencia de derechos:** la relación entre el santuario narrado y el hogar familiar es una analogía espiritual, no una identificación histórica o arquitectónica. Derechos pendientes.
 
 ### Día 6 — Una madre para los pueblos
 **Título:** Construir unidad  
-**Lectura y reflexión del día:** **Miqueas 4,1-5 — El libro del Pueblo de Dios (1990).** El profeta presenta a pueblos que acuden a la casa del Señor para aprender sus caminos y transformar los instrumentos de guerra en instrumentos de paz. El Ángelus de san Juan Pablo II del 13-12-1987, n. 3, relaciona Guadalupe con comunión, respeto de derechos y solidaridad; el decreto de 1999 aporta el contexto litúrgico continental.  
-**Reflexión:** La devoción guadalupana ha acompañado a pueblos con historias, lenguas y culturas distintas. Construir unidad no significa borrar diferencias ni imponer una sola identidad. La paz crece cuando se reconoce la dignidad de cada comunidad y se rechaza la violencia.  
-**Para meditar:** ¿Qué prejuicio o división puedo ayudar a superar mediante la escucha y el respeto?  
-**Intención del día:** Por los pueblos de América y por quienes trabajan por la paz, la justicia y la fraternidad.  
-**Compromiso del día:** Busca un punto de encuentro con alguien de otra generación, origen o experiencia; escucha su perspectiva antes de responder y realiza una acción concreta a favor de la paz.
+**Intención:** Por los pueblos de América y por quienes trabajan por la paz, la justicia y la fraternidad.
+
+**Lectura bíblica:** Miqueas 4,1-5 — *El libro del Pueblo de Dios* (1990).  
+**Fuentes:** *Nican Mopohua*, §§124–184, flores e imagen según el relato; homilía de León XIV, 12 de diciembre de 2026; decreto de la Santa Sede Prot. 803/99/L, 25 de marzo de 1999.  
+**Paráfrasis editorial:** El Nican Mopohua narra el signo de las flores y la imagen en la tilma, como parte de la tradición guadalupana. León XIV interpreta la memoria del Tepeyac como un encuentro que abraza culturas, sana heridas y abre camino a una nueva humanidad. El decreto de 1999 extendió la celebración de Guadalupe a todo el continente americano. Miqueas anuncia pueblos que acuden a la casa del Señor y transforman la violencia en paz.
+
+**Reflexión:** La unidad que inspira Guadalupe no exige borrar lenguas, historias ni diferencias. La paz se construye cuando se reconoce la dignidad de los pueblos, se escucha a quienes han sido excluidos y se rechaza la violencia. La devoción solo será fecunda si se traduce en justicia, solidaridad y fraternidad concretas.
+
+**Para meditar:** ¿Qué barrera cultural, social o personal puedo ayudar a superar mediante el respeto y la solidaridad?
+
+**Compromiso:** Busca un punto de encuentro con alguien de otra experiencia o cultura y realiza una acción concreta contra la exclusión o la violencia.
+
+**Advertencia de derechos:** flores e imagen se presentan como tradición narrativa; no como conclusión científica independiente. El decreto establece la fiesta en el continente americano, no una fiesta universal de toda la Iglesia. Derechos pendientes.
 
 ### Día 7 — Peregrinar con esperanza
 **Título:** Caminar aunque no veamos todo claro  
-**Lectura y reflexión del día:** **Salmo 122,1-9 — El libro del Pueblo de Dios (1990).** Es un canto de peregrinación y una oración por la paz de Jerusalén. El Nican Mopohua y el Ángelus de Juan Pablo II del 26-01-1992 contextualizan la tradición de peregrinación al Tepeyac. El salmo se aplica por analogía espiritual, no como identificación histórica entre Jerusalén y el Tepeyac.  
-**Reflexión:** Peregrinar puede renovar la fe, pero su fruto se reconoce también al volver a casa. Quien camina hacia un santuario puede regresar con mayor disposición para cuidar a su familia, acompañar a quien migra y construir paz.  
-**Para meditar:** ¿Qué cambio de vida necesito continuar con esperanza, aunque todavía no vea con claridad todo el camino?  
-**Intención del día:** Por peregrinos, migrantes y personas que atraviesan etapas de cambio.  
-**Compromiso del día:** Retoma una práctica buena que hayas abandonado por cansancio y ofrece un gesto de solidaridad a una persona que esté atravesando un cambio o desplazamiento.
+**Intención:** Por peregrinos, migrantes y personas que atraviesan etapas de cambio.
+
+**Lectura bíblica:** Salmo 122,1-9 — *El libro del Pueblo de Dios* (1990).  
+**Fuente pontificia:** Ángelus de san Juan Pablo II, 26 de enero de 1992, n. 1.  
+**Paráfrasis editorial:** San Juan Pablo II recuerda que el santuario guadalupano ha sido meta de peregrinaciones y centro de irradiación evangélica. El Salmo 122, canto de peregrinación, expresa la alegría de caminar hacia la casa del Señor y pide la paz de Jerusalén.
+
+**Reflexión:** Una peregrinación no termina al llegar a un santuario. El camino compartido y la oración renuevan la esperanza para volver a la vida cotidiana con mayor justicia y solidaridad, especialmente hacia migrantes y quienes viven transiciones. La fe acompaña el camino; no elimina sus dificultades.
+
+**Para meditar:** ¿Qué paso puedo dar para continuar mi camino con esperanza y acompañado por otros?
+
+**Compromiso:** Retoma una práctica buena que hayas abandonado por desánimo o acompaña a alguien que atraviesa un cambio difícil.
+
+**Advertencia de derechos:** texto pontificio y edición bíblica pendientes de revisión global.
 
 ### Día 8 — Llevar el Evangelio con respeto
 **Título:** Servir a los demás  
-**Lectura y reflexión del día:** **1 Pedro 2,9-10 — El libro del Pueblo de Dios (1990).** El pasaje describe la identidad del pueblo convocado por Dios para anunciar sus obras. La homilía de León XIV del 12-12-2026 recuerda que la misión corresponde a todos los bautizados; el Directorio sobre la piedad popular y la liturgia (2002) insiste en la centralidad de Cristo y el compromiso misionero.  
-**Reflexión:** Compartir la fe no consiste en obligar a otros a pensar como nosotros. La misión cristiana se hace visible cuando servimos, respetamos la libertad, escuchamos y damos razón de nuestra esperanza con acciones coherentes.  
-**Para meditar:** ¿Cómo puedo compartir mi fe de manera respetuosa, comenzando por servir y escuchar?  
-**Intención del día:** Por catequistas, misioneros, evangelizadores y todos los cristianos que sirven a la Iglesia.  
-**Compromiso del día:** Realiza hoy un servicio concreto y, si surge la oportunidad de hablar de tu fe, hazlo con sencillez, respeto y libertad para quien escucha.
+**Intención:** Por catequistas, misioneros, evangelizadores y todos los cristianos que sirven a la Iglesia.
+
+**Lectura bíblica:** 1 Pedro 2,9-10 — *El libro del Pueblo de Dios* (1990).  
+**Fuente pontificia:** homilía de san Juan Pablo II en la beatificación de Juan Diego, 6 de mayo de 1990, nn. 2–3.  
+**Paráfrasis editorial:** San Juan Pablo II sitúa a Juan Diego entre los testigos de la evangelización de México. La Primera carta de Pedro recuerda que la comunidad cristiana es llamada a anunciar las obras de Dios; el testimonio debe ser coherente con la conducta.
+
+**Reflexión:** Anunciar el Evangelio exige coherencia entre lo que decimos y cómo tratamos a las personas. La misión no autoriza a imponer la fe ni despreciar las culturas. El testimonio cristiano se reconoce en el servicio, la paciencia, la palabra verdadera y el respeto por la dignidad, especialmente de quienes suelen quedar al margen.
+
+**Para meditar:** ¿La manera como comparto mi fe transmite respeto, verdad y cercanía, o puede sentirse como presión?
+
+**Compromiso:** Realiza un servicio que haga visible el amor cristiano sin imponer tus convicciones ni buscar reconocimiento.
+
+**Advertencia de derechos:** homilía pontificia y edición bíblica pendientes de revisión global.
 
 ### Día 9 — María nos conduce a Cristo
 **Título:** Vivir como discípulos  
-**Lectura y reflexión del día:** **Gálatas 4,4-7 — El libro del Pueblo de Dios (1990).** Pablo presenta al Hijo enviado por Dios, nacido de mujer, para hacernos hijos. La homilía de san Juan Pablo II del 12-12-1981, n. 6, y el Directorio sobre la piedad popular y la liturgia (2002) recuerdan que la devoción mariana se comprende dentro del misterio de Cristo y conduce a Él.  
-**Reflexión:** La devoción a María no termina en una emoción ni en una petición. Nos conduce a Jesús y nos invita a vivir como hijos de Dios: con confianza, fraternidad y responsabilidad. Al terminar la novena, el compromiso debe continuar en la vida familiar, comunitaria y cotidiana.  
-**Para meditar:** ¿Qué forma concreta de vivir como discípulo de Jesús quiero mantener después de estos nueve días?  
-**Intención del día:** Por todas nuestras intenciones y para que María nos ayude a permanecer cerca de Cristo.  
-**Compromiso del día:** Escribe un compromiso realista de oración, reconciliación o servicio y comienza a cumplirlo hoy, procurando sostenerlo también durante las próximas semanas.
+**Intención:** Por todas nuestras intenciones y para que María nos ayude a permanecer cerca de Cristo.
 
-## Correcciones concretas propuestas para el JSON
+**Lectura bíblica:** Gálatas 4,4-7 — *El libro del Pueblo de Dios* (1990).  
+**Fuentes:** homilía de León XIV en la fiesta de Nuestra Señora de Guadalupe, 12 de diciembre de 2026; *Directorio sobre la piedad popular y la liturgia* (2002), §§183–186.  
+**Paráfrasis editorial:** Gálatas proclama que Dios envió a su Hijo, nacido de una mujer, para hacernos hijos suyos. El Directorio recuerda que la piedad mariana brota de la fe y del amor a Cristo y reconoce la relación inseparable entre el Hijo y su Madre. León XIV interpreta el relato del Tepeyac dentro del designio de salvación de Dios y de la dignidad de los humildes.
 
-Las propuestas de lectura y reflexión exigen corregir cuatro textos de `days[].learning.text`. Estos cambios quedan documentados para una eventual integración posterior; el JSON permanece intacto hasta la aprobación global y una autorización de integración independiente.
+**Reflexión:** María no es el término último de la fe cristiana: su maternidad y su intercesión se entienden en relación con Cristo. La devoción guadalupana está bien orientada cuando conduce al Evangelio, a la oración comunitaria, al reconocimiento de la dignidad de cada pueblo y al servicio concreto.
 
-- **Día 3 — confianza ante el miedo:** «Confiar en Dios no significa negar el peligro ni esperar que toda dificultad desaparezca de inmediato. La oración puede ayudarnos a reconocer nuestros temores, pedir ayuda y dar con prudencia el siguiente paso posible. La fe acompaña a quien sufre; no lo culpa por sentir miedo ni reemplaza el apoyo humano que necesita».
-- **Día 4 — consuelo y acompañamiento:** «La compasión se vuelve concreta cuando escuchamos a quien sufre, buscamos la ayuda adecuada y permanecemos cerca sin invadir sus decisiones. El relato presenta a Juan Diego preocupado por la enfermedad de su tío y procurando que reciba atención espiritual. Acompañar también significa respetar los cuidados médicos y el apoyo profesional».
-- **Día 5 — casa de oración y hogar:** «El relato habla de una casa de oración en el Tepeyac y de una señal solicitada por el obispo. Podemos trasladar esta imagen a nuestros hogares y comunidades: la fe se hace visible cuando construimos espacios de acogida, diálogo, reconciliación y servicio. La sabiduría ayuda a convertir nuestras decisiones en acciones que cuidan a los demás».
-- **Día 6 — unidad de los pueblos:** «La comunión no exige uniformidad ni la desaparición de las culturas. La fe cristiana llama a respetar la dignidad de cada pueblo, reconocer los derechos de las personas y construir justicia y solidaridad. La devoción guadalupana puede impulsar ese encuentro cuando conduce a Cristo y se traduce en acciones concretas de fraternidad».
+**Para meditar:** ¿Qué hábito de oración o servicio me ayudará a permanecer más cerca de Cristo?
 
-## Duplicados, documentación y derechos
+**Compromiso:** Escribe un compromiso concreto de oración, servicio o reconciliación y comienza a cumplirlo hoy.
 
-- Se reemplazaron las nueve referencias que aparecían en el JSON. Dos de las referencias anteriores tenían coincidencias exactas ya registradas en la matriz; la selección nueva también aplica el criterio transversal de evitar repetir referencias entre advocaciones marianas.
-- Las nueve referencias nuevas son distintas entre sí y no presentan coincidencias literales con las 693 ubicaciones no vacías consultadas en la matriz previa. La revisión semántica global de las 1.071 jornadas continúa abierta.
-- Las nueve jornadas tienen sus temas, títulos e intenciones cotejados con el JSON y sus filas están completas en la matriz. La propuesta no modifica el JSON.
-- Se añadieron 15 fichas al inventario de fuentes: nueve capítulos bíblicos y seis fuentes eclesiales, narrativas e historiográficas. El inventario pasa de 750 a 765 registros, según el archivo verificado en GitHub al cierre de esta propuesta.
-- **Derechos:** los derechos de la traducción de *El libro del Pueblo de Dios* (1990), los documentos pontificios, las páginas institucionales y la traducción publicada del Nican Mopohua permanecen `pendiente_revision_global`. No se presume dominio público ni autorización de reproducción. Las lecturas son paráfrasis originales.
-- **Integración:** 0/9 jornadas integradas. El JSON permanece intacto. No se ejecutaron pruebas E2E ni revisión visual porque no hay aprobación ni autorización de integración.
-- La aprobación editorial, cuando se conceda, no resolverá los derechos ni autorizará por sí sola la integración en la PWA.
+**Advertencia de derechos:** documentos pontificios y edición bíblica pendientes de revisión global.
 
-## Estado para aprobación
+## 5. Verificación de fuentes y derechos
 
-**La novena 78 queda presentada como propuesta editorial integral, pendiente de aprobación global del usuario. No se iniciará la novena 79 hasta recibir aprobación expresa.**
+Se cotejaron las nueve referencias bíblicas en la edición indicada. Los enlaces directos de Vatican.va son:
+
+1. [Isaías 50](https://www.vatican.va/archive/ESL0506/_PB0.HTM)
+2. [1 Samuel 2](https://www.vatican.va/archive/ESL0506/_P6Q.HTM)
+3. [Salmo 91](https://www.vatican.va/archive/ESL0506/_PIO.HTM)
+4. [Eclesiástico 4](https://www.vatican.va/archive/ESL0506/_PSQ.HTM)
+5. [Proverbios 24](https://www.vatican.va/archive/ESL0506/_PM6.HTM)
+6. [Miqueas 4](https://www.vatican.va/archive/ESL0506/_PFA.HTM)
+7. [Salmo 122](https://www.vatican.va/archive/ESL0506/_PJJ.HTM)
+8. [1 Pedro 2](https://www.vatican.va/archive/ESL0506/_P10I.HTM)
+9. [Gálatas 4](https://www.vatican.va/archive/ESL0506/_PYW.HTM)
+
+Fuentes eclesiales e históricas principales:
+
+- [Nican Mopohua — Basílica de Guadalupe](https://virgendeguadalupe.org.mx/el-relato/)
+- [Documentos Históricos Guadalupanos — Basílica de Guadalupe](https://virgendeguadalupe.org.mx/documentos-historicos/)
+- [Andrew Laird (2016), estudio sobre Antonio Valeriano y el Nican Mopohua](https://nahuatl.historicas.unam.mx/index.php/ecn/article/view/77806)
+- [Homilía de León XIV, 12-12-2026](https://www.vatican.va/content/leo-xiv/es/homilies/2026/documents/20261212-messa-guadalupe.html)
+- [Decreto de la Santa Sede Prot. 803/99/L](https://www.vatican.va/content/dam/wss/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20000628_guadalupe_sp.html)
+- [Directorio sobre la piedad popular y la liturgia](https://press.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20020513_vers-direttorio_sp.html)
+
+El inventario `fuentes.json` contiene actualmente **765 fichas con IDs únicos**. Hay registros bibliográficos distintos que apuntan al mismo texto del Nican Mopohua; se conserva la trazabilidad y no se elimina ninguno en esta fase. La depuración de identidades bibliográficas se hará en una revisión controlada del inventario.
+
+**Derechos:** la traducción española del Nican Mopohua, los documentos pontificios y la traducción bíblica permanecen `pendiente_revision_global`. La consulta pública de una página no concede permiso de reproducción. Las propuestas se redactan como paráfrasis editoriales originales y no como citas literales.
+
+## 6. Estado de la propuesta
+
+- Matriz: 9/9 jornadas completas, 29 columnas por fila.
+- Referencias bíblicas: 9/9 cotejadas en *El libro del Pueblo de Dios* (1990), distintas entre sí y sin coincidencias exactas en las filas consultadas.
+- Fuentes: 765 registros; 765 IDs únicos.
+- Revisión editorial: 0/9 aprobadas por el usuario; las nueve permanecen `por_revisar`.
+- Derechos: 9/9 jornadas pendientes de revisión global.
+- Integración: 0/9; JSON intacto.
+- No se ejecutaron pruebas de integración ni revisión visual porque no se ha autorizado integrar estas propuestas.
+
+**La propuesta queda presentada para aprobación global.** No se avanzará a la novena 79 hasta recibir aprobación expresa de la novena 78.
