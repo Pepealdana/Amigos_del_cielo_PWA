@@ -1,60 +1,75 @@
-# Cotejo transversal de referencias — bloque 47–71
+# Cotejo transversal y resolución de inconsistencias — matriz completa y bloque 47–71
 
-**Fecha de ejecución:** 2027-01-01  
-**Alcance comprobado:** 90 jornadas de las novenas 47, 48, 49, 56, 57, 58, 68, 69, 70 y 71.  
-**Base analizada:** `matriz-lecturas-bloque-47-71-reconstruida.csv`, rama `audit/lecturas-diarias-matriz-base`.  
-**Criterio:** identificar coincidencias exactas de referencias bíblicas y obras, además de comprobar integridad del consolidado. Una coincidencia no implica automáticamente error doctrinal; sí exige justificación y decisión editorial explícita.
+**Fecha:** 2027-01-01  
+**Rama:** `audit/lecturas-diarias-matriz-base`  
+**Alcance:** 1.071 jornadas de la matriz maestra; revisión específica de 90 jornadas de las novenas 47, 48, 49, 56, 57, 58, 68, 69, 70 y 71.
 
-## 1. Integridad del consolidado
+## 1. Reparación de la matriz maestra
 
-- 90 registros de jornada.
-- 29 columnas por registro.
-- 10 novenas, nueve días por novena.
-- 90 claves compuestas `novena_id + dia` únicas.
-- 0 filas malformadas en el consolidado.
-- Los 90 registros conservan `revision_editorial=propuesta_en_revision` y `integracion_app=no_integrada`.
+La matriz tenía 1.071 registros lógicos correctos, pero 130 fragmentos de texto (compromisos y advertencias documentales) quedaron separados de sus registros por saltos de línea y comas no protegidas.
 
-## 2. Coincidencias bíblicas exactas entre novenas
+Se reconstruyó el CSV con 29 columnas por registro:
+- Se recuperaron los 130 fragmentos y se incorporaron al campo `observaciones` de la jornada inmediatamente anterior, conservando su texto y señalando que son fragmentos recuperados.
+- Se sincronizaron las 90 filas del bloque 47–71 desde el consolidado normalizado, manteniendo los campos de identificación, tema, título e intención cotejados con los JSON.
+- Se serializó el archivo con comillas dobles y escape CSV.
+- No se eliminaron registros ni claves.
 
-Se identificaron tres referencias repetidas en novenas distintas:
+**Validación posterior:** 1.071 registros; 29 columnas; 1.071 claves `novena_id + dia` únicas; cero filas malformadas. El consolidado del bloque conserva 90 registros, 29 columnas y nueve jornadas por novena.
 
-| Referencia | Primera aparición | Segunda aparición | Acción editorial |
+Commit de la matriz maestra: `62556d376d89feb39c27fecfd16688892792ad63`, con una corrección posterior documentada debajo.
+
+## 2. Duplicados bíblicos resueltos
+
+El cotejo automático de referencias bíblicas del campo `obra` en las 1.071 jornadas encontró inicialmente una coincidencia inter-novena: Salmo 34, usado en San Cosme y San Damián (día 5) y Santa Marta de Betania (día 7). Además, el cotejo específico de las 90 jornadas del bloque 47–71 detectó tres repeticiones entre novenas.
+
+Se resolvieron todas las coincidencias exactas detectadas:
+
+| Novena y jornada | Referencia retirada | Nueva referencia | Justificación |
 |---|---|---|---|
-| Hechos 2,42–47 | San Chárbel, día 3 | Michael McGivney, día 2 | Revisar si ambas jornadas necesitan el mismo pasaje. Si se conserva, justificar la diferencia de enfoque; preferible sustituir una por un pasaje específico y cotejado. |
-| Gálatas 6,1–5 | San Chárbel, día 6 | San Roque, día 5 | Evitar duplicación. Seleccionar una jornada para conservarla y buscar para la otra un pasaje distinto que corresponda a su tema e intención. |
-| 1 Corintios 12,12–27 | San Roque, día 7 | Michael McGivney, día 8 | Revisar y evitar repetición; ambas jornadas tratan comunidad/servicio, pero requieren pasajes diferenciados y contextualizados. |
+| San Chárbel, día 6 | Gálatas 6,1–5 | Romanos 12,15–18 | Compartir el llanto, vivir en armonía y buscar la paz se ajusta al acompañamiento del sufrimiento. |
+| San Roque, día 5 | Gálatas 6,1–5 | Eclesiástico 7,35 | La exhortación a visitar al enfermo corresponde directamente a la jornada. |
+| Michael McGivney, día 2 | Hechos 2,42–47 | 1 Pedro 2,4–10 | La imagen de las piedras vivas y del pueblo de Dios fundamenta la pertenencia comunitaria. |
+| Michael McGivney, día 8 | 1 Corintios 12,12–27 | Efesios 4,1–6 | La unidad, paciencia y corresponsabilidad corresponden a la colaboración de los laicos. |
+| Santa Marta de Betania, día 7 | Salmo 34 | Lucas 10,38–42 | El encuentro de Marta y María vincula servicio y escucha de la Palabra, tema propio de la jornada. |
 
-No se ha cambiado ninguna cita en esta operación: la sustitución requiere cotejar el pasaje alternativo en *El libro del Pueblo de Dios* (1990) y verificar su adecuación al tema e intención del JSON.
+Las cinco nuevas referencias tienen localizadores directos en *El libro del Pueblo de Dios* (1990), en el archivo de la Santa Sede:
+- Romanos 12: `https://www.vatican.va/archive/ESL0506/_PXV.HTM`
+- Eclesiástico 7: `https://www.vatican.va/archive/ESL0506/_PST.HTM`
+- 1 Pedro 2: `https://www.vatican.va/archive/ESL0506/_P10I.HTM`
+- Efesios 4: `https://www.vatican.va/archive/ESL0506/_PZ2.HTM`
+- Lucas 10: `https://press.vatican.va/archive/ESL0506/_PVS.HTM`
 
-## 3. Coincidencias de obra y localización
+Se actualizaron las filas de la matriz maestra y, cuando existe, la propuesta editorial correspondiente. Las lecturas se describen como paráfrasis originales, no como citas textuales.
 
-- La referencia a Gálatas 6,1–5 se repite también en el campo de obra de San Chárbel, día 6 y San Roque, día 5.
-- No se detectó otra obra idéntica entre las 90 jornadas al comparar el campo de obra completo.
-- El cotejo automático no sustituye una revisión semántica de paráfrasis: puede haber ideas parecidas aunque las referencias sean diferentes.
+**Resultado del nuevo control exacto:** cero referencias bíblicas repetidas entre novenas en las 1.071 jornadas, según la extracción de referencias explícitas del campo `obra`. Esto no equivale a una revisión semántica completa de todas las paráfrasis.
 
-## 4. Campos documentales todavía incompletos
+## 3. Pendientes documentales reales del bloque 47–71
 
-En el consolidado hay:
-- 63 celdas vacías en `edicion_o_traduccion`.
-- 50 celdas vacías en `url_fuente`.
+Después de completar las cuatro nuevas referencias bíblicas y normalizar la matriz, siguen vacías:
+- 59 celdas de `edicion_o_traduccion`.
+- 46 celdas de `url_fuente`.
 
-No se completan con datos inferidos. Para cerrar el cotejo documental individual deben localizarse las ediciones, traducciones y URL exactas en las propuestas o fuentes primarias. En particular:
-- Santa Bernardita: falta el cotejo visual final de las reproducciones manuscritas y de la carta.
-- Santa Clara: faltan edición crítica y localizadores exactos para los escritos propios.
-- Clara Fey: se debe comprobar cada localización y atribución en la fuente institucional.
-- Chiara Luce: no inventar páginas de la edición española de 2019; mantener paráfrasis mientras no se coteje el ejemplar.
-- San Chárbel, Santa Bárbara, San Roque y San Pancracio: mantener la distinción entre fuentes institucionales, tradición hagiográfica y hechos históricamente verificables.
-- San Nicolás: conservar las intenciones del JSON vigente; los cambios sugeridos no están aprobados.
-- Michael McGivney: distinguir las palabras del papa Francisco de las del beato y no reutilizar la carta de 1878 como fuente universal.
+Se concentran principalmente en fuentes personales o institucionales sin edición/localizador individual en la propuesta, además de referencias bíblicas que todavía necesitan completar su campo separado de edición. No se inventaron páginas, ediciones ni direcciones web. Deben completarse con consulta documental individual antes de declarar cerradas las diez novenas.
 
-## 5. Límite de la comparación con las 1.071 jornadas
+Puntos de atención:
+- Santa Bernardita: cotejo visual final de reproducciones manuscritas y carta.
+- Santa Clara: identificar edición crítica y localizadores verificables de sus escritos.
+- San Chárbel: no atribuirle escritos personales no documentados.
+- Santa Bárbara: mantener separadas tradición de culto y biografía legendaria.
+- San Roque: mantener la cautela cronológica indicada por la BnF.
+- San Pancracio: distinguir memoria martirial, tradición y asociaciones populares.
+- San Nicolás: conservar las intenciones del JSON vigente; los cambios propuestos no están aprobados.
+- Clara Fey: comprobar cada atribución y localización institucional.
+- Chiara Luce: no inventar paginación de la edición española de 2019.
+- Michael McGivney: diferenciar fuentes pontificias e institucionales de los escritos del beato.
 
-La matriz maestra `matriz-lecturas.csv` contiene 1.071 registros lógicos y 29 encabezados, pero la comprobación por líneas físicas detecta 130 líneas que no se ajustan a 29 columnas (fragmentos separados por comas/saltos de línea no escapados). Por ello, no es seguro afirmar que la comparación de las 90 jornadas contra las otras 981 jornadas sea exhaustiva ni que el cotejo global esté cerrado. La matriz maestra no se modifica con una reparación heurística.
+## 4. Estados y alcance
 
-Para certificar el cotejo contra las 1.071 jornadas se necesita reconstruir/serializar la matriz maestra completa con reglas CSV RFC 4180 y validar sus 1.071 filas antes de volver a ejecutar la comparación.
+- Matriz maestra: normalizada y validada estructuralmente, 1.071/1.071 registros.
+- Duplicados bíblicos exactos: resueltos en el control de referencias explícitas de las 1.071 jornadas.
+- Bloque 47–71: las 90 filas están sincronizadas y estructuralmente válidas; siguen pendientes 59 datos de edición/traducción y 46 URL directas.
+- Las diez novenas del bloque continúan `revision_editorial=propuesta_en_revision`; no se declara aprobación automática.
+- Derechos de autor siguen separados y no bloquean la aprobación editorial.
+- No se modificaron los JSON de contenido, no se integró contenido en la PWA y no se fusionó el PR #246.
 
-## 6. Estado y decisión
-
-**Resultado:** cotejo exacto de duplicados dentro de las 90 jornadas ejecutado; se detectan tres coincidencias bíblicas inter-novena que deben resolverse. El cotejo global de las 1.071 jornadas y la revisión semántica de similitudes no pueden certificarse con la matriz maestra actualmente malformada.
-
-No se elevan estados editoriales, no se cambian citas sin cotejo de reemplazo, no se modifican JSON, no se integra contenido y no se fusiona el PR #246. Los derechos de autor permanecen separados y no son el motivo de los pendientes descritos aquí.
+**Conclusión:** quedan resueltas las inconsistencias estructurales de la matriz y las cinco repeticiones exactas de referencias detectadas. No se declara cerrado el bloque editorial mientras falten los datos documentales individualizados señalados.
