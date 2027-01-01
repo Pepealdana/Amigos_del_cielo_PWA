@@ -1657,3 +1657,14 @@ Esta sección **sustituye el diagnóstico preliminar anterior** del bloque 13. S
 - Santa Bernardita (47): se conserva la propuesta integral existente, pendiente de aprobación.
 - Los cinco documentos nuevos y la corrección de McGivney se guardaron en esta rama mediante commits. No se fusionó el PR ni se modificaron los JSON.
 - **Pendiente de control antes de presentar el bloque para aprobación:** reconciliar las 90 filas (10 novenas × 9 días) de la matriz con las propuestas completas, normalizar las columnas y verificar las URL/ubicaciones. No declarar aún las diez novenas como cerradas ni modificar el porcentaje global. La aprobación editorial del usuario sigue pendiente; derechos e integración continúan separados.
+
+
+### 2027-01-01 — Reconstrucción estructural del bloque 47–71
+
+- Se creó respaldo exacto de la matriz maestra antes de reconstruir: `docs/auditoria-lecturas/respaldo-matriz-lecturas-antes-reconstruccion-2027-01-01.csv`, commit `959e0497da283a6ab56853af359c1941052a35a4`.
+- Se reconstruyeron 90 filas para las novenas 47, 48, 49, 56, 57, 58, 68, 69, 70 y 71, en `docs/auditoria-lecturas/matriz-lecturas-bloque-47-71-reconstruida.csv`, commit `9398b75ec80bbc27ced70279bc7b84c290ea7934`.
+- Validación estructural del CSV reconstruido: 29 columnas; 90 registros; 10 novenas con nueve días cada una; 90 claves compuestas únicas; sin filas malformadas.
+- Los temas, títulos e intenciones se tomaron de los JSON vigentes. San Nicolás conserva las nueve intenciones exactas del JSON. No se modificaron JSON.
+- La matriz maestra original no se sobrescribió porque sus filas malformadas también afectan a otros registros fuera de este bloque. El CSV reconstruido es una base normalizada separada y no debe copiarse a la matriz maestra sin una reconciliación controlada del archivo completo.
+- La normalización estructural no equivale a cierre documental: quedan datos individuales de edición/URL/localización por cotejar en algunas jornadas y falta repetir el control global de duplicados contra las 1.071 jornadas. Se dejan sin inventar los datos ausentes; `revision_editorial=propuesta_en_revision`, `integracion_app=no_integrada` y `control_repeticion=pendiente_de_cotejo_global`.
+- El bloque 47–71 no se declara aprobado ni cerrado. Derechos permanecen separados como `cita_por_evaluar`; no bloquean la aprobación editorial. PR #246 continúa abierto y Draft; no se fusionó.
