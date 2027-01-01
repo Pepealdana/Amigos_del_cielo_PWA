@@ -73,3 +73,25 @@ Puntos de atención:
 - No se modificaron los JSON de contenido, no se integró contenido en la PWA y no se fusionó el PR #246.
 
 **Conclusión:** quedan resueltas las inconsistencias estructurales de la matriz y las cinco repeticiones exactas de referencias detectadas. No se declara cerrado el bloque editorial mientras falten los datos documentales individualizados señalados.
+
+
+## 5. Revisión semántica de similitudes
+
+Se compararon los campos de tema, título, enfoque, lectura/paráfrasis, reflexión, intención y pregunta de las 90 jornadas del bloque contra las 1.071 jornadas de la matriz maestra. Se aplicó una detección de similitud léxica (coseno sobre términos normalizados) como filtro de revisión, no como sustituto del juicio editorial.
+
+- En el primer barrido aparecieron solapamientos en cierres de novena y en temas pastorales compartidos (trabajo, silencio, Eucaristía, vocación y devoción mariana).
+- Se reescribieron y diferenciaron los cierres de Santa Bárbara d9, San Roque d9, Michael McGivney d9 y Clara Fey d7.
+- Se precisaron los enfoques de San Pancracio d4 (preparación y formación laboral, no repetición de la dignidad del empleo), Michael McGivney d1 (ministerio sacerdotal en favor de familias trabajadoras e inmigrantes), Clara Fey d5 (presencia de Cristo en la misión educativa) y San Chárbel d3–d4 (liturgia comunitaria maronita y tradición de oración oriental).
+- Se revisaron los pares temáticos restantes. La coincidencia temática no implica duplicación editorial: Bernardita y Juan Diego comparten el eje mariano, pero una jornada trata el discernimiento del testimonio de Lourdes y la otra la alabanza del Magníficat; Chárbel, Juan Bautista y Benito comparten el silencio, pero sus enfoques son respectivamente la tradición eremítica maronita, la preparación en el desierto y la disciplina monástica; las jornadas sobre empleo distinguen preparación laboral, dignidad del trabajo y ética del desempeño.
+- **Resultado tras las correcciones:** no quedan pares inter-novena por encima del umbral de revisión léxica 0,45 en los campos comparados. Se conservan coincidencias pastorales intencionales por tratarse de temas transversales de la vida cristiana, sin reutilización de la misma reflexión ni de la misma propuesta textual.
+
+La revisión semántica es un control editorial de similitud textual y temática; no certifica por sí sola exactitud doctrinal ni reemplaza la lectura humana de cada jornada.
+
+## 6. Estado documental actualizado
+
+- Bloque 47–71: 90/90 jornadas con campo de edición/traducción y URL de localización completos.
+- Matriz maestra: 1.071 filas, 29 columnas, cero filas malformadas y cero claves duplicadas.
+- Referencias bíblicas explícitas duplicadas entre novenas: cero en el control automático de la matriz completa.
+- Similitud léxica inter-novena superior a 0,45 para las 90 jornadas: cero después de las correcciones.
+- Las diez novenas permanecen `propuesta_en_revision`; la documentación completa no equivale a aprobación del contenido.
+- JSON intactos, sin integración y PR #246 sin fusionar.
