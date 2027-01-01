@@ -1,46 +1,50 @@
 # Revisión humana y conciliación de la novena 79 — 2027-01-01
 
-## Estado de GitHub al cierre de esta actualización
+## Estado de GitHub verificado antes de esta actualización
 
 - Rama: `audit/lecturas-diarias-matriz-base`.
-- Último commit verificado: `ea964923ea36d8d46d48f6a25c44d1595a923171` — «audit: completar cotejo semántico de las nueve jornadas de Carmen».
-- Matriz maestra: blob SHA `3367fc394a1838a7fbd71908af9ebe40ff61d981`.
-- Propuesta editorial: blob SHA `3630220661bd47d899a7c46512be70e86f981ff0`.
-- Registro de fuentes: blob SHA `90c7d0c9e92f985ff8d402de764423b6feb49376`.
-- JSON de aplicación `data/virgen-del-carmen.json`: blob SHA `d3117c375133be027407b13f2bdb999c53207985`; permanece intacto.
-- PR #246: abierto como Draft; no fusionado.
+- Commit de trabajo previo a este registro: `b51faca8d93d278a5605910f43863b77f56ad334`.
+- Matriz maestra: blob SHA `bc262bd5cebede77f4682fc295bf4c1d371ca1b7`.
+- Propuesta editorial de Nuestra Señora del Carmen: blob SHA `3630220661bd47d899a7c46512be70e86f981ff0`.
+- Registro `fuentes.json`: SHA original restaurado `d3af97222b7fdc8c18be5a32cd8d2328fbcf51f6`; sin cambio neto.
+- JSON de aplicación `data/virgen-del-carmen.json`: SHA `d3117c375133be027407b13f2bdb999c53207985`; intacto.
+- PR #246: abierto como Draft, sin fusionar; su rama de origen coincide con la rama auditada.
 
-## Avance editorial global
+## Avance editorial global conciliado
 
 - **78/119 novenas aprobadas**.
 - **702/1.071 jornadas aprobadas (65,55 %)**.
-- Quedan 41 novenas y 369 jornadas.
-- Nuestra Señora del Carmen es la posición 79 y no se suma al avance.
+- Quedan 41 novenas y 369 jornadas: nueve jornadas de Carmen en propuesta y 360 jornadas sin auditoría iniciada.
+- El bloque 47–71 está aprobado globalmente: 25 novenas y 225 jornadas. Se normalizaron 54 registros de las novenas 50–55 desde `aprobada` a `aprobada_por_usuario`. Se actualizaron los diez documentos individuales de propuesta existentes para registrar la aprobación.
+- Nuestra Señora del Carmen es la posición 79; no se suma al avance aprobado.
 
 ## Resultado de la auditoría de Nuestra Señora del Carmen
 
-- La matriz maestra conserva 1.071 registros, 29 columnas y 1.071 claves únicas.
-- La novena 79 tiene nueve filas completas. Tema, título e intención diaria cotejan con los campos `days[n].theme`, `days[n].title` y `days[n].intention` del JSON.
-- Las nueve jornadas siguen en `revision_editorial=propuesta_en_revision`, `estado_derechos=cita_por_evaluar` e `integracion_app=no_integrada`.
-- Se cotejaron las nueve fuentes y sus localizadores. La revisión semántica humana de las nueve jornadas está registrada en la matriz y en la propuesta; no se encontró duplicación sustancial que obligue a descartar el itinerario.
-- El día 4 utiliza el Ángelus de Juan Pablo II del 11-10-1987: la cita procede del n. 2 y la reflexión también parafrasea el n. 3; matriz y propuesta registran ahora nn. 2–3.
-- El día 6 conserva la intención inclusiva de todos los devotos del Carmen y la relaciona expresamente con quienes reciben o llevan el escapulario.
-- El Mensaje a la Orden del Carmen aparece catalogado por la Santa Sede con fecha 26-03-2001, mientras que su firma final dice «Vaticano, 25 de marzo de 2001». La propuesta mantiene ambas referencias.
+- La matriz conserva 1.071 registros, 29 columnas y claves únicas; las nueve filas de la novena 79 tienen completos los campos obligatorios de auditoría.
+- Tema, título e intención diaria cotejan con `days[n].theme`, `days[n].title` y `days[n].intention` del JSON vigente.
+- Las nueve jornadas están `verificada`, `propuesta_en_revision`, `cita_por_evaluar` y `no_integrada`. No se ha aprobado la novena 79 ni se ha integrado contenido.
+- El día 4 utiliza el Ángelus de Juan Pablo II del 11-10-1987. La cita procede del n. 2 y la reflexión también parafrasea el n. 3; matriz y propuesta registran los localizadores nn. 2–3. La lectura bíblica Juan 2,1–11 del JSON se conserva.
+- El día 6 mantiene una intención propuesta inclusiva para todos los devotos del Carmen, en especial quienes reciben o llevan el escapulario.
+- El día 8 contiene ahora un fragmento continuo y literal de la audiencia de Juan Pablo II del 29-01-1992, n. 5.
+- Revisión de similitud léxica sobre los campos de cita, reflexión, pregunta e intención propuesta frente a las otras 1.062 jornadas: máximos observados de 0,273 en citas, 0,150 en reflexiones, 0,333 en preguntas y 0,333 en intenciones propuestas. No quedan pares por encima del umbral de revisión 0,45; no hay localizadores exactos repetidos en las nueve jornadas. Es un filtro de apoyo, no una prueba de ausencia absoluta de similitud semántica; se conserva la revisión humana final.
+- Se detectó una incompatibilidad técnica independiente del contenido editorial: el renderizador diario consulta `dia.intention?.text`, mientras el JSON actual almacena `days[n].intention` como texto simple. No se modificó el JSON ni el renderizador; debe resolverse y probarse antes de integrar.
 
-## Observaciones de trazabilidad pendientes
+## Metadatos jurídicos y de fuentes pendientes
 
-- La ficha de Lucas 2 en `fuentes.json` enumera Lucas 2,16 y 2,41, pero no incluye Lucas 2,19 en su campo de localizador. El versículo fue cotejado directamente en el capítulo oficial de *El libro del Pueblo de Dios*.
-- La ficha `carmen79-jp2-angelus-1987` registra el n. 2, mientras que la reflexión del día 4 también utiliza el n. 3. El localizador del registro de fuentes debe ampliarse a nn. 2–3.
-- No se modificó `fuentes.json` ni ningún JSON de la aplicación. Ambos ajustes de metadatos quedan pendientes de autorización para modificar el registro JSON.
+- Todos los derechos de las nueve jornadas siguen `cita_por_evaluar`; la disponibilidad pública de los documentos pontificios, la traducción bíblica de 1990, la publicación de la CEC y la traducción española de la Regla no equivale a permiso de reproducción.
+- La ficha de Lucas 2 en `fuentes.json` enumera Lucas 2,16 y 2,41, pero no incluye Lucas 2,19 en su localizador. El versículo sí fue cotejado directamente en el capítulo oficial de *El libro del Pueblo de Dios*.
+- La ficha del Ángelus de 1987 en `fuentes.json` conserva el localizador n. 2, mientras que matriz y propuesta consignan nn. 2–3 porque la reflexión también parafrasea el n. 3. El registro de fuentes no se modifica por la restricción expresa de no modificar JSON.
+- `fuentes.json` fue restaurado a su SHA original; no hay cambio neto en ese archivo ni en ningún JSON de aplicación.
 
-## Restricciones
+## Restricciones vigentes y siguiente paso
 
-No modificar los JSON de aplicación, no integrar contenido y no fusionar PR #246. La aprobación editorial de la novena 79 debe ser global y explícita; la revisión jurídica transversal sigue siendo obligatoria antes de integrar o publicar.
+No modificar JSON de aplicación ni de registro, no integrar contenido y no fusionar PR #246. La aprobación editorial de la novena 79 debe ser global y explícita. La revisión jurídica transversal sigue siendo obligatoria antes de integrar o publicar. La siguiente novena, la 80 Nuestra Señora de Fátima, no se inicia hasta cerrar la 79.
 
-Commits recientes de esta revisión:
-- Propuesta y localizadores: `27788b6964ba1d28c74dea70d9f15d14342d1753`.
-- Matriz y cotejo semántico: `ea964923ea36d8d46d48f6a25c44d1595a923171`.
-
+Commits de esta revisión:
+- Conciliación de estados del bloque 47–71: `7ab351c3c0cc05426efed49ab24d9ec1ceea31b9`.
+- Revisión semántica y citas de Carmen: `ea964923ea36d8d46d48f6a25c44d1595a923171`.
+- Restauración de `fuentes.json` al SHA original: `4091f1cb1e85a99de376f77ebd3e20685cf51c04`.
+- Sincronización de observaciones del día 4: `b51faca8d93d278a5605910f43863b77f56ad334`.
 
 ---
 
