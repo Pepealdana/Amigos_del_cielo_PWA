@@ -140,7 +140,7 @@ Acuerda o realiza una tarea concreta que alivie la carga de quien cuida a un fam
 
 **Lectura y reflexión del día**
 
-Paráfrasis editorial original de Efesios 4,1-6: Pablo invita a vivir con humildad, mansedumbre y paciencia, procurando conservar la unidad del Espíritu mediante el vínculo de la paz.
+Paráfrasis editorial original de Efesios 4,1-6: la vocación cristiana pide relaciones marcadas por la humildad y la tolerancia mutua, porque la fe común los reúne en un solo cuerpo.
 
 *Procedencia:* Carta a los Efesios 4,1-6; El libro del Pueblo de Dios (1990).  
 *Localizador:* Capítulo 4, versículos 1-6  
@@ -285,12 +285,12 @@ Comparte una palabra del Evangelio y acompáñala con un gesto de servicio, resp
 
 **Lectura y reflexión del día**
 
-Paráfrasis editorial original de Filipenses 3,12-16: Pablo reconoce que aún no ha alcanzado la meta, pero sigue adelante, orientado por Cristo y fiel al camino recibido.
+Paráfrasis editorial original de Santiago 1,22-25: quien escucha la Palabra está llamado a ponerla en práctica y no limitarse a oírla, para vivir con coherencia ante Dios.
 
-*Procedencia:* Carta a los Filipenses 3,12-16; El libro del Pueblo de Dios (1990).  
-*Localizador:* Capítulo 3, versículos 12-16  
+*Procedencia:* Carta de Santiago 1,22-25; El libro del Pueblo de Dios (1990).  
+*Localizador:* Capítulo 1, versículos 22-25  
 *Edición:* El libro del Pueblo de Dios, traducción argentina, 1990  
-*Fuente:* https://www.vatican.va/archive/ESL0506/_PZ8.HTM
+*Fuente:* https://www.vatican.va/archive/ESL0506/_P10C.HTM
 
 **Reflexión original**
 
@@ -311,10 +311,10 @@ Elige un compromiso sencillo y medible de oración o servicio, y fija cuándo lo
 
 ## 4. Control de fuentes y repetición
 
-- Se emplea una homilía pontificia específica de la advocación (día 1) y siete pasajes bíblicos distintos (días 2–9).
-- Las referencias bíblicas se asignaron por pertinencia temática: 1 Corintios 13,4-7; 1 Timoteo 5,3-8; Efesios 4,1-6; Romanos 15,4-13; Efesios 2,13-18; Marcos 10,42-45; Mateo 28,18-20; Filipenses 3,12-16.
+- Se emplea una homilía pontificia específica de la advocación (día 1) y ocho pasajes bíblicos distintos (días 2–9).
+- Las referencias bíblicas se asignaron por pertinencia temática: 1 Corintios 13,4-7; 1 Timoteo 5,3-8; Efesios 4,1-6; Romanos 15,4-13; Efesios 2,13-18; Marcos 10,42-45; Mateo 28,18-20; Santiago 1,22-25.
 - Cada texto está identificado como paráfrasis original. No se presentan frases como citas literales.
-- El cotejo transversal Jaccard con las otras 1.062 jornadas arroja estos máximos: reflexión 0.345 (d6, 59 san-patricio d3); pregunta 0.529 (d2, 61 san-pablo-apostol d5); paráfrasis 0.462 (d4, 82 virgen-de-lujan d8); intención vigente 0.455 (d8, 33 san-juan-diego d8). Son alertas léxicas, no dictámenes semánticos.
+- El cotejo transversal Jaccard con las otras 1.062 jornadas arroja estos máximos: reflexión 0.345 (d6, 59 san-patricio d3); pregunta 0.417 (d6, 4 san-benito-abad d8); paráfrasis 0.436 (d9, 83 virgen-de-chiquinquira d9); intención vigente 0.455 (d8, 33 san-juan-diego d8). Son alertas léxicas, no dictámenes semánticos.
 - No se declara resuelto el derecho de reproducción por el mero hecho de que la fuente sea oficial.
 
 ## 5. Estados y compuertas
