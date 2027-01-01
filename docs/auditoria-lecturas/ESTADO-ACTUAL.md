@@ -1,3 +1,14 @@
+# Corrección de trazabilidad de intenciones — 2027-01-01
+
+Se ajustó la matriz para respetar el esquema: `intencion_dia` conserva ahora literalmente la intención vigente del JSON por posición de jornada. La intención nueva no se presenta como dato ya existente; se registra por separado en `observaciones` y en la tabla comparativa de la propuesta. Los temas y títulos se mantienen cotejados con el JSON. No se modificó ningún JSON.
+
+- Commit de matriz: `ae238d74e37b2634ca86e903141a48aa06ca2d2c`.
+- Commit de propuesta: `83f7b8b1fcea81980d73efbf2d5a1d6ac24ab22b`.
+- Las nueve filas continúan `propuesta_en_revision`; no sumar a aprobadas.
+
+
+---
+
 # Verificación bíblica del día 1 — 2027-01-01
 
 Se cotejó la lectura que ya figura en el JSON, 1 Reyes 18,36-39, directamente en *El libro del Pueblo de Dios* (traducción argentina, 1990), capítulo 18, archivo oficial Vatican.va (`_P8Q.HTM`). El pasaje ocurre en el monte Carmelo y presenta la oración de Elías; por tanto, es pertinente y se conserva. Se eliminó de la propuesta la sugerencia provisional de sustituirla por 1 Reyes 19,9-13, que pertenece al episodio del Horeb. La cita editorial breve del día 1 sigue siendo el Ángelus de Benedicto XVI de 2006. El JSON permanece intacto.
