@@ -1,38 +1,46 @@
-# Revisión humana de la novena 79 — 2027-01-01
+# Revisión humana y conciliación de la novena 79 — 2027-01-01
 
-## Estado de GitHub al cierre de esta revisión
+## Estado de GitHub al cierre de esta actualización
 
 - Rama: `audit/lecturas-diarias-matriz-base`.
-- Último commit verificado antes de esta actualización: `016025e10eb092f8a924a7d2d5cdca96afb89612` — revisión semántica humana de Nuestra Señora del Carmen.
-- Matriz maestra: blob SHA `1dfd0740f922f4fe0f8263418cb6313c56c11ff1`.
-- Propuesta editorial: blob SHA `3ae7bdbb57a6d06e8ffb36ac100ce179af81b1da`.
-- JSON de aplicación `data/virgen-del-carmen.json): blob SHA `d3117c375133be027407b13f2bdb999c53207985`; no se modificó.
-- PR #246 permanece abierto como Draft, sin fusionar.
+- Último commit verificado: `ea964923ea36d8d46d48f6a25c44d1595a923171` — «audit: completar cotejo semántico de las nueve jornadas de Carmen».
+- Matriz maestra: blob SHA `3367fc394a1838a7fbd71908af9ebe40ff61d981`.
+- Propuesta editorial: blob SHA `3630220661bd47d899a7c46512be70e86f981ff0`.
+- Registro de fuentes: blob SHA `90c7d0c9e92f985ff8d402de764423b6feb49376`.
+- JSON de aplicación `data/virgen-del-carmen.json`: blob SHA `d3117c375133be027407b13f2bdb999c53207985`; permanece intacto.
+- PR #246: abierto como Draft; no fusionado.
 
-## Resultado del cotejo de la novena 79
+## Avance editorial global
 
-- Se verificaron nueve filas, nueve jornadas y 29 columnas en la matriz maestra.
-- Tema, título e intención diaria de cada fila coinciden literalmente con `days[n].theme`, `days[n].title` y `days[n].intention` del JSON vigente.
-- Los campos obligatorios de las nueve jornadas están completos.
-- Las nueve filas continúan en `revision_editorial=propuesta_en_revision`, `estado_derechos=cita_por_evaluar` e `integracion_app=no_integrada`.
-- Se cotejaron las fuentes bíblicas y eclesiales de las nueve jornadas con sus localizadores. La revisión semántica humana confirma una progresión diferenciada: oración y búsqueda, escucha, respuesta libre, centralidad de Cristo, prudencia, compromiso del escapulario, acompañamiento del sufrimiento, comunión y perseverancia.
-- Se afinó la intención propuesta del día 6 para conservar el alcance de todos los devotos del Carmen y vincularla expresamente con quienes reciben o llevan el escapulario.
-- El Mensaje a la Orden del Carmen aparece catalogado por la Santa Sede con fecha 26-03-2001, pero su firma final dice «Vaticano, 25 de marzo de 2001». La propuesta ahora conserva ambas referencias.
+- **78/119 novenas aprobadas**.
+- **702/1.071 jornadas aprobadas (65,55 %)**.
+- Quedan 41 novenas y 369 jornadas.
+- Nuestra Señora del Carmen es la posición 79 y no se suma al avance.
 
-## Observación de trazabilidad pendiente
+## Resultado de la auditoría de Nuestra Señora del Carmen
 
-`fuentes.json` contiene una ficha reutilizable para el capítulo 2 de Lucas, pero el campo de localizador enumera Lucas 2,16 y 2,41 y aún no incluye Lucas 2,19. El versículo sí fue comprobado directamente en el capítulo oficial de `El libro del Pueblo de Dios`. La ficha de Juan 2,5 ya existe. No se modificó `fuentes.json` ni ningún JSON de la aplicación; la sincronización de ese localizador queda pendiente de autorización.
+- La matriz maestra conserva 1.071 registros, 29 columnas y 1.071 claves únicas.
+- La novena 79 tiene nueve filas completas. Tema, título e intención diaria cotejan con los campos `days[n].theme`, `days[n].title` y `days[n].intention` del JSON.
+- Las nueve jornadas siguen en `revision_editorial=propuesta_en_revision`, `estado_derechos=cita_por_evaluar` e `integracion_app=no_integrada`.
+- Se cotejaron las nueve fuentes y sus localizadores. La revisión semántica humana de las nueve jornadas está registrada en la matriz y en la propuesta; no se encontró duplicación sustancial que obligue a descartar el itinerario.
+- El día 4 utiliza el Ángelus de Juan Pablo II del 11-10-1987: la cita procede del n. 2 y la reflexión también parafrasea el n. 3; matriz y propuesta registran ahora nn. 2–3.
+- El día 6 conserva la intención inclusiva de todos los devotos del Carmen y la relaciona expresamente con quienes reciben o llevan el escapulario.
+- El Mensaje a la Orden del Carmen aparece catalogado por la Santa Sede con fecha 26-03-2001, mientras que su firma final dice «Vaticano, 25 de marzo de 2001». La propuesta mantiene ambas referencias.
 
-## Avance y restricciones
+## Observaciones de trazabilidad pendientes
 
-- Aprobación global: **78/119 novenas (702/1.071 jornadas; 65,55 %)**. La novena 79 no se suma al avance.
-- Derechos e integración permanecen separados de la aprobación editorial.
-- No modificar JSON de aplicación, no integrar contenido y no fusionar PR #246.
-- La propuesta queda lista para decisión editorial global del usuario, con la observación de trazabilidad anterior pendiente de resolver documentalmente.
+- La ficha de Lucas 2 en `fuentes.json` enumera Lucas 2,16 y 2,41, pero no incluye Lucas 2,19 en su campo de localizador. El versículo fue cotejado directamente en el capítulo oficial de *El libro del Pueblo de Dios*.
+- La ficha `carmen79-jp2-angelus-1987` registra el n. 2, mientras que la reflexión del día 4 también utiliza el n. 3. El localizador del registro de fuentes debe ampliarse a nn. 2–3.
+- No se modificó `fuentes.json` ni ningún JSON de la aplicación. Ambos ajustes de metadatos quedan pendientes de autorización para modificar el registro JSON.
 
-Commits de esta revisión:
-- Propuesta: `3e85f2d7c0a5c5559d05c792e22fc158a08824ec`.
-- Matriz: `016025e10eb092f8a924a7d2d5cdca96afb89612`.
+## Restricciones
+
+No modificar los JSON de aplicación, no integrar contenido y no fusionar PR #246. La aprobación editorial de la novena 79 debe ser global y explícita; la revisión jurídica transversal sigue siendo obligatoria antes de integrar o publicar.
+
+Commits recientes de esta revisión:
+- Propuesta y localizadores: `27788b6964ba1d28c74dea70d9f15d14342d1753`.
+- Matriz y cotejo semántico: `ea964923ea36d8d46d48f6a25c44d1595a923171`.
+
 
 ---
 
