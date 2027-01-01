@@ -115,7 +115,7 @@ Cada persona posee capacidades distintas: escuchar, enseñar, organizar, cuidar,
 
 **Para meditar**
 
-¿Qué capacidad puedo poner hoy al servicio de alguien que la necesita?
+¿A quién puedo ayudar con aquello que sé hacer bien, sin esperar nada a cambio?
 
 **Intención del día**
 
@@ -302,7 +302,7 @@ Elige una práctica sencilla de oración o servicio y establece cuándo la reali
 
 ## 4. Control transversal
 
-Se compararon las reflexiones, preguntas, paráfrasis e intenciones frente a las otras 1.062 jornadas de la matriz. Máximos Jaccard: reflexión 0.296 (día 9, 83 virgen-de-chiquinquira d9); pregunta 0.538 (día 3, 71 beato-michael-mcgivney d8); paráfrasis 0.400 (día 2, 51 santa-teresa-de-calcuta d4); intención vigente 0.500 (día 2, 42 san-jose-gabriel-del-rosario-brochero d6). Son alertas léxicas, no dictámenes semánticos. Las intenciones se conservan como aparecen en el JSON, aunque el cotejo pueda detectar semejanzas.
+Se compararon las reflexiones, preguntas, paráfrasis e intenciones frente a las otras 1.062 jornadas de la matriz. Máximos Jaccard: reflexión 0.296 (día 9, 83 virgen-de-chiquinquira d9); pregunta 0.444 (día 4, 59 san-patricio d8); paráfrasis 0.400 (día 2, 51 santa-teresa-de-calcuta d4); intención vigente 0.500 (día 2, 42 san-jose-gabriel-del-rosario-brochero d6). Son alertas léxicas, no dictámenes semánticos. Las intenciones se conservan como aparecen en el JSON, aunque el cotejo pueda detectar semejanzas.
 
 ## 5. Estados y límites
 
