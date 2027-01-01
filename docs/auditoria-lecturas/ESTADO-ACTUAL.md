@@ -1437,3 +1437,12 @@ Esta sección **sustituye el diagnóstico preliminar anterior** del bloque 13. S
 - El avance editorial aprobado se mantiene en **576/1.071 jornadas (53,78 %)** y **64/119 novenas completas (53,78 %)**. La novena 76 se informa por separado: 9/9 jornadas propuestas, 0/9 aprobadas.
 - No se integró contenido en la PWA ni se ejecutaron pruebas E2E o visuales, porque el bloque está pendiente de aprobación e integración. El PR #246 continúa abierto, en Draft y sin fusionar.
 - **Siguiente paso:** presentar la novena 76 para aprobación global del usuario. No iniciar la novena 77 hasta recibir aprobación expresa.
+
+
+### 2026-12-31 — Ajuste documental de novena 76: prioridad de cartas auténticas
+
+- Se corrigió la propuesta editorial de Guadalupe para cumplir la regla maestra de priorizar escritos propios: las nueve lecturas se basan ahora en paráfrasis de nueve cartas distintas, identificadas por fecha y localización en `Letras a un santo` (2018).
+- Se aclara que el epistolario es fuente primaria mediada por una selección editorial; las cartas se conservan en el Archivo General de la Prelatura, pero no se consultaron los facsímiles originales. No se presentan paráfrasis como citas textuales.
+- Se registraron en `fuentes.json` la edición epistolar, el estudio académico de Adelaida Sagarra Gamazo y el artículo histórico de Mercedes Montero sobre la labor en México. La edición de cartas declara copyright 2018; derechos pendientes de revisión global.
+- La matriz de Guadalupe contiene 9/9 filas completas, revisión `por_revisar`, derechos `pendiente_revision_global` e integración `no_integrada`. Commit de la matriz: `aa88e10674e224b9ddb4229070769b12d611d3a9`. Commit del registro de fuentes: `2c9605473ede7f8ffa963f8bb3148e1748f068c6`. Propuesta actualizada: `5fa73b9b852dd739a4de053fabc1714be9459d82`.
+- No se modificó el JSON ni se integró contenido. Avance editorial aprobado: 576/1.071 jornadas (53,78 %) y 64/119 novenas completas (53,78 %). La novena 76 sigue pendiente de aprobación global.
