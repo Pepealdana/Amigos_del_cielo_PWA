@@ -1,208 +1,114 @@
-# Propuesta editorial — Beata Guadalupe Ortiz de Landázuri
-
-**Novena 76 · 9 jornadas · Propuesta pendiente de aprobación global**
-
-## Criterio de elaboración
-
-Se conservan los temas, títulos e intenciones del JSON vigente. Las lecturas bíblicas son paráfrasis editoriales originales basadas en *El libro del Pueblo de Dios*, traducción argentina (1990), cotejadas en el capítulo exacto. Las referencias a escritos personales de Guadalupe se apoyan en signaturas archivísticas publicadas por una fuente institucional; no se afirma haber consultado los manuscritos originales.
-
----
-
-## Día 1. Buscar a Dios en lo cotidiano
-
-**Título: La santidad también se vive cada día**
-
-**Lectura y reflexión del día**
-
-**Proverbios 16,3 — El libro del Pueblo de Dios (1990).** La sabiduría bíblica invita a confiar a Dios los proyectos y las tareas que emprendemos, sin desligar esa confianza de la responsabilidad con que los realizamos.
-
-La fe no queda reservada a los momentos de oración. También puede orientar la manera de estudiar, trabajar, organizar la casa, tratar a los demás y cumplir una responsabilidad. En la vida de Guadalupe, las tareas ordinarias fueron lugar de servicio y de encuentro con Dios. La homilía de beatificación destaca que procuraba vivir su unión con Dios durante toda la jornada, no solamente en la capilla.
-
-**Para meditar:** ¿Qué actividad habitual puedo realizar hoy con mayor responsabilidad y sentido de servicio ante Dios?
-
-**Intención del día:** Por quienes desean encontrar a Dios en sus actividades diarias.
-
-**Compromiso del día:** Elige una tarea concreta de tu día y realízala con atención, honestidad y cuidado por las personas a quienes afecta.
-
----
-
-## Día 2. Oración y vida sacramental
-
-**Título: Poner a Cristo en el centro**
-
-**Lectura y reflexión del día**
-
-**Santiago 1,5 — El libro del Pueblo de Dios (1990).** La carta enseña que quien necesita sabiduría puede pedirla a Dios, que la concede generosamente; la oración sostiene el discernimiento y la manera de actuar.
-
-La oración no nos aparta de las responsabilidades: nos ayuda a mirar con mayor claridad, pedir luz y orientar nuestras decisiones. La homilía de beatificación identifica la Misa, la confesión y el Rosario como pilares de la vida espiritual de Guadalupe. Su ejemplo invita a cuidar una relación constante con Cristo en medio de las ocupaciones.
-
-**Para meditar:** ¿Qué espacio real puedo reservar para la oración y qué decisión necesito poner ante Dios?
-
-**Intención del día:** Por quienes desean recuperar una vida espiritual más constante.
-
-**Compromiso del día:** Reserva hoy un momento concreto de oración; presenta al Señor una decisión y procura dar después un paso prudente y responsable.
-
----
-
-## Día 3. Estudio y ciencia
-
-**Título: Buscar la verdad con responsabilidad**
-
-**Lectura y reflexión del día**
-
-**2 Timoteo 2,15 — El libro del Pueblo de Dios (1990).** La carta exhorta a trabajar con esmero y rectitud para presentarse ante Dios como una persona responsable que maneja fielmente la palabra de la verdad.
-
-El pasaje se refiere directamente al trabajo fiel en la enseñanza de la Palabra; no describe el método de las ciencias. Podemos tomarlo, con esa distinción, como una invitación a la honestidad intelectual. La fe no sustituye el método, la comprobación ni el estudio. Guadalupe continuó su formación y desarrolló una investigación con utilidad práctica, incluso después de interrupciones y dificultades.
-
-**Para meditar:** ¿Qué hábito de estudio o investigación necesito fortalecer para trabajar con mayor rigor y honestidad?
-
-**Intención del día:** Por estudiantes, investigadores, científicos y profesores.
-
-**Compromiso del día:** Dedica un tiempo concreto a estudiar, comprobar una información o corregir con honestidad un trabajo pendiente.
-
----
-
-## Día 4. Educación y formación
-
-**Título: Ayudar a otros a crecer**
-
-**Lectura y reflexión del día**
-
-**Tito 2,7-8 — El libro del Pueblo de Dios (1990).** La carta invita a que quien enseña ofrezca un ejemplo de buena conducta y una enseñanza íntegra y coherente.
-
-Educar no consiste en acumular información ni en imponer una forma única de pensar. Es acompañar, ofrecer herramientas y ayudar a que otras personas desarrollen criterio y capacidad para compartir lo aprendido. Guadalupe dedicó parte importante de su vida a la docencia y a la formación de jóvenes en España y México.
-
-**Para meditar:** ¿A quién puedo ayudar hoy a comprender algo o a desarrollar una capacidad propia?
-
-**Intención del día:** Por profesores, educadores, estudiantes y quienes acompañan procesos de formación.
-
-**Compromiso del día:** Ofrece una explicación, orientación o recurso útil a alguien que esté aprendiendo, respetando su ritmo y autonomía.
-
----
-
-## Día 5. Servicio y misión
-
-**Título: Poner los talentos al servicio**
-
-**Lectura y reflexión del día**
-
-**Filipenses 2,14-16 — El libro del Pueblo de Dios (1990).** La comunidad cristiana está llamada a actuar sin rivalidad ni queja, manteniendo visible la palabra de vida y dando testimonio en medio del mundo.
-
-Una carta de Guadalupe a san Josemaría, fechada el 17 de octubre de 1949 y conservada con la signatura archivística GOL A00361, permite conocer su respuesta ante la posibilidad de ir a México: acogió la propuesta con ilusión, pero también la llevó a la oración, pensando en una realidad que todavía no conocía. Su servicio posterior incluyó formación y proyectos sociales junto con otras mujeres.
-
-Servir en un lugar nuevo requiere disponibilidad, pero también respeto por las personas, su cultura y sus necesidades. La misión no es imponer soluciones: comienza por escuchar y colaborar.
-
-**Para meditar:** ¿Qué talento puedo ofrecer para servir a otros, especialmente cuando sus necesidades son distintas de mis planes?
-
-**Intención del día:** Por quienes sirven en contextos nuevos o lejos de su lugar de origen.
-
-**Compromiso del día:** Pon una capacidad tuya al servicio de una persona o comunidad; antes de actuar, escucha qué necesita realmente.
-
----
-
-## Día 6. Alegría en la dificultad
-
-**Título: Transformar las pruebas en ocasión de fe**
-
-**Lectura y reflexión del día**
-
-**1 Tesalonicenses 5,16-18 — El libro del Pueblo de Dios (1990).** La carta invita a mantener la alegría, la oración y la gratitud en toda circunstancia, como una relación perseverante con Dios que no niega la realidad de las dificultades.
-
-La alegría cristiana no exige negar la tristeza, ocultar el cansancio ni soportar en silencio una situación injusta. Puede convivir con el duelo y con la búsqueda de ayuda. La vida de Guadalupe estuvo marcada por pruebas familiares durante la Guerra Civil y, años después, por una enfermedad cardíaca que requirió atención y operaciones. Su testimonio no convierte esas circunstancias en algo deseable: muestra una fe vivida en medio de una historia concreta.
-
-**Para meditar:** ¿Qué apoyo necesito buscar y qué gesto de esperanza puedo ofrecer sin negar lo que estoy viviendo?
-
-**Intención del día:** Por quienes atraviesan situaciones familiares, económicas o personales difíciles.
-
-**Compromiso del día:** Habla con alguien de confianza sobre una dificultad concreta o acompaña con escucha y ayuda práctica a quien atraviesa una prueba.
-
----
-
-## Día 7. Trabajo y responsabilidad
-
-**Título: Trabajar con sentido**
-
-**Lectura y reflexión del día**
-
-**2 Tesalonicenses 3,7-13 — El libro del Pueblo de Dios (1990).** El texto presenta el trabajo responsable como ejemplo de servicio y anima a no cansarse de hacer el bien, procurando vivir y trabajar en paz.
-
-Guadalupe combinó la docencia, la investigación, la formación y otras responsabilidades. En una carta a san Josemaría del 8 de julio de 1965, identificada en el archivo con la signatura GOL A00038, le envió un ejemplar de su tesis doctoral y un ladrillo refractario relacionado con su investigación. Ese gesto documenta el esfuerzo que había puesto en su trabajo científico.
-
-El trabajo digno puede convertirse en servicio cuando se realiza con competencia, honestidad y respeto. No todas las personas tienen las mismas oportunidades ni condiciones para trabajar; valorar el trabajo también implica reconocer las barreras y apoyar a quien busca empleo o necesita cuidados.
-
-**Para meditar:** ¿Qué parte de mi trabajo, estudio o responsabilidad puedo realizar hoy con mayor cuidado y sentido de servicio?
-
-**Intención del día:** Por trabajadores, profesionales, estudiantes y personas que buscan empleo.
-
-**Compromiso del día:** Completa con rigor una tarea concreta y, si alguien está buscando empleo o no puede trabajar, ofrécele apoyo sin juzgar su situación.
-
----
-
-## Día 8. Acogida y servicio a los demás
-
-**Título: Ser un don para otros**
-
-**Lectura y reflexión del día**
-
-**1 Timoteo 6,17-19 — El libro del Pueblo de Dios (1990).** La carta invita a no poner la confianza en las riquezas, sino en Dios, y a compartir con generosidad, realizando buenas obras y estando disponibles para los demás.
-
-La acogida cristiana comienza cuando dejamos de mirar al otro como un problema y reconocemos su dignidad. Puede expresarse en escuchar, compartir conocimientos, acompañar y facilitar el acceso a oportunidades, sin sustituir la voz ni las decisiones de quienes reciben ayuda. En México, Guadalupe participó en iniciativas de formación y promoción educativa y social, con atención a mujeres, personas mayores y familias necesitadas.
-
-**Para meditar:** ¿Quién necesita hoy una escucha atenta, una oportunidad o una ayuda concreta que esté a mi alcance?
-
-**Intención del día:** Por las personas que se sienten solas, poco comprendidas o necesitadas de apoyo.
-
-**Compromiso del día:** Realiza una acción concreta de apoyo —escuchar, enseñar, compartir o acompañar— y procura que responda a una necesidad real de la otra persona.
-
----
-
-## Día 9. Perseverancia y entrega
-
-**Título: Caminar con los pies en la tierra y la mirada en Dios**
-
-**Lectura y reflexión del día**
-
-**Hebreos 10,23-25 — El libro del Pueblo de Dios (1990).** La carta anima a mantener firme la esperanza y a estimularse mutuamente en el amor y las buenas obras, sin abandonar el encuentro y el apoyo de la comunidad.
-
-Perseverar no significa hacerlo todo sin ayuda. La esperanza cristiana se sostiene en la oración, en los vínculos y en la capacidad de pedir y ofrecer apoyo. Un relato autógrafo de Guadalupe, conservado con la signatura GOL E00204 y escrito entre el 7 y el 12 de julio de 1975, recoge recuerdos personales de san Josemaría en los últimos días de su vida. Su testimonio nos invita a vivir con fidelidad, sin convertir la enfermedad ni el sufrimiento en una meta.
-
-**Para meditar:** ¿Qué compromiso bueno necesito renovar y con quién puedo compartir el camino para no vivirlo en soledad?
-
-**Intención del día:** Por quienes necesitan fortaleza para perseverar en una vocación, trabajo, estudio o compromiso.
-
-**Compromiso del día:** Renueva un compromiso posible y busca a una persona con quien compartirlo, acompañarse y revisar los pasos dados.
-
----
-
-## Fuentes y notas de verificación
-
-### Fuentes eclesiales
-- Santa Sede, homilía de beatificación, cardenal Giovanni Angelo Becciu, 18-05-2019: https://press.vatican.va/content/salastampa/es/bollettino/pubblico/2019/05/18/beat.html
-- Papa Francisco, Regina Coeli, 19-05-2019: https://www.vatican.va/content/francesco/es/angelus/2019/documents/papa-francesco_regina-coeli_20190519.html
-- Decreto sobre las virtudes heroicas, *Acta Apostolicae Sedis* 111 (2019): https://www.vatican.va/archive/aas/documents/2019/acta-gennaio2019.pdf
-
-### Fuentes biográficas, académicas y archivísticas
-- Opus Dei, biografía institucional: https://opusdei.org/es-mx/article/biografia-de-guadalupe/
-- Facultad de Ciencias Químicas de la Universidad Complutense, crónica sobre el expediente académico y la investigación: https://opusdei.org/es-py/article/homenaje-guadalupe-ortiz-landazuri-facultad-quimicas-universidad-complutense-madrid/
-- Inmaculada Alva Rodríguez, estudio sobre Piedad de la Cierva y la investigación química, *Arbor* (CSIC): https://arbor.revistas.csic.es/index.php/arbor/article/download/2126/2801/0
-- Luísa Laval, artículo con referencias a documentos del Archivo General de la Prelatura: https://opusdei.org/es/article/guadalupe-ortiz-landazuri-biografia-50-anos-fallecimiento-formula-ruta-felicidad/
-
-### Fuentes bíblicas
-*El libro del Pueblo de Dios*, traducción argentina (1990), páginas de capítulo consultadas:
-- Proverbios 16: https://press.vatican.va/archive/ESL0506/_PLY.HTM
-- Santiago 1: https://press.vatican.va/archive/ESL0506/_P10C.HTM
-- 2 Timoteo 2: https://press.vatican.va/archive/ESL0506/_PZS.HTM
-- Tito 2: https://press.vatican.va/archive/ESL0506/_PZW.HTM
-- Filipenses 2: https://press.vatican.va/archive/ESL0506/_PZ6.HTM
-- 1 Tesalonicenses 5: https://press.vatican.va/archive/ESL0506/_PZH.HTM
-- 2 Tesalonicenses 3: https://press.vatican.va/archive/ESL0506/_PZK.HTM
-- 1 Timoteo 6: https://press.vatican.va/archive/ESL0506/_PZQ.HTM
-- Hebreos 10: https://press.vatican.va/archive/ESL0506/_P108.HTM
-
-## Estado
-
-- Propuesta editorial: 9/9 jornadas documentadas.
-- Aprobación del usuario: pendiente.
-- Integración en la PWA: 0/9; el JSON no se ha modificado.
-- Derechos: revisión diferida hasta concluir las 119 novenas, según instrucción expresa del usuario.
-- La comprobación literal de referencias no sustituye la revisión semántica global de las 1.071 jornadas.
+# Propuesta editorial — Novena 76: Beata Guadalupe Ortiz de Landázuri
+
+**Estado:** propuesta para revisión y aprobación global del usuario.  
+**JSON cotejado:** `data/beata-guadalupe-ortiz-de-landazuri.json` (sin modificaciones).  
+**Catálogo:** `data/catalog/beatos.json`; posición 76, después de Beata Laura Vicuña.
+
+## Criterio de elaboración y diagnóstico
+
+El JSON contiene nueve temas e intenciones que se conservaron. La matriz anterior utilizaba paráfrasis bíblicas y mencionaba algunos escritos personales auténticos solo en observaciones. Eso no cumplía plenamente la regla maestra de priorizar escritos propios del titular cuando existen.
+
+Se verificó que Guadalupe dejó una correspondencia extensa. La edición *Letras a un santo* reúne una selección de 350 cartas dirigidas a san Josemaría, conservadas en el Archivo General de la Prelatura. Las nueve jornadas siguientes se apoyan en cartas distintas, identificadas por fecha y ubicación. La edición es una mediación documental: no se consultaron los facsímiles originales. Las lecturas son paráfrasis editoriales, no citas textuales ni palabras de las editoras.
+
+La edición de 2018 declara copyright. La consulta pública no equivale a permiso de reproducción. Las propuestas no incorporan citas literales extensas; los derechos quedan diferidos a la revisión global acordada al terminar las 119 novenas.
+
+## Criterios pastorales
+
+- La oración se presenta como relación sincera con Dios, no como obligación de experimentar consuelos o sentimientos determinados.
+- Ciencia y fe no se enfrentan ni se confunden: se reconoce el rigor del estudio, la comprobación y la honestidad intelectual.
+- La educación se formula como acompañamiento respetuoso y desarrollo de capacidades, no como control.
+- La experiencia misionera en México se contextualiza con la participación y agencia de las mujeres locales; no se las presenta como receptoras pasivas.
+- La enfermedad no se glorifica ni se presenta como deseable. La fe no sustituye la atención médica, el descanso ni el apoyo humano.
+- El trabajo no mide el valor de la persona. Se reconocen los límites físicos, el desempleo, las tareas de cuidado y la diversidad de circunstancias.
+- La perseverancia no significa soportar violencia, abuso o situaciones dañinas.
+
+## Las nueve jornadas propuestas
+
+### Día 1 — Buscar a Dios en lo cotidiano
+**Título:** La santidad también se vive cada día  
+**Intención:** Por quienes desean encontrar a Dios en sus actividades diarias.  
+**Lectura y referencia:** Paráfrasis editorial de una carta de Guadalupe a san Josemaría, Camuñas (Toledo), 2 de octubre de 1949, en *Letras a un santo*, sección I, PDF p. 18. En esa carta integra las necesidades concretas de la casa, las gestiones materiales y la oración en una misma jornada vivida ante Dios.  
+**Reflexión:** La fe no nos saca de las tareas comunes. También se expresa al resolver lo que hace falta, organizar el tiempo y tratar con cuidado a las personas. La oración puede ayudarnos a mirar esas responsabilidades con sentido, sin descuidar los medios concretos.  
+**Para meditar:** ¿Qué tarea ordinaria puedo realizar hoy con más atención, responsabilidad y sentido de servicio?  
+**Compromiso:** Elige una tarea habitual y complétala con cuidado, pensando en las personas a quienes beneficia.
+
+### Día 2 — Oración y vida sacramental
+**Título:** Poner a Cristo en el centro  
+**Intención:** Por quienes desean recuperar una vida espiritual más constante.  
+**Lectura y referencia:** Paráfrasis editorial de una carta de Guadalupe a san Josemaría, Madrid, 19 de marzo de 1963, en *Letras a un santo*, sección II, PDF p. 59. Describe cómo, durante la oración, vuelve su mirada a Dios, examina su interior y comienza a agradecer y pedir.  
+**Reflexión:** Orar no consiste en encontrar siempre palabras perfectas ni en sentir algo extraordinario. Podemos presentarnos ante Dios con lo que vivimos, agradecer, pedir luz y reconocer con sinceridad lo que necesita cambiar.  
+**Para meditar:** ¿Qué preocupación, agradecimiento o decisión necesito poner hoy delante de Dios con sinceridad?  
+**Compromiso:** Reserva un momento de oración y presenta al Señor una situación concreta; termina eligiendo un paso responsable.
+
+### Día 3 — Estudio y ciencia
+**Título:** Buscar la verdad con responsabilidad  
+**Intención:** Por estudiantes, investigadores, científicos y profesores.  
+**Lectura y referencia:** Paráfrasis editorial de una carta de Guadalupe a san Josemaría, Madrid, 8 de julio de 1965, en *Letras a un santo*, sección IV, PDF p. 48. Comparte el resumen de un trabajo académico que acababa de recibir la calificación *cum laude* y desea que pueda servir.  
+**Reflexión:** Buscar la verdad requiere paciencia, método y disposición para corregir. El conocimiento adquiere una dimensión humana cuando se comunica con honestidad y se pone al servicio del bien común.  
+**Para meditar:** ¿Qué información, trabajo o conclusión necesito comprobar mejor antes de darla por cierta?  
+**Compromiso:** Verifica hoy un dato o mejora un trabajo pendiente; reconoce con honestidad lo que todavía no sabes.
+
+### Día 4 — Educación y formación
+**Título:** Ayudar a otros a crecer  
+**Intención:** Por profesores, educadores, estudiantes y quienes acompañan procesos de formación.  
+**Lectura y referencia:** Paráfrasis editorial de una carta de Guadalupe a san Josemaría, Los Rosales (Madrid), 9 de enero de 1969, en *Letras a un santo*, sección IV, PDF p. 49. Cuenta que asumió la enseñanza de varios grupos y puso sus capacidades al servicio de esa tarea formativa.  
+**Reflexión:** Enseñar no es solo transmitir contenidos. También exige preparar, escuchar, reconocer las capacidades de cada estudiante y ofrecer condiciones para que pueda aprender con autonomía.  
+**Para meditar:** ¿Qué necesita hoy la persona a quien estoy enseñando o acompañando para avanzar en su aprendizaje?  
+**Compromiso:** Ayuda a alguien a comprender un tema con una explicación clara y respetando su ritmo.
+
+### Día 5 — Servicio y misión
+**Título:** Poner los talentos al servicio  
+**Intención:** Por quienes sirven en contextos nuevos o lejos de su lugar de origen.  
+**Lectura y referencia:** Paráfrasis editorial de una carta de Guadalupe a san Josemaría, Montefalco (México), 7 de mayo de 1956, en *Letras a un santo*, sección III, PDF pp. 29–30. Desde México expresa satisfacción por la tarea que realiza y disponibilidad para asumir otro destino si así se le pide.  
+**Reflexión:** Servir en un lugar nuevo exige más que buena voluntad: implica aprender, escuchar, respetar la cultura local y trabajar junto a las personas de la comunidad. La misión no consiste en imponer, sino en compartir y colaborar.  
+**Para meditar:** ¿Qué necesito escuchar o aprender de las personas antes de ofrecer mi ayuda?  
+**Compromiso:** Antes de proponer una solución, pregunta a alguien qué necesita y adapta tu ayuda a su contexto.
+
+### Día 6 — Alegría en la dificultad
+**Título:** Transformar las pruebas en ocasión de fe  
+**Intención:** Por quienes atraviesan situaciones familiares, económicas o personales difíciles.  
+**Lectura y referencia:** Paráfrasis editorial de una carta de Guadalupe a san Josemaría, Sanatorio de la Concepción (Madrid), 25 de julio de 1957, en *Letras a un santo*, sección I, PDF p. 20. Después de una semana de dolor físico, agradece el acompañamiento recibido y expresa su deseo de recuperarse para continuar sirviendo.  
+**Reflexión:** La enfermedad puede traer incertidumbre, cansancio y dependencia. La fe puede acompañar ese tiempo, pero no exige ocultar el sufrimiento ni rechazar ayuda. Buscar atención médica, aceptar cuidados y pedir apoyo también son decisiones responsables.  
+**Para meditar:** ¿A quién puedo pedir ayuda o acompañar hoy ante una enfermedad o dificultad prolongada?  
+**Compromiso:** Acompaña a una persona enferma o cuidadora con una ayuda concreta y respeta sus necesidades y decisiones.
+
+### Día 7 — Trabajo y responsabilidad
+**Título:** Trabajar con sentido  
+**Intención:** Por trabajadores, profesionales, estudiantes y personas que buscan empleo.  
+**Lectura y referencia:** Paráfrasis editorial de una carta de Guadalupe a san Josemaría, Valencia, 2 de febrero de 1973, en *Letras a un santo*, sección IV, PDF p. 41. Describe la preparación de una conferencia profesional y su esfuerzo por aportar cuanto está de su parte, aun cuando la salud le impone límites.  
+**Reflexión:** Trabajar bien no significa exigirse sin límite ni convertir la productividad en medida del valor de una persona. La responsabilidad incluye prepararse, reconocer los propios límites y cuidar la salud.  
+**Para meditar:** ¿Qué tarea merece hoy mi atención y qué límite necesito respetar para realizarla responsablemente?  
+**Compromiso:** Prepara con cuidado una tarea concreta y organiza pausas o apoyos razonables para realizarla.
+
+### Día 8 — Acogida y servicio a los demás
+**Título:** Ser un don para otros  
+**Intención:** Por las personas que se sienten solas, poco comprendidas o necesitadas de apoyo.  
+**Lectura y referencia:** Paráfrasis editorial de una carta de Guadalupe a san Josemaría, Madrid, 21 de noviembre de 1959, en *Letras a un santo*, sección IV, PDF pp. 40–41. Pide aprender a descubrir las capacidades de las jóvenes que se acercaban a las iniciativas formativas y acompañarlas con esperanza.  
+**Reflexión:** Acoger no es etiquetar a las personas por su apariencia, historia o dificultades. Es reconocer su dignidad, escuchar su realidad y crear oportunidades para que participen y desarrollen sus capacidades.  
+**Para meditar:** ¿Estoy mirando a alguien desde sus posibilidades o lo estoy reduciendo a una impresión superficial?  
+**Compromiso:** Escucha a alguien sin prejuicios y ofrécele una oportunidad concreta de participar o aprender.
+
+### Día 9 — Perseverancia y entrega
+**Título:** Caminar con los pies en la tierra y la mirada en Dios  
+**Intención:** Por quienes necesitan fortaleza para perseverar en una vocación, trabajo, estudio o compromiso.  
+**Lectura y referencia:** Paráfrasis editorial de una carta de Guadalupe a san Josemaría, Madrid, 14 de febrero de 1963, en *Letras a un santo*, sección V, PDF p. 58. Agradece el camino recorrido y describe cómo la perseverancia se consolida con el tiempo y aporta paz.  
+**Reflexión:** Perseverar no es aferrarse a cualquier situación ni soportar abusos. Es renovar libremente un bien posible, aprender de los tropiezos y aceptar el apoyo de otras personas cuando hace falta.  
+**Para meditar:** ¿Qué compromiso bueno deseo sostener y qué apoyo necesito para vivirlo de manera realista?  
+**Compromiso:** Retoma un compromiso posible y acuerda con alguien de confianza una forma concreta de acompañamiento.
+
+## Fuentes y trazabilidad
+
+1. **Fuente primaria mediada:** Guadalupe Ortiz de Landázuri, cartas a san Josemaría, selección y edición de María del Rincón y María Teresa Escobar, *Letras a un santo. Cartas de Guadalupe Ortiz de Landázuri a san Josemaría Escrivá*, Oficina de Información del Opus Dei, 2018. La edición declara que las cartas se conservan en el Archivo General de la Prelatura y abarca correspondencia entre 1944 y 1975.
+2. **Fuente eclesial oficial:** Cardenal Giovanni Angelo Becciu, homilía de beatificación, 18 de mayo de 2019. Corrobora su vida sacramental, oración, alegría, disponibilidad, servicio, enseñanza, investigación científica y enfermedad.
+3. **Estudio académico:** Adelaida Sagarra Gamazo, “Guadalupe Ortiz de Landázuri, ciudadana de su tiempo. La santificación del trabajo desde sus cartas a San Josemaría”, *Romana*, enero-junio de 2019, pp. 161–167.
+4. **Contexto histórico de México:** Mercedes Montero, “Mujeres mexicanas del Opus Dei en otras repúblicas americanas (1951–1956)”, *Studia et Documenta* 17 (2023), pp. 111–130; estudio basado en fuentes primarias epistolares.
+
+## Estado de auditoría
+
+- 9/9 jornadas documentadas en la matriz con referencias a cartas distintas.
+- Las lecturas son paráfrasis editoriales originales; no se incorporaron citas textuales largas.
+- Las referencias se cotejaron en la edición publicada; no se consultaron los facsímiles archivísticos.
+- Derechos: `pendiente_revision_global`, diferidos hasta concluir las 119 novenas.
+- Revisión editorial: `por_revisar`; aprobación del usuario pendiente.
+- Integración PWA: `no_integrada`; JSON sin modificar.
+- El control de repetición se limita a la diversidad de referencias del bloque; la revisión semántica transversal de las 1.071 jornadas sigue pendiente.
