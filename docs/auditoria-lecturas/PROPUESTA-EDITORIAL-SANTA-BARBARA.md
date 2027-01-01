@@ -85,3 +85,8 @@ La fe y la valentía se viven con prudencia, responsabilidad laboral, cuidado de
 
 ## Control de conjunto
 Se conserva el enfoque prudente del JSON. La lectura no presenta la leyenda como historia demostrada ni el patronazgo como protección automática. Las nueve referencias bíblicas son distintas dentro de esta novena y se proponen como paráfrasis originales. La fuente histórica sobre el culto debe mantenerse separada de la evidencia biográfica; no se atribuyen escritos a Bárbara.
+
+
+## 5. Aprobación editorial global
+
+**Estado: APROBADA POR EL USUARIO — 2027-01-01.** La propuesta completa de nueve jornadas fue aprobada como parte del bloque 47–71. Las nueve filas correspondientes de `matriz-lecturas.csv` están en `revision_editorial=aprobada_por_usuario`. Los estados de derechos se mantienen por separado; la novena continúa `integracion_app=no_integrada`. Esta aprobación no autoriza modificar el JSON, publicar ni fusionar el PR.
