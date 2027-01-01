@@ -2012,7 +2012,7 @@ No modificar JSON ni `fuentes.json`; no integrar contenido en la PWA; no fusiona
 - Se proponen alternativas de intención para los días 3 y 8 por solapamientos; no se cambió el JSON ni la intención vigente de la matriz.
 - Las seis referencias bíblicas propuestas son únicas dentro de la novena y se cotejaron en `El libro del Pueblo de Dios` (1990): Lucas 1,39-45; Santiago 1,2-4; Juan 17,20-23; Mateo 5,7-9; Hechos 10,34-35; Colosenses 3,12-17.
 - Se distingue la proclamación episcopal del patronazgo (1-05-1942), la confirmación pontificia (1944), la coronación canónica (11-09-1952) y la inauguración del Santuario (10-02-1996). La tradición de 1652 se presenta como tradición eclesial, no como hecho demostrado por fuentes independientes.
-- Control transversal Jaccard contra las otras 1.062 jornadas: reflexiones máximo 0.306; preguntas máximo 0.625; paráfrasis máximo 0.375. La intención vigente del día 8 coincide literalmente con Chiquinquirá 83 d8; se deja registrada una alternativa no integrada. Las alternativas de intención de los días 3 y 8 quedan pendientes de aprobación.
+- Control transversal Jaccard contra las otras 1.062 jornadas: reflexiones máximo 0.306; preguntas máximo 0.368; paráfrasis máximo 0.375. La intención vigente del día 8 coincide literalmente con Chiquinquirá 83 d8; se deja registrada una alternativa no integrada. Las alternativas de intención de los días 3 y 8 quedan pendientes de aprobación.
 - Pendiente: aprobación editorial global del usuario. Derechos por evaluar; integración no autorizada. No modificar JSON ni `fuentes.json`; no fusionar PR #246.
 - Avance editorial global sin cambio por esta propuesta: **83/119 novenas aprobadas; 747/1.071 jornadas (69,75 %)**. Quedan 36 novenas y 324 jornadas pendientes de aprobación.
 - PR #246 permanece abierto como Draft, no fusionado.
@@ -2022,7 +2022,7 @@ No modificar JSON ni `fuentes.json`; no integrar contenido en la PWA; no fusiona
 
 - Se afinó la pregunta de la jornada 9 para reducir similitud léxica con otra jornada de la matriz. Nueva formulación: «¿Qué decisión sencilla puedo sostener cada semana para vivir con más compasión y gratitud?».
 - Commit de matriz: `b6a6400dca0bb2875b7bc97c801faffe9151822b`; commit de propuesta: `6c2e6194bd66b6f207c40a8780d37b6593a7c728`.
-- Máximos Jaccard recalculados contra las otras 1.062 jornadas: reflexión 0.306 (d3, 53 san-luis-gonzaga d8); pregunta 0.500 (d3, 83 virgen-de-chiquinquira d3); paráfrasis 0.375 (d9, 51 santa-teresa-de-calcuta d8).
+- Máximos Jaccard recalculados contra las otras 1.062 jornadas: reflexión 0.306 (d3, 53 san-luis-gonzaga d8); pregunta 0.368 (d4, 37 santa-mariana-de-jesus d4); paráfrasis 0.375 (d9, 51 santa-teresa-de-calcuta d8).
 - La intención vigente d8 conserva coincidencia literal con Chiquinquirá 83 d8; se mantiene por fidelidad al JSON y se presenta alternativa en propuesta, pendiente de aprobación. Las alternativas d3 y d8 no se integran.
 
 
