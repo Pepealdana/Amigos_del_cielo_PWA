@@ -2071,3 +2071,11 @@ No modificar JSON ni `fuentes.json`; no integrar contenido en la PWA; no fusiona
 - Pendiente de aprobación editorial global. Derechos por evaluar; integración no autorizada. No modificar JSON ni `fuentes.json`; no fusionar PR #246.
 - Avance editorial global sin cambio por esta propuesta: 84/119 novenas aprobadas; 756/1.071 jornadas (70.59 %). Quedan 35 novenas y 315 jornadas pendientes de aprobación.
 - PR #246 permanece abierto como Draft, no fusionado.
+
+
+### Ajuste final de similitudes de Suyapa (85) — 2027-01-01
+
+- Se afinó la pregunta del día 6: «¿Qué habilidad puedo compartir esta semana para apoyar a una persona o comunidad?» y la paráfrasis del día 9: «Paráfrasis editorial original de Filipenses 2,1-5: Pablo exhorta a cultivar una misma disposición comunitaria, sin rivalidad ni vanagloria, y a mirar por el bien ajeno según el ejemplo de Cristo.».
+- Commit matriz `97a07fe2f6b427de5b9ae0410bc7abf45157e936`; commit propuesta `a81c205ece33007e5ab305daa3b2cd099a678a9d`.
+- Máximos Jaccard finales frente a las otras 1.062 jornadas: reflexiones 0.288 (d4, 70 beata-chiara-luce-badano d3); preguntas 0.391 (d9, 30 santa-margarita-maria-alacoque d9); paráfrasis 0.348 (d5, 54 santa-lucia-de-siracusa d9); intenciones vigentes 1.000 (d6, 84 virgen-de-coromoto d6).
+- La intención vigente d6 coincide con Coromoto 84 d6; se conserva por fidelidad al JSON y se ofrece alternativa con Jaccard máximo 0.267 (73 beato-ceferino-namuncura d6), pendiente de aprobación.
