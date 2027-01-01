@@ -9669,6 +9669,20 @@
       "rights_status": "cita_por_evaluar",
       "copyright_notice": "Texto histórico en traducción española publicada por la Provincia Carmelita; los derechos de la traducción y condiciones del sitio deben confirmarse.",
       "note": "Fuente carmelitana primaria para el cristocentrismo de la Regla. La fecha medieval del texto no permite inferir que esta traducción española sea de dominio público."
+    },
+    {
+      "id": "carmen79-bible-lpd-1kings18",
+      "title": "El libro del Pueblo de Dios — Primer libro de los Reyes 18",
+      "author": "Equipo de traducción de El libro del Pueblo de Dios",
+      "organization": "Libreria Editrice Vaticana — archivo bíblico Vatican.va",
+      "url": "https://press.vatican.va/archive/ESL0506/_P8Q.HTM",
+      "type": "catholic-bible-primary-source",
+      "location": "1 Reyes 18,36-39; oración de Elías y respuesta del Señor en el monte Carmelo",
+      "edition": "El libro del Pueblo de Dios (traducción argentina, 1990)",
+      "accessed": "2027-01-01",
+      "rights_status": "cita_por_evaluar",
+      "copyright_notice": "La consulta pública no concede permiso de reproducción; la traducción de 1990 tiene derechos que deben evaluarse antes de reutilizar texto literal.",
+      "note": "Lectura bíblica que ya figura en el JSON de Nuestra Señora del Carmen, día 1. Cotejada en el capítulo exacto; se conserva por su relación directa con el monte Carmelo. No se reproduce literalmente en la propuesta editorial."
     }
   ]
 }
