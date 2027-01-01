@@ -384,3 +384,13 @@ Esta es una **propuesta editorial integral pendiente de aprobación global del u
 
 No modificar `data/virgen-de-fatima.json`, no integrar contenido en la PWA y no fusionar el PR #246. La revisión jurídica transversal continúa siendo obligatoria antes de integrar o publicar. La resolución de incidencias técnicas de renderizado y QA también debe preceder a cualquier integración.
 
+
+
+## 10. Auditoría de la estructura actual del JSON y de la presentación en la PWA
+
+- En los nueve objetos `days[]`, el campo `reflection` vigente contiene una pregunta de meditación breve, no una reflexión desarrollada. La propuesta separa correctamente la reflexión original y la pregunta «Para meditar»; este ajuste editorial no se integra en el JSON durante esta fase.
+- El campo `action` vigente contiene el compromiso o acción diaria. La propuesta ofrece compromisos más concretos y verificables, pero el contenido publicado no se reemplaza hasta contar con autorización expresa de integración.
+- El arreglo raíz `intentions[]` es la lista general de intenciones y permanece separado de `days[n].intention`, que es la intención mostrada en la jornada. La matriz conserva el campo diario literal del JSON y registra la alternativa editorial por separado.
+- Se verificó una incidencia técnica que afecta también a Fátima: `js/render/novena/dia.js` consulta `dia.intention?.text`, pero `days[n].intention` en `data/virgen-de-fatima.json` es texto simple. Con el contrato actual, la intención diaria no se presenta por esa condición. No se modificó el JSON ni el renderizador. Debe decidirse y autorizarse una corrección compatible y ejecutar pruebas de regresión antes de integrar.
+- El resto de los bloques `learning` y `life` del JSON conserva contenido educativo e histórico que no se modifica en esta auditoría. Sus datos principales fueron contrastados con la cronología y la documentación del Santuario de Fátima; las propuestas de lectura/reflexión no sustituyen esos bloques.
+
