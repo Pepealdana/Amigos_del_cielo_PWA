@@ -1,7 +1,8 @@
 # Propuesta editorial integral — San Pancracio (novena 58)
 
 **JSON cotejado:** `data/san-pancracio.json` (SHA `e568530938aa9ae8a94e6bbf03a825a5e9538082`).  
-**Estado:** propuesta integral para aprobación global; JSON intacto; no integrada.
+**Estado:** aprobada globalmente por el usuario el 2027-01-01.
+**Aprobación global:** aprobada por el usuario el 2027-01-01. Las nueve filas de la matriz están en `aprobada_por_usuario`; `integracion_app=no_integrada`. Los derechos siguen pendientes de revisión jurídica transversal.
 
 ## Criterio documental
 No se conservan escritos personales de Pancracio. La propuesta distingue la memoria martirial antigua de los detalles biográficos posteriores y de las asociaciones populares con el empleo y la prosperidad. La intercesión no se presenta como garantía automática de trabajo o dinero. Control histórico documentado: el *Martirologio Romano*, memoria del 12 de mayo, formula con cautela que Pancracio «se dice» que murió aún adolescente por la fe y recuerda la basílica erigida junto a su sepulcro por el papa Símaco; la Pontificia Comisión de Arqueología Sacra ofrece la ficha oficial de la [Catacumba de San Pancracio](https://www.catacombeditalia.va/content/archeologiasacra/es/descubre-catacumbas/regione/roma/catacomba-di-s--pancrazio.html) y su documentación arqueológica; la [Pontificia Academia Cultorum Martyrum](https://www.vatican.va/roman_curia/pontifical_academies/cult-martyrum/stazioni/descrizioni/vc_pa_martyrum_20030125_pancrazio_it.html) documenta la tradición de la estación romana y la veneración de la tumba. Estas fuentes permiten sostener la memoria cultual y el contexto arqueológico, no confirmar todos los detalles de la *Passio*. No se atribuyen frases al santo.
