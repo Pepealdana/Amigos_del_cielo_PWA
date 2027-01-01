@@ -91,7 +91,7 @@ Reglas obligatorias:
 
 - **Atribuir no equivale a tener permiso.** La cita debe evaluarse por separado de la exactitud de la referencia.
 - No asumir que un contenido es libre porque esté alojado en Vatican.va, una diócesis, una parroquia u otro sitio religioso.
-- Registrar titularidad/licencia conocida y evaluar si el uso propuesto es compatible. Cuando la situación no esté clara, usar `cita_por_evaluar` o `no_determinado` y no integrar hasta resolverla.
+- Registrar titularidad/licencia conocida y el estado de derechos (`cita_por_evaluar`, `no_determinado`, `permiso_requerido`, `licencia_compatible` o `dominio_publico_confirmado`) sin bloquear por ello la aprobación editorial ni el cierre documental de una novena. La decisión jurídica se resolverá en una auditoría transversal antes de fusionar a `main`.
 - No declarar dominio público sin evidencia suficiente sobre autor, fecha, jurisdicción y edición/traducción concreta.
 - Considerar que la legislación colombiana permite ciertos usos de cita bajo condiciones; no existe una cantidad universal de palabras que garantice automáticamente que cualquier reproducción sea lícita. Evaluar necesidad, extensión, finalidad, atribución y contexto.
 - Si se requiere autorización, registrar `permiso_requerido`; no asumir que la atribución sustituye el permiso.
@@ -123,7 +123,7 @@ Reglas obligatorias:
 4. Definir qué aspecto espiritual necesita iluminar esa jornada.
 5. Investigar fuentes específicas y localizar una fuente primaria/oficial cuando sea posible.
 6. Verificar literalidad, autoría, obra, ubicación, edición/traducción, contexto y fecha.
-7. Evaluar derechos y registrar el estado; no integrar si no está resuelto.
+7. Registrar el estado de derechos y la evidencia disponible. Esta revisión no bloquea la aprobación editorial; sí bloquea la integración/publicación cuando no exista una decisión jurídica favorable.
 8. Redactar reflexión original y pregunta concreta.
 9. Buscar duplicados globales y registrar el resultado.
 10. Completar los campos correspondientes de la matriz.
@@ -132,7 +132,7 @@ Reglas obligatorias:
 13. Ejecutar validaciones automatizadas pertinentes y revisar el diff. Cuando corresponda, comprobar visualmente la interfaz.
 14. Marcar los estados como aprobados/integrados/validados únicamente después de tener evidencia de cada paso.
 
-**No aprobar por adelantado.** Una fuente encontrada no significa que la jornada esté terminada. Una fila rellenada no significa que esté verificada. Una cita verificada no significa que sus derechos estén resueltos. Una edición del JSON no significa que la interfaz esté validada.
+**No aprobar por adelantado.** Una fuente encontrada no significa que la jornada esté terminada. Una fila rellenada no significa que esté verificada. Una cita verificada no significa que sus derechos estén resueltos; esa incertidumbre se conserva en el registro jurídico transversal y no impide el cierre editorial. Una edición del JSON no significa que la interfaz esté validada.
 
 
 
@@ -158,7 +158,7 @@ Reglas obligatorias:
 ### Fase C — verificación individual dentro del conjunto
 
 10. Verificar cada candidata: literalidad, autoría, obra, ubicación, edición, contexto, procedencia, URL y fecha.
-11. Evaluar derechos por cada texto y edición. Una cita pendiente de derechos no se integra.
+11. Registrar por cada texto y edición la información disponible sobre derechos, sin exigir resolución jurídica para cerrar editorialmente la novena. Ningún contenido con derechos no resueltos se integrará en la PWA.
 12. Redactar reflexión y pregunta originales para cada jornada, comprobando su contribución específica a la progresión global.
 13. Ejecutar control de duplicados dentro de la novena y contra la matriz global de las 1.071 jornadas.
 14. Completar la matriz y el registro de fuentes. Mantener estados pendientes cuando falte una prueba.
@@ -168,7 +168,7 @@ Reglas obligatorias:
 15. Leer consecutivamente las nueve propuestas como si fueran una sola experiencia de oración. Verificar continuidad, variedad, profundidad creciente y coherencia del cierre.
 16. Revisar que cada día tenga identidad propia, que no haya saltos de argumento ni reiteraciones, y que las preguntas y acciones acompañen el itinerario.
 17. Integrar en el JSON solo el conjunto aprobado, manteniendo trazabilidad entre matriz, fuentes y aplicación.
-18. Validar estructura, contenido, derechos, duplicados, diff y funcionamiento. Cerrar la novena únicamente cuando sus nueve jornadas superen los controles.
+18. Validar estructura, contenido, trazabilidad, duplicados, diff y funcionamiento. Cerrar editorialmente la novena cuando sus nueve jornadas superen los controles editoriales/documentales; la revisión jurídica se conserva como una compuerta transversal obligatoria antes de fusionar a `main`.
 
 **Eficiencia sin pérdida de rigor:** investigar y comparar las nueve jornadas en una misma fase; no repetir nueve veces la búsqueda panorámica de fuentes ni declarar aprobada una jornada antes de revisar el conjunto completo. La verificación documental y de derechos sigue siendo específica para cada cita.
 
@@ -182,7 +182,7 @@ Usar únicamente los valores definidos en `schema-matriz.json`. Como guía:
 - `nivel_fuente`: `A_primaria_oficial`, `B_edicion_identificada`, `C_secundaria_trazable`, `no_verificable`.
 - `estado_derechos`: `dominio_publico_confirmado`, `licencia_compatible`, `cita_por_evaluar`, `permiso_requerido`, `no_determinado`.
 
-No marcar `validada` si faltan datos obligatorios, no se puede localizar la fuente, hay dudas de derechos, no se comprobó la integración o no se ejecutaron las validaciones requeridas.
+No marcar `validada` si faltan datos obligatorios, no se puede localizar la fuente, no se comprobó la integración o no se ejecutaron las validaciones requeridas. La duda de derechos se registra en su campo independiente y no altera `revision_editorial`; impide integrar o fusionar hasta su resolución.
 
 ## 12. Guardado, ramas y Pull Requests
 
@@ -254,6 +254,14 @@ La aprobación editorial del usuario puede registrarse aunque la evaluación de 
 - integracion_app = no_integrada: no se ha incorporado a la PWA.
 
 Cuando una frase o cita tenga duda de derechos, la matriz y la propuesta deben mostrar una advertencia explícita inmediatamente junto a esa frase, además de registrar el detalle en observaciones. No alterar el contenido aprobado solo para ocultar la incertidumbre. La estrategia de presentación pública (nota junto a cada cita, menú central de fuentes y permisos, o solución mixta) se decidirá de forma transversal al finalizar las 119 novenas. Hasta entonces no declarar permiso, dominio público ni autorización de publicación.
+
+## Separación obligatoria entre aprobación editorial y revisión jurídica (acuerdo 2027-01-01)
+
+- La novena se valida, corrige, documenta y presenta como una unidad editorial de nueve jornadas. Los derechos de autor **no son un pendiente que impida terminar la novena ni recibir aprobación editorial**.
+- Cada fila conserva su estado de derechos y la información de fuente disponible. No se inventa una licencia ni se declara dominio público por inferencia.
+- La revisión jurídica de las 119 novenas se realiza de forma transversal y se debe cerrar antes de fusionar el trabajo a `main` o publicar contenido nuevo.
+- Hasta contar con una decisión jurídica favorable, `integracion_app` debe permanecer `no_integrada` para el contenido afectado. La aprobación editorial no autoriza por sí sola la integración.
+- En informes, mostrar por separado: novenas/jornadas editorialmente aprobadas, estado de integración y estado de revisión jurídica. No mezclar porcentajes.
 
 ## Flujo operativo optimizado por novena (acuerdo 2026-12-31)
 
