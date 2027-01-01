@@ -314,3 +314,8 @@ La santidad no consiste en imitar externamente una biografía, sino en responder
 - Derechos de las fuentes pendientes de evaluación.
 - No se modificó el JSON ni se integró contenido a la PWA.
 - La propuesta requiere aprobación global del usuario antes de iniciar la siguiente novena.
+
+
+## 5. Aprobación editorial global
+
+**Estado: APROBADA POR EL USUARIO — 2027-01-01.** La propuesta completa de nueve jornadas fue aprobada como parte del bloque 47–71. Las nueve filas correspondientes de `matriz-lecturas.csv` están en `revision_editorial=aprobada_por_usuario`. Los estados de derechos se mantienen por separado; la novena continúa `integracion_app=no_integrada`. Esta aprobación no autoriza modificar el JSON, publicar ni fusionar el PR.
