@@ -1,9 +1,9 @@
 # Propuesta editorial — Nuestra Señora de Guadalupe (novena 78)
 
-**Estado:** propuesta integral para aprobación del usuario.  
+**Estado:** propuesta editorial aprobada globalmente por el usuario el 31-12-2026.  
 **Alcance:** nueve jornadas de la novena 78.  
 **JSON:** sin modificar.  
-**Matriz:** nueve filas completas, pendientes de aprobación editorial.  
+**Matriz:** nueve filas completas; aprobación editorial global registrada el 31-12-2026.  
 **Integración en la PWA:** no realizada.  
 **Derechos:** pendientes de revisión global.
 
