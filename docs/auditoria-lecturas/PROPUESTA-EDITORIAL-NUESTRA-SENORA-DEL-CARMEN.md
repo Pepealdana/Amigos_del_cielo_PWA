@@ -218,7 +218,7 @@ Antes de desplazarte, revisa las condiciones de seguridad y evita toda conducta 
 
 *Procedencia:* San Juan Pablo II, Mensaje a la Orden del Carmen, 26-03-2001, n. 5.  
 *Localizador:* n. 5, explicación del escapulario como síntesis de espiritualidad mariana  
-*Fuente:* https://www.vatican.va/content/john-paul-ii/es/speeches/2001/march/documents/hf_jp-ii_spe_20010326_ordine-carmelo.html  
+*Fuente:* https://www.vatican.va/content/john-paul-ii/es/messages/pont_messages/2001/documents/hf_jp-ii_mes_20010326_ordine-carmelo.html  
 *Relevancia:* El mensaje pontificio vincula el escapulario con una orientación estable de la conducta cristiana y evita interpretaciones mágicas.
 
 **Reflexión original**
