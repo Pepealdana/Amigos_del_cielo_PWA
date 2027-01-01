@@ -79,7 +79,7 @@ La historia de Chiquinquirá está vinculada a generaciones que han expresado su
 
 **Para meditar**
 
-¿Qué situación concreta necesito presentar a Dios y seguir afrontando con fe?
+¿Qué me ayuda a seguir buscando a Dios cuando no encuentro respuestas inmediatas?
 
 **Intención del día vigente en el JSON**
 
