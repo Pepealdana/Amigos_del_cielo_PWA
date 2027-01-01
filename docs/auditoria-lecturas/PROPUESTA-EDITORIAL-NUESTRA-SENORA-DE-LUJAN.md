@@ -76,7 +76,7 @@ Confiar en Dios no significa negar los problemas ni esperar pasivamente que otro
 
 **Para meditar**
 
-¿Qué decisión concreta me ayudaría a vivir hoy la confianza en Dios sin evadir mis responsabilidades?
+¿En qué asunto puedo dejar de intentar controlarlo todo y, al mismo tiempo, cumplir el deber que me corresponde?
 
 **Intención del día**
 
@@ -313,7 +313,7 @@ Las ocho referencias bíblicas seleccionadas para los días 1, 2, 4, 5, 6, 7, 8 
 
 **Referencias seleccionadas:** Lucas 1,46-49; Salmo 37,3-7; videomensaje de Francisco (06-05-2021); Efesios 6,1-4; 1 Pedro 1,3-9; Hechos 1,12-14; Mateo 25,35-40; Efesios 4,1-6; Juan 2,1-11.
 
-El control de referencias contra la matriz detectó una similitud excesiva en la primera formulación de la jornada 5, que usaba Romanos 15,13, ya empleado en una paráfrasis de otra novena. Se sustituyó por 1 Pedro 1,3-9 y se actualizó matriz y propuesta. También se reformuló la pregunta del día 2 por proximidad con otra pregunta existente. El día 9 conserva en la matriz la intención literal del JSON, que es una fórmula general coincidente con otra novena; se propone una alternativa más específica, sin modificar el JSON. El control Jaccard es una alerta de lectura, no una prueba definitiva de duplicación. La comparación final debe repetirse tras estas correcciones.
+El control transversal se ejecutó contra las otras 1.062 jornadas de la matriz (1.071 registros en total). No se detectaron referencias bíblicas exactas repetidas dentro de esta novena ni coincidencias literales de sus citas seleccionadas. Tras las correcciones, los máximos Jaccard fueron: reflexión 0,238; pregunta 0,143; paráfrasis/cita 0,333. La intención literal del día 9, que se conserva en matriz por fidelidad al JSON, alcanza 0,714 frente a San Alberto Hurtado (41, día 9), por ser una fórmula general de cierre. Para la propuesta se ofrece una intención alternativa específica de Luján; su máximo Jaccard es 0,200. Se deja documentado el solapamiento de la intención vigente y se recomienda usar la alternativa específica en la revisión editorial, sin modificar el JSON. El filtro Jaccard es una alerta de lectura y no sustituye la revisión semántica humana.
 
 ## 7. Derechos, atribución y estado de integración
 
@@ -336,3 +336,8 @@ No modificar JSON, no integrar contenido en la PWA y no fusionar el PR #246. La 
 - La primera selección de Romanos 15,13 en el día 5 produjo similitud alta con una paráfrasis ya usada en otra novena. Se reemplazó por 1 Pedro 1,3-9, pasaje distinto y cotejado en la traducción argentina. La matriz se actualizó en el commit `b31a912e39971b0dc14ab89e464b1f5f2a69c98b`.
 - La pregunta del día 2 se reformuló para evitar proximidad léxica con una pregunta ya existente.
 - La intención literal vigente del día 9 se conserva en la matriz por fidelidad al JSON; en esta propuesta se plantea una alternativa más específica, pendiente de autorización para cualquier cambio de aplicación.
+
+
+## 10. Resultado cuantitativo del control transversal
+
+La matriz fue comparada jornada por jornada: nueve jornadas de Luján frente a 1.062 registros ajenos. Los máximos Jaccard finales son 0,238 para reflexiones (Luján d7 / San Alfonso María de Ligorio 64 d2), 0,143 para preguntas (Luján d2 / San Pancracio 58 d7), 0,333 para paráfrasis/citas (Luján d5 / San Pedro Apóstol 60 d6) y 0,200 para la intención alternativa del día 9 (Luján / Nuestra Señora de Guadalupe 78 d1). La intención literal de JSON del día 9 mantiene un solapamiento de 0,714 con San Alberto Hurtado 41 d9; se registra como fórmula general heredada y se propone una formulación específica para Luján, sin tocar el JSON. Ninguno de estos indicadores automatizados equivale a un juicio definitivo de similitud semántica.
