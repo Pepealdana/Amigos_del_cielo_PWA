@@ -1,7 +1,8 @@
 # Propuesta editorial integral — Beato Michael McGivney (novena 71)
 
 **JSON cotejado:** `data/beato-michael-mcgivney.json`.  
-**Estado:** propuesta corregida para revisión global. JSON intacto; no integrada.  
+**Estado:** aprobada globalmente por el usuario el 2027-01-01.
+**Aprobación global:** aprobada por el usuario el 2027-01-01. Las nueve filas de la matriz están en `aprobada_por_usuario`; `integracion_app=no_integrada`. Los derechos siguen pendientes de revisión jurídica transversal.
 **Criterio de atribución:** no se atribuyen a McGivney frases no verificadas en sus escritos. Las lecturas son paráfrasis editoriales originales de fuentes bíblicas o institucionales; se distingue siempre el autor de la fuente.
 
 ## Diagnóstico y corrección
