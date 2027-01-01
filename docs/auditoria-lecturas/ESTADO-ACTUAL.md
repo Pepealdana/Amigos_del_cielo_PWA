@@ -1,53 +1,72 @@
 # Estado actual de auditoría editorial — 2027-01-01
 
-## Estado de GitHub al cierre de la aprobación de Nuestra Señora del Carmen
+## Estado de GitHub verificado al cierre de esta sesión
 
+- Repositorio: `Pepealdana/Amigos_del_cielo_PWA`.
 - Rama: `audit/lecturas-diarias-matriz-base`.
-- Commit previo a esta actualización: `3f64a6f047cf60690c0580fa44b8fde4669e0b9f`.
-- Matriz maestra: SHA actualizado tras registrar la aprobación; 1.071 registros y 29 columnas.
-- Propuesta editorial de Nuestra Señora del Carmen: aprobada globalmente por el usuario el 2027-01-01.
-- JSON de aplicación `data/virgen-del-carmen.json`: sin modificar.
-- Registro `fuentes.json`: restaurado a su SHA original `d3af97222b7fdc8c18be5a32cd8d2328fbcf51f6`; sin cambio neto.
-- PR #246: abierto como Draft, no fusionado.
+- Último commit verificado antes de esta actualización: `370a7b03821e349a0c52daadab5eb6d61f73487f` — actualización del README con el estado de Fátima.
+- Matriz maestra: blob SHA `66e227e1617e54864e46f40a86ae01225431f8bd`; 1.071 registros y 29 columnas.
+- Propuesta de Nuestra Señora del Carmen: aprobada globalmente por el usuario; archivo `PROPUESTA-EDITORIAL-NUESTRA-SENORA-DEL-CARMEN.md`.
+- Propuesta de Nuestra Señora de Fátima: blob SHA `e9c32661862776efc85d7c22d53076377f4fb1b0`.
+- JSON de Fátima `data/virgen-de-fatima.json`: blob SHA `6f374a6b237cda675ae6e802d150996b7adb322e`; sin cambios.
+- JSON de Carmen `data/virgen-del-carmen.json`: permanece en el SHA previamente verificado `d3117c375133be027407b13f2bdb999c53207985`.
+- Registro `fuentes.json`: restaurado al SHA original `d3af97222b7fdc8c18be5a32cd8d2328fbcf51f6`; sin cambio neto.
+- PR #246: abierto como Draft, no fusionado; su rama de origen coincide con la rama auditada.
 
 ## Avance editorial global recalculado desde la matriz
 
 - **79/119 novenas aprobadas**.
 - **711/1.071 jornadas aprobadas (66,39 %)**.
-- Quedan 40 novenas y 360 jornadas por aprobar/auditar.
-- Las novenas 1–79 están aprobadas editorialmente; las jornadas 80–119 permanecen pendientes.
-- El bloque 47–71 continúa aprobado globalmente. Se normalizaron sus estados editoriales y se actualizaron las propuestas individuales existentes.
-- Nuestra Señora del Carmen, novena 79, se incorporó al recuento tras la aprobación explícita global del usuario.
+- Quedan 40 novenas y 360 jornadas sin aprobación: nueve jornadas de Fátima en propuesta y 351 jornadas aún sin auditoría iniciada.
+- La novena 79, Nuestra Señora del Carmen, fue aprobada globalmente por el usuario el 2027-01-01 y sus nueve filas están en `aprobada_por_usuario`.
+- El bloque 47–71 permanece aprobado globalmente; los estados editoriales están normalizados en las 225 jornadas.
+- La novena 80, Nuestra Señora de Fátima, es la novena actualmente en auditoría; sus nueve jornadas no cuentan todavía como aprobadas.
 
-## Registro de aprobación de Nuestra Señora del Carmen
+## Resultado de auditoría documental de Nuestra Señora de Fátima
 
-- Las nueve filas de la novena 79 tienen `revision_editorial=aprobada_por_usuario`.
-- Las nueve jornadas mantienen `verificacion_documental=verificada`.
-- Las nueve jornadas mantienen `estado_derechos=cita_por_evaluar`.
-- Las nueve jornadas mantienen `integracion_app=no_integrada`.
-- La propuesta editorial refleja la aprobación global del usuario.
-- No se modificó `data/virgen-del-carmen.json`, ningún otro JSON de aplicación ni `fuentes.json`.
-- La aprobación es editorial y no constituye autorización de integración, publicación ni fusión.
+- Se cotejaron los nueve temas, títulos e intenciones diarias contra `days[n].theme`, `days[n].title` y `days[n].intention` del JSON. Las nueve coincidencias son exactas.
+- Las nueve lecturas bíblicas vigentes fueron cotejadas en *El libro del Pueblo de Dios* (traducción argentina, 1990): Lucas 11,1-4; Marcos 1,14-15; Lucas 2,19; Romanos 12,1-2; Romanos 12,21; Filipenses 4,8-9; Romanos 5,3-5; Mateo 5,9; Hebreos 12,1-3.
+- Se seleccionaron nueve fuentes distintas y trazables: pasajes bíblicos, catequesis y audiencias pontificias, el acto de consagración de san Juan Pablo II, una página institucional del Santuario de Fátima y documentos pontificios del viaje de Francisco a Fátima en 2017.
+- La propuesta diferencia la Revelación pública de las revelaciones privadas: el mensaje de Fátima no completa la Revelación de Cristo ni exige adhesión de fe; su discernimiento se hace por su orientación al Evangelio.
+- La penitencia se explica como conversión libre, prudente y evangélica, nunca como búsqueda del dolor o daño corporal. La reparación se presenta como fruto de la misericordia y de la unión con Cristo.
+- Se compararon citas, reflexiones, preguntas e intenciones propuestas con las otras 1.062 jornadas. No se detectaron duplicados literales exactos. Los máximos de similitud léxica quedaron por debajo del umbral de revisión 0,45; el filtro no sustituye la lectura humana.
+- Las nueve filas están completas en la matriz y mantienen `verificacion_documental=verificada`, `revision_editorial=propuesta_en_revision`, `estado_derechos=cita_por_evaluar` e `integracion_app=no_integrada`.
+- La propuesta de Fátima es documental y editorial; no constituye aprobación del usuario ni autorización de integración.
+
+## Observaciones históricas y doctrinales
+
+- La cronología del Santuario registra las manifestaciones del Ángel en 1916 y el ciclo de apariciones de la Señora del Rosario entre mayo y octubre de 1917.
+- Francisco Marto murió el 04-04-1919 y Jacinta Marto el 20-02-1920, tras enfermar en el contexto de la epidemia de 1918. Se recomienda conservar sus fechas individuales en cualquier revisión biográfica futura.
+- Lucía murió en el Carmelo de Santa Teresa, en Coimbra, el 13-02-2005.
+- La Iglesia canonizó a Francisco y Jacinta el 13-05-2017.
+- El arreglo raíz `intentions[]` del JSON se mantiene separado de `days[n].intention`; no se asigna por posición a las jornadas.
+- El nivel de fuente de la página institucional del Santuario se normalizó a `A_primaria_oficial`, valor compatible con el esquema de la matriz.
 
 ## Pendientes que bloquean integración y publicación
 
-1. **Revisión jurídica transversal:** evaluar permisos y límites de reproducción de todas las citas, traducciones y fuentes contemporáneas. Los nueve registros de Carmen siguen `cita_por_evaluar`.
-2. **Incidencia técnica del renderizador:** `js/render/novena/dia.js` consulta `dia.intention?.text`, mientras que `days[].intention` en el JSON de Carmen es texto simple. Debe decidirse y autorizarse una corrección compatible, seguida de pruebas y revisión de diff.
-3. **Trazabilidad de fuentes:** la ficha de Lucas 2 no enumera Lucas 2,19 en su localizador; la ficha del Ángelus de 1987 registra n. 2, mientras matriz y propuesta consignan nn. 2–3. El registro JSON de fuentes permanece sin modificar por la restricción vigente.
-4. **QA de integración:** no iniciar integración ni fusión hasta resolver los puntos anteriores y ejecutar regresión.
+1. **Revisión jurídica transversal:** evaluar permisos y límites de reproducción de citas bíblicas, documentos pontificios y contenidos del Santuario. Los nueve registros de Fátima siguen `cita_por_evaluar`.
+2. **Incidencia técnica de Carmen:** `js/render/novena/dia.js` consulta `dia.intention?.text`, mientras el JSON de Carmen almacena `days[].intention` como texto simple. No se modificó código ni JSON; debe resolverse con autorización, pruebas y revisión de diff.
+3. **Trazabilidad de fuentes de Carmen:** la ficha de Lucas 2 no enumera Lucas 2,19; la ficha del Ángelus de 1987 registra n. 2, mientras matriz y propuesta consignan nn. 2–3. El registro `fuentes.json` permanece sin modificar.
+4. **QA de integración:** no integrar ni fusionar hasta resolver derechos, compatibilidad de datos y pruebas de regresión.
 
-## Restricciones vigentes y continuidad
+## Restricciones y continuidad
 
-- No modificar JSON.
+- No modificar JSON de aplicación ni `fuentes.json`.
 - No integrar contenido en la PWA.
 - No fusionar PR #246.
-- La siguiente novena del catálogo es la 80, Nuestra Señora de Fátima. Su auditoría puede comenzar en el plano documental, sin alterar los bloqueos anteriores.
-- Mantener separados el avance de aprobación editorial, la verificación documental, los derechos y la integración técnica.
+- Solicitar aprobación global explícita para las nueve jornadas de Fátima antes de cambiar sus estados editoriales.
+- Tras cerrar Fátima, confirmar en los catálogos el orden de la siguiente novena antes de comenzar.
+- Mantener separados aprobación editorial, verificación documental, derechos e integración técnica.
 
-## Commits relevantes
+## Commits relevantes de esta sesión
 
-- Registro de aprobación en la matriz: `412b0112a084bf87253ea21eff939e9a2a9a737b`.
-- Actualización de propuesta editorial de Carmen: `3f64a6f047cf60690c0580fa44b8fde4669e0b9f`.
+- Aprobación editorial de Carmen en matriz y propuesta: commits `412b0112a084bf87253ea21eff939e9a2a9a737b` y `3f64a6f047cf60690c0580fa44b8fde4669e0b9f`.
+- Inicio de auditoría de Fátima: `055fee237f4133d9e7c5c984dd9e4b46ca2e6d0d`.
+- Cotejo bíblico y control semántico de Fátima: `b4192ee8499ddcb431dc48d3bb4f71fdde950939`.
+- Normalización del nivel de fuente según esquema: `e64ff1980a3583e523505811236824547d57bbc6`.
+- Propuesta editorial integral de Fátima: `93c8cabe28fd0a8dbb732c69483a05e2083630a9`.
+- README y estado operativo: `370a7b03821e349a0c52daadab5eb6d61f73487f`.
+
 
 ---
 
