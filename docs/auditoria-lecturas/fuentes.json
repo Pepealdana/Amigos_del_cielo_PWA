@@ -7457,10 +7457,10 @@
       "organization": "New Advent — Nicene and Post-Nicene Fathers",
       "url": "https://www.newadvent.org/fathers/3001125.htm",
       "type": "primary-text-or-official-document",
-      "location": "§ 14, vencer defectos cultivando virtudes contrarias",
+      "location": "§ 5, corregir los defectos propios en vez de enojarse con quien los señala",
       "accessed": "2026-12-31",
       "rights_status": "cita_por_evaluar",
-      "note": "consejo de cultivar virtudes contrarias a los vicios."
+      "note": "El § 5 exhorta a quien reconoce un defecto a corregirlo en sí mismo, en vez de cargar contra quien lo señala. La referencia anterior al § 14 y a cultivar virtudes contrarias era inexacta y se corrigió."
     },
     {
       "id": "san-jeronimo-day-3-source",
@@ -7493,10 +7493,10 @@
       "organization": "New Advent — Nicene and Post-Nicene Fathers",
       "url": "https://www.newadvent.org/fathers/3001058.htm",
       "type": "primary-text-or-official-document",
-      "location": "§ 1 y pasajes sobre humildad y sabiduría",
+      "location": "§§ 1 y 11, respuesta modesta a los elogios y exhortación al estudio de las Escrituras",
       "accessed": "2026-12-31",
       "rights_status": "cita_por_evaluar",
-      "note": "reflexión sobre sabiduría y humildad."
+      "note": "En § 1 Jerónimo responde con modestia a los elogios de Paulino; en § 11 lo anima a completar su capacidad intelectual con el estudio de las Escrituras. La referencia anterior a una máxima sobre edad y sabiduría era inexacta y se corrigió."
     },
     {
       "id": "san-jeronimo-day-7-source",
@@ -7809,6 +7809,18 @@
       "accessed": "2026-12-31",
       "rights_status": "cita_por_evaluar",
       "note": "Obra autobiográfica propia. El sitio Newman Reader declara derechos reservados sobre su edición digital; se emplea paráfrasis original y no cita literal."
+    },
+    {
+      "id": "san-jeronimo-day-6-source",
+      "title": "Carta 125 a Rustico",
+      "author": "San Jerónimo",
+      "organization": "New Advent — Nicene and Post-Nicene Fathers",
+      "url": "https://www.newadvent.org/fathers/3001125.htm",
+      "type": "primary-text-or-official-document",
+      "location": "§§ 9 y 11, vida comunitaria, salmodia, oración y trabajo cotidiano",
+      "accessed": "2026-12-31",
+      "rights_status": "cita_por_evaluar",
+      "note": "§ 9 recomienda la compañía de personas prudentes para el camino espiritual; § 11 exhorta a aprender los salmos, orar y mantener el trabajo cotidiano. Traducción inglesa en Nicene and Post-Nicene Fathers, Second Series, vol. VI (1893); no se reproduce literalmente."
     }
   ]
 }
