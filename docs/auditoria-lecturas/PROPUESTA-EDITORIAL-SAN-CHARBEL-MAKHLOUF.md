@@ -85,3 +85,8 @@ La vocación maronita de Chárbel une silencio, liturgia, trabajo, pobreza, vida
 
 ## Control de conjunto
 Las nueve jornadas conservan tema, título e intención del JSON. No se atribuyen palabras a Chárbel. Las nueve referencias bíblicas son distintas dentro de la novena y las lecturas son paráfrasis, no citas literales. La tradición maronita se presenta con respeto y sin reducir su liturgia a una variante ornamental del rito latino. Las fechas biográficas se contrastan con el Dicasterio y Vatican News. Derechos e integración quedan separados de la aprobación editorial.
+
+
+## 5. Aprobación editorial global
+
+**Estado: APROBADA POR EL USUARIO — 2027-01-01.** La propuesta completa de nueve jornadas fue aprobada como parte del bloque 47–71. Las nueve filas correspondientes de `matriz-lecturas.csv` están en `revision_editorial=aprobada_por_usuario`. Los estados de derechos se mantienen por separado; la novena continúa `integracion_app=no_integrada`. Esta aprobación no autoriza modificar el JSON, publicar ni fusionar el PR.
