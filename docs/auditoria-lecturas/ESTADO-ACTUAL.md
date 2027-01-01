@@ -1516,3 +1516,20 @@ Esta sección **sustituye el diagnóstico preliminar anterior** del bloque 13. S
 - El JSON `data/virgen-de-guadalupe.json` permanece intacto (SHA verificado: `ea26f85ba062c0f351babde2146c12c7320f1c44`). No se integró contenido ni se ejecutaron pruebas E2E/visuales. Derechos de la traducción del Nican, documentos pontificios y traducción bíblica: `pendiente_revision_global`.
 - El PR #246 continúa abierto, en Draft y sin fusionar.
 - **Siguiente paso:** presentar la novena 78 para aprobación global. No iniciar la novena 79 hasta recibir aprobación expresa.
+
+
+### 2026-12-31 — Aprobación de Fulton Sheen (77) y propuesta completa de Nuestra Señora de Guadalupe (78)
+
+- El usuario aprobó globalmente la propuesta editorial de **Beato Fulton J. Sheen, novena 77**. La matriz actual confirma sus nueve filas con `revision_editorial=aprobada_por_usuario`; derechos siguen pendientes de revisión global e integración `no_integrada`.
+- El cómputo real de la matriz es **65/119 novenas completas aprobadas**, equivalentes a **585/1.071 jornadas (54,62 %)**. Antes de la aprobación de Fulton eran 64/119 (576/1.071; 53,78 %). La posición 77 del catálogo no equivale a 77 novenas terminadas: las novenas aprobadas son 65.
+- Se confirmó el orden del catálogo: 68 entradas en santos y 9 en beatos; la primera entrada mariana es **Nuestra Señora de Guadalupe**, posición global **78**.
+- Se completó el diagnóstico integral de la novena 78 y se preparó la propuesta de sus nueve jornadas. Se conservaron los temas, títulos e intenciones del JSON; se corrigieron desajustes en los aprendizajes y reflexiones de los días 3, 4 y 5, y se reforzaron los criterios pastorales de los días 2, 6 y 8.
+- Se reemplazaron las nueve referencias bíblicas del JSON por referencias nuevas cotejadas en `El libro del Pueblo de Dios` (1990): Isaías 50,4-5; 1 Samuel 2,1-10; Salmo 91,1-6; Eclesiástico 4,1-10; Proverbios 24,3-4; Miqueas 4,1-5; Salmo 122,1-9; 1 Pedro 2,9-10; Gálatas 4,4-7. Las nueve son distintas entre sí y no presentan coincidencias literales con las 693 ubicaciones no vacías consultadas antes de incorporar este bloque. La revisión semántica global continúa abierta.
+- Se documentó la cautela historiográfica del `Nican Mopohua`: la Basílica de Guadalupe atribuye tradicionalmente el texto a Antonio Valeriano, pero el estudio de Andrew Laird (2016) cuestiona esa autoría y advierte que no hay evidencia firme del relato antes de su publicación en 1649. La propuesta no presenta la atribución ni la datación como certezas incontrovertidas.
+- Se añadieron 15 fichas de fuentes al inventario; el archivo actual contiene **765 registros con IDs únicos**. La propuesta está en `docs/auditoria-lecturas/PROPUESTA-EDITORIAL-virgen-de-guadalupe.md`.
+- Matriz: 9/9 filas de Guadalupe completas, 29 columnas por fila; revisión `por_revisar`, derechos `pendiente_revision_global`, integración `no_integrada`. Commit de matriz: `a476a684f6fbcc59995a6cb8cad0a8c492791fa0`.
+- Inventario de fuentes: commit `3e154b6db8c2a4ceb56d5d28d14a63e967b9eb71`; propuesta: commit `2451fa14613f9b204b7c4be02fc361ffe9cf355f`.
+- El JSON `data/virgen-de-guadalupe.json` permanece intacto. No se integró contenido en la PWA ni se ejecutaron pruebas E2E o visuales. Los derechos de la traducción bíblica, documentos pontificios, fuentes institucionales y traducción del Nican Mopohua siguen pendientes de revisión global.
+- El PR #246 continúa abierto, en Draft y sin fusionar.
+- **Avance editorial aprobado:** 65/119 novenas (54,62 %), 585/1.071 jornadas (54,62 %); faltan 54 novenas y 486 jornadas. La preparación documental de la novena 78 se informa aparte y no se suma al avance aprobado.
+- **Siguiente paso:** presentar la novena 78 para aprobación global. No iniciar la novena 79 hasta recibir aprobación expresa. La aprobación editorial no autoriza integración ni resuelve derechos.
