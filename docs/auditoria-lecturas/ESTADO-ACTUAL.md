@@ -2116,3 +2116,11 @@ El usuario aprobó globalmente las nueve jornadas de Nuestra Señora de Suyapa, 
 - Commit matriz: `9ce2438b2f5dfc24e607eb312f4187dbb5cb9c3a`; commit propuesta: `92a37213336c97146513ff3dd6ca696787d07b71`.
 - Máximos Jaccard recalculados: reflexión 0.345 (d6); pregunta 0.417 (d6); paráfrasis 0.436 (d9); intención vigente 0.455 (d8).
 - Los máximos de intención corresponden al texto vigente del JSON, que se conserva sin modificaciones. Las métricas son alertas léxicas, no dictámenes semánticos.
+
+
+### Verificación final de la propuesta Caridad del Cobre (86) — 2027-01-01
+
+- Relectura de la matriz tras los commits de ajuste: nueve filas presentes, 207/207 campos obligatorios completos; faltantes: 0. Las nueve URL directas ya están presentes.
+- Recuento recalculado en la matriz completa: 85/119 novenas y 765/1.071 jornadas aprobadas (71.43 %). La novena 86 sigue pendiente de aprobación.
+- JSON de Caridad del Cobre conserva SHA `7e4c1ca909d1daa02c049e6b00f316a8c514028d`; sin modificaciones.
+- Propuesta actual `c56e739732451a075d4d93c0f02d920f46d85782`; matriz actual `aa64daf877c01a0f95d86e4967a028900c263a99`.
