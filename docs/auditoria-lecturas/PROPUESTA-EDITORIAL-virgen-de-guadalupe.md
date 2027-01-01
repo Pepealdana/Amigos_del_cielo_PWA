@@ -35,7 +35,8 @@ Fuentes principales:
 - Andrew Laird, [Nahua Humanism and Ethnohistory: Antonio Valeriano and a Letter from the Rulers of Azcapotzalco to Philip II, 1561](https://nahuatl.historicas.unam.mx/index.php/ecn/article/download/77806/68855/228738), *Estudios de Cultura Náhuatl* 52 (2016), pp. 23–74.
 - León XIV, [Homilía en la fiesta de Nuestra Señora de Guadalupe](https://www.vatican.va/content/leo-xiv/es/homilies/2026/documents/20261212-messa-guadalupe.html), 12-12-2026.
 - Santa Sede, [Decreto sobre la celebración de la fiesta de Guadalupe en el continente americano](https://www.vatican.va/content/dam/wss/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20000628_guadalupe_sp.html), fechado 25-03-1999.
-- San Juan Pablo II, [Homilía en el Santuario de Guadalupe](https://www.vatican.va/content/john-paul-ii/es/homilies/1979/documents/hf_jp-ii_hom_19790127_messico-guadalupe.html), 27-01-1979.
+- San Juan Pablo II, [Ángelus del 13 de diciembre de 1987](https://www.vatican.va/content/john-paul-ii/es/angelus/1987/documents/hf_jp-ii_ang_19871213.html), n. 3, sobre comunión, respeto de derechos y solidaridad.
+- San Juan Pablo II, [Homilía en el 450.º aniversario de las apariciones de Guadalupe](https://www.vatican.va/content/john-paul-ii/es/homilies/1981/documents/hf_jp-ii_hom_19811212_guadalupe.html), 12-12-1981, n. 6, sobre la orientación de la piedad guadalupana hacia Cristo.
 - Santa Sede, [Directorio sobre la piedad popular y la liturgia](https://press.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20020513_vers-direttorio_sp.html), 2002.
 
 No se conocen escritos personales de María que puedan utilizarse como fuente documental de esta novena. El Nican Mopohua no se presenta como un escrito de María ni de Juan Diego: es un relato narrativo en náhuatl, con autoría discutida.
@@ -108,14 +109,14 @@ Enlaces bíblicos:
 ### Día 5 — Una casita sagrada
 **Título:** Hacer de la familia un lugar de encuentro  
 **Lectura y reflexión del día:** **Proverbios 24,3-4 — El libro del Pueblo de Dios (1990).** El pasaje relaciona la construcción de una casa con la sabiduría y la comprensión. El Nican Mopohua narra la petición de una casa de oración en el Tepeyac; esta referencia se relaciona por analogía con hogares que acogen, dialogan y cuidan, sin identificar el santuario con una vivienda doméstica.  
-**Reflexión:** Una casa se vuelve lugar de encuentro cuando sus integrantes pueden hablar con respeto, pedir perdón y cuidar a quien atraviesa una dificultad. La referencia guadalupana a una casa de oración invita a construir espacios de acogida y servicio.  
+**Reflexión:** Una casa se vuelve lugar de encuentro cuando sus integrantes pueden hablar con respeto, pedir perdón y cuidar a quien atraviesa una dificultad. La narración del Nican Mopohua sobre la petición de una casa de oración (§§26–33), la solicitud de una señal al obispo (§§74–93) y la recolección de flores (§§124–142) se utiliza como contexto devocional. Proverbios 24,3-4 aporta una analogía sapiencial sobre construir con sabiduría; no se identifica el santuario del Tepeyac con una vivienda doméstica.  
 **Para meditar:** ¿Qué conversación, gesto de reconciliación o hábito de cuidado ayudaría a que mi hogar fuera un lugar más acogedor?  
 **Intención del día:** Por las familias que necesitan reconciliación, diálogo y paz.  
 **Compromiso del día:** Propicia hoy un momento de diálogo en tu hogar: escucha sin interrumpir y acuerda un gesto concreto de reconciliación, oración o servicio compartido.
 
 ### Día 6 — Una madre para los pueblos
 **Título:** Construir unidad  
-**Lectura y reflexión del día:** **Miqueas 4,1-5 — El libro del Pueblo de Dios (1990).** El profeta presenta a pueblos que acuden a la casa del Señor para aprender sus caminos y transformar los instrumentos de guerra en instrumentos de paz. La homilía de Juan Pablo II de 1979 y el decreto de 1999 ofrecen el contexto de la presencia guadalupana en América.  
+**Lectura y reflexión del día:** **Miqueas 4,1-5 — El libro del Pueblo de Dios (1990).** El profeta presenta a pueblos que acuden a la casa del Señor para aprender sus caminos y transformar los instrumentos de guerra en instrumentos de paz. El Ángelus de san Juan Pablo II del 13-12-1987, n. 3, relaciona Guadalupe con comunión, respeto de derechos y solidaridad; el decreto de 1999 aporta el contexto litúrgico continental.  
 **Reflexión:** La devoción guadalupana ha acompañado a pueblos con historias, lenguas y culturas distintas. Construir unidad no significa borrar diferencias ni imponer una sola identidad. La paz crece cuando se reconoce la dignidad de cada comunidad y se rechaza la violencia.  
 **Para meditar:** ¿Qué prejuicio o división puedo ayudar a superar mediante la escucha y el respeto?  
 **Intención del día:** Por los pueblos de América y por quienes trabajan por la paz, la justicia y la fraternidad.  
@@ -139,11 +140,20 @@ Enlaces bíblicos:
 
 ### Día 9 — María nos conduce a Cristo
 **Título:** Vivir como discípulos  
-**Lectura y reflexión del día:** **Gálatas 4,4-7 — El libro del Pueblo de Dios (1990).** Pablo presenta al Hijo enviado por Dios, nacido de mujer, para hacernos hijos. La homilía de Juan Pablo II de 1979 y el Directorio sobre la piedad popular y la liturgia (2002) recuerdan que la devoción mariana se comprende dentro del misterio de Cristo y conduce a Él.  
+**Lectura y reflexión del día:** **Gálatas 4,4-7 — El libro del Pueblo de Dios (1990).** Pablo presenta al Hijo enviado por Dios, nacido de mujer, para hacernos hijos. La homilía de san Juan Pablo II del 12-12-1981, n. 6, y el Directorio sobre la piedad popular y la liturgia (2002) recuerdan que la devoción mariana se comprende dentro del misterio de Cristo y conduce a Él.  
 **Reflexión:** La devoción a María no termina en una emoción ni en una petición. Nos conduce a Jesús y nos invita a vivir como hijos de Dios: con confianza, fraternidad y responsabilidad. Al terminar la novena, el compromiso debe continuar en la vida familiar, comunitaria y cotidiana.  
 **Para meditar:** ¿Qué forma concreta de vivir como discípulo de Jesús quiero mantener después de estos nueve días?  
 **Intención del día:** Por todas nuestras intenciones y para que María nos ayude a permanecer cerca de Cristo.  
 **Compromiso del día:** Escribe un compromiso realista de oración, reconciliación o servicio y comienza a cumplirlo hoy, procurando sostenerlo también durante las próximas semanas.
+
+## Correcciones concretas propuestas para el JSON
+
+Las propuestas de lectura y reflexión exigen corregir cuatro textos de `days[].learning.text`. Estos cambios quedan documentados para una eventual integración posterior; el JSON permanece intacto hasta la aprobación global y una autorización de integración independiente.
+
+- **Día 3 — confianza ante el miedo:** «Confiar en Dios no significa negar el peligro ni esperar que toda dificultad desaparezca de inmediato. La oración puede ayudarnos a reconocer nuestros temores, pedir ayuda y dar con prudencia el siguiente paso posible. La fe acompaña a quien sufre; no lo culpa por sentir miedo ni reemplaza el apoyo humano que necesita».
+- **Día 4 — consuelo y acompañamiento:** «La compasión se vuelve concreta cuando escuchamos a quien sufre, buscamos la ayuda adecuada y permanecemos cerca sin invadir sus decisiones. El relato presenta a Juan Diego preocupado por la enfermedad de su tío y procurando que reciba atención espiritual. Acompañar también significa respetar los cuidados médicos y el apoyo profesional».
+- **Día 5 — casa de oración y hogar:** «El relato habla de una casa de oración en el Tepeyac y de una señal solicitada por el obispo. Podemos trasladar esta imagen a nuestros hogares y comunidades: la fe se hace visible cuando construimos espacios de acogida, diálogo, reconciliación y servicio. La sabiduría ayuda a convertir nuestras decisiones en acciones que cuidan a los demás».
+- **Día 6 — unidad de los pueblos:** «La comunión no exige uniformidad ni la desaparición de las culturas. La fe cristiana llama a respetar la dignidad de cada pueblo, reconocer los derechos de las personas y construir justicia y solidaridad. La devoción guadalupana puede impulsar ese encuentro cuando conduce a Cristo y se traduce en acciones concretas de fraternidad».
 
 ## Duplicados, documentación y derechos
 
