@@ -45,7 +45,7 @@ Caridad, servicio, compasión, camino, acompañamiento en la enfermedad, esperan
 
 ### Día 5 — Enfermedad: Acompañar en la fragilidad
 **Lectura y reflexión:** La comunidad está llamada a sostener a quienes atraviesan una prueba; acompañar no significa exigir fortaleza ni prometer curaciones.  
-**Fuente:** Gálatas 6,1–5; *El libro del Pueblo de Dios* (1990), paráfrasis original.  
+**Fuente:** Eclesiástico 7,35; *El libro del Pueblo de Dios* (1990), paráfrasis original. [Texto bíblico](https://www.vatican.va/archive/ESL0506/_PST.HTM).  
 **Para meditar:** ¿Qué necesita una persona enferma de mí: escucha, compañía o ayuda práctica?  
 **Intención:** Por enfermos crónicos, personas dependientes y sus cuidadores.  
 **Compromiso:** Ofrece una ayuda concreta a un cuidador, respetando sus indicaciones.  
