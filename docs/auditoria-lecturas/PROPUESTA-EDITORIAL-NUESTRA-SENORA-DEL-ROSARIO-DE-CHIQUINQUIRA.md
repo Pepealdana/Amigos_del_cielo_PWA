@@ -1,7 +1,7 @@
 # Propuesta editorial integral — Nuestra Señora del Rosario de Chiquinquirá (novena 83)
 
 **Fecha de auditoría:** 2027-01-01  
-**Estado:** propuesta editorial en revisión; pendiente de aprobación global del usuario.  
+**Estado:** aprobada globalmente por el usuario el 2027-01-01; derechos e integración pendientes.  
 **Repositorio:** `Pepealdana/Amigos_del_cielo_PWA`  
 **Rama:** `audit/lecturas-diarias-matriz-base`  
 **Catálogo:** `data/catalog/maria.json`, posición 6 del catálogo mariano; novena 83 del inventario general.  
@@ -356,3 +356,11 @@ Los máximos Jaccard finales, después de estos ajustes, se registran en la secc
 ## 8. Resultado cuantitativo del control transversal
 
 La matriz contiene 1.071 registros y 1.071 claves únicas. Se compararon las nueve jornadas de Chiquinquirá con las otras 1.062. Máximos Jaccard finales: reflexiones 0,184 (día 5 frente a Fátima 80 d8), preguntas 0,222 (día 5 frente a San Martín de Porres 9 d7), paráfrasis/citas 0,333 (día 4 frente a San José Gabriel del Rosario Brochero 42 d8). La intención literal vigente del día 1 coincide exactamente con Luján 82 d1 (1,000). Se conserva en matriz por fidelidad al JSON, pero se propone como alternativa específica: «Por quienes se acercan al Santuario de Chiquinquirá y por quienes, desde lejos, se unen a su oración»; esta alternativa alcanza un máximo Jaccard de 0,125 frente a San Pedro de San José de Betancur 35 d5. Las siete referencias bíblicas seleccionadas aparecen una sola vez en la matriz y no se repiten en otra novena. Los valores Jaccard son indicadores de similitud léxica, no conclusiones automáticas de duplicación semántica.
+
+
+## Aprobación global de Nuestra Señora del Rosario de Chiquinquirá (83)
+
+- El usuario aprobó expresamente las nueve jornadas el 2027-01-01.
+- Las nueve filas de la matriz quedaron en `revision_editorial=aprobada_por_usuario` en el mismo commit de actualización de la matriz.
+- Se mantienen `verificacion_documental=verificada`, `estado_derechos=cita_por_evaluar` e `integracion_app=no_integrada`.
+- El JSON `data/virgen-de-chiquinquira.json` permanece intacto (SHA `205953631f5926f723c187c35de1ce5811ec80dc`). Esta aprobación no autoriza integración, publicación ni fusión del PR #246.
