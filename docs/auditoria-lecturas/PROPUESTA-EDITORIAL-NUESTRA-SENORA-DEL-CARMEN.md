@@ -283,7 +283,7 @@ Al pie de la cruz, María permanece en el dolor y recibe una misión materna que
 
 **Para meditar**
 
-¿Qué presencia concreta puedo ofrecer hoy a alguien que atraviesa una enfermedad o un duelo?
+¿He preguntado a quien sufre qué necesita, en lugar de suponerlo o imponerle mis propias respuestas?
 
 **Intención del día**
 
@@ -390,5 +390,5 @@ Esta es una **propuesta editorial integral pendiente de aprobación del usuario*
 - Día 4: la fuente editorial se cambió a San Juan Pablo II, Ángelus del 11-10-1987, n. 2. Se conserva Juan 2,1-11 como lectura vigente del JSON; la cita editorial ya no repite la paráfrasis de Juan 2,5 detectada en la novena 44.
 - Día 8: la cita del n. 5 de la audiencia del 29-01-1992 se ajustó a un fragmento continuo y literal. Se reformularon la intención y la pregunta propuestas para evitar proximidad con San Cayetano 14 d4, Santa Cecilia 55 d7 y Santa Carmen Rendiles 43 d8.
 - Día 9: se propuso una intención propia para evitar la coincidencia literal de la intención vigente con Guadalupe 78 d9; la pregunta se reformuló frente a Santa Marta 50 d9 y San Patricio 59 d9.
-- Días 1–3 y 7: se diferenciaron preguntas e intenciones propuestas frente a las coincidencias léxicas señaladas en la matriz. Las intenciones originales de `days[].intention` se mantienen intactas en la matriz y en el JSON.
+- Días 1–3 y 7: se diferenciaron preguntas e intenciones propuestas frente a las coincidencias léxicas señaladas en la matriz; la pregunta del día 7 se afinó también frente a Santa Teresita de Lisieux 23 d8. Las intenciones originales de `days[].intention` se mantienen intactas en la matriz y en el JSON.
 - Estado: las nueve jornadas siguen en `propuesta_en_revision`; no se ha aprobado ni integrado contenido.
