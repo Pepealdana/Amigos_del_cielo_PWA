@@ -1,3 +1,17 @@
+### 2026-12-31 — Aprobación de la novena 77 y preparación de la novena 78
+
+- El usuario aprobó globalmente la propuesta editorial de la novena 77, Beato Fulton J. Sheen. La matriz confirma sus nueve jornadas (1–9) con `revision_editorial=aprobada_por_usuario`. La propuesta documental también quedó actualizada para reflejar esa aprobación.
+- Se mantienen separados los estados: 9/9 jornadas con verificación documental registrada; derechos `pendiente_revision_global`; integración PWA `no_integrada`. El JSON `data/beato-fulton-j-sheen.json` no se modificó ni se incorporaron lecturas a la aplicación.
+- Recuento global recalculado desde la matriz vigente: 1.071 registros de jornada, 119 identificadores de novena y nueve jornadas por novena. Hay 531 jornadas con aprobación editorial, agrupadas en 59 novenas completas: **59/119 (49,58 %)** y **531/1.071 jornadas (49,58 %)**. La posición 77 de Fulton Sheen en el catálogo no significa que haya 77 novenas aprobadas. Este recuento sustituye la cifra antigua de 52/119 que aparecía en la bitácora.
+- Siguiente elemento del catálogo: **78, Nuestra Señora de Guadalupe**. La propuesta integral ya existe en `PROPUESTA-EDITORIAL-virgen-de-guadalupe.md`; las nueve filas están completas y con `verificacion_documental` registrada como verificada, pero `revision_editorial=por_revisar`. Derechos `pendiente_revision_global`; integración `no_integrada`.
+- Diagnóstico de Guadalupe: se cotejaron los nueve días de `data/virgen-de-guadalupe.json` con la propuesta y la matriz. Se conservan los temas, títulos e intenciones del JSON, incluido el día 5 («Una casita sagrada»); el aprendizaje, la reflexión y la pregunta se ajustan para que correspondan al relato de la casa de oración, sin confundir el santuario con una vivienda doméstica. El JSON permanece intacto.
+- La propuesta de Guadalupe utiliza nueve referencias bíblicas distintas de `El libro del Pueblo de Dios` (traducción argentina, 1990), acompañadas de paráfrasis editoriales originales. Se documenta el contexto del `Nican Mopohua` y se distingue la tradición devocional de las afirmaciones históricas discutidas. Los derechos de la traducción bíblica y de las fuentes de contexto siguen pendientes; no se presume autorización de reproducción.
+- No se han integrado las lecturas de Guadalupe en el JSON ni se han ejecutado pruebas E2E o revisión visual, porque la propuesta todavía no está aprobada ni integrada.
+- Estado GitHub al registrar esta entrada: PR #246 abierto como Draft hacia `main`, rama `audit/lecturas-diarias-matriz-base`. No se fusionó.
+- **Próximo paso:** presentar la propuesta integral de la novena 78 para aprobación global. No iniciar la novena 79 hasta recibir aprobación expresa.
+
+---
+
 ### 2026-12-31 — Aprobación del bloque 8 y preparación integral del bloque 9 (novenas 56–58)
 
 - El usuario aprobó el bloque 8 (San Luis Gonzaga, Santa Lucía de Siracusa y Santa Cecilia). Se registró `revision_editorial=aprobada` en sus 27 jornadas. Se mantienen derechos `cita_por_evaluar` e integración `no_integrada`; no se declaró cierre legal ni técnico.
