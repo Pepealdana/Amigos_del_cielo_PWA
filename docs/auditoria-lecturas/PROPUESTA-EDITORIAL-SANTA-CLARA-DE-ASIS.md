@@ -43,7 +43,7 @@ Escuchar la llamada, elegir lo esencial, vivir en comunidad, contemplar a Cristo
 **Compromiso:** Dedica diez minutos a leer y meditar un pasaje del Evangelio.  
 **Oración:** Santa Clara, enséñanos a mirar a Cristo con atención y amor. Amén.
 
-### Día 5 — María: Aprender de su disponibilidad
+### Día 5 — María: Aprender de la disponibilidad de la Virgen
 **Lectura y reflexión:** Clara presenta a María como modelo de acogida de Cristo y de disponibilidad a la acción de Dios; la devoción mariana conduce al seguimiento de Jesús.  
 **Fuente:** Santa Clara, *Tercera carta a Inés de Praga*, 18–19; Juan Pablo II, Mensaje (2003), n. 3. Paráfrasis original.  
 **Para meditar:** ¿Qué respuesta de María puede orientar una decisión que debo tomar?  
