@@ -1458,3 +1458,21 @@ Esta sección **sustituye el diagnóstico preliminar anterior** del bloque 13. S
 - Orden maestro verificado en `data/catalog/beatos.json`: la novena 77 es **Beato Fulton J. Sheen**, archivo `data/beato-fulton-j-sheen.json`. Su JSON fue leído para iniciar diagnóstico; no se modificó.
 - El PR #246 permanece abierto, en Draft y sin fusionar. No se integró contenido ni se ejecutaron pruebas E2E/visuales.
 - Siguiente paso: diagnóstico integral de la novena 77, cotejo de los nueve temas e intenciones con el JSON y revisión de fuentes primarias/auténticas de Fulton J. Sheen, con prioridad de materiales de bajo riesgo jurídico.
+
+
+### 2026-12-31 — Novena 77: Beato Fulton J. Sheen — diagnóstico y propuesta documentada
+
+- Se verificó en el catálogo de beatos la posición 77 y se cotejaron los nueve temas, títulos, intenciones y textos biográficos con `data/beato-fulton-j-sheen.json`. El JSON permanece intacto.
+- Diagnóstico: se encontraron desalineaciones entre tema, aprendizaje, intención y biografía en los días 2, 5, 6 y 8. La propuesta corrige la coherencia editorial: el día 2 integra vocación y conversión; el día 5 trata la comunicación responsable; el día 6 incorpora la Hora Santa y la Eucaristía en lugar de la biografía televisiva; el día 8 ajusta la intención a comunicación y diálogo respetuoso.
+- Se priorizaron escritos auténticos de Sheen: *The Divine Romance* (alocuciones e introducción), *Treasure in Clay*, *God and Intelligence in Modern Philosophy*, *Calvary and the Mass* (solo el prólogo) y *The Mystical Body of Christ*. Se identificó una colección universitaria con cerca de 40 transcripciones de The Catholic Hour (1930–1956), y se cotejaron la homilía oficial de beatificación y perfiles biográficos oficiales.
+- Se seleccionaron nueve referencias distintas de `El libro del Pueblo de Dios` (1990): Sabiduría 7,7-14; Jeremías 1,4-10; Eclesiástico 39,1-8; Mateo 20,25-28; Hechos 1,6-8; Lucas 22,14-20; Colosenses 1,15-20; Santiago 3,1-18; Filipenses 3,12-16. No se detectaron coincidencias exactas con referencias ya registradas en las filas consultables de la matriz.
+- Se registraron 22 nuevas fichas de fuentes en `fuentes.json`, que pasa a 735 entradas. Commit de fuentes: `ab3013fba69ef60dc54416dc9b83384f97f34d42`.
+- Matriz: 9/9 filas completas, 29 campos por fila, revisión `por_revisar`, derechos `pendiente_revision_global` e integración `no_integrada`. Commit: `47bf131fb29d8ef5c0209972ca8955647a425ac7`.
+- Propuesta completa: `docs/auditoria-lecturas/PROPUESTA-EDITORIAL-beato-fulton-j-sheen.md`. Commit: `b3c1a8f841ff19ce9684c11b97b3f3feef6b23a0`.
+- Se excluyó como fuente devocional el folleto *What Can I Do?* (1942), por su contexto de controversia política y confesional de época, que exigiría una contextualización adicional.
+- La obra *Calvary and the Mass* se utiliza solo en el prólogo para la reflexión eucarística; se excluyeron secciones con formulaciones históricas sobre salud mental que podrían confundirse con consejo médico.
+- Los derechos de las obras de Sheen, transcripciones y traducción bíblica siguen `pendiente_revision_global`. No se presume dominio público ni licencia de reproducción.
+- Estado de Fulton Sheen: 9/9 jornadas documentadas, 0/9 aprobadas por el usuario y 0/9 integradas. No se modificó el JSON ni se ejecutaron pruebas de integración o visuales.
+- Avance editorial aprobado se mantiene en **585/1.071 jornadas (54,62 %)** y **65/119 novenas completas (54,62 %)**. La preparación de Fulton Sheen se informa por separado.
+- El PR #246 continúa abierto, en Draft y sin fusionar.
+- **Siguiente paso:** presentar la propuesta para aprobación global. No iniciar la novena 78 hasta recibir aprobación expresa.
