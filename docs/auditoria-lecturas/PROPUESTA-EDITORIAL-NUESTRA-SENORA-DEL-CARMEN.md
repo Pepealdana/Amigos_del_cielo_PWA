@@ -10,33 +10,37 @@
 
 El hilo conductor propuesto es: **buscar a Dios en la oración → escuchar su Palabra → responder libremente → dejarse conducir a Cristo → caminar con prudencia → vivir el escapulario como compromiso → acompañar el sufrimiento → construir comunión → perseverar en Cristo**.
 
-Se cotejaron las nueve jornadas del JSON vigente y sus nueve filas de matriz. El JSON contiene nueve intenciones en una lista ordenada por jornada, pero varias no corresponden semánticamente al tema de ese día: la intención por conductores aparece en el día 2 aunque los caminos son el tema del día 5; la intención por enfermos aparece en el día 4 aunque el acompañamiento al sufrimiento es el tema del día 7; la intención vocacional aparece en el día 7 aunque el discernimiento vocacional corresponde al día 3. La matriz conserva en `intencion_dia` el texto vigente del JSON y registra por separado, en `observaciones`, la intención propuesta. No se modifica el JSON.
+Se cotejaron las nueve jornadas del JSON vigente y sus nueve filas de matriz. Se detectó que el JSON contiene dos estructuras distintas que no deben confundirse: el arreglo raíz `intentions[]`, que alimenta la sección general «Intenciones» de la novena, y `days[].intention`, que se muestra como intención propia de cada jornada en la lectura diaria. Las intenciones generales no son una lista diaria asignada por posición. La matriz se corrigió para que `intencion_dia` registre el valor de `days[n].intention`; el texto del arreglo raíz se conserva en `observaciones` como dato independiente. Esta corrección es documental: no modifica ningún JSON.
 
-- **Día 1:** 1 Reyes 18,36-39 se relaciona con Elías en el Monte Carmelo, pero el aprendizaje actual deriva hacia el silencio contemplativo sin explicar el vínculo. Se centra la lectura editorial en oración y contemplación. La lectura bíblica 1 Reyes 18,36-39 se conserva: el episodio transcurre en el monte Carmelo y presenta la oración de Elías. Se cotejó en El libro del Pueblo de Dios (traducción argentina, 1990). No se sustituye por 1 Reyes 19, que corresponde al Horeb.
-- **Día 2:** Lucas 2,19 es pertinente a María como mujer que escucha y medita; el aprendizaje actual se desvía hacia la construcción comunitaria.
+Las intenciones diarias vigentes ya mantienen una relación general con sus respectivos temas. Las propuestas que siguen son ajustes editoriales de precisión y coherencia, no una reubicación de la lista general. El análisis de cada día se desarrolla a continuación:
+
+- **Día 1:** 1 Reyes 18,36-39 se relaciona con Elías en el Monte Carmelo, pero el aprendizaje actual deriva hacia el silencio contemplativo sin explicar el vínculo. Se centra la lectura editorial en oración y contemplación. La lectura bíblica 1 Reyes 18,36-39 se conserva: el episodio transcurre en el monte Carmelo y presenta la oración de Elías. Se cotejó en *El libro del Pueblo de Dios* (traducción argentina, 1990). No se sustituye por 1 Reyes 19, que corresponde al Horeb.
+- **Día 2:** Lucas 2,19 es pertinente a María como mujer que escucha y medita; se refuerza el vínculo entre escucha, memoria y discernimiento.
 - **Día 3:** Lucas 1,38 es pertinente. Se conserva la respuesta de María, destacando libertad, discernimiento y disponibilidad.
 - **Día 4:** Juan 2,1-11 es pertinente. Se refuerza que María dirige a los servidores hacia Jesús y que la devoción mariana no sustituye la centralidad de Cristo.
-- **Día 5:** la intención por conductores, transportadores, viajeros, marineros y pescadores corresponde a esta jornada, no al día 2. Se usa una fuente de la Conferencia Episcopal de Colombia que documenta celebraciones en carreteras, mares y ríos. No se promete inmunidad ante accidentes: la oración debe ir unida a prudencia y responsabilidad.
-- **Día 6:** el contenido sobre viajes se desplaza al día 5. Esta jornada explica el escapulario como signo de pertenencia, oración y compromiso cristiano, nunca como amuleto ni garantía automática.
-- **Día 7:** la intención por enfermos y acompañantes corresponde a esta jornada; el aprendizaje se centra en presencia, escucha y compasión.
-- **Día 8:** se reemplaza el retorno al escapulario por oración comunitaria, comunión y servicio.
+- **Día 5:** la intención diaria por conductores, transportadores, viajeros, marineros y pescadores corresponde a esta jornada. Se usa una fuente de la Conferencia Episcopal de Colombia que documenta celebraciones en carreteras, mares y ríos. No se promete inmunidad ante accidentes: la oración debe ir unida a prudencia y responsabilidad.
+- **Día 6:** el contenido sobre el escapulario se mantiene aquí y se explica como signo de pertenencia, oración y compromiso cristiano, nunca como amuleto ni garantía automática.
+- **Día 7:** la intención diaria por enfermos y personas que sufren corresponde a esta jornada; el aprendizaje se centra en presencia, escucha y compasión.
+- **Día 8:** se desarrolla la oración comunitaria, la comunión y el servicio.
 - **Día 9:** el cierre se centra en Cristo desde la Regla del Carmen, sin repetir el día 1 ni reutilizar Hebreos 12,1-3, ya presente en otra novena.
 
-## 2. Cotejo de intenciones: JSON vigente frente a propuesta
+## 2. Cotejo de intenciones diarias: JSON vigente frente a propuesta
 
-| Día | Intención vigente en el JSON | Intención propuesta |
+La columna «Intención diaria vigente» transcribe `days[].intention`, que es el campo presentado en cada jornada. El arreglo raíz `intentions[]` se presenta por separado en la sección general «Intenciones» y no se asigna a los días por índice. La matriz conserva ambos datos sin confundirlos.
+
+| Día | Intención diaria vigente (`days[].intention`) | Intención diaria propuesta |
 |---:|---|---|
-| 1 | Por nuestras familias, para que vivan unidas en la fe, el respeto y el amor. | Por quienes buscan a Dios y necesitan recuperar la esperanza y una vida de oración. |
-| 2 | Por conductores, transportadores y viajeros, para que recorran sus caminos con prudencia y regresen con bien a sus hogares. | Por quienes necesitan discernir decisiones, aprender a escuchar antes de actuar y acompañar con prudencia a sus familias. |
-| 3 | Por marineros, pescadores, navegantes y comunidades que viven del mar y de los ríos. | Por quienes buscan discernir su vocación, su trabajo, su vida familiar o una forma concreta de servicio. |
-| 4 | Por los enfermos y por quienes los acompañan. | Por nuestras familias y por quienes desean renovar su vida cristiana, para que encuentren en Jesús su guía. |
-| 5 | Por quienes atraviesan peligros, miedo, soledad o incertidumbre. | Por conductores, transportadores, viajeros, marineros, pescadores y quienes atraviesan peligros o incertidumbre, para que cuiden responsablemente la vida. |
-| 6 | Por los carmelitas y por quienes viven una vocación de oración y servicio. | Por los carmelitas y por quienes viven una vocación de oración, fraternidad y servicio. |
-| 7 | Por quienes buscan discernir su vocación y el camino que Dios les propone. | Por los enfermos, las personas en duelo y quienes acompañan a alguien que atraviesa un sufrimiento prolongado. |
-| 8 | Por quienes necesitan recuperar la esperanza y acercarse nuevamente a Dios. | Por nuestras comunidades, para que crezcan en unidad, oración, esperanza y servicio, y para que nadie quede aislado. |
-| 9 | Por nuestras intenciones personales y para que aprendamos a vivir como discípulos de Cristo siguiendo el ejemplo de María. | Por las intenciones personales de quienes concluyen esta novena y para que la devoción a María conduzca a una vida más unida a Cristo. |
+| 1 | Por quienes necesitan recuperar una vida de oración y por quienes buscan a Dios. | Por quienes buscan a Dios y necesitan recuperar la esperanza y una vida de oración. |
+| 2 | Por quienes necesitan discernir decisiones y aprender a escuchar antes de actuar. | Por quienes necesitan discernir decisiones, aprender a escuchar antes de actuar y acompañar con prudencia a sus familias. |
+| 3 | Por quienes buscan discernir su vocación, trabajo, familia o servicio. | Por quienes buscan discernir su vocación, su trabajo, su vida familiar o una forma concreta de servicio. |
+| 4 | Por quienes desean renovar su vida cristiana y por nuestras familias. | Por nuestras familias y por quienes desean renovar su vida cristiana, para que encuentren en Jesús su guía. |
+| 5 | Por conductores, transportadores, viajeros, marineros, pescadores y todos quienes trabajan en caminos y ríos. | Por conductores, transportadores, viajeros, marineros, pescadores y quienes atraviesan peligros o incertidumbre, para que cuiden responsablemente la vida. |
+| 6 | Por todos los devotos del Carmen, para que vivan su fe con coherencia y caridad. | Por los carmelitas y por quienes viven una vocación de oración, fraternidad y servicio. |
+| 7 | Por enfermos, personas en duelo y quienes atraviesan sufrimientos prolongados. | Por los enfermos, las personas en duelo y quienes acompañan a alguien que atraviesa un sufrimiento prolongado. |
+| 8 | Por nuestras parroquias, comunidades, familias y grupos de servicio. | Por nuestras comunidades, para que crezcan en unidad, oración, esperanza y servicio, y para que nadie quede aislado. |
+| 9 | Por todas nuestras intenciones y para que María nos ayude a permanecer cerca de Cristo. | Por las intenciones personales de quienes concluyen esta novena y para que la devoción a María conduzca a una vida más unida a Cristo. |
 
-La propuesta conserva los temas y títulos originales. Las intenciones vigentes quedan registradas literalmente en la columna `intencion_dia` de la matriz; las nuevas intenciones son propuestas y se guardan en la propuesta editorial y en las observaciones de cada fila. La jornada 5 reúne los motivos de conductores/viajeros, marineros/pescadores y personas en peligro; la jornada 6 conserva a la familia carmelitana; la jornada 7 recibe la intención por enfermos; la jornada 3 recibe la intención vocacional. Las jornadas 2 y 8 reciben intenciones nuevas para alinearse con su tema.
+La propuesta mantiene la distinción entre las intenciones generales de `intentions[]` y las intenciones diarias de `days[].intention`. No se propone reordenar ni sustituir el arreglo raíz como si fuera una lista de intenciones diarias. Los cambios de la tabla son propuestas editoriales para los nueve días; no se han integrado en el JSON.
 
 ## 3. Criterio histórico, carmelitano y doctrinal
 
@@ -365,7 +369,7 @@ Los documentos pontificios contemporáneos, la publicación de la CEC, la traduc
 
 ## 8. Cambios propuestos frente al JSON actual
 
-- Reorganizar las intenciones para que correspondan a los temas diarios.
+- Afinar las intenciones de `days[].intention` para reforzar su vínculo con los temas diarios; conservar `intentions[]` como lista general independiente y no tratarla como una secuencia diaria.
 - Reescribir los aprendizajes de los días 2, 5, 6, 7 y 8 por desalineación temática.
 - Ajustar reflexiones y preguntas para evitar generalidades y solapamientos.
 - Mantener el escapulario en el día 6 y los caminos en el día 5.
