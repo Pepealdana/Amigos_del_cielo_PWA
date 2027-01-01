@@ -1,3 +1,43 @@
+# Actualización operativa — 2027-01-01 — Novena 79 Nuestra Señora del Carmen
+
+## Verificación de continuidad en GitHub
+
+- Rama: `audit/lecturas-diarias-matriz-base`.
+- Último commit antes de esta sesión: `8ba0df96e049ca33057276c1b9a51aa47240653f` — «docs: registrar aprobación global y punto de continuidad del proyecto».
+- Matriz antes de la auditoría: SHA `f92b7ccb9b9e7fa9511a67e50a6144e3cc8f9ecd`.
+- Matriz después de documentar la propuesta: SHA `f7054cb7dcc8273cd519e4533620ede584edb1e2`.
+- Registro de fuentes antes de esta actualización: SHA `008dc4d5f3cf43a52693a2753d2c65899251cf38`.
+- Commit de creación de propuesta: `4121b5dd6020cb8b50cf1c31d43ca25cd6c14c41`.
+- Commit de actualización de matriz: `31243251cda303fd99f9bd4659853b6d70e524da`.
+- PR #246: abierto como Draft; no se fusionó ni se cambió su estado. No había revisiones ni hilos de revisión registrados en la consulta.
+
+## Avance editorial recalculado desde la matriz
+
+- 1.071 registros, 119 novenas, 29 columnas, 1.071 claves únicas y cero filas malformadas en la matriz previa.
+- 78/119 novenas completamente aprobadas = 702/1.071 jornadas = 65,55 %.
+- Pendientes: 41 novenas y 369 jornadas.
+- Novena 79: 0/9 aprobadas; 9/9 filas documentadas como propuesta en revisión. No sumar al avance aprobado.
+- Orden confirmado: 68 santos + 9 beatos + Guadalupe (primera advocación) + Carmen (segunda advocación) = posición 79.
+- Las nueve intenciones del JSON actual no están alineadas con los temas diarios. Las intenciones nuevas son propuestas, no datos ya integrados en la aplicación.
+
+## Auditoría integral de Nuestra Señora del Carmen
+
+- Se leyó el JSON vigente y se detectó el desajuste entre la lista independiente de intenciones y los temas de las jornadas.
+- Se diseñó la progresión de nueve jornadas y se documentaron nuevas intenciones, reflexiones, preguntas y compromisos.
+- Fuentes asignadas: Benedicto XVI (2006), Lucas 2,19, Lucas 1,38, Juan 2,5, Conferencia Episcopal de Colombia (2026), Juan Pablo II (2001, n. 5), Juan Pablo II (1997, n. 3), Juan Pablo II (1992, n. 5) y Regla del Carmen (cap. 2).
+- Las paráfrasis bíblicas se cotejaron en *El libro del Pueblo de Dios* (traducción argentina, 1990). Se evitó repetir Hechos 1,14, Gálatas 3,27 y Hebreos 12,1-3; Salmo 121,1-8 queda descartado como cita principal por antecedente de repetición.
+- La comparación léxica automática frente a las demás jornadas arrojó una similitud máxima de 0,2195; no se detectó un solapamiento que obligue a descartar la propuesta. La revisión semántica humana sigue pendiente.
+- Se creó `docs/auditoria-lecturas/PROPUESTA-EDITORIAL-NUESTRA-SENORA-DEL-CARMEN.md` y se completaron las nueve filas de la matriz. Se añadieron seis fuentes al registro; las tres fuentes bíblicas ya existentes se reutilizan sin duplicar fichas.
+- Las nueve jornadas: `verificacion_documental=verificada`, `revision_editorial=propuesta_en_revision`, `estado_derechos=cita_por_evaluar`, `integracion_app=no_integrada`.
+- No se modificó ningún archivo JSON. No se fusionó el PR #246. La propuesta queda pendiente de aprobación global del usuario.
+
+## Siguiente paso exacto
+
+Esperar la decisión global del usuario sobre las nueve jornadas de Nuestra Señora del Carmen. No iniciar la novena 80 ni cambiar el JSON hasta recibir aprobación y autorización expresa. La revisión jurídica transversal continúa pendiente antes de cualquier integración o fusión.
+
+
+---
+
 # Estado operativo vigente — 2027-01-01
 
 ## Último cierre confirmado
