@@ -840,3 +840,19 @@ El universo acordado se mantiene: 121 novenas totales, dos excepciones no editab
 PR #243 continúa abierto y en borrador; no fusionar sin autorización expresa. No se modificaron JSON, servicios ni `main`.
 
 Identificadores del corte Santiago: CSV SHA `9dcac47d0963d75d7fe25b709137895759d04a8e`; commit de preparación del CSV `269edfcdc44cae2992223c2a54ab4aab605184fe`; ficha JSON sin cambios SHA `1b7b6335225204957cd9232ba9adf80254722c82`; catálogo sin cambios SHA `3479f70ed8689a23f594a29cd0ae7cd0471b5694`.
+
+
+
+### Bloque 65–67 — San Jerónimo, San John Henry Newman y San Juan María Vianney (31-12-2026)
+
+- Se completaron 9/9 propuestas para cada novena: 27 jornadas en total.
+- Orden de trabajo conservado según indicación del catálogo maestro: 65 San Jerónimo; 66 San John Henry Newman; 67 San Juan María Vianney.
+- Se completaron preguntas para meditar, intenciones, compromisos y oraciones editoriales diferenciadas. Se propusieron 27 referencias bíblicas distintas, sin duplicados internos.
+- El barrido literal de referencias contra el CSV previo no encontró coincidencias exactas. No equivale a un cotejo semántico exhaustivo.
+- Las referencias se proponen para cotejo en Biblia Latinoamericana o Libro del Pueblo de Dios. No se copiaron transcripciones bíblicas: la edición concreta, literalidad y derechos siguen pendientes. Por ello, las 27 filas están en PROPUESTA_PREPARADA, no aprobadas para publicación.
+- Se mantienen como fuentes eclesiales principales *Scripturae Sacrae affectus* (Jerónimo), los documentos de la Santa Sede sobre Newman y la audiencia de Benedicto XVI sobre el Cura de Ars.
+- No se modificaron JSON, servicios, catálogo de la aplicación ni main. El trabajo queda limitado a CSV, matriz y seguimiento documental.
+
+**Conciliación de avance:** la nota anterior del seguimiento indicaba 62/119 propuestas preparadas, pero el CSV disponible en la rama no respalda ese total: al contar registros con estado PROPUESTA_PREPARADA aparecen 249 jornadas distribuidas en 41 novenas; solo 20 novenas tienen sus nueve filas completas y 21 conservan filas parciales. Tras este bloque, las tres novenas 65–67 quedan completas en el CSV. No se debe presentar 65/119 como cifra verificada hasta reconciliar las restantes notas históricas con las filas efectivas del CSV. La cifra histórica de 62/119 queda en observación, no se borra ni se da por válida.
+
+**Estado del bloque 65–67:** propuestas editoriales completas y listas para revisión/aprobación humana; no son todavía contenido publicable. El PR #243 permanece abierto y en Draft. No fusionar sin autorización expresa.
