@@ -272,7 +272,7 @@ Evangelizar no es imponer una creencia ni ganar discusiones. Es dar testimonio d
 
 **Para meditar**
 
-¿Qué gesto concreto puede ayudar a alguien de mi comunidad a acercarse al Evangelio sin sentirse presionado?
+¿Qué conversación respetuosa puedo iniciar para compartir la esperanza que nace de mi fe?
 
 **Intención del día**
 
