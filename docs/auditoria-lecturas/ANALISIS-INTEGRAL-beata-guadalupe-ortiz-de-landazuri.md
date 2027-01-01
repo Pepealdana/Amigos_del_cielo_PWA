@@ -44,14 +44,14 @@ Se seleccionaron nueve referencias de *El libro del Pueblo de Dios*, traducción
 1. Proverbios 16,3
 2. Santiago 1,5
 3. 2 Timoteo 2,15
-4. 2 Timoteo 2,2
+4. Tito 2,7-8
 5. Filipenses 2,14-16
 6. 1 Tesalonicenses 5,16-18
 7. 2 Tesalonicenses 3,7-13
 8. 1 Timoteo 6,17-19
 9. Hebreos 10,23-25
 
-Las jornadas 3 y 4 usan referencias distintas del mismo capítulo de 2 Timoteo; no son citas repetidas. Se realizó búsqueda literal de referencias y formulaciones en la matriz disponible. Este control no equivale a una revisión semántica exhaustiva de las 1.071 jornadas, que permanece abierta.
+Las nueve referencias son distintas entre sí y no se repite ninguna referencia exacta del resto de la matriz consultada. Se realizó búsqueda literal de referencias y formulaciones en la matriz disponible. Este control no equivale a una revisión semántica exhaustiva de las 1.071 jornadas, que permanece abierta.
 
 ## Decisiones editoriales
 
