@@ -39,7 +39,7 @@ Las cinco nuevas referencias tienen localizadores directos en *El libro del Pueb
 - Efesios 4: `https://www.vatican.va/archive/ESL0506/_PZ2.HTM`
 - Lucas 10: `https://press.vatican.va/archive/ESL0506/_PVS.HTM`
 
-Se actualizaron las filas de la matriz maestra y, cuando existe, la propuesta editorial correspondiente. Las lecturas se describen como paráfrasis originales, no como citas textuales.
+Se actualizaron las filas de la matriz maestra, el consolidado y las propuestas editoriales disponibles (San Chárbel, San Roque y Michael McGivney). La corrección de Santa Marta quedó asentada en la matriz; no se encontró una propuesta independiente con ese nombre en el directorio consultado. Las lecturas se describen como paráfrasis originales, no como citas textuales.
 
 **Resultado del nuevo control exacto:** cero referencias bíblicas repetidas entre novenas en las 1.071 jornadas, según la extracción de referencias explícitas del campo `obra`. Esto no equivale a una revisión semántica completa de todas las paráfrasis.
 
