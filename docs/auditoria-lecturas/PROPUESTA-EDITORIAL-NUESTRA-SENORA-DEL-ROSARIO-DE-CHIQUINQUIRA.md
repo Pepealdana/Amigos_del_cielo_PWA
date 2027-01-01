@@ -81,9 +81,13 @@ La historia de Chiquinquirá está vinculada a generaciones que han expresado su
 
 ¿Qué situación concreta necesito presentar a Dios y seguir afrontando con fe?
 
-**Intención del día**
+**Intención del día vigente en el JSON**
 
 Por quienes atraviesan una crisis de fe o necesitan recuperar la esperanza.
+
+**Alternativa editorial recomendada (no integrada al JSON)**
+
+Por quienes en Colombia buscan fortalecer su fe y por quienes acompañan a otros en sus dudas. Se propone para evitar repetir literalmente la intención de Nuestra Señora de Luján (82), día 1. La matriz conserva el texto vigente del JSON hasta que el usuario autorice el cambio.
 
 **Compromiso del día**
 
@@ -147,12 +151,12 @@ Visita, llama o escribe a una persona que esté pasando por una dificultad y ofr
 
 **Lectura y reflexión del día**
 
-Paráfrasis editorial original de 1 Corintios 12,4-11: los dones y servicios son diversos, pero proceden del mismo Espíritu y se conceden para el bien común; la diversidad no debe convertirse en rivalidad.
+Paráfrasis editorial original de Filipenses 2,1-4: Pablo exhorta a la comunidad a permanecer unida en el amor, evitar la rivalidad y mirar también por los intereses de los demás, con humildad.
 
 *Procedencia:* Primera carta de san Pablo a los Corintios, enseñanza sobre los dones espirituales.  
-*Localizador:* 1 Corintios 12,4-11.  
+*Localizador:* Filipenses 2,1-4.  
 *Edición:* *El libro del Pueblo de Dios*, traducción argentina, 1990.  
-*Fuente:* https://www.vatican.va/archive/ESL0506/_PYB.HTM
+*Fuente:* https://www.vatican.va/archive/ESL0506/_PZ6.HTM
 
 **Reflexión original**
 
@@ -268,7 +272,7 @@ Evangelizar no es imponer una creencia ni ganar discusiones. Es dar testimonio d
 
 **Para meditar**
 
-¿De qué manera puedo dar testimonio de mi fe con respeto hacia quien piensa distinto?
+¿Qué gesto concreto puede ayudar a alguien de mi comunidad a acercarse al Evangelio sin sentirse presionado?
 
 **Intención del día**
 
@@ -341,3 +345,8 @@ La selección reemplaza las referencias actuales del JSON que ya aparecen en otr
 Esta propuesta integral de nueve jornadas queda **pendiente de aprobación global del usuario**. La aprobación editorial se registrará únicamente tras recibir su aceptación expresa. Los derechos, la integración y la validación técnica se mantienen como estados independientes.
 
 No modificar JSON, no integrar contenido en la PWA y no fusionar PR #246.
+
+
+## 7. Control de similitud transversal y ajustes
+
+El control se ejecutó sobre las nueve jornadas de Chiquinquirá frente a las otras 1.062 filas de la matriz. Se corrigieron las siguientes coincidencias: intención del día 1 (idéntica a Luján 82 d1; se propone alternativa específica sin cambiar el JSON), pregunta del día 5 (proximidad con Luján 82 d8), paráfrasis del día 6 (proximidad con Santa Teresa de Jesús de los Andes 40 d5), paráfrasis del día 4 (proximidad con Santa Cecilia 55 d1; se sustituyó la referencia por Filipenses 2,1-4) y pregunta del día 8 (proximidad con San Antonio de Padua 2 d5). Los resultados cuantitativos finales se incorporarán tras repetir el cálculo sobre la matriz ya actualizada. Los indicadores léxicos sirven como alertas y no sustituyen el juicio semántico.
