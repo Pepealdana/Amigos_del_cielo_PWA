@@ -1,3 +1,13 @@
+# Corrección final de localizador en propuesta — 2027-01-01
+
+Se actualizó también la URL del Mensaje de san Juan Pablo II en la propuesta editorial para que coincida con la página canónica de la Santa Sede. No cambian el fragmento, el localizador (n. 5), la valoración documental ni el estado jurídico.
+
+- Commit de propuesta corregida: `639710dd65dc8a69540a26527fbcb09b19e70666`.
+- URL canónica confirmada: https://www.vatican.va/content/john-paul-ii/es/messages/pont_messages/2001/documents/hf_jp-ii_mes_20010326_ordine-carmelo.html
+
+
+---
+
 # Corrección de fuente — 2027-01-01
 
 Durante la comprobación final de las fuentes se confirmó la URL canónica del Mensaje de san Juan Pablo II a la Orden del Carmen (26-03-2001). Se sustituyó la ruta provisional por la URL oficial bajo `/messages/pont_messages/2001/` en la jornada 6 de la matriz y en la ficha correspondiente de `fuentes.json`. El texto citado y su localizador (n. 5) se cotejaron con el documento oficial. El resto de la propuesta y los estados no cambian.
