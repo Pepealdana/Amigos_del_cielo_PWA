@@ -3,7 +3,8 @@
 **Novena n.º 68 del catálogo maestro.**  
 **Archivo cotejado:** `data/san-nicolas-de-tolentino.json`  
 **SHA del JSON vigente:** `e3db687a1709e88e40471351e49e917c4464031e`  
-**Estado:** propuesta completa pendiente de aprobación global. No integrada.  
+**Estado:** aprobada globalmente por el usuario el 2027-01-01.
+**Aprobación global:** aprobada por el usuario el 2027-01-01. Las nueve filas de la matriz están en `aprobada_por_usuario`; `integracion_app=no_integrada`. Los derechos siguen pendientes de revisión jurídica transversal.
 **Fecha de cotejo:** 2026-12-31.
 
 ## Hilo conductor
