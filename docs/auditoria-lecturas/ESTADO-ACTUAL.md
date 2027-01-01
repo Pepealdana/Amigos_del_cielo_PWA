@@ -1624,4 +1624,7 @@ Esta sección **sustituye el diagnóstico preliminar anterior** del bloque 13. S
 - En la revisión de continuidad se detectaron 18 valores literales `[object Object]` en el campo `intencion_dia` de las nueve jornadas de San Roque (57) y las nueve de San Pancracio (58). Se restituyeron desde el campo `intention.text` de los JSON vigentes, sin modificar esos JSON.
 - Se preservó el contenido original de la matriz y se aplicó una corrección puntual de los 18 campos; no se cambiaron los estados editoriales ni se declaró aprobada ninguna de las dos novenas.
 - Commit de matriz: `11d3a8d08d9ec0ce68ee02a6bc53887172efadc7`. La integración permanece `no_integrada`; la aprobación editorial queda pendiente para la revisión consolidada del bloque.
+
+- En una comprobación posterior se detectaron otros nueve `[object Object]` en las intenciones de Santa Bárbara (56). Se restituyeron desde `data/santa-barbara.json`; el contenido del JSON no se modificó. Commit adicional de matriz: `e7761d3c281e2ef3ca5b7b1de0c565ad538aa923`. La búsqueda literal posterior no encontró más marcadores `[object Object]` en la matriz.
+
 - Continúa la auditoría integral de las novenas pendientes 47–49, 56–58 y 68–71. Esta corrección aislada no cierra las novenas 57 ni 58.
