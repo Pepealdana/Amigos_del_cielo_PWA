@@ -1,12 +1,17 @@
 # Auditoría de lecturas y reflexiones diarias
 
-## Estado operativo verificado — 2027-01-01
+## Estado de GitHub verificado — 2027-01-02
 
-- Avance editorial aprobado: **91/119 novenas; 819/1.071 jornadas (76.47 %)**.
-- Santa María la Antigua (92): propuesta integral documentada; 9/9 jornadas verificadas y en `propuesta_en_revision`; derechos `cita_por_evaluar`, integración `no_integrada`.
-- Quedan **28 novenas y 252 jornadas** sin aprobación.
-- Propuesta: `PROPUESTA-EDITORIAL-SANTA-MARIA-LA-ANTIGUA.md`.
-- No se han modificado JSON de aplicación ni `fuentes.json`. PR #246 permanece abierto como Draft y sin fusionar.
+- Repositorio: `Pepealdana/Amigos_del_cielo_PWA`.
+- Rama: `audit/lecturas-diarias-matriz-base`.
+- Último commit verificado: `a81a86318424fd9eb19e6dcd8ee0d5996791057d` (al momento de esta actualización).
+- Matriz maestra: 1.071 registros, 29 columnas, 1.071 claves únicas, 119 novenas y nueve jornadas por novena.
+- **Avance editorial aprobado: 92/119 novenas; 828/1.071 jornadas (77,31 %).**
+- Pendientes de aprobación: 27 novenas y 243 jornadas.
+- Santa María la Antigua (92): aprobada globalmente por el usuario en sus nueve jornadas.
+- Nuestra Señora Reina de la Paz (93): propuesta documental completa, 9/9 jornadas verificadas, pendiente de aprobación global.
+- Siguiente novena: Nuestra Señora de los Ángeles (94), `nuestra-senora-de-los-angeles`.
+- PR #246: abierto como Draft, no fusionado.
 
 ## Propósito
 Esta carpeta es el registro editorial y documental permanente de las lecturas que acompañarán las jornadas de oración de **Amigos del Cielo**. La matriz no es un documento accesorio: constituye la base de trazabilidad para seleccionar, verificar, redactar, revisar e integrar las frases y reflexiones de la aplicación.
