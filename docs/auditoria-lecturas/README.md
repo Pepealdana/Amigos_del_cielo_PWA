@@ -2,11 +2,10 @@
 
 ## Estado operativo verificado — 2027-01-01
 
-- Avance editorial aprobado: **89/119 novenas; 801/1.071 jornadas (74,79 %)**.
-- Novenas aprobadas: 1–89 según el orden del catálogo; Nuestra Señora de la Merced (89) aprobada globalmente el 2027-01-01.
-- Nuestra Señora de la Altagracia (90): propuesta integral documentada; 9/9 jornadas con verificación documental, 9/9 `propuesta_en_revision`, derechos `cita_por_evaluar`, integración `no_integrada`.
-- Quedan **30 novenas y 270 jornadas** sin aprobación; la novena 90 está presentada para aprobación y las restantes están pendientes de auditoría.
-- Propuesta de Altagracia: `PROPUESTA-EDITORIAL-NUESTRA-SENORA-DE-LA-ALTAGRACIA.md`.
+- Avance editorial aprobado: **90/119 novenas; 810/1.071 jornadas (75,63 %)**.
+- Nuestra Señora de Copacabana (91): propuesta integral documentada; 9/9 jornadas con verificación documental, 9/9 `propuesta_en_revision`, derechos `cita_por_evaluar`, integración `no_integrada`.
+- Quedan **29 novenas y 261 jornadas** sin aprobación; Copacabana está presentada para aprobación y las restantes están pendientes de auditoría.
+- Propuesta de Copacabana: `PROPUESTA-EDITORIAL-NUESTRA-SENORA-DE-COPACABANA.md`.
 - No se han modificado JSON de aplicación ni el registro `fuentes.json`. PR #246 permanece abierto como Draft y sin fusionar.
 
 ## Propósito
