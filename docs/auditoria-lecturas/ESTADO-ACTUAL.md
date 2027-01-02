@@ -2327,3 +2327,11 @@ El registro de aprobación se completó correctamente, pero el cálculo de avanc
 - Estados 9/9: `verificacion_documental=verificada`, `revision_editorial=propuesta_en_revision`, `estado_derechos=cita_por_evaluar`, `integracion_app=no_integrada`.
 - Avance aprobado antes de esta novena: **92/119 novenas; 828/1.071 jornadas (77.31 %)**. Reina de la Paz no suma aún al avance.
 - JSON y `fuentes.json` intactos; sin integración; PR #246 Draft y sin fusión.
+
+
+## Cotejo final Reina de la Paz — 2027-01-02
+
+- Máximos Jaccard tras afinar día 9: paráfrasis 0.400; reflexión 0.328; pregunta 0.421; intención 1.000. La coincidencia literal de intención d2 con Caacupé 88 d2 permanece por fidelidad al JSON; la propuesta incluye alternativa editorial específica, no incorporada al dato vigente.
+- La fuente del día 9 se sustituyó por el discurso de san Juan Pablo II del 23-11-2001, n. 10, que identifica expresamente a la advocación como Patrona de El Salvador.
+- El instrumento canónico original y la fecha exacta del reconocimiento del patronazgo aún no han sido localizados; no se afirma fecha de decreto.
+- Matriz commit `55a664d77b96725e2ff78f8dc5749f5411c02970`; propuesta commit `777216faec448924f17cd37cb999637f95c2dc1c`.
