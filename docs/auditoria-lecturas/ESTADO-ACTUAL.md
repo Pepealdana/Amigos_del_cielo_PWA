@@ -2204,3 +2204,14 @@ El usuario aprobó globalmente las nueve jornadas. Las nueve filas pasan a `revi
 - Fuentes: documentos de Juan Pablo II (1980, 1998), Francisco (2017, 2022), León XIV (*Dilexi te*, 2025), Orden de la Merced y Conferencia Episcopal Peruana. Se distingue la tradición fundacional de la documentación acreditada; no se atribuyen escritos personales a Pedro Nolasco.
 - Avance aprobado: 88/119 novenas; 792/1.071 jornadas (73.95 %). La novena 89 no cuenta como aprobada.
 - PR #246 permanece Draft y sin fusionar; JSON intacto.
+
+
+## Aprobación global de Nuestra Señora de la Merced (89) — 2027-01-01
+
+El usuario aprobó globalmente las nueve jornadas. Las nueve filas pasan a `revision_editorial=aprobada_por_usuario`. Se mantienen `verificacion_documental=verificada`, `estado_derechos=cita_por_evaluar` e `integracion_app=no_integrada`. JSON intacto; no se autorizó integración ni fusión.
+
+- Commit matriz: `7cd3b3ea5cb8a39f4f412ed370d37e6cedafa809`; blob SHA: `50f956b25c80aa98072f7e00ff324e8a2672684d`.
+- Commit propuesta: `6b07c420bbe9a2995da9796b1cbfa1ea7a6d06e6`.
+- Recuento recalculado: **89/119 novenas; 801/1.071 jornadas (74.79 %)**. Pendientes: 30 novenas, 270 jornadas.
+- Siguiente según catálogo: **Nuestra Señora de la Altagracia**, ID `virgen-de-la-altagracia`, archivo `data/virgen-de-la-altagracia.json`.
+- PR #246 permanece Draft y sin fusionar.
