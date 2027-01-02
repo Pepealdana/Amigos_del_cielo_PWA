@@ -2193,3 +2193,14 @@ El usuario aprobó globalmente las nueve jornadas. Las nueve filas pasan a `revi
 - Recuento recalculado: **88/119 novenas; 792/1.071 jornadas (73.95 %)**. Pendientes: 31 novenas, 279 jornadas.
 - Siguiente según catálogo: **Nuestra Señora de la Merced**, ID `virgen-de-la-merced`, archivo `data/virgen-de-la-merced.json`.
 - PR #246 permanece Draft y sin fusionar.
+
+
+## Auditoría documental de Nuestra Señora de la Merced (89) — 2027-01-01
+
+- JSON leído íntegramente, nueve jornadas, SHA `9ffcaa8cd1465ddba2a44182f6891cfa653547f4`; no modificado.
+- Propuesta creada: `PROPUESTA-EDITORIAL-NUESTRA-SENORA-DE-LA-MERCED.md`, commit `c7e0cefe72711cbc10bc371e84f8a0351607e2f2`.
+- Matriz actualizada: commit `c18138e0bcad8c3d61a3ddea7e122aa8c538b608`; 9/9 jornadas con campos obligatorios completos.
+- Estados 9/9: `verificacion_documental=verificada`, `revision_editorial=propuesta_en_revision`, `estado_derechos=cita_por_evaluar`, `integracion_app=no_integrada`.
+- Fuentes: documentos de Juan Pablo II (1980, 1998), Francisco (2017, 2022), León XIV (*Dilexi te*, 2025), Orden de la Merced y Conferencia Episcopal Peruana. Se distingue la tradición fundacional de la documentación acreditada; no se atribuyen escritos personales a Pedro Nolasco.
+- Avance aprobado: 88/119 novenas; 792/1.071 jornadas (73.95 %). La novena 89 no cuenta como aprobada.
+- PR #246 permanece Draft y sin fusionar; JSON intacto.
