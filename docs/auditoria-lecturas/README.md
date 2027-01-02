@@ -10,7 +10,7 @@
 - Pendientes de aprobación: 27 novenas y 243 jornadas.
 - Santa María la Antigua (92): aprobación global registrada en 9/9 jornadas.
 - Nuestra Señora Reina de la Paz (93): propuesta completa, 9/9 jornadas verificadas, pendiente de aprobación.
-- Nuestra Señora de los Ángeles (94): propuesta completa, 9/9 jornadas verificadas, pendiente de aprobación.
+- Nuestra Señora de los Ángeles (94): siguiente novena pendiente de iniciar, tras aprobación de la 93.
 - PR #246: `open`, Draft=true, merged=false.
 
 ## Propósito
