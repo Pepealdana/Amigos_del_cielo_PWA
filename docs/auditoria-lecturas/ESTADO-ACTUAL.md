@@ -2314,3 +2314,16 @@ El usuario aprobó globalmente las nueve jornadas. Las nueve filas pasan a `revi
 ## Corrección de recuento — Santa María la Antigua (92)
 
 El registro de aprobación se completó correctamente, pero el cálculo de avance del apunte inmediatamente anterior contó dos veces las nueve filas recién aprobadas. El recuento recalculado desde la matriz vigente es **92/119 novenas y 828/1.071 jornadas (77.31 %)**. El valor anterior de 93/119 y 837/1.071 queda invalidado. La siguiente novena del catálogo es la **93: Nuestra Señora Reina de la Paz**.
+
+
+## Auditoría documental de Nuestra Señora Reina de la Paz (93) — 2027-01-02
+
+- JSON cotejado: `data/nuestra-senora-reina-de-la-paz.json`, SHA `150db7299df97d79d08498cf4401f3946282aed9`; nueve jornadas, sin modificar.
+- Se verificó la secuencia de temas, títulos e intenciones con `days[n]` del JSON.
+- Historia y devoción cotejadas con la Diócesis de San Miguel, su instructivo litúrgico de 2020 y Vatican News: tradición del hallazgo del 21-11-1692, solemnidad patronal local del 21 de noviembre y coronación pontificia del 21-11-1921. La tradición se identifica como tal, no como hecho demostrado en cada detalle.
+- Contexto doctrinal: documentos de san Juan Pablo II sobre El Salvador (1980–1988) distinguen reconciliación, justicia, derechos humanos y rechazo de la violencia; no se propone perdón forzado ni reconciliación sin verdad y justicia.
+- Propuesta: `PROPUESTA-EDITORIAL-NUESTRA-SENORA-REINA-DE-LA-PAZ.md`, commit `8134996ca7e1364112d79467d5e10c17031b216b`.
+- Matriz commit `363f105439ebd5208ffce991a1f69effaca12ed1`, blob SHA `a13cc7efbef6d25464da54d643e1eebdfdd7e094`; campos obligatorios completos 207/207.
+- Estados 9/9: `verificacion_documental=verificada`, `revision_editorial=propuesta_en_revision`, `estado_derechos=cita_por_evaluar`, `integracion_app=no_integrada`.
+- Avance aprobado antes de esta novena: **92/119 novenas; 828/1.071 jornadas (77.31 %)**. Reina de la Paz no suma aún al avance.
+- JSON y `fuentes.json` intactos; sin integración; PR #246 Draft y sin fusión.
