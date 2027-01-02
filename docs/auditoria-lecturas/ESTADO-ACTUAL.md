@@ -1,26 +1,17 @@
-# Estado actual de auditoría editorial — 2027-01-01
+# Estado actual de auditoría editorial — 2027-01-02
 
-## Estado de GitHub verificado al cierre de esta sesión
+## Estado de GitHub verificado — 2027-01-02
 
 - Repositorio: `Pepealdana/Amigos_del_cielo_PWA`.
 - Rama: `audit/lecturas-diarias-matriz-base`.
-- Último commit verificado antes de esta actualización: `f7e1464210f479f40a44140a24336f8996d1d568` — consolidación del control transversal de Chiquinquirá.
-- Matriz maestra: blob SHA `e61f43ada3b9e2ed0ead1c1cd42a138d15de0d86`; 1.071 registros, 29 columnas, 1.071 claves únicas, 119 novenas y nueve jornadas por novena.
-- Propuesta integral de Fátima: `PROPUESTA-EDITORIAL-NUESTRA-SENORA-DE-FATIMA.md`; aprobada globalmente por el usuario.
-- Propuesta integral de Lourdes: `PROPUESTA-EDITORIAL-NUESTRA-SENORA-DE-LOURDES.md`; aprobada globalmente por el usuario.
-- JSON de Fátima `data/virgen-de-fatima.json`: SHA `6f374a6b237cda675ae6e802d150996b7adb322e`; sin cambios.
-- JSON de Lourdes `data/virgen-de-lourdes.json`: SHA `fbc79d3479f39a43bb71ed3255f00ed6cb0cbb8f`; sin cambios.
-- JSON de Carmen `data/virgen-del-carmen.json`: SHA `d3117c375133be027407b13f2bdb999c53207985`; sin cambios.
-- Registro `fuentes.json`: SHA `d3af97222b7fdc8c18be5a32cd8d2328fbcf51f6`; sin cambio neto.
-- PR #246: abierto como Draft, no fusionado; la rama de origen coincide con la rama auditada.
-
-## Avance editorial global recalculado desde la matriz
-
-- **82/119 novenas aprobadas**.
-- **738/1.071 jornadas aprobadas (68,91 %)**.
-- Quedan 37 novenas y 333 jornadas sin aprobación (83–119).
-- Nuestra Señora del Carmen (79) y Nuestra Señora de Fátima (80) están en `aprobada_por_usuario`, nueve jornadas cada una.
-- Nuestra Señora de Lourdes (81) fue aprobada globalmente por el usuario el 2027-01-01; sus nueve filas están en `aprobada_por_usuario`. Derechos: `cita_por_evaluar`; integración: `no_integrada`.
+- Último commit verificado: `a81a86318424fd9eb19e6dcd8ee0d5996791057d` (al momento de esta actualización).
+- Matriz maestra: 1.071 registros, 29 columnas, 1.071 claves únicas, 119 novenas y nueve jornadas por novena.
+- **Avance editorial aprobado: 92/119 novenas; 828/1.071 jornadas (77,31 %).**
+- Pendientes de aprobación: 27 novenas y 243 jornadas.
+- Santa María la Antigua (92): aprobada globalmente por el usuario en sus nueve jornadas.
+- Nuestra Señora Reina de la Paz (93): propuesta documental completa, 9/9 jornadas verificadas, pendiente de aprobación global.
+- Siguiente novena: Nuestra Señora de los Ángeles (94), `nuestra-senora-de-los-angeles`.
+- PR #246: abierto como Draft, no fusionado.
 
 ## Aprobación de Nuestra Señora de Fátima (80)
 
