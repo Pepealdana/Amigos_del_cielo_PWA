@@ -2182,3 +2182,14 @@ El usuario aprobó globalmente las nueve jornadas. Las nueve filas pasan a `revi
 - Historia: Juan Pablo II (1988, 1992), Francisco (2015), Secretaría Nacional de Cultura (2025), Ley 7702/2026. El escultor indígena se menciona como tradición; no se da por probado el nombre José ni el relato de la inundación.
 - Avance aprobado: 87/119 novenas; 783/1.071 jornadas (73.11 %). La novena 88 no se cuenta como aprobada.
 - PR #246 permanece Draft, sin fusionar.
+
+
+## Aprobación global de Nuestra Señora de Caacupé (88) — 2027-01-01
+
+El usuario aprobó globalmente las nueve jornadas. Las nueve filas pasan a `revision_editorial=aprobada_por_usuario`. Se mantienen `verificacion_documental=verificada`, `estado_derechos=cita_por_evaluar` e `integracion_app=no_integrada`. JSON intacto; no se autorizó integración ni fusión.
+
+- Commit matriz: `b4540338622a86d5487725873a720e480d7e22fb`; blob SHA: `ef4243e40d7da38e91e219dade1f5a9ea5caf24f`.
+- Commit propuesta: `509c11ac399f4fdee219641d9f6cca26a6c7ad06`.
+- Recuento recalculado: **88/119 novenas; 792/1.071 jornadas (73.95 %)**. Pendientes: 31 novenas, 279 jornadas.
+- Siguiente según catálogo: **Nuestra Señora de la Merced**, ID `virgen-de-la-merced`, archivo `data/virgen-de-la-merced.json`.
+- PR #246 permanece Draft y sin fusionar.
