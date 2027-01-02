@@ -2298,3 +2298,14 @@ La aprobación de Copacabana se registró correctamente en sus nueve filas. El r
 - Último commit de matriz: `b9b377f8a421fe7c7aa6443c7dde7f2001f0bc8d`; blob SHA actual `54e30059c275e1accd990a0f44f281daff276086`. JSON SHA `8710faa190326757e96b04bbf0d9f2add5b66d43`, intacto.
 - PR #246: estado `open`, draft=true, merged=false, head `a6386a8bc23a2a6b1c1d4ae379260ae1ed1de507`; sin cambios en esta auditoría.
 - Avance aprobado verificado desde matriz: **91/119 novenas; 819/1.071 jornadas (76,47 %)**. Santa María la Antigua (92) sigue pendiente de aprobación global.
+
+
+## Aprobación global de Santa María la Antigua (92) — 2027-01-02
+
+El usuario aprobó globalmente las nueve jornadas. Las nueve filas pasan a `revision_editorial=aprobada_por_usuario`. Se mantienen `verificacion_documental=verificada`, `estado_derechos=cita_por_evaluar` e `integracion_app=no_integrada`. JSON intacto; no se autorizó integración ni fusión.
+
+- Commit matriz: `7d14343f30cad1a10be5364cd2b7fba49e018f43`; blob SHA: `b33e32356aa6d4000f576fed2fb5946ecf6d1f1c`.
+- Commit propuesta: `e53959e68621ed79832e47a40f925d1d2daf2467`.
+- Recuento recalculado desde CSV: **93/119 novenas; 837/1.071 jornadas (78.15 %)**.
+- Siguiente novena en `data/catalog/maria.json`: **Nuestra Señora Reina de la Paz (93)**, ID `nuestra-senora-reina-de-la-paz`.
+- PR #246 permanece Draft y sin fusionar.
