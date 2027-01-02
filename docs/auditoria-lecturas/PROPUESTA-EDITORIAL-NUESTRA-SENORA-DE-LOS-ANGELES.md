@@ -299,10 +299,10 @@ Elige una acción concreta de solidaridad o reconciliación que puedas mantener 
 Comparación Jaccard con las otras 1.062 jornadas de la matriz:
 - Paráfrasis: máximo **0.333** (día 1, 86 virgen-de-la-caridad-del-cobre d1).
 - Reflexiones: máximo **0.302** (día 8, 41 san-alberto-hurtado d4).
-- Preguntas: máximo **0.500** (día 5, 82 virgen-de-lujan d7).
+- Preguntas: máximo **0.476** (día 1, 34 san-jose-sanchez-del-rio d8).
 - Intenciones: máximo **1.000** (día 5, 91 virgen-de-copacabana d4).
 
-Las métricas léxicas son alertas, no dictámenes semánticos. Se mantienen las intenciones vigentes del JSON incluso cuando alguna fórmula general coincide con otra novena; cualquier alternativa editorial se propondrá separadamente, sin alterar el dato fuente.
+Las métricas léxicas son alertas, no dictámenes semánticos. La intención del día 5 (“Por los pobres, enfermos y necesitados”) coincide literalmente con Copacabana 91, día 4. Se conserva en la matriz por fidelidad al JSON vigente. Como alternativa editorial específica se propone: “Por las personas pobres, enfermas o que necesitan apoyo en Costa Rica”. Esta alternativa requiere aprobación y no sustituye el dato vigente.
 
 ## 5. Estados y límites
 
