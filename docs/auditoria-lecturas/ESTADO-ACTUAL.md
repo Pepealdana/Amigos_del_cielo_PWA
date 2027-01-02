@@ -10,7 +10,7 @@
 - Pendientes de aprobación: 27 novenas y 243 jornadas.
 - Santa María la Antigua (92): aprobación global registrada en 9/9 jornadas.
 - Nuestra Señora Reina de la Paz (93): propuesta completa, 9/9 jornadas verificadas, pendiente de aprobación.
-- Nuestra Señora de los Ángeles (94): propuesta completa, 9/9 jornadas verificadas, pendiente de aprobación.
+- Nuestra Señora de los Ángeles (94): siguiente novena pendiente de iniciar, según el orden del catálogo.
 - PR #246: `open`, Draft=true, merged=false.
 
 ## Aprobación de Nuestra Señora de Fátima (80)
@@ -2328,13 +2328,8 @@ El registro de aprobación se completó correctamente, pero el cálculo de avanc
 - Matriz commit `55a664d77b96725e2ff78f8dc5749f5411c02970`; propuesta commit `777216faec448924f17cd37cb999637f95c2dc1c`.
 
 
-## Auditoría documental de Nuestra Señora de los Ángeles (94) — 2027-01-02
 
-- JSON cotejado: `data/nuestra-senora-de-los-angeles.json`, SHA `36dd1450ff0c2a4e42925a16de87147983776591`, sin modificar.
-- Se cotejaron los nueve temas, títulos e intenciones con `days[n]` del JSON.
-- Historia: san Juan Pablo II confirma en el Ángelus de 1992 la tradición del hallazgo de 1635, el santuario de Cartago y la peregrinación del 2 de agosto. La Conferencia Episcopal de Costa Rica sitúa la declaración como Patrona en 1824 y la coronación solemne en 1926; san Pablo VI confirma el cincuentenario de la coronación en 1976. La solemnidad es propia de Costa Rica.
-- Propuesta: `PROPUESTA-EDITORIAL-NUESTRA-SENORA-DE-LOS-ANGELES.md`, commit `f4b2b35a0c04f121893cf9a97f10b0a9fd3ee70e`.
-- Matriz commit `05cf5688dd9a4d09390839381ab62d1e43c2feb3`, blob SHA `16b7138556acf0e5b3d2f454f239fde0531ec17b`; campos obligatorios completos 207/207.
-- Estados 9/9: `verificacion_documental=verificada`, `revision_editorial=propuesta_en_revision`, `estado_derechos=cita_por_evaluar`, `integracion_app=no_integrada`.
-- Avance aprobado antes de esta novena: **92/119 novenas; 828/1.071 jornadas (77.31 %)**. Esta novena no suma aún al avance.
-- JSON y `fuentes.json` intactos; sin integración; PR #246 Draft y sin fusión.
+
+## Control de secuencia — 2027-01-02
+
+La novena 94, Nuestra Señora de los Ángeles, se mantiene sin auditar hasta que el usuario apruebe globalmente la novena 93, Nuestra Señora Reina de la Paz. Sus nueve filas de matriz conservan únicamente los datos de identificación; los campos editoriales permanecen vacíos. La propuesta preliminar de la novena 94 se retiró para respetar la aprobación secuencial por bloques.
