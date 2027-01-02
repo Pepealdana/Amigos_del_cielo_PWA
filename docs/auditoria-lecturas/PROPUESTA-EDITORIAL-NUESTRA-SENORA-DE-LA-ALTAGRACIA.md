@@ -1,6 +1,6 @@
 # Propuesta editorial integral — Nuestra Señora de la Altagracia (novena 90)
 
-**Fecha:** 2027-01-01. **Estado:** propuesta en revisión; pendiente de aprobación global.  
+**Fecha:** 2027-01-01. **Estado:** aprobada globalmente por el usuario el 2027-01-01.  
 **Rama:** `audit/lecturas-diarias-matriz-base`. **JSON:** `data/virgen-de-la-altagracia.json`, SHA `12da4ad9111c2408b147e86dd557daa217f6597f` (sin modificar).
 
 ## 1. Cotejo del JSON vigente
