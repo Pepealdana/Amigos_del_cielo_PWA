@@ -4,14 +4,14 @@
 
 - Repositorio: `Pepealdana/Amigos_del_cielo_PWA`.
 - Rama: `audit/lecturas-diarias-matriz-base`.
-- Último commit verificado: `a81a86318424fd9eb19e6dcd8ee0d5996791057d` (al momento de esta actualización).
+- Último commit al cierre de la auditoría: `e5b77837d0e9362ee580861134c9f18f4ffe71a3`.
 - Matriz maestra: 1.071 registros, 29 columnas, 1.071 claves únicas, 119 novenas y nueve jornadas por novena.
 - **Avance editorial aprobado: 92/119 novenas; 828/1.071 jornadas (77,31 %).**
 - Pendientes de aprobación: 27 novenas y 243 jornadas.
-- Santa María la Antigua (92): aprobada globalmente por el usuario en sus nueve jornadas.
-- Nuestra Señora Reina de la Paz (93): propuesta documental completa, 9/9 jornadas verificadas, pendiente de aprobación global.
-- Siguiente novena: Nuestra Señora de los Ángeles (94), `nuestra-senora-de-los-angeles`.
-- PR #246: abierto como Draft, no fusionado.
+- Santa María la Antigua (92): aprobación global registrada en 9/9 jornadas.
+- Nuestra Señora Reina de la Paz (93): propuesta completa, 9/9 jornadas verificadas, pendiente de aprobación.
+- Nuestra Señora de los Ángeles (94): propuesta completa, 9/9 jornadas verificadas, pendiente de aprobación.
+- PR #246: `open`, Draft=true, merged=false.
 
 ## Aprobación de Nuestra Señora de Fátima (80)
 
