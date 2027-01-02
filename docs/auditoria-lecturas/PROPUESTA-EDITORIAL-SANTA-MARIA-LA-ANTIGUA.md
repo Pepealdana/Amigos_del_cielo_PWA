@@ -1,6 +1,6 @@
 # Propuesta editorial integral — Santa María la Antigua (novena 92)
 
-**Fecha:** 2027-01-01. **Estado:** propuesta en revisión; pendiente de aprobación global.  
+**Fecha:** 2027-01-01. **Estado:** aprobada globalmente por el usuario el 2027-01-02.  
 **Rama:** `audit/lecturas-diarias-matriz-base`. **JSON:** `data/santa-maria-la-antigua.json`, SHA `8710faa190326757e96b04bbf0d9f2add5b66d43` (sin modificar).
 
 ## 1. Cotejo del JSON vigente
