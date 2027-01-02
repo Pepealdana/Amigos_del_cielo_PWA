@@ -2215,3 +2215,14 @@ El usuario aprobó globalmente las nueve jornadas. Las nueve filas pasan a `revi
 - Recuento recalculado: **89/119 novenas; 801/1.071 jornadas (74.79 %)**. Pendientes: 30 novenas, 270 jornadas.
 - Siguiente según catálogo: **Nuestra Señora de la Altagracia**, ID `virgen-de-la-altagracia`, archivo `data/virgen-de-la-altagracia.json`.
 - PR #246 permanece Draft y sin fusionar.
+
+
+## Auditoría documental de Nuestra Señora de la Altagracia (90) — 2027-01-01
+
+- JSON leído íntegramente, nueve jornadas, SHA `12da4ad9111c2408b147e86dd557daa217f6597f`; no modificado.
+- Propuesta creada: `PROPUESTA-EDITORIAL-NUESTRA-SENORA-DE-LA-ALTAGRACIA.md`, commit `99ff6fc6a38c2f782f81f29175303dcdf8fbb9e9`.
+- Matriz actualizada: commit `cb941324097821785e2d0f1449a1ab9ec749ba9a`, blob SHA `48766df131e7250dfc2f4d2ef1a5cdbaae4a57d8`; campos obligatorios completos 207/207.
+- Estados 9/9: `verificacion_documental=verificada`, `revision_editorial=propuesta_en_revision`, `estado_derechos=cita_por_evaluar`, `integracion_app=no_integrada`.
+- Fuentes: homilía y consagración de Juan Pablo II (1992), carta pastoral de la Conferencia del Episcopado Dominicano (2024), Vatican News y Museo de la Altagracia. La tradición de los Trejo se distingue de otros relatos devocionales; coronación 1922 documentada.
+- Avance aprobado: 89/119 novenas; 801/1.071 jornadas (74.79 %). La novena 90 no cuenta como aprobada.
+- PR #246 permanece Draft y sin fusionar; JSON intacto.
