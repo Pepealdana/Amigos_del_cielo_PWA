@@ -2160,3 +2160,14 @@ Se afinó la paráfrasis del día 3 y la reflexión/pregunta del día 9 tras rev
 - Pregunta del día 3 afinada tras cotejo transversal; máximos Jaccard finales: reflexión 0.296 (d9); pregunta 0.444 (d4); paráfrasis 0.400 (d2); intención vigente 0.500 (d2).
 - Matriz revalidada: nueve filas, 207/207 campos obligatorios completos, 0 vacíos. Commit matriz `2c10d9cd180e9bf424c3ed8d4749d66e000ac6a1`; propuesta `0daefa5cae716caf64be11c93995b111a049db29`.
 - La fecha de coronación indicada en JSON (1931) continúa como dato a confirmar con fuente primaria específica; no se cambió el JSON.
+
+
+## Aprobación global de Nuestra Señora de El Quinche (87) — 2027-01-01
+
+El usuario aprobó globalmente las nueve jornadas. Las nueve filas pasan a `revision_editorial=aprobada_por_usuario`. Se mantienen `verificacion_documental=verificada`, `estado_derechos=cita_por_evaluar` e `integracion_app=no_integrada`. JSON intacto; no se autorizó integración ni fusión.
+
+- Commit matriz: `d4f6f461a92d1950147fccbe1ad32ef252ee5ec4`; blob SHA: `01394ec8d7d0b53902611eee15062a7e29d80839`.
+- Commit propuesta: `0aa11c319ec6201bd536fc570079d66da5400a08`.
+- Recuento recalculado: **87/119 novenas; 783/1.071 jornadas (73.11 %)**. Pendientes: 32 novenas, 288 jornadas.
+- Siguiente según catálogo mariano: **Nuestra Señora de Caacupé**, ID `virgen-de-caacupe`, archivo `data/virgen-de-caacupe.json`.
+- PR #246 permanece Draft y sin fusionar.
