@@ -2249,3 +2249,14 @@ El usuario aprobó globalmente las nueve jornadas. Las nueve filas pasan a `revi
 - Estados 9/9: `verificacion_documental=verificada`, `revision_editorial=propuesta_en_revision`, `estado_derechos=cita_por_evaluar`, `integracion_app=no_integrada`.
 - Avance aprobado: 90/119 novenas; 810/1.071 jornadas (75.63 %). Copacabana 91 no cuenta como aprobada.
 - PR #246 permanece Draft y sin fusionar; JSON intacto.
+
+
+## Auditoría documental de Nuestra Señora de Copacabana (91) — 2027-01-01, cierre revisado
+
+- Revalidación de estructura de matriz: 1071 filas de datos, 29 columnas, 1071 claves únicas; Copacabana 9/9. Campos esenciales revisados: completos.
+- La relación autobiográfica atribuida a Francisco Tito Yupanqui, reproducida en Ramos Gavilán, Libro II, cap. VI, y editada críticamente por ABNB (2015), se utiliza como fuente propia en días 1, 2 y 9. La edición moderna declara derechos; la propuesta usa paráfrasis originales.
+- La matriz fue ajustada después del control transversal: pregunta d2 reformulada; lectura d9 pasa a la relación de Tito Yupanqui; intención d1 mantiene su fórmula de patronazgo nacional por fidelidad al JSON, con coincidencia de patrón frente a El Quinche y Caacupé documentada.
+- Métricas máximas finales: paráfrasis 0,326; reflexión 0,298; pregunta 0,533; intención 0,714 (d1; fórmula nacional compartida con El Quinche y Caacupé).
+- Último commit de matriz: `c3600295a0df2eef7bf031538dc49a60d1d33ae7`; propuesta revisada commit `9ce65ab1ab9215a2cde81397432f995234233a6d`; README commit `d0d29ee3faa07e0250af58ec0b23ff490f520bc2`.
+- Avance editorial aprobado: **90/119 novenas; 810/1.071 jornadas (75,63 %)**. Copacabana permanece propuesta en revisión, no suma al avance.
+- JSON `data/virgen-de-copacabana.json` SHA `f7975bf88a95fdf33d120e0805b7595bd56f3be9`, intacto. PR #246 Draft, sin fusión.
