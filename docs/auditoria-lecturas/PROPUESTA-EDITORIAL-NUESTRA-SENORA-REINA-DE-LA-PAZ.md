@@ -298,6 +298,13 @@ Comparación Jaccard de cada propuesta con las otras 1.062 jornadas:
 
 Los valores son alertas léxicas, no dictámenes semánticos. La intención del día 2 (“Por quienes atraviesan dificultades”) coincide literalmente con Caacupé 88, día 2. Se conserva en la matriz por fidelidad al JSON vigente. Como alternativa editorial específica para aprobación se propone: “Por las familias salvadoreñas que viven conflictos y necesitan caminos de reconciliación”. No se cambia el JSON ni se presenta la alternativa como texto vigente.
 
+## 5. Correcciones del cotejo de fuentes
+
+- Día 2: se afinó la lectura para que corresponda directamente al tema «Fe» y a la intención por quienes atraviesan dificultades. La carta de 1982 concluye pidiendo que la esperanza sostenga al pueblo en circunstancias difíciles.
+- Día 3: se corrigió el localizador al n. 3 del discurso de 1988, donde el Papa aborda expresamente la situación salvadoreña, la reconciliación y la justicia.
+- Día 8: la historia diocesana se clasifica como fuente secundaria institucional trazable (`C_secundaria_trazable`), no como documento primario de 1692.
+- Día 9: se sustituyó la referencia secundaria de Vatican News por el discurso original de san Juan Pablo II del 23-11-2001, n. 10. La paráfrasis se cotejó con el texto pontificio, que identifica a Nuestra Señora Reina de la Paz como Patrona de El Salvador.
+
 ## 5. Estados y límites
 
 - 9/9 temas, títulos e intenciones cotejados con el JSON vigente.
