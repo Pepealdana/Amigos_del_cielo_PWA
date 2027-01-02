@@ -2260,3 +2260,14 @@ El usuario aprobó globalmente las nueve jornadas. Las nueve filas pasan a `revi
 - Último commit de matriz: `c3600295a0df2eef7bf031538dc49a60d1d33ae7`; propuesta revisada commit `9ce65ab1ab9215a2cde81397432f995234233a6d`; README commit `d0d29ee3faa07e0250af58ec0b23ff490f520bc2`.
 - Avance editorial aprobado: **90/119 novenas; 810/1.071 jornadas (75,63 %)**. Copacabana permanece propuesta en revisión, no suma al avance.
 - JSON `data/virgen-de-copacabana.json` SHA `f7975bf88a95fdf33d120e0805b7595bd56f3be9`, intacto. PR #246 Draft, sin fusión.
+
+
+## Aprobación global de Nuestra Señora de Copacabana (91) — 2027-01-01
+
+El usuario aprobó globalmente las nueve jornadas. Las nueve filas pasan a `revision_editorial=aprobada_por_usuario`. Se mantienen `verificacion_documental=verificada`, `estado_derechos=cita_por_evaluar` e `integracion_app=no_integrada`. JSON intacto; no se autorizó integración ni fusión.
+
+- Commit matriz: `f9a6c595cd563afc0273a5490e315d1938a49a76`; blob SHA: `e0c631e1c2a5f628ed82138f0adb438ec1603cdf`.
+- Commit propuesta: `187cdb64075f6cd416534e33c7f6f6251eede926`.
+- Recuento recalculado desde CSV: **92/119 novenas; 828/1.071 jornadas (77.31 %)**.
+- Siguiente elemento de `data/catalog/maria.json`: **Santa María la Antigua**, ID `santa-maria-la-antigua`.
+- PR #246 permanece Draft y sin fusionar.
