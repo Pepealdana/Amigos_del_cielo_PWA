@@ -2309,3 +2309,8 @@ El usuario aprobó globalmente las nueve jornadas. Las nueve filas pasan a `revi
 - Recuento recalculado desde CSV: **93/119 novenas; 837/1.071 jornadas (78.15 %)**.
 - Siguiente novena en `data/catalog/maria.json`: **Nuestra Señora Reina de la Paz (93)**, ID `nuestra-senora-reina-de-la-paz`.
 - PR #246 permanece Draft y sin fusionar.
+
+
+## Corrección de recuento — Santa María la Antigua (92)
+
+El registro de aprobación se completó correctamente, pero el cálculo de avance del apunte inmediatamente anterior contó dos veces las nueve filas recién aprobadas. El recuento recalculado desde la matriz vigente es **92/119 novenas y 828/1.071 jornadas (77.31 %)**. El valor anterior de 93/119 y 837/1.071 queda invalidado. La siguiente novena del catálogo es la **93: Nuestra Señora Reina de la Paz**.
