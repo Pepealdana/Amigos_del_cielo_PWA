@@ -46,8 +46,8 @@
     "extended": "Santiago, llamado tradicionalmente Santiago el Mayor para distinguirlo de otros personajes con el mismo nombre, era hijo de Zebedeo y hermano de Juan. Ambos eran pescadores y fueron llamados por Jesús para seguirlo. Los Evangelios incluyen a Santiago, Pedro y Juan entre los discípulos presentes en algunos momentos especialmente significativos de la vida de Jesús.\n\nSantiago aparece en los Evangelios como uno de los Doce y como miembro del grupo más cercano de discípulos. Estuvo presente en la transfiguración y en otros acontecimientos relevantes. También aparece junto a su hermano Juan pidiendo un lugar de honor, ocasión en la que Jesús les enseñó que la grandeza cristiana se expresa mediante el servicio.\n\nLos Hechos de los Apóstoles ofrecen un dato histórico especialmente claro: Herodes Agripa I hizo morir a espada a Santiago. De este modo, Santiago es presentado como el primer miembro de los Doce cuyo martirio se narra explícitamente en el Nuevo Testamento.\n\nLa tradición cristiana posterior vinculó a Santiago con la evangelización de Hispania y con Compostela. Estos relatos forman parte de una tradición muy importante para la historia del cristianismo español y europeo, pero no tienen el mismo nivel de documentación que los datos contenidos en los Evangelios y los Hechos. Por eso la novena distingue el ministerio apostólico documentado de las tradiciones compostelanas posteriores.\n\nEl culto a Santiago en Compostela convirtió su santuario en uno de los grandes destinos de peregrinación cristiana de Europa. Su figura puede contemplarse hoy como modelo de disponibilidad para seguir a Cristo, valentía ante la prueba y perseverancia en el camino."
   },
   "quote": {
-    "text": "¿Podéis beber el cáliz que yo he de beber?",
-    "reference": "Mateo 20,22; palabras de Jesús a Santiago y Juan, utilizadas como eje espiritual de la novena."
+    "text": "¿Pueden beber el cáliz que yo beberé?",
+    "reference": "Mateo 20,22, según El libro del Pueblo de Dios (traducción argentina, 1990). Palabras de Jesús dirigidas a Santiago y Juan; se corrige la redacción anterior, que correspondía a otra traducción española."
   },
   "search": [
     "santiago apostol",
@@ -226,6 +226,13 @@
       "organization": "Catedral de Santiago de Compostela",
       "url": "https://catedraldesantiago.es/santiago-apostol/",
       "type": "official"
+    },
+    {
+      "title": "El libro del Pueblo de Dios, Mateo 20",
+      "organization": "Vatican.va",
+      "url": "https://www.vatican.va/archive/ESL0506/_PUU.HTM",
+      "location": "Mateo 20,22",
+      "note": "Traducción argentina de 1990; cotejo de la cita de perfil."
     }
   ],
   "days": [

@@ -38,12 +38,12 @@
     "Fortaleza"
   ],
   "history": {
-    "short": "Santa Bárbara es una mártir venerada desde la antigüedad. Las fuentes históricas sobre su vida son inciertas, pero su culto se extendió ampliamente en Oriente y Occidente. La tradición la presenta como una joven que permaneció fiel a Cristo y sufrió el martirio por su fe.",
+    "short": "Santa Bárbara es venerada como virgen y mártir, aunque su existencia histórica no puede establecerse con certeza a partir de las fuentes disponibles. Su culto está documentado desde la Alta Edad Media y se difundió ampliamente en Oriente y Occidente. La tradición la presenta como una joven que permaneció fiel a Cristo hasta el martirio.",
     "extended": "Santa Bárbara pertenece al grupo de mártires cuya veneración cristiana se desarrolló desde la antigüedad, aunque los datos históricos sobre su vida son escasos y las narraciones conservadas contienen numerosos elementos legendarios.\n\nLa tradición hagiográfica la presenta como una joven cristiana que se negó a abandonar su fe y que sufrió el martirio. Las versiones posteriores del relato incluyen a un padre llamado Dióscoro, una torre y distintos episodios relacionados con su persecución. Estos detalles no cuentan con el mismo nivel de documentación que su antiguo culto y por eso la novena los presenta como tradición, no como hechos históricos comprobados.\n\nSu memoria se celebró durante siglos el 4 de diciembre y su devoción se extendió por numerosos países. La Iglesia la invocó especialmente ante el peligro de muerte repentina y, con el tiempo, distintos cuerpos profesionales la adoptaron como patrona.\n\nLa relación con rayos, tormentas, pólvora y explosiones surgió en buena medida de la tradición medieval vinculada a su martirio y a la creencia de que quien la invocara estaría protegido de una muerte repentina. De esta tradición derivaron patronazgos posteriores entre mineros, artilleros, bomberos y otras profesiones expuestas al peligro.\n\nAunque algunos calendarios litúrgicos modernos ya no incluyen su memoria en el Calendario Romano General, Santa Bárbara continúa siendo venerada en diversas Iglesias locales y comunidades cristianas. Su figura puede contemplarse como un testimonio de fidelidad y valentía ante la adversidad."
   },
   "quote": {
     "text": "El Señor es mi luz y mi salvación: ¿a quién temeré?",
-    "reference": "Salmo 27,1; texto bíblico utilizado como eje espiritual de la novena, no como cita de Santa Bárbara."
+    "reference": "Salmo 27,1; El libro del Pueblo de Dios (traducción argentina, 1990). Texto bíblico utilizado como eje espiritual de la novena, no como cita de Santa Bárbara."
   },
   "search": [
     "santa barbara",
@@ -212,6 +212,21 @@
       "organization": "Biblioteca Apostólica Vaticana",
       "url": "https://www.vaticanlibrary.va/home.php?pag=condividi&ling=it&cod=barbara",
       "type": "reference"
+    },
+    {
+      "title": "Santa Bárbara de Nicomedia",
+      "author": "Jon Iparraguirre Martínez",
+      "organization": "Universidad Complutense de Madrid — Base de Datos Digital de Iconografía Medieval",
+      "url": "https://www.ucm.es/bdiconografiamedieval/santabarbara",
+      "type": "academic-secondary-source",
+      "note": "Estudio de 2023: distingue el culto medieval, la tradición hagiográfica y la falta de prueba concluyente sobre la existencia histórica. El texto tiene licencia CC BY-NC-ND 4.0; se usa como referencia factual, sin reproducir ni adaptar sus textos."
+    },
+    {
+      "title": "Culto de los mártires — memoria de Santa Bárbara, 4 de diciembre",
+      "organization": "Santa Sede — Pontificia Academia Cultorum Martyrum",
+      "url": "https://www.vatican.va/roman_curia/pontifical_academies/cult-martyrum/martiri/009.html",
+      "type": "official-liturgical-reference",
+      "note": "El martirologio recoge su memoria en Nicomedia como virgen y mártir; no proporciona una biografía extensa."
     }
   ],
   "days": [
@@ -437,6 +452,6 @@
     "language": "es",
     "author": "Amigos del Cielo",
     "license": "CC BY-NC-SA 4.0",
-    "updated": "2026-12-24"
+    "updated": "2026-12-31"
   }
 }

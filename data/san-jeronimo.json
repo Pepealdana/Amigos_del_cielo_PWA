@@ -59,6 +59,87 @@
       "organization": "Estado de la Ciudad del Vaticano",
       "url": "https://www.vaticanstate.va/es/component/content/article/30-de-septiembre-san-jeronimo-doctor-de-la-iglesia.html?Itemid=356&catid=57",
       "type": "official"
+    },
+    {
+      "title": "Epistula 22, Ad Eustochium",
+      "author": "San Jerónimo",
+      "organization": "Nicene and Post-Nicene Fathers, Second Series, vol. 6; New Advent",
+      "url": "https://www.newadvent.org/fathers/3001022.htm",
+      "location": "§ 30, relato autobiográfico de su experiencia de conversión",
+      "type": "primary-patristic-work",
+      "note": "Traducción inglesa NPNF II.6 (1893); paráfrasis editorial original, no cita literal. Carta auténtica; el episodio se presenta como testimonio personal de Jerónimo, no como comprobación externa."
+    },
+    {
+      "title": "Epistula 122, Ad Rusticum",
+      "author": "San Jerónimo",
+      "organization": "Nicene and Post-Nicene Fathers, Second Series, vol. 6; New Advent",
+      "url": "https://www.newadvent.org/fathers/3001122.htm",
+      "location": "Pasaje sobre arrepentimiento, renovación y retorno del hijo pródigo",
+      "type": "primary-patristic-work",
+      "note": "Traducción inglesa NPNF II.6 (1893); paráfrasis editorial original, no cita literal. Carta auténtica a Rusticus; no confundir con el destinatario de la carta 125."
+    },
+    {
+      "title": "Epistula 53, Ad Paulinum",
+      "author": "San Jerónimo",
+      "organization": "Nicene and Post-Nicene Fathers, Second Series, vol. 6; New Advent",
+      "url": "https://www.newadvent.org/fathers/3001053.htm",
+      "location": "Carta completa, exposición de los libros bíblicos",
+      "type": "primary-patristic-work",
+      "note": "Traducción inglesa NPNF II.6 (1893); paráfrasis editorial original, no cita literal. Carta auténtica sobre el estudio diligente de las Escrituras."
+    },
+    {
+      "title": "Epistula 57, Ad Pammachium",
+      "author": "San Jerónimo",
+      "organization": "Nicene and Post-Nicene Fathers, Second Series, vol. 6; New Advent",
+      "url": "https://www.newadvent.org/fathers/3001057.htm",
+      "location": "§ 5, criterio de traducir el sentido y no palabra por palabra",
+      "type": "primary-patristic-work",
+      "note": "Traducción inglesa NPNF II.6 (1893); paráfrasis editorial original, no cita literal. Carta auténtica sobre teoría y práctica de la traducción."
+    },
+    {
+      "title": "Epistula 58, Ad Paulinum",
+      "author": "San Jerónimo",
+      "organization": "Nicene and Post-Nicene Fathers, Second Series, vol. 6; New Advent",
+      "url": "https://www.newadvent.org/fathers/3001058.htm",
+      "location": "§ 1, reflexión sobre edad, sabiduría y discernimiento",
+      "type": "primary-patristic-work",
+      "note": "Traducción inglesa NPNF II.6 (1893); paráfrasis editorial original, no cita literal. Carta auténtica."
+    },
+    {
+      "title": "Epistula 125, Ad Rusticum",
+      "author": "San Jerónimo",
+      "organization": "Nicene and Post-Nicene Fathers, Second Series, vol. 6; New Advent",
+      "url": "https://www.newadvent.org/fathers/3001125.htm",
+      "location": "§§ 34–35, vida de los monjes cenobitas: oración, salmos, Escritura y cuidado comunitario",
+      "type": "primary-patristic-work",
+      "note": "Traducción inglesa NPNF II.6 (1893); paráfrasis editorial original, no cita literal. Carta auténtica a un joven monje de Toulouse llamado Rusticus, distinto del destinatario de la carta 122."
+    },
+    {
+      "title": "Epistula 52, Ad Nepotianum",
+      "author": "San Jerónimo",
+      "organization": "Nicene and Post-Nicene Fathers, Second Series, vol. 6; New Advent",
+      "url": "https://www.newadvent.org/fathers/3001052.htm",
+      "location": "Carta completa, consejos sobre formación y deberes del clérigo",
+      "type": "primary-patristic-work",
+      "note": "Traducción inglesa NPNF II.6 (1893); paráfrasis editorial original, no cita literal. Carta auténtica, tratado sobre los deberes del clero."
+    },
+    {
+      "title": "Epistula 106, Ad Sunniam et Fretelam",
+      "author": "San Jerónimo",
+      "organization": "Nicene and Post-Nicene Fathers, Second Series, vol. 6; New Advent",
+      "url": "https://www.newadvent.org/fathers/3001106.htm",
+      "location": "Carta completa, respuestas sobre variantes del Salterio",
+      "type": "primary-patristic-work",
+      "note": "Traducción inglesa NPNF II.6 (1893); paráfrasis editorial original, no cita literal. Carta auténtica sobre crítica textual y comparación de versiones del Salterio."
+    },
+    {
+      "title": "De viris illustribus",
+      "author": "San Jerónimo",
+      "organization": "Nicene and Post-Nicene Fathers, Second Series, vol. 6; New Advent",
+      "url": "https://www.newadvent.org/fathers/2708.htm",
+      "location": "Prólogo a Dexter y capítulo 135, catálogo de las propias obras",
+      "type": "primary-patristic-work",
+      "note": "Traducción inglesa NPNF II.6 (1893); paráfrasis editorial original, no cita literal. Obra auténtica de Jerónimo; registra escritores cristianos y enumera sus propias obras."
     }
   ],
   "days": [
@@ -70,21 +151,18 @@
         "title": "Conozcamos su vida",
         "text": "Jerónimo nació hacia el año 347 en Estridón, localidad situada en una región fronteriza del Imperio romano. Su familia cristiana procuró que recibiera una educación sólida, y fue enviado a Roma para estudiar gramática, retórica y literatura. Aquella formación clásica le proporcionó herramientas que más tarde pondría al servicio de la lectura y explicación de las Escrituras."
       },
-      "learning": {
-        "title": "¿Qué podemos aprender?",
-        "text": "La búsqueda sincera puede convertirse en el comienzo de un camino nuevo cuando dejamos espacio a Dios."
-      },
+      "learning": "En su carta 22 a Eustoquio (§ 30), Jerónimo relata una experiencia autobiográfica en la que reconoce que su apego a la literatura clásica había desplazado su atención de la Escritura.",
       "virtue": "Búsqueda de la verdad",
-      "reflection": "¿Qué pregunta o inquietud necesito presentar hoy a Dios?",
+      "reflection": "La conversión no exige despreciar los conocimientos adquiridos, sino ordenarlos para que sirvan a la verdad y a la vida en Cristo. Reconocer una contradicción entre lo que decimos creer y la manera en que vivimos puede ser el comienzo de un cambio real.",
       "intention": {
         "title": "Intención del día",
-        "text": "Por quienes buscan a Dios y desean comprender el sentido de su vida."
+        "text": "Por quienes buscan a Dios y necesitan revisar con honestidad el rumbo de su vida."
       },
       "prayer": {
         "title": "Oración del día",
         "text": "San Jerónimo, acompaña a quienes buscan el sentido de su vida y desean acercarse a Dios. Ayúdales a caminar con sinceridad y esperanza. Amén."
       },
-      "action": "Dedica unos minutos a escribir una pregunta que llevas en el corazón y preséntala a Dios."
+      "action": "Elige una contradicción entre tu fe y una conducta cotidiana; establece hoy una acción concreta para recuperar coherencia."
     },
     {
       "day": 2,
@@ -94,21 +172,18 @@
         "title": "Conozcamos su vida",
         "text": "Durante su juventud conoció de cerca la cultura y la vida urbana de Roma. Después recibió el bautismo y comenzó a orientar su vida hacia la búsqueda espiritual. Su camino no fue lineal: las tensiones interiores y el deseo de una vida más entregada lo llevaron a explorar distintas formas de comunidad y disciplina cristiana."
       },
-      "learning": {
-        "title": "¿Qué podemos aprender?",
-        "text": "La conversión no borra nuestra historia: la transforma y nos invita a vivir de otra manera."
-      },
+      "learning": "En su carta 122 a Rusticus, Jerónimo exhorta a no desesperar después de una caída, a reconocer el pecado y a emprender una conversión real, apoyándose en el ejemplo de la penitencia y el retorno al bien.",
       "virtue": "Conversión",
-      "reflection": "¿Qué cambio concreto me está invitando a realizar el Evangelio?",
+      "reflection": "Reconocer un error no disminuye nuestra dignidad; nos permite actuar con mayor verdad. La corrección se vuelve fecunda cuando dejamos de buscar excusas, escuchamos lo que puede ayudarnos y traducimos lo aprendido en una conducta mejor.",
       "intention": {
         "title": "Intención del día",
-        "text": "Por quienes atraviesan procesos de conversión y necesitan fortaleza."
+        "text": "Por quienes necesitan abandonar hábitos que los alejan del Evangelio."
       },
       "prayer": {
         "title": "Oración del día",
         "text": "San Jerónimo, intercede por quienes necesitan cambiar de rumbo. Enséñanos a reconocer nuestros errores y a responder con generosidad. Amén."
       },
-      "action": "Reconoce una decisión que necesitas cambiar y da hoy un primer paso posible."
+      "action": "Cuando alguien te señale un error, evita justificarte de inmediato; escucha, comprueba lo que sea cierto y corrige lo necesario."
     },
     {
       "day": 3,
@@ -118,21 +193,18 @@
         "title": "Conozcamos su vida",
         "text": "Jerónimo se vinculó a un grupo de cristianos ascetas en Aquileya y luego viajó hacia Oriente. En Antioquía profundizó su conocimiento del griego y vivió experiencias de retiro y estudio. Estos años ampliaron su comprensión de la tradición cristiana oriental y prepararon su trabajo posterior con los textos bíblicos."
       },
-      "learning": {
-        "title": "¿Qué podemos aprender?",
-        "text": "La Palabra de Dios ilumina nuestras decisiones y nos enseña a reconocer lo esencial."
-      },
+      "learning": "En su carta 53 a Paulino de Nola, Jerónimo anima al estudio diligente de las Escrituras y recorre la riqueza de sus libros.",
       "virtue": "Amor a la Escritura",
-      "reflection": "¿Qué lugar ocupa la Palabra de Dios en mis decisiones?",
+      "reflection": "La Biblia no se estudia para acumular datos religiosos, sino para conocer mejor a Dios y orientar la vida. La lectura atenta necesita tiempo, contexto y disposición para dejar que la Palabra cuestione nuestras decisiones.",
       "intention": {
         "title": "Intención del día",
-        "text": "Por estudiantes, docentes y personas que buscan la verdad."
+        "text": "Por quienes estudian, enseñan y anuncian la Palabra de Dios."
       },
       "prayer": {
         "title": "Oración del día",
         "text": "San Jerónimo, despierta en nosotros el amor por la Palabra y el deseo de buscar la verdad con humildad. Amén."
       },
-      "action": "Lee un pasaje del Evangelio y anota una frase que ilumine tu jornada."
+      "action": "Lee hoy un pasaje bíblico completo, consulta su contexto y anota una decisión que puedas orientar con esa lectura."
     },
     {
       "day": 4,
@@ -144,19 +216,19 @@
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
-        "text": "Los dones y conocimientos adquieren sentido cuando se ponen al servicio de los demás."
+        "text": "En la carta 57 a Pammaquio, Jerónimo explica los criterios que deben guiar una traducción y defiende la necesidad de atender al sentido del texto y a su contexto."
       },
       "virtue": "Disciplina",
-      "reflection": "¿Qué talento puedo poner hoy al servicio de alguien?",
+      "reflection": "El estudio responsable exige rigor y honestidad. Traducir, enseñar o explicar una idea no consiste en repetir palabras sin comprenderlas; requiere conocer el texto, respetar su sentido y reconocer los límites del propio trabajo.",
       "intention": {
         "title": "Intención del día",
-        "text": "Por quienes ponen sus capacidades al servicio de los demás."
+        "text": "Por estudiantes, docentes, traductores y quienes buscan servir a la Iglesia con su conocimiento."
       },
       "prayer": {
         "title": "Oración del día",
         "text": "San Jerónimo, ayúdanos a poner nuestras capacidades y conocimientos al servicio del bien común. Amén."
       },
-      "action": "Realiza una acción de servicio sin esperar reconocimiento."
+      "action": "Antes de compartir una información, verifica su fuente y distingue con claridad el dato comprobado de tu interpretación."
     },
     {
       "day": 5,
@@ -166,21 +238,18 @@
         "title": "Conozcamos su vida",
         "text": "Más adelante fue llamado a Roma y colaboró con el papa Dámaso. Allí revisó la traducción latina de los Evangelios y trabajó también con los Salmos. Su conocimiento de las lenguas y de las versiones existentes resultó valioso para una Iglesia que necesitaba textos bíblicos latinos más fiables."
       },
-      "learning": {
-        "title": "¿Qué podemos aprender?",
-        "text": "La humildad nos permite reconocer límites, aprender y pedir ayuda."
-      },
+      "learning": "En su carta 58 a Paulino (§ 1), Jerónimo rechaza medir la sabiduría por la edad o la apariencia y propone valorar el discernimiento y la virtud.",
       "virtue": "Humildad",
-      "reflection": "¿Qué hábito debo ordenar para vivir con mayor libertad?",
+      "reflection": "El conocimiento y los elogios pueden convertirse en motivo de orgullo si olvidamos que siempre tenemos algo que aprender. La humildad intelectual no consiste en negar los propios dones, sino en reconocer sus límites, ponerlos al servicio de la verdad y mantener una disposición sincera para seguir aprendiendo.",
       "intention": {
         "title": "Intención del día",
-        "text": "Por quienes necesitan ordenar su vida y encontrar paz interior."
+        "text": "Por quienes tienen responsabilidades de enseñanza, liderazgo o acompañamiento."
       },
       "prayer": {
         "title": "Oración del día",
         "text": "San Jerónimo, enséñanos a vivir con sencillez, prudencia y libertad interior. Amén."
       },
-      "action": "Reserva un momento concreto para la oración y cúmplelo."
+      "action": "Reconoce ante alguien de confianza un asunto que todavía necesitas aprender y escucha su orientación sin interrumpir."
     },
     {
       "day": 6,
@@ -190,21 +259,18 @@
         "title": "Conozcamos su vida",
         "text": "Tras la muerte del papa Dámaso, Jerónimo dejó Roma y se estableció en Belén alrededor del año 386. En Tierra Santa pudo continuar sus investigaciones cerca de los lugares vinculados a la historia bíblica. Su residencia en Belén se convirtió en un centro de estudio, vida monástica y acogida de peregrinos."
       },
-      "learning": {
-        "title": "¿Qué podemos aprender?",
-        "text": "La oración sostiene nuestras decisiones y nos ayuda a vivir con mayor libertad interior."
-      },
+      "learning": "En su carta 125 a un joven monje llamado Rusticus, Jerónimo describe la vida comunitaria y su relación con la oración, los salmos, la lectura de la Escritura y el cuidado fraterno.",
       "virtue": "Oración",
-      "reflection": "¿En qué situación necesito actuar con humildad?",
+      "reflection": "La oración no es una actividad aislada de la vida diaria. Jerónimo propone unir la lectura de los salmos, la atención del corazón y el trabajo honesto. La disciplina espiritual no busca aparentar perfección, sino ordenar las ocupaciones para vivir con mayor constancia delante de Dios.",
       "intention": {
         "title": "Intención del día",
-        "text": "Por quienes viven dificultades y necesitan humildad para pedir ayuda."
+        "text": "Por quienes viven dificultades y necesitan recuperar un ritmo de oración y silencio."
       },
       "prayer": {
         "title": "Oración del día",
         "text": "San Jerónimo, acompaña a quienes atraviesan dificultades y necesitan fortaleza para perseverar. Amén."
       },
-      "action": "Reconoce un error y, si es posible, busca repararlo con humildad."
+      "action": "Reserva un momento concreto para orar con un salmo y procura mantener esa disposición durante tus tareas."
     },
     {
       "day": 7,
@@ -216,19 +282,19 @@
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
-        "text": "La fe se hace concreta en el acompañamiento, el servicio y la misericordia."
+        "text": "En la carta 52 a Nepociano, Jerónimo describe responsabilidades concretas del ministro: servir, visitar a los enfermos, atender a los pobres y vivir con sobriedad."
       },
       "virtue": "Servicio",
-      "reflection": "¿A quién puedo acompañar con misericordia y respeto?",
+      "reflection": "El conocimiento cristiano pierde su sentido cuando se convierte en prestigio o privilegio. La formación debe traducirse en un servicio competente, humilde y cercano, especialmente hacia quienes necesitan acompañamiento.",
       "intention": {
         "title": "Intención del día",
-        "text": "Por enfermos, pobres y personas que necesitan acompañamiento."
+        "text": "Por quienes ponen sus capacidades intelectuales, profesionales y espirituales al servicio de la comunidad."
       },
       "prayer": {
         "title": "Oración del día",
         "text": "San Jerónimo, intercede por enfermos, pobres y personas que necesitan compañía y misericordia. Amén."
       },
-      "action": "Acompaña a alguien que necesite ser escuchado o ayudado."
+      "action": "Pon un conocimiento o una habilidad al servicio de una persona que necesite ayuda, sin buscar reconocimiento."
     },
     {
       "day": 8,
@@ -240,19 +306,19 @@
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
-        "text": "La perseverancia se construye con pequeños actos de fidelidad cotidiana."
+        "text": "En su carta 106 a Sunnias y Fretela, Jerónimo responde con detalle a preguntas sobre las diferencias entre versiones de los Salmos y anima el estudio cuidadoso de los textos."
       },
       "virtue": "Perseverancia",
-      "reflection": "¿En qué aspecto de mi vida necesito perseverar?",
+      "reflection": "La fidelidad a la verdad exige paciencia para revisar fuentes y explicar las diferencias sin ocultarlas. No debemos acomodar los textos a nuestras preferencias; debemos reconocer qué dicen, cómo llegaron hasta nosotros y qué límites tiene nuestra interpretación.",
       "intention": {
         "title": "Intención del día",
-        "text": "Por quienes perseveran en una vocación o servicio difícil."
+        "text": "Por quienes trabajan en la enseñanza, la traducción y la transmisión fiel de la fe."
       },
       "prayer": {
         "title": "Oración del día",
         "text": "San Jerónimo, ayúdanos a permanecer fieles en las pequeñas decisiones y responsabilidades cotidianas. Amén."
       },
-      "action": "Retoma una responsabilidad buena que hayas dejado de lado."
+      "action": "Revisa una enseñanza que hayas transmitido: comprueba su fuente y corrige con honestidad cualquier imprecisión."
     },
     {
       "day": 9,
@@ -264,19 +330,19 @@
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
-        "text": "La santidad no consiste en no haber tenido dificultades, sino en dejar que Dios transforme la vida."
+        "text": "En el prólogo de De viris illustribus, Jerónimo explica que busca reunir información sobre escritores cristianos y sus obras, dejando memoria de su contribución."
       },
       "virtue": "Fidelidad",
-      "reflection": "¿Qué paso concreto puedo dar para vivir mi fe con mayor fidelidad?",
+      "reflection": "Transmitir la fe también implica conservar la memoria de quienes enseñaron, escribieron y sirvieron antes que nosotros. Una comunidad crece cuando reconoce sus fuentes, distingue autores y comparte el conocimiento con honestidad.",
       "intention": {
         "title": "Intención del día",
-        "text": "Por la intención particular con la que realizo esta novena."
+        "text": "Por catequistas, docentes, escritores y todos los que ayudan a otros a conocer la tradición cristiana."
       },
       "prayer": {
         "title": "Oración del día",
         "text": "San Jerónimo, acompáñanos en la intención que presentamos a Dios y enséñanos a traducir la oración en obras de amor. Amén."
       },
-      "action": "Formula un compromiso concreto para continuar creciendo en la fe."
+      "action": "Comparte una enseñanza cristiana indicando correctamente su autor y procedencia, y anima a otros a consultar la fuente."
     }
   ],
   "metadata": {

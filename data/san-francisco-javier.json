@@ -51,8 +51,8 @@
     "extended": "Francisco de Jaso y Azpilicueta nació en 1506 en el castillo de Javier, Navarra. Estudió en París, donde conoció a Ignacio de Loyola. Junto con otros compañeros participó en el grupo que dio origen a la Compañía de Jesús y puso su vida a disposición del servicio de la Iglesia.\n\nEn 1541 partió hacia Oriente enviado por el papa Pablo III como legado pontificio. Llegó a Goa en 1542 y comenzó una intensa actividad misionera. Catequizó, enseñó a niños, bautizó y atendió a personas enfermas, especialmente entre las poblaciones más pobres de la costa meridional de la India.\n\nSu impulso misionero lo llevó después a las Molucas y, en 1549, a Japón. Allí afrontó dificultades de clima, lengua y cultura, pero procuró anunciar el Evangelio adaptando su comunicación a las personas que encontraba. Más tarde concibió el proyecto de entrar en China, hacia donde partió en 1552.\n\nNo consiguió desembarcar en el territorio continental chino. Murió el 3 de diciembre de 1552 en la isla de Sancián, frente a la costa de China, a los 46 años. Sus restos fueron trasladados posteriormente a Goa, donde son venerados en la basílica del Bom Jesus.\n\nFue canonizado en 1622 junto con san Ignacio de Loyola y otros santos. La Iglesia lo reconoce como patrono de las misiones y como uno de los grandes testigos del celo apostólico. El papa Francisco ha destacado que su intensa actividad misionera estuvo siempre unida a la oración y a la atención de pobres, enfermos y niños."
   },
   "quote": {
-    "text": "Los peligros y los sufrimientos, aceptados voluntariamente y únicamente por amor y servicio de Dios nuestro Señor, son ricos tesoros de grandes consolaciones espirituales.",
-    "reference": "Carta de san Francisco Javier, 20 de enero de 1548; citada por el papa Francisco en la audiencia general del 17 de mayo de 2023."
+    "text": "Son tesoros abundosos de grandes consolaciones espirituales.",
+    "reference": "San Francisco Javier, carta 59 a sus compañeros residentes en Roma, §4, Cochín, 20 de enero de 1548, pp. 216–217; copia castellana de 1548 reproducida en la edición de Félix Zubillaga (1979). Fragmento textual breve; derechos de la edición pendientes de evaluación."
   },
   "search": [
     "san francisco javier",
@@ -228,6 +228,18 @@
       "title": "San Francisco Javier",
       "organization": "Compañía de Jesús",
       "url": "https://www.jesuits.global/es/saint-blessed/san-francisco-javier/",
+      "type": "official"
+    },
+    {
+      "title": "Carta 59 a sus compañeros residentes en Roma",
+      "organization": "Copia castellana de 1548; edición anotada por Félix Zubillaga, S. I.",
+      "url": "https://www.mercaba.org/ARTICULOS/C/Zubillaga%2C%20felix%20-%20cartas%20y%20escritos%20de%20san%20francisco%20javier.pdf",
+      "type": "primary-source"
+    },
+    {
+      "title": "Audiencia general — Testigos: san Francisco Javier",
+      "organization": "Santa Sede",
+      "url": "https://www.vatican.va/content/francesco/es/audiences/2023/documents/20230517-udienza-generale.html",
       "type": "official"
     }
   ],
@@ -454,6 +466,6 @@
     "language": "es",
     "author": "Amigos del Cielo",
     "license": "CC BY-NC-SA 4.0",
-    "updated": "2026-12-24"
+    "updated": "2026-12-31"
   }
 }

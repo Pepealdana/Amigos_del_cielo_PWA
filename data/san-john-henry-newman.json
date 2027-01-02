@@ -66,6 +66,86 @@
       "organization": "Vatican News",
       "url": "https://www.vaticannews.va/en/church/news/2019-10/biography-cardinal-john-henry-newman-anglican-catholic.html",
       "type": "official"
+    },
+    {
+      "title": "Apologia pro Vita Sua",
+      "author": "San John Henry Newman",
+      "organization": "Newman Reader",
+      "url": "https://newmanreader.org/works/apologia/index.html",
+      "location": "Parte VI, secciones 1 y 2, búsqueda religiosa y recepción en la Iglesia católica",
+      "type": "primary-autobiographical-or-theological-work",
+      "note": "Se utiliza paráfrasis editorial original, no texto literal. Obra autobiográfica de Newman publicada en 1864–1865; la edición digital señala variantes entre versiones."
+    },
+    {
+      "title": "A Letter Addressed to His Grace the Duke of Norfolk",
+      "author": "San John Henry Newman",
+      "organization": "Newman Reader",
+      "url": "https://www.newmanreader.org/works/anglicans/volume2/gladstone/section5.html",
+      "location": "Parte V, sección 5: Conscience (1875)",
+      "type": "primary-autobiographical-or-theological-work",
+      "note": "Se utiliza paráfrasis editorial original, no texto literal. Obra católica sobre conciencia y autoridad; distingue la conciencia de la autosuficiencia subjetiva."
+    },
+    {
+      "title": "Holiness Necessary for Future Blessedness",
+      "author": "San John Henry Newman",
+      "organization": "Newman Reader",
+      "url": "https://www.newmanreader.org/works/parochial/volume1/sermon1.html",
+      "location": "Parochial and Plain Sermons, vol. I, sermón 1 (1834)",
+      "type": "primary-autobiographical-or-theological-work",
+      "note": "Se utiliza paráfrasis editorial original, no texto literal. Sermón de la etapa anglicana de Newman; se identifica expresamente ese contexto."
+    },
+    {
+      "title": "An Essay in Aid of a Grammar of Assent",
+      "author": "San John Henry Newman",
+      "organization": "Newman Reader",
+      "url": "https://www.newmanreader.org/works/grammar/chapter10-2.html",
+      "location": "Parte II, capítulo 10, § 2: Revealed Religion (1870)",
+      "type": "primary-autobiographical-or-theological-work",
+      "note": "Se utiliza paráfrasis editorial original, no texto literal. Obra publicada durante su etapa católica."
+    },
+    {
+      "title": "Christian Sympathy",
+      "author": "San John Henry Newman",
+      "organization": "Newman Reader",
+      "url": "https://www.newmanreader.org/works/parochial/volume5/sermon9.html",
+      "location": "Parochial and Plain Sermons, vol. V, sermón 9 (1840)",
+      "type": "primary-autobiographical-or-theological-work",
+      "note": "Se utiliza paráfrasis editorial original, no texto literal. Sermón de la etapa anglicana de Newman; contexto histórico explícito."
+    },
+    {
+      "title": "The Ventures of Faith",
+      "author": "San John Henry Newman",
+      "organization": "Newman Reader",
+      "url": "https://www.newmanreader.org/works/parochial/volume4/sermon20.html",
+      "location": "Parochial and Plain Sermons, vol. IV, sermón 20",
+      "type": "primary-autobiographical-or-theological-work",
+      "note": "Se utiliza paráfrasis editorial original, no texto literal. Sermón de la etapa anglicana de Newman; contexto histórico explícito."
+    },
+    {
+      "title": "The Yoke of Christ",
+      "author": "San John Henry Newman",
+      "organization": "Newman Reader",
+      "url": "https://www.newmanreader.org/works/parochial/volume7/sermon8.html",
+      "location": "Parochial and Plain Sermons, vol. VII, sermón 8",
+      "type": "primary-autobiographical-or-theological-work",
+      "note": "Se utiliza paráfrasis editorial original, no texto literal. Sermón de la etapa anglicana de Newman; contexto histórico explícito."
+    },
+    {
+      "title": "Endurance, the Christian's Portion",
+      "author": "San John Henry Newman",
+      "organization": "Newman Reader",
+      "url": "https://www.newmanreader.org/works/parochial/volume5/sermon20.html",
+      "location": "Parochial and Plain Sermons, vol. V, sermón 20",
+      "type": "primary-autobiographical-or-theological-work",
+      "note": "Se utiliza paráfrasis editorial original, no texto literal. Sermón de la etapa anglicana de Newman; contexto histórico explícito."
+    },
+    {
+      "title": "San John Henry Newman proclamado Doctor de la Iglesia e inscrito en el Calendario Romano General",
+      "author": "Dicasterio para el Culto Divino y la Disciplina de los Sacramentos",
+      "organization": "Santa Sede",
+      "url": "https://www.vatican.va/content/romancuria/es/dicasteri/dicastero-culto-divino-e-disciplina-sacramenti/documenti/20260203-commento-decreto-iscrizione-newman.html",
+      "location": "Comentario del prefecto, 3 de febrero de 2026",
+      "note": "Confirma proclamación el 1 de noviembre de 2025 y memoria facultativa el 9 de octubre."
     }
   ],
   "days": [
@@ -79,10 +159,10 @@
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
-        "text": "La búsqueda sincera puede convertirse en el comienzo de un camino nuevo cuando dejamos espacio a Dios."
+        "text": "En Apologia pro Vita Sua, Newman reconstruye el camino de sus convicciones religiosas y explica los pasos que precedieron a su recepción en la Iglesia católica."
       },
       "virtue": "Honestidad intelectual",
-      "reflection": "¿Qué pregunta o inquietud necesito presentar hoy a Dios?",
+      "reflection": "Buscar la verdad exige honestidad para revisar las propias ideas y aceptar que el camino puede llevarnos a cambiar. La sinceridad no consiste en defender siempre lo que pensamos, sino en seguir la evidencia y la conciencia bien formada.",
       "intention": {
         "title": "Intención del día",
         "text": "Por quienes buscan a Dios y desean comprender el sentido de su vida."
@@ -91,7 +171,7 @@
         "title": "Oración del día",
         "text": "San John Henry Newman, acompaña a quienes buscan el sentido de su vida y desean acercarse a Dios. Ayúdales a caminar con sinceridad y esperanza. Amén."
       },
-      "action": "Dedica unos minutos a escribir una pregunta que llevas en el corazón y preséntala a Dios."
+      "action": "Escribe una convicción que consideres importante y dedica un tiempo a revisar con serenidad sus razones y fundamentos."
     },
     {
       "day": 2,
@@ -103,19 +183,19 @@
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
-        "text": "La conversión no borra nuestra historia: la transforma y nos invita a vivir de otra manera."
+        "text": "En la sección sobre la conciencia de su Carta al duque de Norfolk, Newman explica que la conciencia no es capricho ni permiso para hacer lo que uno quiera, sino una responsabilidad moral ante Dios."
       },
       "virtue": "Discernimiento",
-      "reflection": "¿Qué cambio concreto me está invitando a realizar el Evangelio?",
+      "reflection": "La conciencia necesita formación, reflexión y oración. No equivale a seguir cualquier deseo personal; exige buscar la verdad y asumir con responsabilidad las consecuencias de nuestras decisiones.",
       "intention": {
         "title": "Intención del día",
-        "text": "Por quienes atraviesan procesos de conversión y necesitan fortaleza."
+        "text": "Por quienes deben tomar decisiones difíciles y necesitan formar su conciencia a la luz de la verdad."
       },
       "prayer": {
         "title": "Oración del día",
         "text": "San John Henry Newman, intercede por quienes necesitan cambiar de rumbo. Enséñanos a reconocer nuestros errores y a responder con generosidad. Amén."
       },
-      "action": "Reconoce una decisión que necesitas cambiar y da hoy un primer paso posible."
+      "action": "Examina una decisión pendiente a la luz del Evangelio y busca consejo prudente antes de actuar."
     },
     {
       "day": 3,
@@ -127,19 +207,19 @@
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
-        "text": "La Palabra de Dios ilumina nuestras decisiones y nos enseña a reconocer lo esencial."
+        "text": "En Apologia pro Vita Sua, Newman describe cómo fue cambiando su comprensión de la Iglesia y cómo llegó a tomar una decisión que transformó su vida."
       },
       "virtue": "Fidelidad",
-      "reflection": "¿Qué lugar ocupa la Palabra de Dios en mis decisiones?",
+      "reflection": "La conversión puede ser un proceso largo, con preguntas, estudio y momentos de incertidumbre. No consiste en negar el pasado, sino en reconocer lo verdadero que hemos descubierto y responder con libertad y responsabilidad.",
       "intention": {
         "title": "Intención del día",
-        "text": "Por estudiantes, docentes y personas que buscan la verdad."
+        "text": "Por quienes atraviesan procesos de conversión y necesitan fortaleza para responder a la verdad reconocida."
       },
       "prayer": {
         "title": "Oración del día",
         "text": "San John Henry Newman, despierta en nosotros el amor por la Palabra y el deseo de buscar la verdad con humildad. Amén."
       },
-      "action": "Lee un pasaje del Evangelio y anota una frase que ilumine tu jornada."
+      "action": "Da un paso concreto y responsable para vivir una verdad que ya has reconocido, sin precipitarte ni aplazarla indefinidamente."
     },
     {
       "day": 4,
@@ -151,19 +231,19 @@
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
-        "text": "Los dones y conocimientos adquieren sentido cuando se ponen al servicio de los demás."
+        "text": "En el sermón Holiness Necessary for Future Blessedness, Newman reflexiona sobre la santidad como preparación real para la comunión con Dios."
       },
       "virtue": "Humildad",
-      "reflection": "¿Qué talento puedo poner hoy al servicio de alguien?",
+      "reflection": "La santidad no se reduce a una reputación religiosa ni a cumplir gestos externos. Se construye cuando permitimos que la gracia transforme nuestras elecciones, afectos y relaciones. La vida cristiana requiere un cambio que alcance lo cotidiano.",
       "intention": {
         "title": "Intención del día",
-        "text": "Por quienes ponen sus capacidades al servicio de los demás."
+        "text": "Por quienes desean que su fe transforme sus hábitos y su manera de vivir."
       },
       "prayer": {
         "title": "Oración del día",
         "text": "San John Henry Newman, ayúdanos a poner nuestras capacidades y conocimientos al servicio del bien común. Amén."
       },
-      "action": "Realiza una acción de servicio sin esperar reconocimiento."
+      "action": "Identifica un hábito que contradice tu propósito de vivir en santidad y comienza hoy a cambiarlo con una acción posible."
     },
     {
       "day": 5,
@@ -175,19 +255,19 @@
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
-        "text": "La humildad nos permite reconocer límites, aprender y pedir ayuda."
+        "text": "En An Essay in Aid of a Grammar of Assent, Newman estudia cómo comprendemos y asentimos a las afirmaciones, también en el ámbito religioso."
       },
       "virtue": "Esperanza",
-      "reflection": "¿Qué hábito debo ordenar para vivir con mayor libertad?",
+      "reflection": "La fe cristiana no exige apagar la inteligencia. Newman distingue formas de comprender y asentir, y ayuda a reconocer que la convicción personal implica más que repetir fórmulas. Pensar con rigor puede servir a una fe más consciente.",
       "intention": {
         "title": "Intención del día",
-        "text": "Por quienes necesitan ordenar su vida y encontrar paz interior."
+        "text": "Por estudiantes, docentes y personas que buscan comprender la relación entre la fe y el conocimiento."
       },
       "prayer": {
         "title": "Oración del día",
         "text": "San John Henry Newman, enséñanos a vivir con sencillez, prudencia y libertad interior. Amén."
       },
-      "action": "Reserva un momento concreto para la oración y cúmplelo."
+      "action": "Dedica un tiempo a estudiar una pregunta sobre la fe con una fuente seria y toma nota de lo que hayas comprendido."
     },
     {
       "day": 6,
@@ -199,19 +279,19 @@
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
-        "text": "La oración sostiene nuestras decisiones y nos ayuda a vivir con mayor libertad interior."
+        "text": "En el sermón Christian Sympathy, Newman reflexiona sobre la naturaleza humana compartida y sobre la fraternidad que Cristo hace posible."
       },
       "virtue": "Oración",
-      "reflection": "¿En qué situación necesito actuar con humildad?",
+      "reflection": "La comunión no significa que todos tengamos la misma historia o las mismas dificultades. Significa reconocer que compartimos una dignidad y que Cristo nos llama a comprendernos, acompañarnos y evitar juicios apresurados.",
       "intention": {
         "title": "Intención del día",
-        "text": "Por quienes viven dificultades y necesitan humildad para pedir ayuda."
+        "text": "Por las comunidades cristianas que necesitan crecer en comprensión, escucha y unidad."
       },
       "prayer": {
         "title": "Oración del día",
         "text": "San John Henry Newman, acompaña a quienes atraviesan dificultades y necesitan fortaleza para perseverar. Amén."
       },
-      "action": "Reconoce un error y, si es posible, busca repararlo con humildad."
+      "action": "Escucha con atención a una persona cuya experiencia sea distinta de la tuya y resume lo que has entendido antes de responder."
     },
     {
       "day": 7,
@@ -223,19 +303,19 @@
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
-        "text": "La fe se hace concreta en el acompañamiento, el servicio y la misericordia."
+        "text": "En el sermón Ventures of Faith, Newman reflexiona sobre la respuesta de Santiago y Juan a la pregunta de Jesús acerca del cáliz que habrían de beber."
       },
       "virtue": "Valentía",
-      "reflection": "¿A quién puedo acompañar con misericordia y respeto?",
+      "reflection": "La vocación cristiana no es una promesa de comodidad ni una decisión tomada sin reflexión. Implica valorar el camino, reconocer su exigencia y confiar en Dios para dar pasos responsables incluso cuando no conocemos todo el futuro.",
       "intention": {
         "title": "Intención del día",
-        "text": "Por enfermos, pobres y personas que necesitan acompañamiento."
+        "text": "Por quienes buscan discernir su vocación y necesitan valentía para responder a Dios."
       },
       "prayer": {
         "title": "Oración del día",
         "text": "San John Henry Newman, intercede por enfermos, pobres y personas que necesitan compañía y misericordia. Amén."
       },
-      "action": "Acompaña a alguien que necesite ser escuchado o ayudado."
+      "action": "Da un paso realista en el discernimiento de tu vocación: ora, reúne información y conversa con alguien preparado para acompañarte."
     },
     {
       "day": 8,
@@ -247,19 +327,19 @@
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
-        "text": "La perseverancia se construye con pequeños actos de fidelidad cotidiana."
+        "text": "En el sermón The Yoke of Christ, Newman medita sobre la invitación de Jesús a aprender de Él la mansedumbre y la humildad."
       },
       "virtue": "Comunión",
-      "reflection": "¿En qué aspecto de mi vida necesito perseverar?",
+      "reflection": "La esperanza cristiana no promete una vida sin cargas. Invita a llevarlas junto a Cristo, aprendiendo de su mansedumbre y evitando que la dificultad nos vuelva duros con los demás.",
       "intention": {
         "title": "Intención del día",
-        "text": "Por quienes perseveran en una vocación o servicio difícil."
+        "text": "Por quienes atraviesan incertidumbre y necesitan aprender a confiar en Cristo."
       },
       "prayer": {
         "title": "Oración del día",
         "text": "San John Henry Newman, ayúdanos a permanecer fieles en las pequeñas decisiones y responsabilidades cotidianas. Amén."
       },
-      "action": "Retoma una responsabilidad buena que hayas dejado de lado."
+      "action": "Presenta a Dios una preocupación concreta y acepta una ayuda adecuada; ofrece también compañía a alguien que lleve una carga."
     },
     {
       "day": 9,
@@ -271,19 +351,19 @@
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
-        "text": "La santidad no consiste en no haber tenido dificultades, sino en dejar que Dios transforme la vida."
+        "text": "En el sermón Endurance, the Christian's Portion, Newman contempla las pruebas de Jacob y la perseverancia como parte del camino del discípulo."
       },
       "virtue": "Perseverancia",
-      "reflection": "¿Qué paso concreto puedo dar para vivir mi fe con mayor fidelidad?",
+      "reflection": "La fidelidad no se demuestra solamente en los comienzos entusiastas. También se revela cuando llegan dificultades que no podemos controlar. Perseverar no es resignarse pasivamente, sino continuar haciendo el bien con confianza y paciencia.",
       "intention": {
         "title": "Intención del día",
-        "text": "Por la intención particular con la que realizo esta novena."
+        "text": "Por quienes desean perseverar en la fe y mantener sus compromisos cristianos a lo largo del tiempo."
       },
       "prayer": {
         "title": "Oración del día",
         "text": "San John Henry Newman, acompáñanos en la intención que presentamos a Dios y enséñanos a traducir la oración en obras de amor. Amén."
       },
-      "action": "Formula un compromiso concreto para continuar creciendo en la fe."
+      "action": "Renueva por escrito un compromiso cristiano que deseas sostener y fija una acción para revisarlo durante la próxima semana."
     }
   ],
   "metadata": {

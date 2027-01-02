@@ -59,6 +59,69 @@
       "organization": "Estado de la Ciudad del Vaticano",
       "url": "https://test.vaticanstate.va/es/component/content/article/1-de-agosto-san-alfonso-maria-de-ligorio-obispo-y-doctor-de-la-iglesia.html?Itemid=356&catid=57",
       "type": "official"
+    },
+    {
+      "title": "Escritos auténticos de San Alfonso María de Ligorio",
+      "organization": "Opera Omnia italiana — IntraText",
+      "url": "https://www.intratext.com/ixt/itasa0000/_P3H4.HTM",
+      "location": "Capítulos y secciones específicos registrados en docs/auditoria-lecturas/matriz-lecturas.csv",
+      "note": "Fuente primaria en italiano; se utilizan paráfrasis editoriales originales, no citas literales. La edición impresa consultada y los derechos de la transcripción digital deben evaluarse antes de integrar."
+    },
+    {
+      "title": "Escritos auténticos de San Alfonso María de Ligorio",
+      "organization": "Opera Omnia italiana — IntraText",
+      "url": "https://www.intratext.com/ixt/ITASA0000/_P2T4.HTM",
+      "location": "Capítulos y secciones específicos registrados en docs/auditoria-lecturas/matriz-lecturas.csv",
+      "note": "Fuente primaria en italiano; se utilizan paráfrasis editoriales originales, no citas literales. La edición impresa consultada y los derechos de la transcripción digital deben evaluarse antes de integrar."
+    },
+    {
+      "title": "Escritos auténticos de San Alfonso María de Ligorio",
+      "organization": "Opera Omnia italiana — IntraText",
+      "url": "https://www.intratext.com/IXT/ITASA0000/_PPS.HTM",
+      "location": "Capítulos y secciones específicos registrados en docs/auditoria-lecturas/matriz-lecturas.csv",
+      "note": "Fuente primaria en italiano; se utilizan paráfrasis editoriales originales, no citas literales. La edición impresa consultada y los derechos de la transcripción digital deben evaluarse antes de integrar."
+    },
+    {
+      "title": "Escritos auténticos de San Alfonso María de Ligorio",
+      "organization": "Opera Omnia italiana — IntraText",
+      "url": "https://www.intratext.com/IXT/ITASA0000/_P2TI.HTM",
+      "location": "Capítulos y secciones específicos registrados en docs/auditoria-lecturas/matriz-lecturas.csv",
+      "note": "Fuente primaria en italiano; se utilizan paráfrasis editoriales originales, no citas literales. La edición impresa consultada y los derechos de la transcripción digital deben evaluarse antes de integrar."
+    },
+    {
+      "title": "Escritos auténticos de San Alfonso María de Ligorio",
+      "organization": "Opera Omnia italiana — IntraText",
+      "url": "https://www.intratext.com/IXT/ITASA0000/_PH4.HTM",
+      "location": "Capítulos y secciones específicos registrados en docs/auditoria-lecturas/matriz-lecturas.csv",
+      "note": "Fuente primaria en italiano; se utilizan paráfrasis editoriales originales, no citas literales. La edición impresa consultada y los derechos de la transcripción digital deben evaluarse antes de integrar."
+    },
+    {
+      "title": "Escritos auténticos de San Alfonso María de Ligorio",
+      "organization": "Opera Omnia italiana — IntraText",
+      "url": "https://www.intratext.com/IXT/ITASA0000/_PYD.HTM",
+      "location": "Capítulos y secciones específicos registrados en docs/auditoria-lecturas/matriz-lecturas.csv",
+      "note": "Fuente primaria en italiano; se utilizan paráfrasis editoriales originales, no citas literales. La edición impresa consultada y los derechos de la transcripción digital deben evaluarse antes de integrar."
+    },
+    {
+      "title": "Escritos auténticos de San Alfonso María de Ligorio",
+      "organization": "Opera Omnia italiana — IntraText",
+      "url": "https://www.intratext.com/IXT/ITASA0000/_P2TG.HTM",
+      "location": "Capítulos y secciones específicos registrados en docs/auditoria-lecturas/matriz-lecturas.csv",
+      "note": "Fuente primaria en italiano; se utilizan paráfrasis editoriales originales, no citas literales. La edición impresa consultada y los derechos de la transcripción digital deben evaluarse antes de integrar."
+    },
+    {
+      "title": "Escritos auténticos de San Alfonso María de Ligorio",
+      "organization": "Opera Omnia italiana — IntraText",
+      "url": "https://www.intratext.com/IXT/ITASA0000/_PPX.HTM",
+      "location": "Capítulos y secciones específicos registrados en docs/auditoria-lecturas/matriz-lecturas.csv",
+      "note": "Fuente primaria en italiano; se utilizan paráfrasis editoriales originales, no citas literales. La edición impresa consultada y los derechos de la transcripción digital deben evaluarse antes de integrar."
+    },
+    {
+      "title": "Escritos auténticos de San Alfonso María de Ligorio",
+      "organization": "Opera Omnia italiana — IntraText",
+      "url": "https://www.intratext.com/IXT/ITASA0000/_P2TE.HTM",
+      "location": "Capítulos y secciones específicos registrados en docs/auditoria-lecturas/matriz-lecturas.csv",
+      "note": "Fuente primaria en italiano; se utilizan paráfrasis editoriales originales, no citas literales. La edición impresa consultada y los derechos de la transcripción digital deben evaluarse antes de integrar."
     }
   ],
   "days": [
@@ -96,19 +159,19 @@
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
-        "text": "La conversión no borra nuestra historia: la transforma y nos invita a vivir de otra manera."
+        "text": "El amor a Cristo se hace visible cuando atendemos las necesidades concretas del prójimo."
       },
       "virtue": "Caridad",
-      "reflection": "¿Qué cambio concreto me está invitando a realizar el Evangelio?",
+      "reflection": "¿Qué necesidad concreta de alguien cercano puedo atender hoy?",
       "intention": {
         "title": "Intención del día",
-        "text": "Por quienes atraviesan procesos de conversión y necesitan fortaleza."
+        "text": "Por las personas que viven pobreza, enfermedad, soledad o exclusión, para que encuentren ayuda y acompañamiento digno."
       },
       "prayer": {
         "title": "Oración del día",
         "text": "San Alfonso María de Ligorio, intercede por quienes necesitan cambiar de rumbo. Enséñanos a reconocer nuestros errores y a responder con generosidad. Amén."
       },
-      "action": "Reconoce una decisión que necesitas cambiar y da hoy un primer paso posible."
+      "action": "Ofrece una ayuda concreta, respetuosa y posible a una persona que la necesite."
     },
     {
       "day": 3,
@@ -120,19 +183,19 @@
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
-        "text": "La Palabra de Dios ilumina nuestras decisiones y nos enseña a reconocer lo esencial."
+        "text": "La vocación se discierne al escuchar la Palabra y reconocer qué camino conduce a amar y servir."
       },
       "virtue": "Generosidad",
-      "reflection": "¿Qué lugar ocupa la Palabra de Dios en mis decisiones?",
+      "reflection": "¿Qué lugar ocupa la Palabra de Dios en las decisiones que orientan mi vida?",
       "intention": {
         "title": "Intención del día",
-        "text": "Por estudiantes, docentes y personas que buscan la verdad."
+        "text": "Por quienes disciernen su vocación y buscan orientar sus dones al servicio de Dios y de los demás."
       },
       "prayer": {
         "title": "Oración del día",
         "text": "San Alfonso María de Ligorio, despierta en nosotros el amor por la Palabra y el deseo de buscar la verdad con humildad. Amén."
       },
-      "action": "Lee un pasaje del Evangelio y anota una frase que ilumine tu jornada."
+      "action": "Lee un pasaje del Evangelio y conversa con alguien prudente sobre tu discernimiento."
     },
     {
       "day": 4,
@@ -144,19 +207,19 @@
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
-        "text": "Los dones y conocimientos adquieren sentido cuando se ponen al servicio de los demás."
+        "text": "La conciencia necesita formarse a la luz de la verdad, la caridad y el Evangelio."
       },
       "virtue": "Misericordia",
-      "reflection": "¿Qué talento puedo poner hoy al servicio de alguien?",
+      "reflection": "¿Qué decisión necesito examinar con mayor honestidad antes de actuar?",
       "intention": {
         "title": "Intención del día",
-        "text": "Por quienes ponen sus capacidades al servicio de los demás."
+        "text": "Por quienes necesitan formar su conciencia y tomar decisiones justas."
       },
       "prayer": {
         "title": "Oración del día",
         "text": "San Alfonso María de Ligorio, ayúdanos a poner nuestras capacidades y conocimientos al servicio del bien común. Amén."
       },
-      "action": "Realiza una acción de servicio sin esperar reconocimiento."
+      "action": "Antes de decidir, verifica los hechos y considera a quién puede afectar."
     },
     {
       "day": 5,
@@ -168,13 +231,13 @@
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
-        "text": "La humildad nos permite reconocer límites, aprender y pedir ayuda."
+        "text": "La oración no es solo pedir; es una relación constante con Dios que orienta nuestras decisiones."
       },
       "virtue": "Oración",
-      "reflection": "¿Qué hábito debo ordenar para vivir con mayor libertad?",
+      "reflection": "¿Qué hábito necesito ordenar para vivir con mayor constancia la oración?",
       "intention": {
         "title": "Intención del día",
-        "text": "Por quienes necesitan ordenar su vida y encontrar paz interior."
+        "text": "Por quienes desean perseverar en la oración y encontrar en ella la fuerza para vivir el Evangelio."
       },
       "prayer": {
         "title": "Oración del día",
@@ -192,19 +255,19 @@
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
-        "text": "La oración sostiene nuestras decisiones y nos ayuda a vivir con mayor libertad interior."
+        "text": "La prudencia exige escuchar, valorar los hechos y elegir medios proporcionados al bien de las personas."
       },
       "virtue": "Prudencia",
-      "reflection": "¿En qué situación necesito actuar con humildad?",
+      "reflection": "¿En qué situación necesito escuchar mejor y actuar con más prudencia antes de aconsejar?",
       "intention": {
         "title": "Intención del día",
-        "text": "Por quienes viven dificultades y necesitan humildad para pedir ayuda."
+        "text": "Por quienes deben tomar decisiones difíciles y necesitan actuar con prudencia y caridad."
       },
       "prayer": {
         "title": "Oración del día",
         "text": "San Alfonso María de Ligorio, acompaña a quienes atraviesan dificultades y necesitan fortaleza para perseverar. Amén."
       },
-      "action": "Reconoce un error y, si es posible, busca repararlo con humildad."
+      "action": "Antes de dar un consejo, escucha con atención y comprueba que has comprendido la situación."
     },
     {
       "day": 7,
@@ -240,19 +303,19 @@
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
-        "text": "La perseverancia se construye con pequeños actos de fidelidad cotidiana."
+        "text": "La confianza en María, siempre unida a Cristo, anima a seguir el Evangelio y a pedir su intercesión."
       },
       "virtue": "Confianza",
-      "reflection": "¿En qué aspecto de mi vida necesito perseverar?",
+      "reflection": "¿Qué aspecto de mi vida necesito poner bajo la guía de Cristo, confiando también en la intercesión de María?",
       "intention": {
         "title": "Intención del día",
-        "text": "Por quienes perseveran en una vocación o servicio difícil."
+        "text": "Por quienes necesitan crecer en confianza en Dios y acuden a María como madre e intercesora."
       },
       "prayer": {
         "title": "Oración del día",
         "text": "San Alfonso María de Ligorio, ayúdanos a permanecer fieles en las pequeñas decisiones y responsabilidades cotidianas. Amén."
       },
-      "action": "Retoma una responsabilidad buena que hayas dejado de lado."
+      "action": "Dedica un momento a la oración mariana y concreta una acción coherente con el Evangelio."
     },
     {
       "day": 9,
@@ -264,19 +327,19 @@
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
-        "text": "La santidad no consiste en no haber tenido dificultades, sino en dejar que Dios transforme la vida."
+        "text": "Los dones recibidos alcanzan su sentido cuando se comparten generosamente para el bien de otros."
       },
       "virtue": "Entrega",
-      "reflection": "¿Qué paso concreto puedo dar para vivir mi fe con mayor fidelidad?",
+      "reflection": "¿Qué capacidad puedo poner al servicio de alguien y qué reconocimiento necesito dejar de buscar?",
       "intention": {
         "title": "Intención del día",
-        "text": "Por la intención particular con la que realizo esta novena."
+        "text": "Por quienes desean poner sus talentos y capacidades al servicio de la Iglesia y de quienes más lo necesitan."
       },
       "prayer": {
         "title": "Oración del día",
         "text": "San Alfonso María de Ligorio, acompáñanos en la intención que presentamos a Dios y enséñanos a traducir la oración en obras de amor. Amén."
       },
-      "action": "Formula un compromiso concreto para continuar creciendo en la fe."
+      "action": "Formula un compromiso concreto para poner uno de tus dones al servicio de los demás."
     }
   ],
   "metadata": {

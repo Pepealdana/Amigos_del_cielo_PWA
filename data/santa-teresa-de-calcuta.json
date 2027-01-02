@@ -41,11 +41,11 @@
   ],
   "history": {
     "short": "Gonxha Agnes Bojaxhiu nació en Skopje en 1910. Ingresó en las Hermanas de Loreto, llegó a la India y en 1950 fundó las Misioneras de la Caridad para servir a Cristo en los más pobres. Murió en Calcuta en 1997 y fue canonizada por el papa Francisco el 4 de septiembre de 2016.",
-    "extended": "Gonxha Agnes Bojaxhiu nació el 26 de agosto de 1910 en Skopje, entonces parte del Imperio otomano y hoy capital de Macedonia del Norte. De origen albanés, descubrió desde joven una llamada a la vida consagrada y en 1928 ingresó en las Hermanas de Loreto.\n\nLlegó a la India en 1929 y durante años ejerció como religiosa y maestra en Calcuta. En 1946, durante un viaje en tren, experimentó lo que describió como una llamada dentro de la llamada: dejar la enseñanza para salir al encuentro de quienes vivían en condiciones de extrema pobreza. Tras obtener los permisos eclesiales necesarios, comenzó este nuevo servicio en Calcuta.\n\nEn 1950 recibió la aprobación pontificia para la nueva congregación de las Misioneras de la Caridad. La comunidad se dedicó al servicio de personas pobres, enfermas, abandonadas y moribundas, procurando reconocer en ellas la presencia de Cristo. Con el tiempo, la congregación extendió su servicio a numerosos países.\n\nTeresa de Calcuta recibió el Premio Nobel de la Paz en 1979 y continuó dirigiendo la congregación mientras aumentaban sus comunidades y obras. Su espiritualidad estuvo marcada por la oración, la Eucaristía y la misericordia concreta hacia quienes sufrían.\n\nMurió en Calcuta el 5 de septiembre de 1997. Fue beatificada por san Juan Pablo II el 19 de octubre de 2003 y canonizada por el papa Francisco el 4 de septiembre de 2016. La Santa Sede la presenta como una figura de servicio a los más pobres y como testimonio de la misericordia cristiana."
+    "extended": "Gonxha Agnes Bojaxhiu nació el 26 de agosto de 1910 en Skopje, entonces parte del Imperio otomano y hoy capital de Macedonia del Norte. De origen albanés, descubrió desde joven una llamada a la vida consagrada y en 1928 ingresó en las Hermanas de Loreto.\n\nLlegó a la India en 1929 y durante años ejerció como religiosa y maestra en Calcuta. En 1946, durante un viaje en tren, experimentó lo que describió como una llamada dentro de la llamada: dejar la enseñanza para salir al encuentro de quienes vivían en condiciones de extrema pobreza. Tras obtener los permisos eclesiales necesarios, comenzó este nuevo servicio en Calcuta.\n\nEn 1950 recibió la aprobación pontificia para la nueva congregación de las Misioneras de la Caridad. La comunidad se dedicó al servicio de personas pobres, enfermas, abandonadas y moribundas, procurando reconocer en ellas la presencia de Cristo. Con el tiempo, la congregación extendió su servicio a numerosos países.\n\nTeresa de Calcuta recibió el Premio Nobel de la Paz en 1979 y continuó dirigiendo la congregación mientras aumentaban sus comunidades y obras. Su espiritualidad estuvo marcada por la oración, la Eucaristía y la misericordia concreta hacia quienes sufrían.\n\nMurió en Calcuta el 5 de septiembre de 1997. Fue beatificada por san Juan Pablo II el 19 de octubre de 2003 y canonizada por el papa Francisco el 4 de septiembre de 2016. La Santa Sede la presenta como una figura de servicio a los más pobres y como testimonio de la misericordia cristiana.\n\nSus escritos privados, reunidos en la colección *Come Be My Light*, también documentan períodos prolongados de oscuridad interior y pruebas espirituales. Por eso, su perseverancia no debe presentarse como una vida sin lucha ni como una alegría emocional constante; el testimonio incluye fidelidad en medio de la dificultad."
   },
   "quote": {
-    "text": "No podemos hacer grandes cosas; sólo pequeñas cosas con un gran amor.",
-    "reference": "Frase ampliamente atribuida a Santa Teresa de Calcuta; la app la presenta como atribución, no como cita documental literal."
+    "text": "Las obras de amor son obras de paz.",
+    "reference": "Mother Teresa Center, frase publicada por el centro como auténtica; traducción editorial propia del inglés «Works of love are works of peace». No se ha localizado aquí su referencia impresa exacta; derechos pendientes."
   },
   "search": [
     "santa teresa de calcuta",
@@ -210,6 +210,18 @@
       "organization": "Santa Sede",
       "url": "https://press.vatican.va/content/salastampa/es/bollettino/pubblico/2016/03/15/santos.html",
       "type": "official"
+    },
+    {
+      "title": "Mother Teresa Center — información sobre escritos auténticos y Come Be My Light",
+      "organization": "Mother Teresa Center",
+      "url": "https://www.motherteresa.org/mtc",
+      "type": "official-institutional"
+    },
+    {
+      "title": "Mother Teresa Center — Quotes falsely attributed to Mother Teresa",
+      "organization": "Mother Teresa Center",
+      "url": "https://www.motherteresa.org/mtc/false-quotes",
+      "type": "official-institutional"
     }
   ],
   "days": [
@@ -339,7 +351,7 @@
       "title": "Continuar cuando cuesta",
       "life": {
         "title": "Conozcamos su vida",
-        "text": "La obra iniciada en Calcuta creció y se extendió a numerosos países. Teresa continuó al frente de su congregación durante décadas, enfrentando también dificultades personales y comunitarias."
+        "text": "La obra iniciada en Calcuta creció y se extendió a numerosos países. Teresa continuó al frente de su congregación durante décadas, enfrentando también dificultades personales y comunitarias. Sus cartas privadas, conocidas por la colección *Come Be My Light*, documentan también largos períodos de oscuridad interior; su perseverancia no debe confundirse con ausencia de lucha."
       },
       "learning": {
         "title": "¿Qué podemos aprender?",
@@ -435,6 +447,6 @@
     "language": "es",
     "author": "Amigos del Cielo",
     "license": "CC BY-NC-SA 4.0",
-    "updated": "2026-09-26"
+    "updated": "2026-12-31"
   }
 }

@@ -39,11 +39,11 @@
   ],
   "history": {
     "short": "San Roque es venerado como peregrino y servidor de los enfermos. Su culto se difundió ampliamente en Europa, especialmente durante épocas de epidemias. La tradición lo presenta atendiendo a personas enfermas durante su peregrinación y siendo él mismo afectado por la enfermedad.",
-    "extended": "San Roque es uno de los santos cuya devoción se difundió ampliamente en Europa a partir de la Baja Edad Media. La tradición lo vincula con Montpellier y con una vida de peregrinación dedicada a visitar lugares santos y a servir a personas afectadas por enfermedades.\n\nLas fuentes antiguas sobre su biografía son escasas y las narraciones posteriores incorporaron numerosos elementos hagiográficos. Por eso, detalles como determinadas fechas, episodios de su peregrinación y algunos acontecimientos de su prisión deben presentarse como tradición y no como hechos históricos plenamente comprobados.\n\nLa tradición cuenta que Roque atendió a enfermos durante una epidemia en Italia y que terminó contrayendo la enfermedad. También relata que, al retirarse a un lugar apartado, recibió alimento gracias a un perro. Este episodio explica uno de los atributos más conocidos de su iconografía, pero pertenece al relato tradicional de su vida.\n\nSu culto se extendió especialmente durante las epidemias y fue invocado como intercesor por los enfermos. La Iglesia y las comunidades locales desarrollaron numerosas cofradías, iglesias y celebraciones en su honor. Su memoria se celebra el 16 de agosto.\n\nLa figura de San Roque puede contemplarse hoy como una invitación a la caridad concreta: acercarse al que sufre, cuidar a los enfermos, acompañar a quienes están solos y servir con prudencia y generosidad."
+    "extended": "San Roque es uno de los santos cuya devoción se difundió ampliamente en Europa a partir de la Baja Edad Media. La tradición lo vincula con Montpellier y con una vida de peregrinación dedicada a visitar lugares santos y a servir a personas afectadas por enfermedades.\n\nLas fuentes antiguas sobre su biografía son escasas y las narraciones posteriores incorporaron numerosos elementos hagiográficos. Por eso, detalles como determinadas fechas, episodios de su peregrinación y algunos acontecimientos de su prisión deben presentarse como tradición y no como hechos históricos plenamente comprobados.\n\nLa tradición cuenta que Roque atendió a enfermos durante una epidemia en Italia y que terminó contrayendo la enfermedad. También relata que, al retirarse a un lugar apartado, recibió alimento gracias a un perro. Este episodio explica uno de los atributos más conocidos de su iconografía, pero pertenece al relato tradicional de su vida.\n\nSu culto se extendió especialmente durante las epidemias y fue invocado como intercesor por los enfermos. La Iglesia y las comunidades locales desarrollaron numerosas cofradías, iglesias y celebraciones en su honor. Su memoria se celebra el 16 de agosto.\n\nLa figura de San Roque puede contemplarse hoy como una invitación a la caridad concreta: acercarse al que sufre, cuidar a los enfermos, acompañar a quienes están solos y servir con prudencia y generosidad.\n\nNo se conocen escritos personales auténticos de San Roque. Las primeras biografías conservadas son relatos hagiográficos redactados por otras personas, entre ellos la Vita Sancti Rochi de Francesco Diedo (1479) y los Acta breviora (1483). Los estudios actuales advierten que estas obras fueron compuestas para edificar y contienen divergencias y elementos legendarios; los testimonios litúrgicos y archivísticos son más útiles para documentar el desarrollo de su culto."
   },
   "quote": {
-    "text": "Estuve enfermo y me visitasteis.",
-    "reference": "Mateo 25,36; texto bíblico utilizado como eje espiritual de la novena, no como cita de San Roque."
+    "text": "Enfermo, y me visitaron.",
+    "reference": "Mateo 25,36; El libro del Pueblo de Dios (traducción argentina, 1990). Fragmento bíblico, no palabras de San Roque."
   },
   "search": [
     "san roque",
@@ -202,6 +202,22 @@
       "organization": "Conferencia Episcopal Española",
       "url": "https://liturgia.conferenciaepiscopal.es/wp-content/uploads/2021/06/CLP-2015-2016.pdf",
       "type": "official"
+    },
+    {
+      "title": "Roch of Montpellier, Voghera and his Saint",
+      "author": "Pierre Bolle y Paolo Ascagni; traducción de Gina Torreggiani",
+      "organization": "Italian Association Saint Roch of Montpellier — Centre for Studies on Saint Roch",
+      "url": "https://www.sanroccodimontpellier.it/wp-content/uploads/2022/03/3-THE-LIFE.pdf",
+      "type": "historical-research-secondary-source",
+      "note": "Estudio actualizado en 2022 sobre las fuentes hagiográficas, testimonios litúrgicos y evidencias archivísticas; identifica la Vita de Diedo (1479) y los Acta breviora (1483) como textos de otros autores, no escritos de Roque. Derechos reservados."
+    },
+    {
+      "title": "Église Saint-Roch de Montpellier — Présentation historique, artistique et littéraire",
+      "author": "Hélène Palouzié, Guillaume Bernard, Françoise Durand-Dol y Christine Feuillas",
+      "organization": "Ministère de la Culture — Direction régionale des affaires culturelles",
+      "url": "https://www.culture.gouv.fr/content/download/124097/file/DUO%20Saint%20Roch%20WEB.pdf",
+      "type": "official-archival-and-art-historical-reference",
+      "note": "Estudio patrimonial que documenta testimonios municipales del culto, procesiones y archivos de Montpellier; señala la ausencia de documentos municipales contemporáneos sobre la vida de Roque."
     }
   ],
   "days": [
@@ -427,6 +443,6 @@
     "language": "es",
     "author": "Amigos del Cielo",
     "license": "CC BY-NC-SA 4.0",
-    "updated": "2026-09-26"
+    "updated": "2026-12-31"
   }
 }
