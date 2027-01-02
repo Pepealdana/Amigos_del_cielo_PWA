@@ -2,11 +2,11 @@
 
 ## Estado operativo verificado — 2027-01-01
 
-- Avance editorial aprobado: **90/119 novenas; 810/1.071 jornadas (75,63 %)**.
-- Nuestra Señora de Copacabana (91): propuesta integral documentada; 9/9 jornadas con verificación documental, 9/9 `propuesta_en_revision`, derechos `cita_por_evaluar`, integración `no_integrada`.
-- Quedan **29 novenas y 261 jornadas** sin aprobación; Copacabana está presentada para aprobación y las restantes están pendientes de auditoría.
-- Propuesta de Copacabana: `PROPUESTA-EDITORIAL-NUESTRA-SENORA-DE-COPACABANA.md`.
-- No se han modificado JSON de aplicación ni el registro `fuentes.json`. PR #246 permanece abierto como Draft y sin fusionar.
+- Avance editorial aprobado: **91/119 novenas; 819/1.071 jornadas (76.47 %)**.
+- Santa María la Antigua (92): propuesta integral documentada; 9/9 jornadas verificadas y en `propuesta_en_revision`; derechos `cita_por_evaluar`, integración `no_integrada`.
+- Quedan **28 novenas y 252 jornadas** sin aprobación.
+- Propuesta: `PROPUESTA-EDITORIAL-SANTA-MARIA-LA-ANTIGUA.md`.
+- No se han modificado JSON de aplicación ni `fuentes.json`. PR #246 permanece abierto como Draft y sin fusionar.
 
 ## Propósito
 Esta carpeta es el registro editorial y documental permanente de las lecturas que acompañarán las jornadas de oración de **Amigos del Cielo**. La matriz no es un documento accesorio: constituye la base de trazabilidad para seleccionar, verificar, redactar, revisar e integrar las frases y reflexiones de la aplicación.
