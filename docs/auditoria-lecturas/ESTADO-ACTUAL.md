@@ -2271,3 +2271,8 @@ El usuario aprobó globalmente las nueve jornadas. Las nueve filas pasan a `revi
 - Recuento recalculado desde CSV: **92/119 novenas; 828/1.071 jornadas (77.31 %)**.
 - Siguiente elemento de `data/catalog/maria.json`: **Santa María la Antigua**, ID `santa-maria-la-antigua`.
 - PR #246 permanece Draft y sin fusionar.
+
+
+## Corrección de recuento — aprobación Copacabana (91)
+
+La aprobación de Copacabana se registró correctamente en sus nueve filas. El recuento se recalculó directamente desde las 1.071 filas: **91/119 novenas y 819/1.071 jornadas (76,47 %)**. La anotación previa que indicaba 92/119 y 828/1.071 fue un doble conteo de la novena recién aprobada; queda expresamente invalidada. Santa María la Antigua es la novena **92** y tiene 0/9 jornadas aprobadas.
