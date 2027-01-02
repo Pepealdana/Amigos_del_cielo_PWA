@@ -2345,3 +2345,10 @@ La novena 94, Nuestra Señora de los Ángeles, se mantiene sin auditar hasta que
 - Estados en las nueve jornadas: `verificacion_documental=verificada`, `revision_editorial=propuesta_en_revision`, `estado_derechos=cita_por_evaluar`, `integracion_app=no_integrada`.
 - JSON intacto, SHA `150db7299df97d79d08498cf4401f3946282aed9`. PR #246 sigue abierto como Draft y sin fusionar.
 - Avance editorial aprobado: **92/119 novenas; 828/1.071 jornadas (77,31 %)**. Reina de la Paz (93) queda pendiente de aprobación global.
+
+
+### Identificadores de control — novena 93
+
+- Matriz blob SHA: `10c9247230378221e9d2e7d43ec966a5c04c08b2`.
+- Propuesta blob SHA: `8cfa32bb9ad8adcc38a3de363551e8c2e4baaae6`.
+- Estado actual blob SHA: `21cb56c6e748471ae83548115c71215a12f9dc96`.
