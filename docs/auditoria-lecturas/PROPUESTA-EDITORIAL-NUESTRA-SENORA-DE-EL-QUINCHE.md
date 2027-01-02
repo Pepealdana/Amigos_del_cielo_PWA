@@ -1,7 +1,7 @@
 # Propuesta editorial integral — Nuestra Señora de la Presentación de El Quinche (novena 87)
 
 **Fecha:** 2027-01-01  
-**Estado:** propuesta en revisión; pendiente de aprobación global.  
+**Estado:** aprobada globalmente por el usuario el 2027-01-01.  
 **Rama:** `audit/lecturas-diarias-matriz-base`  
 **Catálogo:** `data/catalog/maria.json`, siguiente novena tras Caridad del Cobre; número 87 del inventario.  
 **JSON:** `data/virgen-de-el-quinche.json`, SHA `52b7f71b31d3d36bb8c75abbda1771b276d0be12`; no modificado.
