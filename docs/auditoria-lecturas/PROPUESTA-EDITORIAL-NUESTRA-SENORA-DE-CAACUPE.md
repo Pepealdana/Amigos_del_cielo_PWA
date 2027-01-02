@@ -1,6 +1,6 @@
 # Propuesta editorial integral — Nuestra Señora de los Milagros de Caacupé (88)
 
-**Fecha:** 2027-01-01. **Estado:** propuesta en revisión; pendiente de aprobación global.  
+**Fecha:** 2027-01-01. **Estado:** aprobada globalmente por el usuario el 2027-01-01.  
 **Rama:** `audit/lecturas-diarias-matriz-base`. **JSON:** `data/virgen-de-caacupe.json`, SHA `bb1d292509ca5eee57f31a7bb6504576a4ebfa27` (sin modificar).
 
 ## Cotejo histórico y documental
