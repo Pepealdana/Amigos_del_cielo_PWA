@@ -2276,3 +2276,15 @@ El usuario aprobó globalmente las nueve jornadas. Las nueve filas pasan a `revi
 ## Corrección de recuento — aprobación Copacabana (91)
 
 La aprobación de Copacabana se registró correctamente en sus nueve filas. El recuento se recalculó directamente desde las 1.071 filas: **91/119 novenas y 819/1.071 jornadas (76,47 %)**. La anotación previa que indicaba 92/119 y 828/1.071 fue un doble conteo de la novena recién aprobada; queda expresamente invalidada. Santa María la Antigua es la novena **92** y tiene 0/9 jornadas aprobadas.
+
+
+## Auditoría documental de Santa María la Antigua (92) — 2027-01-01
+
+- JSON cotejado: `data/santa-maria-la-antigua.json`, SHA `8710faa190326757e96b04bbf0d9f2add5b66d43`, nueve jornadas; no modificado.
+- Historia verificada con Arquidiócesis de Panamá y documentos de la Santa Sede: primera diócesis en tierra firme americana erigida el 9-09-1513; traslado de sede en 1524; patronazgo nacional confirmado el 27-02-2001; solemnidad propia panameña el 9 de septiembre.
+- Hallazgo de corrección pendiente: el JSON afirma que Benedicto XVI recordó en 2009 la proximidad del quinto centenario. Su discurso oficial del 30-10-2009 no hace esa mención. La propuesta deja la corrección señalada, sin tocar JSON.
+- Propuesta: `PROPUESTA-EDITORIAL-SANTA-MARIA-LA-ANTIGUA.md`, commit `31ffa5c934fc0033c9c466fd24c4c3c29566fa23`.
+- Matriz commit `7254cb1d6eb2d1936912bf8aac51c439cdaac036`, blob SHA `f66c2645015a5cbf3332d68152686e5dbc668dca`; campos requeridos completos 207/207.
+- Estados 9/9: `verificacion_documental=verificada`, `revision_editorial=propuesta_en_revision`, `estado_derechos=cita_por_evaluar`, `integracion_app=no_integrada`.
+- Avance editorial aprobado: **91/119 novenas; 819/1.071 jornadas (76.47 %)**. Santa María la Antigua no suma todavía al avance.
+- JSON intacto, sin integración; PR #246 Draft y sin fusión.
