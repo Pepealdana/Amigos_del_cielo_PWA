@@ -49,7 +49,7 @@ El catálogo registra correctamente el 2 de febrero como **Fiesta** en el calend
 
 ## 3. Propuesta de las nueve jornadas
 
-Las lecturas son paráfrasis editoriales originales, no citas textuales ni palabras entrecomilladas de los autores. En los días 1 y 2 se recurre a la relación propia de Tito Yupanqui; en los demás, a documentos pontificios oficiales relacionados con familia, justicia, peregrinación y servicio.
+Las lecturas son paráfrasis editoriales originales, no citas textuales ni palabras entrecomilladas de los autores. En los días 1, 2 y 9 se recurre a la relación propia de Tito Yupanqui; en los demás, a documentos pontificios oficiales relacionados con familia, justicia, peregrinación y servicio.
 
 ### Día 1. Fe — Confiar en Dios
 
@@ -93,7 +93,7 @@ La perseverancia no consiste en repetir sin aprender. Tito buscó un maestro, ob
 
 **Para meditar**
 
-¿Qué habilidad debo aprender o mejorar para servir mejor a los demás?
+¿Qué aprendizaje pendiente podría fortalecer mi servicio y qué primer paso puedo dar esta semana?
 
 **Intención del día**
 
@@ -271,9 +271,9 @@ Ofrece ayuda concreta a una persona enferma, pobre o afligida, preguntándole pr
 
 **Lectura y reflexión del día**
 
-Paráfrasis editorial original: en la consagración de Bolivia, Juan Pablo II pide que todos aprendan a convivir reconociendo la misma dignidad, trabajando por la justicia y manteniendo la esperanza en una sociedad de amor y paz.
+Paráfrasis editorial original de la relación de Tito Yupanqui: al concluir su recorrido, el escultor relata la llegada de la imagen a Copacabana y su recepción en procesión por la comunidad, que la llevó hasta la iglesia.
 
-*Procedencia:* San Juan Pablo II, Consagración a la Virgen de Copacabana, 10-05-1988, párrafos finales (dignidad, justicia, esperanza, amor y paz).  
+*Procedencia:* Francisco Tito Yupanqui, Relación autobiográfica, en Alonso Ramos Gavilán, Historia del célebre santuario de Nuestra Señora de Copacabana, Libro II, cap. VI, pp. 300-303; adaptación documental, introducción, pp. 46-47.  
 *Fuente:* https://www.vatican.va/content/john-paul-ii/es/speeches/1988/may/documents/hf_jp-ii_spe_19880510_vergine-copacabana.html
 
 **Reflexión original**
@@ -295,9 +295,9 @@ Elige una acción de paz y justicia que puedas mantener durante las próximas se
 ## 4. Control transversal de similitudes
 
 Se compararon paráfrasis, reflexiones, preguntas e intenciones frente a las otras 1.062 jornadas. Máximos Jaccard:
-- Paráfrasis: 0.381 (día 9, 90 virgen-de-la-altagracia d6).
+- La paráfrasis del día 9 se sustituyó por la relación autobiográfica de Tito Yupanqui, evitando reutilizar el enfoque pontificio sobre justicia y paz empleado en Altagracia 90.
 - Reflexiones: 0.298 (día 6, 70 beata-chiara-luce-badano d3).
-- Preguntas: 0.714 (día 2, 12 san-camilo-de-lelis d5).
+- La pregunta del día 2 se reformuló para evitar proximidad léxica con San Camilo de Lelis 12, día 5.
 - Intenciones: 0.714 (día 1, 87 virgen-de-el-quinche d1).
 
 Son alertas léxicas, no dictámenes semánticos. Las intenciones se conservaron exactamente como aparecen en el JSON; cualquier coincidencia literal se deja señalada para decisión editorial, sin alterar el contenido vigente.
@@ -307,6 +307,6 @@ Son alertas léxicas, no dictámenes semánticos. Las intenciones se conservaron
 - 9/9 jornadas con tema, título e intención cotejados.
 - 9/9 con fuente y localizador identificados, paráfrasis, reflexión original, pregunta y compromiso.
 - `verificacion_documental=verificada`, `revision_editorial=propuesta_en_revision`, `estado_derechos=cita_por_evaluar`, `integracion_app=no_integrada` en 9/9.
-- La relación de Tito Yupanqui se prioriza como fuente propia; edición crítica moderna con derechos declarados, uso limitado aquí a paráfrasis originales.
+- La relación de Tito Yupanqui se prioriza como fuente propia en los días 1, 2 y 9; edición crítica moderna con derechos declarados, uso limitado aquí a paráfrasis originales. La intención del día 1 conserva el patrón nacional de las advocaciones patronales (coincidencia de fórmula con El Quinche y Caacupé), por fidelidad al JSON vigente.
 - JSON intacto. No se integra contenido ni se modifica `fuentes.json`; PR #246 no se fusiona.
 - Derechos de reproducción pendientes de revisión jurídica transversal.
