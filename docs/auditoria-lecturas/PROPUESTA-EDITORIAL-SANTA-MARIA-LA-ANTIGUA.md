@@ -69,7 +69,7 @@ La memoria de una comunidad puede ayudar a comprender su identidad y su responsa
 
 **Para meditar**
 
-¿Qué aspecto de la historia de la Iglesia en Panamá necesito conocer mejor para vivir mi fe con mayor responsabilidad?
+¿Qué episodio o testimonio de la historia cristiana panameña puede ayudarme a comprender mejor mi responsabilidad como creyente hoy?
 
 **Intención del día**
 
@@ -119,7 +119,7 @@ Paráfrasis editorial original: Juan Pablo II presenta la vida familiar como un 
 
 **Reflexión original**
 
-El hogar puede ser una escuela de fe cuando sus integrantes se tratan con respeto y se cuidan mutuamente. La oración compartida no reemplaza la escucha, el diálogo ni la responsabilidad cotidiana: los fortalece. La devoción a María puede inspirar familias que acompañen sin dominar y corrijan sin humillar.
+Un hogar transmite la fe no solo por lo que enseña, sino por la manera en que sus miembros se reconocen y se tratan. La paciencia ante las diferencias, la capacidad de pedir perdón y el respeto por la libertad de cada persona hacen visible el Evangelio en la vida diaria. María puede inspirar esa disponibilidad para cuidar sin imponer.
 
 **Para meditar**
 
@@ -193,7 +193,7 @@ Cumple con responsabilidad un compromiso ciudadano o comunitario que hayas poste
 
 **Lectura y reflexión del día**
 
-Paráfrasis editorial original: Juan Pablo II invita a la Iglesia panameña a vivir una evangelización que supere divisiones y barreras, y que haga crecer una comunión más amplia entre las personas y comunidades.
+Paráfrasis editorial original: al dirigirse a los obispos panameños, Juan Pablo II describe la evangelización como una misión que crece cuando las comunidades fortalecen su comunión y dejan atrás las separaciones que impiden reconocerse como parte de una misma Iglesia.
 
 *Procedencia:* San Juan Pablo II, A los obispos de la Conferencia Episcopal de Panamá en visita ad limina, 03-03-2001, n. 2 (evangelización, comunión y superación de barreras).  
 *Fuente:* https://www.vatican.va/content/john-paul-ii/es/speeches/2001/march/documents/hf_jp-ii_spe_20010303_panama-ad-limina.html
@@ -298,12 +298,12 @@ Elige una acción sostenida por la paz, la educación o la solidaridad en Panam�
 ## 4. Control transversal de similitudes
 
 Se compararon paráfrasis, reflexiones, preguntas e intenciones con las otras 1.062 jornadas. Máximos Jaccard:
-- Paráfrasis: 0.357 (día 6, 85 virgen-de-suyapa d7).
-- Reflexiones: 0.277 (día 3, 91 virgen-de-copacabana d3).
-- Preguntas: 0.500 (día 1, 58 san-pancracio d1).
+- Paráfrasis: 0.341 (día 8, 90 virgen-de-la-altagracia d6).
+- Reflexiones: 0.274 (día 6, 85 virgen-de-suyapa d7).
+- Preguntas: 0.471 (día 3, 82 virgen-de-lujan d4).
 - Intenciones: 1.000 (día 2, 88 virgen-de-caacupe d2).
 
-Las métricas léxicas son alertas, no dictámenes semánticos. Se conservaron las intenciones exactas del JSON; cualquier similitud de fórmulas generales se señala sin alterar el contenido fuente.
+Las métricas léxicas son alertas, no dictámenes semánticos. La intención del día 2, “Por quienes atraviesan dificultades”, coincide literalmente con Caacupé 88, día 2. Se conserva en la matriz porque debe reflejar el JSON actual. Como alternativa editorial específica para aprobación se propone: “Por las personas de Panamá que atraviesan dificultades y necesitan recuperar la esperanza”. No se cambia el JSON ni se presenta la alternativa como texto vigente.
 
 ## 5. Estados y límites
 
