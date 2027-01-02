@@ -1,6 +1,6 @@
 # Propuesta editorial integral — Nuestra Señora de Copacabana (novena 91)
 
-**Fecha:** 2027-01-01. **Estado:** propuesta en revisión; pendiente de aprobación global.  
+**Fecha:** 2027-01-01. **Estado:** aprobada globalmente por el usuario el 2027-01-01.  
 **Rama:** `audit/lecturas-diarias-matriz-base`. **JSON:** `data/virgen-de-copacabana.json`, SHA `f7975bf88a95fdf33d120e0805b7595bd56f3be9` (sin modificar).
 
 ## 1. Cotejo del JSON vigente
