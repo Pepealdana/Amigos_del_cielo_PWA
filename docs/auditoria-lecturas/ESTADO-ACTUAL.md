@@ -2226,3 +2226,14 @@ El usuario aprobó globalmente las nueve jornadas. Las nueve filas pasan a `revi
 - Fuentes: homilía y consagración de Juan Pablo II (1992), carta pastoral de la Conferencia del Episcopado Dominicano (2024), Vatican News y Museo de la Altagracia. La tradición de los Trejo se distingue de otros relatos devocionales; coronación 1922 documentada.
 - Avance aprobado: 89/119 novenas; 801/1.071 jornadas (74.79 %). La novena 90 no cuenta como aprobada.
 - PR #246 permanece Draft y sin fusionar; JSON intacto.
+
+
+## Aprobación global de Nuestra Señora de la Altagracia (90) — 2027-01-01
+
+El usuario aprobó globalmente las nueve jornadas. Las nueve filas pasan a `revision_editorial=aprobada_por_usuario`. Se mantienen `verificacion_documental=verificada`, `estado_derechos=cita_por_evaluar` e `integracion_app=no_integrada`. JSON intacto; no se autorizó integración ni fusión.
+
+- Commit matriz: `60b3cd07601d961f48b8809a1e3233ade97c428e`; blob SHA: `682dfd4307ae59379e66cfbb2e38cc87416abd30`.
+- Commit propuesta: `e8947ff31e3a802d14bfa4e86e6eb5a8a0abbb01`.
+- Recuento recalculado desde CSV: **90/119 novenas; 810/1.071 jornadas (75.63 %)**.
+- Siguiente elemento de `data/catalog/maria.json`: **Nuestra Señora de Copacabana**, ID `virgen-de-copacabana`, archivo `data/virgen-de-copacabana.json`.
+- PR #246 permanece Draft y sin fusionar.
