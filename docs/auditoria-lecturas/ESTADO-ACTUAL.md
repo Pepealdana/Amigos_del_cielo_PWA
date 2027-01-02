@@ -2288,3 +2288,13 @@ La aprobación de Copacabana se registró correctamente en sus nueve filas. El r
 - Estados 9/9: `verificacion_documental=verificada`, `revision_editorial=propuesta_en_revision`, `estado_derechos=cita_por_evaluar`, `integracion_app=no_integrada`.
 - Avance editorial aprobado: **91/119 novenas; 819/1.071 jornadas (76.47 %)**. Santa María la Antigua no suma todavía al avance.
 - JSON intacto, sin integración; PR #246 Draft y sin fusión.
+
+
+## Cierre de auditoría Santa María la Antigua (92) — control transversal final
+
+- Métricas Jaccard finales frente a las otras 1.062 jornadas: paráfrasis **0,341** (día 8, Altagracia 90 d6); reflexión **0,274** (día 6, Suyapa 85 d7); pregunta **0,471** (día 3, Luján 82 d4); intención **1,000** (día 2, Caacupé 88 d2).
+- La intención d2 coincide literalmente con Caacupé 88 d2 (“Por quienes atraviesan dificultades”). Se conserva en matriz por fidelidad al JSON y se ofrece en la propuesta una alternativa específica para Panamá, sujeta a aprobación editorial; no se modifica JSON.
+- Pregunta d1, reflexión d3 y paráfrasis d6 fueron reformuladas tras las alertas de similitud.
+- Último commit de matriz: `b9b377f8a421fe7c7aa6443c7dde7f2001f0bc8d`; blob SHA actual `54e30059c275e1accd990a0f44f281daff276086`. JSON SHA `8710faa190326757e96b04bbf0d9f2add5b66d43`, intacto.
+- PR #246: estado `open`, draft=true, merged=false, head `a6386a8bc23a2a6b1c1d4ae379260ae1ed1de507`; sin cambios en esta auditoría.
+- Avance aprobado verificado desde matriz: **91/119 novenas; 819/1.071 jornadas (76,47 %)**. Santa María la Antigua (92) sigue pendiente de aprobación global.
