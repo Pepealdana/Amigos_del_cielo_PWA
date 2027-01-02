@@ -68,7 +68,7 @@ La fe cristiana no se reduce a conservar una tradición, sino que busca una rela
 
 **Para meditar**
 
-¿Qué aspecto de mi vida necesita una fe más confiada y orientada hacia Jesucristo?
+¿Qué decisión de hoy puedo poner en manos de Dios para vivir con mayor confianza en Jesucristo?
 
 **Intención del día**
 
@@ -299,7 +299,7 @@ Elige una acción concreta de solidaridad o reconciliación que puedas mantener 
 Comparación Jaccard con las otras 1.062 jornadas de la matriz:
 - Paráfrasis: máximo **0.333** (día 1, 86 virgen-de-la-caridad-del-cobre d1).
 - Reflexiones: máximo **0.302** (día 8, 41 san-alberto-hurtado d4).
-- Preguntas: máximo **0.476** (día 1, 34 san-jose-sanchez-del-rio d8).
+- Preguntas: máximo **0.444** (día 3, 44 san-juan-pablo-ii d5).
 - Intenciones: máximo **1.000** (día 5, 91 virgen-de-copacabana d4).
 
 Las métricas léxicas son alertas, no dictámenes semánticos. La intención del día 5 (“Por los pobres, enfermos y necesitados”) coincide literalmente con Copacabana 91, día 4. Se conserva en la matriz por fidelidad al JSON vigente. Como alternativa editorial específica se propone: “Por las personas pobres, enfermas o que necesitan apoyo en Costa Rica”. Esta alternativa requiere aprobación y no sustituye el dato vigente.
