@@ -2333,3 +2333,15 @@ El registro de aprobación se completó correctamente, pero el cálculo de avanc
 ## Control de secuencia — 2027-01-02
 
 La novena 94, Nuestra Señora de los Ángeles, se mantiene sin auditar hasta que el usuario apruebe globalmente la novena 93, Nuestra Señora Reina de la Paz. Sus nueve filas de matriz conservan únicamente los datos de identificación; los campos editoriales permanecen vacíos. La propuesta preliminar de la novena 94 se retiró para respetar la aprobación secuencial por bloques.
+
+
+## Auditoría documental de Nuestra Señora Reina de la Paz (93) — 2027-01-02
+
+- Se revisaron las nueve jornadas, progresión y coherencia pastoral. Temas, títulos e intenciones coinciden literalmente con el JSON vigente.
+- Se verificaron fuentes primarias de la Santa Sede para los días 1–7 y 9. Día 8 utiliza la historia publicada por la Diócesis de San Miguel como fuente institucional secundaria trazable; la tradición de 1692 no se presenta como hecho demostrado por una fuente contemporánea.
+- Correcciones: día 2 afinado para corresponder al tema Fe; día 3 localizador corregido a n. 3; día 8 nivel de fuente corregido a `C_secundaria_trazable`; día 9 sustituida fuente periodística por el discurso original de san Juan Pablo II (23-11-2001, n. 10).
+- Jaccard transversal máximo frente a otras 1.062 jornadas: paráfrasis 0,400; reflexiones 0,328; preguntas 0,421; intenciones 1,000. La intención d2 coincide literalmente con Caacupé 88 d2; se conserva por fidelidad al JSON y se advierte en propuesta.
+- Propuesta: `PROPUESTA-EDITORIAL-NUESTRA-SENORA-REINA-DE-LA-PAZ.md`.
+- Estados en las nueve jornadas: `verificacion_documental=verificada`, `revision_editorial=propuesta_en_revision`, `estado_derechos=cita_por_evaluar`, `integracion_app=no_integrada`.
+- JSON intacto, SHA `150db7299df97d79d08498cf4401f3946282aed9`. PR #246 sigue abierto como Draft y sin fusionar.
+- Avance editorial aprobado: **92/119 novenas; 828/1.071 jornadas (77,31 %)**. Reina de la Paz (93) queda pendiente de aprobación global.
