@@ -294,11 +294,11 @@ Elige una acción de paz y justicia que puedas mantener durante las próximas se
 
 ## 4. Control transversal de similitudes
 
-Se compararon paráfrasis, reflexiones, preguntas e intenciones frente a las otras 1.062 jornadas. Máximos Jaccard:
-- La paráfrasis del día 9 se sustituyó por la relación autobiográfica de Tito Yupanqui, evitando reutilizar el enfoque pontificio sobre justicia y paz empleado en Altagracia 90.
+Se compararon paráfrasis, reflexiones, preguntas e intenciones frente a las otras 1.062 jornadas. Máximos Jaccard finales:
+- Paráfrasis: 0.326 (día 7, 88 virgen-de-caacupe d5).
 - Reflexiones: 0.298 (día 6, 70 beata-chiara-luce-badano d3).
-- La pregunta del día 2 se reformuló para evitar proximidad léxica con San Camilo de Lelis 12, día 5.
-- Intenciones: 0.714 (día 1, 87 virgen-de-el-quinche d1; también 88 virgen-de-caacupe d1).
+- Preguntas: 0.533 (día 8, 64 san-alfonso-maria-de-ligorio d2); la pregunta del día 2 se reformuló para reducir una coincidencia léxica con San Camilo de Lelis 12, día 5.
+- Intenciones: 0.714 (día 1, 87 virgen-de-el-quinche d1 y 88 virgen-de-caacupe d1).
 
 Son alertas léxicas, no dictámenes semánticos. Las intenciones se conservaron exactamente como aparecen en el JSON; cualquier coincidencia literal se deja señalada para decisión editorial, sin alterar el contenido vigente.
 
