@@ -2237,3 +2237,15 @@ El usuario aprobó globalmente las nueve jornadas. Las nueve filas pasan a `revi
 - Recuento recalculado desde CSV: **90/119 novenas; 810/1.071 jornadas (75.63 %)**.
 - Siguiente elemento de `data/catalog/maria.json`: **Nuestra Señora de Copacabana**, ID `virgen-de-copacabana`, archivo `data/virgen-de-copacabana.json`.
 - PR #246 permanece Draft y sin fusionar.
+
+
+## Auditoría documental de Nuestra Señora de Copacabana (91) — 2027-01-01
+
+- JSON leído íntegramente, nueve jornadas, SHA `f7975bf88a95fdf33d120e0805b7595bd56f3be9`; no modificado.
+- Hallazgo clave: se localizó una relación autobiográfica atribuida a Francisco Tito Yupanqui, incorporada por Alonso Ramos Gavilán en el Libro II, cap. VI (edición ABNB 2015, p. 300 y ss.). Se prioriza en los días 1 y 2; adaptación documental en Van den Berg, introducción, pp. 40-47. No se atribuyen palabras no verificadas.
+- Calendario: 2 de febrero es Fiesta en el calendario litúrgico propio boliviano; 5 de agosto es celebración devocional local sin rango litúrgico propio.
+- Propuesta creada: `PROPUESTA-EDITORIAL-NUESTRA-SENORA-DE-COPACABANA.md`, commit `bbb8b48c3bb365c7637e16ea6798f8ac93f72a10`.
+- Matriz actualizada: commit `a166231f2b132074e134e6e2fbfa82af55fe422e`, blob SHA `76b4d5eaf08e2c1a16b1d24b99f3ad23eed733f8`; campos obligatorios completos 207/207.
+- Estados 9/9: `verificacion_documental=verificada`, `revision_editorial=propuesta_en_revision`, `estado_derechos=cita_por_evaluar`, `integracion_app=no_integrada`.
+- Avance aprobado: 90/119 novenas; 810/1.071 jornadas (75.63 %). Copacabana 91 no cuenta como aprobada.
+- PR #246 permanece Draft y sin fusionar; JSON intacto.
