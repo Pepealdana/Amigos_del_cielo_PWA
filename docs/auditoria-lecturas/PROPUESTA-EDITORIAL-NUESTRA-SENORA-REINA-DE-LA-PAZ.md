@@ -278,7 +278,7 @@ El Año Mariano Nacional invita a que la oración no quede separada de la vida. 
 
 **Para meditar**
 
-¿Qué compromiso de reconciliación y servicio quiero asumir al concluir esta novena?
+¿Qué gesto concreto puedo sostener para que una persona de mi entorno experimente mayor seguridad, respeto y paz?
 
 **Intención del día**
 
@@ -293,10 +293,10 @@ Elige una relación que necesite reconciliación y da un primer paso prudente: p
 Comparación Jaccard de cada propuesta con las otras 1.062 jornadas:
 - Paráfrasis: máximo **0.400** (día 1, 90 virgen-de-la-altagracia d4).
 - Reflexiones: máximo **0.328** (día 1, 90 virgen-de-la-altagracia d4).
-- Preguntas: máximo **0.533** (día 9, 42 san-jose-gabriel-del-rosario-brochero d9).
+- Preguntas: máximo **0.421** (día 5, 32 santos-cosme-y-damian d8).
 - Intenciones: máximo **1.000** (día 2, 88 virgen-de-caacupe d2).
 
-Los valores son alertas léxicas, no dictámenes semánticos. Las intenciones se conservan exactamente como aparecen en el JSON; las coincidencias de fórmulas generales se deben valorar editorialmente sin alterar el contenido vigente.
+Los valores son alertas léxicas, no dictámenes semánticos. La intención del día 2 (“Por quienes atraviesan dificultades”) coincide literalmente con Caacupé 88, día 2. Se conserva en la matriz por fidelidad al JSON vigente. Como alternativa editorial específica para aprobación se propone: “Por las familias salvadoreñas que viven conflictos y necesitan caminos de reconciliación”. No se cambia el JSON ni se presenta la alternativa como texto vigente.
 
 ## 5. Estados y límites
 
