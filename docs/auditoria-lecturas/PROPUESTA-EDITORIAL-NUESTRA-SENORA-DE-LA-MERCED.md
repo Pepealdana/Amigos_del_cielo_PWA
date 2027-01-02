@@ -1,6 +1,6 @@
 # Propuesta editorial integral — Nuestra Señora de la Merced (novena 89)
 
-**Fecha:** 2027-01-01. **Estado:** propuesta en revisión; pendiente de aprobación global.  
+**Fecha:** 2027-01-01. **Estado:** aprobada globalmente por el usuario el 2027-01-01.  
 **Rama:** `audit/lecturas-diarias-matriz-base`. **JSON:** `data/virgen-de-la-merced.json`, SHA `9ffcaa8cd1465ddba2a44182f6891cfa653547f4` (sin modificar).
 
 ## 1. Cotejo del contenido vigente
