@@ -2171,3 +2171,14 @@ El usuario aprobó globalmente las nueve jornadas. Las nueve filas pasan a `revi
 - Recuento recalculado: **87/119 novenas; 783/1.071 jornadas (73.11 %)**. Pendientes: 32 novenas, 288 jornadas.
 - Siguiente según catálogo mariano: **Nuestra Señora de Caacupé**, ID `virgen-de-caacupe`, archivo `data/virgen-de-caacupe.json`.
 - PR #246 permanece Draft y sin fusionar.
+
+
+## Auditoría documental de Nuestra Señora de Caacupé (88) — 2027-01-01
+
+- Propuesta creada: `PROPUESTA-EDITORIAL-NUESTRA-SENORA-DE-CAACUPE.md`, commit `ab14e6c487ec4e39a2826a2c45bd2cb10237b2ca`.
+- Matriz ya documentada: nueve jornadas; temas, títulos e intenciones cotejados con `days[n]`; fuente primaria u oficial identificada; paráfrasis originales; control de similitudes transversal registrado.
+- Estados 9/9: verificación documental `verificada`, revisión editorial `propuesta_en_revision`, derechos `cita_por_evaluar`, integración `no_integrada`.
+- JSON `data/virgen-de-caacupe.json` SHA `bb1d292509ca5eee57f31a7bb6504576a4ebfa27`, intacto.
+- Historia: Juan Pablo II (1988, 1992), Francisco (2015), Secretaría Nacional de Cultura (2025), Ley 7702/2026. El escultor indígena se menciona como tradición; no se da por probado el nombre José ni el relato de la inundación.
+- Avance aprobado: 87/119 novenas; 783/1.071 jornadas (73.11 %). La novena 88 no se cuenta como aprobada.
+- PR #246 permanece Draft, sin fusionar.
