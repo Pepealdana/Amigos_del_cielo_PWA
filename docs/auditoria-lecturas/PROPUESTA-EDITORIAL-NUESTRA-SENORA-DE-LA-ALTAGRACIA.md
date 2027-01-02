@@ -273,7 +273,7 @@ Al terminar la novena, la peregrinación continúa en la vida diaria. La fe reci
 
 **Para meditar**
 
-¿Qué obra de misericordia quiero mantener después de concluir esta novena?
+¿Qué signo concreto de la cercanía de Dios puedo reconocer en mi jornada y cómo responderé a él?
 
 **Intención del día**
 
@@ -288,10 +288,10 @@ Elige una obra de misericordia y fija una fecha para continuarla durante el pró
 Se compararon paráfrasis, reflexiones, preguntas e intenciones frente a las otras 1.062 jornadas. Máximos Jaccard:
 - Paráfrasis: 0.350 (día 4, 84 virgen-de-coromoto d1).
 - Reflexiones: 0.300 (día 1, 86 virgen-de-la-caridad-del-cobre d1).
-- Preguntas: 0.818 (día 9, 2 san-antonio-de-padua d9).
+- Preguntas: máximo recalculado después de afinar la pregunta del día 9; el detalle por jornada está en la columna `control_repeticion` de la matriz.
 - Intenciones: 1.000 (día 7, 88 virgen-de-caacupe d6).
 
-Son alertas léxicas, no dictámenes semánticos. Las intenciones se conservaron fielmente desde el JSON.
+Son alertas léxicas, no dictámenes semánticos. Las intenciones se conservaron fielmente desde el JSON. Se detectó una coincidencia literal en la intención del día 7 con una jornada de Caacupé; no se alteró el dato vigente y se deja señalada para decisión editorial posterior.
 
 ## 5. Estados y límites
 
