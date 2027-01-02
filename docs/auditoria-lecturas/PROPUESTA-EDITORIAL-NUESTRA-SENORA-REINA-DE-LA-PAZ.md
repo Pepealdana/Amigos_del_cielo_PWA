@@ -41,7 +41,7 @@ La devoción a la Reina de la Paz se interpreta desde Cristo, fuente de la paz c
 6. [San Juan Pablo II, Santa Misa en el Metro Centro de El Salvador](https://www.vatican.va/content/john-paul-ii/es/homilies/1983/documents/hf_jp-ii_hom_19830306_san-salvador.html), 6-03-1983, nn. 5-7.
 7. [San Juan Pablo II, Audiencia general: Súplica por El Salvador](https://www.vatican.va/content/john-paul-ii/es/audiences/1980/documents/hf_jp-ii_aud_19800402.html), 2-04-1980, apartado sobre El Salvador y el arzobispo Óscar Arnulfo Romero.
 8. [Diócesis de San Miguel, Historia de la Diócesis de San Miguel — hallazgo de la imagen de la Reina de la Paz](https://dsmsv.com/historia/), Sección «El hallazgo de la imagen de la Reina de la Paz».
-9. [Vatican News, La Iglesia de El Salvador proclama un Año Mariano Nacional](https://www.vaticannews.va/es/iglesia/news/2026-11/la-iglesia-el-salvador-proclama-un-ano-mariano-nacional.html), 23-11-2001, n. 10.
+9. [Vatican News, La Iglesia de El Salvador proclama un Año Mariano Nacional](https://www.vatican.va/content/john-paul-ii/es/speeches/2001/november/documents/hf_jp-ii_spe_20011123_ad-limina-salvador.html), 23-11-2001, n. 10.
 
 ## 3. Propuesta de las nueve jornadas
 
@@ -78,18 +78,18 @@ Antes de responder a una provocación, haz una pausa, ora brevemente y elige una
 
 **Lectura y reflexión del día**
 
-Paráfrasis editorial original: al dirigirse a los obispos salvadoreños, Juan Pablo II enseña que la paz no puede separarse de la justicia y que la reconciliación exige abandonar la violencia, proteger a los pobres y respetar la dignidad de cada persona.
+Paráfrasis editorial original: al dirigirse a los obispos salvadoreños, Juan Pablo II pide que la fe sostenga la esperanza del pueblo en medio de circunstancias difíciles y anima a perseverar en la misión de paz y reconciliación.
 
-*Procedencia:* San Juan Pablo II, Carta a los obispos de El Salvador, 6-08-1982, párrafos sobre paz, justicia y reconciliación.  
+*Procedencia:* San Juan Pablo II, Carta a los obispos de El Salvador, 6-08-1982, párrafos finales sobre la esperanza y la bendición apostólica.  
 *Fuente:* https://www.vatican.va/content/john-paul-ii/es/letters/1982/documents/hf_jp-ii_let_19820806_vescovi-salvador.html
 
 **Reflexión original**
 
-La reconciliación no puede pedir a quien sufrió una injusticia que olvide o renuncie a sus derechos. La paz requiere verdad, justicia, reparación y garantías para que la violencia no se repita. La fe nos ayuda a rechazar tanto la venganza como la falsa concordia que encubre el daño.
+La fe no elimina automáticamente las dificultades ni promete soluciones inmediatas. Nos permite atravesarlas sin ceder a la desesperanza y nos sostiene para actuar con justicia, rechazar la violencia y acompañar a quienes sufren. Confiar en Dios no es quedarse inmóvil: es perseverar en el bien incluso cuando el camino es incierto.
 
 **Para meditar**
 
-¿Estoy dispuesto a buscar una reconciliación que respete la verdad, la justicia y la dignidad de todas las personas?
+¿Qué dificultad necesito poner hoy en manos de Dios para recuperar la esperanza y dar un paso responsable?
 
 **Intención del día**
 
@@ -105,9 +105,9 @@ Identifica una situación injusta que esté a tu alcance y busca un paso prudent
 
 **Lectura y reflexión del día**
 
-Paráfrasis editorial original: el Papa invita a los pastores a escuchar la realidad concreta de las personas, reconocer su necesidad de amar y ser amadas, y acompañar sus legítimas aspiraciones de justicia y paz.
+Paráfrasis editorial original: el Papa se refiere al sufrimiento de la población salvadoreña, al anhelo de una patria reconciliada y justa y a la escucha y el diálogo como caminos para superar divisiones.
 
-*Procedencia:* San Juan Pablo II, A los obispos de El Salvador en visita ad limina Apostolorum, 21-10-1988, n. 2.  
+*Procedencia:* San Juan Pablo II, A los obispos de El Salvador en visita ad limina Apostolorum, 21-10-1988, n. 3.  
 *Fuente:* https://www.vatican.va/content/john-paul-ii/es/speeches/1988/october/documents/hf_jp-ii_spe_19881021_salvador-ad-limina.html
 
 **Reflexión original**
@@ -267,18 +267,18 @@ Comparte con alguien la historia de la advocación señalando qué parte pertene
 
 **Lectura y reflexión del día**
 
-Paráfrasis editorial original: al concluir su encuentro con los obispos salvadoreños, Juan Pablo II invoca la protección de Nuestra Señora Reina de la Paz, a quien identifica como Patrona de El Salvador, y encomienda a su intercesión las familias y el bienestar del país en justicia y paz.
+Paráfrasis editorial original: al concluir su encuentro con los obispos salvadoreños, Juan Pablo II recuerda que se celebra la fiesta de Nuestra Señora Reina de la Paz, Patrona de El Salvador, e invoca su protección por la santidad de los fieles, el bienestar de las familias y la prosperidad del país en justicia y paz.
 
-*Procedencia:* Vatican News, La Iglesia de El Salvador proclama un Año Mariano Nacional, 24-11-2026, cuerpo de la noticia.  
+*Procedencia:* San Juan Pablo II, A los miembros de la Conferencia Episcopal de El Salvador en visita ad limina, 23-11-2001, n. 10.  
 *Fuente:* https://www.vaticannews.va/es/iglesia/news/2026-11/la-iglesia-el-salvador-proclama-un-ano-mariano-nacional.html
 
 **Reflexión original**
 
-El Año Mariano Nacional invita a que la oración no quede separada de la vida. Rezar bajo la protección de María puede renovar la fe, pero también debe movernos a reparar relaciones, buscar el bien común y sostener iniciativas de reconciliación en nuestras comunidades.
+La intercesión de María orienta la oración hacia Cristo y hacia el cuidado concreto del pueblo. Pedir por las familias y por el país también nos compromete a trabajar por la justicia, la reconciliación y el bienestar común, especialmente allí donde la violencia o la división han debilitado la convivencia.
 
 **Para meditar**
 
-¿Qué gesto concreto puedo sostener para que una persona de mi entorno experimente mayor seguridad, respeto y paz?
+¿Qué compromiso concreto puedo asumir para favorecer el bienestar de mi familia y de mi comunidad en justicia y paz?
 
 **Intención del día**
 
