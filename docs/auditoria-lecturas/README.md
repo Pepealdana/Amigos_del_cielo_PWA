@@ -4,7 +4,7 @@
 
 - Repositorio: `Pepealdana/Amigos_del_cielo_PWA`.
 - Rama: `audit/lecturas-diarias-matriz-base`.
-- Último commit al cierre de la auditoría: `e5b77837d0e9362ee580861134c9f18f4ffe71a3`.
+- Último commit al cierre de la auditoría: `560eac6ba3268b18399dc7cd8e226b4482fa8c6a`.
 - Matriz maestra: 1.071 registros, 29 columnas, 1.071 claves únicas, 119 novenas y nueve jornadas por novena.
 - **Avance editorial aprobado: 92/119 novenas; 828/1.071 jornadas (77,31 %).**
 - Pendientes de aprobación: 27 novenas y 243 jornadas.
